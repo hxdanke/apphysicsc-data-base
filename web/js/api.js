@@ -126,20 +126,6 @@ export const api = {
     URL.revokeObjectURL(url);
   },
 
-  ingestUpload: async (file, docId, dpi) => {
-    const form = new FormData();
-    form.append("file", file);
-    if (docId) form.append("doc_id", docId);
-    form.append("dpi", String(dpi));
-    return request("/api/ingest?" + cq(), { method: "POST", body: form });
-  },
-  ingestJobs: () => request("/api/ingest"),
-  ingestJob:  (job) => request("/api/ingest/" + job),
-  ingestPolish: (job, limit) => request(`/api/ingest/${job}/polish` + (limit ? `?limit=${limit}` : ""),
-                                        { method: "POST" }),
-  ingestCommit: (job) => request(`/api/ingest/${job}/commit?` + cq(), { method: "POST" }),
-  ingestDelete: (job) => request("/api/ingest/" + job, { method: "DELETE" }),
-
   // ---- accounts ----
   session: () => request("/api/session"),
   login: (username, password) => request("/api/session", {

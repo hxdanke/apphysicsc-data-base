@@ -20,14 +20,12 @@ try:
 except Exception:  # pragma: no cover - dotenv is optional
     pass
 
-from server import ai as ai_mod          # noqa: E402
 from server import appapi as appapi_mod  # noqa: E402
 from server import appdb as appdb_mod    # noqa: E402
 from server import auth as auth_mod      # noqa: E402
 from server import bank as bank_mod      # noqa: E402
 from server import blocks as blocks_mod  # noqa: E402
 from server import courses as courses_mod  # noqa: E402
-from server import ingest as ingest_mod  # noqa: E402
 from server import latex as latex_mod    # noqa: E402
 from server import recycle as recycle_mod  # noqa: E402
 
@@ -102,7 +100,6 @@ def health(course: str = ""):
     return {
         "ok": True,
         "engine": latex_mod.find_engine(),
-        "ai_enabled": ai_mod.enabled(),
         "course": courses_mod.get(course).id,
         "bank": bank_mod.stats(bank_mod.load_bank(course)),
     }
@@ -440,6 +437,10 @@ def recycle_empty(course: str = ""):
 # --------------------------------------------------------------------------------------
 # authoring a question by hand
 # --------------------------------------------------------------------------------------
+# This is the only way into the bank.  A PDF no longer has a browser-facing
+# upload channel: the extractor (server/extract.py, scripts/seed_from_pdf.py)
+# still runs offline to seed a bank, but nothing a teacher uploads in the app
+# reaches storage without having been written out in the form first.
 
 class AuthorBody(BaseModel):
     id: Optional[str] = None
@@ -652,57 +653,8 @@ def engine():
 
 
 # --------------------------------------------------------------------------------------
-# ingestion
+# figures and generated files
 # --------------------------------------------------------------------------------------
-
-@app.post("/api/ingest")
-async def ingest_upload(file: UploadFile = File(...), doc_id: str = "", dpi: int = 300,
-                        course: str = ""):
-    if not file.filename.lower().endswith(".pdf"):
-        raise HTTPException(400, "only PDF files are accepted")
-    tmp = os.path.join(EXPORT_DIR, "upload-" + os.urandom(4).hex() + ".pdf")
-    with open(tmp, "wb") as f:
-        f.write(await file.read())
-    try:
-        meta = ingest_mod.start(tmp, doc_id or None, dpi=dpi, course_id=course)
-    finally:
-        os.unlink(tmp)
-    return meta
-
-
-@app.get("/api/ingest")
-def ingest_list():
-    return {"jobs": ingest_mod.list_jobs()}
-
-
-@app.get("/api/ingest/{job}")
-def ingest_get(job: str):
-    meta = ingest_mod.read_meta(job)
-    if not meta:
-        raise HTTPException(404, "job not found")
-    return {"meta": meta, "questions": ingest_mod.load_questions(job)}
-
-
-@app.post("/api/ingest/{job}/polish")
-def ingest_polish(job: str, limit: Optional[int] = None):
-    res = ingest_mod.polish(job, limit)
-    if not res.get("ok"):
-        return JSONResponse(res, status_code=400)
-    return res
-
-
-@app.post("/api/ingest/{job}/commit")
-def ingest_commit(job: str, course: str = ""):
-    res = ingest_mod.commit(job, course_id=course or None)
-    if not res.get("ok"):
-        return JSONResponse(res, status_code=400)
-    return res
-
-
-@app.delete("/api/ingest/{job}")
-def ingest_delete(job: str):
-    return {"ok": ingest_mod.discard(job)}
-
 
 @app.get("/api/file")
 def serve_file(path: str, request: Request,

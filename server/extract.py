@@ -7,7 +7,9 @@ AP Physics C: Mechanics exercise book, then emits questions whose content is LaT
 
 This module is used by
   * scripts/seed_from_pdf.py  (offline seeding of data/bank.json)
-  * server/ingest.py          (runtime "upload a PDF" pipeline)
+
+It has no HTTP route: the app has no upload channel, so extraction runs from a
+script on the machine that holds the PDF, not from a browser.
 """
 
 from __future__ import annotations

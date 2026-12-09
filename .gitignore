@@ -7,7 +7,6 @@ venv/
 # local runtime artefacts
 exports/*
 !exports/.gitkeep
-ingest/
 tools/
 *.log
 

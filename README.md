@@ -253,8 +253,12 @@ figures in whatever order you want, each one moveable and removable:
   question looks half-finished rather than quietly missing a figure.
 
 The blocks are the editable form; the LaTeX `stem` the paper uses is derived from
-them, which is why a hand-written question composes into a paper exactly like an
-imported one. Editing the LaTeX directly drops the blocks.
+them, which is why a hand-written question composes into a paper exactly like one
+seeded from the book. Editing the LaTeX directly drops the blocks.
+
+This form is the **only** way into a bank from the app. There is no upload
+channel: a PDF is turned into questions by the offline seeding script (§ *Reseed*
+above), never by dropping a file into a browser.
 
 You must file the question under at least one **knowledge block** (see below).
 
@@ -300,17 +304,6 @@ Recycle Bin instead of destroying it. There it keeps its whole body and can be:
 
 The retention sweep runs whenever the bin is read, so it needs no scheduled job.
 
-### 9. Import (扩充题库)
-Upload a PDF → the server extracts text, sub/superscripts, figures (rendered at the
-chosen DPI) and the unit/topic structure → you get a **draft** to review → optional
-**AI polish** → **commit** to the bank.
-
-The AI step is the "hook into the model" part: set `AI_API_KEY` (+ optional
-`AI_BASE_URL`, `AI_MODEL`, see `.env.example`) and each draft question is sent to an
-OpenAI-compatible chat endpoint with a strict JSON contract, asking for clean LaTeX
-while preserving every `\includegraphics` path. Without a key the pipeline still works
-and simply keeps the deterministic draft.
-
 ---
 
 ## Data layout
@@ -323,7 +316,6 @@ data/
   banks/<course>/  # bank.json + taxonomy.json for the other three courses
   app.sqlite       # accounts, saved papers, sharing, activity log (gitignored)
   recycled.json    # recycle bin, transient (gitignored)
-ingest/<job>/      # drafts from the import UI (gitignored)
 exports/           # generated .tex / .pdf (gitignored)
 ```
 
@@ -371,16 +363,14 @@ Editing is possible through `PATCH /api/questions/{id}`.
 
 | Method | Path | Purpose |
 |---|---|---|
-| GET | `/api/health` | engine detection, AI status, bank stats |
+| GET | `/api/health` | engine detection, bank stats |
 | GET | `/api/taxonomy` | units / topics with counts |
 | GET | `/api/questions?q=&unit=&topic=&needs_review=&untagged=` | search |
 | GET | `/api/questions/{id}` · `/tex` | one question / its standalone LaTeX |
 | PATCH · DELETE | `/api/questions/{id}` | edit · remove |
 | POST | `/api/export/latex` · `/file` | `.tex` as JSON / as a download |
 | POST | `/api/export/pdf` | compile and download a PDF |
-| POST | `/api/ingest` | upload a PDF, run extraction |
-| GET | `/api/ingest` · `/api/ingest/{job}` | list / inspect drafts |
-| POST | `/api/ingest/{job}/polish` · `/commit` | AI polish · merge into the bank |
+| POST | `/api/questions` | author a question (the only way into a bank) |
 
 ---
 
@@ -449,11 +439,9 @@ git push -u origin main
 ```
 serve.py       start the server (HOST/PORT, prints the LAN address)
 server/
-  extract.py   PDF -> draft questions (reading order, sub/superscripts, figures)
+  extract.py   PDF -> draft questions (offline seeding, no HTTP route)
   bank.py      JSON storage, taxonomy, search
   latex.py     LaTeX rendering, engine detection, compilation
-  ai.py        optional AI polish (OpenAI-compatible)
-  ingest.py    upload -> draft -> review -> commit pipeline
   main.py      FastAPI app
 web/           vanilla ES-module SPA + vendored KaTeX (no build step)
 scripts/

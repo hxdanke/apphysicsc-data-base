@@ -3,7 +3,6 @@ import * as author from "./author.js";
 import * as browse from "./browse.js";
 import * as compose from "./compose.js";
 import * as courses from "./courses.js";
-import * as importView from "./import.js";
 import * as papersView from "./papers.js";
 import * as recycleView from "./recycle.js";
 import * as usersView from "./users.js";
@@ -52,7 +51,6 @@ async function boot() {
   }).then(fn => { refreshTreeFn = fn || (() => {}); });
 
   await compose.init({});
-  await importView.init({});
   await papersView.init();
   await author.init();
   await recycleView.init();

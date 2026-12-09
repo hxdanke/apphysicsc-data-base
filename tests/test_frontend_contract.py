@@ -178,5 +178,38 @@ class WholeEditorTest(unittest.TestCase):
         self.assertIn("api.validate(id, field, value)", EDIT_JS)
 
 
+class NoUploadChannelTest(unittest.TestCase):
+    """A question enters a bank by being written in the form, and no other way.
+
+    The Import tab (upload a PDF, extract, review, commit) was removed on
+    request: it was a second door into the bank, and the only one whose routes
+    were not behind the session check.  The extractor itself stays for offline
+    seeding, so these assertions pin the *browser-facing* half: a reintroduced
+    tab or route has to delete a test rather than slip back in.
+    """
+
+    def test_there_is_no_import_tab_or_view(self) -> None:
+        html = (ROOT / "web" / "index.html").read_text(encoding="utf-8")
+        self.assertNotIn('data-view="import"', html)
+        self.assertNotIn('id="view-import"', html)
+
+    def test_the_import_view_module_is_gone(self) -> None:
+        self.assertFalse((ROOT / "web" / "js" / "import.js").exists())
+        self.assertNotIn("import.js", APP_JS)
+
+    def test_the_frontend_cannot_call_an_ingest_route(self) -> None:
+        api_js = (ROOT / "web" / "js" / "api.js").read_text(encoding="utf-8")
+        self.assertNotIn("/api/ingest", api_js)
+
+    def test_the_server_has_no_ingest_route(self) -> None:
+        self.assertNotIn("/api/ingest", MAIN_PY)
+        self.assertFalse((ROOT / "server" / "ingest.py").exists())
+
+    def test_authoring_is_still_the_way_in(self) -> None:
+        html = (ROOT / "web" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('data-view="author"', html)
+        self.assertIn("@app.post(\"/api/questions\")", MAIN_PY)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -10,7 +10,7 @@ structure.  The three recurring artefacts are:
 3. ``$$`` / ``\\sqrt{}``        -- empty maths runs and empty radicals.
 
 All three make KaTeX bail out.  ``repair()`` is safe to run repeatedly and is
-used both by the ingest pipeline and by ``scripts/normalize_bank.py``.
+used both by ``scripts/seed_from_pdf.py`` and by ``scripts/normalize_bank.py``.
 """
 
 from __future__ import annotations
