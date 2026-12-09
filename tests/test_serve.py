@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import socket
 import sys
+import threading
 import unittest
 from pathlib import Path
 
@@ -26,8 +27,18 @@ class SettingsTest(unittest.TestCase):
         self.assertEqual(settings.host, "0.0.0.0")
         self.assertEqual(settings.port, 8765)
         self.assertFalse(settings.reload)
-        self.assertFalse(settings.open_browser)
         self.assertTrue(settings.on_every_interface)
+
+    def test_the_page_opens_by_default(self):
+        # Double-clicking run.bat is the normal way in; a teacher who has to
+        # copy an address out of a console window is being asked to do the
+        # one thing the launcher exists to avoid.
+        self.assertTrue(serve.resolve_settings([], {}).open_browser)
+
+    def test_a_server_installation_can_turn_the_browser_off(self):
+        self.assertFalse(serve.resolve_settings(["--no-open"], {}).open_browser)
+        self.assertFalse(serve.resolve_settings([], {"OPEN_BROWSER": "0"}).open_browser)
+        self.assertTrue(serve.resolve_settings(["--open"], {"OPEN_BROWSER": "0"}).open_browser)
 
     def test_environment_can_configure_a_service(self):
         settings = serve.resolve_settings(
@@ -142,6 +153,85 @@ class AddressTest(unittest.TestCase):
     def test_uvicorn_is_given_the_app_by_name(self):
         # --reload can only work with an import string, never an app object.
         self.assertEqual(serve.APP, "server.main:app")
+
+
+class BrowserTest(unittest.TestCase):
+    def test_the_wildcard_address_is_never_the_one_opened(self):
+        settings = serve.resolve_settings([], {})
+        self.assertEqual(settings.browser_url, "http://127.0.0.1:8765")
+
+    def test_a_bound_address_is_opened_as_itself(self):
+        # A server told to listen on one LAN address is not reachable through
+        # 127.0.0.1, so opening loopback would show "can't reach this page".
+        settings = serve.resolve_settings(["--host", "192.168.1.9", "--port", "8080"], {})
+        self.assertEqual(settings.browser_url, "http://192.168.1.9:8080")
+
+    def test_ipv6_literals_are_bracketed(self):
+        settings = serve.resolve_settings(["--host", "::1", "--port", "8080"], {})
+        self.assertEqual(settings.browser_url, "http://[::1]:8080")
+
+    def test_banner_says_which_page_will_open(self):
+        text = serve.banner(serve.resolve_settings([], {}), [])
+        self.assertIn("Opening", text)
+        self.assertIn("http://127.0.0.1:8765", text)
+        self.assertNotIn("Opening", serve.banner(
+            serve.resolve_settings(["--no-open"], {}), []))
+
+    def test_waiting_ends_when_a_server_appears(self):
+        port = _free_port()
+        held = []
+        late = threading.Timer(0.3, lambda: held.append(_listen_on(port)))
+        late.start()
+        try:
+            self.assertTrue(serve.wait_until_listening("127.0.0.1", port, timeout=10))
+        finally:
+            late.cancel()
+            for listener in held:
+                listener.close()
+
+    def test_waiting_gives_up_instead_of_hanging(self):
+        port = _free_port()
+        self.assertFalse(serve.wait_until_listening("127.0.0.1", port, timeout=0.5))
+
+    def test_the_page_is_opened_once_the_server_answers(self):
+        port = _free_port()
+        held = _listen_on(port)
+        settings = serve.resolve_settings(["--port", str(port)], {})
+        seen = []
+        try:
+            serve.open_when_ready(settings, timeout=5, open_url=seen.append)
+        finally:
+            held.close()
+        self.assertEqual(seen, ["http://127.0.0.1:%d" % port])
+
+    def test_a_browser_that_refuses_to_start_is_not_fatal(self):
+        port = _free_port()
+        held = _listen_on(port)
+        settings = serve.resolve_settings(["--port", str(port)], {})
+
+        def explode(url):
+            raise RuntimeError("no display")
+
+        try:
+            serve.open_when_ready(settings, timeout=5, open_url=explode)
+        finally:
+            held.close()
+
+
+def _free_port() -> int:
+    probe = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    try:
+        probe.bind(("127.0.0.1", 0))
+        return probe.getsockname()[1]
+    finally:
+        probe.close()
+
+
+def _listen_on(port: int) -> socket.socket:
+    listener = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    listener.bind(("127.0.0.1", port))
+    listener.listen(8)
+    return listener
 
 
 if __name__ == "__main__":

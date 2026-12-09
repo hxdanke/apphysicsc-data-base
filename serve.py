@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Start the question bank so the other machines on the network can reach it.
 
-    python serve.py                     # every interface, port 8765
+    python serve.py                     # every interface, port 8765, opens the page
     python serve.py --host 127.0.0.1    # this computer only
     python serve.py --port 8080         # a different port
     python serve.py --reload            # development: restart when code changes
+    python serve.py --no-open           # serve only (a headless server, systemd)
 
 The same values can be given through the environment (``HOST``, ``PORT``,
 ``RELOAD``, ``OPEN_BROWSER``), which is what ``run.sh``/``run.bat`` and a service
@@ -25,6 +26,7 @@ import os
 import socket
 import sys
 import threading
+import time
 import webbrowser
 from dataclasses import dataclass
 
@@ -61,6 +63,30 @@ class Settings:
     def local_url(self) -> str:
         return "http://127.0.0.1:%d" % self.port
 
+    @property
+    def browser_url(self) -> str:
+        """The address to open on this machine.
+
+        Loopback when the server listens on every interface (the wildcard
+        address is not a destination), otherwise the address it was told to
+        listen on -- opening 127.0.0.1 for a server bound to one LAN address
+        would land on a "can't reach this page".
+        """
+        host = self.host.strip()
+        if host.lower() in WILDCARD_HOSTS:
+            return self.local_url
+        if ":" in host and not host.startswith("["):
+            host = "[%s]" % host  # IPv6 literal
+        return "http://%s:%d" % (host, self.port)
+
+    @property
+    def probe_host(self) -> str:
+        """The address a client on this machine should connect to."""
+        host = self.host.strip()
+        if host.lower() in WILDCARD_HOSTS:
+            return "127.0.0.1"
+        return host.strip("[]") or "127.0.0.1"
+
 
 def _flag(environ, name: str, default: bool) -> bool:
     """Read a boolean environment variable the way the rest of the app does."""
@@ -92,10 +118,15 @@ def resolve_settings(argv=None, environ=None) -> Settings:
     parser.add_argument(
         "--reload", action="store_true", default=_flag(env, "RELOAD", False),
         help="restart the server when a source file changes (development only)")
+    open_default = _flag(env, "OPEN_BROWSER", True)
     parser.add_argument(
-        "--open", dest="open_browser", action="store_true",
-        default=_flag(env, "OPEN_BROWSER", False),
-        help="open the browser on this machine once the server is up")
+        "--open", dest="open_browser", action="store_true", default=open_default,
+        help="open the page in this computer's browser once the server is up "
+             "(the default)")
+    parser.add_argument(
+        "--no-open", dest="open_browser", action="store_false",
+        default=open_default,
+        help="serve without opening a browser (a headless server or a service)")
     args = parser.parse_args(argv)
 
     try:
@@ -168,6 +199,52 @@ def port_in_use(host: str, port: int) -> bool:
     return False
 
 
+def _accepts_connections(host: str, port: int, timeout: float = 0.4) -> bool:
+    probe = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    probe.settimeout(timeout)
+    try:
+        probe.connect((host, port))
+    except OSError:
+        return False
+    finally:
+        probe.close()
+    return True
+
+
+def wait_until_listening(host: str, port: int, *, timeout: float = 20.0,
+                         interval: float = 0.1, probe=_accepts_connections) -> bool:
+    """Wait until something accepts a connection, or give up.
+
+    A fixed sleep is the usual shortcut here and it is the reason a browser
+    opens on "can't reach this page": on a cold start (SQLite schema, cookies,
+    the CSS bundle) uvicorn is not listening yet, and the teacher reads that
+    page as "the app is broken".
+    """
+    deadline = time.monotonic() + timeout
+    while True:
+        if probe(host, port):
+            return True
+        if time.monotonic() >= deadline:
+            return False
+        time.sleep(interval)
+
+
+def open_when_ready(settings: Settings, *, timeout: float = 20.0,
+                    open_url=webbrowser.open) -> None:
+    """Open the page once the server answers, and say so if it never does."""
+    if not wait_until_listening(settings.probe_host, settings.port, timeout=timeout):
+        print("The server is taking longer than %d s to start; open %s when it is up."
+              % (int(timeout), settings.browser_url), flush=True)
+        return
+    try:
+        opened = open_url(settings.browser_url)
+    except Exception:  # noqa: BLE001 - no browser is not a reason to stop serving
+        opened = False
+    if opened is False:
+        print("Open %s in a browser when you are ready." % settings.browser_url,
+              flush=True)
+
+
 def _login_required(environ=None) -> bool:
     env = os.environ if environ is None else environ
     return _flag(env, "QB_REQUIRE_LOGIN", True)
@@ -191,6 +268,9 @@ def banner(settings: Settings, addresses, login_required: bool = True) -> str:
                          "machine offline?")
     else:
         lines.append("  Other devices     off (listening on %s only)" % settings.host)
+
+    if settings.open_browser:
+        lines.append("  Opening           %s" % settings.browser_url)
 
     lines.append("")
     if login_required:
@@ -231,7 +311,12 @@ def main(argv=None) -> int:
     print(flush=True)
 
     if settings.open_browser:
-        threading.Timer(0.8, lambda: webbrowser.open(settings.local_url)).start()
+        # A daemon thread, not threading.Timer: a pending non-daemon timer would
+        # hold the process open for its whole delay after Ctrl+C.  The thread
+        # waits for the socket to answer instead of guessing how long the app
+        # needs to import.
+        threading.Thread(target=open_when_ready, args=(settings,),
+                         name="open-browser", daemon=True).start()
     try:
         uvicorn.run(
             APP, host=settings.host, port=settings.port,

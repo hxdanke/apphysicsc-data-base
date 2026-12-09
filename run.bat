@@ -3,8 +3,10 @@ REM ---------------------------------------------------------------------------
 REM  AP Physics C: Mechanics question bank - start the server
 REM
 REM  Prints the address to open on this computer and the one to type on a phone
-REM  or tablet that is on the same Wi-Fi.  Arguments are passed to serve.py:
-REM      run.bat                       every interface, port 8765
+REM  or tablet that is on the same Wi-Fi.  The page on this computer opens by
+REM  itself once the server answers.  Arguments are passed to serve.py:
+REM      run.bat                       every interface, port 8765, opens the page
+REM      run.bat --no-open             serve only (no browser)
 REM      run.bat --host 127.0.0.1      this computer only
 REM      run.bat --port 8080 --reload  another port, restart on code edits
 REM

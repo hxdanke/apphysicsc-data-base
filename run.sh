@@ -2,7 +2,8 @@
 # Start the question bank for this computer and, on the same network, phones and
 # tablets.  serve.py prints the addresses to use.
 #
-#   ./run.sh                      every interface, port 8765
+#   ./run.sh                      every interface, port 8765, opens the page
+#   ./run.sh --no-open            serve only (headless box, systemd)
 #   ./run.sh --host 127.0.0.1     this computer only
 #   ./run.sh --port 8080 --reload
 #

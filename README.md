@@ -33,12 +33,14 @@ AP Physics C: Mechanics question bank
   This computer     http://127.0.0.1:8765
   Other devices     http://192.168.1.23:8765
                     (same Wi-Fi or network cable; share that address)
+  Opening           http://127.0.0.1:8765
 
   Sign-in is required; admins manage teacher accounts under Users.
 ```
 
-Open the first one here, the second one on a phone, tablet or another PC.
-Keep the console window open — closing it stops the server.
+The first address opens here by itself once the server is listening; type the
+second one on a phone, tablet or another PC. Keep the console window open —
+closing it stops the server.
 
 ### Serving the class (LAN install)
 
@@ -52,12 +54,23 @@ same build works on `127.0.0.1`, on a LAN IP and behind a reverse proxy.
 | `--host` / `HOST` | `0.0.0.0` | every interface; `127.0.0.1` keeps it private to this machine |
 | `--port` / `PORT` | `8765` | port to listen on |
 | `--reload` / `RELOAD=1` | off | restart on a source edit — development only |
-| `--open` / `OPEN_BROWSER=1` | off | open a browser on the serving machine once it is up |
+| `--open` / `--no-open` / `OPEN_BROWSER` | on | open the page on the serving machine once the server answers |
+
+Starting the server opens the page on that machine as soon as it answers, so the
+usual start is a double-click and nothing to type. The browser is only launched
+after the port accepts a connection — a fixed delay opens the window before
+uvicorn has finished importing, and "can't reach this page" reads as a broken
+app. A headless server or a service unit turns it off:
 
 ```bash
+python serve.py --no-open              # serve only
+OPEN_BROWSER=0 python serve.py         # the same, for a unit file
 python serve.py --port 8080            # a different port
 python serve.py --host 127.0.0.1       # no network access at all
 ```
+
+`--host <one LAN address>` opens that address rather than `127.0.0.1`, because a
+server bound to one address is not reachable on loopback.
 
 **Firewall.** The first start on Windows pops up a Defender prompt; allow it for
 **Private** networks only. If it was dismissed, add the rule by hand from an
@@ -88,6 +101,7 @@ After=network-online.target
 WorkingDirectory=/srv/ap-question-bank
 ExecStart=/srv/ap-question-bank/.venv/bin/python serve.py
 Environment=PORT=8765
+Environment=OPEN_BROWSER=0
 Restart=always
 User=apqb
 
