@@ -19,6 +19,12 @@ python serve.py            # this computer + everything on the same network
 # or: ./run.sh   /   run.bat
 ```
 
+On a machine with more than one Python, install into a virtual environment
+(`python -m venv .venv` then `.venv\Scripts\pip install -r requirements.txt`) —
+`run.bat` uses `.venv` when it exists, otherwise the first Python it finds that
+can import `uvicorn` and `fastapi`, so a shortcut never starts the wrong one.
+Set `QB_PYTHON` to force a particular interpreter.
+
 `serve.py` prints both addresses it will answer on:
 
 ```
