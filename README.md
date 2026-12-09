@@ -15,11 +15,87 @@ files), so a practice set can be exported as a `.tex` file or compiled straight 
 
 ```bash
 pip install -r requirements.txt
-python -m uvicorn server.main:app --host 127.0.0.1 --port 8765
+python serve.py            # this computer + everything on the same network
 # or: ./run.sh   /   run.bat
 ```
 
-Open <http://127.0.0.1:8765>.
+`serve.py` prints both addresses it will answer on:
+
+```
+AP Physics C: Mechanics question bank
+
+  This computer     http://127.0.0.1:8765
+  Other devices     http://192.168.1.23:8765
+                    (same Wi-Fi or network cable; share that address)
+
+  Sign-in is required; admins manage teacher accounts under Users.
+```
+
+Open the first one here, the second one on a phone, tablet or another PC.
+Keep the console window open — closing it stops the server.
+
+### Serving the class (LAN install)
+
+The server listens on **every interface** by default, so a teacher's laptop or a
+small school server can serve the whole class over the local network. Nothing
+else is needed for a plain HTTP install: the app uses relative URLs only, so the
+same build works on `127.0.0.1`, on a LAN IP and behind a reverse proxy.
+
+| flag / env | default | meaning |
+|---|---|---|
+| `--host` / `HOST` | `0.0.0.0` | every interface; `127.0.0.1` keeps it private to this machine |
+| `--port` / `PORT` | `8765` | port to listen on |
+| `--reload` / `RELOAD=1` | off | restart on a source edit — development only |
+| `--open` / `OPEN_BROWSER=1` | off | open a browser on the serving machine once it is up |
+
+```bash
+python serve.py --port 8080            # a different port
+python serve.py --host 127.0.0.1       # no network access at all
+```
+
+**Firewall.** The first start on Windows pops up a Defender prompt; allow it for
+**Private** networks only. If it was dismissed, add the rule by hand from an
+administrator prompt (change the port if you changed it):
+
+```bat
+netsh advfirewall firewall add rule name="AP Question Bank" dir=in action=allow ^
+  protocol=TCP localport=8765 profile=private
+```
+
+On a Linux server, `ufw allow from 192.168.0.0/16 to any port 8765 proto tcp` is
+the equivalent. Only open the port on a trusted network: the app speaks plain
+HTTP, so passwords cross the LAN unencrypted. If that matters, put it behind an
+HTTPS reverse proxy and set `QB_SECURE_COOKIES=1` so the session cookie is only
+sent over TLS.
+
+**Run it as a service.** Keep the process in the foreground of whatever
+supervises it — uvicorn must run as **one** process, because the bank is a JSON
+file written under an in-process lock (a second worker would overwrite the
+first one's edits). A minimal systemd unit:
+
+```ini
+[Unit]
+Description=AP Physics question bank
+After=network-online.target
+
+[Service]
+WorkingDirectory=/srv/ap-question-bank
+ExecStart=/srv/ap-question-bank/.venv/bin/python serve.py
+Environment=PORT=8765
+Restart=always
+User=apqb
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Behind a reverse proxy, either point it at `127.0.0.1:8765` (run `serve.py
+--host 127.0.0.1`) or start uvicorn directly with `--proxy-headers` so the
+scheme and client address are taken from the forwarded headers.
+
+**Everyday use.** Accounts, saved papers and the activity log live in
+`data/app.sqlite`; the banks are the JSON files under `data/`. Both are plain
+files — copy the repository directory and the install moves with it.
 
 ### Courses
 
@@ -327,6 +403,7 @@ git push -u origin main
 ## Layout
 
 ```
+serve.py       start the server (HOST/PORT, prints the LAN address)
 server/
   extract.py   PDF -> draft questions (reading order, sub/superscripts, figures)
   bank.py      JSON storage, taxonomy, search

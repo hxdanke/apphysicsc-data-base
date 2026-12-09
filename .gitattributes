@@ -1,0 +1,9 @@
+# Line endings that matter for deployment.
+#
+# The shell script has to keep LF: git's Windows default (core.autocrlf=true)
+# would hand out a CRLF copy, and a Linux server then refuses to run it
+# ("bad interpreter: /usr/bin/env bash^M").  The batch file is the mirror image:
+# cmd.exe is happiest with CRLF, and LF-only .bat files can trip over labels.
+
+*.sh text eol=lf
+*.bat text eol=crlf
