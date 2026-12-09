@@ -1,0 +1,98 @@
+# --------------------------------------------------------------------------- #
+# geometry-driven reconstruction of stacked fractions / radicals
+# --------------------------------------------------------------------------- #
+
+def _frac_conv(text: str) -> str:
+    """Map one raw PDF string to the LaTeX used *inside* maths."""
+    return _split_glued_macros(convert_unicode(text))
+
+
+def reconstruct_lines(page) -> list[Line]:
+    """Rebuild a page's lines, folding stacked fractions and radicals back in.
+
+    The extractor walks PDF spans, which loses the vertical structure of every
+    stacked fraction.  This pass locates the *drawn* fraction rules, rebuilds
+    each fraction / radical from them (see :mod:`server.fractions`) and returns
+    the page's pymupdf lines with the fraction spans replaced by a single span
+    holding its ready-made ``\\frac{}{}``.  Line grouping is otherwise left
+    untouched, so question, choice and heading detection keep working.
+    """
+    from .fractions import Builder, Span as FSpan, collect_bars, node_latex
+
+    layout = page.get_text("dict")
+    fspans: list[FSpan] = []
+    orig_of: dict[int, dict] = {}          # id(FSpan) -> the pymupdf span dict
+    for blk in layout["blocks"]:
+        if blk["type"] != 0:
+            continue
+        for ln in blk["lines"]:
+            for s in ln["spans"]:
+                if s["text"]:
+                    fs = FSpan(s["bbox"][0], s["bbox"][1], s["bbox"][2],
+                               s["bbox"][3], s["text"], s["flags"], s["size"])
+                    fspans.append(fs)
+                    orig_of[id(fs)] = s
+    if not fspans:
+        return []
+
+    nodes = Builder(fspans, collect_bars(page)).run()
+
+    # A span swallowed by a fraction / radical is owned by it.  The piece itself
+    # is written out once, at the position of its left-most span, so "(C) 2 <x>"
+    # keeps its reading order.
+    pieces: dict[int, dict] = {}           # marker -> {latex, x0, x1}
+    owner: dict[int, int] = {}             # id(pymupdf span) -> marker
+    insert_at: set[int] = set()            # the span that carries the piece
+    for n in nodes:
+        if n.kind == "atom":
+            continue
+        marker = id(n)
+        pieces[marker] = {"latex": node_latex(n, _frac_conv),
+                          "x0": n.x0, "x1": n.x1}
+        first = True
+        for atom in sorted(n.leaves(), key=lambda lf: lf.x0):
+            orig = orig_of.get(id(atom.spans[0]))
+            if orig is None:
+                continue
+            owner[id(orig)] = marker
+            if first:
+                insert_at.add(id(orig))
+                first = False
+        if n.kind == "sqrt" and n.glyph is not None:
+            orig = orig_of.get(id(n.glyph))     # the "v" glyph joins the radical
+            if orig is not None:
+                owner[id(orig)] = marker
+
+    lines: list[Line] = []
+    emitted: set[int] = set()
+    for blk in layout["blocks"]:
+        if blk["type"] != 0:
+            continue
+        for ln in blk["lines"]:
+            new_spans = []
+            for s in ln["spans"]:
+                if not s["text"]:
+                    continue
+                marker = owner.get(id(s))
+                if marker is None:
+                    new_spans.append(s)
+                    continue
+                if id(s) not in insert_at or marker in emitted:
+                    continue               # another part of a piece already written
+                emitted.add(marker)
+                pc = pieces[marker]
+                new_spans.append({"text": pc["latex"], "flags": 0, "is_latex": True,
+                                  "bbox": (pc["x0"], s["bbox"][1],
+                                           pc["x1"], s["bbox"][3])})
+            if not new_spans:
+                continue
+            lines.append(Line(
+                x0=min(sp["bbox"][0] for sp in new_spans),
+                y0=min(sp["bbox"][1] for sp in new_spans),
+                x1=max(sp["bbox"][2] for sp in new_spans),
+                y1=max(sp["bbox"][3] for sp in new_spans),
+                spans=new_spans, page=0,
+            ))
+    return lines
+
+
