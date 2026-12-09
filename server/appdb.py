@@ -353,6 +353,20 @@ _USER_SELECT = """
 """
 
 
+def find_user_by_username(db_path: Path | str, username: str) -> dict[str, Any] | None:
+    """One account by exact username, or None.
+
+    Usernames are normalised the same way ``create_user`` normalises them, so a
+    name typed with stray spaces or capitals still finds its account.
+    """
+    clean = normalize_username(username)
+    if not clean:
+        return None
+    with connect(db_path) as conn:
+        row = conn.execute(_USER_SELECT + " WHERE u.username = ?", (clean,)).fetchone()
+    return user_payload(row) if row is not None else None
+
+
 def create_user(db_path: Path | str, *, username: str, display_name: str,
                 role: str = "teacher", password: str = "",
                 organization_id: int | None = None,

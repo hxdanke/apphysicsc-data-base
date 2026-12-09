@@ -1,6 +1,6 @@
 import { api } from "./api.js";
 import * as compose from "./compose.js";
-import { getUser, toast } from "./session.js";
+import { toast } from "./session.js";
 
 // My Papers: my own saved papers, plus papers colleagues shared with me.
 //
@@ -216,22 +216,40 @@ function openShareDialog(draftId) {
   const draft = state.drafts.find(d => d.id === draftId);
   if (!draft) return;
   const root = document.getElementById("login-root");
-  const me = getUser();
   const existing = state.shared.find(p => p.source_draft_id === draftId && p.is_owner);
 
-  const people = state.people.filter(p => !me || p.id !== me.id);
+  // Sharing is addressed by username.  The account list is admin-only, so a
+  // teacher names the colleague they mean instead of picking from a directory;
+  // suggestions exist only for an admin, who can already see every account.
+  const suggested = state.people || [];
+  const chips = (existing?.recipient_names || []).map(p => ({
+    username: p.username,
+    display_name: p.display_name || p.username,
+  }));
+
   root.innerHTML = `
     <div class="login-backdrop">
       <div class="login-card wide">
         <h2>Share "${escapeHtml(draft.name)}"</h2>
         <p class="muted small">
           Colleagues can read, build and copy this paper. They never edit your copy,
-          and each publish is a fixed snapshot.
+          and each publish is a fixed snapshot. Nobody else can see it.
         </p>
         <label class="lbl" for="sh-title">Title</label>
         <input id="sh-title" class="input" value="${escapeHtml(existing?.title || draft.name)}" />
         <label class="lbl" for="sh-message">Message (optional)</label>
         <input id="sh-message" class="input" value="${escapeHtml(existing?.message || "")}" />
+        <label class="lbl" for="sh-username">Share with (username)</label>
+        <div class="share-add">
+          <input id="sh-username" class="input" list="sh-suggestions" autocomplete="off"
+            placeholder="type a colleague's username, then Add" />
+          <datalist id="sh-suggestions">
+            ${suggested.map(p => `<option value="${escapeHtml(p.username)}">
+              ${escapeHtml(p.display_name || p.username)}</option>`).join("")}
+          </datalist>
+          <button class="btn" id="sh-add" type="button">Add</button>
+        </div>
+        <div id="sh-chips" class="chips"></div>
         <label class="lbl">Sharing groups</label>
         <div class="share-options">
           ${state.folders.length ? state.folders.map(f => `
@@ -239,13 +257,6 @@ function openShareDialog(draftId) {
               ${(existing?.folders || []).includes(f.id) ? "checked" : ""} />
               ${escapeHtml(f.name)}</label>`).join("")
             : `<span class="muted small">No sharing groups yet.</span>`}
-        </div>
-        <label class="lbl">Colleagues</label>
-        <div class="share-options">
-          ${people.map(p => `
-            <label class="chk"><input type="checkbox" class="sh-person" value="${p.id}"
-              ${(existing?.recipients || []).includes(p.id) ? "checked" : ""} />
-              ${escapeHtml(p.display_name || p.username)}</label>`).join("")}
         </div>
         <p id="sh-status" class="status"></p>
         <div class="btn-row">
@@ -256,18 +267,62 @@ function openShareDialog(draftId) {
     </div>`;
   root.hidden = false;
 
+  const status = document.getElementById("sh-status");
+  const input = document.getElementById("sh-username");
+
+  const drawChips = () => {
+    const host = document.getElementById("sh-chips");
+    host.innerHTML = chips.length
+      ? chips.map((chip, index) => `
+        <span class="chip">${escapeHtml(chip.display_name)}
+          <span class="chip-user">@${escapeHtml(chip.username)}</span>
+          <button class="chip-x" type="button" data-chip="${index}"
+            title="Remove">&times;</button></span>`).join("")
+      : `<span class="muted small">Nobody yet.</span>`;
+    host.querySelectorAll("[data-chip]").forEach(btn => {
+      btn.onclick = () => { chips.splice(Number(btn.dataset.chip), 1); drawChips(); };
+    });
+  };
+  drawChips();
+
+  const addPerson = async () => {
+    const name = input.value.trim().replace(/^@/, "");
+    if (!name) return;
+    if (chips.some(c => c.username.toLowerCase() === name.toLowerCase())) {
+      input.value = "";
+      return;
+    }
+    try {
+      const { user } = await api.lookupUser(name);
+      chips.push({ username: user.username, display_name: user.display_name || user.username });
+      input.value = "";
+      status.textContent = "";
+      status.className = "status";
+      drawChips();
+    } catch (err) {
+      const message = String(err.message || err);
+      status.textContent = /^404/.test(message)
+        ? `No account with the username "${name}".`
+        : message.replace(/^\d+\s*/, "");
+      status.className = "status err";
+    }
+  };
+
+  document.getElementById("sh-add").onclick = addPerson;
+  input.onkeydown = event => {
+    if (event.key === "Enter") { event.preventDefault(); addPerson(); }
+  };
+
   document.getElementById("sh-close").onclick = () => { root.hidden = true; root.innerHTML = ""; };
   document.getElementById("sh-publish").onclick = async () => {
-    const status = document.getElementById("sh-status");
     const folderIds = [...root.querySelectorAll(".sh-folder:checked")].map(i => Number(i.value));
-    const personIds = [...root.querySelectorAll(".sh-person:checked")].map(i => Number(i.value));
     try {
       await api.publish({
         draft_id: draftId,
         title: document.getElementById("sh-title").value.trim() || draft.name,
         message: document.getElementById("sh-message").value.trim(),
         folder_ids: folderIds,
-        recipient_ids: personIds,
+        recipient_usernames: chips.map(c => c.username),
         version: existing ? existing.version : null,
       });
       status.textContent = "Shared.";

@@ -262,6 +262,60 @@ def clean_unique_positive_ids(values: Iterable[Any]) -> list[int]:
     return out
 
 
+def resolve_recipients(conn: sqlite3.Connection, *, usernames: Iterable[Any] = (),
+                       ids: Iterable[Any] = (),
+                       actor_user_id: int) -> list[int]:
+    """Turn typed usernames (and any ids left over from an older caller) into users.
+
+    Sharing is addressed by username so the account list never has to be handed
+    to a colleague: knowing somebody's username is enough to give them a paper,
+    and nobody can read the staff room off a dropdown.  Every name is checked
+    here, once, and a typo raises instead of quietly sharing with fewer people
+    than the author intended -- a paper that reached nobody looks exactly like a
+    paper that reached everybody until the lesson starts.
+    """
+    problems: list[str] = []
+    resolved: list[int] = []
+
+    def remember(row: sqlite3.Row, label: str) -> None:
+        if not bool(row["active"]):
+            problems.append(f"The account {label} is disabled")
+            return
+        if int(row["id"]) == int(actor_user_id):
+            problems.append(f"{label} is your own account -- there is nothing to share")
+            return
+        if int(row["id"]) not in resolved:
+            resolved.append(int(row["id"]))
+
+    for raw in ids or ():
+        try:
+            wanted_id = int(raw)
+        except (TypeError, ValueError):
+            problems.append(f"Unknown recipient id {raw!r}")
+            continue
+        row = conn.execute("SELECT id, active FROM users WHERE id = ?",
+                           (wanted_id,)).fetchone()
+        if row is None:
+            problems.append(f"No account with id {wanted_id}")
+            continue
+        remember(row, f"'#{wanted_id}'")
+
+    for raw in usernames or ():
+        name = appdb.normalize_username(raw)
+        if not name:
+            continue
+        row = conn.execute("SELECT id, active FROM users WHERE username = ?",
+                           (name,)).fetchone()
+        if row is None:
+            problems.append(f"No account with the username '{name}'")
+            continue
+        remember(row, f"'{name}'")
+
+    if problems:
+        raise ValueError("; ".join(problems))
+    return resolved
+
+
 # --------------------------------------------------------------------------------------
 # drafts
 # --------------------------------------------------------------------------------------
@@ -620,6 +674,7 @@ def publish_paper_draft(db_path: Path | str, *, actor_user_id: int, draft_id: in
                         title: str, message: str = "",
                         folder_ids: Iterable[Any] = (),
                         recipient_ids: Iterable[Any] = (),
+                        recipient_usernames: Iterable[Any] = (),
                         expected_version: int | None = None) -> dict[str, Any]:
     """Share a draft.  A new immutable revision is appended only if content changed."""
     init_papers(db_path)
@@ -627,13 +682,17 @@ def publish_paper_draft(db_path: Path | str, *, actor_user_id: int, draft_id: in
     if not clean_title:
         raise ValueError("A shared paper needs a title")
     folders = clean_unique_positive_ids(folder_ids)
-    recipients = clean_unique_positive_ids(recipient_ids)
-    if not folders and not recipients:
-        raise ValueError("Choose at least one sharing group or colleague")
 
     with appdb.connect(db_path) as conn:
         conn.execute("BEGIN IMMEDIATE")
         actor = _actor_row(conn, actor_user_id)
+        # Usernames are resolved inside the transaction: a name that was valid
+        # when the dialog was opened may have been disabled since.
+        recipients = resolve_recipients(conn, usernames=recipient_usernames,
+                                        ids=recipient_ids,
+                                        actor_user_id=actor_user_id)
+        if not folders and not recipients:
+            raise ValueError("Type at least one username, or choose a sharing group")
         draft = conn.execute(
             "SELECT * FROM paper_drafts WHERE id = ? AND user_id = ?",
             (int(draft_id), int(actor_user_id)),
@@ -760,7 +819,14 @@ def publish_paper_draft(db_path: Path | str, *, actor_user_id: int, draft_id: in
         row = conn.execute(
             "SELECT * FROM paper_publications WHERE id = ?", (publication_id,)
         ).fetchone()
-    return _publication_payload(db_path, row, actor_user_id=actor_user_id)
+        audience = _recipient_names(conn, publication_id)
+
+    # The author is the caller here, so returning the audience is not a leak:
+    # the dialog needs it to redraw the chips it just turned into recipients.
+    payload = _publication_payload(db_path, row, actor_user_id=actor_user_id)
+    payload["recipients"] = sorted(recipients)
+    payload["recipient_names"] = audience
+    return payload
 
 
 def _folder_set(conn: sqlite3.Connection, publication_id: Any) -> set[int]:
@@ -775,6 +841,50 @@ def _recipient_set(conn: sqlite3.Connection, publication_id: Any) -> set[int]:
         "SELECT user_id FROM paper_publication_recipients WHERE publication_id = ?",
         (int(publication_id),),
     ).fetchall()}
+
+
+def _may_see_recipients(publication: sqlite3.Row, actor: sqlite3.Row) -> bool:
+    """Only the author (and an administrator) gets to see the audience."""
+    return (int(publication["owner_user_id"]) == int(actor["id"])
+            or actor["role"] == "admin")
+
+
+def _recipient_names(conn: sqlite3.Connection, publication_id: Any) -> list[dict[str, Any]]:
+    """The audience of one publication, for the author's share dialog."""
+    return [
+        {"id": int(r["id"]), "username": r["username"],
+         "display_name": r["display_name"]}
+        for r in conn.execute(
+            """
+            SELECT u.id, u.username, u.display_name
+            FROM paper_publication_recipients r
+            JOIN users u ON u.id = r.user_id
+            WHERE r.publication_id = ?
+            ORDER BY u.display_name, u.username
+            """,
+            (int(publication_id),),
+        ).fetchall()
+    ]
+
+
+def _sharing_people(conn: sqlite3.Connection, actor: sqlite3.Row) -> list[dict[str, Any]]:
+    """Which accounts a share dialog may offer as suggestions.
+
+    Only an administrator gets the full list -- that is what the Users tab is
+    for.  For everybody else the directory stays closed, because per-account
+    papers are only worth having if the accounts are not enumerable; sharing is
+    addressed by typing a username, and suggestions would undo that.
+    """
+    if actor["role"] != "admin":
+        return []
+    return [
+        {"id": int(r["id"]), "display_name": r["display_name"],
+         "username": r["username"], "role": r["role"]}
+        for r in conn.execute(
+            "SELECT id, display_name, username, role FROM users "
+            "WHERE active = 1 ORDER BY display_name, username"
+        ).fetchall()
+    ]
 
 
 def _notify_publication_change(conn: sqlite3.Connection, *, publication_id: int,
@@ -1032,7 +1142,14 @@ def paper_sharing_payload(db_path: Path | str, *, user_id: int,
             payload["owner_display_name"] = row["owner_display_name"]
             payload["owner_username"] = row["owner_username"]
             payload["folders"] = sorted(_folder_set(conn, row["id"]))
-            payload["recipients"] = sorted(_recipient_set(conn, row["id"]))
+            if _may_see_recipients(row, actor):
+                payload["recipients"] = sorted(_recipient_set(conn, row["id"]))
+                payload["recipient_names"] = _recipient_names(conn, row["id"])
+            else:
+                # Who *else* received a paper is the author's business; a reader
+                # needs the paper and nothing about the rest of the audience.
+                payload["recipients"] = []
+                payload["recipient_names"] = []
             payload["access"] = sorted(access)
             publications.append(payload)
 
@@ -1051,14 +1168,7 @@ def paper_sharing_payload(db_path: Path | str, *, user_id: int,
             "WHERE user_id = ? AND read_at IS NULL",
             (int(user_id),),
         ).fetchone()["count"])
-        people = [
-            {"id": int(r["id"]), "display_name": r["display_name"],
-             "username": r["username"], "role": r["role"]}
-            for r in conn.execute(
-                "SELECT id, display_name, username, role FROM users "
-                "WHERE active = 1 ORDER BY display_name, username"
-            ).fetchall()
-        ]
+        people = _sharing_people(conn, actor)
     return {
         "publications": publications,
         "folders": list_paper_folders(db_path),

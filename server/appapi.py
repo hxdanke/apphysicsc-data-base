@@ -146,6 +146,22 @@ def list_users(_admin: dict = Depends(auth.admin_user)):
     }
 
 
+@router.get("/api/users/lookup")
+def lookup_user(username: str = Query(""),
+                _user: dict = Depends(auth.current_user)):
+    """Resolve one username exactly, so a share chip can show who was found.
+
+    Exact match only.  This is a spelling check for a name the author already
+    knows, not a search box over the staff list: a prefix search would hand back
+    the very directory that per-account papers exist to keep closed.
+    """
+    found = appdb.find_user_by_username(_db(), username)
+    if not found or not found.get("active"):
+        raise HTTPException(404, "No account with that username")
+    return {"user": {key: found[key]
+                     for key in ("id", "username", "display_name", "role")}}
+
+
 @router.post("/api/users")
 def save_user(request: Request, body: UserBody,
               admin: dict = Depends(auth.admin_user)):
@@ -296,6 +312,9 @@ class PublishBody(BaseModel):
     title: str
     message: str = ""
     folder_ids: list = Field(default_factory=list)
+    # Sharing is addressed by username: the account list itself is never handed
+    # to a teacher, so a paper can only reach somebody whose name is known.
+    recipient_usernames: list = Field(default_factory=list)
     recipient_ids: list = Field(default_factory=list)
     version: Optional[int] = None
 
@@ -307,6 +326,7 @@ def publish(request: Request, body: PublishBody,
         saved = papers.publish_paper_draft(
             _db(), actor_user_id=int(user["id"]), draft_id=body.draft_id,
             title=body.title, message=body.message, folder_ids=body.folder_ids,
+            recipient_usernames=body.recipient_usernames,
             recipient_ids=body.recipient_ids, expected_version=body.version)
     except Exception as exc:  # noqa: BLE001
         raise _fail(exc)

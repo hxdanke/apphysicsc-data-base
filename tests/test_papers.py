@@ -322,5 +322,120 @@ class NotificationTest(unittest.TestCase):
                                               user_id=author["id"], follow=True)
 
 
+class ShareByUsernameTest(unittest.TestCase):
+    """Sharing is addressed by username, and nothing else crosses accounts.
+
+    The account list is admin-only, so a teacher's share dialog has no directory
+    to pick from: they type the username they mean.  These tests pin both halves
+    of that -- the name is what grants access, and a name that matches nothing
+    fails loudly instead of quietly sharing with nobody.
+    """
+
+    def _setup(self, db: Path):
+        author = make_teacher(db, "author", "Author")
+        reader = make_teacher(db, "reader", "Reader")
+        draft = papers.save_paper_draft(db, user_id=author["id"], name="Unit 2 set",
+                                        question_ids=["Q1", "Q2"],
+                                        metadata={"title": "Set"})
+        return author, reader, draft
+
+    def test_a_username_grants_access(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            db = new_db(temp_dir)
+            author, reader, draft = self._setup(db)
+            publication = papers.publish_paper_draft(
+                db, actor_user_id=author["id"], draft_id=draft["id"],
+                title="Unit 2 set", recipient_usernames=["reader"])
+            self.assertEqual(publication["recipient_names"][0]["username"], "reader")
+
+            shared = papers.paper_sharing_payload(db, user_id=reader["id"])
+            self.assertEqual([p["title"] for p in shared["publications"]], ["Unit 2 set"])
+            copy = papers.copy_paper_publication(db, publication["id"],
+                                                 actor_user_id=reader["id"])
+            self.assertEqual(copy["user_id"], reader["id"])
+
+    def test_the_username_is_normalised_before_matching(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            db = new_db(temp_dir)
+            author, reader, draft = self._setup(db)
+            papers.publish_paper_draft(
+                db, actor_user_id=author["id"], draft_id=draft["id"],
+                title="Unit 2 set", recipient_usernames=["  Rea Der "])
+            self.assertEqual(
+                len(papers.paper_sharing_payload(db, user_id=reader["id"])["publications"]), 1)
+
+    def test_an_unknown_username_is_refused(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            db = new_db(temp_dir)
+            author, reader, draft = self._setup(db)
+            with self.assertRaisesRegex(ValueError, "No account with the username 'nobody'"):
+                papers.publish_paper_draft(
+                    db, actor_user_id=author["id"], draft_id=draft["id"],
+                    title="Unit 2 set", recipient_usernames=["nobody"])
+            # The failed publish must not fall back to "shared with everybody".
+            self.assertEqual(
+                papers.paper_sharing_payload(db, user_id=reader["id"])["publications"], [])
+
+    def test_a_disabled_account_is_refused(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            db = new_db(temp_dir)
+            author, reader, draft = self._setup(db)
+            appdb.update_user(db, int(reader["id"]), active=False)
+            with self.assertRaisesRegex(ValueError, "'reader' is disabled"):
+                papers.publish_paper_draft(
+                    db, actor_user_id=author["id"], draft_id=draft["id"],
+                    title="Unit 2 set", recipient_usernames=["reader"])
+
+    def test_sharing_with_yourself_is_refused(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            db = new_db(temp_dir)
+            author, _, draft = self._setup(db)
+            with self.assertRaisesRegex(ValueError, "your own account"):
+                papers.publish_paper_draft(
+                    db, actor_user_id=author["id"], draft_id=draft["id"],
+                    title="Unit 2 set", recipient_usernames=["author"])
+
+    def test_named_recipients_only(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            db = new_db(temp_dir)
+            author, reader, draft = self._setup(db)
+            bystander = make_teacher(db, "bystander", "Bystander")
+            papers.publish_paper_draft(
+                db, actor_user_id=author["id"], draft_id=draft["id"],
+                title="Unit 2 set", recipient_usernames=["reader"])
+            self.assertEqual(
+                papers.paper_sharing_payload(db, user_id=bystander["id"])["publications"], [])
+
+    def test_teachers_get_no_account_directory(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            db = new_db(temp_dir)
+            author, reader, _ = self._setup(db)
+            make_teacher(db, "third", "Third")
+            self.assertEqual(
+                papers.paper_sharing_payload(db, user_id=author["id"])["people"], [])
+            admin = appdb.authenticate_user(db, username="admin", password="admin")
+            admin_people = papers.paper_sharing_payload(db, user_id=admin["id"])["people"]
+            self.assertEqual({p["username"] for p in admin_people},
+                             {"admin", "author", "reader", "third"})
+
+    def test_a_recipient_cannot_read_the_audience(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            db = new_db(temp_dir)
+            author, reader, draft = self._setup(db)
+            make_teacher(db, "third", "Third")
+            papers.publish_paper_draft(
+                db, actor_user_id=author["id"], draft_id=draft["id"],
+                title="Unit 2 set", recipient_usernames=["reader", "third"])
+
+            as_reader = papers.paper_sharing_payload(db, user_id=reader["id"])
+            self.assertEqual(as_reader["publications"][0]["recipients"], [])
+            self.assertEqual(as_reader["publications"][0]["recipient_names"], [])
+
+            as_owner = papers.paper_sharing_payload(db, user_id=author["id"])
+            self.assertEqual(
+                {p["username"] for p in as_owner["publications"][0]["recipient_names"]},
+                {"reader", "third"})
+
+
 if __name__ == "__main__":
     unittest.main()

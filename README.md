@@ -188,7 +188,23 @@ reopening a paper restores Compose exactly as you left it.
 
 * **Save selection** — captures what Compose is currently showing.
 * **Open** — loads a saved paper back into Compose.
-* **Share** — publish it to a sharing group and/or individual colleagues.
+* **Share** — publish it to named colleagues by **username**.
+
+Every account's papers are otherwise private and invisible to the others: the
+papers table, the drafts and the activity log are filtered by account on the
+server, and a cross-account read answers "not found" rather than "forbidden", so
+the API never confirms that somebody else's paper exists.
+
+Sharing is addressed by username, not chosen from a directory:
+
+* the share dialog takes a username (or several, one chip each) and resolves it
+  on the server; a name that matches nothing is an error, never a silent "shared
+  with nobody";
+* the account list itself stays admin-only (`/api/users`), and the dialog's
+  suggestions are empty for a teacher, so the staff list cannot be enumerated
+  from the sharing screen;
+* a recipient can read, build and **Save a copy**, but never edit the owner's
+  draft, and cannot see who else received the paper.
 
 Sharing is deliberately one-directional and frozen at publish time:
 
@@ -203,6 +219,11 @@ Sharing is deliberately one-directional and frozen at publish time:
 
 Admins create teacher accounts, reset passwords, disable accounts and read the
 activity log. At least one active admin is always required.
+
+This tab is the only place the full account list exists. Each account owns its
+own saved papers and drafts; a paper reaches another account only when its owner
+shares it with that account's **username** (see above), and sharing a paper gives
+away nothing else — not the other drafts, not the activity, not the account list.
 
 ### 5. New question (自己编题)
 

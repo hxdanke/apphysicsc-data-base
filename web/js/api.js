@@ -152,6 +152,9 @@ export const api = {
     body: JSON.stringify({ current_password, new_password }),
   }),
   users: () => request("/api/users"),
+  /** Exact-username resolve, for the sharing dialog's chips. */
+  lookupUser: (username) => request("/api/users/lookup?username=" +
+                                    encodeURIComponent(username)),
   saveUser: (body) => request("/api/users", {
     method: "POST", headers: JSON_HEADERS, body: JSON.stringify(body),
   }),
