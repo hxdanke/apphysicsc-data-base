@@ -204,7 +204,10 @@ Sharing is addressed by username, not chosen from a directory:
   suggestions are empty for a teacher, so the staff list cannot be enumerated
   from the sharing screen;
 * a recipient can read, build and **Save a copy**, but never edit the owner's
-  draft, and cannot see who else received the paper.
+  draft, and cannot see who else received the paper;
+* sharing groups stay an administrator's tool — created and archived by an
+  admin, and listed only to their own members, so a teacher cannot turn a group
+  into a broadcast to the whole school.
 
 Sharing is deliberately one-directional and frozen at publish time:
 

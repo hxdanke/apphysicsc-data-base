@@ -322,6 +322,48 @@ class NotificationTest(unittest.TestCase):
                                               user_id=author["id"], follow=True)
 
 
+class SharingGroupPermissionTest(unittest.TestCase):
+    """A sharing group must not become a broadcast button for every teacher."""
+
+    def test_only_an_admin_can_create_a_group(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            db = new_db(temp_dir)
+            teacher = make_teacher(db, "msli", "Ms Li")
+            with self.assertRaisesRegex(ValueError, "Only an administrator"):
+                papers.save_paper_shared_folder(
+                    db, actor_user_id=teacher["id"], name="Everyone",
+                    all_organization_teachers=True)
+
+    def test_only_an_admin_can_archive_a_group(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            db = new_db(temp_dir)
+            admin = appdb.authenticate_user(db, username="admin", password="admin")
+            teacher = make_teacher(db, "msli", "Ms Li")
+            folder = papers.save_paper_shared_folder(
+                db, actor_user_id=admin["id"], name="Dept", member_ids=[teacher["id"]])
+            with self.assertRaisesRegex(ValueError, "Only an administrator"):
+                papers.archive_paper_shared_folder(
+                    db, folder["id"], actor_user_id=teacher["id"])
+
+    def test_a_teacher_only_sees_groups_they_belong_to(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            db = new_db(temp_dir)
+            admin = appdb.authenticate_user(db, username="admin", password="admin")
+            a = make_teacher(db, "msli", "Ms Li")
+            b = make_teacher(db, "mswang", "Ms Wang")
+            papers.save_paper_shared_folder(
+                db, actor_user_id=admin["id"], name="Mechanics", member_ids=[a["id"]])
+            papers.save_paper_shared_folder(
+                db, actor_user_id=admin["id"], name="E&M", member_ids=[b["id"]])
+
+            self.assertEqual(
+                [f["name"] for f in papers.paper_sharing_payload(db, user_id=a["id"])["folders"]],
+                ["Mechanics"])
+            self.assertEqual(
+                sorted(f["name"] for f in papers.paper_sharing_payload(db, user_id=admin["id"])["folders"]),
+                ["E&M", "Mechanics"])
+
+
 class ShareByUsernameTest(unittest.TestCase):
     """Sharing is addressed by username, and nothing else crosses accounts.
 

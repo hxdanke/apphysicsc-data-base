@@ -291,7 +291,8 @@ def save_folder(request: Request, body: FolderBody,
         raise _fail(exc)
     _record(request, user, "paper_folder.save", entity_type="folder",
             entity_id=saved["id"], summary=f"Saved sharing group '{saved['name']}'")
-    return {"folder": saved, "folders": papers.list_paper_folders(_db())}
+    return {"folder": saved,
+            "folders": papers.list_paper_folders(_db(), viewer_user_id=int(user["id"]))}
 
 
 @router.post("/api/paper-folders/archive")

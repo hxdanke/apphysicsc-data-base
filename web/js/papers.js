@@ -244,8 +244,7 @@ function openShareDialog(draftId) {
           <input id="sh-username" class="input" list="sh-suggestions" autocomplete="off"
             placeholder="type a colleague's username, then Add" />
           <datalist id="sh-suggestions">
-            ${suggested.map(p => `<option value="${escapeHtml(p.username)}">
-              ${escapeHtml(p.display_name || p.username)}</option>`).join("")}
+            ${suggested.map(p => `<option value="${escapeHtml(p.username)}">${escapeHtml(p.display_name || p.username)}</option>`).join("")}
           </datalist>
           <button class="btn" id="sh-add" type="button">Add</button>
         </div>

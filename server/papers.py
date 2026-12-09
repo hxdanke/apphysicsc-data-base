@@ -446,9 +446,31 @@ def delete_paper_draft(db_path: Path | str, draft_id: int,
 # sharing groups
 # --------------------------------------------------------------------------------------
 
-def list_paper_folders(db_path: Path | str) -> list[dict[str, Any]]:
+def _require_admin(conn: sqlite3.Connection, actor_user_id: int) -> sqlite3.Row:
+    """Sharing groups are a department-level tool, so only an admin may edit one.
+
+    Without this a teacher could create a group that broadcasts to every teacher
+    and publish into it, which is exactly the "everything reaches everybody"
+    that per-account papers are meant to prevent.
+    """
+    actor = _actor_row(conn, actor_user_id)
+    if actor["role"] != "admin":
+        raise ValueError("Only an administrator can manage sharing groups")
+    return actor
+
+
+def list_paper_folders(db_path: Path | str, *,
+                       viewer_user_id: int | None = None) -> list[dict[str, Any]]:
+    """Groups an account may publish into.
+
+    An admin sees them all; a teacher sees the ones they belong to, so a group
+    created for one department is not advertised to the rest of the school.
+    """
     init_papers(db_path)
     with appdb.connect(db_path) as conn:
+        viewer = None
+        if viewer_user_id is not None:
+            viewer = _actor_row(conn, viewer_user_id)
         rows = conn.execute(
             "SELECT * FROM paper_shared_folders WHERE active = 1 ORDER BY name"
         ).fetchall()
@@ -461,6 +483,9 @@ def list_paper_folders(db_path: Path | str) -> list[dict[str, Any]]:
                     (int(row["id"]),),
                 ).fetchall()
             ]
+            if viewer is not None and viewer["role"] != "admin" and \
+                    int(viewer["id"]) not in item["members"]:
+                continue
             out.append(item)
     return out
 
@@ -478,6 +503,7 @@ def save_paper_shared_folder(db_path: Path | str, *, actor_user_id: int,
     members = clean_unique_positive_ids(member_ids)
 
     with appdb.connect(db_path) as conn:
+        _require_admin(conn, actor_user_id)
         if folder_id:
             row = conn.execute(
                 "SELECT * FROM paper_shared_folders WHERE id = ?", (int(folder_id),)
@@ -532,6 +558,7 @@ def archive_paper_shared_folder(db_path: Path | str, folder_id: int,
                                 *, actor_user_id: int) -> bool:
     init_papers(db_path)
     with appdb.connect(db_path) as conn:
+        _require_admin(conn, actor_user_id)
         cursor = conn.execute(
             f"""
             UPDATE paper_shared_folders
@@ -1171,7 +1198,7 @@ def paper_sharing_payload(db_path: Path | str, *, user_id: int,
         people = _sharing_people(conn, actor)
     return {
         "publications": publications,
-        "folders": list_paper_folders(db_path),
+        "folders": list_paper_folders(db_path, viewer_user_id=user_id),
         "people": people,
         "notifications": notifications,
         "unread_notification_count": unread,
