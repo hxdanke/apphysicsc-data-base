@@ -55,7 +55,7 @@ class UsernameShareApiTest(unittest.TestCase):
                 "username": "msli", "display_name": "Ms Li", "role": "teacher",
                 "password": "physics2026"})
             self.assertEqual(created.status_code, 200, created.text)
-            self.assertEqual(admin["role"], "admin")
+            self.assertEqual(admin["role"], "owner")
 
             found = client.get("/api/users/lookup", params={"username": "  MSLi "})
             self.assertEqual(found.status_code, 200, found.text)

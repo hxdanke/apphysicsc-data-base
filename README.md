@@ -35,7 +35,7 @@ AP Physics C: Mechanics question bank
                     (same Wi-Fi or network cable; share that address)
   Opening           http://127.0.0.1:8765
 
-  Sign-in is required; admins manage teacher accounts under Users.
+  Sign-in is required; the owner and administrators manage accounts under Users.
 ```
 
 The first address opens here by itself once the server is listening; type the
@@ -137,20 +137,38 @@ regenerate them with `python scripts/init_courses.py` (add `--force` to overwrit
 
 ### Sign-in
 
-On first run an `admin` account is created automatically with the password
-`admin` — **change it under Account right away** (or set `QB_ADMIN_PASSWORD`
-before the first start). Admins create the teacher accounts under the **Users**
-tab.
+Three roles, in the order of how much they may do:
+
+| role | may |
+|---|---|
+| `owner` | everything an administrator does, plus create administrators, delete accounts, and hand the owner role on |
+| `admin` | add and edit **teacher** accounts, reset passwords, disable accounts, read the activity log |
+| `teacher` | use the banks and keep their own papers; no account list, no activity log |
+
+There is exactly **one** owner per installation. It cannot be demoted or deleted —
+it is *transferred*: the owner invites an existing administrator, that person
+accepts, and the two roles swap (§ *4. Users*).
+
+On a brand-new database the first account is `admin` / `admin` (override with
+`QB_ADMIN_USERNAME` / `QB_ADMIN_PASSWORD` before the first start), promoted to
+owner automatically; change the password under **Account** immediately. This
+install is owned by `akixue` — the password is not kept in this file.
+
+New colleagues may add themselves from the sign-in screen (**Create an account**);
+self-registration always produces the lowest role, `teacher`. Anyone who has
+forgotten a password can set a new one from the sign-in screen by proving the old
+one (**Forgot your password?**), or ask the owner / an administrator for a reset —
+a reset needs no old password and signs the account out everywhere.
 
 Set `QB_REQUIRE_LOGIN=0` to run without sign-in (a private, one-person
-install); everything is then attributed to the admin account, so saved papers
+install); everything is then attributed to the owner account, so saved papers
 still have an owner.
 
 ```bash
 # optional configuration
 export QB_APP_DB=data/app.sqlite      # where accounts and saved papers live
 export QB_REQUIRE_LOGIN=1             # 0 disables sign-in
-export QB_ADMIN_USERNAME=admin
+export QB_ADMIN_USERNAME=admin        # first-run account only
 export QB_ADMIN_PASSWORD=...
 ```
 
@@ -234,8 +252,35 @@ Sharing is deliberately one-directional and frozen at publish time:
 
 ### 4. Users (管理员)
 
-Admins create teacher accounts, reset passwords, disable accounts and read the
-activity log. At least one active admin is always required.
+The tab is visible to owners and administrators only, and the rules are enforced
+server-side, not just hidden in the page:
+
+| | owner | admin |
+|---|---|---|
+| add / edit teachers | yes | yes |
+| add / edit administrators | yes | no |
+| reset a password, disable an account | yes | teachers only — needs the owner's decision for a peer |
+| delete an account, restore or purge it | yes | no |
+| hand the owner role on | yes | no — may only accept or refuse the invitation |
+
+**Password reset** takes no old password: the administrator types the new one and
+the account is signed out of every device. The account holder changes their own
+password under **Account** (the old one is asked for there).
+
+**Deleting** is a soft delete with a **three-day undo window**. The account stops
+being able to sign in at once, but it moves to *Archived* rather than vanishing:
+within the window the owner can **restore** it, close the window early, and once
+it is closed **purge** it for good. Purging asks for the username to be typed and
+removes the account's drafts, publications and activity with it. An administrator
+has to be demoted to teacher before it can be deleted, and the last active
+manager can never be disabled or demoted — otherwise nobody could run the
+install.
+
+**Transferring the owner role** is an invitation, not a switch: the owner picks an
+administrator, the invitation waits in the target's account (a banner on the
+Users tab, and a toast the next time they sign in), and only their acceptance
+swaps the two roles. The invitation can be cancelled by the owner or refused by
+the target, and expires after three days.
 
 This tab is the only place the full account list exists. Each account owns its
 own saved papers and drafts; a paper reaches another account only when its owner
@@ -372,6 +417,30 @@ Editing is possible through `PATCH /api/questions/{id}`.
 | POST | `/api/export/pdf` | compile and download a PDF |
 | POST | `/api/questions` | author a question (the only way into a bank) |
 
+Accounts and papers (all need a session unless listed under *public*):
+
+| Method | Path | Who | Purpose |
+|---|---|---|---|
+| GET · POST | `/api/session` | anyone | read the session / sign in |
+| POST | `/api/logout` | anyone | sign out |
+| POST | `/api/register` | anyone (public) | self-registration, always a teacher |
+| POST | `/api/password` | anyone (public) | signed-out password change, proves the old one |
+| POST | `/api/profile/password` | signed in | change own password, keeps this session |
+| GET | `/api/users` | manager | accounts, archive, invitation |
+| POST | `/api/users` | manager | create (admins may only create teachers) |
+| PATCH | `/api/users/{id}` | manager | edit, reset password, disable, change role |
+| DELETE | `/api/users/{id}` | owner | soft delete, 3-day window |
+| POST | `/api/users/{id}/restore` · `/finalize` | owner | undo · close the window early |
+| DELETE | `/api/users/{id}/purge` | owner | delete for good |
+| POST | `/api/owner-transfer` | owner | invite an administrator to take over |
+| DELETE | `/api/owner-transfer` | owner | cancel the invitation |
+| POST | `/api/owner-transfer/accept` · `/reject` | invitee | answer it |
+| GET | `/api/activity` | manager | activity log |
+| GET · POST | `/api/paper-drafts` · `/api/paper-sharing` | signed in | own drafts, publications, notifications |
+
+A manager is an owner or an administrator. A refusal is `403` when the caller is
+known but not allowed, `400` when the request itself breaks a rule.
+
 ---
 
 ## PDF compilation
@@ -391,12 +460,13 @@ fetches packages on demand. Drop it into `tools/` or put it on your `PATH`.
 python -m pytest
 ```
 
-The suite covers the account layer (password hashing, sessions, expiry, activity
-log), the paper layer (draft ownership, version conflicts, append-only
-revisions, notifications) and the HTTP surface end to end (routes locked until
-sign-in, cross-teacher isolation, stale-tab rejection). Database tests each build
-a throw-away SQLite file in a temporary directory, so they never touch
-`data/app.sqlite`.
+The suite covers the account layer (roles and their limits, password hashing,
+password reset, the owner transfer, soft deletion and purge, migration of an
+older database), the paper layer (draft ownership, version conflicts,
+append-only revisions, notifications) and the HTTP surface end to end (routes
+locked until sign-in, cross-teacher isolation, stale-tab rejection). Database
+tests each build a throw-away SQLite file in a temporary directory, so they never
+touch `data/app.sqlite`.
 
 ## Syncing to GitHub
 

@@ -46,23 +46,24 @@ class PasswordTest(unittest.TestCase):
 
 
 class AccountTest(unittest.TestCase):
-    def test_default_admin_exists_and_can_sign_in(self) -> None:
+    def test_default_account_is_the_owner(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             db = new_db(temp_dir)
             user = appdb.authenticate_user(db, username="admin", password="admin")
             self.assertIsNotNone(user)
-            self.assertEqual(user["role"], "admin")
+            self.assertEqual(user["role"], "owner")
             self.assertIsNone(user["organization_id"])
             self.assertNotIn("password_hash", user)
 
-    def test_init_db_is_idempotent_and_keeps_one_admin(self) -> None:
+    def test_init_db_is_idempotent_and_keeps_one_owner(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             db = new_db(temp_dir)
             appdb.init_db(db)
             appdb.init_db(db)
             appdb.init_db(db)
-            admins = [u for u in appdb.list_users(db) if u["role"] == "admin"]
-            self.assertEqual(len(admins), 1)
+            owners = [u for u in appdb.list_users(db) if u["role"] == "owner"]
+            self.assertEqual(len(owners), 1)
+            self.assertEqual(owners[0]["username"], "admin")
 
     def test_wrong_password_fails(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
@@ -107,12 +108,21 @@ class AccountTest(unittest.TestCase):
             self.assertIsNotNone(
                 appdb.authenticate_user(db, username="MSLI@WHBC", password="physics2026"))
 
-    def test_last_admin_cannot_be_demoted(self) -> None:
+    def test_the_owner_cannot_be_demoted_at_the_storage_layer(self) -> None:
+        # Demotion is not a role edit: it is the owner transfer, which has its
+        # own two-sided flow.  The storage layer refuses the shortcut outright.
         with tempfile.TemporaryDirectory() as temp_dir:
             db = new_db(temp_dir)
-            admin = appdb.authenticate_user(db, username="admin", password="admin")
+            owner = appdb.authenticate_user(db, username="admin", password="admin")
+            with self.assertRaisesRegex(ValueError, "Transfer the owner role"):
+                appdb.update_user(db, owner["id"], role="teacher")
+
+    def test_the_last_manager_cannot_be_disabled(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            db = new_db(temp_dir)
+            owner = appdb.authenticate_user(db, username="admin", password="admin")
             with self.assertRaisesRegex(ValueError, "At least one active admin"):
-                appdb.update_user(db, admin["id"], role="teacher")
+                appdb.update_user(db, owner["id"], active=False)
 
     def test_password_reset_signs_out_other_sessions(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:

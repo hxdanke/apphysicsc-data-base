@@ -132,17 +132,49 @@ export const api = {
     method: "POST", headers: JSON_HEADERS,
     body: JSON.stringify({ username, password }),
   }),
+  register: (username, password, display_name = "") => request("/api/register", {
+    method: "POST", headers: JSON_HEADERS,
+    body: JSON.stringify({ username, password, display_name }),
+  }),
   logout: () => request("/api/logout", { method: "POST", headers: JSON_HEADERS, body: "{}" }),
   changePassword: (current_password, new_password) => request("/api/profile/password", {
     method: "POST", headers: JSON_HEADERS,
     body: JSON.stringify({ current_password, new_password }),
   }),
+  /** Change a password while signed out, by proving the old one. */
+  changePasswordSignedOut: (username, current_password, new_password) =>
+    request("/api/password", {
+      method: "POST", headers: JSON_HEADERS,
+      body: JSON.stringify({ username, current_password, new_password }),
+    }),
   users: () => request("/api/users"),
   /** Exact-username resolve, for the sharing dialog's chips. */
   lookupUser: (username) => request("/api/users/lookup?username=" +
                                     encodeURIComponent(username)),
-  saveUser: (body) => request("/api/users", {
+  createUser: (body) => request("/api/users", {
     method: "POST", headers: JSON_HEADERS, body: JSON.stringify(body),
+  }),
+  updateUser: (id, body) => request("/api/users/" + id, {
+    method: "PATCH", headers: JSON_HEADERS, body: JSON.stringify(body),
+  }),
+  /** Soft delete: the account is archived and can be undone for three days. */
+  deleteUser: (id) => request("/api/users/" + id, { method: "DELETE" }),
+  restoreUser: (id) => request(`/api/users/${id}/restore`, {
+    method: "POST", headers: JSON_HEADERS, body: "{}",
+  }),
+  finalizeUser: (id) => request(`/api/users/${id}/finalize`, {
+    method: "POST", headers: JSON_HEADERS, body: "{}",
+  }),
+  purgeUser: (id) => request(`/api/users/${id}/purge`, { method: "DELETE" }),
+  startOwnerTransfer: (account_id) => request("/api/owner-transfer", {
+    method: "POST", headers: JSON_HEADERS, body: JSON.stringify({ account_id }),
+  }),
+  cancelOwnerTransfer: () => request("/api/owner-transfer", { method: "DELETE" }),
+  acceptOwnerTransfer: () => request("/api/owner-transfer/accept", {
+    method: "POST", headers: JSON_HEADERS, body: "{}",
+  }),
+  rejectOwnerTransfer: () => request("/api/owner-transfer/reject", {
+    method: "POST", headers: JSON_HEADERS, body: "{}",
   }),
   activity: (params = {}) => {
     const qs = new URLSearchParams();

@@ -12,12 +12,13 @@ Everything here mirrors the reference application's contract:
 
 from __future__ import annotations
 
+import time
 from typing import Any, Optional
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Request
 from pydantic import BaseModel, Field
 
-from server import appdb, auth, courses, papers  # noqa: E402
+from server import accounts, appdb, auth, courses, papers  # noqa: E402
 
 router = APIRouter()
 
@@ -36,6 +37,8 @@ def _fail(exc: Exception) -> HTTPException:
     if isinstance(exc, (papers.DraftConflictError, papers.PaperSharingConflictError)):
         return HTTPException(409, {"error": str(exc),
                                    "code": CONFLICT_CODES[type(exc)]})
+    if isinstance(exc, accounts.AccountError):
+        return HTTPException(exc.status, str(exc))
     if isinstance(exc, ValueError):
         return HTTPException(400, str(exc))
     raise exc
@@ -61,12 +64,17 @@ class PasswordBody(BaseModel):
 
 @router.get("/api/session")
 def get_session(request: Request):
-    """Who am I?  Returns ``{"user": null}`` when nobody is signed in."""
+    """Who am I?  Returns ``{"user": null}`` when nobody is signed in.
+
+    ``can_manage`` decides whether the Users tab exists, and ``owner_transfer``
+    is only filled for the account an invitation was sent to.
+    """
+    db = _db()
     user = auth.user_for_request(request)
-    if user is not None and appdb.mark_session_resumed(_db(), auth.cookie_value(request)):
+    if user is not None and appdb.mark_session_resumed(db, auth.cookie_value(request)):
         _record(request, user, "session.resumed", entity_type="user",
                 entity_id=user["id"], summary="Browser session resumed")
-    return {"user": user, "login_required": auth.login_required()}
+    return _session_payload_for(db, user)
 
 
 @router.post("/api/session")
@@ -91,9 +99,12 @@ def login(request: Request, body: LoginBody):
     token = appdb.create_session(db, user_id=user["id"])
     _record(request, user, "login", entity_type="user", entity_id=user["id"],
             summary="Logged in")
+    # The same shape as GET /api/session: the page can act on the role straight
+    # away instead of waiting for the next refresh.
+    payload = _session_payload_for(db, user)
+    payload["message"] = f"Signed in as {user['display_name']}"
     return auth.json_response(
-        {"message": f"Signed in as {user['display_name']}", "user": user},
-        headers=[auth.session_cookie_header(token)])
+        payload, headers=[auth.session_cookie_header(token)])
 
 
 @router.post("/api/logout")
@@ -126,24 +137,130 @@ def change_password(request: Request, body: PasswordBody,
 
 
 # --------------------------------------------------------------------------------------
-# user administration
+# sign-up and signed-out password change
 # --------------------------------------------------------------------------------------
 
-class UserBody(BaseModel):
-    id: Optional[int] = None
-    username: str = ""
+class RegisterBody(BaseModel):
+    username: str
+    password: str
+    display_name: str = ""
+
+
+class PublicPasswordBody(BaseModel):
+    username: str
+    current_password: str
+    new_password: str
+
+
+@router.post("/api/register")
+def register(request: Request, body: RegisterBody):
+    """Public self-service sign-up: anyone may join as a teacher.
+
+    The role is decided here, never by the request, so a registration can never
+    create an administrator.  Like the reference application, a successful
+    sign-up signs the new account in immediately.
+    """
+    db = _db()
+    try:
+        created = accounts.register_account(
+            db, username=body.username, password=body.password,
+            display_name=body.display_name)
+    except Exception as exc:  # noqa: BLE001
+        raise _fail(exc)
+    token = appdb.create_session(db, user_id=created["id"])
+    _record(request, created, "register", entity_type="user",
+            entity_id=created["id"], summary="Created an account")
+    return auth.json_response(
+        {"message": f"Welcome, {created['display_name']}", "user": created},
+        headers=[auth.session_cookie_header(token)])
+
+
+@router.post("/api/password")
+def change_password_signed_out(request: Request, body: PublicPasswordBody):
+    """Change a password while signed out by proving the old one.
+
+    There is no e-mail in this install, so "forgot my password" is an
+    administrator reset; this route is for the person who still remembers the
+    old password and would rather not wait for one.
+    """
+    db = _db()
+    found = appdb.find_user_by_username(db, body.username)
+    if not found:
+        time.sleep(0.4)  # do not answer "does this account exist" quickly
+        raise HTTPException(404, "Account not found")
+    if found.get("deleted_at"):
+        raise HTTPException(403, "That account has been deleted")
+    try:
+        saved = appdb.change_user_password(
+            db, user_id=int(found["id"]), current_password=body.current_password,
+            new_password=body.new_password)
+    except Exception as exc:  # noqa: BLE001
+        if str(exc) == "Current password is incorrect":
+            time.sleep(0.4)
+        raise _fail(exc)
+    _record(request, saved, "password.change", entity_type="user",
+            entity_id=saved["id"], summary="Changed own password")
+    return {"message": "Password changed successfully", "user": saved}
+
+
+# --------------------------------------------------------------------------------------
+# account administration: owner -> admin -> teacher
+# --------------------------------------------------------------------------------------
+
+class UserCreateBody(BaseModel):
+    username: str
     display_name: str = ""
     role: str = "teacher"
     password: str = ""
     active: bool = True
 
 
-@router.get("/api/users")
-def list_users(_admin: dict = Depends(auth.admin_user)):
+class UserUpdateBody(BaseModel):
+    username: Optional[str] = None
+    display_name: Optional[str] = None
+    role: Optional[str] = None
+    # an administrator's reset: the old password is not asked for, because the
+    # point is that its owner no longer has it
+    password: Optional[str] = None
+    current_password: Optional[str] = None
+    active: Optional[bool] = None
+
+
+class TransferBody(BaseModel):
+    account_id: int
+
+
+def _account_state(db: str, viewer: dict) -> dict[str, Any]:
+    """The account-management payload: live accounts, archive, invitation."""
+    transfer = appdb.pending_owner_transfer(db)
     return {
-        "users": appdb.list_users(_db()),
-        "organizations": appdb.list_organizations(_db()),
+        "users": appdb.list_users(db),
+        "archived": appdb.list_deleted_users(db),
+        "owner_transfer": transfer,
+        "organizations": appdb.list_organizations(db),
+        "self": viewer,
     }
+
+
+def _session_payload_for(db: str, user: dict | None) -> dict[str, Any]:
+    if not user:
+        return {"user": None, "login_required": auth.login_required(),
+                "can_manage": False, "is_owner": False, "owner_transfer": None}
+    transfer = appdb.pending_owner_transfer(db)
+    incoming = bool(transfer) and int(transfer["to_user_id"]) == int(user["id"])
+    return {
+        "user": user,
+        "login_required": auth.login_required(),
+        "can_manage": appdb.is_manager(user),
+        "is_owner": appdb.is_owner(user),
+        "owner_transfer": transfer if incoming else None,
+    }
+
+
+@router.get("/api/users")
+def list_users(request: Request, viewer: dict = Depends(auth.manager_user)):
+    """The account list, the archive and any pending owner invitation."""
+    return _account_state(_db(), viewer)
 
 
 @router.get("/api/users/lookup")
@@ -156,42 +273,153 @@ def lookup_user(username: str = Query(""),
     the very directory that per-account papers exist to keep closed.
     """
     found = appdb.find_user_by_username(_db(), username)
-    if not found or not found.get("active"):
+    if not found or not found.get("active") or found.get("deleted_at"):
         raise HTTPException(404, "No account with that username")
     return {"user": {key: found[key]
                      for key in ("id", "username", "display_name", "role")}}
 
 
 @router.post("/api/users")
-def save_user(request: Request, body: UserBody,
-              admin: dict = Depends(auth.admin_user)):
+def create_user(request: Request, body: UserCreateBody,
+                actor: dict = Depends(auth.manager_user)):
     db = _db()
     try:
-        if body.id:
-            saved = appdb.update_user(
-                db, int(body.id),
-                username=body.username or None,
-                display_name=body.display_name or None,
-                role=body.role or None,
-                password=body.password or None,
-                active=body.active)
-            action = "user.update"
-        else:
-            saved = appdb.create_user(
-                db, username=body.username, display_name=body.display_name,
-                role=body.role, password=body.password, active=body.active)
-            action = "user.create"
+        saved = accounts.create_account(
+            db, actor, username=body.username, display_name=body.display_name,
+            role=body.role, password=body.password, active=body.active)
     except Exception as exc:  # noqa: BLE001
         raise _fail(exc)
-    _record(request, admin, action, entity_type="user", entity_id=saved["id"],
-            summary=f"{action.split('.')[1].title()}d user '{saved['username']}'")
-    return {"message": "Saved", "user": saved, "users": appdb.list_users(db)}
+    _record(request, actor, "user.create", entity_type="user",
+            entity_id=saved["id"], summary=f"Created {saved['role']} '{saved['username']}'")
+    return {"message": "Saved", "user": saved, **_account_state(db, actor)}
+
+
+@router.patch("/api/users/{user_id}")
+def update_user(request: Request, user_id: int, body: UserUpdateBody,
+                actor: dict = Depends(auth.manager_user)):
+    db = _db()
+    try:
+        saved = accounts.update_account(
+            db, actor, user_id, username=body.username, display_name=body.display_name,
+            role=body.role, password=body.password,
+            current_password=body.current_password, active=body.active)
+    except Exception as exc:  # noqa: BLE001
+        raise _fail(exc)
+    action = "user.reset-password" if body.password else "user.update"
+    _record(request, actor, action, entity_type="user", entity_id=saved["id"],
+            summary=f"Updated '{saved['username']}'")
+    return {"message": "Saved", "user": saved, **_account_state(db, actor)}
+
+
+@router.delete("/api/users/{user_id}")
+def delete_user(request: Request, user_id: int,
+                actor: dict = Depends(auth.owner_user)):
+    """Soft delete: the account is archived and can be undone for three days."""
+    db = _db()
+    try:
+        saved = accounts.delete_account(db, actor, user_id)
+    except Exception as exc:  # noqa: BLE001
+        raise _fail(exc)
+    _record(request, actor, "user.delete", entity_type="user", entity_id=saved["id"],
+            summary=f"Deleted '{saved['username']}' (restorable for three days)")
+    return {"message": "Deleted", "user": saved, **_account_state(db, actor)}
+
+
+@router.post("/api/users/{user_id}/restore")
+def restore_user(request: Request, user_id: int,
+                 actor: dict = Depends(auth.owner_user)):
+    db = _db()
+    try:
+        saved = accounts.restore_account(db, actor, user_id)
+    except Exception as exc:  # noqa: BLE001
+        raise _fail(exc)
+    _record(request, actor, "user.restore", entity_type="user", entity_id=saved["id"],
+            summary=f"Restored '{saved['username']}'")
+    return {"message": "Restored", "user": saved, **_account_state(db, actor)}
+
+
+@router.post("/api/users/{user_id}/finalize")
+def finalize_user(request: Request, user_id: int,
+                  actor: dict = Depends(auth.owner_user)):
+    """Close the undo window now; the archive entry stays until it is purged."""
+    db = _db()
+    try:
+        saved = accounts.finalize_account(db, actor, user_id)
+    except Exception as exc:  # noqa: BLE001
+        raise _fail(exc)
+    _record(request, actor, "user.finalize", entity_type="user", entity_id=saved["id"],
+            summary=f"Closed the undo window for '{saved['username']}'")
+    return {"message": "Finalized", "user": saved, **_account_state(db, actor)}
+
+
+@router.delete("/api/users/{user_id}/purge")
+def purge_user(request: Request, user_id: int,
+               actor: dict = Depends(auth.owner_user)):
+    """Irreversibly remove an account that is past its undo window."""
+    db = _db()
+    before = appdb.get_user(db, user_id) or {}
+    try:
+        accounts.purge_account(db, actor, user_id)
+    except Exception as exc:  # noqa: BLE001
+        raise _fail(exc)
+    _record(request, actor, "user.purge", entity_type="user", entity_id=user_id,
+            summary=f"Permanently deleted '{before.get('username', user_id)}'")
+    return {"message": "Purged", **_account_state(db, actor)}
+
+
+@router.post("/api/owner-transfer")
+def start_owner_transfer(request: Request, body: TransferBody,
+                         actor: dict = Depends(auth.manager_user)):
+    db = _db()
+    try:
+        transfer = accounts.start_transfer(db, actor, body.account_id)
+    except Exception as exc:  # noqa: BLE001
+        raise _fail(exc)
+    _record(request, actor, "owner.transfer.request", entity_type="user",
+            entity_id=body.account_id,
+            summary=f"Invited '{transfer.get('to_username', '?')}' to take over")
+    return {"owner_transfer": transfer, **_account_state(db, actor)}
+
+
+@router.delete("/api/owner-transfer")
+def cancel_owner_transfer(request: Request,
+                          actor: dict = Depends(auth.owner_user)):
+    accounts.cancel_transfer(_db(), actor)
+    _record(request, actor, "owner.transfer.cancel", entity_type="user",
+            entity_id=actor["id"], summary="Cancelled the owner transfer")
+    return {"owner_transfer": None, **_account_state(_db(), actor)}
+
+
+@router.post("/api/owner-transfer/accept")
+def accept_owner_transfer(request: Request,
+                          actor: dict = Depends(auth.current_user)):
+    db = _db()
+    try:
+        saved = accounts.accept_transfer(db, actor)
+    except Exception as exc:  # noqa: BLE001
+        raise _fail(exc)
+    _record(request, saved, "owner.transfer.accept", entity_type="user",
+            entity_id=saved["id"], summary="Accepted the owner role")
+    return {"message": "You are now the owner", "user": saved,
+            **_account_state(db, saved)}
+
+
+@router.post("/api/owner-transfer/reject")
+def reject_owner_transfer(request: Request,
+                          actor: dict = Depends(auth.current_user)):
+    try:
+        accounts.reject_transfer(_db(), actor)
+    except Exception as exc:  # noqa: BLE001
+        raise _fail(exc)
+    _record(request, actor, "owner.transfer.reject", entity_type="user",
+            entity_id=actor["id"], summary="Declined the owner role")
+    return {"owner_transfer": None, **_account_state(_db(), actor)}
 
 
 @router.get("/api/activity")
 def activity(limit: int = Query(100, le=500), user_id: Optional[int] = None,
              days: Optional[int] = None, action: Optional[str] = None,
-             _admin: dict = Depends(auth.admin_user)):
+             _admin: dict = Depends(auth.manager_user)):
     return {"activity": appdb.list_activity_log(
         _db(), limit=limit, user_id=user_id, days=days, action=action)}
 

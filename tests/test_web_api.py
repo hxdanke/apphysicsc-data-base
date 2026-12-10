@@ -59,7 +59,7 @@ class AuthFlowTest(unittest.TestCase):
             res = client.post("/api/session", json={"username": "admin",
                                                     "password": "admin"})
             self.assertEqual(res.status_code, 200)
-            self.assertEqual(res.json()["user"]["role"], "admin")
+            self.assertEqual(res.json()["user"]["role"], "owner")
             self.assertIn("qb_session", res.cookies)
             self.assertNotIn("password_hash", res.json()["user"])
 

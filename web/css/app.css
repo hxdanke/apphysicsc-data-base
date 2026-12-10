@@ -535,6 +535,46 @@ textarea.input { resize: vertical; }
   padding: 7px 0; border-bottom: 1px solid var(--line-soft); font-size: 12.5px;
 }
 
+/* accounts: one card per account, role badge, actions on the right */
+.accounts { padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+.account-card {
+  border: 1px solid var(--line); border-radius: 8px;
+  padding: 10px 12px; background: var(--panel);
+  display: flex; gap: 12px; align-items: center; justify-content: space-between;
+  flex-wrap: wrap;
+}
+.account-card.disabled { opacity: .6; }
+.account-card.archived { background: var(--panel-2, #fafafa); border-style: dashed; }
+.account-main { min-width: 180px; }
+.account-name { display: flex; gap: 7px; align-items: center; flex-wrap: wrap; }
+.account-meta { color: var(--muted); font-size: 11.5px; margin-top: 3px; }
+.account-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+.badge {
+  display: inline-block; padding: 1px 8px; border-radius: 999px;
+  border: 1px solid var(--line); font-size: 11px; letter-spacing: .02em;
+  color: var(--muted); background: #fff;
+}
+.badge.role-owner { border-color: #b8860b; color: #8a6508; background: #fdf6e3; }
+.badge.role-admin { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.badge.role-teacher { border-color: var(--line); color: var(--muted); }
+.badge.danger { border-color: var(--danger); color: var(--danger); background: #fdecea; }
+
+.transfer-card {
+  border: 1px solid var(--accent); border-radius: 8px;
+  padding: 10px 12px; background: var(--accent-soft);
+}
+.transfer-card p { margin: 6px 0; }
+
+.login-links {
+  display: flex; gap: 14px; flex-wrap: wrap;
+  margin-top: 12px; justify-content: space-between;
+}
+.linklike {
+  border: 0; background: none; padding: 0; cursor: pointer;
+  font: inherit; font-size: 12.5px; color: var(--accent);
+}
+.linklike:hover { text-decoration: underline; }
+
 /* ==================================================================================
    course switcher, block authoring, knowledge blocks, recycle bin
    ================================================================================== */

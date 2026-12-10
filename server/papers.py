@@ -454,7 +454,7 @@ def _require_admin(conn: sqlite3.Connection, actor_user_id: int) -> sqlite3.Row:
     that per-account papers are meant to prevent.
     """
     actor = _actor_row(conn, actor_user_id)
-    if actor["role"] != "admin":
+    if actor["role"] not in appdb.MANAGER_ROLES:
         raise ValueError("Only an administrator can manage sharing groups")
     return actor
 
@@ -483,8 +483,8 @@ def list_paper_folders(db_path: Path | str, *,
                     (int(row["id"]),),
                 ).fetchall()
             ]
-            if viewer is not None and viewer["role"] != "admin" and \
-                    int(viewer["id"]) not in item["members"]:
+            if viewer is not None and viewer["role"] not in appdb.MANAGER_ROLES \
+                    and int(viewer["id"]) not in item["members"]:
                 continue
             out.append(item)
     return out
@@ -598,11 +598,11 @@ def paper_publication_access(conn: sqlite3.Connection, publication: sqlite3.Row,
                              actor: sqlite3.Row) -> set[str]:
     """Which ways can `actor` reach `publication`?  An empty set means no access."""
     access: set[str] = set()
-    if actor["role"] == "admin":
+    if actor["role"] in appdb.MANAGER_ROLES:
         access.add("admin")
     if int(publication["owner_user_id"]) == int(actor["id"]):
         access.add("owned")
-    if actor["role"] not in {"teacher", "student"}:
+    if actor["role"] != "teacher":
         return access
 
     if conn.execute(
@@ -873,7 +873,7 @@ def _recipient_set(conn: sqlite3.Connection, publication_id: Any) -> set[int]:
 def _may_see_recipients(publication: sqlite3.Row, actor: sqlite3.Row) -> bool:
     """Only the author (and an administrator) gets to see the audience."""
     return (int(publication["owner_user_id"]) == int(actor["id"])
-            or actor["role"] == "admin")
+            or actor["role"] in appdb.MANAGER_ROLES)
 
 
 def _recipient_names(conn: sqlite3.Connection, publication_id: Any) -> list[dict[str, Any]]:
@@ -902,7 +902,7 @@ def _sharing_people(conn: sqlite3.Connection, actor: sqlite3.Row) -> list[dict[s
     papers are only worth having if the accounts are not enumerable; sharing is
     addressed by typing a username, and suggestions would undo that.
     """
-    if actor["role"] != "admin":
+    if actor["role"] not in appdb.MANAGER_ROLES:
         return []
     return [
         {"id": int(r["id"]), "display_name": r["display_name"],
@@ -968,7 +968,8 @@ def withdraw_paper_publication(db_path: Path | str, publication_id: int,
         ).fetchone()
         if row is None:
             return False
-        if int(row["owner_user_id"]) != int(actor["id"]) and actor["role"] != "admin":
+        if (int(row["owner_user_id"]) != int(actor["id"])
+                and actor["role"] not in appdb.MANAGER_ROLES):
             raise ValueError("Only the paper owner can withdraw it")
         if not bool(row["active"]):
             return False

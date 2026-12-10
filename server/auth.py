@@ -38,8 +38,10 @@ EXPECTED_USER_HEADER = "X-QB-Expected-User-Id"
 SESSION_MAX_AGE = appdb.SESSION_TTL_SECONDS
 
 # Paths that must stay reachable without a session: the SPA itself, the health
-# probe, and the sign-in endpoints.  Everything else under /api needs an account.
-PUBLIC_API_PATHS = frozenset({"/api/session", "/api/health", "/api/logout"})
+# probe, the sign-in endpoints, public self-service registration and the
+# signed-out password change (proving the old password is the credential).
+PUBLIC_API_PATHS = frozenset({"/api/session", "/api/health", "/api/logout",
+                              "/api/register", "/api/password"})
 
 
 def app_db_path() -> Path:
@@ -98,7 +100,8 @@ def acting_user(request: Request) -> dict[str, Any]:
             SELECT u.*, o.code AS organization_code
             FROM users u
             LEFT JOIN organizations o ON o.id = u.organization_id
-            WHERE u.role = 'admin' AND u.active = 1
+            WHERE u.role IN ('owner', 'admin') AND u.active = 1
+              AND u.deleted_at IS NULL
             ORDER BY u.id LIMIT 1
             """
         ).fetchone()
@@ -127,10 +130,19 @@ def current_user(request: Request) -> dict[str, Any]:
     return user
 
 
-def admin_user(request: Request) -> dict[str, Any]:
+def manager_user(request: Request) -> dict[str, Any]:
+    """An owner or an administrator: either one may run the installation."""
     user = current_user(request)
-    if user.get("role") != "admin":
-        raise HTTPException(403, "Admin access required")
+    if not appdb.is_manager(user):
+        raise HTTPException(403, "Administrator access required")
+    return user
+
+
+def owner_user(request: Request) -> dict[str, Any]:
+    """The single owner account: account deletion and promotion live here."""
+    user = current_user(request)
+    if not appdb.is_owner(user):
+        raise HTTPException(403, "Owner access required")
     return user
 
 

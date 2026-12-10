@@ -37,12 +37,20 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "data")
 DEFAULT_APP_DB = Path(DATA_DIR) / "app.sqlite"
 
-USER_ROLES = ("admin", "teacher", "student")
+USER_ROLES = ("owner", "admin", "teacher")
+#: Roles that may run the installation: the owner and the administrators.
+MANAGER_ROLES = ("owner", "admin")
 
 PASSWORD_ALGORITHM = "pbkdf2_sha256"
 PASSWORD_ITERATIONS = 260_000
 MIN_PASSWORD_LENGTH = 8
 SESSION_TTL_SECONDS = 60 * 60 * 24 * 30          # 30 days
+
+#: A deleted account stays restorable for three days, as in the reference app;
+#: only after that can its data be purged for good.
+DELETE_GRACE_SECONDS = 3 * 24 * 60 * 60
+#: An owner transfer invitation expires if the recipient does not accept.
+OWNER_TRANSFER_SECONDS = 3 * 24 * 60 * 60
 
 # The project timestamps app state in Shanghai time so that an operator reading
 # the database sees the same clock the school works on.
@@ -82,16 +90,33 @@ CREATE TABLE IF NOT EXISTS users (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   username TEXT NOT NULL UNIQUE,
   display_name TEXT NOT NULL,
-  role TEXT NOT NULL DEFAULT 'teacher' CHECK(role IN ('admin', 'teacher', 'student')),
+  role TEXT NOT NULL DEFAULT 'teacher'
+    CHECK(role IN ('owner', 'admin', 'teacher')),
   organization_id INTEGER REFERENCES organizations(id) ON DELETE RESTRICT,
   password_hash TEXT NOT NULL,
   active INTEGER NOT NULL DEFAULT 1,
   created_at TEXT NOT NULL DEFAULT ({TIMESTAMP_EXPR}),
   updated_at TEXT NOT NULL DEFAULT ({TIMESTAMP_EXPR}),
-  last_login_at TEXT
+  last_login_at TEXT,
+  -- a deleted account keeps its row (and its history) until the grace window
+  -- closes and an owner purges it for good
+  deleted_at TEXT,
+  delete_expires_at TEXT,
+  deleted_by INTEGER,
+  delete_finalized_at TEXT
 );
 
 CREATE INDEX IF NOT EXISTS idx_users_role_active ON users(role, active);
+
+-- One pending hand-over of the owner role at a time: the current owner invites
+-- an administrator, who must accept before the roles actually swap.
+CREATE TABLE IF NOT EXISTS owner_transfers (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  from_user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  to_user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  created_at TEXT NOT NULL DEFAULT ({TIMESTAMP_EXPR}),
+  expires_at TEXT NOT NULL
+);
 
 CREATE TABLE IF NOT EXISTS sessions (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -161,15 +186,86 @@ def ensure_columns(conn: sqlite3.Connection) -> None:
         conn.execute("ALTER TABLE sessions ADD COLUMN resumed_at TEXT")
 
 
+#: Column order of the rebuilt table; the INSERT below copies into exactly this.
+_USER_COLUMNS = ("id", "username", "display_name", "role", "organization_id",
+                 "password_hash", "active", "created_at", "updated_at",
+                 "last_login_at", "deleted_at", "delete_expires_at",
+                 "deleted_by", "delete_finalized_at")
+
+
+def _users_table_needs_rebuild(conn: sqlite3.Connection) -> bool:
+    """True for a database created before the owner role and soft deletion."""
+    row = conn.execute(
+        "SELECT sql FROM sqlite_master WHERE type = 'table' AND name = 'users'"
+    ).fetchone()
+    if row is None:
+        return False
+    columns = {r["name"] for r in conn.execute("PRAGMA table_info(users)").fetchall()}
+    return "'owner'" not in (row["sql"] or "") or "deleted_at" not in columns
+
+
+def _rebuild_users_table(conn: sqlite3.Connection) -> None:
+    """Swap the users table for one that can hold an owner and a deletion.
+
+    SQLite cannot alter a CHECK constraint, so the table is rebuilt rather than
+    patched.  ``legacy_alter_table`` is left alone and the old table is dropped
+    instead of renamed: dropping does not rewrite the child tables' foreign keys
+    (``sessions.user_id`` and friends keep naming ``users``), which a rename
+    would silently send to ``users_old``.  Ids are preserved, so every existing
+    session, draft and activity row still points at the same account.
+    """
+    conn.commit()
+    conn.execute("PRAGMA foreign_keys = OFF")  # child rows outlive the swap
+    try:
+        conn.executescript(
+            """
+            CREATE TABLE users_new (
+              id INTEGER PRIMARY KEY AUTOINCREMENT,
+              username TEXT NOT NULL UNIQUE,
+              display_name TEXT NOT NULL,
+              role TEXT NOT NULL DEFAULT 'teacher'
+                CHECK(role IN ('owner', 'admin', 'teacher')),
+              organization_id INTEGER REFERENCES organizations(id) ON DELETE RESTRICT,
+              password_hash TEXT NOT NULL,
+              active INTEGER NOT NULL DEFAULT 1,
+              created_at TEXT NOT NULL,
+              updated_at TEXT NOT NULL,
+              last_login_at TEXT,
+              deleted_at TEXT,
+              delete_expires_at TEXT,
+              deleted_by INTEGER,
+              delete_finalized_at TEXT
+            );
+            INSERT INTO users_new
+              (id, username, display_name, role, organization_id, password_hash,
+               active, created_at, updated_at, last_login_at, deleted_at,
+               delete_expires_at, deleted_by, delete_finalized_at)
+            SELECT id, username, display_name,
+                   CASE WHEN role = 'student' THEN 'teacher' ELSE role END,
+                   organization_id, password_hash, active, created_at, updated_at,
+                   last_login_at, NULL, NULL, NULL, NULL
+            FROM users;
+            DROP TABLE users;
+            ALTER TABLE users_new RENAME TO users;
+            CREATE INDEX IF NOT EXISTS idx_users_role_active ON users(role, active);
+            """
+        )
+    finally:
+        conn.execute("PRAGMA foreign_keys = ON")
+
+
 def init_db(db_path: Path | str, *, ensure_admin: bool = True) -> None:
     """Create or migrate the app database.  Safe to call on every request."""
     path = Path(db_path)
     with connect(path) as conn:
         conn.executescript(SCHEMA)
         ensure_columns(conn)
+        if _users_table_needs_rebuild(conn):
+            _rebuild_users_table(conn)
         if ensure_admin:
             org_id = ensure_organization(conn)
             ensure_default_admin(conn)
+            ensure_owner(conn)
             backfill_organization(conn, org_id)
 
 
@@ -196,12 +292,12 @@ def ensure_organization(conn: sqlite3.Connection) -> int:
 
 
 def backfill_organization(conn: sqlite3.Connection, org_id: int) -> None:
-    """Give every teacher/student the school organisation if they lack one."""
+    """Give every teacher the school organisation if they lack one."""
     conn.execute(
         """
         UPDATE users
         SET organization_id = ?
-        WHERE organization_id IS NULL AND role IN ('teacher', 'student')
+        WHERE organization_id IS NULL AND role = 'teacher'
         """,
         (org_id,),
     )
@@ -287,10 +383,36 @@ def normalize_role(role: str) -> str:
     return normalized
 
 
+def _manager_list(conn: sqlite3.Connection, *, exclude_id: int | None = None,
+                  live_only: bool = True) -> list[sqlite3.Row]:
+    sql = ["SELECT id, role, created_at FROM users WHERE role IN ('owner', 'admin')"]
+    params: list[Any] = []
+    if live_only:
+        sql.append("AND deleted_at IS NULL")
+    if exclude_id is not None:
+        sql.append("AND id != ?")
+        params.append(int(exclude_id))
+    return conn.execute(" ".join(sql), params).fetchall()
+
+
+def count_managers(conn: sqlite3.Connection, *, exclude_id: int | None = None) -> int:
+    """Live owners and administrators; either one can run the installation."""
+    return len(_manager_list(conn, exclude_id=exclude_id))
+
+
+def is_manager(user: dict[str, Any] | None) -> bool:
+    return bool(user) and user.get("role") in MANAGER_ROLES
+
+
+def is_owner(user: dict[str, Any] | None) -> bool:
+    return bool(user) and user.get("role") == "owner"
+
+
 def ensure_default_admin(conn: sqlite3.Connection) -> int:
-    """Guarantee one working admin account exists.  Idempotent."""
+    """Guarantee one working manager exists.  Idempotent."""
     row = conn.execute(
-        "SELECT id FROM users WHERE role = 'admin' AND active = 1 ORDER BY id LIMIT 1"
+        "SELECT id FROM users WHERE role IN ('owner', 'admin') "
+        "AND active = 1 AND deleted_at IS NULL ORDER BY id LIMIT 1"
     ).fetchone()
     if row is not None:
         return int(row["id"])
@@ -304,7 +426,9 @@ def ensure_default_admin(conn: sqlite3.Connection) -> int:
     ).fetchone()
     if existing is not None:
         conn.execute(
-            "UPDATE users SET display_name = ?, role = 'admin', active = 1 WHERE id = ?",
+            "UPDATE users SET display_name = ?, role = 'admin', active = 1, "
+            "deleted_at = NULL, delete_expires_at = NULL, deleted_by = NULL, "
+            "delete_finalized_at = NULL WHERE id = ?",
             (display_name, int(existing["id"])),
         )
         return int(existing["id"])
@@ -318,12 +442,48 @@ def ensure_default_admin(conn: sqlite3.Connection) -> int:
     return int(cursor.lastrowid)
 
 
+def ensure_owner(conn: sqlite3.Connection) -> int | None:
+    """Keep exactly one owner, promoting the oldest manager on an older install.
+
+    The first run creates the ``admin`` account before this runs, so promoting
+    here is what makes that account the owner; an install created before the
+    owner role existed is handled by the same branch, oldest account first.
+    """
+    rows = conn.execute(
+        "SELECT id, role, created_at FROM users WHERE deleted_at IS NULL "
+        "ORDER BY created_at, id"
+    ).fetchall()
+    if not rows:
+        return None
+    owners = [r for r in rows if r["role"] == "owner"]
+    if len(owners) == 1:
+        return int(owners[0]["id"])
+    if len(owners) > 1:
+        keep = owners[0]  # ordered oldest-first above
+        for row in owners[1:]:
+            conn.execute("UPDATE users SET role = 'admin' WHERE id = ?", (int(row["id"]),))
+        return int(keep["id"])
+    candidates = [r for r in rows if r["role"] == "admin"] or rows
+    founder = candidates[0]
+    conn.execute("UPDATE users SET role = 'owner' WHERE id = ?", (int(founder["id"]),))
+    return int(founder["id"])
+
+
+def owner_user_id(conn: sqlite3.Connection) -> int | None:
+    row = conn.execute(
+        "SELECT id FROM users WHERE role = 'owner' AND deleted_at IS NULL "
+        "ORDER BY created_at, id LIMIT 1"
+    ).fetchone()
+    return int(row["id"]) if row else None
+
+
 def default_admin_user_id(db_path: Path | str) -> int:
-    """The admin account drafts fall back to when login is disabled."""
+    """The account drafts fall back to when login is disabled."""
     init_db(db_path)
     with connect(db_path) as conn:
         row = conn.execute(
-            "SELECT id FROM users WHERE role = 'admin' AND active = 1 ORDER BY id LIMIT 1"
+            "SELECT id FROM users WHERE role IN ('owner', 'admin') "
+            "AND active = 1 AND deleted_at IS NULL ORDER BY id LIMIT 1"
         ).fetchone()
         if row is not None:
             return int(row["id"])
@@ -343,6 +503,9 @@ def user_payload(row: sqlite3.Row) -> dict[str, Any]:
         "created_at": row["created_at"],
         "updated_at": row["updated_at"],
         "last_login_at": row["last_login_at"],
+        "deleted_at": row["deleted_at"] if "deleted_at" in row.keys() else None,
+        "delete_expires_at": (row["delete_expires_at"]
+                              if "delete_expires_at" in row.keys() else None),
     }
 
 
@@ -375,6 +538,8 @@ def create_user(db_path: Path | str, *, username: str, display_name: str,
     clean_username = normalize_username(username)
     clean_role = normalize_role(role)
     clean_display = (display_name or "").strip() or clean_username
+    if clean_role == "owner":
+        raise ValueError("The owner role is created with the installation, not assigned")
     if len(password or "") < MIN_PASSWORD_LENGTH:
         raise ValueError(f"Password must be at least {MIN_PASSWORD_LENGTH} characters")
 
@@ -383,8 +548,9 @@ def create_user(db_path: Path | str, *, username: str, display_name: str,
             "SELECT 1 FROM users WHERE username = ?", (clean_username,)
         ).fetchone():
             raise ValueError(f"Username already exists: {clean_username}")
-        # An admin works across the whole school; everyone else belongs to it.
-        org_id = None if clean_role == "admin" else active_organization_id(conn, organization_id)
+        # A manager works across the whole school; everyone else belongs to it.
+        org_id = (None if clean_role in MANAGER_ROLES
+                  else active_organization_id(conn, organization_id))
         cursor = conn.execute(
             """
             INSERT INTO users
@@ -404,6 +570,7 @@ def update_user(db_path: Path | str, user_id: int, *, username: str | None = Non
                 display_name: str | None = None, role: str | None = None,
                 password: str | None = None, active: bool | None = None,
                 organization_id: int | None = None) -> dict[str, Any]:
+    """Low-level write.  The role hierarchy lives in ``server.accounts``."""
     init_db(db_path)
     with connect(db_path) as conn:
         row = conn.execute(
@@ -411,22 +578,28 @@ def update_user(db_path: Path | str, user_id: int, *, username: str | None = Non
         ).fetchone()
         if row is None:
             raise ValueError(f"User not found: {user_id}")
+        if row["deleted_at"]:
+            raise ValueError("That account has been deleted")
 
         next_username = normalize_username(username) if username else row["username"]
         next_role = normalize_role(role) if role else row["role"]
         next_active = bool(row["active"]) if active is None else bool(active)
         next_display = row["display_name"] if display_name is None else display_name.strip()
-        next_org = (None if next_role == "admin"
+        next_org = (None if next_role in MANAGER_ROLES
                     else active_organization_id(conn, organization_id))
 
-        # Never let the last admin demote or disable itself.
-        if row["role"] == "admin" and (next_role != "admin" or not next_active):
-            others = int(conn.execute(
-                "SELECT COUNT(*) AS count FROM users "
-                "WHERE role = 'admin' AND active = 1 AND id != ?",
-                (int(user_id),),
-            ).fetchone()["count"])
-            if others == 0:
+        # One owner, and never zero managers: either guard is about the
+        # installation remaining runnable, so both live at the storage layer.
+        if next_role == "owner" and row["role"] != "owner":
+            raise ValueError(
+                "The owner role can only be transferred, not assigned")
+        if row["role"] == "owner" and next_role != "owner":
+            raise ValueError(
+                "Transfer the owner role instead of demoting it")
+
+        # Never let the last manager demote or disable itself.
+        if row["role"] in MANAGER_ROLES and (next_role not in MANAGER_ROLES or not next_active):
+            if count_managers(conn, exclude_id=int(user_id)) == 0:
                 raise ValueError("At least one active admin is required")
 
         if next_username != row["username"] and conn.execute(
@@ -462,11 +635,12 @@ def update_user(db_path: Path | str, user_id: int, *, username: str | None = Non
     return user_payload(row)
 
 
-def list_users(db_path: Path | str) -> list[dict[str, Any]]:
+def list_users(db_path: Path | str, *, include_deleted: bool = False) -> list[dict[str, Any]]:
     init_db(db_path)
     with connect(db_path) as conn:
+        where = "" if include_deleted else " WHERE u.deleted_at IS NULL"
         rows = conn.execute(
-            _USER_SELECT + " ORDER BY u.role, u.username"
+            _USER_SELECT + where + " ORDER BY u.role, u.username"
         ).fetchall()
         logins = {
             int(row["user_id"]): row["last_login_at"]
@@ -494,7 +668,7 @@ def authenticate_user(db_path: Path | str, *, username: str, password: str) -> d
         row = conn.execute(
             _USER_SELECT + " WHERE u.username = ?", (clean,)
         ).fetchone()
-        if row is None or not bool(row["active"]):
+        if row is None or not bool(row["active"]) or row["deleted_at"]:
             return None
         if not verify_password(password or "", row["password_hash"]):
             return None
@@ -543,6 +717,270 @@ def change_user_password(db_path: Path | str, *, user_id: int, current_password:
 
 
 # --------------------------------------------------------------------------------------
+# account lifecycle: soft delete, undo window, purge, owner transfer
+# --------------------------------------------------------------------------------------
+
+def get_user(db_path: Path | str, user_id: int) -> dict[str, Any] | None:
+    init_db(db_path)
+    with connect(db_path) as conn:
+        row = conn.execute(_USER_SELECT + " WHERE u.id = ?", (int(user_id),)).fetchone()
+    return user_payload(row) if row else None
+
+
+def check_password(db_path: Path | str, user_id: int, password: str) -> bool:
+    """Verify one account's password without handing the hash to the caller."""
+    init_db(db_path)
+    with connect(db_path) as conn:
+        row = conn.execute(
+            "SELECT password_hash FROM users WHERE id = ?", (int(user_id),)
+        ).fetchone()
+    return bool(row) and verify_password(password or "", row["password_hash"])
+
+
+def _seconds_modifier(seconds: int) -> str:
+    return "+%d seconds" % int(seconds)
+
+
+def soft_delete_user(db_path: Path | str, user_id: int, *, deleted_by: int | None = None,
+                     grace_seconds: int = DELETE_GRACE_SECONDS) -> dict[str, Any]:
+    """Mark an account deleted; it keeps its row, its papers and its history."""
+    init_db(db_path)
+    with connect(db_path) as conn:
+        row = conn.execute(
+            _USER_SELECT + " WHERE u.id = ?", (int(user_id),)
+        ).fetchone()
+        if row is None:
+            raise ValueError(f"User not found: {user_id}")
+        if row["deleted_at"]:
+            raise ValueError("That account has already been deleted")
+        conn.execute(
+            """
+            UPDATE users
+            SET deleted_at = {now}, delete_expires_at = {later},
+                deleted_by = ?, delete_finalized_at = NULL, updated_at = {now}
+            WHERE id = ?
+            """.format(now=TIMESTAMP_EXPR,
+                       later=timestamp_expr(_seconds_modifier(grace_seconds))),
+            (deleted_by, int(user_id)),
+        )
+        # A deleted account must not keep a working session open.
+        conn.execute("DELETE FROM sessions WHERE user_id = ?", (int(user_id),))
+        saved = conn.execute(
+            _USER_SELECT + " WHERE u.id = ?", (int(user_id),)
+        ).fetchone()
+    return user_payload(saved)
+
+
+def restore_user(db_path: Path | str, user_id: int) -> dict[str, Any]:
+    """Undo a deletion while the grace window is still open."""
+    init_db(db_path)
+    with connect(db_path) as conn:
+        row = conn.execute(
+            _USER_SELECT + " WHERE u.id = ?", (int(user_id),)
+        ).fetchone()
+        if row is None:
+            raise ValueError(f"User not found: {user_id}")
+        if not row["deleted_at"]:
+            raise ValueError("That account is not deleted")
+        if not _restorable(conn, row):
+            raise ValueError("The undo window has passed")
+        conn.execute(
+            """
+            UPDATE users
+            SET deleted_at = NULL, delete_expires_at = NULL, deleted_by = NULL,
+                delete_finalized_at = NULL, updated_at = {now}
+            WHERE id = ?
+            """.format(now=TIMESTAMP_EXPR),
+            (int(user_id),),
+        )
+        saved = conn.execute(
+            _USER_SELECT + " WHERE u.id = ?", (int(user_id),)
+        ).fetchone()
+    return user_payload(saved)
+
+
+def finalize_user_deletion(db_path: Path | str, user_id: int) -> dict[str, Any]:
+    """Close the undo window now.  The row stays until an owner purges it."""
+    init_db(db_path)
+    with connect(db_path) as conn:
+        row = conn.execute(
+            _USER_SELECT + " WHERE u.id = ?", (int(user_id),)
+        ).fetchone()
+        if row is None:
+            raise ValueError(f"User not found: {user_id}")
+        if not row["deleted_at"]:
+            raise ValueError("That account is not deleted")
+        if not _restorable(conn, row):
+            raise ValueError("The undo window has passed")
+        conn.execute(
+            """
+            UPDATE users
+            SET delete_expires_at = {past}, delete_finalized_at = {now},
+                updated_at = {now}
+            WHERE id = ?
+            """.format(past=timestamp_expr("-1 seconds"), now=TIMESTAMP_EXPR),
+            (int(user_id),),
+        )
+        saved = conn.execute(
+            _USER_SELECT + " WHERE u.id = ?", (int(user_id),)
+        ).fetchone()
+    return user_payload(saved)
+
+
+def _restorable(conn: sqlite3.Connection, row: sqlite3.Row) -> bool:
+    """True while the deletion can still be undone (window not closed)."""
+    if not row["deleted_at"] or row["delete_finalized_at"]:
+        return False
+    if not row["delete_expires_at"]:
+        return True
+    remaining = conn.execute(
+        "SELECT ? > {now} AS still".format(now=TIMESTAMP_EXPR),
+        (row["delete_expires_at"],),
+    ).fetchone()
+    return bool(remaining["still"])
+
+
+def purge_user_data(conn: sqlite3.Connection, user_id: int) -> None:
+    """Remove what belongs to one account before the row itself can go.
+
+    Publications are the exception to "on delete cascade": they are referenced
+    with ``ON DELETE RESTRICT`` on purpose, because withdrawing a paper a
+    colleague already received is a decision, not a side effect.  A permanent
+    deletion *is* that decision, so they are removed explicitly and the
+    recipients' copies go with them.  The paper tables only exist once the paper
+    layer has initialised, which is not guaranteed on a fresh or trimmed install.
+    """
+    has_papers = conn.execute(
+        "SELECT 1 FROM sqlite_master WHERE type = 'table' "
+        "AND name = 'paper_publications'"
+    ).fetchone()
+    if has_papers:
+        conn.execute(
+            "DELETE FROM paper_publications WHERE owner_user_id = ?", (int(user_id),))
+    conn.execute("DELETE FROM owner_transfers "
+                 "WHERE from_user_id = ? OR to_user_id = ?", (int(user_id), int(user_id)))
+
+
+def purge_user(db_path: Path | str, user_id: int) -> None:
+    """Delete a deleted account for good, once its undo window has closed."""
+    init_db(db_path)
+    with connect(db_path) as conn:
+        row = conn.execute(
+            _USER_SELECT + " WHERE u.id = ?", (int(user_id),)
+        ).fetchone()
+        if row is None:
+            raise ValueError(f"User not found: {user_id}")
+        if not row["deleted_at"]:
+            raise ValueError("That account is not deleted")
+        if _restorable(conn, row):
+            raise ValueError("The account is still within the undo window")
+        purge_user_data(conn, int(user_id))
+        conn.execute("DELETE FROM users WHERE id = ?", (int(user_id),))
+
+
+def list_deleted_users(db_path: Path | str) -> list[dict[str, Any]]:
+    """Accounts in the archive, newest deletion first, with their undo state."""
+    init_db(db_path)
+    with connect(db_path) as conn:
+        rows = conn.execute(
+            _USER_SELECT + " WHERE u.deleted_at IS NOT NULL "
+            "ORDER BY u.deleted_at DESC, u.id DESC"
+        ).fetchall()
+        out = []
+        for row in rows:
+            payload = user_payload(row)
+            payload["can_restore"] = _restorable(conn, row)
+            payload["delete_finalized_at"] = row["delete_finalized_at"]
+            out.append(payload)
+    return out
+
+
+def pending_owner_transfer(db_path: Path | str) -> dict[str, Any] | None:
+    """The invitation waiting for an answer, or None.  Expired ones are dropped."""
+    init_db(db_path)
+    with connect(db_path) as conn:
+        row = conn.execute(
+            """
+            SELECT t.*, f.username AS from_username, t2.username AS to_username
+            FROM owner_transfers t
+            JOIN users f ON f.id = t.from_user_id
+            JOIN users t2 ON t2.id = t.to_user_id
+            ORDER BY t.id DESC LIMIT 1
+            """
+        ).fetchone()
+        if row is None:
+            return None
+        still_open = conn.execute(
+            "SELECT ? > {now} AS still".format(now=TIMESTAMP_EXPR),
+            (row["expires_at"],),
+        ).fetchone()["still"]
+        if not still_open:
+            conn.execute("DELETE FROM owner_transfers")
+            return None
+        return {
+            "from_user_id": int(row["from_user_id"]),
+            "from_username": row["from_username"],
+            "to_user_id": int(row["to_user_id"]),
+            "to_username": row["to_username"],
+            "created_at": row["created_at"],
+            "expires_at": row["expires_at"],
+        }
+
+
+def start_owner_transfer(db_path: Path | str, *, from_user_id: int, to_user_id: int,
+                         seconds: int = OWNER_TRANSFER_SECONDS) -> dict[str, Any]:
+    if int(from_user_id) == int(to_user_id):
+        raise ValueError("Choose another administrator")
+    init_db(db_path)
+    with connect(db_path) as conn:
+        conn.execute("DELETE FROM owner_transfers")  # only one invitation at a time
+        conn.execute(
+            """
+            INSERT INTO owner_transfers (from_user_id, to_user_id, expires_at)
+            VALUES (?, ?, {later})
+            """.format(later=timestamp_expr(_seconds_modifier(seconds))),
+            (int(from_user_id), int(to_user_id)),
+        )
+    return pending_owner_transfer(db_path) or {}
+
+
+def clear_owner_transfer(db_path: Path | str) -> None:
+    init_db(db_path)
+    with connect(db_path) as conn:
+        conn.execute("DELETE FROM owner_transfers")
+
+
+def swap_owner(db_path: Path | str, *, to_user_id: int) -> dict[str, Any]:
+    """Make ``to_user_id`` the owner and demote the previous one to admin."""
+    init_db(db_path)
+    with connect(db_path) as conn:
+        target = conn.execute(
+            _USER_SELECT + " WHERE u.id = ?", (int(to_user_id),)
+        ).fetchone()
+        if target is None:
+            raise ValueError(f"User not found: {to_user_id}")
+        if target["deleted_at"]:
+            raise ValueError("That account has been deleted")
+        if target["role"] != "admin":
+            raise ValueError("The owner role can only be transferred to an administrator")
+        previous = conn.execute(
+            "SELECT id FROM users WHERE role = 'owner' AND deleted_at IS NULL LIMIT 1"
+        ).fetchone()
+        conn.execute("DELETE FROM owner_transfers")
+        conn.execute(
+            f"UPDATE users SET role = 'admin', updated_at = {TIMESTAMP_EXPR} "
+            "WHERE role = 'owner'")
+        conn.execute(
+            f"UPDATE users SET role = 'owner', updated_at = {TIMESTAMP_EXPR} WHERE id = ?",
+            (int(to_user_id),),
+        )
+        saved = conn.execute(
+            _USER_SELECT + " WHERE u.id = ?", (int(to_user_id),)
+        ).fetchone()
+    return user_payload(saved)
+
+
+# --------------------------------------------------------------------------------------
 # sessions
 # --------------------------------------------------------------------------------------
 
@@ -578,6 +1016,7 @@ def user_for_session_token(db_path: Path | str, token: str | None) -> dict[str, 
             JOIN users u ON u.id = s.user_id
             LEFT JOIN organizations o ON o.id = u.organization_id
             WHERE s.token_hash = ? AND s.expires_at > ? AND u.active = 1
+              AND u.deleted_at IS NULL
             """,
             (token_hash, now),
         ).fetchone()

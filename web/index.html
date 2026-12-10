@@ -20,7 +20,7 @@
     <button class="tab" data-view="papers">My Papers</button>
     <button class="tab" data-view="author">New question</button>
     <button class="tab" data-view="recycle">Recycle Bin</button>
-    <button class="tab admin-only" data-view="users" hidden>Users</button>
+    <button class="tab manager-only" data-view="users" hidden>Users</button>
   </nav>
   <div class="topbar-right">
     <button class="user-chip" id="user-chip" hidden title="Account"></button>
@@ -143,34 +143,33 @@
     </div>
   </section>
 
-  <!-- ============ USERS (admin) ============ -->
+  <!-- ============ USERS (owner / admin) ============ -->
   <section class="view" id="view-users">
     <aside class="sidebar">
-      <div class="sidebar-head"><strong>Account</strong></div>
+      <div class="sidebar-head"><strong>Accounts</strong></div>
       <div class="pane-block">
-        <label class="lbl">Username</label>
-        <input id="u-username" class="input" placeholder="msli" />
-        <label class="lbl">Display name</label>
-        <input id="u-display" class="input" placeholder="Ms Li" />
-        <label class="lbl">Role</label>
-        <select id="u-role" class="input">
-          <option value="teacher">teacher</option>
-          <option value="admin">admin</option>
-          <option value="student">student</option>
-        </select>
-        <label class="lbl">Password</label>
-        <input id="u-password" class="input" type="password" placeholder="min 8 characters" />
-        <label class="chk"><input type="checkbox" id="u-active" checked /> active</label>
-        <div class="btn-row">
-          <button class="btn btn-primary" id="u-create">Create account</button>
-        </div>
+        <button class="btn btn-primary" id="u-new">New account</button>
+        <p id="u-summary" class="muted small"></p>
+        <p class="muted small">
+          teacher → admin → owner. An owner is one account; it may be handed
+          over to an administrator. Only the owner can delete or promote.
+        </p>
       </div>
+      <div id="u-transfer" class="pane-block"></div>
       <div id="u-status" class="status"></div>
     </aside>
 
     <div class="listpane">
-      <div class="listpane-head"><h2>Teachers</h2></div>
-      <div id="u-list" class="qlist"></div>
+      <div class="listpane-head">
+        <h2>Accounts</h2>
+        <span id="u-count" class="muted"></span>
+      </div>
+      <div id="u-list" class="accounts"></div>
+      <div class="listpane-head">
+        <h3>Archived</h3>
+        <span class="muted small">deleted accounts stay restorable for 3 days</span>
+      </div>
+      <div id="u-archived" class="accounts"></div>
     </div>
 
     <div class="detailpane">

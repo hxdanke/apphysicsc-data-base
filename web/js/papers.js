@@ -218,9 +218,10 @@ function openShareDialog(draftId) {
   const root = document.getElementById("login-root");
   const existing = state.shared.find(p => p.source_draft_id === draftId && p.is_owner);
 
-  // Sharing is addressed by username.  The account list is admin-only, so a
-  // teacher names the colleague they mean instead of picking from a directory;
-  // suggestions exist only for an admin, who can already see every account.
+  // Sharing is addressed by username.  The account list is open to owners and
+  // administrators only, so a teacher names the colleague they mean instead of
+  // picking from a directory; suggestions exist only for a manager, who can
+  // already see every account.
   const suggested = state.people || [];
   const chips = (existing?.recipient_names || []).map(p => ({
     username: p.username,

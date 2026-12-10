@@ -674,8 +674,9 @@ def serve_file(path: str, request: Request,
     exports_root = os.path.normpath(EXPORT_DIR)
     if os.path.normpath(os.path.commonpath([full, exports_root])) == exports_root:
         rel_path = os.path.relpath(full, ROOT).replace("\\", "/")
-        if user.get("role") != "admin" and not appdb_mod.generated_file_owned_by(
-                auth_mod.app_db_path(), user_id=int(user["id"]), path=rel_path):
+        if (user.get("role") not in appdb_mod.MANAGER_ROLES
+                and not appdb_mod.generated_file_owned_by(
+                    auth_mod.app_db_path(), user_id=int(user["id"]), path=rel_path)):
             # Deliberately 404: do not confirm that the file exists.
             raise HTTPException(404, "file not found")
     return FileResponse(full)

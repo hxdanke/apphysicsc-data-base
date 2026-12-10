@@ -16,6 +16,10 @@ data/app.sqlite
 data/app.sqlite-wal
 data/app.sqlite-shm
 
+# one-off snapshots taken before a reset; local rollback only, they hold old
+# password hashes and therefore never belong in the repository
+data/_reset_*/
+
 # recycle bins: transient by design -- a deleted question is kept for 30 days and
 # then dropped automatically, so this is churn rather than content
 data/recycled.json

@@ -36,8 +36,8 @@ async function boot() {
   // The account decides which tabs exist, so resolve it before anything else.
   const user = await session.initSession({ onChanged: () => location.reload() });
   session.installAccountMenu();
-  const admin = session.isAdmin();
-  document.querySelectorAll(".admin-only").forEach(el => { el.hidden = !admin; });
+  const manager = session.canManage();
+  document.querySelectorAll(".manager-only").forEach(el => { el.hidden = !manager; });
   const signOut = document.getElementById("sign-out");
   if (signOut) signOut.hidden = !user;
 
@@ -54,7 +54,14 @@ async function boot() {
   await papersView.init();
   await author.init();
   await recycleView.init();
-  if (admin) await usersView.init();
+  if (manager) await usersView.init();
+
+  // An owner-transfer invitation is easy to miss on the account tab; say it on
+  // arrival, so the invited administrator knows there is something to answer.
+  const invite = session.ownerTransfer();
+  if (invite) {
+    session.toast(`"${invite.from_username}" wants to hand you the owner role — see Users.`);
+  }
 
   // keep the browse context available for "add current topic"
   const origReload = browse.reload;

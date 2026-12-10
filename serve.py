@@ -274,7 +274,8 @@ def banner(settings: Settings, addresses, login_required: bool = True) -> str:
 
     lines.append("")
     if login_required:
-        lines.append("  Sign-in is required; admins manage teacher accounts under Users.")
+        lines.append("  Sign-in is required; the owner and administrators manage "
+                     "accounts under Users.")
     else:
         lines.append("  WARNING: QB_REQUIRE_LOGIN=0 -- everyone on this network can edit "
                      "the bank.")
