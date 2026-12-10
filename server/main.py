@@ -26,6 +26,7 @@ from server import auth as auth_mod      # noqa: E402
 from server import bank as bank_mod      # noqa: E402
 from server import blocks as blocks_mod  # noqa: E402
 from server import courses as courses_mod  # noqa: E402
+from server import imaging as imaging_mod  # noqa: E402
 from server import latex as latex_mod    # noqa: E402
 from server import recycle as recycle_mod  # noqa: E402
 
@@ -210,41 +211,64 @@ def _tail(log: str, n: int = 1600) -> str:
     return log if len(log) <= n else "...\n" + log[-n:]
 
 
+# A run that never happened is not a rejected question.  When the engine is
+# missing, cannot start, or times out, the source was never looked at -- so the
+# editor must keep its preview and say *that*.  Reporting it as a syntax error is
+# what made perfectly good questions look broken on an install without TeX.
+UNCHECKED_REASONS = {"no-engine", "missing-binary", "timeout"}
+
+NO_ENGINE_NOTE = (
+    "This server has no working TeX engine (tectonic, xelatex, lualatex or "
+    "pdflatex), so the LaTeX was not checked. Nothing was rejected - the preview "
+    "is what the browser renders."
+)
+
+
+def engine_unchecked(res: dict) -> bool:
+    """True when the result says nothing about the source, only about the tool."""
+    return (res or {}).get("reason") in UNCHECKED_REASONS
+
+
 # tectonic still emits a PDF when it hits a non-fatal error, so "a PDF was
 # produced" is not enough.  These markers are genuine TeX/LaTeX errors in the
 # controlled preamble we use, and mean the edit must not be kept.
 def _log_has_errors(log: str) -> bool:
     """Return True when `log` contains a genuine TeX/LaTeX build error.
 
-    tectonic still emits a PDF when it hits a non-fatal error, so "a PDF was
-    produced" is not enough on its own.  tectonic reports real errors as
-    "error: <file>:<line>: <msg>"; other engines prefix them with "! ".
+    Every engine used here reports an error either as ``error: <file>:<line>:
+    <msg>`` (tectonic) or as a line starting with ``!`` (TeX itself), so those
+    are the shapes checked.
+
+    Matching the phrases anywhere in the log -- which this used to do -- fails a
+    document that builds: a warning echoes the surrounding source, so an overfull
+    box quoting the teacher's own text could contain "Undefined control sequence"
+    and be read as a fatal error.  A missing PDF is caught by ``ok`` instead.
     """
     if not log:
         return False
+    markers = (
+        "Undefined control sequence", "LaTeX Error", "Emergency stop",
+        "Missing $ inserted", "Missing } inserted", "Extra }, or forgotten",
+        "Too many }", "File ended", "Runaway argument", "Illegal unit",
+        "Improper alphabetic", "Undefined sequence",
+    )
     for line in log.splitlines():
         s = line.strip()
         if s.startswith("error:"):
             return True
-        if s.startswith("!") and any(m in s for m in (
-            "Undefined control sequence", "LaTeX Error", "Emergency stop",
-            "Missing $ inserted", "Missing } inserted", "Extra }, or forgotten",
-            "Too many }", "File ended", "Runaway argument", "Illegal unit",
-            "Improper alphabetic", "Undefined sequence",
-        )):
+        if s.startswith("!") and any(m in s for m in markers):
             return True
-    return any(m in log for m in (
-        "Undefined control sequence", "LaTeX Error:", "Emergency stop",
-        "Missing $ inserted", "Runaway argument",
-    ))
+    return False
 
 
 @app.post("/api/questions/{qid}/validate")
 def validate_question(qid: str, body: ValidateBody, course: str = ""):
     """Compile a draft of the question with one field replaced.
 
-    Returns {"ok": bool, "log": str}.  Nothing is saved -- this only checks that
-    the edited LaTeX still builds through the real TeX engine.
+    Returns {"ok": bool, "log": str, "unavailable": bool}.  Nothing is saved --
+    this only checks that the edited LaTeX still builds through a real TeX
+    engine.  ``unavailable`` means the engine never ran: the edit is not
+    rejected, it is simply unchecked.
     """
     if body.field not in _EDITABLE_FIELDS:
         raise HTTPException(400, f"cannot validate field '{body.field}'")
@@ -257,6 +281,8 @@ def validate_question(qid: str, body: ValidateBody, course: str = ""):
     draft[body.field] = body.value
     tex = latex_mod.question_tex(draft)
     res = latex_mod.compile_pdf(tex)
+    if engine_unchecked(res):
+        return {"ok": True, "unavailable": True, "log": NO_ENGINE_NOTE}
     if not res.get("ok") or _log_has_errors(res.get("log", "")):
         return {"ok": False, "log": _tail(res.get("log", ""))}
     return {"ok": True, "log": ""}
@@ -304,6 +330,10 @@ def preview_question(body: PreviewBody):
 
     tex = latex_mod.question_tex(draft)
     res = latex_mod.compile_pdf(tex)
+    if engine_unchecked(res):
+        # The engine is missing or would not start: say so, but let the preview
+        # stay up.  A tool that is not installed must never read as bad LaTeX.
+        return {"ok": True, "unavailable": True, "log": NO_ENGINE_NOTE}
     log = res.get("log") or ""
     ok = bool(res.get("ok")) and not _log_has_errors(log)
     return {"ok": ok, "log": "" if ok else _tail(log, 1200)}
@@ -626,6 +656,14 @@ def export_pdf(body: ExportBody, request: Request,
         qs, _paper_title(body), body.subtitle, body.show_answer, body.show_solution,
         body.group_by_topic, body.instructions)
     res = latex_mod.compile_pdf(tex, jobname=body.filename)
+    if engine_unchecked(res):
+        # Exporting is the one place the tool really is needed, so say what is
+        # missing instead of handing back a log that looks like a syntax error.
+        _record_activity(request, user, "export.failed", body.filename,
+                         "PDF engine not available")
+        return JSONResponse(
+            {"ok": False, "unavailable": True, "error": NO_ENGINE_NOTE,
+             "log": _tail(res.get("log", ""))}, status_code=501)
     failed = not res["ok"] or _log_has_errors(res.get("log", ""))
     if failed:
         _record_activity(request, user, "export.failed", body.filename,
@@ -680,6 +718,68 @@ def serve_file(path: str, request: Request,
             # Deliberately 404: do not confirm that the file exists.
             raise HTTPException(404, "file not found")
     return FileResponse(full)
+
+
+# --------------------------------------------------------------------------------------
+# figures: zoom and crop
+# --------------------------------------------------------------------------------------
+# A figure cut from a page is often a few pixels wrong, and going back to the PDF
+# to fix it is not something a teacher should have to do.  The viewer crops
+# against the *source* kept under data/media/_source/, so a boundary can be
+# moved outward again and a bad cut is never permanent.
+
+@app.get("/api/images/meta")
+def image_meta(path: str, user: dict = Depends(auth_mod.current_user)):
+    """Source size and current crop, for the viewer to draw the frame."""
+    try:
+        return imaging_mod.meta(imaging_mod.normalise(path))
+    except imaging_mod.ImagingError as exc:
+        raise HTTPException(exc.status, str(exc))
+
+
+@app.get("/api/images/source")
+def image_source(path: str, user: dict = Depends(auth_mod.current_user)):
+    """The whole picture, so the crop can be widened rather than only narrowed."""
+    try:
+        rel = imaging_mod.normalise(path)
+        return FileResponse(imaging_mod.source_path(rel))
+    except imaging_mod.ImagingError as exc:
+        raise HTTPException(exc.status, str(exc))
+
+
+class CropBody(BaseModel):
+    path: str
+    # [left, top, right, bottom] in pixels of the source picture
+    crop: list = []
+
+
+@app.post("/api/images/crop")
+def image_crop(body: CropBody, request: Request,
+               user: dict = Depends(auth_mod.current_user)):
+    """Re-cut the visible figure from its source."""
+    try:
+        rel = imaging_mod.normalise(body.path)
+        result = imaging_mod.apply_crop(rel, body.crop)
+    except imaging_mod.ImagingError as exc:
+        raise HTTPException(exc.status, str(exc))
+    _record_activity(request, user, "image.crop", rel,
+                     f"Cropped {os.path.basename(rel)} to "
+                     f"{result['width']}x{result['height']}")
+    return {"ok": True, **result}
+
+
+@app.post("/api/images/crop/reset")
+def image_crop_reset(body: CropBody, request: Request,
+                     user: dict = Depends(auth_mod.current_user)):
+    """Put the whole picture back."""
+    try:
+        rel = imaging_mod.normalise(body.path)
+        result = imaging_mod.reset(rel)
+    except imaging_mod.ImagingError as exc:
+        raise HTTPException(exc.status, str(exc))
+    _record_activity(request, user, "image.crop.reset", rel,
+                     f"Restored {os.path.basename(rel)}")
+    return {"ok": True, **result}
 
 
 # --------------------------------------------------------------------------------------

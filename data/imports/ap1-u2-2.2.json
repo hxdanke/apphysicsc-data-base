@@ -1,0 +1,294 @@
+{
+  "course": "ap1",
+  "topic": "2.2",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ2.2",
+    "title": "AP Physics 1 — Topic Questions 2.2 (Scoring Guide)",
+    "file": "SG_TQ2.2-20261209-080050-da66cd80-ba7b-4719-85de-15e50d256b61.pdf",
+    "pages": 10
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u2_22_q1.png}\n\nA bucket rests on top of a crate, which rests on a floor, as shown in the diagram. The bucket is lifted off the crate. How does the force due to microscopic interactions between the crate and the floor change, if at all, as the bucket is lifted off the crate?",
+      "images": [
+        {
+          "file": "ap1_u2_22_q1.png",
+          "rel": "media/ap1_u2_22_q1.png",
+          "width": 0.43
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "It decreases."
+        },
+        {
+          "label": "B",
+          "text": "It increases."
+        },
+        {
+          "label": "C",
+          "text": "It stays the same."
+        },
+        {
+          "label": "D",
+          "text": "It could either increase or decrease depending on the materials that the crate and floor are made of."
+        }
+      ],
+      "answer": "A",
+      "solution": "The force due to microscopic interactions is the normal force between the crate and the floor. When the bucket is removed, the floor no longer needs to support its weight, and the magnitude of the normal force decreases."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u2_22_q2.png}\n\nThe left figure shows a block at rest on a rough inclined surface. The block is attached to a wall by a string of negligible mass. The vector sum of the forces is zero. The right figure shows the free-body diagram for the block. The string is cut and the vector sum of the forces on the block remains zero. Which of the following free-body diagrams could show the forces exerted on the block after the string is cut?",
+      "images": [
+        {
+          "file": "ap1_u2_22_q2.png",
+          "rel": "media/ap1_u2_22_q2.png",
+          "width": 0.46
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.20\\linewidth]{media/ap1_u2_22_q2a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.20\\linewidth]{media/ap1_u2_22_q2b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.20\\linewidth]{media/ap1_u2_22_q2c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.20\\linewidth]{media/ap1_u2_22_q2d.png}"
+        }
+      ],
+      "answer": "B",
+      "solution": "This diagram shows forces whose vector sum is equal to zero. The horizontal components of the diagonal forces cancel each other, and the vertical components of the diagonal forces cancel the downward force."
+    },
+    {
+      "number": 3,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.57\\linewidth]{media/ap1_u2_22_q3.png}\n\nA cart rolls along a track that is inclined at an angle of $37^{\\circ}$ to the horizontal, as shown. At the moment shown, there are three forces exerted on the cart: a downward force of magnitude 50 N, a drag force of magnitude 20 N, and a normal force from the track of magnitude 40 N, as shown in the free-body diagram. The magnitude of the vector sum of the forces on the cart is most nearly",
+      "images": [
+        {
+          "file": "ap1_u2_22_q3.png",
+          "rel": "media/ap1_u2_22_q3.png",
+          "width": 0.57
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0 N"
+        },
+        {
+          "label": "B",
+          "text": "10 N"
+        },
+        {
+          "label": "C",
+          "text": "20 N"
+        },
+        {
+          "label": "D",
+          "text": "110 N"
+        }
+      ],
+      "answer": "B",
+      "solution": "Choosing an axis parallel to the track will be convenient because the components of the forces parallel to and perpendicular to the axis can easily be determined. Perpendicular to the axis, the normal force has a magnitude of 40 N and the component of the downward force has a magnitude of $(50\\ \\mathrm{N})\\cos(37^{\\circ}) = 40\\ \\mathrm{N}$ in the opposite direction. Therefore, these components balance and there is no component perpendicular to the axis. The drag force is parallel to the axis and has magnitude 20 N. There is also a component of the downward force parallel to the axis with magnitude $(50\\ \\mathrm{N})\\sin(37^{\\circ}) = 30\\ \\mathrm{N}$. These are in opposite directions, so the magnitude of the sum of the forces along this axis is equal to the difference, or $30\\ \\mathrm{N} - 20\\ \\mathrm{N} = 10\\ \\mathrm{N}$."
+    },
+    {
+      "number": 4,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_22_q4.png}\n\nA hollow plastic ball hangs at rest from a string at an angle, as shown. There is a force on the ball from the string directed up and to the left, and a downward gravitational force. There is also a constant flow of air around the ball, and the vector sum of all the forces exerted on the ball is equal to zero. Which of the following statements correctly indicates a possible direction of the force exerted on the ball by the air, and provides a valid justification?",
+      "images": [
+        {
+          "file": "ap1_u2_22_q4.png",
+          "rel": "media/ap1_u2_22_q4.png",
+          "width": 0.27
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "To the right, because it will balance the leftward component of the force from the string"
+        },
+        {
+          "label": "B",
+          "text": "To the right, because it will balance the downward gravitational force"
+        },
+        {
+          "label": "C",
+          "text": "Down and to the left, because it will balance the force from the string"
+        },
+        {
+          "label": "D",
+          "text": "Down and to the left, because it will balance the downward gravitational force"
+        }
+      ],
+      "answer": "A",
+      "solution": "The vector sum of the forces is equal to zero, so there must be a rightward force to balance the leftward component of the force exerted by the string."
+    },
+    {
+      "number": 5,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_22_q5.png}\n\nThe diagram shows the directions and magnitudes of the forces exerted on a puck on a horizontal surface. What is the magnitude of the vector sum of the forces exerted on the puck?",
+      "images": [
+        {
+          "file": "ap1_u2_22_q5.png",
+          "rel": "media/ap1_u2_22_q5.png",
+          "width": 0.35
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "3 N"
+        },
+        {
+          "label": "B",
+          "text": "4 N"
+        },
+        {
+          "label": "C",
+          "text": "5 N"
+        },
+        {
+          "label": "D",
+          "text": "7 N"
+        }
+      ],
+      "answer": "C",
+      "solution": "The vector sum of the forces in the left-right direction has magnitude 4 N and the vector sum of the forces in the top-bottom-of-page direction has magnitude 3 N. The magnitude of the vector sum of the forces is then $F_{\\mathrm{net}} = \\sqrt{(3\\ \\mathrm{N})^{2} + (4\\ \\mathrm{N})^{2}} = 5\\ \\mathrm{N}$."
+    },
+    {
+      "number": 6,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_22_q6.png}\n\nThe forces exerted on an object at a particular instant are represented in the free-body diagram. The magnitude of each force is drawn to scale. A student claims that the vector sum of the forces on the object is equal to zero. Is the student's claim valid? Why or why not?",
+      "images": [
+        {
+          "file": "ap1_u2_22_q6.png",
+          "rel": "media/ap1_u2_22_q6.png",
+          "width": 0.25
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the horizontal components add to zero."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the vertical components add to zero."
+        },
+        {
+          "label": "C",
+          "text": "No, because the vertical components of the forces do not completely add to zero."
+        },
+        {
+          "label": "D",
+          "text": "No, because the magnitudes of all the forces are not equal"
+        }
+      ],
+      "answer": "C",
+      "solution": "The vector sum is not equal to zero because the sum of the vertical components is not zero."
+    },
+    {
+      "number": 7,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.60\\linewidth]{media/ap1_u2_22_q7.png}\n\nA platform of mass $m$ is held at rest by two ropes connected to its ends, as shown in the diagram on the left. A block, also of mass $m$, is placed on the center of the platform. A student draws a free-body diagram representing the forces exerted on the platform while it is at rest, as shown in the diagram on the right. Which of the following claims best explains why the diagram is incorrect?",
+      "images": [
+        {
+          "file": "ap1_u2_22_q7.png",
+          "rel": "media/ap1_u2_22_q7.png",
+          "width": 0.6
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The tension forces from the ropes do not point in the correct directions."
+        },
+        {
+          "label": "B",
+          "text": "The diagram does not include components of the tension forces in the ropes."
+        },
+        {
+          "label": "C",
+          "text": "The horizontal forces are unbalanced."
+        },
+        {
+          "label": "D",
+          "text": "The vertical forces are unbalanced."
+        }
+      ],
+      "answer": "D",
+      "solution": "The total of the upward vertical components is greater than the total of the downward vertical components (4 units on the grid upward and 2 units downward). As drawn, the platform would have an upward acceleration, but the platform is at rest."
+    },
+    {
+      "number": 8,
+      "page": 9,
+      "stem": "In which of the following free-body diagrams is the magnitude of the vector sum of the forces the greatest?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.12\\linewidth]{media/ap1_u2_22_q8a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.12\\linewidth]{media/ap1_u2_22_q8b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u2_22_q8c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u2_22_q8d.png}"
+        }
+      ],
+      "answer": "B",
+      "solution": "All four vectors have a horizontal component to the right, and the sum of these is larger than in any of the other diagrams."
+    },
+    {
+      "number": 9,
+      "page": 10,
+      "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_22_q9.png}\n\nThe free-body diagram shows the three forces exerted on an object. Each square in the grid is 1 N by 1 N. What is the magnitude of the vector sum of the forces exerted on the object?",
+      "images": [
+        {
+          "file": "ap1_u2_22_q9.png",
+          "rel": "media/ap1_u2_22_q9.png",
+          "width": 0.25
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0 N"
+        },
+        {
+          "label": "B",
+          "text": "2 N"
+        },
+        {
+          "label": "C",
+          "text": "6 N"
+        },
+        {
+          "label": "D",
+          "text": "7.7 N"
+        }
+      ],
+      "answer": "B",
+      "solution": "The diagonal forces cancel each other because they are equal in magnitude and opposite in direction. The vector sum of the forces is then equal to the remaining horizontal force of 2 N."
+    }
+  ]
+}

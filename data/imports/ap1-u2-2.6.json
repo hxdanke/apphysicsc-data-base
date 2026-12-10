@@ -1,0 +1,252 @@
+{
+  "course": "ap1",
+  "topic": "2.6",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ2.6",
+    "title": "AP Physics 1 — Topic Questions 2.6 (Scoring Guide)",
+    "file": "SG_TQ2.6-20261209-080242-843746af-df37-4b4d-8dc7-8fd4789aca3f.pdf",
+    "pages": 8
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "A person of mass $m$ is standing on a scale in an elevator that is accelerating downward with an acceleration of magnitude $a$. Which of the following is a correct expression for the normal force exerted on the person by the scale?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$mg$"
+        },
+        {
+          "label": "B",
+          "text": "$m(g - a)$"
+        },
+        {
+          "label": "C",
+          "text": "$m(g + a)$"
+        },
+        {
+          "label": "D",
+          "text": "$ma$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Treating up as the positive direction and applying Newton's second law with correct signs for the directions of the acceleration and forces yields:\n\n$m\\vec{a} = \\Sigma\\vec{F} = \\vec{F}_{N} + \\vec{F}_{g}$\n\n$m(-a) = F_{N} - mg$\n\n$F_{N} = mg - ma$\n\n$F_{N} = m(g - a)$"
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u2_26_q2.png}\n\nA delivery drone of mass $M_{d}$ carries a physics textbook of mass $M_{tb}$. At the instant shown, the drone has an upward acceleration. The normal force exerted on the textbook is $F_{N}$. Which of the following is a correct expression for the magnitude of the acceleration of the drone?",
+      "images": [
+        {
+          "file": "ap1_u2_26_q2.png",
+          "rel": "media/ap1_u2_26_q2.png",
+          "width": 0.54
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{F_{N}}{M_{tb}} - g$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{F_{N}}{M_{d}} - \\frac{M_{tb}}{M_{d}}g$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{F_{N}}{M_{tb}}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{M_{tb}}{M_{d}}g - \\frac{F_{N}}{M_{d}}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "The drone will have the same acceleration as the textbook. Newton's second law for the textbook yields:\n\n$F_{N} - M_{tb}g = M_{tb}a$\n\n$a = \\frac{F_{N}}{M_{tb}} - g$"
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "Elevator A is moving upward at a constant speed of 4 m/s and Elevator B is moving downward at a constant speed of 2 m/s. In each elevator, a 10 kg object is on a scale. The scale in Elevator A reads $F_{A}$ and the scale in Elevator B reads $F_{B}$. Which of the following correctly compares $F_{A}$ and $F_{B}$, and provides a valid justification?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{A} > F_{B}$ because Elevator A is moving up while Elevator B is moving down."
+        },
+        {
+          "label": "B",
+          "text": "$F_{A} > F_{B}$ because Elevator A has a greater speed than Elevator B."
+        },
+        {
+          "label": "C",
+          "text": "$F_{A} = F_{B}$ because two objects with the same mass always have the same apparent weight."
+        },
+        {
+          "label": "D",
+          "text": "$F_{A} = F_{B}$ because both elevators are traveling with a constant speed."
+        }
+      ],
+      "answer": "D",
+      "solution": "Since both elevators are traveling at a constant speed, the apparent weight of the objects will be equal to the gravitational force exerted on each object by Earth."
+    },
+    {
+      "number": 4,
+      "page": 3,
+      "stem": "Why can the gravitational field strength $g$ near Earth's surface be approximated as constant?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Because Earth's radius is constant."
+        },
+        {
+          "label": "B",
+          "text": "Because $g$ is a fundamental constant of nature and has the same value everywhere."
+        },
+        {
+          "label": "C",
+          "text": "Because the field strength is proportional to the universal gravitational constant, $G$."
+        },
+        {
+          "label": "D",
+          "text": "Because distance scales near Earth's surface are very small compared to Earth's radius."
+        }
+      ],
+      "answer": "D",
+      "solution": "The general equation for the gravitational field strength at the surface of a spherical body is $\\vec{g} = \\frac{\\vec{F}_{g}}{m} = G\\frac{M}{r^{2}}$. However, if variations in $r$ are very small compared to the radius of the body, as is the case near the surface of Earth, then the value of $g$ can be approximated as constant."
+    },
+    {
+      "number": 5,
+      "page": 4,
+      "stem": "A student has a calibrated spring scale that measures force with a precision of $\\pm 0.05\\ \\mathrm{N}$. At sea level, the student holds the scale vertically with a 100 g object attached to it, and the scale reads 1.00 N. The student then brings the scale and the object to the top of a 1000 m high mountain and again holds the scale vertically with the 100 g object attached. Which of the following correctly describes the scale's reading, and provides valid justification for the claim?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The scale reading is between 0.90 N and 0.99 N, because the scale is not precise enough to read the exact value of the object's weight."
+        },
+        {
+          "label": "B",
+          "text": "The scale reading is between 0.90 N and 0.99 N, because the weight of the object is inversely proportional to the square of the distance to the center of Earth."
+        },
+        {
+          "label": "C",
+          "text": "The scale reading is between 0.95 N and 1.05 N, because the height of the mountain is negligible compared to the radius of the earth."
+        },
+        {
+          "label": "D",
+          "text": "The scale reading is between 0.95 N and 1.05 N, because weight is an intrinsic property of an object which doesn't change even when the gravitational field changes."
+        }
+      ],
+      "answer": "C",
+      "solution": "The height of this mountain is very small compared to the radius of Earth — approximately one six-thousandth the radius. Changing the relatively large radius by such a relatively small value results in a negligible change to the gravitational force."
+    },
+    {
+      "number": 6,
+      "page": 5,
+      "stem": "Two asteroids of mass $M$ are in deep space far away from any other objects. The centers of the asteroids are a distance $d$ apart where $d$ is much larger than the size of the asteroids, and each asteroid exerts a force of magnitude $F$ on the other. At a later time, the mass of each asteroid has increased to $2M$ and they are a distance $\\frac{d}{2}$ apart. What is the magnitude of the force that each asteroid exerts on the other at this later time?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$16F$"
+        },
+        {
+          "label": "B",
+          "text": "$8F$"
+        },
+        {
+          "label": "C",
+          "text": "$4F$"
+        },
+        {
+          "label": "D",
+          "text": "$F$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Newton's universal law of gravitation is used to determine the gravitational force between two objects: $F_{g} = \\frac{Gm_{1}m_{2}}{r^{2}}$. In the first scenario, the force between the asteroids is $F = \\frac{G(M)(M)}{d^{2}} = \\frac{GM^{2}}{d^{2}}$. Later, the force is $F_{\\mathrm{later}} = \\frac{G(2M)(2M)}{\\left(\\frac{d}{2}\\right)^{2}} = \\frac{G(4M^{2})}{\\left(\\frac{d^{2}}{4}\\right)} = \\frac{16GM^{2}}{d^{2}} = 16F$."
+    },
+    {
+      "number": 7,
+      "page": 6,
+      "stem": "A hypothetical spherical planet of mass $M$ and radius $R$ is made of a uniform substance and has a gravitational field $g$ at its surface. Suppose eight of these identical planets collide and combine into a new uniform, spherical planet. What will the gravitational field on the surface of this new planet be in terms of $g$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$g$"
+        },
+        {
+          "label": "B",
+          "text": "$2g$"
+        },
+        {
+          "label": "C",
+          "text": "$4g$"
+        },
+        {
+          "label": "D",
+          "text": "$8g$"
+        }
+      ],
+      "answer": "B",
+      "solution": "The mass of the new planet is 8 times the mass of the original planet, and the volume of the new planet is 8 times the volume of the original planet since the density of the substance is the same. Since volume of a sphere is proportional to the cube of radius, $V = \\frac{4}{3}\\pi r^{3}$, a planet with 8 times the volume will have twice the radius. Considering the equation for gravitational field from a spherical mass, $g = \\frac{GM}{r^{2}}$, if the mass is multiplied by 8 and the radius is multiplied by 2, then the gravitational field increases by a factor of $\\frac{8}{2^{2}} = \\frac{8}{4} = 2$."
+    },
+    {
+      "number": 8,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u2_26_q8.png}\n\nPlanet 1 of mass $M_{1}$ is located at position $x = 0$. Planet 2 of mass $M_{2}$ is located at position $x = L$. Which of the following equations correctly indicates the position $x_{\\mathrm{eq}}$ along the $x$-axis where an object could be placed and experience no acceleration?",
+      "images": [
+        {
+          "file": "ap1_u2_26_q8.png",
+          "rel": "media/ap1_u2_26_q8.png",
+          "width": 0.56
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$x_{\\mathrm{eq}} = \\sqrt{\\frac{M_{1}}{M_{1} + M_{2}}}\\,L$"
+        },
+        {
+          "label": "B",
+          "text": "$x_{\\mathrm{eq}} = \\sqrt{\\frac{M_{2}}{M_{1} + M_{2}}}\\,L$"
+        },
+        {
+          "label": "C",
+          "text": "$x_{\\mathrm{eq}} = \\left(\\frac{\\sqrt{M_{1}}}{\\sqrt{M_{1}} + \\sqrt{M_{2}}}\\right)L$"
+        },
+        {
+          "label": "D",
+          "text": "$x_{\\mathrm{eq}} = \\left(\\frac{\\sqrt{M_{2}}}{\\sqrt{M_{1}} + \\sqrt{M_{2}}}\\right)L$"
+        }
+      ],
+      "answer": "C",
+      "solution": "If the object has no acceleration, the net force must be equal to zero. Therefore, the gravitational forces from the two planets on an object of mass $m$ must be equal in magnitude. Set the force from Planet 1 on the object equal to the force from Planet 2 on the object. Note that the distance from the object of mass $m$ to Planet 1 is $x_{\\mathrm{eq}}$, and from the object to Planet 2 is $L - x_{\\mathrm{eq}}$. Then solve for $x_{\\mathrm{eq}}$:\n\n$\\frac{GmM_{1}}{x_{\\mathrm{eq}}^{2}} = \\frac{GmM_{2}}{(L - x_{\\mathrm{eq}})^{2}}$\n\n$\\frac{M_{1}}{x_{\\mathrm{eq}}^{2}} = \\frac{M_{2}}{(L - x_{\\mathrm{eq}})^{2}}$\n\n$\\frac{\\sqrt{M_{1}}}{x_{\\mathrm{eq}}} = \\frac{\\sqrt{M_{2}}}{L - x_{\\mathrm{eq}}}$\n\n$x_{\\mathrm{eq}}\\sqrt{M_{2}} = \\sqrt{M_{1}}(L - x_{\\mathrm{eq}})$\n\n$\\sqrt{M_{1}}L = x_{\\mathrm{eq}}(\\sqrt{M_{1}} + \\sqrt{M_{2}})$\n\n$x_{\\mathrm{eq}} = \\left(\\frac{\\sqrt{M_{1}}}{\\sqrt{M_{1}} + \\sqrt{M_{2}}}\\right)L$"
+    },
+    {
+      "number": 9,
+      "page": 8,
+      "stem": "On the surface of Earth, a spacecraft has weight $F_{g,E}$. The mass and radius of Earth are $M_{E}$ and $R_{E}$, respectively. The spacecraft lands on a distant planet, and its weight on the surface of the planet is $\\frac{F_{g,E}}{4}$. Which of the following are possible combinations of mass and radius of the distant planet?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{1}{2}M_{E}$ and $2R_{E}$"
+        },
+        {
+          "label": "B",
+          "text": "$M_{E}$ and $2R_{E}$"
+        },
+        {
+          "label": "C",
+          "text": "$M_{E}$ and $\\frac{1}{2}R_{E}$"
+        },
+        {
+          "label": "D",
+          "text": "$2M_{E}$ and $\\frac{1}{2}R_{E}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Substituting the original values into the law of universal gravitation yields:\n\n$F_{g} = \\frac{Gm_{1}m_{2}}{r^{2}} = \\frac{GmM_{E}}{R_{E}^{2}} = F_{g,E}$\n\nSubstituting the new values into the law of universal gravitation yields:\n\n$F_{g} = \\frac{Gm_{1}m_{2}}{r^{2}} = \\frac{GmM_{E}}{(2R_{E})^{2}} = \\frac{1}{4}\\frac{GmM_{E}}{R_{E}^{2}} = \\frac{1}{4}F_{g,E}$"
+    }
+  ]
+}

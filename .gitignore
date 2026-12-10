@@ -58,6 +58,9 @@ outputs/
 scripts/figure_analysis.json
 scripts/*.bak
 server/*.bak
+# the rollback copy a rewrite of the bank or its tree leaves beside it
+data/*.bak
+data/banks/*/*.bak
 
 # data/ backup JSON and figure snapshots are archived in git -- see the audit
 # note above. Only the live application state stays out.

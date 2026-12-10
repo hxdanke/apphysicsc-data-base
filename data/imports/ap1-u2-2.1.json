@@ -1,0 +1,294 @@
+{
+  "course": "ap1",
+  "topic": "2.1",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ2.1",
+    "title": "AP Physics 1 — Topic Questions 2.1 (Scoring Guide)",
+    "file": "SG_TQ2.1-20261209-075850-827c2889-05c5-4bb9-b06f-c7d1e9129f1e.pdf",
+    "pages": 10
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u2_21_q1.png}\n\nA block with mass 1 kg rests on the left end of a board with negligible mass and a block with mass 4 kg rests on the right end of the board, as shown. The board is placed on a fulcrum (not shown) so that the fulcrum is at the center of mass of the two-block system and the board balances in the horizontal position shown. A third block is then placed at the center of the board. In which direction, if any, must the fulcrum be moved so it will be at the center of mass of the three-block system?",
+      "images": [
+        {
+          "file": "ap1_u2_21_q1.png",
+          "rel": "media/ap1_u2_21_q1.png",
+          "width": 0.53
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "To the left"
+        },
+        {
+          "label": "B",
+          "text": "To the right"
+        },
+        {
+          "label": "C",
+          "text": "The fulcrum will not need to be moved."
+        },
+        {
+          "label": "D",
+          "text": "It cannot be determined without knowing the mass of the third block."
+        }
+      ],
+      "answer": "A",
+      "solution": "The center of mass of the two-block system is closer to the 4 kg block. When the third block is placed at the middle, its mass is to the left of the original center of mass, so the new center of mass must be to the left of the original center of mass."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u2_21_q2.png}\n\nIn the left figure, a ring is attached to a board of uniform density. The ring is then moved and reattached so it is centered on the board, as shown in the right figure. The ring and the board have non-negligible masses. Which of the following could be a possible value of the change in the location of the center of mass of the ring-board system between the left and right figures?",
+      "images": [
+        {
+          "file": "ap1_u2_21_q2.png",
+          "rel": "media/ap1_u2_21_q2.png",
+          "width": 0.38
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero"
+        },
+        {
+          "label": "B",
+          "text": "10 cm"
+        },
+        {
+          "label": "C",
+          "text": "20 cm"
+        },
+        {
+          "label": "D",
+          "text": "30 cm"
+        }
+      ],
+      "answer": "B",
+      "solution": "In the left figure, the center of mass of the ring-board system must be between the center of mass of the ring (at 30 cm) and the center of mass of the board (at 50 cm). In the right figure, the centers of mass of the board and the ring are both at 50 cm, so the center of mass of the system is at 50 cm. Therefore, the change in the center of mass must be less than 20 cm but greater than zero."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.65\\linewidth]{media/ap1_u2_21_q3.png}\n\nThe figure shows two nails made of a material of uniform density. The only difference between the shapes of the nails is the diameter of their heads, with the nail on the right having a larger head. The nails are held in the orientation shown. Let $d_{L}$ be the distance of the center of mass of the left nail from its head, and $d_{R}$ be the distance of the center of mass of the right nail from its head. Which of the following correctly compares these lengths?",
+      "images": [
+        {
+          "file": "ap1_u2_21_q3.png",
+          "rel": "media/ap1_u2_21_q3.png",
+          "width": 0.65
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$d_{L} < d_{R}$"
+        },
+        {
+          "label": "B",
+          "text": "$d_{L} > d_{R}$"
+        },
+        {
+          "label": "C",
+          "text": "$d_{L} = d_{R}$"
+        },
+        {
+          "label": "D",
+          "text": "It cannot be determined without knowing the exact ratio of the diameters of the nail heads."
+        }
+      ],
+      "answer": "B",
+      "solution": "The mass of the right nail's head is greater than that of the left nail. The rest of the two nails are identical, so the difference in the position of the centers of mass depend only on the heads. The center of mass is closer to the head for the nail on the right."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u2_21_q4.png}\n\nThe bowling pin shown in the figure has uniform density. Based on the symmetry of the bowling pin, along which dashed line must the center of mass be located?",
+      "images": [
+        {
+          "file": "ap1_u2_21_q4.png",
+          "rel": "media/ap1_u2_21_q4.png",
+          "width": 0.47
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "C",
+      "solution": "This is a line of symmetry because the mass is distributed equally on either side of the line. Therefore, the center of mass is on this line."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u2_21_q5.png}\n\nTwo spheres, with masses indicated in the figure, are initially at the positions on the $x$-axis shown in the top figure. Each sphere is then moved a distance $\\Delta x$ toward the other, as shown in the bottom figure. Which of the following correctly indicates how the location of the center of mass of the two-sphere system changes between the top figure and the bottom figure?",
+      "images": [
+        {
+          "file": "ap1_u2_21_q5.png",
+          "rel": "media/ap1_u2_21_q5.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Moves to the left by an amount less than $\\Delta x$"
+        },
+        {
+          "label": "B",
+          "text": "Moves to the left by an amount greater than $\\Delta x$"
+        },
+        {
+          "label": "C",
+          "text": "Moves to the right by an amount less than $\\Delta x$"
+        },
+        {
+          "label": "D",
+          "text": "Moves to the right by an amount greater than $\\Delta x$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Because both spheres move the same distance, the sphere with the larger mass will have a greater effect on the center of mass. Therefore, the center of mass will move to the left because the more massive sphere moves to the left. The center of mass changes by an amount less than $\\Delta x$ because the spheres move in opposite directions."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.73\\linewidth]{media/ap1_u2_21_q6.png}\n\nThe centers of a 2.0 kg sphere and a 10 kg are separated by 2.0 m, as shown in the figure. How far from the center of the 2.0 kg sphere is the center of mass of the two-sphere system located?",
+      "images": [
+        {
+          "file": "ap1_u2_21_q6.png",
+          "rel": "media/ap1_u2_21_q6.png",
+          "width": 0.73
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.3 m"
+        },
+        {
+          "label": "B",
+          "text": "1.0 m"
+        },
+        {
+          "label": "C",
+          "text": "1.7 m"
+        },
+        {
+          "label": "D",
+          "text": "2.0 m"
+        }
+      ],
+      "answer": "C",
+      "solution": "Using the centers of the spheres as the positions of their masses and substituting values into the formula for the center of mass yields $x_{\\mathrm{cm}} = \\frac{\\sum m_{i}x_{i}}{\\sum m_{i}} = \\frac{(2.0\\ \\mathrm{kg})(0\\ \\mathrm{m}) + (10\\ \\mathrm{kg})(2.0\\ \\mathrm{m})}{(2.0\\ \\mathrm{kg} + 10\\ \\mathrm{kg})} = 1.7\\ \\mathrm{m}$."
+    },
+    {
+      "number": 7,
+      "page": 7,
+      "stem": "Three cars are at rest on a 50 meter long bridge. Car A, with mass 1,000 kg, is 5 meters from the left end of the bridge; Car B, with mass 500 kg, is 20 meters from the left end of the bridge; and Car C, with mass 2,000 kg, is 45 meters from the left end of the bridge. How far from the left end of the bridge is the center of mass of the three-car system located?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "20 meters"
+        },
+        {
+          "label": "B",
+          "text": "23 meters"
+        },
+        {
+          "label": "C",
+          "text": "25 meters"
+        },
+        {
+          "label": "D",
+          "text": "30 meters"
+        }
+      ],
+      "answer": "D",
+      "solution": "Let $x = 0$ be the left end of the bridge. The equation for the center of mass yields: $x_{\\mathrm{com}} = \\frac{m_{1}x_{1}+m_{2}x_{2}+m_{3}x_{3}}{m_{\\mathrm{tot}}} = \\frac{(1000\\ \\mathrm{kg})(5\\ \\mathrm{m})+(500\\ \\mathrm{kg})(20\\ \\mathrm{m})+(2000\\ \\mathrm{kg})(45\\ \\mathrm{m})}{3500\\ \\mathrm{kg}} = 30\\ \\mathrm{m}$"
+    },
+    {
+      "number": 8,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u2_21_q8.png}\n\nThe figure shows a system in the $xy$-plane consisting of three objects. In which of the following systems is the center of mass at the same location as the center of mass of the three-object system in the figure?",
+      "images": [
+        {
+          "file": "ap1_u2_21_q8.png",
+          "rel": "media/ap1_u2_21_q8.png",
+          "width": 0.28
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_21_q8a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_21_q8b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_21_q8c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_21_q8d.png}"
+        }
+      ],
+      "answer": "D",
+      "solution": "Because of the symmetry of the original mass distribution, its center of mass is located at the origin. In this case, the symmetry also leads to the center of mass being at the origin."
+    },
+    {
+      "number": 9,
+      "page": 10,
+      "stem": "\\includegraphics[width=0.58\\linewidth]{media/ap1_u2_21_q9.png}\n\nA 40 g block and a 10 g block are placed along a track, as shown. The 40 g block is on the 0 cm mark at the left end of the track. The 10 g block is located at 50 cm. At what position on the track is the center of mass of the two-block system?",
+      "images": [
+        {
+          "file": "ap1_u2_21_q9.png",
+          "rel": "media/ap1_u2_21_q9.png",
+          "width": 0.58
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "12.5 cm"
+        },
+        {
+          "label": "B",
+          "text": "25 cm"
+        },
+        {
+          "label": "C",
+          "text": "10 cm"
+        },
+        {
+          "label": "D",
+          "text": "0 cm"
+        }
+      ],
+      "answer": "C",
+      "solution": "The center of mass position is found by substituting values into the appropriate equation: $x_{\\mathrm{com}} = \\frac{\\sum_{i} m_{i}x_{i}}{\\sum_{i} m_{i}} = \\frac{(40\\ \\mathrm{g})(0\\ \\mathrm{cm}) + (10\\ \\mathrm{g})(50\\ \\mathrm{cm})}{(40\\ \\mathrm{g}) + (10\\ \\mathrm{g})} = 10\\ \\mathrm{cm}$."
+    }
+  ]
+}

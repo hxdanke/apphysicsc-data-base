@@ -1,0 +1,259 @@
+{
+  "course": "ap1",
+  "topic": "2.5",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ2.5",
+    "title": "AP Physics 1 — Topic Questions 2.5 (Scoring Guide)",
+    "file": "SG_TQ2.5-20261209-080205-404f6965-c157-4c05-9604-56ebce4de8f5.pdf",
+    "pages": 8
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "A spacecraft in deep space fires its thruster, which ejects fuel from the spacecraft. The ejected fuel exerts a constant force on the spacecraft and the total mass of the spacecraft decreases at a constant rate. Which of the following graphs best represents the acceleration of the spacecraft as a function of time while the thruster is firing?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_25_q1a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_25_q1b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_25_q1c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_25_q1d.png}"
+        }
+      ],
+      "answer": "B",
+      "solution": "The acceleration is proportional to the net force, which is constant, and inversely proportional to the mass. Because the mass is decreasing with time at a constant rate, the acceleration will be increasing."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.74\\linewidth]{media/ap1_u2_25_q2.png}\n\nA person exerts a force $F_{p}$ on a rope to pull a block of mass $m$ up a ramp. The rope makes an angle $\\theta_{2}$ to the ramp and the ramp makes an angle $\\theta_{1}$ to the horizontal, as shown. The force of kinetic friction between the block and the ramp has magnitude $F_{f}$. Which of the following expressions is equal to the magnitude of the acceleration $a$ of the block?",
+      "images": [
+        {
+          "file": "ap1_u2_25_q2.png",
+          "rel": "media/ap1_u2_25_q2.png",
+          "width": 0.74
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{F_{p}\\cos\\theta_{2} + F_{f}}{m} - g\\sin\\theta_{1}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{F_{p}\\cos\\theta_{2} - F_{f}}{m} - g\\sin\\theta_{1}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{F_{p}\\cos\\theta_{2} + F_{f}}{m} + g\\sin\\theta_{1}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{F_{p}\\cos\\theta_{2} - F_{f}}{m} + g\\sin\\theta_{1}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "A component of the student's pull is directed up the ramp, while the force of friction and a component of gravity are directed down the ramp. Taking the positive $x$-direction to be up the ramp and substituting forces into Newton's second law yields:\n\n$F_{\\mathrm{net},x} = ma_{x}$\n\n$F_{p,x} - F_{f} - F_{g,x} = ma_{x}$\n\n$F_{p}\\cos\\theta_{2} - F_{f} - mg\\sin\\theta_{1} = ma_{x}$\n\n$\\frac{F_{p}\\cos\\theta_{2} - F_{f} - mg\\sin\\theta_{1}}{m} = a_{x}$\n\n$a_{x} = \\frac{F_{p}\\cos\\theta_{2} - F_{f}}{m} - g\\sin\\theta_{1}$"
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "Two stars in deep space are very far from any other objects. The two stars orbit the center of mass of the two-star system in circular orbits at constant speed. Which of the following claims is correct about the motion of the center of mass of the two-star system?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The center of mass also moves in circular motion."
+        },
+        {
+          "label": "B",
+          "text": "The center of mass does not accelerate."
+        },
+        {
+          "label": "C",
+          "text": "The acceleration of the center of mass depends on the relative masses of the stars."
+        },
+        {
+          "label": "D",
+          "text": "The acceleration of the center of mass depends on the relative speeds of the stars."
+        }
+      ],
+      "answer": "B",
+      "solution": "Because the stars are far away from any other objects, no external forces are exerted on the system. Therefore, the center of mass velocity does not change."
+    },
+    {
+      "number": 4,
+      "page": 3,
+      "stem": "A person of mass 90 kg stands on a scale in an elevator. The scale reads 1100 N. Which of the following is a correct claim about the direction of the elevator's motion?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The elevator must be moving upward."
+        },
+        {
+          "label": "B",
+          "text": "The elevator could possibly be moving upward and slowing down."
+        },
+        {
+          "label": "C",
+          "text": "The elevator must be moving downward."
+        },
+        {
+          "label": "D",
+          "text": "The elevator could possibly be moving downward and slowing down."
+        }
+      ],
+      "answer": "D",
+      "solution": "The upward 1100 N scale force is greater than the downward 900 N weight. Therefore, there is an upward net force, and thus the acceleration is upward. This means the elevator could be moving upward and speeding up, or moving downward and slowing down."
+    },
+    {
+      "number": 5,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.44\\linewidth]{media/ap1_u2_25_q5.png}\n\nA box of mass $M$ slides along a horizontal surface. The forces exerted on the box are indicated in the figure. There is negligible friction between the box and the horizontal surface. Which of the following expressions is equal to the magnitude of the acceleration of the box?",
+      "images": [
+        {
+          "file": "ap1_u2_25_q5.png",
+          "rel": "media/ap1_u2_25_q5.png",
+          "width": 0.44
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{F_{T}(1 + \\cos\\theta)}{M}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{F_{T}(1 - \\cos\\theta)}{M}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{F_{T}(1 - \\cos\\theta) + F_{N} - Mg}{M}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{F_{T}(1 + \\cos\\theta) + F_{N} + Mg}{M}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Since the box slides along the surface, there is no vertical acceleration and the vertical forces must add to zero, leaving only the horizontal forces to cause an acceleration. Using Newton's second law, $a = \\frac{F_{\\mathrm{net}}}{m}$, and substituting the horizontal components and mass of the box yields $\\frac{F_{T} - F_{T}\\cos\\theta}{M} = \\frac{F_{T}(1 - \\cos\\theta)}{M}$."
+    },
+    {
+      "number": 6,
+      "page": 5,
+      "stem": "At time $t = 0$, a car is traveling on a straight, level road and the driver begins to apply the brakes. The car slows down and eventually stops at time $t_{s}$. The magnitude of the acceleration of the car as a function of time is equal to $Ct$, where $C$ is a positive constant. Which of the following graphs could represent the magnitude $F_{\\mathrm{net}}$ of the net force on the car as a function of time?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.19\\linewidth]{media/ap1_u2_25_q6a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.19\\linewidth]{media/ap1_u2_25_q6b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.19\\linewidth]{media/ap1_u2_25_q6c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.19\\linewidth]{media/ap1_u2_25_q6d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "The graph shows the magnitude of the net force increasing linearly with time. The net force is proportional to the acceleration, and the magnitude of the acceleration increases linearly with time."
+    },
+    {
+      "number": 7,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.69\\linewidth]{media/ap1_u2_25_q7.png}\n\nA system consists of two identical blocks connected by a rod of negligible mass. At the instant shown, the velocity of the center of mass is zero and the system has a nonzero acceleration to the right. Which of the following statements must be true?",
+      "images": [
+        {
+          "file": "ap1_u2_25_q7.png",
+          "rel": "media/ap1_u2_25_q7.png",
+          "width": 0.69
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The net force on the system is zero."
+        },
+        {
+          "label": "B",
+          "text": "The net force on the right block is greater than the net force on the left block."
+        },
+        {
+          "label": "C",
+          "text": "There is a net force exerted on the system directed to the left."
+        },
+        {
+          "label": "D",
+          "text": "There is a net force exerted on the system directed to the right."
+        }
+      ],
+      "answer": "D",
+      "solution": "The net force on the system is in the same direction as the acceleration of the center of mass of the system."
+    },
+    {
+      "number": 8,
+      "page": 7,
+      "stem": "A 60 kg person is riding in an elevator. At time $t_{1}$, the elevator is accelerating downward with a magnitude of $2\\ \\mathrm{m/s^{2}}$. A short time later, at time $t_{2}$, the elevator is accelerating upward with a magnitude of $2\\ \\mathrm{m/s^{2}}$. The ratio of the normal force exerted by the elevator on the person at time $t_{1}$ to that at time $t_{2}$ is most nearly",
+      "choices": [
+        {
+          "label": "A",
+          "text": "2 : 3"
+        },
+        {
+          "label": "B",
+          "text": "4 : 5"
+        },
+        {
+          "label": "C",
+          "text": "5 : 6"
+        },
+        {
+          "label": "D",
+          "text": "1 : 1"
+        }
+      ],
+      "answer": "A",
+      "solution": "Taking upward as the positive direction and applying Newton's second law at $t_{1}$ yields:\n\n$F_{N} - mg = -ma$\n\n$F_{N} = -ma + mg = m(g - a)$\n\n$F_{N} = (60\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}} - 2\\ \\mathrm{m/s^{2}})$\n\n$F_{N} = 480\\ \\mathrm{N}$\n\nSimilarly, at time $t_{2}$:\n\n$F_{N} - mg = ma$\n\n$F_{N} = ma + mg = m(a + g)$\n\n$F_{N} = (60\\ \\mathrm{kg})(2\\ \\mathrm{m/s^{2}} + 10\\ \\mathrm{m/s^{2}})$\n\n$F_{N} = 720\\ \\mathrm{N}$\n\nTherefore, the ratio of the forces is 2 : 3."
+    },
+    {
+      "number": 9,
+      "page": 8,
+      "stem": "Crate 1 of mass $m_{1}$ is connected to Crate 2 of mass $m_{2}$ by a string with negligible mass. The crates are on a rough, horizontal surface. Crate 2 is pulled to the right with constant acceleration by a force of constant magnitude $F$. Crate 1 experiences a friction force $f_{1}$ and Crate 2 experiences a friction force $f_{2}$, both of which are less than $F$. After a short period of time, the string breaks. The force $F$ continues to be exerted on Crate 2. Which of the following are correct expressions for the magnitude $a_{1}$ of the acceleration of Crate 1 and the magnitude $a_{\\mathrm{cm}}$ of the acceleration of the two-crate system's center of mass after the string breaks?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$a_{1} = \\frac{f_{1}}{m_{1}}$ and $a_{\\mathrm{cm}} = \\frac{F - f_{2}}{m_{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "$a_{1} = \\frac{f_{1}}{m_{1}}$ and $a_{\\mathrm{cm}} = \\frac{F - f_{1} - f_{2}}{m_{1} + m_{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$a_{1} = \\frac{F - f_{1}}{m_{1}}$ and $a_{\\mathrm{cm}} = \\frac{F - f_{2}}{m_{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$a_{1} = \\frac{F - f_{1}}{m_{1}}$ and $a_{\\mathrm{cm}} = \\frac{F - f_{1} - f_{2}}{m_{1} + m_{2}}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "The only unbalanced force exerted on Crate 1 is the friction force $f_{1}$. Taking right to be the positive direction, Newton's second law yields:\n\n$f_{1} = m_{1}a_{1}$\n\n$a_{1} = \\frac{f_{1}}{m_{1}}$\n\nTo obtain the acceleration of the two-crate system's center of mass, the forces exerted on the system and the total mass of the system can be substituted into Newton's second law to yield:\n\n$F_{\\mathrm{net}} = m_{\\mathrm{tot}}a_{\\mathrm{cm}}$\n\n$a_{\\mathrm{cm}} = \\frac{F_{\\mathrm{net}}}{m_{\\mathrm{tot}}} = \\frac{F - f_{1} - f_{2}}{m_{1} + m_{2}}$"
+    }
+  ]
+}

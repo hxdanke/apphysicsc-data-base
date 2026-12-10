@@ -1,0 +1,287 @@
+{
+  "course": "ap1",
+  "topic": "2.3",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ2.3",
+    "title": "AP Physics 1 — Topic Questions 2.3 (Scoring Guide)",
+    "file": "SG_TQ2.3-20261209-080113-3f286427-3660-467d-ab14-cc21a1877ab1.pdf",
+    "pages": 10
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u2_23_q1.png}\n\nA person standing on an escalator is not moving relative to the escalator steps. The escalator steps are moving up and to the right at constant velocity. Let the force that the escalator step exerts on the person's feet be $F_{\\mathrm{feet}}$ and let the force that the person's feet exert on the escalator step be $F_{\\mathrm{step}}$. Do these two forces have equal magnitude?",
+      "images": [
+        {
+          "file": "ap1_u2_23_q1.png",
+          "rel": "media/ap1_u2_23_q1.png",
+          "width": 0.36
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "No, because the person and step are moving to the right."
+        },
+        {
+          "label": "B",
+          "text": "No, because the step exerts a force on the person greater than the person's weight."
+        },
+        {
+          "label": "C",
+          "text": "Yes, because the person and step move with constant velocity."
+        },
+        {
+          "label": "D",
+          "text": "Yes, because the person and the step create an interacting force pair."
+        }
+      ],
+      "answer": "D",
+      "solution": "The person and the step are interacting directly via a force. Newton's third law indicates that the magnitudes of the forces must be equal."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u2_23_q2.png}\n\nTwo identical crates are connected by heavy strings with non-negligible mass, as shown in the diagram. An upward force is applied to String 1 which causes the blocks-strings system to accelerate upward at a constant acceleration. Which claim is true concerning the tension in String 2?",
+      "images": [
+        {
+          "file": "ap1_u2_23_q2.png",
+          "rel": "media/ap1_u2_23_q2.png",
+          "width": 0.23
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The tension in String 2 is greatest where it connects to the upper block because it has to support the weight of the string and Block 2."
+        },
+        {
+          "label": "B",
+          "text": "The tension in String 2 is greatest where it connects to the upper block because String 2 is the bottom string."
+        },
+        {
+          "label": "C",
+          "text": "The tension in String 2 is equal throughout its length because it is the bottom string."
+        },
+        {
+          "label": "D",
+          "text": "The tension in String 2 is equal throughout its length because tension is always the same through a string."
+        }
+      ],
+      "answer": "A",
+      "solution": "Because the string's mass is not negligible it needs to support the weight of all the string below in addition to the lower block."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.62\\linewidth]{media/ap1_u2_23_q3.png}\n\nA rope pulls a block of mass $2m$ to the right along a horizontal surface, as shown in the left figure. The block of mass $2m$ exerts a force on a block of mass $m$ with magnitude $F_{2m,m}$ that varies with time, as shown in the graph on the right. The blocks remain in contact during the time interval shown in the graph. Which of the following correctly shows the magnitude $F_{m,2m}$ of the force that the block of mass $m$ exerts on the block of mass $2m$ during the same interval?",
+      "images": [
+        {
+          "file": "ap1_u2_23_q3.png",
+          "rel": "media/ap1_u2_23_q3.png",
+          "width": 0.62
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u2_23_q3a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u2_23_q3b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u2_23_q3c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u2_23_q3d.png}"
+        }
+      ],
+      "answer": "A",
+      "solution": "The blocks are an interacting Newton's third law pair, so the magnitudes of the force each exerts on the other are equal."
+    },
+    {
+      "number": 4,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.07\\linewidth]{media/ap1_u2_23_q4.png}\n\nA rope is attached to two heavy chain links that are connected to each other, as shown. The rope is pulling the chain links up at a constant speed. The top chain link exerts a force of magnitude $F_{\\mathrm{TB}}$ on the bottom link, and the bottom link exerts a force of magnitude $F_{\\mathrm{BT}}$ on the top link. Which of the following correctly compares $F_{\\mathrm{TB}}$ and $F_{\\mathrm{BT}}$ and provides a valid justification?",
+      "images": [
+        {
+          "file": "ap1_u2_23_q4.png",
+          "rel": "media/ap1_u2_23_q4.png",
+          "width": 0.07
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{\\mathrm{TB}} > F_{\\mathrm{BT}}$, because the chain links are moving upward."
+        },
+        {
+          "label": "B",
+          "text": "$F_{\\mathrm{TB}} > F_{\\mathrm{BT}}$, because the rope only exerts a force on the top link."
+        },
+        {
+          "label": "C",
+          "text": "$F_{\\mathrm{TB}} = F_{\\mathrm{BT}}$, because the chain links are moving at a constant speed."
+        },
+        {
+          "label": "D",
+          "text": "$F_{\\mathrm{TB}} = F_{\\mathrm{BT}}$, because the chain links are an interacting Newton's third law pair."
+        }
+      ],
+      "answer": "D",
+      "solution": "The chain links are two objects interacting via a force and so the forces constitute a Newton's third law pair."
+    },
+    {
+      "number": 5,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u2_23_q5.png}\n\nA box is pulled to the right with constant speed across a rough horizontal surface. The box is subject to the four forces shown in the diagram: a tension force $F_{T}$, a friction force $F_{f}$, a normal force $F_{N}$, and a gravitational force $F_{g}$. Which of the following pair of these forces, if any, represents an interacting force pair described by Newton's third law?",
+      "images": [
+        {
+          "file": "ap1_u2_23_q5.png",
+          "rel": "media/ap1_u2_23_q5.png",
+          "width": 0.39
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{N}$ and $F_{f}$"
+        },
+        {
+          "label": "B",
+          "text": "$F_{T}$ and $F_{f}$"
+        },
+        {
+          "label": "C",
+          "text": "$F_{g}$ and $F_{N}$"
+        },
+        {
+          "label": "D",
+          "text": "None of the four forces are an interacting force pair because all four forces are exerted on the same object."
+        }
+      ],
+      "answer": "D",
+      "solution": "Even though some of the forces are equal in magnitude and opposite in direction, they are not interacting force pairs as described by Newton's third law. Interacting force pairs are between two different objects interacting with each other."
+    },
+    {
+      "number": 6,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.58\\linewidth]{media/ap1_u2_23_q6.png}\n\nA hammer drives a nail into a piece of wood that is at rest. At the instant shown, the hammer is in contact with the nail and the nail is accelerating downward. Which of the following claims correctly compares the magnitudes of the forces between the hammer, nail, and wood at this instant?",
+      "images": [
+        {
+          "file": "ap1_u2_23_q6.png",
+          "rel": "media/ap1_u2_23_q6.png",
+          "width": 0.58
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The magnitude of the force that the hammer exerts on the nail is equal to the magnitude of the force that the nail exerts on the hammer."
+        },
+        {
+          "label": "B",
+          "text": "The magnitude of the force that the wood exerts on the nail is equal to the magnitude of the force that the hammer exerts on the nail."
+        },
+        {
+          "label": "C",
+          "text": "The magnitude of the force that the hammer exerts on the nail is equal to the magnitude of the force that the nail exerts on the wood."
+        },
+        {
+          "label": "D",
+          "text": "The magnitude of the force that the nail exerts on the hammer is equal to the force that the wood exerts on the nail."
+        }
+      ],
+      "answer": "A",
+      "solution": "The hammer and the nail are an interacting pair described by Newton's third law."
+    },
+    {
+      "number": 7,
+      "page": 8,
+      "stem": "A student pushes a wall with a force of magnitude $F_{\\mathrm{s-w}}$. The wall exerts a force of magnitude $F_{\\mathrm{w-s}}$ on the student. The student then pushes harder on the wall, exerting a force of magnitude $2F_{\\mathrm{s-w}}$ on the wall. The magnitude of the force that the wall then exerts on the student is",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{F_{\\mathrm{w-s}}}{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$F_{\\mathrm{w-s}}$"
+        },
+        {
+          "label": "C",
+          "text": "$2F_{\\mathrm{w-s}}$"
+        },
+        {
+          "label": "D",
+          "text": "$4F_{\\mathrm{w-s}}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "The wall will exert an equal and opposite force on the student."
+    },
+    {
+      "number": 8,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_23_q8.png}\n\nTwo boxes of unequal mass are pulled upward at a constant speed by String 1, as shown. Box 1 and Box 2 are connected by String 2. Both String 1 and String 2 are ideal strings. Which of the following correctly describes the tension in String 2 at Point A and Point B?",
+      "images": [
+        {
+          "file": "ap1_u2_23_q8.png",
+          "rel": "media/ap1_u2_23_q8.png",
+          "width": 0.25
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The tension at Point A is greater."
+        },
+        {
+          "label": "B",
+          "text": "The tension at Point B is greater."
+        },
+        {
+          "label": "C",
+          "text": "The tensions at Point A and Point B are equal."
+        },
+        {
+          "label": "D",
+          "text": "The tensions cannot be compared without knowing the relative masses of the boxes."
+        }
+      ],
+      "answer": "C",
+      "solution": "String 2 exerts a force on Box 2 equal to the weight of Box 2. The string is ideal so the tension will be the same throughout, and equal to the force it exerts on Box 2."
+    },
+    {
+      "number": 9,
+      "page": 10,
+      "stem": "A heavy, uniform rope hangs from a ceiling and is not long enough to touch the floor. Which of the following best compares the magnitude of the tension force in the middle of the rope, $F_{\\mathrm{mid}}$, to the magnitude of the tension at the top of the rope near the ceiling, $F_{\\mathrm{top}}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{\\mathrm{mid}} = 2F_{\\mathrm{top}}$"
+        },
+        {
+          "label": "B",
+          "text": "$F_{\\mathrm{mid}} = F_{\\mathrm{top}}$"
+        },
+        {
+          "label": "C",
+          "text": "$F_{\\mathrm{mid}} = \\frac{F_{\\mathrm{top}}}{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$F_{\\mathrm{mid}} = \\frac{F_{\\mathrm{top}}}{4}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "The tension at the top of the rope is supporting the entire mass of the rope, while the tension at the midpoint is supporting just half the mass off the rope. So the tension at the midpoint is half that at the top."
+    }
+  ]
+}

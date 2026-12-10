@@ -725,3 +725,82 @@ textarea.input { resize: vertical; }
   margin-left: 14px; color: var(--muted);
 }
 .choice-extra::before { content: "· "; }
+
+/* ==================================================================================
+   figure viewer: zoom, pan, and the crop frame
+   ================================================================================== */
+/* A lightbox is deliberately dark: a figure is black on white, and a bright
+   surround makes it impossible to judge where the ink actually ends. */
+body.iv-open { overflow: hidden; }
+.iv {
+  position: fixed; inset: 0; z-index: 130;
+  display: flex; flex-direction: column;
+  background: rgba(14, 19, 26, .97); color: #eef1f5;
+}
+.iv-bar {
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  padding: 10px 16px; border-bottom: 1px solid rgba(255, 255, 255, .12);
+}
+.iv-name { font-size: 13.5px; font-weight: 600; }
+.iv-size { font: 12px var(--mono); color: rgba(255, 255, 255, .55); }
+.iv-tools { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+.iv-zoom {
+  min-width: 48px; text-align: center;
+  font: 12px var(--mono); color: rgba(255, 255, 255, .82);
+}
+.iv-sep { width: 1px; height: 20px; margin: 0 2px; background: rgba(255, 255, 255, .16); }
+.iv .btn {
+  color: #e8edf4; background: rgba(255, 255, 255, .07);
+  border-color: rgba(255, 255, 255, .18);
+}
+.iv .btn:hover { background: rgba(255, 255, 255, .14); }
+.iv .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+/* touch-action: none hands every gesture to the viewer -- without it the page
+   scrolls and the browser claims the pinch for its own page zoom. */
+.iv-stage {
+  position: relative; flex: 1; min-height: 0; overflow: hidden;
+  cursor: grab; touch-action: none;
+  user-select: none; -webkit-user-select: none;
+}
+.iv-stage:active { cursor: grabbing; }
+.iv-img {
+  position: absolute; left: 0; top: 0;
+  transform-origin: 0 0; will-change: transform;
+  max-width: none; -webkit-user-drag: none;
+}
+.iv-shade { position: absolute; background: rgba(6, 10, 16, .6); pointer-events: none; }
+.iv-rect {
+  position: absolute; cursor: move;
+  border: 1px solid #7fb2ff;
+  box-shadow: 0 0 0 1px rgba(6, 10, 16, .55), inset 0 0 0 1px rgba(255, 255, 255, .25);
+}
+.iv-h {
+  position: absolute; width: 12px; height: 12px;
+  background: #fff; border: 1px solid #3f7fe0; border-radius: 2px;
+}
+.iv-h[data-h="nw"] { left: -6px; top: -6px; cursor: nwse-resize; }
+.iv-h[data-h="n"]  { left: calc(50% - 6px); top: -6px; cursor: ns-resize; }
+.iv-h[data-h="ne"] { right: -6px; top: -6px; cursor: nesw-resize; }
+.iv-h[data-h="e"]  { right: -6px; top: calc(50% - 6px); cursor: ew-resize; }
+.iv-h[data-h="se"] { right: -6px; bottom: -6px; cursor: nwse-resize; }
+.iv-h[data-h="s"]  { left: calc(50% - 6px); bottom: -6px; cursor: ns-resize; }
+.iv-h[data-h="sw"] { left: -6px; bottom: -6px; cursor: nesw-resize; }
+.iv-h[data-h="w"]  { left: -6px; top: calc(50% - 6px); cursor: ew-resize; }
+.iv-loading {
+  position: absolute; inset: 0; display: grid; place-items: center;
+  font-size: 13px; color: rgba(255, 255, 255, .6); pointer-events: none;
+}
+.iv-foot {
+  padding: 8px 16px; font-size: 12px;
+  color: rgba(255, 255, 255, .55);
+  border-top: 1px solid rgba(255, 255, 255, .12);
+}
+@media (max-width: 620px) {
+  .iv-name { display: none; }
+  .iv-tools { margin-left: 0; }
+  .iv-foot { font-size: 11px; }
+}
+
+/* a figure is a way into the viewer, so say so */
+.qfig { cursor: zoom-in; }

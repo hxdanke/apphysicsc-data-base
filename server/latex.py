@@ -243,7 +243,10 @@ def _choices_latex(choices: list) -> str:
             marker = f"\\item[{_choice_label(lab)}]"
             cells = body if body else "~"
             if img:
-                cells += "\\par\\vspace{2pt}" + img.group(0)
+                # \nobreak matters: the label sits in its own paragraph, and without
+                # it TeX will happily end a page there, printing "(D)" at the foot of
+                # one page and its picture at the head of the next.
+                cells += "\\par\\nobreak\\vspace{2pt}" + img.group(0)
             out.append("  " + marker + " " + cells)
         out.append("\\end{enumerate}")
         return "\n".join(out)
@@ -495,6 +498,13 @@ def demote_extra_scripts(text: str) -> str:
                 i += m.end()
                 continue
         if ch in ")]}":
+            seen_sup = seen_sub = False
+        elif ch.isalnum() or ch in "([{":
+            # A fresh base starts a fresh pair.  Without this, the second
+            # subscripted quantity in one run -- ``v_{1} - (-v_{0})`` -- looks
+            # like a second subscript on ``v`` and loses its ``_``, which prints
+            # "v0" instead of v with a subscript 0.  Consecutive markers with no
+            # base in between (``x_{a}_{b}``) still get demoted.
             seen_sup = seen_sub = False
         out.append(ch)
         i += 1
@@ -881,12 +891,18 @@ def find_engine() -> str | None:
 def compile_pdf(tex_source: str, workdir: str | None = None, jobname: str = "document") -> dict:
     """Write `tex_source` to a temp dir and run a TeX engine on it.
 
-    Returns {"ok": bool, "pdf": path|None, "log": str, "engine": str}
+    Returns {"ok": bool, "pdf": path|None, "log": str, "engine": str, "reason": str}.
+
+    ``reason`` says *why* it did not produce a PDF, because the two cases are not
+    the same thing to a teacher: ``ok`` False with ``reason`` "no-engine" means
+    the tool is missing and the source was never looked at, while "compile" means
+    the engine ran and rejected the LaTeX.  Reporting both as a syntax error is
+    what made a perfectly good question look broken on an install without TeX.
     """
     engine = find_engine()
     if not engine:
         return {
-            "ok": False, "pdf": None, "engine": None,
+            "ok": False, "pdf": None, "engine": None, "reason": "no-engine",
             "log": ("No TeX engine found. Install one of: " + ", ".join(ENGINES) +
                     "\nRecommended: tectonic (https://tectonic-typesetting.github.io/). "
                     "Place tectonic.exe in ./tools/ or put it on your PATH."),
@@ -904,9 +920,14 @@ def compile_pdf(tex_source: str, workdir: str | None = None, jobname: str = "doc
         proc = subprocess.run(cmd, cwd=tmp, capture_output=True, timeout=300,
                               text=True, errors="replace")
     except FileNotFoundError:
-        return {"ok": False, "pdf": None, "engine": engine, "log": "engine binary missing"}
+        return {"ok": False, "pdf": None, "engine": engine, "reason": "missing-binary",
+                "log": "the engine binary could not be started (missing, or missing a DLL it needs)"}
+    except OSError as exc:
+        return {"ok": False, "pdf": None, "engine": engine, "reason": "missing-binary",
+                "log": f"the engine binary could not be started: {exc}"}
     except subprocess.TimeoutExpired:
-        return {"ok": False, "pdf": None, "engine": engine, "log": "compilation timed out"}
+        return {"ok": False, "pdf": None, "engine": engine, "reason": "timeout",
+                "log": "compilation timed out"}
 
     pdf_path = os.path.join(tmp, jobname + ".pdf")
     log = (proc.stdout or "") + (proc.stderr or "")
@@ -915,5 +936,7 @@ def compile_pdf(tex_source: str, workdir: str | None = None, jobname: str = "doc
     if len(log) > 40000:
         log = log[:6000] + "\n... (truncated) ...\n" + log[-14000:]
     if os.path.exists(pdf_path):
-        return {"ok": True, "pdf": pdf_path, "engine": os.path.basename(engine), "log": log}
-    return {"ok": False, "pdf": None, "engine": os.path.basename(engine), "log": log}
+        return {"ok": True, "pdf": pdf_path, "engine": os.path.basename(engine),
+                "reason": "ok", "log": log}
+    return {"ok": False, "pdf": None, "engine": os.path.basename(engine),
+            "reason": "compile", "log": log}

@@ -1,0 +1,299 @@
+{
+  "course": "ap1",
+  "topic": "3.1",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ3.1",
+    "title": "AP Physics 1 — Topic Questions 3.1 (Scoring Guide)",
+    "file": "SG_TQ3.1-20261209-080455-c270a5fc-17b7-4620-9f1a-ef129de0c975.pdf",
+    "pages": 8
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "At time $t_{1}$, a car is traveling to the west with speed $v$. At time $t_{2}$, the car is traveling to the east with speed $v$. Which of the following correctly indicates the change in the kinetic energy $\\Delta K$ of the car between times $t_{1}$ and $t_{2}$, and provides a valid justification?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\Delta K = 0$, because the mass and the speed of the car are the same at $t_{1}$ and $t_{2}$."
+        },
+        {
+          "label": "B",
+          "text": "$\\Delta K = 0$, because the kinetic energy of the car is constant between $t_{1}$ and $t_{2}$."
+        },
+        {
+          "label": "C",
+          "text": "$\\Delta K > 0$, because the kinetic energy changes from negative to positive."
+        },
+        {
+          "label": "D",
+          "text": "$\\Delta K > 0$, because the velocity of the car changes direction."
+        }
+      ],
+      "answer": "A",
+      "solution": "Kinetic energy is a scalar quantity defined as $K = \\frac{1}{2}mv^{2}$. Because the mass and speed of the car are the same at both times, the kinetic energy is the same."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "A car of mass 1300 kg is traveling on a highway at a speed of 25 m/s. The car passes a truck that is moving in the same direction at a speed of 15 m/s. From the perspective of an observer in the truck, what is the kinetic energy of the car?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "10 J"
+        },
+        {
+          "label": "B",
+          "text": "$6.5 \\times 10^{4}\\ \\mathrm{J}$"
+        },
+        {
+          "label": "C",
+          "text": "$4.1 \\times 10^{5}\\ \\mathrm{J}$"
+        },
+        {
+          "label": "D",
+          "text": "$1.0 \\times 10^{6}\\ \\mathrm{J}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "The speed of the car relative to the truck is equal to the difference between the speed of the car relative to the road and the speed of the truck relative to the road, or 10 m/s. Therefore, the kinetic energy is\n\n$K = \\frac{1}{2}mv^{2} = \\frac{1}{2}(1300\\ \\mathrm{kg})(10\\ \\mathrm{m/s})^{2} = 65000\\ \\mathrm{J}$."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u3_31_q3.png}\n\nThe graph shows speed $v$ as a function of time $t$ for a 0.20 kg object traveling along a straight, horizontal track. The change in the kinetic energy of the object over the time interval shown in the graph is most nearly",
+      "images": [
+        {
+          "file": "ap1_u3_31_q3.png",
+          "rel": "media/ap1_u3_31_q3.png",
+          "width": 0.47
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.83 J"
+        },
+        {
+          "label": "B",
+          "text": "2.5 J"
+        },
+        {
+          "label": "C",
+          "text": "5.0 J"
+        },
+        {
+          "label": "D",
+          "text": "15 J"
+        }
+      ],
+      "answer": "B",
+      "solution": "The final kinetic energy is\n\n$K = \\frac{1}{2}mv^{2} = \\frac{1}{2}(0.20\\ \\mathrm{kg})(5\\ \\mathrm{m/s})^{2} = 2.5\\ \\mathrm{J}$.\n\nSince the object is initially at rest, it does not have kinetic energy to start with, so the change in kinetic energy is the same as the final kinetic energy."
+    },
+    {
+      "number": 4,
+      "page": 3,
+      "stem": "A projectile is moving vertically in the $+y$-direction, with acceleration in the $-y$-direction. Which of the following correctly describes the kinetic energy of the projectile?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The kinetic energy is constant and equal to zero."
+        },
+        {
+          "label": "B",
+          "text": "The kinetic energy is constant and nonzero."
+        },
+        {
+          "label": "C",
+          "text": "The kinetic energy is increasing."
+        },
+        {
+          "label": "D",
+          "text": "The kinetic energy is decreasing."
+        }
+      ],
+      "answer": "D",
+      "solution": "The speed of the projectile is decreasing because the acceleration is directed opposite the projectile's direction of motion. Kinetic energy is proportional to the square of the speed, so kinetic energy will also be decreasing."
+    },
+    {
+      "number": 5,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.59\\linewidth]{media/ap1_u3_31_q5.png}\n\nThe graph shows the position as a function of time for an object of mass 5 kg moving in one dimension. The kinetic energy of the object at 5 s is most nearly",
+      "images": [
+        {
+          "file": "ap1_u3_31_q5.png",
+          "rel": "media/ap1_u3_31_q5.png",
+          "width": 0.59
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$-10$ J"
+        },
+        {
+          "label": "B",
+          "text": "$-3.6$ J"
+        },
+        {
+          "label": "C",
+          "text": "$3.6$ J"
+        },
+        {
+          "label": "D",
+          "text": "$10$ J"
+        }
+      ],
+      "answer": "D",
+      "solution": "Kinetic energy is defined as $K = \\frac{1}{2}mv^{2}$. The velocity is found from the slope of the position versus time graph at 5 s.\n\n$v = \\frac{\\Delta x}{\\Delta t} = \\frac{(0-8)\\ \\mathrm{m}}{(8-4)\\ \\mathrm{s}} = -2\\ \\mathrm{m/s}$.\n\nTherefore, $K = \\frac{1}{2}(5\\ \\mathrm{kg})(-2\\ \\mathrm{m/s})^{2} = 10\\ \\mathrm{J}$."
+    },
+    {
+      "number": 6,
+      "page": 5,
+      "stem": "A puck is sliding with constant speed across a smooth, horizontal surface with negligible friction. The puck then reaches a rough, horizontal section with non-negligible friction. A student claims that the translational kinetic energy of the object will be increasing when it is sliding on the rough section. Which of the following correctly indicates whether the claim is correct and provides a valid justification?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It is correct, because the frictional force accelerates the puck, causing its speed to increase."
+        },
+        {
+          "label": "B",
+          "text": "It is correct, because the kinetic energy is always a positive scalar quantity."
+        },
+        {
+          "label": "C",
+          "text": "It is not correct, because the frictional force accelerates the puck, causing its speed to decrease."
+        },
+        {
+          "label": "D",
+          "text": "It is not correct, because the puck is moving at a constant velocity."
+        }
+      ],
+      "answer": "C",
+      "solution": "The kinetic energy is directly proportional to the square of the speed. The speed of the puck will decrease when the puck experiences the frictional force because the direction of the frictional force is opposite the direction of the puck's motion. Because the speed decreases, the kinetic energy will also decrease."
+    },
+    {
+      "number": 7,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u3_31_q7.png}\n\nAt the instant shown in the figure, Cart A is moving to the right with speed $v$, Cart B is at rest, and Cart C is moving to the left with speed $v$. The kinetic energy of Cart A relative to Cart B is $K_{AB}$ and the kinetic energy of Cart A relative to Cart C is $K_{AC}$. All three carts have the same mass. Which of the following correctly compares $K_{AB}$ and $K_{AC}$, and provides a valid justification?",
+      "images": [
+        {
+          "file": "ap1_u3_31_q7.png",
+          "rel": "media/ap1_u3_31_q7.png",
+          "width": 0.54
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$K_{AB} = K_{AC}$, because kinetic energy is a scalar quantity."
+        },
+        {
+          "label": "B",
+          "text": "$K_{AB} = K_{AC}$, because carts A and C have the same speed."
+        },
+        {
+          "label": "C",
+          "text": "$K_{AB} < K_{AC}$, because Cart B is at rest and has zero kinetic energy."
+        },
+        {
+          "label": "D",
+          "text": "$K_{AB} < K_{AC}$, because the speed of Cart A relative to Cart B is less than the speed of Cart A relative to Cart C."
+        }
+      ],
+      "answer": "D",
+      "solution": "Kinetic energy is proportional to the square of the speed. Cart A has speed $v$ relative to Cart B, but it has speed $2v$ relative to Cart C. Therefore, $K_{AB} < K_{AC}$."
+    },
+    {
+      "number": 8,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.66\\linewidth]{media/ap1_u3_31_q8.png}\n\nTwo people are throwing a ball back and forth. At the instant shown in the figure, Person A is not moving relative to the ground, the ball is moving horizontally to the right, and Person B is running to the left. Which of the following claims about the kinetic energy of the ball is correct?",
+      "images": [
+        {
+          "file": "ap1_u3_31_q8.png",
+          "rel": "media/ap1_u3_31_q8.png",
+          "width": 0.66
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The kinetic energy of the ball relative to Person A is the same as the kinetic energy of the ball relative to Person B."
+        },
+        {
+          "label": "B",
+          "text": "The kinetic energy of the ball relative to Person A is greater than the kinetic energy of the ball relative to Person B."
+        },
+        {
+          "label": "C",
+          "text": "The kinetic energy of the ball relative to Person A is less than the kinetic energy of the ball relative to Person B."
+        },
+        {
+          "label": "D",
+          "text": "The kinetic energy of the ball relative to Person A is positive and the kinetic energy of the ball relative to Person B is negative."
+        }
+      ],
+      "answer": "C",
+      "solution": "Because Person B is moving toward the ball, the speed of the ball relative to Person B is greater than the speed of the ball relative to the ground. Therefore, because Person A is at rest relative to the ground, the kinetic energy of the ball is greater relative to Person B than to Person A."
+    },
+    {
+      "number": 9,
+      "page": 8,
+      "stem": "At time $t = 0$, an object moving along the $x$-axis is initially moving in the $+x$-direction with a speed of 1.0 m/s. The object's velocity is measured in one-second intervals and recorded in the table. Which of the following claims best describes the kinetic energy of the object?",
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Time",
+          "Velocity"
+        ],
+        "rows": [
+          [
+            "0 s",
+            "$+1.0\\ \\mathrm{m/s}$"
+          ],
+          [
+            "1 s",
+            "$+0.5\\ \\mathrm{m/s}$"
+          ],
+          [
+            "2 s",
+            "0 m/s"
+          ],
+          [
+            "3 s",
+            "$-0.5\\ \\mathrm{m/s}$"
+          ],
+          [
+            "4 s",
+            "$-1.0\\ \\mathrm{m/s}$"
+          ],
+          [
+            "5 s",
+            "$-1.5\\ \\mathrm{m/s}$"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "The object's kinetic energy decreases, then increases."
+        },
+        {
+          "label": "B",
+          "text": "The object's kinetic energy increases, then decreases."
+        },
+        {
+          "label": "C",
+          "text": "The object's kinetic energy increases throughout the entire time interval."
+        },
+        {
+          "label": "D",
+          "text": "The object's kinetic energy decreases throughout the entire time interval."
+        }
+      ],
+      "answer": "A",
+      "solution": "Kinetic energy is a scalar quantity that depends on the square of the speed, and thus does not have a direction. The speed (the magnitude of the velocity) decreases then increases, so the kinetic energy does as well."
+    }
+  ]
+}

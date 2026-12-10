@@ -1,0 +1,307 @@
+{
+  "course": "ap1",
+  "topic": "1.1",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ1.1",
+    "title": "AP Physics 1 — Topic Questions 1.1 (Scoring Guide)",
+    "file": "SG_TQ1.1-20261209-075635-40e97807-86df-44d4-ad75-e6f3b461319f.pdf",
+    "pages": 8
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "An object is initially at the origin. The object changes its position to the right by 4 units. The object then changes its position to the left by 3 units. Which of the following correctly indicates the magnitude of the object's change in position and provides a valid justification?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1 unit, because in one dimension vectors with opposite directions have opposite signs."
+        },
+        {
+          "label": "B",
+          "text": "1 unit, because the magnitude of the difference of two vectors is always equal to the difference between the magnitudes of the vectors."
+        },
+        {
+          "label": "C",
+          "text": "7 units, because the magnitude of the sum of two vectors is always equal to the sum of the magnitudes of the vectors."
+        },
+        {
+          "label": "D",
+          "text": "7 units, because the object moves a distance of 4 units followed by a distance of 3 units."
+        }
+      ],
+      "answer": "A",
+      "solution": "The total displacement is equal to the vector sum of the two displacement vectors."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u1_11_q2.png}\n\nA student slides a box across a level floor in a straight, horizontal path as shown in the picture. At time $t_{1}$, the box is moving to the right at 1 m/s. At time $t_{2}$, the box is moving to the left at 1 m/s. Which of the following correctly describes the speed and velocity at the times $t_{1}$ and $t_{2}$?",
+      "images": [
+        {
+          "file": "ap1_u1_11_q2.png",
+          "rel": "media/ap1_u1_11_q2.png",
+          "width": 0.5
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Speed",
+        "Velocity"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Different at $t_{1}$ and $t_{2}$",
+          "text2": "The same at $t_{1}$ and $t_{2}$"
+        },
+        {
+          "label": "B",
+          "text": "Different at $t_{1}$ and $t_{2}$",
+          "text2": "Different at $t_{1}$ and $t_{2}$"
+        },
+        {
+          "label": "C",
+          "text": "The same at $t_{1}$ and $t_{2}$",
+          "text2": "Different at $t_{1}$ and $t_{2}$"
+        },
+        {
+          "label": "D",
+          "text": "The same at $t_{1}$ and $t_{2}$",
+          "text2": "The same at $t_{1}$ and $t_{2}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Speed is scalar, so the difference in direction does not affect its value. Velocity is a vector and is therefore characterized by magnitude and direction. The block is moving in different directions at time at $t_{1}$ and $t_{2}$, so the velocity is different."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "Vectors $\\vec{A}$ and $\\vec{B}$ are parallel to the $x$-axis. Vector $\\vec{C}$ is defined to be the vector sum of $\\vec{A}$ and $\\vec{B}$, or $\\vec{C} = \\vec{A} + \\vec{B}$. Vector $\\vec{C}$ has the same direction as vector $\\vec{B}$ and the magnitudes of $\\vec{B}$ and $\\vec{C}$ are related by $\\left|\\vec{B}\\right| > \\left|\\vec{C}\\right|$. Which of the following claims is correct about the relative directions and magnitudes of vectors $\\vec{A}$ and $\\vec{B}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\left|\\vec{A}\\right| > \\left|\\vec{B}\\right|$ and the vectors have the same direction."
+        },
+        {
+          "label": "B",
+          "text": "$\\left|\\vec{A}\\right| > \\left|\\vec{B}\\right|$ and the vectors have opposite directions."
+        },
+        {
+          "label": "C",
+          "text": "$\\left|\\vec{A}\\right| < \\left|\\vec{B}\\right|$ and the vectors have the same direction."
+        },
+        {
+          "label": "D",
+          "text": "$\\left|\\vec{A}\\right| < \\left|\\vec{B}\\right|$ and the vectors have opposite directions."
+        }
+      ],
+      "answer": "D",
+      "solution": "When two parallel vectors add, the resultant's magnitude will be less than the magnitude of one of the original vectors if the two vectors are in opposite directions. Since $\\vec{C}$ has the same direction as $\\vec{B}$ and vectors $\\vec{A}$ and $\\vec{B}$ are in opposite directions, vector $\\vec{B}$ must have greater magnitude than vector $\\vec{A}$."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "During time interval $\\Delta t_{1}$, a car starts from rest and speeds up at a constant rate to the right until reaching a final velocity $v_{f}$. Then, during time interval $\\Delta t_{2}$ the car slows down at a constant rate until it comes to rest. Which of the following correctly indicates whether the signs and directions of the car's acceleration during the two time intervals are the same or different?",
+      "choice_layout": "table",
+      "table_headers": [
+        "Signs",
+        "Directions"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Same",
+          "text2": "Same"
+        },
+        {
+          "label": "B",
+          "text": "Same",
+          "text2": "Different"
+        },
+        {
+          "label": "C",
+          "text": "Different",
+          "text2": "Same"
+        },
+        {
+          "label": "D",
+          "text": "Different",
+          "text2": "Different"
+        }
+      ],
+      "answer": "D",
+      "solution": "During $\\Delta t_{1}$ the acceleration is directed to the right and during $\\Delta t_{2}$ it is directed in the opposite direction (to the left). Because the direction of a one-dimensional vector is indicated by the sign, the sign must also be opposite to the sign during $\\Delta t_{1}$."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "Vectors $\\vec{M}$ and $\\vec{N}$ are parallel to the $y$-axis. Let $a = \\left|\\vec{M} + \\vec{N}\\right|$ and $b = \\left|\\vec{M}\\right| + \\left|\\vec{N}\\right|$. A student claims that is possible that $a < b$. Which of the following indicates whether the claim is correct and provides a valid justification?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The claim is correct, because the magnitude of the sum of two vectors is always less than the sum of the magnitudes of the vectors."
+        },
+        {
+          "label": "B",
+          "text": "The claim is correct, because the vectors $\\vec{M}$ and $\\vec{N}$ could be in opposite directions."
+        },
+        {
+          "label": "C",
+          "text": "The claim is incorrect, because the values of $a$ and $b$ must be equal since the vectors $\\vec{M}$ and $\\vec{N}$ are parallel."
+        },
+        {
+          "label": "D",
+          "text": "The claim is incorrect, because the values of $a$ and $b$ must be equal since the magnitude of a vector sum must equal the sum of the individual vector magnitudes."
+        }
+      ],
+      "answer": "B",
+      "solution": "If two vectors are in opposite directions, then one of the vectors must be treated as negative to account for its direction. Adding two numbers with opposite sign results in a sum that has smaller magnitude than the larger of the two numbers. However, adding two separate magnitudes must result in a sum that is larger than the two numbers because all magnitudes are positive."
+    },
+    {
+      "number": 6,
+      "page": 5,
+      "stem": "A cart moves along a straight, level track. At time $t = 0\\ \\mathrm{s}$, the cart has a speed of $v_{0}$ to the right. At time $t = 1\\ \\mathrm{s}$, the cart has a speed of $v_{1}$ to the left. Which of the following correctly describes the magnitude and direction of the change $\\Delta\\vec{v}$ in the cart's velocity between $t = 0\\ \\mathrm{s}$ and $t = 1\\ \\mathrm{s}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$v_{1} + v_{0}$ to the right"
+        },
+        {
+          "label": "B",
+          "text": "$v_{1} + v_{0}$ to the left"
+        },
+        {
+          "label": "C",
+          "text": "$\\left|v_{1} - v_{0}\\right|$ to the right"
+        },
+        {
+          "label": "D",
+          "text": "$\\left|v_{1} - v_{0}\\right|$ to the left"
+        }
+      ],
+      "answer": "B",
+      "solution": "The change in velocity is equal to the difference of the velocities: $\\Delta\\vec{v} = \\vec{v}_{1} - \\vec{v}_{0}$. If we take left to be the positive direction, then $v_{1}$ is positive and $v_{0}$ is negative, which yields: $\\Delta v = v_{1} - (-v_{0}) = v_{1} + v_{0}$. The direction of $\\Delta\\vec{v}$ is to the left because the velocity changes from being directed to the right to the left."
+    },
+    {
+      "number": 7,
+      "page": 6,
+      "stem": "Cars A, B, C, and D are moving along a straight track. The table indicates their velocities and accelerations at the same instant. Which car has the acceleration with the greatest magnitude?",
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Car",
+          "Velocity",
+          "Acceleration"
+        ],
+        "rows": [
+          [
+            "A",
+            "+6.0 m/s",
+            "$+1.5\\ \\mathrm{m/s}^{2}$"
+          ],
+          [
+            "B",
+            "-7.0 m/s",
+            "$+2.0\\ \\mathrm{m/s}^{2}$"
+          ],
+          [
+            "C",
+            "+8.0 m/s",
+            "$-2.5\\ \\mathrm{m/s}^{2}$"
+          ],
+          [
+            "D",
+            "-9.0 m/s",
+            "$-1.0\\ \\mathrm{m/s}^{2}$"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "Car A"
+        },
+        {
+          "label": "B",
+          "text": "Car B"
+        },
+        {
+          "label": "C",
+          "text": "Car C"
+        },
+        {
+          "label": "D",
+          "text": "Car D"
+        }
+      ],
+      "answer": "C",
+      "solution": "The acceleration of Car C has the greatest absolute value of all the given options."
+    },
+    {
+      "number": 8,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.60\\linewidth]{media/ap1_u1_11_q8.png}\n\nFigure A and Figure B both show two velocity vectors. Let $\\vec{A}$ and $\\vec{B}$ be the vector sums of the velocity vectors in Figure A and Figure B, respectively. Are the speed and the velocity of $\\vec{A}$ the same as the speed and velocity of $\\vec{B}$?",
+      "images": [
+        {
+          "file": "ap1_u1_11_q8.png",
+          "rel": "media/ap1_u1_11_q8.png",
+          "width": 0.6
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because both vectors have the same magnitude."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because both vectors point in the same direction."
+        },
+        {
+          "label": "C",
+          "text": "No, because $\\vec{A}$ has a magnitude of +5 m/s and $\\vec{B}$ has a magnitude of -5 m/s."
+        },
+        {
+          "label": "D",
+          "text": "No, because the vectors are in opposite directions, which means the velocities are different."
+        }
+      ],
+      "answer": "D",
+      "solution": "Speed is a scalar quantity and is defined to be the magnitude of the velocity. While both velocities have the same speed, 5 m/s, they are in different directions so are not the same."
+    },
+    {
+      "number": 9,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.65\\linewidth]{media/ap1_u1_11_q9.png}\n\nThree carts move along the $x$-axis. The locations and instantaneous velocities of the carts are shown in the figure. Which of the following correctly ranks the carts according to the magnitude of their position vectors relative to the origin at the instant shown?",
+      "images": [
+        {
+          "file": "ap1_u1_11_q9.png",
+          "rel": "media/ap1_u1_11_q9.png",
+          "width": 0.65
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$B > C > A$"
+        },
+        {
+          "label": "B",
+          "text": "$C > B > A$"
+        },
+        {
+          "label": "C",
+          "text": "$B > A > C$"
+        },
+        {
+          "label": "D",
+          "text": "$C > A > B$"
+        }
+      ],
+      "answer": "B",
+      "solution": "The magnitude of the position vector is the distance from the origin. When determining distance, direction does not matter. Cart C is 30 cm from the origin; Cart B is 20 cm from the origin; and Cart A is 0 cm from the origin."
+    }
+  ]
+}

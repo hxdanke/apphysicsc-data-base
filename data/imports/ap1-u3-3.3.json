@@ -1,0 +1,333 @@
+{
+  "course": "ap1",
+  "topic": "3.3",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ3.3",
+    "title": "AP Physics 1 — Topic Questions 3.3 (Scoring Guide)",
+    "file": "SG_TQ3.3-20261209-080545-f680a850-9692-4d45-b2a1-f1e660438bf6.pdf",
+    "pages": 9
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u3_33_q1.png}\n\nSphere 1 and Sphere 2 are both initially touching the ceiling and are then lowered until they are resting on the floor, as shown. Both spheres have mass $M$, but Sphere 2 has a larger radius than Sphere 1. Which of the following correctly compares the magnitudes of the changes in the gravitational potential energies, $|\\Delta U_{1}|$ and $|\\Delta U_{2}|$, of the sphere-Earth systems for each sphere when they are lowered from the ceiling to the floor?",
+      "images": [
+        {
+          "file": "ap1_u3_33_q1.png",
+          "rel": "media/ap1_u3_33_q1.png",
+          "width": 0.39
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$|\\Delta U_{1}| < |\\Delta U_{2}|$"
+        },
+        {
+          "label": "B",
+          "text": "$|\\Delta U_{1}| = |\\Delta U_{2}|$"
+        },
+        {
+          "label": "C",
+          "text": "$|\\Delta U_{1}| > |\\Delta U_{2}|$"
+        },
+        {
+          "label": "D",
+          "text": "The magnitudes of the changes in the gravitational potential energies cannot be compared without knowing the height of the ceiling."
+        }
+      ],
+      "answer": "C",
+      "solution": "The absolute value of the change in gravitational potential energy is defined as $|\\Delta U_{g}| = mg|\\Delta y|$, where $\\Delta y$ is the change in height of the center of mass of the sphere. Both spheres have the same mass and are in the same gravitational field, but the center of mass of Sphere 1 undergoes a greater change in height."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u3_33_q2.png}\n\nA block is attached to a compressed, horizontal spring. A person is initially holding the block in place at position $x = -A$ as shown in the figure. The person then slowly moves the block at a constant speed through position $x = 0$, at which point the spring is at its relaxed length, and then to position $x = +A$. Which of the following correctly describes how the potential energy in the spring-block system changes as the block is moved from $x = -A$ to $x = +A$?",
+      "images": [
+        {
+          "file": "ap1_u3_33_q2.png",
+          "rel": "media/ap1_u3_33_q2.png",
+          "width": 0.45
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The potential energy decreases throughout the motion"
+        },
+        {
+          "label": "B",
+          "text": "The potential energy increases throughout the motion"
+        },
+        {
+          "label": "C",
+          "text": "The potential energy decreases and then increases"
+        },
+        {
+          "label": "D",
+          "text": "The potential energy increases and then decreases"
+        }
+      ],
+      "answer": "C",
+      "solution": "The potential energy of a spring is defined by $U_{s} = \\frac{1}{2}k(\\Delta x)^{2}$, where $\\Delta x$ is the change in length of the spring from its equilibrium length. Initially, the spring is compressed and when the block is moved, the spring becomes less compressed, so the potential energy of the system decreases. The potential energy of the system is zero when the spring reaches its unstretched length, $x = 0$, and then the potential energy of the system begins to increase as the spring is stretched from its equilibrium length."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "A satellite is in a circular orbit around Earth. In Scenario 1, the radius of the satellite's orbit is changed slightly such that the gravitational potential energy of the satellite-Earth system increases. In Scenario 2, the radius of the satellite's orbit is changed slightly such that the gravitational potential energy of the satellite-Earth system decreases. Which of the following correctly indicates how the radius of the satellite's orbit changes in each scenario?",
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "",
+          "Scenario 1",
+          "Scenario 2"
+        ],
+        "rows": [
+          [
+            "A",
+            "Radius increases",
+            "Radius increases"
+          ],
+          [
+            "B",
+            "Radius increases",
+            "Radius decreases"
+          ],
+          [
+            "C",
+            "Radius decreases",
+            "Radius increases"
+          ],
+          [
+            "D",
+            "Radius decreases",
+            "Radius decreases"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "B",
+      "solution": "The gravitational potential energy is defined as $U_{g} = -G\\frac{m_{1}m_{2}}{r}$. Because the quantity is negative, when the radius increases, the potential energy increases (because it is closer to zero than the original value). When the radius decreases, the potential energy decreases."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.69\\linewidth]{media/ap1_u3_33_q4.png}\n\nIn Figure 1, a satellite of mass $m$ is a distance $D$ from the center of an asteroid of mass $M$. The satellite then fires its thrusters to move away from the asteroid and when it reaches a distance $2D$ from the center of the asteroid, its mass is $\\frac{m}{2}$, as shown in Figure 2. What is the change in the gravitational potential energy of the asteroid-satellite system between Figure 1 and Figure 2?",
+      "images": [
+        {
+          "file": "ap1_u3_33_q4.png",
+          "rel": "media/ap1_u3_33_q4.png",
+          "width": 0.69
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{GmM}{4D}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{GmM}{2D}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{3GmM}{4D}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{5GmM}{4D}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "The gravitational potential energy in a system of two spherical bodies is defined as $U_{g} = -G\\frac{m_{1}m_{2}}{r}$. The distance increases by a factor of 2 and the mass of the satellite decreases by a factor of $\\frac{1}{2}$, which changes the potential energy by a factor of $\\frac{1}{4}$. Therefore,\n\n$\\Delta U_{g} = U_{g2} - U_{g1} = -\\frac{G(\\frac{m}{2})M}{2D} - \\left(-\\frac{GmM}{D}\\right) = \\frac{3GmM}{4D}$."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "At time $t_{1}$, the center of a moon of mass $m$ is a distance $d$ from the center of a planet of mass $M$. Later, at time $t_{2}$, the center of the moon is a distance $2d$ from the center of the planet. The gravitational potential energy of the moon-planet system at time $t_{1}$ is $U_{t1}$, and the gravitational potential of the system at time $t_{2}$ is $U_{t2}$. Which of the following indicates the ratio of the gravitational potential energy of the moon-planet system $\\frac{U_{t1}}{U_{t2}}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "4"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{1}{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{1}{4}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "The gravitational potential energy of a system of two spherical objects is defined as $U_{g} = -\\frac{Gm_{1}m_{2}}{r}$, which shows that the gravitational potential energy is inversely proportional to the distance between the objects. Therefore, the ratio of the gravitational potential energy at time $t_{1}$ to the gravitational potential energy at time $t_{2}$ is:\n\n$U_{t1} = -\\frac{GMm}{d}$\n\n$U_{t2} = -\\frac{GMm}{2d}$\n\n$\\frac{U_{t1}}{U_{t2}} = \\left(-\\frac{GMm}{d}\\right)\\left(-\\frac{2d}{GMm}\\right) = 2$"
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u3_33_q6.png}\n\nA vertical spring is at its unstretched length $L_{0}$ when an egg is gently placed on the spring, as shown in Figure 1. The egg is then slowly lowered until it reaches equilibrium and remains at rest, as shown in Figure 2. Which of the following correctly describes the change in the gravitational potential energy $\\Delta U_{g}$ of the Earth-egg system and the change in the potential energy of the spring, $\\Delta U_{s}$?",
+      "images": [
+        {
+          "file": "ap1_u3_33_q6.png",
+          "rel": "media/ap1_u3_33_q6.png",
+          "width": 0.45
+        }
+      ],
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "",
+          "$\\Delta U_{g}$",
+          "$\\Delta U_{s}$"
+        ],
+        "rows": [
+          [
+            "A",
+            "Positive",
+            "Positive"
+          ],
+          [
+            "B",
+            "Positive",
+            "Negative"
+          ],
+          [
+            "C",
+            "Negative",
+            "Positive"
+          ],
+          [
+            "D",
+            "Negative",
+            "Negative"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "C",
+      "solution": "The change in the gravitational potential energy is described by $\\Delta U_{g} = mg\\Delta y$. In this case, $\\Delta y$ is negative as the egg moves closer to the Earth, so $\\Delta U_{g}$ will be negative. The spring potential energy is described by $U_{s} = \\frac{1}{2}k(\\Delta x)^{2}$, where $\\Delta x$ is the difference between the length of the spring and its unstretched length. Since the spring is compressed further from its unstretched length the spring potential energy increases so the change in spring potential energy is positive."
+    },
+    {
+      "number": 7,
+      "page": 7,
+      "stem": "An object is released from rest near the surface of Earth. Initially, the object accelerates as it begins to fall towards the Earth's surface. Earth's atmosphere exerts a resistive force on the object, and it reaches a terminal velocity before landing. Which of the following claims about the gravitational potential energy of the object-Earth system is true?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The gravitational potential energy remains constant during the initial acceleration period but then decreases as the object falls at terminal velocity."
+        },
+        {
+          "label": "B",
+          "text": "The gravitational potential energy decreases during the initial acceleration period but then remains constant as the object falls at terminal velocity."
+        },
+        {
+          "label": "C",
+          "text": "The gravitational potential energy remains constant both during the initial acceleration period and as the object falls at terminal velocity."
+        },
+        {
+          "label": "D",
+          "text": "The gravitational potential energy decreases both during the initial acceleration period and as the object falls at terminal velocity."
+        }
+      ],
+      "answer": "D",
+      "solution": "When the object is near Earth's surface, the change in the gravitational potential energy can be expressed as $\\Delta U_{g} = mg\\Delta y$, where $y$ is the vertical distance between the object and the Earth (or a fixed reference point). During the entire descent $y$ is decreasing so $\\Delta y$ is negative and the gravitational potential energy is decreasing."
+    },
+    {
+      "number": 8,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u3_33_q8.png}\n\nA block is pressed against a horizontal spring, compressing the spring, as shown at the top of the figure. The block is then moved, compressing the spring a distance $d$, which changes the potential energy in the spring by an amount $\\Delta U_{1}$. The spring is then compressed an additional distance $d$, which then changes the potential energy in the spring by an amount $\\Delta U_{2}$. Which of the following, if any, correctly compares $\\Delta U_{2}$ to $\\Delta U_{1}$?",
+      "images": [
+        {
+          "file": "ap1_u3_33_q8.png",
+          "rel": "media/ap1_u3_33_q8.png",
+          "width": 0.43
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\Delta U_{2} < \\Delta U_{1}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\Delta U_{2} = \\Delta U_{1}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\Delta U_{2} > \\Delta U_{1}$"
+        },
+        {
+          "label": "D",
+          "text": "The changes in potential energy cannot be determined without knowing the original compression."
+        }
+      ],
+      "answer": "C",
+      "solution": "The potential energy stored in a spring is given by $U_{s} = \\frac{1}{2}k(\\Delta x)^{2}$, where $\\Delta x$ is the amount the spring is compressed or stretched from its equilibrium length. Treating the initial compressed distance as $x$, compressing the spring an additional distance $d$ means the spring is $d + x$ from equilibrium. When the spring is compressed another $d$, it is now $2d + x$ from equilibrium. Because spring potential energy is proportional to the square of the displacement from equilibrium, the compression from $d + x$ to $2d + x$ results in a greater change in potential energy than the displacement from $x$ to $d + x$. Therefore, $\\Delta U_{2} > \\Delta U_{1}$.\n\nMathematically, it can be shown by writing out the changes in potential energy:\n\n$\\Delta U_{1} = \\frac{1}{2}k(d+x)^{2} - \\frac{1}{2}k(x)^{2} = \\frac{1}{2}k[(d+x)^{2} - x^{2}]$\n\n$\\Delta U_{2} = \\frac{1}{2}k(2d+x)^{2} - \\frac{1}{2}k(d+x)^{2} = \\frac{1}{2}k[(2d+x)^{2} - (d+x)^{2}]$\n\nThen, taking the difference of the two results yields\n\n$\\Delta U_{2} - \\Delta U_{1} = \\frac{1}{2}k[(2d+x)^{2} - 2(d+x)^{2} + x^{2}] = \\frac{1}{2}k(2d^{2})$.\n\nTherefore, $(\\Delta U_{2} - \\Delta U_{1}) > 0$ and $\\Delta U_{2} > \\Delta U_{1}$."
+    },
+    {
+      "number": 9,
+      "page": 9,
+      "stem": "Planets A and B move in circular orbits at different distances from a star of mass $M$. Planet A has mass $m_{0}$ and orbital radius $r_{0}$. The gravitational potential energy of the Planet A-star system is $U_{A}$. Planet B has mass $4m_{0}$ and orbital radius $2r_{0}$. The gravitational potential energy of the Planet B-star system is $U_{B}$. What is the ratio $U_{A}:U_{B}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$1:1$"
+        },
+        {
+          "label": "B",
+          "text": "$1:2$"
+        },
+        {
+          "label": "C",
+          "text": "$1:4$"
+        },
+        {
+          "label": "D",
+          "text": "$1:8$"
+        }
+      ],
+      "answer": "B",
+      "solution": "The gravitational potential energy of a system consisting of two spherical masses is given by $U_{g} = -G\\frac{m_{1}m_{2}}{r}$.\n\n$U_{A} = -\\frac{GMm_{0}}{r_{0}}$\n\n$U_{B} = -\\frac{GM(4m_{0})}{2r_{0}} = -2\\frac{GMm_{0}}{r_{0}}$\n\n$U_{A}:U_{B} = 1:2$."
+    }
+  ]
+}

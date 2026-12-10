@@ -1,0 +1,266 @@
+{
+  "course": "ap1",
+  "topic": "2.7",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ2.7",
+    "title": "AP Physics 1 — Topic Questions 2.7 (Scoring Guide)",
+    "file": "SG_TQ2.7-20261209-080304-01559dce-4c2c-4a7d-8939-95ceee9a9ca1.pdf",
+    "pages": 8
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.74\\linewidth]{media/ap1_u2_27_q1.png}\n\nA nail is placed upside-down on a board, as shown. The coefficients of static and kinetic friction between the nail and the board are $\\mu_{s}$ and $\\mu_{k}$, respectively. The left end of the board is slowly raised so that the board's angle $\\theta$ with the horizontal increases. As soon as the nail begins to slide down the board without tipping over, the board is held in place at that angle. The nail continues to slide down the board with constant velocity. Which of the following can be concluded about $\\mu_{s}$ and $\\mu_{k}$ based on these observations?",
+      "images": [
+        {
+          "file": "ap1_u2_27_q1.png",
+          "rel": "media/ap1_u2_27_q1.png",
+          "width": 0.74
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\mu_{k}$ is nearly equal to $\\mu_{s}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\mu_{k}$ is nearly equal to zero"
+        },
+        {
+          "label": "C",
+          "text": "$\\mu_{k}$ increases and $\\mu_{s}$ decreases as the board's angle is increased"
+        },
+        {
+          "label": "D",
+          "text": "$\\mu_{k}$ decreases and $\\mu_{s}$ increases as the board's angle is increased"
+        }
+      ],
+      "answer": "A",
+      "solution": "As the angle of the board increases, the static frictional force matches the component of the gravitational force parallel to the ramp so that the nail does not slide. When the nail begins to slide, the component of the gravitational force parallel to the ramp just barely exceeds the maximum static frictional force. The ramp is held in place, so the normal force will remain the same. Since the acceleration is zero just before the nail starts sliding and just after the nail starts sliding, we know the frictional force in both cases matches the component of the gravitational force parallel to the ramp. Since the normal force is the same and the static frictional force is nearly the same as the kinetic frictional force, the coefficients of friction are also nearly the same."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.64\\linewidth]{media/ap1_u2_27_q2.png}\n\nA block of mass 2.0 kg is initially at rest on a horizontal surface. The block is pulled a distance of 10 m in 3.0 s by an applied force. The coefficients of static and kinetic friction between the surface and the object are $\\mu_{s} = 0.45$ and $\\mu_{k} = 0.30$, respectively. The magnitude of the applied force is most nearly",
+      "images": [
+        {
+          "file": "ap1_u2_27_q2.png",
+          "rel": "media/ap1_u2_27_q2.png",
+          "width": 0.64
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "6.0 N"
+        },
+        {
+          "label": "B",
+          "text": "9.0 N"
+        },
+        {
+          "label": "C",
+          "text": "10.4 N"
+        },
+        {
+          "label": "D",
+          "text": "13.4 N"
+        }
+      ],
+      "answer": "C",
+      "solution": "The acceleration of the block can be found using kinematics. Since the block is resting on a horizontal surface with no vertical acceleration, the normal force is equal to the weight of the object. Since the block is sliding across the surface, the kinetic friction force is exerted. Newton's second law can then be applied to determine the force:\n\n$\\Delta x = v_{0}t + \\frac{1}{2}at^{2}$\n\n$a = \\frac{2\\Delta x}{t^{2}} = \\frac{2(10\\ \\mathrm{m})}{(3\\ \\mathrm{s})^{2}}$\n\n$a = 2.2\\ \\mathrm{m/s^{2}}$\n\n$F_{\\mathrm{net}} = ma$\n\n$F_{\\mathrm{app}} - F_{f,k} = ma$\n\n$F_{\\mathrm{app}} = \\mu_{k}F_{N} + ma$\n\n$F_{\\mathrm{app}} = (0.30)(2.0\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}}) + (2.0\\ \\mathrm{kg})(2.2\\ \\mathrm{m/s^{2}}) = 10.4\\ \\mathrm{N}$"
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.74\\linewidth]{media/ap1_u2_27_q3.png}\n\nA block of mass $m$ slides between two rough plates as it moves downward without stopping. The sides of the block stay in contact with the plates throughout its motion and the plates exert constant normal forces on the block. In Figure 1, the block has half its length between the plates, and the left plate exerts a force $F_{1}$ on it. In Figure 2, the block is entirely between the plates, and the left plate exerts a force $F_{2}$ on it. In Figure 3, half of the block's length has exited the plates, and the left plate exerts a force $F_{3}$ on it. Which of the following correctly compares the forces $F_{1}$, $F_{2}$, and $F_{3}$?",
+      "images": [
+        {
+          "file": "ap1_u2_27_q3.png",
+          "rel": "media/ap1_u2_27_q3.png",
+          "width": 0.74
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{1} < F_{2} < F_{3}$"
+        },
+        {
+          "label": "B",
+          "text": "$(F_{1} = F_{3}) < F_{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$(F_{1} = F_{3}) > F_{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$F_{1} = F_{2} = F_{3}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "The force of friction is determined by the coefficient of friction and the normal force between the surfaces in contact. The normal force between the block and the plates does not change with the amount of surface area in contact, nor does the coefficient of friction, so the frictional force remains the same."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "A student of mass 45 kg slides down a ramp that is inclined at an angle of $30^{\\circ}$ above the horizontal. The magnitude of the student's acceleration is $2\\ \\mathrm{m/s^{2}}$. The coefficient of kinetic friction between the student and the ramp is most nearly",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.23"
+        },
+        {
+          "label": "B",
+          "text": "0.30"
+        },
+        {
+          "label": "C",
+          "text": "0.35"
+        },
+        {
+          "label": "D",
+          "text": "0.92"
+        }
+      ],
+      "answer": "C",
+      "solution": "Taking the $x$-axis to be along the ramp, Newton's second law can be applied to determine an expression for $\\mu_{k}$:\n\n$F_{g,x} - F_{f,k} = ma_{x}$\n\n$mg\\sin\\theta - \\mu_{k}F_{N} = ma_{x}$\n\n$\\mu_{k} = \\frac{mg\\sin\\theta - ma_{x}}{F_{N}}$\n\nTaking the $y$-axis to be perpendicular to the ramp, an expression for the normal force can be found:\n\n$F_{N} - F_{g,y} = ma_{y}$\n\n$F_{N} - mg\\cos\\theta = 0$\n\n$F_{N} = mg\\cos\\theta$\n\nSubstituting the expression for the normal force and the known values yields:\n\n$\\mu_{k} = \\frac{mg\\sin\\theta - ma}{mg\\cos\\theta} = \\frac{g\\sin\\theta - a}{g\\cos\\theta} = \\frac{(10\\ \\mathrm{m/s^{2}})\\sin(30^{\\circ}) - (2\\ \\mathrm{m/s^{2}})}{(10\\ \\mathrm{m/s^{2}})\\cos(30^{\\circ})} = 0.35$"
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "In Scenario 1, a block of mass $m$ slides across a rough floor with initial speed $v$. The block slides a distance $d_{1}$ before coming to rest. In Scenario 2, a block of mass $2m$, made of the same material as the block in Scenario 1, slides across the same rough floor with the same initial speed $v$. The block slides a distance $d_{2}$ before coming to rest. How do $d_{1}$ and $d_{2}$ compare?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$d_{1} < d_{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$d_{1} = d_{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$d_{1} > d_{2}$"
+        },
+        {
+          "label": "D",
+          "text": "The comparison cannot be made without knowing the surface areas of the blocks."
+        }
+      ],
+      "answer": "B",
+      "solution": "The only horizontal force exerted on the blocks is the force of kinetic friction, $F_{f} = \\mu_{k}mg$. Using Newton's second law to find the magnitude of the acceleration yields $a = \\frac{F_{f}}{m} = \\frac{\\mu_{k}mg}{m} = \\mu_{k}g$, which does not depend on mass. Since the initial velocity and acceleration of the blocks are the same, the distance they slide before coming to rest will also be the same."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "A force of static friction is exerted on an object and is directed to the right. Which of the following statements about the direction of the object's acceleration is true?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The object must be accelerating to the right."
+        },
+        {
+          "label": "B",
+          "text": "The object must be accelerating to the left."
+        },
+        {
+          "label": "C",
+          "text": "The object must be at rest and have no acceleration."
+        },
+        {
+          "label": "D",
+          "text": "There is not enough information to make a claim about the direction of the object's acceleration."
+        }
+      ],
+      "answer": "D",
+      "solution": "The object could either be at rest or accelerating. There is no information about other forces that could be exerted on the object, so the direction of acceleration, if any, cannot be determined."
+    },
+    {
+      "number": 7,
+      "page": 6,
+      "stem": "Boxes A and B are made of the same material and are both at rest on the same rough incline. Box A has mass $m$ and Box B has mass $2m$. Which of the following claims about the magnitude of the force of static friction exerted on the boxes by the surface is correct?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It is the same for both boxes."
+        },
+        {
+          "label": "B",
+          "text": "It is greater for Box A."
+        },
+        {
+          "label": "C",
+          "text": "It is greater for Box B."
+        },
+        {
+          "label": "D",
+          "text": "It may or may not be the same depending on the surface area of the boxes in contact with the surface."
+        }
+      ],
+      "answer": "C",
+      "solution": "The net force on each box is zero since neither is accelerating. The component of the gravitational force parallel to the ramp is larger for Box B because it has a larger mass. Therefore, the force of static friction on Box B must be larger than that of Box A to balance the component of the gravitational force."
+    },
+    {
+      "number": 8,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.74\\linewidth]{media/ap1_u2_27_q8.png}\n\nIn Figure 1, a force of magnitude $F$ is exerted horizontally on a box resting on a rough, horizontal surface. A force exerted horizontally with a magnitude greater than $F$ will cause the box to slide. In Figure 2, the force $F$ is removed and a force of magnitude $\\frac{F}{2}$ is then exerted on the same box. Which of the following statements about the box in Figure 2 must be true?",
+      "images": [
+        {
+          "file": "ap1_u2_27_q8.png",
+          "rel": "media/ap1_u2_27_q8.png",
+          "width": 0.74
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The force of static friction on the box will be equal to $\\frac{F}{2}$."
+        },
+        {
+          "label": "B",
+          "text": "The force of static friction on the box will be equal to $F$."
+        },
+        {
+          "label": "C",
+          "text": "The box will begin sliding to the left."
+        },
+        {
+          "label": "D",
+          "text": "The box will begin sliding to the right."
+        }
+      ],
+      "answer": "A",
+      "solution": "The force of static friction can adopt any value less than the maximum possible value that will keep the box at rest. Since the applied force is equal to $\\frac{F}{2}$, the static friction force only needs to be $\\frac{F}{2}$ to keep the box at rest."
+    },
+    {
+      "number": 9,
+      "page": 8,
+      "stem": "A 10 kg box is at rest on a rough, horizontal surface. The box is pushed to the right by a force of 20 N, pushed to the left by a force of 80 N, and remains at rest. What is the minimum value of the coefficient of static friction between the box and the surface?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.2"
+        },
+        {
+          "label": "B",
+          "text": "0.6"
+        },
+        {
+          "label": "C",
+          "text": "0.8"
+        },
+        {
+          "label": "D",
+          "text": "1.0"
+        }
+      ],
+      "answer": "B",
+      "solution": "The box is not accelerating, so the net force exerted on the box is zero. Applying Newton's second law for the box yields:\n\n$F_{\\mathrm{net}} = 0$\n\n$(20\\ \\mathrm{N}) - (80\\ \\mathrm{N}) + \\mu_{s}F_{N} = 0$\n\n$\\mu_{s}F_{N} = 60\\ \\mathrm{N}$\n\n$\\mu_{s} = \\frac{60\\ \\mathrm{N}}{F_{N}}$\n\nSince the box is not accelerating vertically, the normal force is equal to the weight of the box.\n\n$\\mu_{s} = \\frac{60\\ \\mathrm{N}}{mg} = \\frac{60\\ \\mathrm{N}}{100\\ \\mathrm{N}} = 0.6$"
+    }
+  ]
+}

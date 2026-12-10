@@ -3,7 +3,11 @@ fastapi>=0.110
 uvicorn[standard]>=0.27
 python-multipart>=0.0.9
 python-dotenv>=1.0
+# Offline seeding only: reading the PDF a bank was extracted from.
 pymupdf>=1.24
+# Re-cutting a figure from its source, in the browser's zoom / crop viewer.
+# Without it everything else still works; only that one feature is unavailable.
+pillow>=10.0
 
 # Application state (accounts, saved papers, sharing) lives in SQLite, which is
 # part of the standard library -- no extra package needed.

@@ -60,13 +60,17 @@ TAXONOMIES = {
             ]},
         ],
     },
+    # Source of truth: data/imports/ap1-taxonomy-2024.json (the 2024 CED).
+    # Keep the two in step -- this dictionary is what a fresh install gets.
     "ap1": {
         "course": "AP Physics 1",
         "units": [
             {"id": 1, "title": "Kinematics", "topics": [
-                {"id": "1.1", "title": "Position, Velocity, and Acceleration"},
-                {"id": "1.2", "title": "Representations of Motion"},
-                {"id": "1.3", "title": "Motion in Two Dimensions"},
+                {"id": "1.1", "title": "Scalars and Vectors in One Dimension"},
+                {"id": "1.2", "title": "Displacement, Velocity, and Acceleration"},
+                {"id": "1.3", "title": "Representing Motion"},
+                {"id": "1.4", "title": "Reference Frames and Relative Motion"},
+                {"id": "1.5", "title": "Vectors and Motion in Two Dimensions"},
             ]},
             {"id": 2, "title": "Force and Translational Dynamics", "topics": [
                 {"id": "2.1", "title": "Systems and Center of Mass"},
@@ -75,10 +79,9 @@ TAXONOMIES = {
                 {"id": "2.4", "title": "Newton's First Law"},
                 {"id": "2.5", "title": "Newton's Second Law"},
                 {"id": "2.6", "title": "Gravitational Force"},
-                {"id": "2.7", "title": "Friction"},
+                {"id": "2.7", "title": "Kinetic and Static Friction"},
                 {"id": "2.8", "title": "Spring Forces"},
-                {"id": "2.9", "title": "Resistive Forces"},
-                {"id": "2.10", "title": "Circular Motion"},
+                {"id": "2.9", "title": "Circular Motion"},
             ]},
             {"id": 3, "title": "Work, Energy, and Power", "topics": [
                 {"id": "3.1", "title": "Translational Kinetic Energy"},
@@ -98,29 +101,28 @@ TAXONOMIES = {
                 {"id": "5.2", "title": "Connecting Linear and Rotational Motion"},
                 {"id": "5.3", "title": "Torque"},
                 {"id": "5.4", "title": "Rotational Inertia"},
-                {"id": "5.5", "title": "Rotational Equilibrium"},
+                {"id": "5.5", "title": "Rotational Equilibrium and Newton's First Law in Rotational Form"},
                 {"id": "5.6", "title": "Newton's Second Law in Rotational Form"},
             ]},
             {"id": 6, "title": "Energy and Momentum of Rotating Systems", "topics": [
                 {"id": "6.1", "title": "Rotational Kinetic Energy"},
                 {"id": "6.2", "title": "Torque and Work"},
-                {"id": "6.3", "title": "Angular Momentum"},
+                {"id": "6.3", "title": "Angular Momentum and Angular Impulse"},
                 {"id": "6.4", "title": "Conservation of Angular Momentum"},
                 {"id": "6.5", "title": "Rolling"},
+                {"id": "6.6", "title": "Motion of Orbiting Satellites"},
             ]},
             {"id": 7, "title": "Oscillations", "topics": [
-                {"id": "7.1", "title": "Defining Simple Harmonic Motion"},
+                {"id": "7.1", "title": "Defining Simple Harmonic Motion (SHM)"},
                 {"id": "7.2", "title": "Frequency and Period of SHM"},
                 {"id": "7.3", "title": "Representing and Analyzing SHM"},
-                {"id": "7.4", "title": "Energy of SHM"},
-                {"id": "7.5", "title": "Simple and Physical Pendulums"},
+                {"id": "7.4", "title": "Energy of Simple Harmonic Oscillators"},
             ]},
             {"id": 8, "title": "Fluids", "topics": [
-                {"id": "8.1", "title": "Density"},
+                {"id": "8.1", "title": "Internal Structure and Density"},
                 {"id": "8.2", "title": "Pressure"},
-                {"id": "8.3", "title": "Fluids and Free-Body Diagrams"},
-                {"id": "8.4", "title": "Buoyancy"},
-                {"id": "8.5", "title": "Fluid Dynamics"},
+                {"id": "8.3", "title": "Fluids and Newton's Laws"},
+                {"id": "8.4", "title": "Fluids and Conservation Laws"},
             ]},
         ],
     },
@@ -208,9 +210,9 @@ SAMPLES = {
         "source": {"doc": "SAMPLE"},
     },
     "ap1": {
-        "id": "AP1-U1-1.3-Q1",
+        "id": "AP1-U1-1.5-Q1",
         "unit": 1, "unit_title": "Kinematics",
-        "topic": "1.3", "topic_title": "Motion in Two Dimensions",
+        "topic": "1.5", "topic_title": "Vectors and Motion in Two Dimensions",
         "additional_topics": [],
         "number": 1, "qtype": "mcq",
         "stem": "A ball is launched horizontally at $12\\ \\mathrm{m/s}$ from a cliff "

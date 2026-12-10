@@ -3,6 +3,7 @@ import * as author from "./author.js";
 import * as browse from "./browse.js";
 import * as compose from "./compose.js";
 import * as courses from "./courses.js";
+import * as imageview from "./imageview.js";
 import * as papersView from "./papers.js";
 import * as recycleView from "./recycle.js";
 import * as usersView from "./users.js";
@@ -36,6 +37,9 @@ async function boot() {
   // The account decides which tabs exist, so resolve it before anything else.
   const user = await session.initSession({ onChanged: () => location.reload() });
   session.installAccountMenu();
+  // Figures are zoomable from every view at once: one listener on the document
+  // is why browse, compose, authoring and the editor all get it for free.
+  imageview.init();
   const manager = session.canManage();
   document.querySelectorAll(".manager-only").forEach(el => { el.hidden = !manager; });
   const signOut = document.getElementById("sign-out");

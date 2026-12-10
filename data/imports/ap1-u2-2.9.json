@@ -1,0 +1,280 @@
+{
+  "course": "ap1",
+  "topic": "2.9",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ2.9",
+    "title": "AP Physics 1 — Topic Questions 2.9 (Scoring Guide)",
+    "file": "SG_TQ2.9-20261209-080402-9306fdd7-2f6d-4ffa-97a9-d5acc33de202.pdf",
+    "pages": 9
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u2_29_q1.png}\n\nA sled slides along a vertical circular track of radius $r$, as shown. There is negligible friction between the sled and the track. At the bottommost point of the track, the sled has speed $v_{b}$. Which of the following graphs best show the normal force exerted by the track on the sled at the bottommost point of the track as a function of $v_{b}$?",
+      "images": [
+        {
+          "file": "ap1_u2_29_q1.png",
+          "rel": "media/ap1_u2_29_q1.png",
+          "width": 0.46
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.21\\linewidth]{media/ap1_u2_29_q1a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.21\\linewidth]{media/ap1_u2_29_q1b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.21\\linewidth]{media/ap1_u2_29_q1c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.21\\linewidth]{media/ap1_u2_29_q1d.png}"
+        }
+      ],
+      "answer": "D",
+      "solution": "Applying Newton's second law to an object undergoing centripetal acceleration yields:\n\n$\\Sigma F = ma_{c}$\n\n$F_{N} - mg = \\frac{mv_{b}^{2}}{r}$\n\n$F_{N} = \\frac{mv_{b}^{2}}{r} + mg$\n\nTherefore, the normal force starts at a nonzero value and then increases proportional to $v_{b}^{2}$."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "An object of mass $m$ travels in a horizontal circular path of radius $r$ at constant speed. The object's period of revolution is $T$. What is the centripetal acceleration of the object?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero"
+        },
+        {
+          "label": "B",
+          "text": "$g$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{4\\pi^{2}r}{T^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{2\\pi r}{T^{2}}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "The tangential velocity is the distance traveled in one revolution divided by the period: $v = \\frac{2\\pi r}{T}$. This can then be substituted into the equation for centripetal acceleration: $a_{c} = \\frac{v^{2}}{r} = \\frac{\\left(\\frac{2\\pi r}{T}\\right)^{2}}{r} = \\frac{4\\pi^{2}r}{T^{2}}$"
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.74\\linewidth]{media/ap1_u2_29_q3.png}\n\nOne end of a string is held in place and the other end of the string is attached to a disk. The disk can be set in motion and travel in a circular path with constant speed along a horizontal surface. A force sensor with negligible mass is attached to the string, as shown in the figure. There is negligible friction between both the disk and force sensor and the surface. A student sketches the graph shown of the force measured by the force sensor for several values of the speed. Is the student's sketch accurate? Why or why not?",
+      "images": [
+        {
+          "file": "ap1_u2_29_q3.png",
+          "rel": "media/ap1_u2_29_q3.png",
+          "width": 0.74
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the centripetal force increases proportionally with the speed."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because centripetal force increases proportional to the square of the speed."
+        },
+        {
+          "label": "C",
+          "text": "No, because the force should increase linearly with speed."
+        },
+        {
+          "label": "D",
+          "text": "No, because the force would decrease as speed increases."
+        }
+      ],
+      "answer": "B",
+      "solution": "The centripetal force is described by $F_{c} = \\frac{mv^{2}}{r}$. The graph correctly shows the force increasing proportional to the square of the speed."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "A satellite orbits Earth in a circle of radius $R$ with speed $v$. The satellite is then moved into a new circular orbit with radius $3R$. What tangential speed must the satellite have in order to maintain the new orbit?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{v}{9}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\sqrt{3}v$"
+        },
+        {
+          "label": "C",
+          "text": "$3v$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{v}{\\sqrt{3}}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "The only force on the satellite is the gravitational force from Earth. Combining the law of universal gravitation and Newton's second law for an object undergoing centripetal acceleration yields:\n\n$\\Sigma F = ma_{c}$\n\n$F_{g} = m\\frac{v^{2}}{r}$\n\n$\\frac{GMm}{r^{2}} = \\frac{mv^{2}}{r}$\n\n$v = \\sqrt{\\frac{GM}{r}}$\n\nThis result shows that the speed is inversely proportional to the square root of the orbit's radius. Increasing the distance from Earth's center from $R$ to $3R$ increases the radius of the orbit by a factor of 3. Therefore, if the distance is increased by a factor of 3, the speed will change by a factor of $\\frac{1}{\\sqrt{3}}$."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u2_29_q5.png}\n\nA cart is moving along a horizontal circular track. At the instant shown, the cart is moving to the right and its speed is increasing. A student claims that the net force on the cart is directed toward the center of the track. Is the claim correct? Why or why not?",
+      "images": [
+        {
+          "file": "ap1_u2_29_q5.png",
+          "rel": "media/ap1_u2_29_q5.png",
+          "width": 0.36
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the centripetal force always points toward the center of the circular motion."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the speed of the cart is increasing so there must be a nonzero net force."
+        },
+        {
+          "label": "C",
+          "text": "No, because the cart has both a tangential acceleration parallel to the track and a centripetal acceleration perpendicular to the track."
+        },
+        {
+          "label": "D",
+          "text": "No, because the speed is increasing and therefore the net force is directed to the right."
+        }
+      ],
+      "answer": "C",
+      "solution": "The cart is moving in a circle, so there is a centripetal force exerted radially toward the center of the circle. The tangential speed of the cart is increasing, so there must also be a force in the direction of the cart's motion. The net force is the vector sum of these two forces, which will be directed between the radial and tangential directions."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u2_29_q6.png}\n\nA penny of mass $m$ is revolving at the edge of a spinning turntable of radius $r$, as shown. The penny has a constant tangential speed $v$, which is the maximum speed the penny can have without slipping. Which of the following is a correct expression for the coefficient of static friction, $\\mu_{s}$, between the penny and the turntable?",
+      "images": [
+        {
+          "file": "ap1_u2_29_q6.png",
+          "rel": "media/ap1_u2_29_q6.png",
+          "width": 0.42
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{v^{2}}{rg}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{v^{2}}{mrg}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{mv^{2}}{rg}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{v^{2}}{r}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "The net force responsible for the penny's circular motion is the force of static friction. Applying Newton's second law and the acceleration of an object in circular motion yields:\n\n$ma_{c} = F_{f,s}$\n\n$m\\frac{v^{2}}{r} = \\mu_{s}F_{N}$\n\nSince the penny is on a horizontal surface that is not accelerating vertically, the normal force is equal to the gravitational force on the penny.\n\n$m\\frac{v^{2}}{r} = \\mu_{s}mg$\n\n$\\mu_{s} = \\frac{v^{2}}{rg}$"
+    },
+    {
+      "number": 7,
+      "page": 7,
+      "stem": "A satellite of mass $m_{s}$ is in a circular orbit at a height $h$ above the surface of Earth, which has a mass $M_{E}$ and a radius $R_{E}$. What is the period of the satellite's orbit?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$2\\pi\\sqrt{\\frac{R_{E}^{3}}{Gm_{s}}}$"
+        },
+        {
+          "label": "B",
+          "text": "$2\\pi\\sqrt{\\frac{R_{E}^{3}}{GM_{E}}}$"
+        },
+        {
+          "label": "C",
+          "text": "$2\\pi\\sqrt{\\frac{(R_{E} + h)^{3}}{Gm_{s}}}$"
+        },
+        {
+          "label": "D",
+          "text": "$2\\pi\\sqrt{\\frac{(R_{E} + h)^{3}}{GM_{E}}}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "The period of an object in circular motion is defined as $T = \\frac{2\\pi r}{v}$, where $r$ is the radius of the circular motion and $v$ is the speed. In this situation, the radius of the satellite's circular motion is the distance between the satellite and the center of Earth: $R_{E} + h$. To find the speed, Newton's second law can be combined with the definition for the centripetal acceleration:\n\n$\\Sigma F = ma_{c}$\n\n$F_{g} = m\\frac{v^{2}}{r}$\n\n$\\frac{GM_{E}m_{s}}{r^{2}} = \\frac{m_{s}v^{2}}{r}$\n\n$v = \\sqrt{\\frac{GM_{E}}{r}} = \\sqrt{\\frac{GM_{E}}{(R_{E} + h)}}$\n\nSubstituting this expression of $v$ into the expression for $T$ yields $T = \\frac{2\\pi(R_{E} + h)}{\\sqrt{\\frac{GM_{E}}{(R_{E} + h)}}} = 2\\pi\\sqrt{\\frac{(R_{E} + h)^{3}}{GM_{E}}}$."
+    },
+    {
+      "number": 8,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.59\\linewidth]{media/ap1_u2_29_q8.png}\n\nThree wheels are arranged as shown in the diagram. Wheel B has radius $R$ and period $T_{B}$. Wheel A has radius $\\frac{2R}{3}$, and Wheel C has a radius $\\frac{R}{4}$. The wheels turn each other without slipping. Which of the following correctly relates the period $T_{A}$ of Wheel A to the period $T_{C}$ of Wheel C?",
+      "images": [
+        {
+          "file": "ap1_u2_29_q8.png",
+          "rel": "media/ap1_u2_29_q8.png",
+          "width": 0.59
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$T_{A} = \\frac{3}{8}T_{C}$"
+        },
+        {
+          "label": "B",
+          "text": "$T_{A} = \\frac{2}{3}T_{C}$"
+        },
+        {
+          "label": "C",
+          "text": "$T_{A} = T_{C}$"
+        },
+        {
+          "label": "D",
+          "text": "$T_{A} = \\frac{8}{3}T_{C}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "The period is related to the radius and the tangential speed by $T = \\frac{2\\pi r}{v}$. Therefore, $T_{A} = \\frac{2}{3}T_{B}$ and $T_{C} = \\frac{1}{4}T_{B}$. Combining these yields $T_{A} = \\frac{8}{3}T_{C}$."
+    },
+    {
+      "number": 9,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_29_q9.png}\n\nA motor swings a ball on a string in a vertical circle such that the tension in the string is constant throughout the ball's motion. Which of the following correctly indicates at which point the ball has the greatest speed and provides a valid justification?",
+      "images": [
+        {
+          "file": "ap1_u2_29_q9.png",
+          "rel": "media/ap1_u2_29_q9.png",
+          "width": 0.33
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "At the topmost point, because the tension force and gravitational force are both directed toward the center of the ball's motion."
+        },
+        {
+          "label": "B",
+          "text": "At the topmost point, because the net force on the ball is zero."
+        },
+        {
+          "label": "C",
+          "text": "At the bottommost point, because the tension offsets the gravitational force."
+        },
+        {
+          "label": "D",
+          "text": "At the bottommost point, because the net force on the ball is a maximum."
+        }
+      ],
+      "answer": "A",
+      "solution": "The tension is constant in magnitude, so at the topmost point, where the tension and the gravitational force are in the same direction, the net force on the ball is a maximum. The net force is proportional to the speed squared, so ball will have the largest speed where the net force is greatest."
+    }
+  ]
+}

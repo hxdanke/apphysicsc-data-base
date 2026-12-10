@@ -1,0 +1,287 @@
+{
+  "course": "ap1",
+  "topic": "3.2",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ3.2",
+    "title": "AP Physics 1 — Topic Questions 3.2 (Scoring Guide)",
+    "file": "SG_TQ3.2-20261209-080521-aa036d31-dd9f-4240-b944-d812a2533920.pdf",
+    "pages": 9
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u3_32_q1.png}\n\nOne end of a rod of negligible mass is attached to a block and the other end is attached to a pivot. Initially, the block is held in place with the rod horizontal. The block is then released and swings down through its lowest point, as shown, before swinging back up again. Frictional forces are negligible. Which of the following statements correctly indicate the work done on the block while it is swinging down?",
+      "images": [
+        {
+          "file": "ap1_u3_32_q1.png",
+          "rel": "media/ap1_u3_32_q1.png",
+          "width": 0.31
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Work is done only by the tension force from the rod."
+        },
+        {
+          "label": "B",
+          "text": "Work is done only by the gravitational force."
+        },
+        {
+          "label": "C",
+          "text": "Work is done by a combination of the tension force and the gravitational force."
+        },
+        {
+          "label": "D",
+          "text": "No work is done on the block."
+        }
+      ],
+      "answer": "B",
+      "solution": "Work is done by forces that have components parallel to the displacement of the object. The gravitational force is exerted downward, and the displacement of the block has a downward component during its motion. The tension force is always perpendicular to the motion of the block, so has no component parallel to the block's displacement at any time and therefore does not do work on the block."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.61\\linewidth]{media/ap1_u3_32_q2.png}\n\nA box of mass 0.5 kg with a fan attached to its top is moving to the right when it reaches a ramp, as shown. As the box slides up the ramp a distance of 4.0 m, the fan exerts a 0.5 N force opposite the direction of the box's motion. The box momentarily comes to rest at the top of the ramp, at a height of 1.0 m above its starting point. There is negligible friction between the box and the ramp. What is the total work done on the box as it slides up the ramp?",
+      "images": [
+        {
+          "file": "ap1_u3_32_q2.png",
+          "rel": "media/ap1_u3_32_q2.png",
+          "width": 0.61
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$-7.0$ J"
+        },
+        {
+          "label": "B",
+          "text": "$-5.0$ J"
+        },
+        {
+          "label": "C",
+          "text": "$-3.0$ J"
+        },
+        {
+          "label": "D",
+          "text": "$-2.0$ J"
+        }
+      ],
+      "answer": "A",
+      "solution": "Both the fan and the gravitational force do work on the box. The work done by the fan can be found using $W_{\\mathrm{fan}} = F_{\\parallel}d = -(0.5\\ \\mathrm{N})(4.0\\ \\mathrm{m}) = -2\\ \\mathrm{J}$, where the negative sign indicates that the force is opposite the displacement. Similarly, the work done by the gravitational force is $W_{g} = F_{\\parallel}d = -(mg)h$.\n\n$W_{g} = -((0.5\\ \\mathrm{kg})(10\\ \\mathrm{m/s}^{2}))(1.0\\ \\mathrm{m}) = -5\\ \\mathrm{J}$.\n\nBecause the gravitational force is opposite the vertical displacement, the work done by the gravitational force is also negative. The total work is the sum of the work done by the fan and the work done by the gravitational force: $-2\\ \\mathrm{J} + (-5\\ \\mathrm{J}) = -7\\ \\mathrm{J}$."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u3_32_q3.png}\n\nA force is exerted on a block as the block slides across a horizontal surface. The graph shows the magnitude of the force as a function of the block's position. The total amount of work done on the block by the force during the interval shown in the graph is most nearly",
+      "images": [
+        {
+          "file": "ap1_u3_32_q3.png",
+          "rel": "media/ap1_u3_32_q3.png",
+          "width": 0.49
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "15 J"
+        },
+        {
+          "label": "B",
+          "text": "11 J"
+        },
+        {
+          "label": "C",
+          "text": "3.7 J"
+        },
+        {
+          "label": "D",
+          "text": "3.3 J"
+        }
+      ],
+      "answer": "B",
+      "solution": "The work is equal to the area bound by the line and the horizontal axis on a force-position graph."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u3_32_q4.png}\n\nA force of magnitude $F$ is exerted on a block along a horizontal surface over a distance $d$, doing work $W_{1}$. The force is exerted at an angle of $30^{\\circ}$ above horizontal and there is negligible friction between the block and the surface. Another force of magnitude $F$ pushes an identical block along the same surface over a distance $d$, but the force is exerted at an angle of $60^{\\circ}$ above the horizontal. This second force does work $W_{2}$. What is the ratio $W_{1}:W_{2}$?",
+      "images": [
+        {
+          "file": "ap1_u3_32_q4.png",
+          "rel": "media/ap1_u3_32_q4.png",
+          "width": 0.53
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\sqrt{3}:1$"
+        },
+        {
+          "label": "B",
+          "text": "$1:1$"
+        },
+        {
+          "label": "C",
+          "text": "$1:\\sqrt{3}$"
+        },
+        {
+          "label": "D",
+          "text": "$1:2$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Work is defined as $W = F_{\\parallel}d = Fd\\cos\\theta$ where $\\theta$ is the angle between the direction of the force and the displacement. The force and displacement are the same for both blocks, so the ratio will only depend on the angles. The work for each block is proportional to the cosine of the angle. Therefore,\n\n$W_{1}:W_{2} = \\cos 30^{\\circ}:\\cos 60^{\\circ} = \\frac{\\sqrt{3}}{2}:\\frac{1}{2} = \\sqrt{3}:1$."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "In an experiment, a horizontal force is exerted on a cart as it moves along a straight, horizontal track with negligible friction. Several trials are performed, and in each trial the total work done on the cart is the same, but the magnitude $F$ of the applied force and the distance $d$ that the cart is pushed are varied. Which of the following graphs best represents how $F$ depends on $d$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u3_32_q5a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u3_32_q5b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u3_32_q5c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u3_32_q5d.png}"
+        }
+      ],
+      "answer": "A",
+      "solution": "Work is $W = Fd$ when the force is parallel to the displacement. In this case, the work is constant across trials, so the force can be expressed in terms of the distance as $F = \\frac{W}{d}$. Therefore, because $W$ is constant, $F$ is inversely proportional to $d$. This graph correctly shows an inverse proportionality."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.64\\linewidth]{media/ap1_u3_32_q6.png}\n\nBoxes X and Y are pushed horizontally the same distance by forces with varying magnitudes. The magnitudes of the forces exerted on each box as a function of their positions are shown in the graph. What is the ratio $W_{X}:W_{Y}$ of the work done on each box by the forces?",
+      "images": [
+        {
+          "file": "ap1_u3_32_q6.png",
+          "rel": "media/ap1_u3_32_q6.png",
+          "width": 0.64
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$1:1$"
+        },
+        {
+          "label": "B",
+          "text": "$1:2$"
+        },
+        {
+          "label": "C",
+          "text": "$1:3$"
+        },
+        {
+          "label": "D",
+          "text": "$1:4$"
+        }
+      ],
+      "answer": "C",
+      "solution": "The work is equal to the area under the force versus position graph of each object. Therefore, the ratio of the amounts of work done on each box is equal to the ratio of the area under the lines.\n\n$W_{X} = \\frac{1}{2}(1\\ \\mathrm{N})(1\\ \\mathrm{m}) = 0.5\\ \\mathrm{J}$\n\n$W_{Y} = \\frac{1}{2}(1\\ \\mathrm{N})(1\\ \\mathrm{m}) + (1\\ \\mathrm{N})(1\\ \\mathrm{m}) = 1.5\\ \\mathrm{J}$\n\n$W_{X}:W_{Y} = 0.5:1.5 = 1:3$"
+    },
+    {
+      "number": 7,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.68\\linewidth]{media/ap1_u3_32_q7.png}\n\nA person is standing on a skateboard that is initially at rest, as shown. The person and the skateboard have a combined mass $m$. The person then exerts an average horizontal force of magnitude $F$ on the skateboard over a distance $\\Delta x$. The person and skateboard then travel up a ramp until they reach a flat section at height $h$ with speed $v$. Frictional forces are negligible. Which of the following comparisons must be true?",
+      "images": [
+        {
+          "file": "ap1_u3_32_q7.png",
+          "rel": "media/ap1_u3_32_q7.png",
+          "width": 0.68
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F\\Delta x = mgh$"
+        },
+        {
+          "label": "B",
+          "text": "$F\\Delta x > mgh$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{1}{2}mv^{2} = mgh$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{1}{2}mv^{2} > mgh$"
+        }
+      ],
+      "answer": "B",
+      "solution": "The person does an amount of work equal to $F\\Delta x$ on the skateboard. As the skateboard goes up the ramp, the gravitational force does negative work on the skateboard. But at the top of the ramp, the skateboard still has kinetic energy, so the amount of work done by gravity must be smaller than the amount of work done by the person on the skateboard."
+    },
+    {
+      "number": 8,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.65\\linewidth]{media/ap1_u3_32_q8.png}\n\nTwo spheres, with masses indicated in the figure, are connected by a rod with negligible mass. The rod is initially vertical, as shown on the left. The system is then rotated about its center until the rod is horizontal, as shown on the right. What is the total work done by the gravitational force on the system as it rotates from vertical to horizontal?",
+      "images": [
+        {
+          "file": "ap1_u3_32_q8.png",
+          "rel": "media/ap1_u3_32_q8.png",
+          "width": 0.65
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$-360$ J"
+        },
+        {
+          "label": "B",
+          "text": "$-60$ J"
+        },
+        {
+          "label": "C",
+          "text": "$+60$ J"
+        },
+        {
+          "label": "D",
+          "text": "$+360$ J"
+        }
+      ],
+      "answer": "C",
+      "solution": "The total work done by the gravitational force on the system is the sum of the work done on each sphere. The 7.0 kg sphere moves a vertical distance of 3.0 m in the same direction as the gravitational force, so the work done is positive.\n\n$W_{7.0\\ \\mathrm{kg}} = +(7.0\\ \\mathrm{kg})(10\\ \\mathrm{m/s}^{2})(3.0\\ \\mathrm{m}) = +210\\ \\mathrm{J}$.\n\nThe 5.0 kg sphere also moves a vertical distance of 3.0 m, but in the opposite direction as the gravitational force, so the work done is negative.\n\n$W_{5.0\\ \\mathrm{kg}} = -(5.0\\ \\mathrm{kg})(10\\ \\mathrm{m/s}^{2})(3.0\\ \\mathrm{m}) = -150\\ \\mathrm{J}$.\n\nTherefore, the total work done by the gravitational force is $(+210\\ \\mathrm{J}) + (-150\\ \\mathrm{J}) = +60\\ \\mathrm{J}$."
+    },
+    {
+      "number": 9,
+      "page": 9,
+      "stem": "A block accelerates from rest until it reaches a maximum speed, and then stops accelerating. Which of the following statements about the net work done on the block are correct? Assume frictional forces are negligible.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The net work on the block is non-zero the entire time."
+        },
+        {
+          "label": "B",
+          "text": "Non-zero net work is being done on the block only when it is accelerating."
+        },
+        {
+          "label": "C",
+          "text": "Non-zero net work is being done on the block only when it is moving with constant speed."
+        },
+        {
+          "label": "D",
+          "text": "Non-zero net work could be done on the block either when it is accelerating or when it is moving with constant speed, depending on the values of the block's mass, acceleration, and maximum speed."
+        }
+      ],
+      "answer": "B",
+      "solution": "When an object's kinetic energy is changing, net work is being done on the object. Since the block's kinetic energy is changing only while the block is accelerating, net work is only done while the block is accelerating."
+    }
+  ]
+}

@@ -17,8 +17,8 @@ if str(ROOT) not in sys.path:
 #: must all be listed here.
 SERVER_MODULES = (
     "server.courses", "server.bank", "server.recycle", "server.blocks",
-    "server.latex", "server.papers", "server.appdb", "server.auth",
-    "server.appapi", "server.main",
+    "server.latex", "server.imaging", "server.papers", "server.appdb",
+    "server.auth", "server.appapi", "server.main",
 )
 
 

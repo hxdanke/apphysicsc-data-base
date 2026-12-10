@@ -249,6 +249,12 @@ export function openWholeEditor(q, onSaved) {
         });
         if (seq !== requestSeq) return;             // a newer edit won
         compileOk = !!res.ok;
+        if (res.unavailable) {
+          // No TeX engine on the server: nothing was rejected, and blanking the
+          // preview would look exactly like "your LaTeX is broken".
+          setStatus(String(res.log || "PDF check unavailable - no TeX engine on this server."), false);
+          return;
+        }
         if (!res.ok) {
           preview.innerHTML = "";
           preview.classList.add("blank");
@@ -419,7 +425,11 @@ export function openMathPopup({ q, fieldKey, idx, anchorEl, commit }) {
       close();
       return;
     }
-    if (!res.ok) {
+    if (res.unavailable) {
+      // Unchecked, not rejected: keep the edit rather than silently throwing it
+      // away because a tool is missing.
+      toast("Saved - no TeX engine, so the formula was not checked");
+    } else if (!res.ok) {
       toast("Cannot compile — reverted to original");
       close();
       return;

@@ -184,6 +184,17 @@ export const api = {
     return request("/api/activity?" + qs.toString());
   },
 
+  // ---- figures ----
+  /** Source size and the current crop, for the zoom / crop viewer. */
+  imageMeta: (path) => request("/api/images/meta?path=" + encodeURIComponent(path)),
+  cropImage: (path, crop) => request("/api/images/crop", {
+    method: "POST", headers: JSON_HEADERS, body: JSON.stringify({ path, crop }),
+  }),
+  /** Put the whole picture back (the crop is measured on the source). */
+  resetImageCrop: (path) => request("/api/images/crop/reset", {
+    method: "POST", headers: JSON_HEADERS, body: JSON.stringify({ path }),
+  }),
+
   // ---- saved papers ----
   drafts: () => request("/api/paper-drafts?" + cq()),
   saveDraft: (body) => request("/api/paper-drafts", {

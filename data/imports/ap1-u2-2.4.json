@@ -1,0 +1,317 @@
+{
+  "course": "ap1",
+  "topic": "2.4",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ2.4",
+    "title": "AP Physics 1 — Topic Questions 2.4 (Scoring Guide)",
+    "file": "SG_TQ2.4-20261209-080140-8995e468-cbcb-412a-889e-bb9b59c07174.pdf",
+    "pages": 9
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.74\\linewidth]{media/ap1_u2_24_q1.png}\n\nAn astronaut jumps from the surface of the Moon and follows the path shown by the dashed line. At Point P, the astronaut is at the highest point in the path. Air resistance is negligible. Is the astronaut in equilibrium? Why or why not?",
+      "images": [
+        {
+          "file": "ap1_u2_24_q1.png",
+          "rel": "media/ap1_u2_24_q1.png",
+          "width": 0.74
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the astronaut only has a constant horizontal velocity."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the astronaut's vertical velocity is instantaneously zero."
+        },
+        {
+          "label": "C",
+          "text": "No, because the astronaut has a component of velocity in the horizontal direction."
+        },
+        {
+          "label": "D",
+          "text": "No, because there is a downward net force on the astronaut."
+        }
+      ],
+      "answer": "D",
+      "solution": "The downward force of gravity is always present so the astronaut is not in equilibrium in the vertical direction at any point in its motion."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_24_q2.png}\n\nA person holds a string that is attached to a box. The person allows the box to move straight downward at a constant speed $v$, as shown. The weight of the box is 5 N. Which of the following claims about the tension in the string is correct?",
+      "images": [
+        {
+          "file": "ap1_u2_24_q2.png",
+          "rel": "media/ap1_u2_24_q2.png",
+          "width": 0.27
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The tension must be zero."
+        },
+        {
+          "label": "B",
+          "text": "The tension must be less than 5 N but greater than zero."
+        },
+        {
+          "label": "C",
+          "text": "The tension must be equal to 5 N."
+        },
+        {
+          "label": "D",
+          "text": "The tension must be greater than 5 N."
+        }
+      ],
+      "answer": "C",
+      "solution": "The box moves at constant velocity, so the net force on the box is zero. This means the tension and the box's weight must be balanced, so both have a magnitude of 5.0 N."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_24_q3.png}\n\nA box moves with constant speed to the right along a horizontal surface with negligible friction. Two forces, with magnitudes $F_{1}$ and $F_{2}$, are exerted on the box at angles $\\theta_{1}$ and $\\theta_{2}$, respectively, as shown. Which of the following is a correct expression for $F_{1}$ in terms of $F_{2}$?",
+      "images": [
+        {
+          "file": "ap1_u2_24_q3.png",
+          "rel": "media/ap1_u2_24_q3.png",
+          "width": 0.49
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{1} = F_{2}\\left(\\frac{\\sin\\theta_{2}}{\\cos\\theta_{1}}\\right)$"
+        },
+        {
+          "label": "B",
+          "text": "$F_{1} = F_{2}\\left(\\frac{\\cos\\theta_{2}}{\\sin\\theta_{1}}\\right)$"
+        },
+        {
+          "label": "C",
+          "text": "$F_{1} = F_{2}\\left(\\frac{\\sin\\theta_{2}}{\\sin\\theta_{1}}\\right)$"
+        },
+        {
+          "label": "D",
+          "text": "$F_{1} = F_{2}\\left(\\frac{\\cos\\theta_{2}}{\\cos\\theta_{1}}\\right)$"
+        }
+      ],
+      "answer": "A",
+      "solution": "The box is moving with constant speed, which means zero acceleration. Therefore, the net force must be zero and the horizontal components of the applied forces must be equal in magnitude. The horizontal component of $F_{1}$ is $F_{1}\\cos\\theta_{1}$ and the horizontal component of $F_{2}$ is $F_{2}\\sin\\theta_{2}$. Setting them equal yields: $F_{1}\\cos\\theta_{1} = F_{2}\\sin\\theta_{2}$, $F_{1} = F_{2}\\left(\\frac{\\sin\\theta_{2}}{\\cos\\theta_{1}}\\right)$"
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.61\\linewidth]{media/ap1_u2_24_q4.png}\n\nTwo applied forces are exerted on a box that slides along a flat surface with negligible friction. The force on the right is at an angle $\\theta$ to the horizontal, as shown. The box is initially moving to the right at a constant velocity. The angle $\\theta$ is then slowly decreased, but the magnitudes of the applied forces remain constant. Which of the following correctly describes the motion of the box as the angle is decreased?",
+      "images": [
+        {
+          "file": "ap1_u2_24_q4.png",
+          "rel": "media/ap1_u2_24_q4.png",
+          "width": 0.61
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The velocity of the box remains constant because the sum of all the forces on the box remains constant."
+        },
+        {
+          "label": "B",
+          "text": "The velocity of the box remains constant because the horizontal components of the forces do not change."
+        },
+        {
+          "label": "C",
+          "text": "The velocity of the box changes because the sum of the vertical components of the forces no longer equals zero."
+        },
+        {
+          "label": "D",
+          "text": "The velocity of the box changes because the sum of the horizontal components of the forces no longer equals zero."
+        }
+      ],
+      "answer": "D",
+      "solution": "As the angle is decreased, the magnitude of the horizontal component of the force increases. The sum of all the forces in the horizontal direction will no longer be balanced, so the velocity will change."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "",
+          "Horizontal",
+          "Vertical"
+        ],
+        "rows": [
+          [
+            "A",
+            "No change",
+            "No change"
+          ],
+          [
+            "B",
+            "No change",
+            "Increasing downward"
+          ],
+          [
+            "C",
+            "Decreasing",
+            "No change"
+          ],
+          [
+            "D",
+            "Decreasing",
+            "Increasing downward"
+          ]
+        ]
+      },
+      "stem": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u2_24_q5.png}\n\nAt the instant shown, a paper airplane is moving horizontally to the right. The air exerts two independent forces on the plane: an upward lift force with magnitude less than the plane's weight and a resistive drag force. Which of the following correctly describes the change in velocity, if any, of the plane in the horizontal and vertical directions at this instant?",
+      "images": [
+        {
+          "file": "ap1_u2_24_q5.png",
+          "rel": "media/ap1_u2_24_q5.png",
+          "width": 0.5
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "D",
+      "solution": "There are unbalanced forces in both directions, so the velocity will be changing in both directions. Because of gravity, the downward velocity will increase. Because of air resistance, the horizontal velocity will decrease."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "A puck slides freely across the horizontal surface of a frozen pond with negligible friction. Which of the following is true of the motion of the puck?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The puck will slide with a constant nonzero acceleration."
+        },
+        {
+          "label": "B",
+          "text": "The puck will slide with a decreasing acceleration."
+        },
+        {
+          "label": "C",
+          "text": "The puck will slide with an increasing acceleration."
+        },
+        {
+          "label": "D",
+          "text": "The puck will slide with a constant velocity."
+        }
+      ],
+      "answer": "D",
+      "solution": "The net force on the puck is zero and therefore the acceleration is zero."
+    },
+    {
+      "number": 7,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u2_24_q7.png}\n\nA string of negligible mass is attached to a box of mass $m$. With the string taut, the box sits at rest on top of a scale, as shown. The scale has a force reading of $F_{N}$. Which of the following must be a correct equation for the magnitude $F_{T}$ of the tension in the string?",
+      "images": [
+        {
+          "file": "ap1_u2_24_q7.png",
+          "rel": "media/ap1_u2_24_q7.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{T} = F_{N} + mg$"
+        },
+        {
+          "label": "B",
+          "text": "$F_{T} = F_{N}$"
+        },
+        {
+          "label": "C",
+          "text": "$F_{T} = mg$"
+        },
+        {
+          "label": "D",
+          "text": "$F_{T} = mg - F_{N}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "The box is in equilibrium, so the forces on the box must be balanced. The sum of the upward tension in the string and the normal force of the scale balances the downward gravitational force: $F_{T} + F_{N} = mg$\n\nSolving for $F_{T}$ yields $F_{T} = mg - F_{N}$"
+    },
+    {
+      "number": 8,
+      "page": 8,
+      "stem": "A skydiver is falling through the air attached to a parachute. The mass of the skydiver-parachute system is $m$. The upward force of air resistance exerted on the system is given by the equation $F_{\\mathrm{air}} = Av^{2}$, where $A$ is a constant that depends on the shape of the parachute and $v$ is the speed of the system. After falling a short time, the system reaches a constant speed $v_{T}$. Which of the following is a correct expression for $v_{T}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "$\\sqrt{\\frac{g}{A}}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\sqrt{\\frac{mg}{A}}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\sqrt{\\frac{Ag}{m}}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "If the system is falling with constant speed, the net force on it must be zero. Therefore, the force from the air must be equal in magnitude to the downward gravitational force. $F_{\\mathrm{air}} = mg$\n\n$Av^{2} = mg$\n\n$v^{2} = \\frac{mg}{A}$\n\n$v = \\sqrt{\\frac{mg}{A}}$"
+    },
+    {
+      "number": 9,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u2_24_q9.png}\n\nThe diagram shows the forces exerted on an object. Which of the following correctly indicates the direction of the change in the object's velocity, and provides a valid justification?",
+      "images": [
+        {
+          "file": "ap1_u2_24_q9.png",
+          "rel": "media/ap1_u2_24_q9.png",
+          "width": 0.37
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Up and to the left, because there is a force that is directed upward and a force that is directed leftward."
+        },
+        {
+          "label": "B",
+          "text": "Up and to the left, because the sum of the magnitudes of the upward force and the leftward force are greater than the magnitude of the force down and to the right."
+        },
+        {
+          "label": "C",
+          "text": "To the left only, because the vertical components of the forces are balanced, but the horizontal components are not balanced."
+        },
+        {
+          "label": "D",
+          "text": "To the left only, because the leftward force has the greatest magnitude of the three forces."
+        }
+      ],
+      "answer": "C",
+      "solution": "The net force on the object is to the left, so the direction of the change in velocity is to the left."
+    }
+  ]
+}

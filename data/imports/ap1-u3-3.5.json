@@ -1,0 +1,294 @@
+{
+  "course": "ap1",
+  "topic": "3.5",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ3.5",
+    "title": "AP Physics 1 — Topic Questions 3.5 (Scoring Guide)",
+    "file": "SG_TQ3.5-20261209-080642-01e44a02-2c10-4e1b-bad1-6c6860836a88.pdf",
+    "pages": 8
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "A block is pushed up a ramp at a constant speed $v$. A second block of equal mass is pushed up a second, steeper ramp at the same constant speed $v$. Frictional forces between the blocks and the ramps are negligible. Why is the instantaneous power delivered to the block on the steeper ramp greater than the instantaneous power delivered to the block on the less steep ramp?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Because the component of gravity parallel to the ramp is greater on the steeper ramp"
+        },
+        {
+          "label": "B",
+          "text": "Because the block travels a greater distance on the steeper ramp"
+        },
+        {
+          "label": "C",
+          "text": "Because the magnitude of the normal force is less on the steeper ramp"
+        },
+        {
+          "label": "D",
+          "text": "Because the component of the gravitational force perpendicular to the ramp is greater on the steeper ramp"
+        }
+      ],
+      "answer": "A",
+      "solution": "Because the block is moving up the ramp at a constant speed, the force exerted up the ramp must be equal to the component of the gravitational force down the ramp.\n\n$\\Sigma F = ma$\n\n$F_{\\mathrm{push}} - mg\\sin\\theta = 0$\n\n$F_{\\mathrm{push}} = mg\\sin\\theta$\n\nThe instantaneous power delivered to the block on each ramp is equal to the magnitude of the force directed up the ramp times the speed of the block up the ramp, $P_{\\mathrm{inst}} = F_{\\parallel}v$. Since both blocks have the same speed, the block with the larger force exerted on it by the push has the greater instantaneous power. So, the instantaneous power delivered to the block on the steeper ramp is greater."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "A box of mass $m$ is initially at rest on a horizontal surface. The box is then pulled to the right and travels a distance $d$ in time $t$ with a constant acceleration. Which of the following is a correct expression for the average power delivered to the box during time $t$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{2md^{2}}{t^{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{2md^{2}}{t^{3}}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{md^{2}}{2t^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{md^{2}}{2t^{3}}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Power is defined as the change in energy per unit time. The change in energy is the work done on the box, which can be described with $W = Fd = (ma)d$. The acceleration $a$ can be expressed in terms of $d$ and $t$ using kinematics, where the initial velocity is zero:\n\n$d = \\frac{1}{2}at^{2}$\n\n$a = \\frac{2d}{t^{2}}$\n\nSubstituting this into the equation for power yields\n\n$P_{\\mathrm{avg}} = \\frac{W}{\\Delta t} = \\frac{mad}{\\Delta t} = \\frac{m\\left(\\frac{2d}{t^{2}}\\right)d}{t} = \\frac{2md^{2}}{t^{3}}$."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u3_35_q3.png}\n\nA motor-powered conveyor belt exerts a horizontal force $F$ on a box of mass $m$, as shown. The conveyor belt moves the box a distance $d$ in a time $t$. Which expression is equal to the power delivered to the box?",
+      "images": [
+        {
+          "file": "ap1_u3_35_q3.png",
+          "rel": "media/ap1_u3_35_q3.png",
+          "width": 0.51
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{mgd}{t}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{Fd}{t}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{(F - mg)d}{t}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{(F + mg)d}{t}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Power is defined as $P = \\frac{\\Delta E}{\\Delta t}$. The energy delivered to the box is the work done on the box by the force from the conveyor belt. Therefore, $P = \\frac{\\Delta E}{\\Delta t} = \\frac{W}{t} = \\frac{Fd}{t}$."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "A horizontal force is exerted on a block of mass $m$, initially at rest, causing the block to accelerate at a constant rate across a rough horizontal surface. Friction forces are negligible. After time $t$, the block has speed $v$ and has traveled a distance $x$. Which of the following is a correct expression for the average power delivered to the block during the time $t$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{mv}{t}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{mvx}{t}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{mv^{2}}{t}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{mv^{2}}{2t}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Average power is defined as $P_{\\mathrm{avg}} = \\frac{\\Delta E}{\\Delta t}$. The change in energy of the block is equal to the change in kinetic energy, which is equal to the final kinetic energy because the block started at rest. Therefore,\n\n$P_{\\mathrm{avg}} = \\frac{K_{f}}{t} = \\frac{\\frac{1}{2}mv^{2}}{t} = \\frac{mv^{2}}{2t}$."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u3_35_q5.png}\n\nIn each of the figures shown, a motor pulls identical blocks up a ramp at the same constant speed. Friction between the blocks and the ramp is negligible. Which of the following correctly compares the instantaneous power $P$ delivered by the motor at the instants shown in the figures?",
+      "images": [
+        {
+          "file": "ap1_u3_35_q5.png",
+          "rel": "media/ap1_u3_35_q5.png",
+          "width": 0.85
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$P_{1} = P_{2} = P_{3}$"
+        },
+        {
+          "label": "B",
+          "text": "$(P_{1} = P_{2}) > P_{3}$"
+        },
+        {
+          "label": "C",
+          "text": "$(P_{1} = P_{3}) > P_{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$P_{3} > P_{1} > P_{2}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "The instantaneous power is defined as $P_{\\mathrm{inst}} = F_{\\parallel}v$, where $F_{\\parallel}$ is the force exerted by the string connected to the motor. Because the blocks are moving at constant speed, the net force on each block must be zero. The only other force along the ramp is the component of the gravitational force along the ramp, $mg\\sin\\theta$, so this must also be the magnitude of the force in the string from the motor. Therefore, $P_{\\mathrm{inst}} = (mg\\sin\\theta)v$. The speeds and masses of the blocks are the same, so the relative power will only depend on the sine of the angle of the ramp. In figures 1 and 2, the angle is the same, which is larger than the angle in Figure 3."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u3_35_q6.png}\n\nFigure 1 shows the power $P_{1}$ delivered to an object over the time interval indicated which results in change in energy $\\Delta E_{1}$. Figure 2 shows the power $P_{2}$ delivered to an identical object over the same time interval which results in change in energy $\\Delta E_{2}$. Which of the following correctly compares $\\Delta E_{1}$ to $\\Delta E_{2}$, and provides a valid justification?",
+      "images": [
+        {
+          "file": "ap1_u3_35_q6.png",
+          "rel": "media/ap1_u3_35_q6.png",
+          "width": 0.53
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\Delta E_{1} < \\Delta E_{2}$, because the final power $P_{1}$ is less than the final power $P_{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\Delta E_{1} < \\Delta E_{2}$, because the slope is negative in Figure 1 and positive in Figure 2"
+        },
+        {
+          "label": "C",
+          "text": "$\\Delta E_{1} = \\Delta E_{2}$, because the area bounded by the function and the horizontal axis is the same in both graphs"
+        },
+        {
+          "label": "D",
+          "text": "$\\Delta E_{1} = \\Delta E_{2}$, because the magnitude of the slope is the same in both graphs"
+        }
+      ],
+      "answer": "C",
+      "solution": "The area bounded between a graph of power as a function of time and the horizontal axis is the total amount of energy transferred. Both graphs have the same area, so equal amounts of energy are transferred in each case."
+    },
+    {
+      "number": 7,
+      "page": 7,
+      "stem": "A rower performs four rowing trials on a lake. In each trial, the average force $F_{\\mathrm{avg}}$ that the rower exerts on the boat, the distance $d$ the boat travels, and the elapsed time $\\Delta t$ are recorded. The data for each trial are in the table. During which trial is the greatest average power delivered to the boat?",
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Rower",
+          "$F_{\\mathrm{avg}}$",
+          "$d$",
+          "$\\Delta t$"
+        ],
+        "rows": [
+          [
+            "A",
+            "200 N",
+            "40 m",
+            "40 s"
+          ],
+          [
+            "B",
+            "225 N",
+            "30 m",
+            "25 s"
+          ],
+          [
+            "C",
+            "250 N",
+            "35 m",
+            "30 s"
+          ],
+          [
+            "D",
+            "275 N",
+            "25 m",
+            "35 s"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "C",
+      "solution": "Power can be calculated as $P = \\frac{F_{\\mathrm{avg}}d}{t}$.\n\n$P = \\frac{(250\\ \\mathrm{N})(35\\ \\mathrm{m})}{(30\\ \\mathrm{s})} = 292\\ \\mathrm{W}$.\n\nThis trial has the greatest average power output of 292 Watts."
+    },
+    {
+      "number": 8,
+      "page": 7,
+      "stem": "At time $t_{1}$, a train on a horizontal track has speed $v$ and acceleration $a$. A short time later, time $t_{2}$, the train has speed $2v$ and acceleration $a$. How does the instantaneous power $P_{1}$ delivered to the train at time $t_{1}$ compare to the instantaneous power $P_{2}$ delivered to the train at time $t_{2}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$P_{1} < P_{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$P_{1} = P_{2} = 0$"
+        },
+        {
+          "label": "C",
+          "text": "$(P_{1} = P_{2}) > 0$"
+        },
+        {
+          "label": "D",
+          "text": "$P_{1} > P_{2}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "The instantaneous power is defined as $P_{\\mathrm{inst}} = F_{\\parallel}v$. At both times, the force on the train is the same because the trains have the same acceleration, but the velocity is greater at $t_{2}$, so the power is greater at $t_{2}$."
+    },
+    {
+      "number": 9,
+      "page": 8,
+      "stem": "Two crates are at rest on a flat surface. A student exerts a continuous force of magnitude $F$ on the first crate that causes the crate to accelerate over a distance $d$ in time $t$. The second crate is accelerated by the same continuous force of magnitude $F$ over the same distance $d$, but in half the time. The student claims that the same average power is delivered to both crates by the force. Is the claim correct? Why or why not?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the force exerted on each crate is the same."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the work done on each crate is the same."
+        },
+        {
+          "label": "C",
+          "text": "No, because the time the force was applied to each crate is different."
+        },
+        {
+          "label": "D",
+          "text": "No, because the mass of each crate is different."
+        }
+      ],
+      "answer": "C",
+      "solution": "Average power is work divided by time, or the rate at which work is done. While the work done on each crate is the same, the time in which the work was done is different. The second crate has more power delivered to it because the work was done in a smaller period of time."
+    }
+  ]
+}

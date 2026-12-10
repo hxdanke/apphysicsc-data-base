@@ -1,0 +1,310 @@
+{
+  "course": "ap1",
+  "topic": "3.4",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ3.4",
+    "title": "AP Physics 1 — Topic Questions 3.4 (Scoring Guide)",
+    "file": "SG_TQ3.4-20261209-080606-50be0486-9579-416e-b716-6f655772e9a4.pdf",
+    "pages": 9
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u3_34_q1.png}\n\nAt time $t_{0}$, a block is held at rest against a compressed horizontal spring, as shown. The total mechanical energy of the block-spring-Earth system is $E_{0}$. The block is then released, slides down the track, and is traveling on a flat section of the track at time $t_{1}$. The total mechanical energy of the block-spring-Earth system at time $t_{1}$ is $E_{1}$. Friction between the block and the track is negligible. Which of the following is true of $E_{1}$ and $E_{0}$?",
+      "images": [
+        {
+          "file": "ap1_u3_34_q1.png",
+          "rel": "media/ap1_u3_34_q1.png",
+          "width": 0.54
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$E_{1} < E_{0}$"
+        },
+        {
+          "label": "B",
+          "text": "$E_{1} = E_{0}$"
+        },
+        {
+          "label": "C",
+          "text": "$E_{1} > (E_{0} = 0)$"
+        },
+        {
+          "label": "D",
+          "text": "$E_{1} > E_{0} > 0$"
+        }
+      ],
+      "answer": "B",
+      "solution": "There are no external forces on the system, so the total mechanical energy does not change. The forms of energy change, but not the total amount."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "A block is released from rest at the top of a rough ramp. There is significant friction between the block and the ramp, but the block's speed increases as the block slides down the ramp. Which of the following correctly indicates whether the total mechanical energy of the block-Earth system decreases or remains the same, and provides a valid justification?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Decreases, because a force external to the system is dissipating energy"
+        },
+        {
+          "label": "B",
+          "text": "Decreases, because the gravitational potential energy of the system decreases"
+        },
+        {
+          "label": "C",
+          "text": "Stays the same because energy is always conserved"
+        },
+        {
+          "label": "D",
+          "text": "Stays the same because gravitational potential energy is converted into kinetic energy"
+        }
+      ],
+      "answer": "A",
+      "solution": "The frictional force dissipates energy and therefore the total mechanical energy in the block-Earth system decreases."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.73\\linewidth]{media/ap1_u3_34_q3.png}\n\nA sled is traveling with speed $v_{i}$ along flat ground when it reaches a hill. The sled moves up the hill to a flat section of height $h$ where it has speed $v_{f}$, as shown. Friction between the sled and the ground is negligible. What is the sled's final speed $v_{f}$?",
+      "images": [
+        {
+          "file": "ap1_u3_34_q3.png",
+          "rel": "media/ap1_u3_34_q3.png",
+          "width": 0.73
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\sqrt{2gh}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\sqrt{v_{i}^{2} - 2gh}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\sqrt{v_{i}^{2} + 2gh}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\sqrt{2gh - v_{i}^{2}}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Considering the sled-Earth system, energy is conserved because there are no external forces exerted on the system. Therefore, the initial total mechanical energy of the system must equal the final total mechanical energy of the system. The mechanical energy consists of the sum of the kinetic and potential energies.\n\n$E_{i} = E_{f}$\n\n$K_{i} + U_{i} = K_{f} + U_{f}$\n\n$\\frac{1}{2}mv_{i}^{2} + 0 = \\frac{1}{2}mv_{f}^{2} + mgh$\n\n$v_{f} = \\sqrt{v_{i}^{2} - 2gh}$"
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u3_34_q4.png}\n\nAn asteroid is moving directly toward a planet, as shown in Figure 1. At a later time, as shown in Figure 2, the asteroid is closer to the planet and still moving directly toward it. The change to the planet's velocity is negligible. Which of the following correctly describe the change in the total mechanical energy of the asteroid-planet system, $\\Delta E_{\\mathrm{tot}}$, and the change in the kinetic energy of the asteroid, $\\Delta K$, between Figure 1 and Figure 2?",
+      "images": [
+        {
+          "file": "ap1_u3_34_q4.png",
+          "rel": "media/ap1_u3_34_q4.png",
+          "width": 0.35
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\Delta E_{\\mathrm{tot}} = 0$; $\\Delta K = 0$"
+        },
+        {
+          "label": "B",
+          "text": "$\\Delta E_{\\mathrm{tot}} = 0$; $\\Delta K > 0$"
+        },
+        {
+          "label": "C",
+          "text": "$\\Delta E_{\\mathrm{tot}} < 0$; $\\Delta K = 0$"
+        },
+        {
+          "label": "D",
+          "text": "$\\Delta E_{\\mathrm{tot}} < 0$; $\\Delta K > 0$"
+        }
+      ],
+      "answer": "B",
+      "solution": "The asteroid-planet system has no external forces exerted on it, so the total mechanical energy is constant. As the asteroid moves closer to the planet, the kinetic energy of the asteroid increases because the gravitational potential energy of the asteroid-planet system is decreasing."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u3_34_q5.png}\n\nA block of mass $m$ is attached to a horizontal spring, as shown, and is free to move on a horizontal surface at a height $h$ above the ground. Friction between the block and the surface is negligible. The block is initially held at rest at position $x = -A$ with the spring compressed. The block is released, and it moves to the right, passing position $x = 0$, at which point the spring is at its unstretched length, with speed $v_{0}$. The block then momentarily comes to rest at position $x = +A$. Which of the following is a correct expression for the total mechanical energy of the system consisting of only the spring and the block after the block is released?",
+      "images": [
+        {
+          "file": "ap1_u3_34_q5.png",
+          "rel": "media/ap1_u3_34_q5.png",
+          "width": 0.49
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{1}{2}mv_{0}^{2} + \\frac{1}{2}kA^{2} + mgh$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{1}{2}mv_{0}^{2} + \\frac{1}{2}kA^{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{1}{2}mv_{0}^{2} + mgh$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{1}{2}kA^{2}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "The total mechanical energy is the sum of the kinetic and potential energies. When the block is at position $x = +A$, the block is at rest so there is no kinetic energy. Because the spring is compressed from its unstretched length, it does have spring potential energy, which is defined as $U_{s} = \\frac{1}{2}k(\\Delta x)^{2} = \\frac{1}{2}kA^{2}$. Since the system consists only of the spring and the block, gravitational potential energy is not included."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "A skydiver with an open parachute falls toward the ground at a constant speed. Is the mechanical energy of the skydiver-Earth system constant as the skydiver descends? Why or why not?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the kinetic energy of the skydiver remains constant."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the net force on the skydiver-Earth system is zero."
+        },
+        {
+          "label": "C",
+          "text": "No, because the potential energy of the system decreases, and the kinetic energy of the skydiver remains constant."
+        },
+        {
+          "label": "D",
+          "text": "No, because the kinetic energy of the skydiver increases, and the potential energy of the system remains constant."
+        }
+      ],
+      "answer": "C",
+      "solution": "Mechanical energy of a system consists of the potential and kinetic energy of the system. The potential energy decreases as the skydiver descends and the kinetic energy remains constant, therefore the total mechanical energy decreases."
+    },
+    {
+      "number": 7,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u3_34_q7.png}\n\nA rock of mass $m$ slides toward a ramp and has speed $v_{0}$ when it reaches the bottom of the ramp, which is at an angle $\\theta$ to the horizontal, as shown. The coefficient of kinetic friction between the rock and the ramp is $\\mu_{k}$. The rock slides a distance $d$ up the hill before stopping at a vertical distance $h$ above the bottom of the ramp. Which of the following expressions is equal to the force of friction exerted on the rock?",
+      "images": [
+        {
+          "file": "ap1_u3_34_q7.png",
+          "rel": "media/ap1_u3_34_q7.png",
+          "width": 0.54
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\mu_{k}mg$"
+        },
+        {
+          "label": "B",
+          "text": "$mg\\cos\\theta$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{mv_{0}^{2}}{2d}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{m(v_{0}^{2} - 2gh)}{2d}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Considering the system of the rock and Earth, the final mechanical energy of the system will equal the difference between the initial mechanical energy and the energy dissipated by friction.\n\n$E_{f} = E_{i} - E_{\\mathrm{dis}}$\n\n$mgh = \\frac{1}{2}mv_{0}^{2} - F_{f}d$\n\n$F_{f} = \\frac{m(v_{0}^{2} - 2gh)}{2d}$"
+    },
+    {
+      "number": 8,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.14\\linewidth]{media/ap1_u3_34_q8.png}\n\nA block is at rest in equilibrium on a vertical spring, as shown. Which of the following could correctly indicate the types of energy present in the block-spring-Earth system and in the block-spring system?",
+      "images": [
+        {
+          "file": "ap1_u3_34_q8.png",
+          "rel": "media/ap1_u3_34_q8.png",
+          "width": 0.14
+        }
+      ],
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "",
+          "Block-spring-Earth system",
+          "Block-spring system"
+        ],
+        "rows": [
+          [
+            "A",
+            "Gravitational potential energy, spring potential energy",
+            "Gravitational potential energy, spring potential energy"
+          ],
+          [
+            "B",
+            "Gravitational potential energy, spring potential energy",
+            "Spring potential energy"
+          ],
+          [
+            "C",
+            "Gravitational potential energy, spring potential energy, kinetic energy",
+            "Gravitational potential energy, spring potential energy"
+          ],
+          [
+            "D",
+            "Gravitational potential energy, spring potential energy, kinetic energy",
+            "Spring potential energy, kinetic energy"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "B",
+      "solution": "The Earth-block-spring system has both gravitational potential energy and spring potential energy, and the block-spring system only has spring potential energy because the Earth is not part of the system."
+    },
+    {
+      "number": 9,
+      "page": 9,
+      "stem": "A block slides to the right across a rough horizontal surface. Which of the following correctly indicates whether the mechanical energy of the block-Earth system decreases or stays the same as the block slides, and provides a valid justification?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The mechanical energy decreases because energy is dissipated by the external force of friction."
+        },
+        {
+          "label": "B",
+          "text": "The mechanical energy decreases because kinetic energy is converted to gravitational potential energy."
+        },
+        {
+          "label": "C",
+          "text": "The mechanical energy remains constant because the block remains at the same vertical position throughout."
+        },
+        {
+          "label": "D",
+          "text": "The mechanical energy remains constant because energy is always conserved."
+        }
+      ],
+      "answer": "A",
+      "solution": "Mechanical energy is only constant when no external forces do work on the system, and when no energy is converted to internal energy."
+    }
+  ]
+}

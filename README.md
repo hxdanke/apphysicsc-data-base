@@ -135,6 +135,24 @@ under `data/banks/<course>/`. Figures share `data/media/` with course-prefixed
 filenames. The three newer courses ship a taxonomy and one sample question —
 regenerate them with `python scripts/init_courses.py` (add `--force` to overwrite).
 
+**AP Physics 1 follows the 2024 CED** (8 units, 43 topics, the ones on the
+*Course at a Glance*): 5 in Kinematics, 9 in Force and Translational Dynamics,
+4 in Oscillations, 4 in Fluids. `data/imports/ap1-taxonomy-2024.json` is the
+source of truth; `scripts/apply_taxonomy.py` puts a course's tree in line with
+such a file, refuses to leave questions filed against a topic that no longer
+holds what they are about, and refreshes the unit/topic titles each question
+caches:
+
+```bash
+python scripts/apply_taxonomy.py --course ap1 --file data/imports/ap1-taxonomy-2024.json
+python scripts/apply_taxonomy.py --course ap1 --file data/imports/ap1-taxonomy-2024.json --apply
+```
+
+It never renumbers a topic to match a new CED — a question is filed by unit and
+topic id, so renumbering would move it. A topic the new CED relocated (Circular
+Motion moved 2.10 → 2.9) is reported as **renumbered**, not as a rename, so the
+old occupant of that number is not mistaken for the topic that took its place.
+
 ### Sign-in
 
 Three roles, in the order of how much they may do:
@@ -349,6 +367,26 @@ Recycle Bin instead of destroying it. There it keeps its whole body and can be:
 
 The retention sweep runs whenever the bin is read, so it needs no scheduled job.
 
+### 9. Figures (图片缩放与裁切)
+
+Click any figure in a question and it opens in a viewer: the **wheel** or **two
+fingers** zoom (the pixel under the pointer stays put), a drag pans, and a frame
+can be dragged to change where the figure is cut. **Apply crop** writes it, and
+the question, its preview and the next PDF all follow.
+
+A figure cut out of a page is rarely right the first time — the frame clips a
+label, or keeps a sliver of the line below it — so the cut is never one-way:
+
+* the **source** (the picture as it was before the first crop) is kept under
+  `data/media/_source/`, and every crop is measured against *it*, which is why a
+  boundary can be moved back out again rather than being lost;
+* **Whole picture** restores the source in one click;
+* the current rectangle is stored beside the source, so reopening a figure shows
+  the frame where it was left.
+
+Cropping needs `pillow` on the server. Without it the app browses, composes and
+exports as usual; only the viewer reports that it is unavailable.
+
 ---
 
 ## Data layout
@@ -358,7 +396,9 @@ data/
   bank.json        # AP Physics C: Mechanics (git-friendly, diffable)
   taxonomy.json    # its 7 units / 41 topics (AP Physics C: Mechanics CED order)
   media/*.png      # figures referenced by the LaTeX bodies, all courses
+  media/_source/   # the uncropped picture behind each cropped figure + its frame
   banks/<course>/  # bank.json + taxonomy.json for the other three courses
+  imports/         # reviewed question sets, merged with scripts/import_topic_questions.py
   app.sqlite       # accounts, saved papers, sharing, activity log (gitignored)
   recycled.json    # recycle bin, transient (gitignored)
 exports/           # generated .tex / .pdf (gitignored)
@@ -416,6 +456,8 @@ Editing is possible through `PATCH /api/questions/{id}`.
 | POST | `/api/export/latex` · `/file` | `.tex` as JSON / as a download |
 | POST | `/api/export/pdf` | compile and download a PDF |
 | POST | `/api/questions` | author a question (the only way into a bank) |
+| GET | `/api/images/meta` · `/api/images/source` | a figure's size and crop frame · the uncropped picture |
+| POST | `/api/images/crop` · `/api/images/crop/reset` | re-cut a figure · put the whole picture back |
 
 Accounts and papers (all need a session unless listed under *public*):
 
@@ -449,8 +491,22 @@ The server looks for `tectonic`, `xelatex`, `lualatex` or `pdflatex` on `PATH`, 
 vendored `tools/tectonic.exe`. If none is found, **LaTeX export still works** and
 "Compile PDF" returns a clear message.
 
+That engine is **committed to the repository** (`tools/tectonic.exe`, 51 MB), because
+ignoring it is how this installation lost it: a fresh clone had no `tools/`, every
+compile answered "no engine", and the editor reported that as if the teacher's LaTeX
+were wrong. See `tools/README.md` for the version, checksum and how to update it.
+
+A compile that never ran is now reported as **unavailable**, never as a rejected
+question: the editor keeps its preview and says the LaTeX was not checked. Only a run
+that actually happened can fail a question, and the log is scanned for the error shapes
+TeX really emits (`error: <file>:<line>: …` and `! …`) rather than for phrases anywhere
+in the text — a warning echoes the source, so an overfull box quoting a question must
+not read as a syntax error.
+
 Recommended: [tectonic](https://tectonic-typesetting.github.io/) — a single binary that
-fetches packages on demand. Drop it into `tools/` or put it on your `PATH`.
+fetches packages on demand. Drop it into `tools/` or put it on your `PATH`. The bundle
+lives in `%LOCALAPPDATA%\TectonicProject`, so the first compile after a version change
+may download a few files and later runs work offline.
 
 ---
 
@@ -499,8 +555,9 @@ git push -u origin main
 * Figures are captured from the page at the chosen DPI; a figure that the book places
   *above* the question referring to it is re-attached by a heuristic, which can
   occasionally be off by one.
-* Single-user local tool: no auth, bank writes are not transactional beyond an
-  atomic file replace.
+* Bank writes are not transactional beyond an atomic file replace, which is why the
+  server must stay **one** process (see *Serving the class*); accounts, papers and the
+  figure crops live in files that are written the same way.
 
 ---
 
@@ -512,10 +569,42 @@ server/
   extract.py   PDF -> draft questions (offline seeding, no HTTP route)
   bank.py      JSON storage, taxonomy, search
   latex.py     LaTeX rendering, engine detection, compilation
+  imaging.py   re-cutting a figure from its source, for the zoom viewer
   main.py      FastAPI app
 web/           vanilla ES-module SPA + vendored KaTeX (no build step)
 scripts/
-  seed_from_pdf.py    extract a book into data/bank.json
-  texfix.py           LaTeX repair rules (shared by the extractor and the normaliser)
-  normalize_bank.py   run texfix over the whole bank, in place
+  seed_from_pdf.py         extract a book into data/bank.json
+  texfix.py                LaTeX repair rules (shared by the extractor and the normaliser)
+  normalize_bank.py        run texfix over the whole bank, in place
+  import_topic_questions.py  merge a reviewed topic (data/imports/*.json) into a bank
+  fit_figures.py           size every figure so it prints at the right scale
 ```
+
+### Figure sizing
+
+A figure's printed width is not a matter of taste: it decides whether the labels
+inside it read as part of the text or as a foreign object. Every figure is sized by
+`scripts/fit_figures.py`, and the importer runs the same rule on anything new.
+
+* **Figures with text** are scaled so that text prints at roughly the body size
+  (11 pt). The measurement is the cap height of the glyphs in the picture itself, so
+  the DPI of the source raster never has to be known. A reading within a wide band
+  around 11 pt is left alone — the measurement is only good to about 10%, and
+  12.7 pt next to 11 pt reads as matching.
+* **Figures with no text** are line art, where weight matters more than size: the
+  main strokes should land near 0.75 pt. Only a clear departure is corrected, and
+  the correction is capped so a heavy-line drawing cannot end up postage-stamp
+  sized.
+* The baseline in both cases is the size the figure had in the book it came from
+  (`px / 300 / 6.83 in`), which is right by construction for anything extracted at
+  300 dpi from a page whose body text is 10.8 pt.
+
+```bash
+python scripts/fit_figures.py                  # report only
+python scripts/fit_figures.py --apply          # rewrite the banks and the payloads
+python scripts/fit_figures.py --course ap1 -v  # one course, every figure listed
+```
+
+Widths live in the LaTeX (`width=0.42\linewidth`), in the question's `images`
+metadata, and in `data/imports/*.json`, so a re-import cannot undo them. The rule is
+idempotent: running it twice changes nothing the second time.

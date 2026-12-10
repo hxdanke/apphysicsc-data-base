@@ -1,0 +1,275 @@
+{
+  "course": "ap1",
+  "topic": "1.4",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ1.4",
+    "title": "AP Physics 1 — Topic Questions 1.4 (Scoring Guide)",
+    "file": "SG_TQ1.4-20261209-075749-8c7a7d0e-020f-48c0-b66b-777acfbaff28.pdf",
+    "pages": 8
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "Water in a river flows uniformly to the east with a speed of $5\\ \\mathrm{m/s}$ relative to the shore. A boat is traveling to the west at $10\\ \\mathrm{m/s}$ relative to the water. A passenger on the boat is walking at $5\\ \\mathrm{m/s}$ to the east, toward the back of the boat. Which of the following statements about the passenger's velocity is correct and gives the correct reason?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The passenger is moving at $20\\ \\mathrm{m/s}$ relative to the shore because the boat is moving at $5\\ \\mathrm{m/s}$ relative to the shore and the passenger is moving at $15\\ \\mathrm{m/s}$ relative to the water."
+        },
+        {
+          "label": "B",
+          "text": "The passenger is moving at $20\\ \\mathrm{m/s}$ relative to the shore because the sum of all of the velocities ($10\\ \\mathrm{m/s}$, $5\\ \\mathrm{m/s}$, and $5\\ \\mathrm{m/s}$) is $20\\ \\mathrm{m/s}$."
+        },
+        {
+          "label": "C",
+          "text": "The passenger is stationary relative to the shore because the boat is moving at $5\\ \\mathrm{m/s}$ relative to the shore and the passenger is moving at $5\\ \\mathrm{m/s}$ relative to the boat in the opposite direction."
+        },
+        {
+          "label": "D",
+          "text": "The passenger is stationary relative to the shore because the boat is moving at $15\\ \\mathrm{m/s}$ relative to the water and the passenger is moving at $15\\ \\mathrm{m/s}$ in the opposite direction relative to the water."
+        }
+      ],
+      "answer": "C",
+      "solution": "The velocity of the boat relative to the shore is the vector sum of the velocity of the boat relative to the water and the velocity of the water relative to the shore. Taking east to be positive: $v_{\\mathrm{boat-shore}} = v_{\\mathrm{boat-water}} + v_{\\mathrm{water-shore}} = -10\\ \\mathrm{m/s} + 5\\ \\mathrm{m/s} = -5\\ \\mathrm{m/s}$\n\nLikewise, the velocity of the passenger relative to shore is the vector sum of the velocity of the passenger relative to the boat and the velocity of the boat relative to the shore: $v_{\\mathrm{passenger-shore}} = v_{\\mathrm{passenger-boat}} + v_{\\mathrm{boat-shore}} = 5\\ \\mathrm{m/s} - 5\\ \\mathrm{m/s} = 0\\ \\mathrm{m/s}$."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "A student is riding on a bus that is traveling east at a constant speed. The student walks toward the front of the bus. A stationary observer outside the bus standing on the road claims that the student is moving faster than the bus. Is the claim correct? Why or why not?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "No, because the student is included in the same frame of reference as the bus so the student and bus must be traveling at the same speed."
+        },
+        {
+          "label": "B",
+          "text": "No, because the student, bus, and observer are all included in Earth's reference frame so the student and bus must be traveling at the same speed."
+        },
+        {
+          "label": "C",
+          "text": "Yes, because according to the stationary observer, the student's velocity is the velocity of the bus plus the velocity of the student relative to the bus."
+        },
+        {
+          "label": "D",
+          "text": "Yes, because according to the stationary observer, the student's velocity is the difference between the velocity of the bus and the velocity of the student relative to the bus."
+        }
+      ],
+      "answer": "C",
+      "solution": "The observed velocity of the student is the result of the combination of the student's velocity and the bus's velocity in the observer's reference frame."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "A rowboat moving in a lake is accelerating at a constant rate towards the shore. An observer in another boat moving at a constant velocity measures the row boat's acceleration. A second observer, standing still on the shore, also measures the acceleration of the rowboat. Are the two accelerations measured by the two observers the same? Why or why not?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "No, because the observer on the other boat is in a non-inertial reference frame."
+        },
+        {
+          "label": "B",
+          "text": "No, because the observers have different velocities relative to the rowboat."
+        },
+        {
+          "label": "C",
+          "text": "Yes, because both observers are in inertial reference frames."
+        },
+        {
+          "label": "D",
+          "text": "Yes, because both observers are external to the rowboat's frame of reference and will therefore measure zero acceleration."
+        }
+      ],
+      "answer": "C",
+      "solution": "Both are inertial reference frames, so they will record the same value of acceleration."
+    },
+    {
+      "number": 4,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.72\\linewidth]{media/ap1_u1_14_q4.png}\n\nStudents A and B are standing inside a train that is accelerating to the right with a magnitude of $2\\ \\mathrm{m/s}^{2}$. Student A throws a ball to the left toward Student B with a horizontal velocity of magnitude $4\\ \\mathrm{m/s}$ relative to the train. At the instant the ball leaves Student A's hand, the speed of the train relative to the ground is $10\\ \\mathrm{m/s}$ to the right. The ball takes $0.5$ second to reach Student B. Immediately before the ball reaches Student B, the horizontal speed of the ball relative to the ground is",
+      "images": [
+        {
+          "file": "ap1_u1_14_q4.png",
+          "rel": "media/ap1_u1_14_q4.png",
+          "width": 0.72
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$7\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "B",
+          "text": "$6\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "C",
+          "text": "$5\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "D",
+          "text": "$3\\ \\mathrm{m/s}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "After Student A releases the ball, the velocity of the ball relative to the ground is the vector sum of the velocity of the ball relative to the train and the velocity of the train relative to the ground. Therefore, the ball's speed relative to the ground is the speed of the train relative to the ground minus the speed of the ball relative to the train (because they are in opposite directions). $v = (10\\ \\mathrm{m/s}) - (4\\ \\mathrm{m/s}) = 6\\ \\mathrm{m/s}$\n\nBecause the ball has no horizontal acceleration relative to the ground, this is also the horizontal component of the velocity immediately before the ball reaches Student B."
+    },
+    {
+      "number": 5,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.63\\linewidth]{media/ap1_u1_14_q5.png}\n\nA cart equipped with a launcher launches a dart horizontally, as shown. The dart is always given the same horizontal velocity $v_{\\mathrm{dart}}$ relative to the cart. In Trial 1, the cart is at rest at Point P a distance $D$ from a target and launches the dart toward the target. The dart takes a time $t_{1}$ to reach the target. In Trial 2, the cart is moving toward the target with constant speed $v_{\\mathrm{cart}}$ and launches the dart at the instant the cart is at Point P. The dart takes a time $t_{2}$ to reach the target. The cart has a negligible change in speed during the launch. Which of the following is a correct expression for the cart's speed $v_{\\mathrm{cart}}$?",
+      "images": [
+        {
+          "file": "ap1_u1_14_q5.png",
+          "rel": "media/ap1_u1_14_q5.png",
+          "width": 0.63
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{D}{t_{1} + t_{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{D}{t_{1} - t_{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{D}{t_{1}} + \\frac{D}{t_{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{D}{t_{2}} - \\frac{D}{t_{1}}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "The speed of the dart relative to the ground in Trial 1 is $v_{\\mathrm{dart}} = \\frac{D}{t_{1}}$. The speed of the dart relative to the ground in Trial 2 is $\\frac{D}{t_{2}}$, which is equal to the sum of the speed of the dart relative to the cart and the speed of the cart relative to the ground.\n\n$v_{\\mathrm{dart}} + v_{\\mathrm{cart}} = \\frac{D}{t_{2}}$\n\n$\\frac{D}{t_{1}} + v_{\\mathrm{cart}} = \\frac{D}{t_{2}}$\n\n$v_{\\mathrm{cart}} = \\frac{D}{t_{2}} - \\frac{D}{t_{1}}$"
+    },
+    {
+      "number": 6,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.71\\linewidth]{media/ap1_u1_14_q6.png}\n\nA duck flies past a truck that is at rest. The duck takes $2.1$ seconds to fly at constant speed $v_{d}$ from the back of the truck to the front. Later, the truck travels along a flat, straight roadway with a constant speed $\\frac{3}{4}v_{d}$. The duck again flies past the truck with constant speed $v_{d}$, flying in the same direction that the truck is moving. How long does it take the duck to fly from the back of the truck to the front in this case?",
+      "images": [
+        {
+          "file": "ap1_u1_14_q6.png",
+          "rel": "media/ap1_u1_14_q6.png",
+          "width": 0.71
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$1.2$ seconds"
+        },
+        {
+          "label": "B",
+          "text": "$1.6$ seconds"
+        },
+        {
+          "label": "C",
+          "text": "$2.8$ seconds"
+        },
+        {
+          "label": "D",
+          "text": "$8.4$ seconds"
+        }
+      ],
+      "answer": "D",
+      "solution": "This option recognizes that, if the duck moves with speed $v_{d}$ and the truck moves with speed $\\frac{3}{4}v_{d}$ in the same direction, then the speed of the duck relative to the truck is $\\frac{1}{4}v_{d}$. Thus, with one-quarter the speed, the time it takes the duck to pass the truck is four times as much as the time it takes when the truck is at rest."
+    },
+    {
+      "number": 7,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u1_14_q7.png}\n\nA plane flies horizontally with constant speed $v_{p-g}$ relative to the ground. While in flight, the plane ejects exhaust in the opposite direction at a speed $v_{e-p}$ relative to the plane. Which expression correctly represents the velocity of the exhaust relative to the ground?",
+      "images": [
+        {
+          "file": "ap1_u1_14_q7.png",
+          "rel": "media/ap1_u1_14_q7.png",
+          "width": 0.46
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\sqrt{(v_{p-g})^{2} + (v_{e-p})^{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "$-v_{e-p}$"
+        },
+        {
+          "label": "C",
+          "text": "$v_{p-g} + v_{e-p}$"
+        },
+        {
+          "label": "D",
+          "text": "$v_{p-g} - v_{e-p}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "The velocity of the exhaust relative to the ground will equal the vector sum of the velocity of the exhaust relative to the plane and the velocity of the plane relative to the ground. Since the velocity of the exhaust relative to the plane is in the opposite direction of the velocity of the plane relative to the ground, the negative velocity of the exhaust relative to the plane is added to the positive velocity of the plane relative to the ground."
+    },
+    {
+      "number": 8,
+      "page": 7,
+      "stem": "Three vehicles pass each other traveling on a three-lane roadway. Vehicle A is moving west with speed $v_{A}$ relative to the road; Vehicle B is moving east with speed $v_{B}$ relative to the road; and Vehicle C is moving east with speed $v_{C}$ relative to the road. Assume east is the positive direction. What is the velocity of Vehicle B relative to observers in Vehicle A and in Vehicle C?",
+      "choice_layout": "table",
+      "table_headers": [
+        "Relative to Vehicle A",
+        "Relative to Vehicle C"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$v_{B} + v_{A}$",
+          "text2": "$v_{B} + v_{C}$"
+        },
+        {
+          "label": "B",
+          "text": "$v_{B} + v_{A}$",
+          "text2": "$v_{B} - v_{C}$"
+        },
+        {
+          "label": "C",
+          "text": "$v_{B} - v_{A}$",
+          "text2": "$v_{B} + v_{C}$"
+        },
+        {
+          "label": "D",
+          "text": "$v_{B} - v_{A}$",
+          "text2": "$v_{B} - v_{C}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "The velocity of Car B relative to the road is equal to the vector sum of the velocity of Car B relative to Car A and the velocity of Car A relative to the road: $\\vec{v}_{\\mathrm{B-road}} = \\vec{v}_{\\mathrm{B-A}} + \\vec{v}_{\\mathrm{A-road}}$. Therefore, the relative velocity of Car B to Car A is $\\vec{v}_{\\mathrm{B-A}} = \\vec{v}_{\\mathrm{B-road}} - \\vec{v}_{\\mathrm{A-road}}$, where the minus sign on $v_{A}$ is because Vehicle A is moving west (the negative direction), so $v_{\\mathrm{B-A}} = v_{B} - (-v_{A}) = v_{A} + v_{B}$. Using the same approach, the speed of Vehicle B relative to Vehicle C is found to be $\\left|\\vec{v}_{B} - \\vec{v}_{C}\\right| = v_{B} - v_{C}$."
+    },
+    {
+      "number": 9,
+      "page": 8,
+      "stem": "A train is moving to the east at $25\\ \\mathrm{m/s}$ relative to the ground. A passenger at the back of the train throws a ball to the west with an initial speed of $15\\ \\mathrm{m/s}$ relative to the train. What is the initial velocity of the ball relative to the ground?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$10\\ \\mathrm{m/s}$ to the east"
+        },
+        {
+          "label": "B",
+          "text": "$10\\ \\mathrm{m/s}$ to the west"
+        },
+        {
+          "label": "C",
+          "text": "$40\\ \\mathrm{m/s}$ to the east"
+        },
+        {
+          "label": "D",
+          "text": "$40\\ \\mathrm{m/s}$ to the west"
+        }
+      ],
+      "answer": "A",
+      "solution": "The velocity of the ball relative to the ground is the vector sum of the velocity of the ball relative to the train and the velocity of the train relative to the ground. Taking east to be the positive direction: $25\\ \\mathrm{m/s} + (-15\\ \\mathrm{m/s}) = +10\\ \\mathrm{m/s}$. Since the answer is positive, the direction is to the east."
+    }
+  ]
+}

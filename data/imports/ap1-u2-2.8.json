@@ -1,0 +1,301 @@
+{
+  "course": "ap1",
+  "topic": "2.8",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ2.8",
+    "title": "AP Physics 1 — Topic Questions 2.8 (Scoring Guide)",
+    "file": "SG_TQ2.8-20261209-080334-63f4761b-463c-46f8-9686-62a9d0214eaf.pdf",
+    "pages": 9
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u2_28_q1.png}\n\nA block on a horizontal surface is attached to two horizontal springs, as shown. Both springs are compressed a distance $\\Delta x$ from their unstretched length and the block remains at rest due to static friction between the block and the surface. Which of the following is a correct expression for the magnitude of the force of static friction?",
+      "images": [
+        {
+          "file": "ap1_u2_28_q1.png",
+          "rel": "media/ap1_u2_28_q1.png",
+          "width": 0.54
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{(k_{1} + k_{2})}{2}\\Delta x$"
+        },
+        {
+          "label": "B",
+          "text": "$(k_{1} + k_{2})\\Delta x$"
+        },
+        {
+          "label": "C",
+          "text": "$k_{1}k_{2}\\Delta x$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{k_{1}}{k_{2}}\\Delta x$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Since the block is not accelerating, the static frictional force is equal to the sum of the two spring forces. Each spring exerts a force equal to the product of the spring constant and the compression distance. Applying Newton's second law to the block yields:\n\n$\\Sigma F = ma$\n\n$k_{1}\\Delta x + k_{2}\\Delta x - F_{f,s} = 0$\n\n$F_{f,s} = (k_{1} + k_{2})\\Delta x$"
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.69\\linewidth]{media/ap1_u2_28_q2.png}\n\nIn scenarios A, B, and C, shown in the figure, blocks with the masses indicated are attached to identical vertical springs. The block in each scenario is slowly lowered until it reaches equilibrium. Which of the following correctly ranks the distances $\\Delta x_{A}$, $\\Delta x_{B}$, and $\\Delta x_{C}$ that each block is lowered?",
+      "images": [
+        {
+          "file": "ap1_u2_28_q2.png",
+          "rel": "media/ap1_u2_28_q2.png",
+          "width": 0.69
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\Delta x_{B} > (\\Delta x_{A} = \\Delta x_{C})$"
+        },
+        {
+          "label": "B",
+          "text": "$\\Delta x_{C} > \\Delta x_{A} > \\Delta x_{B}$"
+        },
+        {
+          "label": "C",
+          "text": "$(\\Delta x_{A} = \\Delta x_{B}) > \\Delta x_{C}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\Delta x_{C} > (\\Delta x_{A} = \\Delta x_{B})$"
+        }
+      ],
+      "answer": "D",
+      "solution": "In scenarios A and B, the block will lower by the same amount because in Scenario B, the springs exert twice the force as Scenario A but the block also weighs twice as much as the block in Scenario A. In Scenario C, the block will lower by a larger amount because each spring will stretch by an amount equal to the stretch in Scenario A."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.64\\linewidth]{media/ap1_u2_28_q3.png}\n\nA block is attached to one end of a horizontal ideal spring whose other end is attached to a wall. The spring is initially unstretched and its right end is at position $x = 0$. The block is then pulled until it is at a position $x = +A$, as shown in Figure 1, where the spring exerts a force of magnitude $F$ on the block. The spring is then moved to a position $x = -A$, as shown in Figure 2. Which of the following correctly indicates the magnitude and direction of the force the spring exerts on the block in Figure 2?",
+      "images": [
+        {
+          "file": "ap1_u2_28_q3.png",
+          "rel": "media/ap1_u2_28_q3.png",
+          "width": 0.64
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F$ to the left"
+        },
+        {
+          "label": "B",
+          "text": "$F$ to the right"
+        },
+        {
+          "label": "C",
+          "text": "$2F$ to the left"
+        },
+        {
+          "label": "D",
+          "text": "$2F$ to the right"
+        }
+      ],
+      "answer": "B",
+      "solution": "The ideal spring is compressed the same distance $A$ from equilibrium as it was stretched at Position $x = +A$, so it will experience the same magnitude of force. The force will now be opposite in direction because spring forces are exerted in the opposite direction of the displacement from equilibrium. Since the spring is now displaced to the left of equilibrium, the spring force will be to the right."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.61\\linewidth]{media/ap1_u2_28_q4.png}\n\nA block of mass $m$ is hanging in equilibrium from a spring. The block stretches the spring to length $L$, as shown in Figure 1. The block is removed, and the spring returns to its unstretched length of $\\frac{3L}{4}$. If a larger block with mass $4m$ is hung from the spring and slowly lowered until it is in equilibrium, what will the new length of the spring be?",
+      "images": [
+        {
+          "file": "ap1_u2_28_q4.png",
+          "rel": "media/ap1_u2_28_q4.png",
+          "width": 0.61
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{7L}{4}$"
+        },
+        {
+          "label": "B",
+          "text": "$3L$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{15L}{4}$"
+        },
+        {
+          "label": "D",
+          "text": "$4L$"
+        }
+      ],
+      "answer": "A",
+      "solution": "By combining Hooke's law and Newton's second law for the block in Figure 1, the spring constant $k$ of the spring can be determined:\n\n$k\\Delta x - mg = 0$\n\n$k\\left(L - \\frac{3L}{4}\\right) = mg$\n\n$k = \\frac{4mg}{L}$\n\nThen, the same approach can be used for the block of mass $4m$ and the spring constant can be substituted to determine the new length $L_{\\mathrm{new}}$.\n\n$k\\Delta x - 4mg = 0$\n\n$\\Delta x = \\frac{4mg}{k} = \\frac{4mg}{\\left(\\frac{4mg}{L}\\right)} = L$\n\nSince the spring stretches a distance $L$ in the second case, the new length is the unstretched length of the spring plus the stretch distance: $L_{\\mathrm{new}} = \\frac{3L}{4} + L = \\frac{7L}{4}$."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u2_28_q5.png}\n\nA block of mass $m$ hangs in equilibrium from an ideal spring inside an elevator, as shown. The elevator moves downward at a constant speed and the length of the spring is $x_{1}$. The elevator then gradually slows to a stop with constant acceleration. Which of the following statements correctly describes the length of the spring while the elevator is decelerating?",
+      "images": [
+        {
+          "file": "ap1_u2_28_q5.png",
+          "rel": "media/ap1_u2_28_q5.png",
+          "width": 0.43
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "It is constant and equal to $x_{1}$."
+        },
+        {
+          "label": "B",
+          "text": "It is constant and greater than $x_{1}$."
+        },
+        {
+          "label": "C",
+          "text": "It is constant and less than $x_{1}$."
+        },
+        {
+          "label": "D",
+          "text": "It starts off greater than $x_{1}$ and slowly decreases."
+        }
+      ],
+      "answer": "B",
+      "solution": "While the elevator is moving with a constant speed, the block is in equilibrium, which means that the upward force from the spring is equal to the downward gravitational force. When the elevator is slowing, the block has an upward acceleration and therefore the spring must be exerting a force greater than the block's weight. The magnitude of the spring force is proportional to the change in the spring length from its unstretched length, and so the spring must stretch further to exert this greater force."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u2_28_q6.png}\n\nA block hangs at rest from a spring, stretching the spring to length $L$, as shown in the left figure. The block is then completely submerged in a tank of water and comes to rest, as shown in the right figure. It is observed that, with the block in the water, the spring's length is less than $L$. Which of the following correctly indicates why the spring's length decreases when the block is submerged?",
+      "images": [
+        {
+          "file": "ap1_u2_28_q6.png",
+          "rel": "media/ap1_u2_28_q6.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The spring constant decreases."
+        },
+        {
+          "label": "B",
+          "text": "The spring constant increases."
+        },
+        {
+          "label": "C",
+          "text": "The block has less weight."
+        },
+        {
+          "label": "D",
+          "text": "There is an additional force exerted on the block."
+        }
+      ],
+      "answer": "D",
+      "solution": "The length of the spring has decreased, which means the force that the spring exerts on the block has decreased. The weight force on the block has not changed, so there must be another upward force exerted on the block to keep the block in equilibrium."
+    },
+    {
+      "number": 7,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.68\\linewidth]{media/ap1_u2_28_q7.png}\n\nA vertical spring is attached to the floor, as shown in Figure 1. An object of mass $m_{1}$ is placed on top of the spring and slowly lowered, compressing the spring a distance $x_{1}$ from its unstretched length, until it reaches equilibrium, as shown in Figure 2. Next, an object of mass $m_{2}$ is placed on top of the first object and slowly lowered, compressing the spring an additional distance $x_{2}$. The system is again in equilibrium in Figure 3. Which of the following correctly relates $x_{2}$ to $x_{1}$?",
+      "images": [
+        {
+          "file": "ap1_u2_28_q7.png",
+          "rel": "media/ap1_u2_28_q7.png",
+          "width": 0.68
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$x_{2} = \\frac{m_{2}}{m_{1}}x_{1}$"
+        },
+        {
+          "label": "B",
+          "text": "$x_{2} = \\frac{m_{1}}{m_{2}}x_{1}$"
+        },
+        {
+          "label": "C",
+          "text": "$x_{2} = \\left(\\frac{m_{1} + m_{2}}{m_{1}}\\right)x_{1}$"
+        },
+        {
+          "label": "D",
+          "text": "$x_{2} = \\left(\\frac{m_{2} - m_{1}}{m_{1}}\\right)x_{1}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "When the object is in equilibrium, the upward force exerted by the spring is equal in magnitude to the downward force of gravity. After the first object is placed on the spring, the spring has compressed a distance $x_{1}$, so $m_{1}g = kx_{1}$ and therefore $k = \\frac{m_{1}g}{x_{1}}$. After the second object is placed on the first, the spring has compressed a total distance $x_{1} + x_{2}$. The new equilibrium equation can be written and then combined with the original equilibrium equation to find the relationship between $x_{2}$ and $x_{1}$:\n\n$(m_{1} + m_{2})g = k(x_{1} + x_{2})$\n\n$(m_{1} + m_{2})g = \\frac{m_{1}g}{x_{1}}(x_{1} + x_{2})$\n\n$m_{2}g = m_{1}g\\left(\\frac{x_{2}}{x_{1}}\\right)$\n\n$x_{2} = \\frac{m_{2}}{m_{1}}x_{1}$"
+    },
+    {
+      "number": 8,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u2_28_q8.png}\n\nA weight is attached to a vertical spring that is fixed to a ceiling. The weight is held at rest at Point A and then released. The weight falls downward, reaches its lowest position at Point C, and then begins to move upward. The weight then bounces up and down several times and then eventually comes to rest at Point B. Which of the following statements about the motion of the weight must be true whenever the weight is between points B and C?",
+      "images": [
+        {
+          "file": "ap1_u2_28_q8.png",
+          "rel": "media/ap1_u2_28_q8.png",
+          "width": 0.26
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The weight's acceleration is downward."
+        },
+        {
+          "label": "B",
+          "text": "The weight's acceleration is upward."
+        },
+        {
+          "label": "C",
+          "text": "The weight's velocity is downward."
+        },
+        {
+          "label": "D",
+          "text": "The weight's velocity is upward."
+        }
+      ],
+      "answer": "B",
+      "solution": "At Point B, where the weight eventually comes to rest, the upward force of the spring and the downward gravitational force are balanced. At points close to Point C, the spring force is greater because the spring is stretched out more than at Point B. This means that the upward spring force on the weight is greater than the downward gravitational force when the weight is close to Point C. If the upward force is greater than the downward force, the net force is upward and therefore the weight's acceleration must be upward."
+    },
+    {
+      "number": 9,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.66\\linewidth]{media/ap1_u2_28_q9.png}\n\nA student uses a force probe to exert varying forces on the ends of vertical springs A, B, and C. The student then sketches the magnitude of the applied force as a function of the length of the spring for each spring, as shown. Which of the following correctly compares the spring constants $k$ of each spring?",
+      "images": [
+        {
+          "file": "ap1_u2_28_q9.png",
+          "rel": "media/ap1_u2_28_q9.png",
+          "width": 0.66
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$k_{B} > k_{C} > k_{A}$"
+        },
+        {
+          "label": "B",
+          "text": "$k_{B} > k_{A} > k_{C}$"
+        },
+        {
+          "label": "C",
+          "text": "$k_{C} > k_{B} > k_{A}$"
+        },
+        {
+          "label": "D",
+          "text": "$k_{A} > k_{B} > k_{C}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "The equation relating force and the change in length of the spring is $F_{s} = k\\Delta x = k(L - L_{0})$, where $L$ is the length and $L_{0}$ is the unstretched length. Therefore, the slope of a graph of $F_{s}$ as a function of $L$ is equal to the spring constant $k$. This answer correctly ranks the slopes of the lines."
+    }
+  ]
+}

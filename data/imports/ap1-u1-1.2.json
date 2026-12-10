@@ -1,0 +1,312 @@
+{
+  "course": "ap1",
+  "topic": "1.2",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ1.2",
+    "title": "AP Physics 1 — Topic Questions 1.2 (Scoring Guide)",
+    "file": "SG_TQ1.2-20261209-075659-deafbdff-2bd9-4fff-8b57-1ff84ed0409a.pdf",
+    "pages": 7
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "A cart is moving along a straight track and has velocity $+0.5\\ \\mathrm{m/s}$ and positive acceleration at time $1\\ \\mathrm{s}$. At time $3\\ \\mathrm{s}$, the cart reaches a maximum speed. At time $4\\ \\mathrm{s}$, the cart again has velocity $+0.5\\ \\mathrm{m/s}$, but with negative acceleration. A student claims that the average acceleration of the cart between time $1\\ \\mathrm{s}$ and $4\\ \\mathrm{s}$ time is zero. Is the student's claim correct? Why or why not?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the final velocity of the cart is equal to the initial velocity."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the cart returns to its original position."
+        },
+        {
+          "label": "C",
+          "text": "No, because the values of the acceleration at time $1\\ \\mathrm{s}$ and time $4\\ \\mathrm{s}$ are unknown."
+        },
+        {
+          "label": "D",
+          "text": "No, because the cart spends more time with a positive acceleration than with a negative acceleration."
+        }
+      ],
+      "answer": "A",
+      "solution": "The average acceleration during an interval is defined as $\\frac{\\Delta v}{\\Delta t}$. Because the final velocity is the same as the initial velocity, $\\Delta v$ is equal to zero, and therefore the average acceleration is equal to zero."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "A car is driving east on a straight, level road with a speed of $20\\ \\mathrm{m/s}$ when it begins to accelerate eastward at a constant rate. After $5\\ \\mathrm{s}$ the car has a speed of $40\\ \\mathrm{m/s}$ to the east. The acceleration of the car during the $5\\ \\mathrm{s}$ time interval is",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$4\\ \\mathrm{m/s}^{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$8\\ \\mathrm{m/s}^{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$20\\ \\mathrm{m/s}^{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$30\\ \\mathrm{m/s}^{2}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Substituting the final velocity, initial velocity, and change in time into the equation for average acceleration yields: $a = \\frac{\\Delta v}{\\Delta t} = \\frac{(40\\ \\mathrm{m/s} - 20\\ \\mathrm{m/s})}{5\\ \\mathrm{s}} = 4\\ \\mathrm{m/s}^{2}$."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.58\\linewidth]{media/ap1_u1_12_q3.png}\n\nA cart begins to move from rest on a horizontal track. The acceleration of the cart as a function of time is shown in the graph. Which of the following correctly indicates the magnitude of the average velocity of the cart during the interval shown, and provides a valid explanation?",
+      "images": [
+        {
+          "file": "ap1_u1_12_q3.png",
+          "rel": "media/ap1_u1_12_q3.png",
+          "width": 0.58
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Less than $2\\ \\mathrm{m/s}$ because the cart has a velocity of $2\\ \\mathrm{m/s}$ for the first half of the interval and zero velocity for the second half."
+        },
+        {
+          "label": "B",
+          "text": "Less than $2\\ \\mathrm{m/s}$ because the cart is traveling at a speed of $2\\ \\mathrm{m/s}$ or less during the time interval."
+        },
+        {
+          "label": "C",
+          "text": "Equal to $2\\ \\mathrm{m/s}$ because the cart is initially at rest and then moves at a constant speed of $2\\ \\mathrm{m/s}$ during the second half of the interval."
+        },
+        {
+          "label": "D",
+          "text": "Equal to $2\\ \\mathrm{m/s}$ because the cart has an average acceleration of $1\\ \\mathrm{m/s}^{2}$ over an interval of $2\\ \\mathrm{s}$."
+        }
+      ],
+      "answer": "B",
+      "solution": "Between $0\\ \\mathrm{s}$ and $1\\ \\mathrm{s}$, the cart is accelerating at $2\\ \\mathrm{m/s}^{2}$, which means its speed is increasing from zero to $2\\ \\mathrm{m/s}$: $v = v_{0} + at = (0) + \\left(2\\ \\mathrm{m/s}^{2}\\right)(1\\ \\mathrm{s}) = 2\\ \\mathrm{m/s}$\n\nBetween $1\\ \\mathrm{s}$ and $2\\ \\mathrm{s}$, the acceleration is zero so the cart continues moving at $2\\ \\mathrm{m/s}$. Therefore, the average speed is less than $2\\ \\mathrm{m/s}$ because the cart was traveling less than $2\\ \\mathrm{m/s}$ during some of the interval, and never more than $2\\ \\mathrm{m/s}$."
+    },
+    {
+      "number": 4,
+      "page": 3,
+      "stem": "An object on a straight, horizontal track with an initial positive velocity undergoes a constant acceleration of $-5\\ \\mathrm{m/s}^{2}$ for $4$ seconds. Which of the following is the change in velocity of the object during this interval?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$-20\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "B",
+          "text": "$-5\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "C",
+          "text": "$-1.2\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "D",
+          "text": "$0\\ \\mathrm{m/s}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "The change in velocity here can be represented as the acceleration times time for the time interval of $4$ seconds.\n\n$a = \\frac{\\Delta v}{\\Delta t}$\n\n$\\Delta v = a\\Delta t = \\left(-5\\ \\mathrm{m/s}^{2}\\right)(4\\ \\mathrm{s}) = -20\\ \\mathrm{m/s}$."
+    },
+    {
+      "number": 5,
+      "page": 4,
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Interval name",
+          "Average Speed",
+          "Final Position"
+        ],
+        "rows": [
+          [
+            "A",
+            "$5.0\\ \\mathrm{m/s}$",
+            "$25\\ \\mathrm{m}$"
+          ],
+          [
+            "B",
+            "$4.0\\ \\mathrm{m/s}$",
+            "$0\\ \\mathrm{m}$"
+          ],
+          [
+            "C",
+            "$6.0\\ \\mathrm{m/s}$",
+            "$75\\ \\mathrm{m}$"
+          ],
+          [
+            "D",
+            "$2.0\\ \\mathrm{m/s}$",
+            "$0\\ \\mathrm{m}$"
+          ],
+          [
+            "E",
+            "$7.0\\ \\mathrm{m/s}$",
+            "$50\\ \\mathrm{m}$"
+          ]
+        ]
+      },
+      "stem": "An athlete sprints back and forth along a straight track. The athlete starts at a position of $0\\ \\mathrm{m}$, and the athlete's average speed and final position are shown in the table for five successive time intervals. Assume the athlete has a constant speed during each interval and quickly changes direction during the transitions between intervals. During which transition does the athlete's change in velocity have the greatest magnitude?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The transition between intervals A and B."
+        },
+        {
+          "label": "B",
+          "text": "The transition between intervals B and C."
+        },
+        {
+          "label": "C",
+          "text": "The transition between intervals C and D."
+        },
+        {
+          "label": "D",
+          "text": "The transition between intervals D and E."
+        }
+      ],
+      "answer": "B",
+      "solution": "The change in velocity is the vector difference of the velocity before and after the transition: $\\left|\\Delta\\vec{v}_{BC}\\right| = \\left|\\vec{v}_{C} - \\vec{v}_{B}\\right| = \\left|(6.0\\ \\mathrm{m/s}) - (-4.0\\ \\mathrm{m/s})\\right| = 10\\ \\mathrm{m/s}$"
+    },
+    {
+      "number": 6,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.61\\linewidth]{media/ap1_u1_12_q6.png}\n\nTwo cars pass by each other on a straight road. Car 1 has a speed $v_{0}$ to the right and Car 2 has the same speed to the left. Immediately after passing each other, both cars experience a constant acceleration $a_{0}$ directed to the left. At the instant Car 1 comes to rest, what is the speed $v_{2}$ of Car 2?",
+      "images": [
+        {
+          "file": "ap1_u1_12_q6.png",
+          "rel": "media/ap1_u1_12_q6.png",
+          "width": 0.61
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$v_{2} = 0$"
+        },
+        {
+          "label": "B",
+          "text": "$0 < v_{2} < 2v_{0}$"
+        },
+        {
+          "label": "C",
+          "text": "$v_{2} = 2v_{0}$"
+        },
+        {
+          "label": "D",
+          "text": "$v_{2} > 2v_{0}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Both cars experience the same acceleration over the same time interval, and therefore have the same change in velocity. If we take left to be the positive direction, then Car 1 has a change in velocity of $+v_{0}$. Car 2 will also have a change in velocity of $+v_{0}$, so will have a final velocity of $v_{0} + v_{0} = 2v_{0}$"
+    },
+    {
+      "number": 7,
+      "page": 6,
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "",
+          "Initial Velocity",
+          "Final Velocity"
+        ],
+        "rows": [
+          [
+            "Cart 1",
+            "$30\\ \\mathrm{cm/s}$ to the right",
+            "$20\\ \\mathrm{cm/s}$ to the right"
+          ],
+          [
+            "Cart 2",
+            "$30\\ \\mathrm{cm/s}$ to the left",
+            "$20\\ \\mathrm{cm/s}$ to the left"
+          ],
+          [
+            "Cart 3",
+            "$10\\ \\mathrm{cm/s}$ to the left",
+            "$10\\ \\mathrm{cm/s}$ to the right"
+          ]
+        ]
+      },
+      "stem": "Three carts are free to move left or right on a horizontal track. Each cart experiences a constant acceleration. The initial and final velocities of each cart are indicated in the table. Which cart, if any, has a leftward acceleration?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cart 1"
+        },
+        {
+          "label": "B",
+          "text": "Cart 2"
+        },
+        {
+          "label": "C",
+          "text": "Cart 3"
+        },
+        {
+          "label": "D",
+          "text": "None of the carts has a leftward acceleration."
+        }
+      ],
+      "answer": "A",
+      "solution": "When an object slows down, its acceleration is opposite the direction of motion. Cart 1 slows down while moving to the right, so it has a leftward acceleration."
+    },
+    {
+      "number": 8,
+      "page": 6,
+      "stem": "A $1.5\\ \\mathrm{kg}$ cart starts from rest and then accelerates at a constant rate of $2\\ \\mathrm{m/s}^{2}$ to the right for $5\\ \\mathrm{s}$. The displacement of the cart over this time interval is most nearly",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$3\\ \\mathrm{m}$"
+        },
+        {
+          "label": "B",
+          "text": "$10\\ \\mathrm{m}$"
+        },
+        {
+          "label": "C",
+          "text": "$15\\ \\mathrm{m}$"
+        },
+        {
+          "label": "D",
+          "text": "$25\\ \\mathrm{m}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "The displacement is calculated using the acceleration and the elapsed time. Because the initial speed is zero, the equation is: $\\Delta x = \\frac{1}{2}at^{2} = \\frac{1}{2}\\left(2\\ \\mathrm{m/s}^{2}\\right)(5\\ \\mathrm{s})^{2} = 25\\ \\mathrm{m}$."
+    },
+    {
+      "number": 9,
+      "page": 7,
+      "stem": "A spring-loaded toy is launched straight upward from the surface of a table. In Case 1, the toy is caught at the instant that it reaches its highest point and held at rest. In Case 2, the toy is allowed to rise, then fall back to the table. In which case is the magnitude of the average velocity of the toy's free-fall motion the greatest?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Case 1, because the toy travels for less time"
+        },
+        {
+          "label": "B",
+          "text": "Case 1, because the toy has a greater displacement"
+        },
+        {
+          "label": "C",
+          "text": "Case 2, because the toy travels a greater distance"
+        },
+        {
+          "label": "D",
+          "text": "Case 2, because the toy travels for a longer time"
+        }
+      ],
+      "answer": "B",
+      "solution": "The displacement in Case is a nonzero value, while the displacement in Case 2 is zero, since the toy returns to its initial position. Average velocity depends on displacement."
+    }
+  ]
+}
