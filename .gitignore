@@ -7,8 +7,16 @@ venv/
 # local runtime artefacts
 exports/*
 !exports/.gitkeep
-tools/
 *.log
+
+# tools/ holds the vendored TeX engine and it IS tracked.  Ignoring the whole
+# directory is exactly how this installation lost its engine: a fresh clone had
+# no tools/, so every compile answered "no TeX engine found" and the editor
+# reported it as a LaTeX error.  Only the archives it is unpacked from are
+# ignored -- the binary itself belongs in the repository.
+tools/*.zip
+tools/*.conda
+tools/*.tar.gz
 
 # application state: accounts, saved papers, activity log (server-owned, never
 # hand-edited, and it must never be pushed)
