@@ -1,0 +1,279 @@
+{
+  "course": "ap1",
+  "topic": "5.1",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ5.1",
+    "title": "AP Physics 1 — Topic Questions 5.1 (Scoring Guide)",
+    "file": "SG_TQ5.1-20261209-082321-cf324988-ab97-494d-a0ab-99a3641e1316.pdf",
+    "pages": 7
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "A student is provided with the data shown in the table for the angular speed of a wheel. Does the student have enough information to calculate the average angular acceleration of the wheel? Why or why not?",
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Time",
+          "Angular speed",
+          "Direction of rotation"
+        ],
+        "rows": [
+          [
+            "$t = 0$",
+            "3 rad/s",
+            "Unknown"
+          ],
+          [
+            "$t = 10\\ \\mathrm{s}$",
+            "2 rad/s",
+            "Counterclockwise"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the average angular acceleration only depends on the change in angular speed and the time."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the angular acceleration only depends on the final values of the angular speed and the time."
+        },
+        {
+          "label": "C",
+          "text": "No, because the angular displacement needs to be known along with change in angular speed and time."
+        },
+        {
+          "label": "D",
+          "text": "No, because the initial direction of rotation must be known to calculate the change in the angular velocity."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The average angular acceleration is defined as $\\alpha_{\\mathrm{avg}} = \\frac{\\Delta\\omega}{\\Delta t}$, but the change in angular velocity requires information about the initial and final magnitude and direction of the angular velocity."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u5_51_q2.png}\n\nThe graph represents the angular velocity $\\omega$ of a fan as a function of time. What is the total angular displacement of the fan during the time shown on the graph?",
+      "images": [
+        {
+          "file": "ap1_u5_51_q2.png",
+          "rel": "media/ap1_u5_51_q2.png",
+          "width": 0.46
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{\\omega_{1}t_{1}}{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\omega_{1}t_{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\omega_{1}(t_{2} - t_{1})$"
+        },
+        {
+          "label": "D",
+          "text": "$\\omega_{1}\\left(t_{2} - \\frac{t_{1}}{2}\\right)$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Analogous to a graph of linear velocity as a function of time, the area under the curve of a graph of angular velocity as a function of time is equal to the angular displacement. The area under the curve for the interval between $t = 0$ and $t = t_{1}$ is $\\frac{\\omega_{1}t_{1}}{2}$, and the area under the curve between $t_{1}$ and $t_{2}$ is $\\omega_{1}(t_{2} - t_{1})$. The total angular displacement is the sum of these two quantities:\n\n$\\frac{\\omega_{1}t_{1}}{2} + \\omega_{1}(t_{2} - t_{1}) = \\omega_{1}\\left(t_{2} - \\frac{t_{1}}{2}\\right)$."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.19\\linewidth]{media/ap1_u5_51_q3.png}\n\nA thin rod that is free to rotate about its top end is initially held in place at an angular position of $-\\theta_{0}$, as shown. It is released, and after a time $\\Delta t$ it is at angular position $\\theta_{0}$. What is the average angular speed of the rod while it swings from $-\\theta_{0}$ to $\\theta_{0}$?",
+      "images": [
+        {
+          "file": "ap1_u5_51_q3.png",
+          "rel": "media/ap1_u5_51_q3.png",
+          "width": 0.19
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{\\theta_{0}}{2\\Delta t}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{\\theta_{0}}{\\Delta t}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{2\\theta_{0}}{\\Delta t}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The definition of average angular speed is $\\omega_{\\mathrm{avg}} = \\frac{\\Delta\\theta}{\\Delta t}$. In this case, $\\Delta\\theta = \\theta_{f} - \\theta_{i} = \\theta_{0} - (-\\theta_{0}) = 2\\theta_{0}$."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "A sphere is spinning with initial angular speed $\\omega_{1}$ when it begins slowing at a constant angular acceleration of magnitude $\\alpha_{0}$. After rotating through an angular displacement of $\\Delta\\theta_{1}$, the sphere comes to rest. A second identical sphere has initial angular speed $\\omega_{2}$ when it begins slowing at a constant angular acceleration of magnitude $2\\alpha_{0}$. The second sphere rotates through the same angular displacement $\\Delta\\theta_{1}$ before coming to rest. Which of the following correctly compares $\\omega_{1}$ to $\\omega_{2}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\omega_{2} = \\frac{\\omega_{1}}{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\omega_{2} = \\frac{\\omega_{1}}{\\sqrt{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\omega_{2} = \\sqrt{2}\\omega_{1}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\omega_{2} = 2\\omega_{1}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The equation $\\omega^{2} = \\omega_{0}^{2} + 2\\alpha(\\theta - \\theta_{0})$ relates the angular velocity, angular acceleration, and angular displacement. The final angular velocity in this case is zero, and the angular acceleration is in the opposite angular direction as the angular displacement, so $\\omega_{0}^{2} = 2\\alpha\\Delta\\theta$, where $\\alpha$ is the magnitude of the angular acceleration. Therefore, $\\omega_{0} = \\sqrt{2\\alpha\\Delta\\theta}$. Since the angular displacement is the same for both spheres, the angular velocity is proportional to the square root of the angular acceleration. Therefore, the second sphere will have an initial angular velocity that is a factor of $\\sqrt{2}$ greater than the first sphere because it has twice the angular acceleration."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.63\\linewidth]{media/ap1_u5_51_q5.png}\n\nThe graph shows the angular velocity of a rotating wheel as a function of time. A student analyzing the graph claims that the wheel has a constant angular acceleration. Is the claim correct? Why or why not?",
+      "images": [
+        {
+          "file": "ap1_u5_51_q5.png",
+          "rel": "media/ap1_u5_51_q5.png",
+          "width": 0.63
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the area under the graph is positive."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the graph is linear."
+        },
+        {
+          "label": "C",
+          "text": "No, because the graph is not a horizontal line."
+        },
+        {
+          "label": "D",
+          "text": "No, because the graph has a vertical intercept of zero."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The slope of the line represents angular acceleration. A straight line indicates a constant rate of change of angular velocity, therefore a constant angular acceleration."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "At time $t = 0$, a disk starts from rest and begins spinning about its center with a constant angular acceleration of magnitude $\\alpha$. At time $t_{f}$, the disk has angular speed $\\omega_{f}$. Which of the following expressions correctly compares the final angular displacement $\\theta_{f}$ of the disk at time $t_{f}$ to the angular displacement $\\theta_{1/2}$ at time $\\frac{t_{f}}{2}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\theta_{f} = \\frac{\\theta_{1/2}}{4}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\theta_{f} = \\theta_{1/2}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\theta_{f} = 2\\theta_{1/2}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\theta_{f} = 4\\theta_{1/2}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The angular position is described by the equation $\\theta = \\theta_{0} + \\omega_{0}t + \\frac{1}{2}\\alpha t^{2}$. In this case, $\\omega_{0} = 0$. Therefore, the angular displacement as a function of time can be determined by:\n\n$\\Delta\\theta = \\frac{\\alpha t^{2}}{2}$\n\nThe angular displacement is proportional to the square of the time, so at time $\\frac{t_{f}}{2}$, the angular displacement will be $\\frac{1}{4}$ of that at time $t_{f}$.\n\nAt time $t = t_{f}$, the angular displacement is $\\theta_{f} = \\frac{\\alpha t_{f}^{2}}{2}$.\n\nAt time $\\frac{t_{f}}{2}$, the angular displacement is $\\theta_{1/2} = \\frac{\\alpha\\left(\\frac{t_{f}}{2}\\right)^{2}}{2} = \\frac{1}{4}\\cdot\\frac{\\alpha t^{2}}{2} = \\frac{\\theta_{f}}{4}$, so $\\theta_{f} = 4\\theta_{1/2}$."
+    },
+    {
+      "number": 7,
+      "page": 6,
+      "stem": "A disk is initially rotating at a constant angular velocity in the counterclockwise direction about an axle where friction is negligible. The disk then begins to accelerate at a constant rate in the clockwise direction until the disk's angular velocity is half its original value. Which of the following statements best describes why the angular displacement continued to increase in the counterclockwise direction even though angular acceleration was in the clockwise direction?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Angular displacement is always opposite the direction of angular acceleration."
+        },
+        {
+          "label": "B",
+          "text": "Angular displacement is independent of the angular acceleration."
+        },
+        {
+          "label": "C",
+          "text": "The angular velocity continued to be in the counterclockwise direction."
+        },
+        {
+          "label": "D",
+          "text": "The magnitude of the angular acceleration was less than the magnitude of the angular velocity."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Even though the angular acceleration is clockwise, it is causing the rate of the disk's counterclockwise rotation to decrease. The disk continues moving in the counterclockwise direction."
+    },
+    {
+      "number": 8,
+      "page": 7,
+      "stem": "Wheel 1 begins at rest and rotates through one complete revolution with constant angular acceleration $\\alpha_{1}$ in a time $\\Delta t$. Wheel 2 also begins at rest and rotates through one complete revolution, but with constant angular acceleration $\\alpha_{2}$ in a time $2\\Delta t$. Which of the following correctly indicates the ratio $\\alpha_{1} : \\alpha_{2}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$1 : 4$"
+        },
+        {
+          "label": "B",
+          "text": "$1 : 2$"
+        },
+        {
+          "label": "C",
+          "text": "$2 : 1$"
+        },
+        {
+          "label": "D",
+          "text": "$4 : 1$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Because the initial angular velocity is zero, the equation $\\Delta\\theta = \\frac{1}{2}\\alpha t^{2}$ relates the angular displacement, angular acceleration, and time. Therefore, $\\alpha = \\frac{2\\Delta\\theta}{t^{2}}$, which shows that for a given angular displacement, the angular acceleration is inversely proportional to the square of the time. Both wheels have the same angular displacement, so the only difference is the time interval. Wheel 2 accelerates for twice the time as Wheel 1, so Wheel 2 will have an angular acceleration one quarter that of Wheel 1."
+    },
+    {
+      "number": 9,
+      "page": 7,
+      "stem": "A wheel initially has angular speed $\\omega_{i}$ when it begins to accelerate at a constant rate $\\alpha$, after which the wheel has angular speed $\\omega_{f}$. Which of the following expressions is equal to the number of revolutions the wheel goes through while accelerating? Assume that the angular speeds are in rad/s and that the angular acceleration is in $\\mathrm{rad/s^{2}}$.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{\\omega_{f} - \\omega_{i}}{2\\pi\\alpha}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{\\omega_{f} - \\omega_{i}}{\\alpha}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{\\omega_{f}^{2} - \\omega_{i}^{2}}{4\\pi\\alpha}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{\\omega_{f}^{2} - \\omega_{i}^{2}}{2\\alpha}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The initial and final angular speeds, angular acceleration, and angular displacement are related by the equation $\\omega_{f}^{2} = \\omega_{i}^{2} + 2\\alpha\\Delta\\theta$. This can be rearranged as $\\Delta\\theta = \\frac{\\omega_{f}^{2} - \\omega_{i}^{2}}{2\\alpha}$. A full revolution corresponds to an angular displacement of $2\\pi$, so the number of revolutions of the wheel is\n\n$\\frac{\\Delta\\theta}{2\\pi} = \\frac{\\omega_{f}^{2} - \\omega_{i}^{2}}{4\\pi\\alpha}$."
+    }
+  ]
+}

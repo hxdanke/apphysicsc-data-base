@@ -1,0 +1,324 @@
+{
+  "course": "ap1",
+  "topic": "5.3",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ5.3",
+    "title": "AP Physics 1 — Topic Questions 5.3 (Scoring Guide)",
+    "file": "SG_TQ5.3-20261209-082407-23718df9-749a-46e5-b53e-707ec2a8ce0a.pdf",
+    "pages": 12
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u5_53_q1.png}\n\nA uniform rod is free to rotate about its left end, as shown. A force of magnitude $F$ is exerted a distance $d$ from the left end of the rod and at an angle $\\theta = 90^{\\circ}$. The force exerts a torque $\\tau$ on the rod. Which of the following combinations of distance from the left end of the rod and angle $\\theta$ would allow the force of magnitude $F$ to exert the same torque $\\tau$ on the rod?",
+      "images": [
+        {
+          "file": "ap1_u5_53_q1.png",
+          "rel": "media/ap1_u5_53_q1.png",
+          "width": 0.36
+        }
+      ],
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "",
+          "Distance from left end",
+          "Angle $\\theta$"
+        ],
+        "rows": [
+          [
+            "A",
+            "$\\frac{d}{2}$",
+            "$30^{\\circ}$"
+          ],
+          [
+            "B",
+            "$\\frac{d}{2}$",
+            "$60^{\\circ}$"
+          ],
+          [
+            "C",
+            "$2d$",
+            "$30^{\\circ}$"
+          ],
+          [
+            "D",
+            "$2d$",
+            "$60^{\\circ}$"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Torque is defined as $\\tau = rF_{\\perp} = rF\\sin\\theta$. For a constant value of $F$, the torque is proportional to the product of the distance and the sine of the angle. In this case, the distance is twice the original distance and the sine of the angle is half the original value of the sine of the angle, so the torque is again equal to $\\tau$."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u5_53_q2.png}\n\nAn engineer constructs a hexagonal platform that is free to rotate with negligible friction about its center on a horizontal surface. The engineer attaches two fans on opposite edges of the platform, as shown, that exert forces on the platform in the directions indicated in the figure. The magnitude of $F_{0}$ is constant, but the magnitude of $F_{1}$ can vary with time. In one scenario, $F_{1}$ is initially equal in magnitude to $F_{0}$ and then slowly increases to $2F_{0}$. Which of the following graphs could represent the magnitude of the net torque, $\\tau_{\\mathrm{net}}$, exerted on the platform as a function of $F_{1}$ in this scenario?",
+      "images": [
+        {
+          "file": "ap1_u5_53_q2.png",
+          "rel": "media/ap1_u5_53_q2.png",
+          "width": 0.31
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u5_53_q2a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u5_53_q2b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u5_53_q2c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u5_53_q2d.png}"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Both forces exert clockwise torques on the platform, so the torques are in the same direction and the net torque is the sum of the magnitudes of the torques. Therefore, the net torque is $(F_{0} + F_{1})R$, where $R$ is the distance from the rotation axis to the point where the forces are exerted. As the magnitude of $F_{1}$ increases from $F_{0}$ to $2F_{0}$, the net torque increases from $2F_{0}R$ to $3F_{0}R$. Therefore, the net torque increases by a factor of $\\frac{3}{2}$."
+    },
+    {
+      "number": 3,
+      "page": 4,
+      "stem": "A rod is free to rotate about its center. Two forces of equal magnitude can be exerted perpendicular to the rod. Which of the following force diagrams shows the situation with the maximum magnitude of the net torque exerted on the rod about its center by the two forces?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u5_53_q3a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u5_53_q3b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u5_53_q3c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u5_53_q3d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The torque is described by $\\tau = rF_{\\perp}$. Since the forces have the same magnitude, the individual torques are proportional to the distance between the force application point and the axis of rotation. The left force exerts a clockwise torque proportional to one grid unit, and the right force exerts a clockwise torque proportional to two grid units. The net torque is therefore proportional to three grid units."
+    },
+    {
+      "number": 4,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.74\\linewidth]{media/ap1_u5_53_q4.png}\n\nThree forces are exerted on a beam of negligible mass and length $L$. The locations, magnitudes, and directions of the forces are indicated in the figure. Point B is at the center of the beam. Considering counterclockwise to be the direction of positive torque, which of the following is a correct expression for the net torque exerted on the rod about Point A?",
+      "images": [
+        {
+          "file": "ap1_u5_53_q4.png",
+          "rel": "media/ap1_u5_53_q4.png",
+          "width": 0.74
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{1}\\cos\\theta_{1} - F_{2}\\cos\\theta_{2} + F_{3}\\sin\\theta_{3}$"
+        },
+        {
+          "label": "B",
+          "text": "$-\\left(\\frac{L}{2}\\right)F_{2}\\cos\\theta_{2} + LF_{3}\\sin\\theta_{3}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\left(\\frac{L}{2}\\right)F_{2}\\sin\\theta_{2} + LF_{3}\\sin\\theta_{3}$"
+        },
+        {
+          "label": "D",
+          "text": "$-\\left(\\frac{L}{2}\\right)F_{2} + LF_{3}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Each force exerts a torque $\\tau = rF_{\\perp}$, where $F_{\\perp}$ is the component of the force perpendicular to the line connecting the axis of rotation and the point of application of the force. The torque about Point A due to $F_{1}$ is zero because the distance between the axis of rotation and the point of application of the force is zero. The torque about Point A exerted by $F_{2}$ is $-\\left(\\frac{L}{2}\\right)F_{2}\\cos\\theta_{2}$, where $\\frac{L}{2}$ is the distance between the axis of rotation and the point of application of the force, $F_{2}\\cos\\theta_{2}$ is the perpendicular component of the force, and the minus sign indicates the direction of the torque based on the convention that counterclockwise rotation is positive. Similarly, the torque about Point A exerted by $F_{3}$ is $+LF_{3}\\sin\\theta_{3}$. The net torque is the sum of the individual torques."
+    },
+    {
+      "number": 5,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u5_53_q5.png}\n\nA rod is free to rotate about the pivot represented by the dot in the figure. The four labeled forces of equal magnitude can be exerted on the rod at the locations and in the directions shown. Which of the four forces will exert the torque about the pivot with the greatest magnitude?",
+      "images": [
+        {
+          "file": "ap1_u5_53_q5.png",
+          "rel": "media/ap1_u5_53_q5.png",
+          "width": 0.49
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The torque exerted by a force is defined to be $\\tau = rF_{\\perp}$. Force C has the greatest lever arm of the four forces. The magnitudes of the forces are equal, so therefore Force C will exert the greatest torque."
+    },
+    {
+      "number": 6,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u5_53_q6.png}\n\nIn the top-view figure, a rod rests on a horizontal surface. The rod is free to rotate about a pivot at its left end. A single force of magnitude $F$ can be exerted perpendicular to the rod. At which location, if any, should the force be exerted to maximize the torque exerted by the force?",
+      "images": [
+        {
+          "file": "ap1_u5_53_q6.png",
+          "rel": "media/ap1_u5_53_q6.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The torque will be the same no matter where the force is exerted."
+        },
+        {
+          "label": "B",
+          "text": "At the right edge"
+        },
+        {
+          "label": "C",
+          "text": "At the pivot"
+        },
+        {
+          "label": "D",
+          "text": "At the center of the rod"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Torque is defined as the force times the lever arm, and the lever arm increases with increasing distance from the pivot."
+    },
+    {
+      "number": 7,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u5_53_q7.png}\n\nA uniform metal rod of length $l$ and mass $m$ is connected to a wall by a pivot, as shown in the diagram. The rod is held at an angle $\\theta$ above the horizontal by a cable that extends horizontally from the wall. The tension in the cable is $F_{T}$. Which of the following could be a correct expression for the net torque exerted on the rod about the pivot?",
+      "images": [
+        {
+          "file": "ap1_u5_53_q7.png",
+          "rel": "media/ap1_u5_53_q7.png",
+          "width": 0.37
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$l\\sin\\theta(F_{T} - mg)$"
+        },
+        {
+          "label": "B",
+          "text": "$l(F_{T}\\sin\\theta - mg\\cos\\theta)$"
+        },
+        {
+          "label": "C",
+          "text": "$l\\sin\\theta\\left(F_{T} - \\frac{mg}{2}\\right)$"
+        },
+        {
+          "label": "D",
+          "text": "$l\\left(F_{T}\\sin\\theta - \\frac{mg\\cos\\theta}{2}\\right)$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Torque is defined as $\\tau = rF_{\\perp}$. The cable is exerting a counterclockwise torque of $(l)(F_{T})\\sin\\theta$. The force of gravity is acting at the center of mass of the rod, which is located at $\\frac{l}{2}$ and the component of gravity acting perpendicular the rod is $mg\\cos\\theta$. The torque caused by gravity is clockwise and therefore assigned a negative sign, $-\\left(\\frac{l}{2}\\right)(mg)\\cos\\theta$. The net torque is the sum of the individual torques."
+    },
+    {
+      "number": 8,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u5_53_q8.png}\n\nA wheel is mounted on a horizontal axis at the wheel's center, and the wheel is held in place. The rim of the wheel is connected to the axis by six evenly spaced uniform spokes of length $L$. At each point where a spoke joins the rim, a small sphere is fixed in place, with the mass indicated in the side-view figure. If the wheel is released from rest, what will be the magnitude of the initial net torque on the wheel about the center of the wheel?",
+      "images": [
+        {
+          "file": "ap1_u5_53_q8.png",
+          "rel": "media/ap1_u5_53_q8.png",
+          "width": 0.3
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$6mgL$"
+        },
+        {
+          "label": "B",
+          "text": "$9mgL$"
+        },
+        {
+          "label": "C",
+          "text": "$14mgL$"
+        },
+        {
+          "label": "D",
+          "text": "$21mgL$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Torque is defined as $\\tau = rF_{\\perp} = rF\\sin\\theta$. Taking counterclockwise torques to be in the positive direction, the individual torques can be calculated. Beginning with the sphere of mass $m$ and working counterclockwise around the rim, the torques exerted by each sphere on the wheel are:\n\n$(L)mg\\sin(30^{\\circ}) = \\frac{mgL}{2}$\n\n$(L)(2m)g\\sin(90^{\\circ}) = 2mgL$\n\n$(L)(3m)g\\sin(150^{\\circ}) = \\frac{3mgL}{2}$\n\n$-(L)(4m)g\\sin(150^{\\circ}) = -2mgL$\n\n$-(L)(5m)g\\sin(90^{\\circ}) = -5mgL$\n\n$-(L)(6m)g\\sin(30^{\\circ}) = -3mgL$.\n\nThe net torque is the sum of the individual torques."
+    },
+    {
+      "number": 9,
+      "page": 10,
+      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u5_53_q9.png}\n\nA rod is free to rotate on a horizontal surface about a pivot at its left end, as shown. Frictional forces are negligible. A force of magnitude $F$ is exerted at the midpoint of the rod at an angle $\\theta$, where initially $\\theta = 45^{\\circ}$. If the angle $\\theta$ is increased while keeping the location and magnitude of the force constant, which of the following graphs would correctly represent the torque exerted by the force as a function of $\\theta$ as it is increased from $45^{\\circ}$ to $90^{\\circ}$?",
+      "images": [
+        {
+          "file": "ap1_u5_53_q9.png",
+          "rel": "media/ap1_u5_53_q9.png",
+          "width": 0.47
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u5_53_q9a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u5_53_q9b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u5_53_q9c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u5_53_q9d.png}"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Torque is proportional to the sine of the angle between the force and the line connecting the point application of the force to the rotational axis."
+    }
+  ]
+}

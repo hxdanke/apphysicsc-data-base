@@ -7581,6 +7581,2874 @@
    "needs_review": false,
    "stem_blocks": [],
    "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.1-Q1",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.1",
+   "topic_title": "Linear Momentum",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.64\\linewidth]{media/ap1_u4_41_q1.png}\n\nThree blocks slide along a horizontal surface, as shown. The masses of the blocks, as well as the magnitudes and directions of their momenta, are indicated in the figure. Which of the following correctly relates the speed $v$ of the three blocks?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$v_{A} > v_{C} > v_{B}$"
+    },
+    {
+     "label": "B",
+     "text": "$v_{C} > v_{A} > v_{B}$"
+    },
+    {
+     "label": "C",
+     "text": "$v_{B} > v_{C} > v_{A}$"
+    },
+    {
+     "label": "D",
+     "text": "$(v_{A} = v_{B}) > v_{C}$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Using the definition of momentum, an expression relating speed to mass and momentum can be derived:\n\n$p = mv$\n\n$v = \\frac{p}{m}$\n\nSubstituting values of momentum and mass for each block shows that blocks A and B have speeds of $2\\ \\frac{\\mathrm{N\\cdot s}}{\\mathrm{m}}$ and Block C has a speed of $1\\ \\frac{\\mathrm{N\\cdot s}}{\\mathrm{m}}$.",
+   "images": [
+    {
+     "file": "ap1_u4_41_q1.png",
+     "rel": "media/ap1_u4_41_q1.png",
+     "width": 0.64
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.1-Q2",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.1",
+   "topic_title": "Linear Momentum",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "A cart carrying sand has a hole in the bottom that allows sand to spill out. At time $t_{1}$, the cart has speed 1.5 m/s. A short time later at time $t_{2}$, the cart still has speed 1.5 m/s but 0.02 kg of sand has fallen out of the hole in the cart between $t_{1}$ and $t_{2}$. What is the magnitude of the change in momentum of the cart and its contents between $t_{1}$ and $t_{2}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0"
+    },
+    {
+     "label": "B",
+     "text": "0.02 N⋅s"
+    },
+    {
+     "label": "C",
+     "text": "0.03 N⋅s"
+    },
+    {
+     "label": "D",
+     "text": "It cannot be determined without knowing the initial mass of the cart and sand."
+    }
+   ],
+   "answer": "C",
+   "solution": "The change in the momentum can be calculated using the relationship between momentum, mass, and velocity:\n\n$|\\Delta p| = |p_{f} - p_{i}| = |m_{f}v_{f} - m_{i}v_{i}|$\n\nSince the speed is the same at the two times, it can be factored out.\n\n$\\Delta p = |\\Delta m|v = (0.02\\ \\mathrm{kg})(1.5\\ \\mathrm{m/s}) = 0.03\\ \\mathrm{N\\cdot s}$",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.1-Q3",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.1",
+   "topic_title": "Linear Momentum",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "An object moving along the $x$-axis initially has momentum $p_{x} = +1\\ \\mathrm{N\\cdot s}$. The momentum of the object then changes by an amount $\\Delta p_{x} = -3\\ \\mathrm{N\\cdot s}$. Which of the following correctly compares the magnitude and direction of the final momentum to that of the initial momentum?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "A"
+    },
+    {
+     "label": "B",
+     "text": "B"
+    },
+    {
+     "label": "C",
+     "text": "C"
+    },
+    {
+     "label": "D",
+     "text": "D"
+    }
+   ],
+   "answer": "B",
+   "solution": "Because momentum is a vector quantity, the direction must be accounted for. The final momentum can be calculated by:\n\n$\\Delta p = p_{f} - p_{i}$\n\n$p_{f} = \\Delta p + p_{i}$\n\n$p_{f} = (-3\\ \\mathrm{N\\cdot s}) + (1\\ \\mathrm{N\\cdot s}) = -2\\ \\mathrm{N\\cdot s}$\n\nTherefore, the final momentum will have a larger magnitude than the initial momentum and be in the opposite direction.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "stem_table": {
+    "position": "after",
+    "headers": [
+     "",
+     "Magnitude",
+     "Direction"
+    ],
+    "rows": [
+     [
+      "A",
+      "Greater",
+      "Same"
+     ],
+     [
+      "B",
+      "Greater",
+      "Opposite"
+     ],
+     [
+      "C",
+      "Less",
+      "Same"
+     ],
+     [
+      "D",
+      "Less",
+      "Opposite"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "AP1-U4-4.1-Q4",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.1",
+   "topic_title": "Linear Momentum",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u4_41_q4.png}\n\nA cart carrying a block moves to the right with constant speed. The block does not slip on the cart. Consider two systems: System 1 consists of only the block, and System 2 consists of the block and the cart. Which of the following correctly compares the speeds, $v_{1}$ and $v_{2}$, of System 1 and System 2, and the magnitudes of the momenta, $p_{1}$ and $p_{2}$, of the two systems, respectively?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$v_{1} < v_{2}$ and $p_{1} < p_{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$v_{1} < v_{2}$ and $p_{1} = p_{2}$"
+    },
+    {
+     "label": "C",
+     "text": "$v_{1} = v_{2}$ and $p_{1} < p_{2}$"
+    },
+    {
+     "label": "D",
+     "text": "$v_{1} = v_{2}$ and $p_{1} = p_{2}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Because the block is moving with the cart, they have the same speed. System 1 has a smaller momentum because momentum is also proportional to mass, and the mass of System 1 is less than that of System 2.",
+   "images": [
+    {
+     "file": "ap1_u4_41_q4.png",
+     "rel": "media/ap1_u4_41_q4.png",
+     "width": 0.51
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.1-Q5",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.1",
+   "topic_title": "Linear Momentum",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "In a controlled experiment, a small explosive device is placed inside of a cart that is designed to break apart easily. The device is activated and the cart splits evenly into two pieces of equal mass that move away from each other at equal constant speeds. Which of the following correctly indicates a model that could be used to describe the interactions involved in this scenario?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The device is external to the system and exerts a constant force on the two pieces as they move away from each other."
+    },
+    {
+     "label": "B",
+     "text": "The pieces of the cart are exerting constant repulsive forces on each other as they move away."
+    },
+    {
+     "label": "C",
+     "text": "The device is internal to the system and exerts a very brief force of equal magnitude but opposite direction on each piece of the cart."
+    },
+    {
+     "label": "D",
+     "text": "The device is internal to the system and therefore does not exert any forces on the pieces of the cart."
+    }
+   ],
+   "answer": "C",
+   "solution": "An explosion is modeled as an internal force that moves parts of a system apart. The force on each part is equal and opposite because of Newton's third law.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.1-Q6",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.1",
+   "topic_title": "Linear Momentum",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.74\\linewidth]{media/ap1_u4_41_q6.png}\n\nA truck is driving slowly in a straight line along a road through a forest. As the truck moves, large pieces of wood are tossed into the back, increasing its mass. The total mass of the truck and wood as well as the truck's position are recorded every 10 seconds and represented in the graphs. The magnitude of the momentum of the truck-wood system at time 40 seconds is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$4.0 \\times 10^{2}\\ \\mathrm{N\\cdot s}$"
+    },
+    {
+     "label": "B",
+     "text": "$4.0 \\times 10^{3}\\ \\mathrm{N\\cdot s}$"
+    },
+    {
+     "label": "C",
+     "text": "$5.5 \\times 10^{3}\\ \\mathrm{N\\cdot s}$"
+    },
+    {
+     "label": "D",
+     "text": "$2.2 \\times 10^{5}\\ \\mathrm{N\\cdot s}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "At 40 seconds, the slope of the position-time graph is approximately 4 m/s. To calculate momentum, this velocity is multiplied by the mass at 40 seconds $p = (1000\\ \\mathrm{kg})(4\\ \\mathrm{m/s}) = 4000\\ \\mathrm{N\\cdot s}$.",
+   "images": [
+    {
+     "file": "ap1_u4_41_q6.png",
+     "rel": "media/ap1_u4_41_q6.png",
+     "width": 0.74
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.1-Q7",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.1",
+   "topic_title": "Linear Momentum",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "At time $t_{1}$, a rocket in outer space has mass $m$, speed $v$, and the magnitude of the rocket's momentum is $p_{1}$. The rocket's engines eject fuel, and the mass of the rocket decreases. At a later time $t_{2}$, the rocket has mass $\\frac{m}{2}$, speed $2v$, and the magnitude of the rocket's momentum is $p_{2}$. Which of the following correctly relates $p_{2}$ and $p_{1}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$p_{2} = \\frac{p_{1}}{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$p_{2} = p_{1}$"
+    },
+    {
+     "label": "C",
+     "text": "$p_{2} = 2p_{1}$"
+    },
+    {
+     "label": "D",
+     "text": "$p_{2} = 4p_{1}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "The magnitude of the momentum is the product of the mass and the speed. At both times, this product is equal to $mv$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.1-Q8",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.1",
+   "topic_title": "Linear Momentum",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "A satellite is in a circular orbit around Earth. Which of the following best describes the magnitude and direction of the momentum of the satellite?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "A"
+    },
+    {
+     "label": "B",
+     "text": "B"
+    },
+    {
+     "label": "C",
+     "text": "C"
+    },
+    {
+     "label": "D",
+     "text": "D"
+    }
+   ],
+   "answer": "B",
+   "solution": "Momentum is a vector quantity that is in the same direction as velocity. The velocity of an object in uniform circular motion has a constant magnitude but its direction is tangential to the circular path and therefore is changing.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "stem_table": {
+    "position": "after",
+    "headers": [
+     "",
+     "Magnitude",
+     "Direction"
+    ],
+    "rows": [
+     [
+      "A",
+      "Constant",
+      "Constant"
+     ],
+     [
+      "B",
+      "Constant",
+      "Changing"
+     ],
+     [
+      "C",
+      "Changing",
+      "Constant"
+     ],
+     [
+      "D",
+      "Changing",
+      "Changing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "AP1-U4-4.1-Q9",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.1",
+   "topic_title": "Linear Momentum",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.52\\linewidth]{media/ap1_u4_41_q9.png}\n\nA ball of mass 0.50 kg rolls across a level surface with a momentum of 0.25 N\\cdot s directed to the right, as shown. Which of the following correctly indicates the magnitude and direction of the velocity of the ball?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0.25 m/s to the right"
+    },
+    {
+     "label": "B",
+     "text": "0.25 m/s to the left"
+    },
+    {
+     "label": "C",
+     "text": "0.50 m/s to the right"
+    },
+    {
+     "label": "D",
+     "text": "0.50 m/s to the left"
+    }
+   ],
+   "answer": "C",
+   "solution": "The direction of the velocity is the same as the momentum, and the magnitude of the velocity can be calculated using the definition of momentum:\n\n$p = mv$\n\n$v = \\frac{p}{m} = \\frac{0.25\\ \\mathrm{N\\cdot s}}{0.50\\ \\mathrm{kg}} = 0.50\\ \\mathrm{m/s}$.",
+   "images": [
+    {
+     "file": "ap1_u4_41_q9.png",
+     "rel": "media/ap1_u4_41_q9.png",
+     "width": 0.52
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.2-Q1",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.2",
+   "topic_title": "Change in Momentum and Impulse",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "A race car of mass $m$ is moving with speed $v_{0}$ on a straight road. It then accelerates in the direction of its motion at a constant rate $a$ for an amount of time $\\Delta t$. Which of the following expressions is equal to the magnitude of the impulse delivered to the car during this time?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$ma$"
+    },
+    {
+     "label": "B",
+     "text": "$ma\\Delta t$"
+    },
+    {
+     "label": "C",
+     "text": "$m(v_{0} + a\\Delta t)$"
+    },
+    {
+     "label": "D",
+     "text": "$v_{0}\\Delta t + \\frac{1}{2}a(\\Delta t)^{2}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "The total impulse is defined as $\\vec{J} = \\vec{F}_{\\mathrm{net}}\\Delta t$. Because the force, acceleration, and impulse are all in the same direction, only magnitudes need to be considered, and therefore $J = F_{\\mathrm{net}}\\Delta t$. Substituting $F_{\\mathrm{net}} = ma$ yields $J = ma\\Delta t$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.2-Q2",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.2",
+   "topic_title": "Change in Momentum and Impulse",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.67\\linewidth]{media/ap1_u4_42_q2.png}\n\nA box of mass $m$ is sliding with constant speed $v_{i}$ on a horizontal surface, as shown. The block encounters a rough section where the coefficient of kinetic friction between the block and the surface is $\\mu_{k}$. After the block completely passes through the rough section, the speed of the block is $v_{f}$. Which of the following expressions is equal to the magnitude of the impulse delivered to the block when it is on the rough section?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$mv_{f}$"
+    },
+    {
+     "label": "B",
+     "text": "$m(v_{i} - v_{f})$"
+    },
+    {
+     "label": "C",
+     "text": "$\\mu_{k}g$"
+    },
+    {
+     "label": "D",
+     "text": "$\\mu_{k}mg$"
+    }
+   ],
+   "answer": "B",
+   "solution": "The magnitude of the impulse is equal to the magnitude of the change in momentum: $J = |\\Delta p| = m|\\Delta v| = m|v_{f} - v_{i}| = m(v_{i} - v_{f})$.",
+   "images": [
+    {
+     "file": "ap1_u4_42_q2.png",
+     "rel": "media/ap1_u4_42_q2.png",
+     "width": 0.67
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.2-Q3",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.2",
+   "topic_title": "Change in Momentum and Impulse",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "A block of mass $m$ slides along a horizontal surface and collides with a force sensor that reports the average force $F$ exerted by the block on the sensor and the total time $\\Delta t$ of the collision. Friction between the block and the surface is negligible. Which of the following expressions is equal to the magnitude of the change in the velocity of the block during the collision?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$F\\Delta t$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{F\\Delta t}{m}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{F}{m}$"
+    },
+    {
+     "label": "D",
+     "text": "$Fm\\Delta t$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Applying the impulse-momentum theorem yields\n\n$F\\Delta t = \\Delta p$\n\n$F\\Delta t = m\\Delta v$\n\n$\\Delta v = \\frac{F\\Delta t}{m}$",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.2-Q4",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.2",
+   "topic_title": "Change in Momentum and Impulse",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.59\\linewidth]{media/ap1_u4_42_q4.png}\n\nA brick is dropped from the top of a building and falls toward the ground. In Case A, the brick lands on concrete and breaks into many pieces. In Case B, the brick lands on a thin foam pad and does not break. Why does the brick not break in Case B but breaks in Case A?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Because the foam pad reduces the impulse applied to the brick to stop it."
+    },
+    {
+     "label": "B",
+     "text": "Because the foam pad reduces the work done on the brick to stop it."
+    },
+    {
+     "label": "C",
+     "text": "Because the foam pad increases the magnitude of the force applied on the brick to stop it."
+    },
+    {
+     "label": "D",
+     "text": "Because the foam pad increases the time that the force is applied to the brick to stop it."
+    }
+   ],
+   "answer": "D",
+   "solution": "In both cases, the change in momentum of the brick is the same as it comes to rest. Therefore, a force that acts for a longer time would have a smaller magnitude, allowing for the block to slow down over the greater time period without breaking.",
+   "images": [
+    {
+     "file": "ap1_u4_42_q4.png",
+     "rel": "media/ap1_u4_42_q4.png",
+     "width": 0.59
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.2-Q5",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.2",
+   "topic_title": "Change in Momentum and Impulse",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "A constant force of magnitude $F$ delivers an impulse $J$ to an object over time $t$. A second constant force delivers an impulse $2J$ to the same object over a time $\\frac{t}{2}$. What is the magnitude of the second force?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{F}{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$F$"
+    },
+    {
+     "label": "C",
+     "text": "$2F$"
+    },
+    {
+     "label": "D",
+     "text": "$4F$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Impulse is proportional to force and time: $\\vec{J} = \\vec{F}\\Delta t$. Therefore, to double the impulse in half the time, the force must increase by a factor of 4.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.2-Q6",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.2",
+   "topic_title": "Change in Momentum and Impulse",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "Ball A and Ball B have the same mass. Each is dropped from a height of 1.0 m onto a platform scale. Ball A bounces off the scale, leaving the scale with nearly the same speed it had immediately before contacting the scale. Ball B barely bounces at all, leaving the scale with an almost negligible speed. Both balls are in contact with the scale for the same time interval during the collision. Which of the following correctly identifies which ball, if either, caused the scale the read a larger average force during the collision and provides valid justification?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Ball A, because its momentum changes by a greater amount during the collision."
+    },
+    {
+     "label": "B",
+     "text": "Ball A, because it gained kinetic energy during the collision."
+    },
+    {
+     "label": "C",
+     "text": "Neither ball, because both were dropped from the same height and thus had the same momentum before impact."
+    },
+    {
+     "label": "D",
+     "text": "Neither ball, because both had the same acceleration during the collision."
+    }
+   ],
+   "answer": "A",
+   "solution": "By $F = \\frac{\\Delta p}{\\Delta t}$, the greater force causes a greater change in momentum because the times are the same. Both balls have the same speed when they reach the scale, but because Ball A bounced off the scale with a greater speed, its momentum changed by a greater amount than Ball B.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.2-Q7",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.2",
+   "topic_title": "Change in Momentum and Impulse",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u4_42_q7.png}\n\nThe graph represents the force exerted by a barrier on a ball as the ball collides with and bounces off the barrier. The initial and final velocities of the ball have the same magnitude $v$ but opposite directions. Which of the following graphs could represent the force exerted on the ball if the initial and final speeds of the ball were $2v$ but the contact time remained the same?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u4_42_q7a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u4_42_q7b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u4_42_q7c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u4_42_q7d.png}"
+    }
+   ],
+   "answer": "A",
+   "solution": "In the initial case, the change in momentum of the ball is $\\Delta p = m\\Delta v = m(v - (-v)) = 2mv$. The area under the force versus time graph is equal to the change in momentum. Therefore, if the speeds double, the change in momentum will be doubled, $4mv$, and the peak of the graph will be doubled.",
+   "images": [
+    {
+     "file": "ap1_u4_42_q7.png",
+     "rel": "media/ap1_u4_42_q7.png",
+     "width": 0.51
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.2-Q8",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.2",
+   "topic_title": "Change in Momentum and Impulse",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u4_42_q8.png}\n\nThe graph shows force as a function of time for two carts of different masses. The carts are on straight, horizontal tracks and the forces are exerted parallel to the track. Cart A has mass $m_{0}$ and Cart B has mass $2m_{0}$. Is the impulse delivered to Cart B greater than that of Cart A for the time period from $t = 0$ to $t = t_{f}$? Why or why not?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Yes, because the force on Cart B increases to a value greater than that of Cart A."
+    },
+    {
+     "label": "B",
+     "text": "Yes, because the slope of the graph is greater for Cart B than Cart A."
+    },
+    {
+     "label": "C",
+     "text": "No, because the mass of Cart B is twice that of Cart A."
+    },
+    {
+     "label": "D",
+     "text": "No, because the areas under the curve for both cars are equal."
+    }
+   ],
+   "answer": "D",
+   "solution": "Impulse is equal to the area under a force-time graph.\n\nCart A: Area $= F_{0}t_{f}$\n\nCart B: Area $= \\frac{1}{2}(2F_{0})(t_{f}) = F_{0}t_{f}$.",
+   "images": [
+    {
+     "file": "ap1_u4_42_q8.png",
+     "rel": "media/ap1_u4_42_q8.png",
+     "width": 0.49
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.2-Q9",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.2",
+   "topic_title": "Change in Momentum and Impulse",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "A student catches a water balloon of mass $m$ that has speed $v$ just before the balloon reaches the student. The student brings the balloon to a complete stop by exerting an average force $F_{\\mathrm{avg}}$ over a time $t$. The student then catches a second water balloon that has mass $4m$, also traveling at speed $v$, by exerting a force over a time $2t$. What is the average force the student exerted on the second balloon?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{F_{\\mathrm{avg}}}{8}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{F_{\\mathrm{avg}}}{2}$"
+    },
+    {
+     "label": "C",
+     "text": "$2F_{\\mathrm{avg}}$"
+    },
+    {
+     "label": "D",
+     "text": "$8F_{\\mathrm{avg}}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "The force exerted by the student is equal to the rate of change of momentum. Because the final speed in both cases is zero, the magnitude of the change in momentum is the same as the initial momentum. Therefore, the force is proportional to the mass and inversely proportional to the time.\n\n$|F_{\\mathrm{avg}}| = \\frac{|\\Delta p|}{\\Delta t} = \\frac{mv}{t}$.\n\nFor the second balloon, $F_{\\mathrm{avg},2} = \\frac{(4m)v}{2\\Delta t} = \\frac{2mv}{t} = 2F_{\\mathrm{avg}}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.3-Q1",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.3",
+   "topic_title": "Conservation of Linear Momentum",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=1.00\\linewidth]{media/ap1_u4_43_q1.png}\n\nA block of mass $m$ is moving to the right with speed $2v$ toward a block of mass $3m$ that is moving to the right with speed $v$, as shown. There is negligible friction between the blocks and the horizontal surface they slide on. The blocks eventually collide and stick together. What is the speed of the two-block system immediately after they stick together?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{v}{4}$"
+    },
+    {
+     "label": "B",
+     "text": "$v$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{5v}{4}$"
+    },
+    {
+     "label": "D",
+     "text": "$3v$"
+    }
+   ],
+   "answer": "C",
+   "solution": "The total momentum of the two-block system immediately after the collision must be equal to the total momentum of the two-block system before the collision because no external horizontal forces are exerted on the blocks.\n\n$(m)(2v) + (3m)(v) = (m + 3m)v_{f}$\n\n$v_{f} = \\frac{5v}{4}$",
+   "images": [
+    {
+     "file": "ap1_u4_43_q1.png",
+     "rel": "media/ap1_u4_43_q1.png",
+     "width": 1.0
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.3-Q2",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.3",
+   "topic_title": "Conservation of Linear Momentum",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "A student throws a small lump of clay directly upward. The student then swings a heavy rod at the clay and, at the instant the clay comes to rest at its maximum height, the rod collides with the clay. The clay immediately sticks to the rod. Which of the following correctly indicates which object, if either, experiences an impulse of greater magnitude because of the collision, and provides a valid justification?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The clay, because the rod is more massive and therefore delivers more impulse to the clay than the clay delivers to the rod."
+    },
+    {
+     "label": "B",
+     "text": "The clay, because the speed of the clay increases more than the speed of the rod decreases."
+    },
+    {
+     "label": "C",
+     "text": "Neither, because the clay and the rod have equal and opposite accelerations."
+    },
+    {
+     "label": "D",
+     "text": "Neither, because the change in momentum of the clay is equal and opposite to that of the rod."
+    }
+   ],
+   "answer": "D",
+   "solution": "The total momentum of the clay-rod system remains constant during the collision. Therefore, any change in momentum of the clay must correspond to an equal and opposite change in momentum of the rod. This is because the clay and the rod exert equal and opposite forces on each other for the same amount of time.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.3-Q3",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.3",
+   "topic_title": "Conservation of Linear Momentum",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "In a controlled experiment, engineers test a firecracker. The firecracker has mass $m$ and is placed at rest on a horizontal surface. When the firecracker is lit, it explodes and breaks apart into two pieces. In the first trial, one piece with mass $\\frac{m}{2}$ moves to the left with speed $v_{L}$ and the other piece moves to the right with speed $v_{R}$. A second trial is performed with an identical firecracker, and one piece with mass $\\frac{3m}{4}$ moves to the left, again with speed $v_{L}$. What will the speed of the other piece be in this second trial?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{v_{R}}{4}$"
+    },
+    {
+     "label": "B",
+     "text": "$v_{R}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{3v_{R}}{2}$"
+    },
+    {
+     "label": "D",
+     "text": "$3v_{R}$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Conservation of momentum can be applied to this scenario to determine the relationship between the speeds of the two pieces. The initial momentum of the firecracker is zero, so the momentum of the two-piece system must be zero immediately after the firecracker explodes, which means the two pieces will have momenta of equal magnitudes and opposite directions. Also, the total mass of the two pieces must equal the initial mass of the firecracker. In the first explosion, the total momentum of the system is zero, and the mass of each piece after the explosion is $\\frac{m}{2}$. Therefore,\n\n$(m)(0) = \\left(\\frac{m}{2}\\right)v_{L} - \\left(\\frac{m}{2}\\right)v_{R}$\n\n$v_{L} = v_{R}$\n\nIn the second explosion, the total momentum of the system is still zero, but the firecracker splits into pieces of size $\\frac{3m}{4}$ and $\\frac{m}{4}$. Therefore,\n\n$(m)(0) = \\left(\\frac{3m}{4}\\right)v_{L} - \\left(\\frac{m}{4}\\right)v$\n\n$v = 3v_{L} = 3v_{R}$",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.3-Q4",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.3",
+   "topic_title": "Conservation of Linear Momentum",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u4_43_q4.png}\n\nTwo carts move in opposite directions, as shown, and collide simultaneously with a block that is at rest. The three objects stick together and do not move. Friction between the objects and the surface is negligible. The masses of the carts are then doubled, and the process is repeated with the carts having the same speeds as in the original scenario. How must the mass of the block change, if at all, so that after the three objects collide and stick together, they again do not move?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "It must decrease by a factor of 2."
+    },
+    {
+     "label": "B",
+     "text": "It must increase by a factor of 2."
+    },
+    {
+     "label": "C",
+     "text": "It must increase by a factor of 4."
+    },
+    {
+     "label": "D",
+     "text": "The three objects will not move for any value of block mass."
+    }
+   ],
+   "answer": "D",
+   "solution": "In the original scenario, because the momentum of the system after the collision is zero, the momentum before the collision must have been zero as well. Therefore, the two carts had equal and opposite momenta. If the masses of the carts are doubled and they have the same speeds, then each of the momenta will be doubled, which means they will still have equal and opposite momenta. Therefore, the momentum of the system is still zero before and after the collision. The block is at rest so it does not contribute any momentum to the system, so the mass of the block does not affect the outcome.",
+   "images": [
+    {
+     "file": "ap1_u4_43_q4.png",
+     "rel": "media/ap1_u4_43_q4.png",
+     "width": 0.51
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.3-Q5",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.3",
+   "topic_title": "Conservation of Linear Momentum",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=1.00\\linewidth]{media/ap1_u4_43_q5.png}\n\nA toy is made up of four pieces, with the relative masses indicated in the top-view figures shown. The toy is initially at rest on a horizontal surface, as shown in Figure 1. A mechanism internal to the toy causes the four pieces to move apart, as shown in Figure 2. Friction between the pieces of the toy and the surface is negligible. Which of the following indicates an equation or set of equations that correctly describes the magnitudes of the momenta of the four pieces?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$p_{A} + p_{C} = p_{B} + p_{D}$"
+    },
+    {
+     "label": "B",
+     "text": "$p_{A} + p_{C} + p_{B} + p_{D} = 0$"
+    },
+    {
+     "label": "C",
+     "text": "$p_{A} = p_{C}$ and $p_{B} = p_{D}$"
+    },
+    {
+     "label": "D",
+     "text": "$2p_{A} = p_{C}$ and $4p_{B} = 3p_{D}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "The momentum in each dimension can be considered separately. Because the initial momentum of the toy was zero, the total momentum after release must still be zero. Because each pair of pieces move in opposite directions, the magnitudes of the momenta must be equal.",
+   "images": [
+    {
+     "file": "ap1_u4_43_q5.png",
+     "rel": "media/ap1_u4_43_q5.png",
+     "width": 1.0
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.3-Q6",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.3",
+   "topic_title": "Conservation of Linear Momentum",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.62\\linewidth]{media/ap1_u4_43_q6.png}\n\nA spring-loaded launcher cart is initially at rest on a horizontal surface, as shown. When the launching mechanism is released, a marble leaves the launcher with speed $v_{1}$ and the cart moves in the opposite direction with speed $v_{2}$. Frictional forces are negligible. Is the momentum of the launcher-marble system before the launch equal to the momentum immediately after the launch? Why or why not?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Yes, because there is no net external force on the system in the horizontal direction."
+    },
+    {
+     "label": "B",
+     "text": "Yes, because momentum stored in the spring was transferred to the cart and marble."
+    },
+    {
+     "label": "C",
+     "text": "No, because the total momentum of the system after the launch is greater than before the launch."
+    },
+    {
+     "label": "D",
+     "text": "No, because the mechanical energy was zero before launch but greater than zero after launch."
+    }
+   ],
+   "answer": "A",
+   "solution": "The spring acts on both the launcher and the marble with equal force in opposite directions, delivering impulses of equal magnitudes to each. The marble and launcher will therefore have equal momenta in opposite directions. Because momentum is a vector quantity, the total momentum of the system before and after the launch is zero.",
+   "images": [
+    {
+     "file": "ap1_u4_43_q6.png",
+     "rel": "media/ap1_u4_43_q6.png",
+     "width": 0.62
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.3-Q7",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.3",
+   "topic_title": "Conservation of Linear Momentum",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "A space probe is traveling in the $+x$-direction with speed $v_{0}$ very far from any other objects. A small explosive device inside the space probe is detonated and the space probe breaks into two pieces with masses $m_{1}$ and $m_{2}$. The piece with mass $m_{1}$ moves in the $+x$-direction with speed $2v_{0}$. Which of the following is an expression for the velocity of the piece with mass $m_{2}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{m_{1}}{m_{2}}v_{0}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{2m_{1}}{m_{2}}v_{0}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{(m_{2} - m_{1})}{m_{2}}v_{0}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{(m_{2} + m_{1})}{m_{2}}v_{0}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "If $v_{2}$ represents the velocity of the piece of the space probe with mass $m_{2}$, applying conservation of momentum yields\n\n$(m_{1} + m_{2})v_{0} = m_{1}(2v_{0}) + m_{2}v_{2}$\n\n$v_{2} = \\frac{(m_{1} + m_{2})v_{0} - 2m_{1}v_{0}}{m_{2}} = \\frac{(m_{2} - m_{1})}{m_{2}}v_{0}$",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.3-Q8",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.3",
+   "topic_title": "Conservation of Linear Momentum",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u4_43_q8.png}\n\nA spaceship of mass $3m$ is in deep space, far from any other objects, traveling with speed $3v$ to the left, as shown in the top figure. The spaceship separates into two pieces, with masses $2m$ and $m$, as shown in the bottom figure. The piece with mass $2m$ moves to the left with speed $4v$. Why does the piece of mass $m$ move to the left with speed $v$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "An external force on the system slows down the piece of mass $m$."
+    },
+    {
+     "label": "B",
+     "text": "An external force on the system increases the speed of the piece of mass $2m$."
+    },
+    {
+     "label": "C",
+     "text": "There is no external force on the system so the momentum of the system must remain constant."
+    },
+    {
+     "label": "D",
+     "text": "There is no external force on the system so kinetic energy must remain constant."
+    }
+   ],
+   "answer": "C",
+   "solution": "The momentum of the two pieces after the separation must be the same as the momentum of the spaceship before the separation because there are no external forces exerted on the system. Before and after the separation, the momentum of the system is equal to $9mv$.",
+   "images": [
+    {
+     "file": "ap1_u4_43_q8.png",
+     "rel": "media/ap1_u4_43_q8.png",
+     "width": 0.51
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.3-Q9",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.3",
+   "topic_title": "Conservation of Linear Momentum",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.70\\linewidth]{media/ap1_u4_43_q9.png}\n\nCart 1 of mass $m_{1}$ moves to the right with speed $v_{1}$ toward Cart 2 of mass $m_{2}$ that is at rest, as shown. The carts collide, stick together, and move with speed $v_{f}$. Friction between the carts and the horizontal surface is negligible. The process is repeated several times, each time increasing the mass $m_{2}$ of Cart 2 but keeping $m_{1}$ and $v_{1}$ the same. Which of the following graphs could represent the final speed $v_{f}$ as a function of $m_{2}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u4_43_q9a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u4_43_q9b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u4_43_q9c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u4_43_q9d.png}"
+    }
+   ],
+   "answer": "A",
+   "solution": "Applying conservation of momentum yields\n\n$m_{1}v_{1} = (m_{1} + m_{2})v_{f}$\n\n$v_{f} = \\frac{m_{1}}{m_{1} + m_{2}}v_{1}$\n\nBecause $m_{2}$ is in the denominator, $v_{f}$ will decrease with increasing $m_{2}$, as this graph indicates.",
+   "images": [
+    {
+     "file": "ap1_u4_43_q9.png",
+     "rel": "media/ap1_u4_43_q9.png",
+     "width": 0.7
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.4-Q1",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.4",
+   "topic_title": "Elastic and Inelastic Collisions",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "In Scenario 1, a cart with a spring bumper attached to it moves along a straight, horizontal track with momentum $p$ toward an identical cart that is at rest. The bumpers on the carts are facing each other and the carts collide elastically. In Scenario 2, a cart with sticky tape attached to it moves along a straight, horizontal track with momentum $2p$, toward an identical cart that is at rest. The carts collide, stick together, and move together after the collision. Assuming all of the carts have equal masses, which of the following correctly compares the kinetic energies, $K_{1}$ and $K_{2}$, of the two-cart systems immediately after the collisions in Scenario 1 and Scenario 2, respectively?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$K_{2} = \\frac{K_{1}}{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$K_{2} = K_{1}$"
+    },
+    {
+     "label": "C",
+     "text": "$K_{2} = 2K_{1}$"
+    },
+    {
+     "label": "D",
+     "text": "$K_{2} = 4K_{1}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "The carts are identical and therefore have equal masses. In Scenario 1, the collision is elastic so the final kinetic energy is equal to the initial kinetic energy. The kinetic energy of the first cart can be expressed in terms of its momentum by the equation $K = \\frac{p^{2}}{2m}$, where $m$ is the mass of one of the carts. In Scenario 2, the carts stick together, and therefore to conserve momentum, each cart will have half of the initial momentum, which was $2p$. With each cart having momentum $p$, the total final kinetic energy will be $K_{2} = 2\\left(\\frac{p^{2}}{2m}\\right) = 2K_{1}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.4-Q2",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.4",
+   "topic_title": "Elastic and Inelastic Collisions",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u4_44_q2.png}\n\nThe figure shows the speeds of two identical carts immediately before they collide. After the collision, the left cart has speed $v$. Frictional forces are negligible. Which of the following statements about the kinetic energy of the two-cart system is true?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "None of the kinetic energy is lost during the collision."
+    },
+    {
+     "label": "B",
+     "text": "More than zero, but less than half, of the kinetic energy is lost during the collision."
+    },
+    {
+     "label": "C",
+     "text": "More than half, but not all, of the kinetic energy is lost during the collision."
+    },
+    {
+     "label": "D",
+     "text": "All of the kinetic energy is lost during the collision."
+    }
+   ],
+   "answer": "A",
+   "solution": "Because the carts are identical, they have the same masses. Applying conservation of momentum yields the speed of the right cart after the collision.\n\n$m(2v) + mv = mv + mv_{\\mathrm{right}}$\n\n$v_{\\mathrm{right}} = 2v$\n\nThe system has the same kinetic energy before and after the collision.\n\n$K_{i} = \\frac{1}{2}m(2v)^{2} + \\frac{1}{2}mv^{2} = \\frac{5}{2}mv^{2}$\n\n$K_{f} = \\frac{1}{2}mv^{2} + \\frac{1}{2}m(2v)^{2} = \\frac{5}{2}mv^{2}$\n\nTherefore, the collision is elastic and no kinetic energy is lost.",
+   "images": [
+    {
+     "file": "ap1_u4_44_q2.png",
+     "rel": "media/ap1_u4_44_q2.png",
+     "width": 0.53
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.4-Q3",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.4",
+   "topic_title": "Elastic and Inelastic Collisions",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.72\\linewidth]{media/ap1_u4_44_q3.png}\n\nThe graph shows the velocities of two carts as functions of time as the carts move toward each other, collide, and then move away from each other on a horizontal track. Which of the following correctly indicates whether the momentum and total kinetic energy of the two-cart system are the same before and after the collision?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Both momentum and total kinetic energy are the same before and after the collision."
+    },
+    {
+     "label": "B",
+     "text": "Only momentum is the same before and after the collision."
+    },
+    {
+     "label": "C",
+     "text": "Only total kinetic energy is the same before and after the collision."
+    },
+    {
+     "label": "D",
+     "text": "It can't be determined without knowing the relative masses of the carts."
+    }
+   ],
+   "answer": "A",
+   "solution": "Momentum is constant in all collisions where there is no net external force. These carts must have the same mass for conservation of momentum to hold true. Therefore, because the speed of Cart 2 after the collision is the same as the speed of Cart 1 before the collision, and vice versa, the total kinetic energy is the same before and after the collision.",
+   "images": [
+    {
+     "file": "ap1_u4_44_q3.png",
+     "rel": "media/ap1_u4_44_q3.png",
+     "width": 0.72
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.4-Q4",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.4",
+   "topic_title": "Elastic and Inelastic Collisions",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "A ball of clay is thrown at and sticks to a target mounted on the back of a cart that is at rest. After the collision, the cart and clay move together. Which of the following correctly describes the kinetic energy of the clay-cart system following the collision?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The kinetic energy is greater than that of the clay just before the collision."
+    },
+    {
+     "label": "B",
+     "text": "The kinetic energy is less than that of the clay just before the collision."
+    },
+    {
+     "label": "C",
+     "text": "The kinetic energy is equal to that of the clay just before the collision."
+    },
+    {
+     "label": "D",
+     "text": "The kinetic energy cannot be determined without knowing if the cart has greater or less mass than the clay."
+    }
+   ],
+   "answer": "B",
+   "solution": "Kinetic energy is always lost during inelastic collisions, such as when two objects collide and stick together. The energy is transformed into other forms of energy such as sound and thermal energy.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.4-Q5",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.4",
+   "topic_title": "Elastic and Inelastic Collisions",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "Coin 1 slides across a horizontal surface with speed $v$ and collides with identical Coin 2 that is initially at rest. Immediately after the collision, Coin 2 has speed $\\frac{3v}{4}$. Which of the following correctly describes the speed $v_{1}$ of Coin 1 immediately after the collision and how the kinetic energy of the two-coin system changes, if at all, during the collision? Frictional forces are negligible.",
+   "choices": [
+    {
+     "label": "A",
+     "text": "A"
+    },
+    {
+     "label": "B",
+     "text": "B"
+    },
+    {
+     "label": "C",
+     "text": "C"
+    },
+    {
+     "label": "D",
+     "text": "D"
+    }
+   ],
+   "answer": "D",
+   "solution": "The total momentum of the two-coin system after the collision must be the same as the momentum before the collision.\n\n$mv = mv_{1} + m\\left(\\frac{3v}{4}\\right)$\n\n$v_{1} = \\frac{v}{4}$\n\nThe total kinetic energy of the system before the collision was just the kinetic energy of Coin 1, $\\frac{1}{2}mv^{2}$, because Coin 2 was at rest. The final kinetic energy of the system is $\\frac{1}{2}m\\left(\\frac{v}{4}\\right)^{2} + \\frac{1}{2}m\\left(\\frac{3v}{4}\\right)^{2} = \\frac{5}{16}mv^{2}$, which is less than the initial kinetic energy of $\\frac{1}{2}mv^{2}$. Therefore, the kinetic energy decreases during the collision.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "stem_table": {
+    "position": "after",
+    "headers": [
+     "",
+     "Speed of Coin 1",
+     "Kinetic Energy"
+    ],
+    "rows": [
+     [
+      "A",
+      "$v_{1} = 0$",
+      "Remains constant"
+     ],
+     [
+      "B",
+      "$v_{1} = 0$",
+      "Decreases"
+     ],
+     [
+      "C",
+      "$v_{1} = \\frac{v}{4}$",
+      "Remains constant"
+     ],
+     [
+      "D",
+      "$v_{1} = \\frac{v}{4}$",
+      "Decreases"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "AP1-U4-4.4-Q6",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.4",
+   "topic_title": "Elastic and Inelastic Collisions",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "Three identical pucks slide along a horizontal sheet of ice, strike a wall, and rebound. The initial velocity before impact and the rebound velocity immediately after the collision are indicated in the table. Which of the following correctly compares the amount of kinetic energy lost, $\\Delta K$, of the three pucks during the collisions?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$(\\Delta K_{1} = \\Delta K_{2}) > \\Delta K_{3}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\Delta K_{3} > (\\Delta K_{1} = \\Delta K_{2})$"
+    },
+    {
+     "label": "C",
+     "text": "$\\Delta K_{2} > \\Delta K_{3} > \\Delta K_{1}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\Delta K_{3} > \\Delta K_{2} > \\Delta K_{1}$"
+    }
+   ],
+   "answer": "D",
+   "solution": "The amount of kinetic energy lost is the difference between the initial and final kinetic energy. Since the masses of the pucks are the same, the kinetic energies will be proportional to the squares of the speeds. Therefore, the amount of kinetic energy lost will depend on the difference between the squares of the initial and final speeds. This ranking correctly compares the differences between the squares of the initial and final speeds for the three pucks.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "stem_table": {
+    "position": "before",
+    "headers": [
+     "Object",
+     "Impact velocity",
+     "Rebound velocity"
+    ],
+    "rows": [
+     [
+      "Puck 1",
+      "+1.0 m/s",
+      "-0.5 m/s"
+     ],
+     [
+      "Puck 2",
+      "+4.0 m/s",
+      "-3.5 m/s"
+     ],
+     [
+      "Puck 3",
+      "+2.5 m/s",
+      "-1.5 m/s"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "AP1-U4-4.4-Q7",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.4",
+   "topic_title": "Elastic and Inelastic Collisions",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "A bumper car of mass $m_{1}$ is moving at speed $v$ when it collides and sticks to a second bumper car of mass $m_{2}$ that is at rest. The two cars move together after the collision. What is the kinetic energy of the two-car system immediately after the collision?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{1}{2}(m_{1} + m_{2})v^{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{m_{1}v}{m_{1} + m_{2}}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{1}{2}(m_{1} + m_{2})\\left(\\frac{m_{1}}{m_{2}}\\right)^{2}v^{2}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{1}{2}\\left(\\frac{m_{1}^{2}}{m_{1} + m_{2}}\\right)v^{2}$"
+    }
+   ],
+   "answer": "D",
+   "solution": "The final speed of the two-car system can be found using conservation of momentum:\n\n$m_{1}v + m_{2}(0) = (m_{1} + m_{2})v_{f}$\n\n$v_{f} = \\frac{m_{1}v}{m_{1} + m_{2}}$\n\nThe kinetic energy of the system after the collision is:\n\n$K_{f} = \\frac{1}{2}(m_{1} + m_{2})v_{f}^{2} = \\frac{1}{2}(m_{1} + m_{2})\\left(\\frac{m_{1}v}{m_{1} + m_{2}}\\right)^{2}$\n\n$K_{f} = \\frac{1}{2}\\left(\\frac{m_{1}^{2}}{m_{1} + m_{2}}\\right)v^{2}$",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.4-Q8",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.4",
+   "topic_title": "Elastic and Inelastic Collisions",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.58\\linewidth]{media/ap1_u4_44_q8.png}\n\nA puck of mass $2m$ slides with speed $v$ toward a stationary puck of mass $m$, as shown. Friction between the pucks and the surface is negligible. The pucks collide and stick together. Which of the following correctly describes the change in the kinetic energy of the two-puck system during the collision?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "It decreases by $\\frac{1}{3}mv^{2}$."
+    },
+    {
+     "label": "B",
+     "text": "It decreases by $mv^{2}$."
+    },
+    {
+     "label": "C",
+     "text": "It increases by $\\frac{1}{3}mv^{2}$."
+    },
+    {
+     "label": "D",
+     "text": "It increases by $mv^{2}$."
+    }
+   ],
+   "answer": "A",
+   "solution": "Conservation of momentum can be used to find the speed of the two-puck system after the collision:\n\n$(2m)(v) + (m)(0) = (2m + m)v_{f}$\n\n$v_{f} = \\frac{2}{3}v$\n\nThe initial kinetic energy is the kinetic energy of the puck with mass $2m$:\n\n$K_{i} = \\frac{1}{2}(2m)v^{2} = mv^{2}$.\n\nThe final kinetic energy is the kinetic energy of the two-puck system after the collision:\n\n$K_{f} = \\frac{1}{2}(3m)\\left(\\frac{2}{3}v\\right)^{2} = \\frac{2}{3}mv^{2}$.\n\nTherefore, the change in kinetic energy is\n\n$K_{f} - K_{i} = \\frac{2}{3}mv^{2} - mv^{2} = -\\frac{1}{3}mv^{2}$.",
+   "images": [
+    {
+     "file": "ap1_u4_44_q8.png",
+     "rel": "media/ap1_u4_44_q8.png",
+     "width": 0.58
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U4-4.4-Q9",
+   "unit": 4,
+   "unit_title": "Linear Momentum",
+   "topic": "4.4",
+   "topic_title": "Elastic and Inelastic Collisions",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "Block 1 of mass $m$ has speed $v_{i}$ immediately before colliding with identical Block 2 that is at rest. The blocks are on a horizontal surface and there is negligible friction between the blocks and the surface. During the collision, the amount of kinetic energy lost from the two-block system is $K_{\\mathrm{lost}}$. Immediately after the collision, Block 1 has speed $v_{1}$ and Block 2 has speed $v_{2}$. Which of the following equations could be combined to determine a correct expression for $K_{\\mathrm{lost}}$ in terms of $v_{1}$ and $v_{2}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\begin{cases} v_{i} = v_{1} + v_{2} \\\\ v_{i}^{2} = (v_{1} + v_{2})^{2} + \\frac{2}{m}K_{\\mathrm{lost}} \\end{cases}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\begin{cases} v_{i} = v_{1} + v_{2} \\\\ v_{i}^{2} = v_{1}^{2} + v_{2}^{2} + \\frac{2}{m}K_{\\mathrm{lost}} \\end{cases}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\begin{cases} v_{i} = v_{1} - v_{2} \\\\ v_{i}^{2} = v_{1}^{2} + v_{2}^{2} + \\frac{2}{m}K_{\\mathrm{lost}} \\end{cases}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\begin{cases} v_{i} = v_{1} - v_{2} \\\\ v_{i}^{2} = (v_{1} + v_{2})^{2} + \\frac{2}{m}K_{\\mathrm{lost}} \\end{cases}$"
+    }
+   ],
+   "answer": "A",
+   "solution": "Applying conservation of momentum yields\n\n$p_{i} = p_{f}$\n\n$mv_{i} = mv_{1} + mv_{2}$\n\n$v_{i} = v_{1} + v_{2}$\n\nThen, applying conservation of energy yields\n\n$E_{f} = E_{i} + \\Delta E$\n\n$K_{f} = K_{i} - K_{\\mathrm{lost}}$\n\n$\\frac{1}{2}mv_{i}^{2} = \\frac{1}{2}mv_{1}^{2} + \\frac{1}{2}mv_{2}^{2} + K_{\\mathrm{lost}}$\n\n$v_{i}^{2} = v_{1}^{2} + v_{2}^{2} + \\frac{2}{m}K_{\\mathrm{lost}}$\n\nBy substituting the expression for $v_{i}$ from conservation of momentum into the last equation, $K_{\\mathrm{lost}}$ can be solved for in terms of $v_{1}$ and $v_{2}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.1-Q1",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.1",
+   "topic_title": "Rotational Kinematics",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "A student is provided with the data shown in the table for the angular speed of a wheel. Does the student have enough information to calculate the average angular acceleration of the wheel? Why or why not?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Yes, because the average angular acceleration only depends on the change in angular speed and the time."
+    },
+    {
+     "label": "B",
+     "text": "Yes, because the angular acceleration only depends on the final values of the angular speed and the time."
+    },
+    {
+     "label": "C",
+     "text": "No, because the angular displacement needs to be known along with change in angular speed and time."
+    },
+    {
+     "label": "D",
+     "text": "No, because the initial direction of rotation must be known to calculate the change in the angular velocity."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The average angular acceleration is defined as $\\alpha_{\\mathrm{avg}} = \\frac{\\Delta\\omega}{\\Delta t}$, but the change in angular velocity requires information about the initial and final magnitude and direction of the angular velocity.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "stem_table": {
+    "position": "before",
+    "headers": [
+     "Time",
+     "Angular speed",
+     "Direction of rotation"
+    ],
+    "rows": [
+     [
+      "$t = 0$",
+      "3 rad/s",
+      "Unknown"
+     ],
+     [
+      "$t = 10\\ \\mathrm{s}$",
+      "2 rad/s",
+      "Counterclockwise"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "AP1-U5-5.1-Q2",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.1",
+   "topic_title": "Rotational Kinematics",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u5_51_q2.png}\n\nThe graph represents the angular velocity $\\omega$ of a fan as a function of time. What is the total angular displacement of the fan during the time shown on the graph?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{\\omega_{1}t_{1}}{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\omega_{1}t_{2}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\omega_{1}(t_{2} - t_{1})$"
+    },
+    {
+     "label": "D",
+     "text": "$\\omega_{1}\\left(t_{2} - \\frac{t_{1}}{2}\\right)$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. Analogous to a graph of linear velocity as a function of time, the area under the curve of a graph of angular velocity as a function of time is equal to the angular displacement. The area under the curve for the interval between $t = 0$ and $t = t_{1}$ is $\\frac{\\omega_{1}t_{1}}{2}$, and the area under the curve between $t_{1}$ and $t_{2}$ is $\\omega_{1}(t_{2} - t_{1})$. The total angular displacement is the sum of these two quantities:\n\n$\\frac{\\omega_{1}t_{1}}{2} + \\omega_{1}(t_{2} - t_{1}) = \\omega_{1}\\left(t_{2} - \\frac{t_{1}}{2}\\right)$.",
+   "images": [
+    {
+     "file": "ap1_u5_51_q2.png",
+     "rel": "media/ap1_u5_51_q2.png",
+     "width": 0.46
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.1-Q3",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.1",
+   "topic_title": "Rotational Kinematics",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u5_51_q3.png}\n\nA thin rod that is free to rotate about its top end is initially held in place at an angular position of $-\\theta_{0}$, as shown. It is released, and after a time $\\Delta t$ it is at angular position $\\theta_{0}$. What is the average angular speed of the rod while it swings from $-\\theta_{0}$ to $\\theta_{0}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{\\theta_{0}}{2\\Delta t}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{\\theta_{0}}{\\Delta t}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{2\\theta_{0}}{\\Delta t}$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The definition of average angular speed is $\\omega_{\\mathrm{avg}} = \\frac{\\Delta\\theta}{\\Delta t}$. In this case, $\\Delta\\theta = \\theta_{f} - \\theta_{i} = \\theta_{0} - (-\\theta_{0}) = 2\\theta_{0}$.",
+   "images": [
+    {
+     "file": "ap1_u5_51_q3.png",
+     "rel": "media/ap1_u5_51_q3.png",
+     "width": 0.27
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.1-Q4",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.1",
+   "topic_title": "Rotational Kinematics",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "A sphere is spinning with initial angular speed $\\omega_{1}$ when it begins slowing at a constant angular acceleration of magnitude $\\alpha_{0}$. After rotating through an angular displacement of $\\Delta\\theta_{1}$, the sphere comes to rest. A second identical sphere has initial angular speed $\\omega_{2}$ when it begins slowing at a constant angular acceleration of magnitude $2\\alpha_{0}$. The second sphere rotates through the same angular displacement $\\Delta\\theta_{1}$ before coming to rest. Which of the following correctly compares $\\omega_{1}$ to $\\omega_{2}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\omega_{2} = \\frac{\\omega_{1}}{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\omega_{2} = \\frac{\\omega_{1}}{\\sqrt{2}}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\omega_{2} = \\sqrt{2}\\omega_{1}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\omega_{2} = 2\\omega_{1}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The equation $\\omega^{2} = \\omega_{0}^{2} + 2\\alpha(\\theta - \\theta_{0})$ relates the angular velocity, angular acceleration, and angular displacement. The final angular velocity in this case is zero, and the angular acceleration is in the opposite angular direction as the angular displacement, so $\\omega_{0}^{2} = 2\\alpha\\Delta\\theta$, where $\\alpha$ is the magnitude of the angular acceleration. Therefore, $\\omega_{0} = \\sqrt{2\\alpha\\Delta\\theta}$. Since the angular displacement is the same for both spheres, the angular velocity is proportional to the square root of the angular acceleration. Therefore, the second sphere will have an initial angular velocity that is a factor of $\\sqrt{2}$ greater than the first sphere because it has twice the angular acceleration.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.1-Q5",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.1",
+   "topic_title": "Rotational Kinematics",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.63\\linewidth]{media/ap1_u5_51_q5.png}\n\nThe graph shows the angular velocity of a rotating wheel as a function of time. A student analyzing the graph claims that the wheel has a constant angular acceleration. Is the claim correct? Why or why not?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Yes, because the area under the graph is positive."
+    },
+    {
+     "label": "B",
+     "text": "Yes, because the graph is linear."
+    },
+    {
+     "label": "C",
+     "text": "No, because the graph is not a horizontal line."
+    },
+    {
+     "label": "D",
+     "text": "No, because the graph has a vertical intercept of zero."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The slope of the line represents angular acceleration. A straight line indicates a constant rate of change of angular velocity, therefore a constant angular acceleration.",
+   "images": [
+    {
+     "file": "ap1_u5_51_q5.png",
+     "rel": "media/ap1_u5_51_q5.png",
+     "width": 0.63
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.1-Q6",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.1",
+   "topic_title": "Rotational Kinematics",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "At time $t = 0$, a disk starts from rest and begins spinning about its center with a constant angular acceleration of magnitude $\\alpha$. At time $t_{f}$, the disk has angular speed $\\omega_{f}$. Which of the following expressions correctly compares the final angular displacement $\\theta_{f}$ of the disk at time $t_{f}$ to the angular displacement $\\theta_{1/2}$ at time $\\frac{t_{f}}{2}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\theta_{f} = \\frac{\\theta_{1/2}}{4}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\theta_{f} = \\theta_{1/2}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\theta_{f} = 2\\theta_{1/2}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\theta_{f} = 4\\theta_{1/2}$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The angular position is described by the equation $\\theta = \\theta_{0} + \\omega_{0}t + \\frac{1}{2}\\alpha t^{2}$. In this case, $\\omega_{0} = 0$. Therefore, the angular displacement as a function of time can be determined by:\n\n$\\Delta\\theta = \\frac{\\alpha t^{2}}{2}$\n\nThe angular displacement is proportional to the square of the time, so at time $\\frac{t_{f}}{2}$, the angular displacement will be $\\frac{1}{4}$ of that at time $t_{f}$.\n\nAt time $t = t_{f}$, the angular displacement is $\\theta_{f} = \\frac{\\alpha t_{f}^{2}}{2}$.\n\nAt time $\\frac{t_{f}}{2}$, the angular displacement is $\\theta_{1/2} = \\frac{\\alpha\\left(\\frac{t_{f}}{2}\\right)^{2}}{2} = \\frac{1}{4}\\cdot\\frac{\\alpha t^{2}}{2} = \\frac{\\theta_{f}}{4}$, so $\\theta_{f} = 4\\theta_{1/2}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.1-Q7",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.1",
+   "topic_title": "Rotational Kinematics",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "A disk is initially rotating at a constant angular velocity in the counterclockwise direction about an axle where friction is negligible. The disk then begins to accelerate at a constant rate in the clockwise direction until the disk's angular velocity is half its original value. Which of the following statements best describes why the angular displacement continued to increase in the counterclockwise direction even though angular acceleration was in the clockwise direction?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Angular displacement is always opposite the direction of angular acceleration."
+    },
+    {
+     "label": "B",
+     "text": "Angular displacement is independent of the angular acceleration."
+    },
+    {
+     "label": "C",
+     "text": "The angular velocity continued to be in the counterclockwise direction."
+    },
+    {
+     "label": "D",
+     "text": "The magnitude of the angular acceleration was less than the magnitude of the angular velocity."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. Even though the angular acceleration is clockwise, it is causing the rate of the disk's counterclockwise rotation to decrease. The disk continues moving in the counterclockwise direction.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.1-Q8",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.1",
+   "topic_title": "Rotational Kinematics",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "Wheel 1 begins at rest and rotates through one complete revolution with constant angular acceleration $\\alpha_{1}$ in a time $\\Delta t$. Wheel 2 also begins at rest and rotates through one complete revolution, but with constant angular acceleration $\\alpha_{2}$ in a time $2\\Delta t$. Which of the following correctly indicates the ratio $\\alpha_{1} : \\alpha_{2}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$1 : 4$"
+    },
+    {
+     "label": "B",
+     "text": "$1 : 2$"
+    },
+    {
+     "label": "C",
+     "text": "$2 : 1$"
+    },
+    {
+     "label": "D",
+     "text": "$4 : 1$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. Because the initial angular velocity is zero, the equation $\\Delta\\theta = \\frac{1}{2}\\alpha t^{2}$ relates the angular displacement, angular acceleration, and time. Therefore, $\\alpha = \\frac{2\\Delta\\theta}{t^{2}}$, which shows that for a given angular displacement, the angular acceleration is inversely proportional to the square of the time. Both wheels have the same angular displacement, so the only difference is the time interval. Wheel 2 accelerates for twice the time as Wheel 1, so Wheel 2 will have an angular acceleration one quarter that of Wheel 1.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.1-Q9",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.1",
+   "topic_title": "Rotational Kinematics",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "A wheel initially has angular speed $\\omega_{i}$ when it begins to accelerate at a constant rate $\\alpha$, after which the wheel has angular speed $\\omega_{f}$. Which of the following expressions is equal to the number of revolutions the wheel goes through while accelerating? Assume that the angular speeds are in rad/s and that the angular acceleration is in $\\mathrm{rad/s^{2}}$.",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{\\omega_{f} - \\omega_{i}}{2\\pi\\alpha}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{\\omega_{f} - \\omega_{i}}{\\alpha}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{\\omega_{f}^{2} - \\omega_{i}^{2}}{4\\pi\\alpha}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{\\omega_{f}^{2} - \\omega_{i}^{2}}{2\\alpha}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The initial and final angular speeds, angular acceleration, and angular displacement are related by the equation $\\omega_{f}^{2} = \\omega_{i}^{2} + 2\\alpha\\Delta\\theta$. This can be rearranged as $\\Delta\\theta = \\frac{\\omega_{f}^{2} - \\omega_{i}^{2}}{2\\alpha}$. A full revolution corresponds to an angular displacement of $2\\pi$, so the number of revolutions of the wheel is\n\n$\\frac{\\Delta\\theta}{2\\pi} = \\frac{\\omega_{f}^{2} - \\omega_{i}^{2}}{4\\pi\\alpha}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.2-Q1",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.2",
+   "topic_title": "Connecting Linear and Rotational Motion",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u5_52_q1.png}\n\nPulleys X and Y are each attached to a block by a string that wraps around the pulley. Both blocks are released and have the same linear acceleration $a$. As the blocks fall, the pulleys rotate about their centers. Pulley Y has a larger radius than Pulley X. How does the angular acceleration $\\alpha_{X}$ of Pulley X compare to the angular acceleration $\\alpha_{Y}$ of Pulley Y?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\alpha_{X} > \\alpha_{Y}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\alpha_{X} < \\alpha_{Y}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\alpha_{X} = \\alpha_{Y}$"
+    },
+    {
+     "label": "D",
+     "text": "The angular accelerations cannot be determined without know the mass of each block."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. Using the relationship between angular and linear acceleration $\\alpha = \\frac{a}{r}$, it is shown that a larger radius would correspond to a smaller angular acceleration for the same linear acceleration. Pulley Y has a larger radius, so a smaller angular acceleration.",
+   "images": [
+    {
+     "file": "ap1_u5_52_q1.png",
+     "rel": "media/ap1_u5_52_q1.png",
+     "width": 0.35
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.2-Q2",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.2",
+   "topic_title": "Connecting Linear and Rotational Motion",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.52\\linewidth]{media/ap1_u5_52_q2.png}\n\nA ball of radius $R$ starts from rest and rolls without slipping down a ramp in a time $t$, reaching a final speed $v_{f}$ at the bottom of the ramp. Which of the following is a correct expression for the angular acceleration of the ball as it rolls down the ramp?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$g$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{g}{R}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{v_{f}}{t}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{v_{f}}{tR}$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. Since the ball is rolling without slipping the linear speed of the ball's center of mass is equal to the linear speed of the point on the edge of the ball that touches the ramp. The angular acceleration is $a = \\frac{\\Delta v}{\\Delta t} = \\frac{v_{f} - 0}{t}$. Therefore, $\\alpha = \\frac{v_{f}}{tR}$.",
+   "images": [
+    {
+     "file": "ap1_u5_52_q2.png",
+     "rel": "media/ap1_u5_52_q2.png",
+     "width": 0.52
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.2-Q3",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.2",
+   "topic_title": "Connecting Linear and Rotational Motion",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.52\\linewidth]{media/ap1_u5_52_q3.png}\n\nWheels A and B are connected by a moving belt and are both free to rotate about their centers, as shown. The belt does not slip on the wheels. The radius of Wheel B is twice the radius of Wheel A. Wheel A has constant angular speed $\\omega_{A}$ and Wheel B has constant angular speed $\\omega_{B}$. Which of the following correctly relates $\\omega_{A}$ and $\\omega_{B}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\omega_{A} = \\frac{\\omega_{B}}{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\omega_{A} = \\omega_{B}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\omega_{A} = 2\\omega_{B}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\omega_{A} = 4\\omega_{B}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The linear speed of all points on the belt is the same. Therefore, the linear speed of all points on the edges of the wheels are the same. The angular speed is $\\omega = \\frac{v}{r}$. Wheel A has a radius half that of Wheel B, so Wheel A has twice the angular speed of Wheel B.",
+   "images": [
+    {
+     "file": "ap1_u5_52_q3.png",
+     "rel": "media/ap1_u5_52_q3.png",
+     "width": 0.52
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.2-Q4",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.2",
+   "topic_title": "Connecting Linear and Rotational Motion",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.14\\linewidth]{media/ap1_u5_52_q4.png}\n\nA solid, uniform cone is spinning with constant angular speed about a vertical axis through its center of mass, as shown. A small insect is initially standing on the surface of the cone at Point 1. At a later time, the insect has moved to Point 2. Which of the following statements about the motion of the insect is true?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The angular speed of the insect is greater at Point 1 than at Point 2."
+    },
+    {
+     "label": "B",
+     "text": "The angular speed of the insect is greater at Point 2 than at Point 1."
+    },
+    {
+     "label": "C",
+     "text": "The linear speed of the insect is greater at Point 1 than at Point 2."
+    },
+    {
+     "label": "D",
+     "text": "The linear speed of the insect is greater at Point 2 than at Point 1."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The linear speed is given by $v = r\\omega$, where $r$ is the distance from the rotational axis. The angular speed is the same at both locations, but the insect is a greater distance from the axis at Point 1 than at Point 2.",
+   "images": [
+    {
+     "file": "ap1_u5_52_q4.png",
+     "rel": "media/ap1_u5_52_q4.png",
+     "width": 0.14
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.2-Q5",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.2",
+   "topic_title": "Connecting Linear and Rotational Motion",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u5_52_q5.png}\n\nA horizontal disk is free to rotate about an axis through its center. Point P is located on the disk a distance $x$ from the center. At time $t = 0$, the disk begins spinning from rest with constant angular acceleration. At time $t_{1}$, the disk has rotated through an angle $\\theta_{1}$. Which of the following is a correct expression for the instantaneous linear speed of Point P at time $t_{1}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{\\theta_{1}}{t_{1}}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{x\\theta_{1}}{t_{1}}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{2\\theta_{1}}{t_{1}}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{2x\\theta_{1}}{t_{1}}$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. At time $t_{1}$, the angular speed is $\\omega_{1} = \\alpha t_{1}$ since the disk begins at rest. The angular speed at $t_{1}$ can also be written in terms of the angular displacement as $\\omega_{1}^{2} = 2\\alpha\\theta_{1}$. Combining these equations yields $\\omega_{1} = \\frac{2\\theta_{1}}{t_{1}}$. The linear speed of Point P is the product of the distance $x$ of the point from the center of rotation and the angular speed, $\\frac{2x\\theta_{1}}{t_{1}}$.",
+   "images": [
+    {
+     "file": "ap1_u5_52_q5.png",
+     "rel": "media/ap1_u5_52_q5.png",
+     "width": 0.36
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.2-Q6",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.2",
+   "topic_title": "Connecting Linear and Rotational Motion",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u5_52_q6.png}\n\nTwo people are sitting on a large metal disk at a park. Person 1 is halfway between the center and the edge, while Person 2 is at the edge of the disk, as shown. The disk accelerates from rest until it reaches an angular velocity of $\\omega_{f}$. Which of the following correctly compares the angular acceleration, $\\alpha$, and the tangential acceleration, $a$, of Person 1 and Person 2?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "A"
+    },
+    {
+     "label": "B",
+     "text": "B"
+    },
+    {
+     "label": "C",
+     "text": "C"
+    },
+    {
+     "label": "D",
+     "text": "D"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Both people have the same change in angular velocity, therefore they have the same angular acceleration. Person 2 reaches a greater tangential speed because Person 2 is a greater distance from the axis of rotation than Person 1. Therefore, Person 1 has a smaller tangential acceleration. Also, if both people have the same angular acceleration, and tangential acceleration is equal to $a = \\alpha r$, then Person 2 is a greater distance from the axis of rotation than Person 1.",
+   "images": [
+    {
+     "file": "ap1_u5_52_q6.png",
+     "rel": "media/ap1_u5_52_q6.png",
+     "width": 0.39
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "stem_table": {
+    "position": "after",
+    "headers": [
+     "",
+     "Angular",
+     "Tangential"
+    ],
+    "rows": [
+     [
+      "A",
+      "$\\alpha_{1} = \\alpha_{2}$",
+      "$a_{1} = a_{2}$"
+     ],
+     [
+      "B",
+      "$\\alpha_{1} = \\alpha_{2}$",
+      "$a_{1} < a_{2}$"
+     ],
+     [
+      "C",
+      "$a_{1} < a_{2}$",
+      "$a_{1} = a_{2}$"
+     ],
+     [
+      "D",
+      "$a_{1} < a_{2}$",
+      "$a_{1} < a_{2}$"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "AP1-U5-5.2-Q7",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.2",
+   "topic_title": "Connecting Linear and Rotational Motion",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u5_52_q7.png}\n\nA horizontal disk has an axle of radius $r$ at its center, as shown. A string is wound around the axle and pulled at a constant speed $v$, causing the disk to rotate with angular speed $\\omega$. The string does not slip on the axle. If the axle is replaced with an axle with a radius larger than $r$, with what speed will the string need to be pulled so that the disk again rotates with angular speed $\\omega$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Less than $v$"
+    },
+    {
+     "label": "B",
+     "text": "Equal to $v$"
+    },
+    {
+     "label": "C",
+     "text": "Greater than $v$"
+    },
+    {
+     "label": "D",
+     "text": "It cannot be determined without knowing the relative radii of the axles and the disk"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The speed of the string is related to the angular speed of the axle by $v = r\\omega$. Therefore, tangential speed is proportional to radius when the angular speed is the same. If the radius increases, then the linear speed of the string will have to increase by the same factor in order to keep the angular speed the same.",
+   "images": [
+    {
+     "file": "ap1_u5_52_q7.png",
+     "rel": "media/ap1_u5_52_q7.png",
+     "width": 0.51
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.2-Q8",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.2",
+   "topic_title": "Connecting Linear and Rotational Motion",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u5_52_q8.png}\n\nAt the instant shown in the figure, the disk is spinning about an axle at its center and the angular speed of the disk is increasing at a constant rate. Points X and Y are labeled, with Point Y being farther from the rotational axis than Point X. Which of the following correctly compares the angular speed and the linear speed of points X and Y at this instant?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\omega_{X} = \\omega_{Y}$; $v_{X} = v_{Y}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\omega_{X} = \\omega_{Y}$; $v_{X} < v_{Y}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\omega_{X} < \\omega_{Y}$; $v_{X} = v_{Y}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\omega_{X} < \\omega_{Y}$; $v_{X} < v_{Y}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. All points on a rotating rigid body have the same angular speed. The linear speed is given by $v = r\\omega$, where $r$ is the distance from the rotational axis, so Point Y has a greater linear speed than Point X.",
+   "images": [
+    {
+     "file": "ap1_u5_52_q8.png",
+     "rel": "media/ap1_u5_52_q8.png",
+     "width": 0.38
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.2-Q9",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.2",
+   "topic_title": "Connecting Linear and Rotational Motion",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "A wheel of radius $R$ is initially at rest when it begins spinning about a central axis with constant angular acceleration. A point on the rim of the wheel moves a distance of $s$ of over a time interval $t$. Which of the following expressions is equal to the angular acceleration of the wheel?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{R}{st^{2}}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{2Rs}{t^{2}}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{s}{2Rt^{2}}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{2s}{Rt^{2}}$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The equation relating the distance $s$ and angular displacement $\\Delta\\theta$ is $s = R\\Delta\\theta$. Since the initial angular velocity is zero, the angular displacement is related to the angular acceleration by $\\Delta\\theta = \\frac{1}{2}\\alpha t^{2}$. Combining these equations yields:\n\n$\\Delta\\theta = \\frac{s}{R} = \\frac{1}{2}\\alpha t^{2}$\n\n$\\alpha = \\frac{2s}{Rt^{2}}$",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.3-Q1",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.3",
+   "topic_title": "Torque",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u5_53_q1.png}\n\nA uniform rod is free to rotate about its left end, as shown. A force of magnitude $F$ is exerted a distance $d$ from the left end of the rod and at an angle $\\theta = 90^{\\circ}$. The force exerts a torque $\\tau$ on the rod. Which of the following combinations of distance from the left end of the rod and angle $\\theta$ would allow the force of magnitude $F$ to exert the same torque $\\tau$ on the rod?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "A"
+    },
+    {
+     "label": "B",
+     "text": "B"
+    },
+    {
+     "label": "C",
+     "text": "C"
+    },
+    {
+     "label": "D",
+     "text": "D"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. Torque is defined as $\\tau = rF_{\\perp} = rF\\sin\\theta$. For a constant value of $F$, the torque is proportional to the product of the distance and the sine of the angle. In this case, the distance is twice the original distance and the sine of the angle is half the original value of the sine of the angle, so the torque is again equal to $\\tau$.",
+   "images": [
+    {
+     "file": "ap1_u5_53_q1.png",
+     "rel": "media/ap1_u5_53_q1.png",
+     "width": 0.36
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "stem_table": {
+    "position": "after",
+    "headers": [
+     "",
+     "Distance from left end",
+     "Angle $\\theta$"
+    ],
+    "rows": [
+     [
+      "A",
+      "$\\frac{d}{2}$",
+      "$30^{\\circ}$"
+     ],
+     [
+      "B",
+      "$\\frac{d}{2}$",
+      "$60^{\\circ}$"
+     ],
+     [
+      "C",
+      "$2d$",
+      "$30^{\\circ}$"
+     ],
+     [
+      "D",
+      "$2d$",
+      "$60^{\\circ}$"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "AP1-U5-5.3-Q2",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.3",
+   "topic_title": "Torque",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u5_53_q2.png}\n\nAn engineer constructs a hexagonal platform that is free to rotate with negligible friction about its center on a horizontal surface. The engineer attaches two fans on opposite edges of the platform, as shown, that exert forces on the platform in the directions indicated in the figure. The magnitude of $F_{0}$ is constant, but the magnitude of $F_{1}$ can vary with time. In one scenario, $F_{1}$ is initially equal in magnitude to $F_{0}$ and then slowly increases to $2F_{0}$. Which of the following graphs could represent the magnitude of the net torque, $\\tau_{\\mathrm{net}}$, exerted on the platform as a function of $F_{1}$ in this scenario?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u5_53_q2a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u5_53_q2b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u5_53_q2c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u5_53_q2d.png}"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. Both forces exert clockwise torques on the platform, so the torques are in the same direction and the net torque is the sum of the magnitudes of the torques. Therefore, the net torque is $(F_{0} + F_{1})R$, where $R$ is the distance from the rotation axis to the point where the forces are exerted. As the magnitude of $F_{1}$ increases from $F_{0}$ to $2F_{0}$, the net torque increases from $2F_{0}R$ to $3F_{0}R$. Therefore, the net torque increases by a factor of $\\frac{3}{2}$.",
+   "images": [
+    {
+     "file": "ap1_u5_53_q2.png",
+     "rel": "media/ap1_u5_53_q2.png",
+     "width": 0.31
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.3-Q3",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.3",
+   "topic_title": "Torque",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "A rod is free to rotate about its center. Two forces of equal magnitude can be exerted perpendicular to the rod. Which of the following force diagrams shows the situation with the maximum magnitude of the net torque exerted on the rod about its center by the two forces?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u5_53_q3a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u5_53_q3b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u5_53_q3c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u5_53_q3d.png}"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The torque is described by $\\tau = rF_{\\perp}$. Since the forces have the same magnitude, the individual torques are proportional to the distance between the force application point and the axis of rotation. The left force exerts a clockwise torque proportional to one grid unit, and the right force exerts a clockwise torque proportional to two grid units. The net torque is therefore proportional to three grid units.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.3-Q4",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.3",
+   "topic_title": "Torque",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.74\\linewidth]{media/ap1_u5_53_q4.png}\n\nThree forces are exerted on a beam of negligible mass and length $L$. The locations, magnitudes, and directions of the forces are indicated in the figure. Point B is at the center of the beam. Considering counterclockwise to be the direction of positive torque, which of the following is a correct expression for the net torque exerted on the rod about Point A?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$F_{1}\\cos\\theta_{1} - F_{2}\\cos\\theta_{2} + F_{3}\\sin\\theta_{3}$"
+    },
+    {
+     "label": "B",
+     "text": "$-\\left(\\frac{L}{2}\\right)F_{2}\\cos\\theta_{2} + LF_{3}\\sin\\theta_{3}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\left(\\frac{L}{2}\\right)F_{2}\\sin\\theta_{2} + LF_{3}\\sin\\theta_{3}$"
+    },
+    {
+     "label": "D",
+     "text": "$-\\left(\\frac{L}{2}\\right)F_{2} + LF_{3}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Each force exerts a torque $\\tau = rF_{\\perp}$, where $F_{\\perp}$ is the component of the force perpendicular to the line connecting the axis of rotation and the point of application of the force. The torque about Point A due to $F_{1}$ is zero because the distance between the axis of rotation and the point of application of the force is zero. The torque about Point A exerted by $F_{2}$ is $-\\left(\\frac{L}{2}\\right)F_{2}\\cos\\theta_{2}$, where $\\frac{L}{2}$ is the distance between the axis of rotation and the point of application of the force, $F_{2}\\cos\\theta_{2}$ is the perpendicular component of the force, and the minus sign indicates the direction of the torque based on the convention that counterclockwise rotation is positive. Similarly, the torque about Point A exerted by $F_{3}$ is $+LF_{3}\\sin\\theta_{3}$. The net torque is the sum of the individual torques.",
+   "images": [
+    {
+     "file": "ap1_u5_53_q4.png",
+     "rel": "media/ap1_u5_53_q4.png",
+     "width": 0.74
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.3-Q5",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.3",
+   "topic_title": "Torque",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u5_53_q5.png}\n\nA rod is free to rotate about the pivot represented by the dot in the figure. The four labeled forces of equal magnitude can be exerted on the rod at the locations and in the directions shown. Which of the four forces will exert the torque about the pivot with the greatest magnitude?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "A"
+    },
+    {
+     "label": "B",
+     "text": "B"
+    },
+    {
+     "label": "C",
+     "text": "C"
+    },
+    {
+     "label": "D",
+     "text": "D"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The torque exerted by a force is defined to be $\\tau = rF_{\\perp}$. Force C has the greatest lever arm of the four forces. The magnitudes of the forces are equal, so therefore Force C will exert the greatest torque.",
+   "images": [
+    {
+     "file": "ap1_u5_53_q5.png",
+     "rel": "media/ap1_u5_53_q5.png",
+     "width": 0.49
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.3-Q6",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.3",
+   "topic_title": "Torque",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u5_53_q6.png}\n\nIn the top-view figure, a rod rests on a horizontal surface. The rod is free to rotate about a pivot at its left end. A single force of magnitude $F$ can be exerted perpendicular to the rod. At which location, if any, should the force be exerted to maximize the torque exerted by the force?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The torque will be the same no matter where the force is exerted."
+    },
+    {
+     "label": "B",
+     "text": "At the right edge"
+    },
+    {
+     "label": "C",
+     "text": "At the pivot"
+    },
+    {
+     "label": "D",
+     "text": "At the center of the rod"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Torque is defined as the force times the lever arm, and the lever arm increases with increasing distance from the pivot.",
+   "images": [
+    {
+     "file": "ap1_u5_53_q6.png",
+     "rel": "media/ap1_u5_53_q6.png",
+     "width": 0.41
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.3-Q7",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.3",
+   "topic_title": "Torque",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u5_53_q7.png}\n\nA uniform metal rod of length $l$ and mass $m$ is connected to a wall by a pivot, as shown in the diagram. The rod is held at an angle $\\theta$ above the horizontal by a cable that extends horizontally from the wall. The tension in the cable is $F_{T}$. Which of the following could be a correct expression for the net torque exerted on the rod about the pivot?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$l\\sin\\theta(F_{T} - mg)$"
+    },
+    {
+     "label": "B",
+     "text": "$l(F_{T}\\sin\\theta - mg\\cos\\theta)$"
+    },
+    {
+     "label": "C",
+     "text": "$l\\sin\\theta\\left(F_{T} - \\frac{mg}{2}\\right)$"
+    },
+    {
+     "label": "D",
+     "text": "$l\\left(F_{T}\\sin\\theta - \\frac{mg\\cos\\theta}{2}\\right)$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. Torque is defined as $\\tau = rF_{\\perp}$. The cable is exerting a counterclockwise torque of $(l)(F_{T})\\sin\\theta$. The force of gravity is acting at the center of mass of the rod, which is located at $\\frac{l}{2}$ and the component of gravity acting perpendicular the rod is $mg\\cos\\theta$. The torque caused by gravity is clockwise and therefore assigned a negative sign, $-\\left(\\frac{l}{2}\\right)(mg)\\cos\\theta$. The net torque is the sum of the individual torques.",
+   "images": [
+    {
+     "file": "ap1_u5_53_q7.png",
+     "rel": "media/ap1_u5_53_q7.png",
+     "width": 0.37
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.3-Q8",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.3",
+   "topic_title": "Torque",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u5_53_q8.png}\n\nA wheel is mounted on a horizontal axis at the wheel's center, and the wheel is held in place. The rim of the wheel is connected to the axis by six evenly spaced uniform spokes of length $L$. At each point where a spoke joins the rim, a small sphere is fixed in place, with the mass indicated in the side-view figure. If the wheel is released from rest, what will be the magnitude of the initial net torque on the wheel about the center of the wheel?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$6mgL$"
+    },
+    {
+     "label": "B",
+     "text": "$9mgL$"
+    },
+    {
+     "label": "C",
+     "text": "$14mgL$"
+    },
+    {
+     "label": "D",
+     "text": "$21mgL$"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. Torque is defined as $\\tau = rF_{\\perp} = rF\\sin\\theta$. Taking counterclockwise torques to be in the positive direction, the individual torques can be calculated. Beginning with the sphere of mass $m$ and working counterclockwise around the rim, the torques exerted by each sphere on the wheel are:\n\n$(L)mg\\sin(30^{\\circ}) = \\frac{mgL}{2}$\n\n$(L)(2m)g\\sin(90^{\\circ}) = 2mgL$\n\n$(L)(3m)g\\sin(150^{\\circ}) = \\frac{3mgL}{2}$\n\n$-(L)(4m)g\\sin(150^{\\circ}) = -2mgL$\n\n$-(L)(5m)g\\sin(90^{\\circ}) = -5mgL$\n\n$-(L)(6m)g\\sin(30^{\\circ}) = -3mgL$.\n\nThe net torque is the sum of the individual torques.",
+   "images": [
+    {
+     "file": "ap1_u5_53_q8.png",
+     "rel": "media/ap1_u5_53_q8.png",
+     "width": 0.3
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.3-Q9",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.3",
+   "topic_title": "Torque",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u5_53_q9.png}\n\nA rod is free to rotate on a horizontal surface about a pivot at its left end, as shown. Frictional forces are negligible. A force of magnitude $F$ is exerted at the midpoint of the rod at an angle $\\theta$, where initially $\\theta = 45^{\\circ}$. If the angle $\\theta$ is increased while keeping the location and magnitude of the force constant, which of the following graphs would correctly represent the torque exerted by the force as a function of $\\theta$ as it is increased from $45^{\\circ}$ to $90^{\\circ}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u5_53_q9a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u5_53_q9b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u5_53_q9c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u5_53_q9d.png}"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Torque is proportional to the sine of the angle between the force and the line connecting the point application of the force to the rotational axis.",
+   "images": [
+    {
+     "file": "ap1_u5_53_q9.png",
+     "rel": "media/ap1_u5_53_q9.png",
+     "width": 0.47
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
   }
  ]
 }

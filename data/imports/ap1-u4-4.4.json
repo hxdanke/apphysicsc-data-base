@@ -1,0 +1,314 @@
+{
+  "course": "ap1",
+  "topic": "4.4",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ4.4",
+    "title": "AP Physics 1 — Topic Questions 4.4 (Scoring Guide)",
+    "file": "SG_TQ4.4-20261209-082241-bf9ff96b-9c76-4fec-9dca-df54d43ebea9.pdf",
+    "pages": 9
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "In Scenario 1, a cart with a spring bumper attached to it moves along a straight, horizontal track with momentum $p$ toward an identical cart that is at rest. The bumpers on the carts are facing each other and the carts collide elastically. In Scenario 2, a cart with sticky tape attached to it moves along a straight, horizontal track with momentum $2p$, toward an identical cart that is at rest. The carts collide, stick together, and move together after the collision. Assuming all of the carts have equal masses, which of the following correctly compares the kinetic energies, $K_{1}$ and $K_{2}$, of the two-cart systems immediately after the collisions in Scenario 1 and Scenario 2, respectively?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$K_{2} = \\frac{K_{1}}{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$K_{2} = K_{1}$"
+        },
+        {
+          "label": "C",
+          "text": "$K_{2} = 2K_{1}$"
+        },
+        {
+          "label": "D",
+          "text": "$K_{2} = 4K_{1}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "The carts are identical and therefore have equal masses. In Scenario 1, the collision is elastic so the final kinetic energy is equal to the initial kinetic energy. The kinetic energy of the first cart can be expressed in terms of its momentum by the equation $K = \\frac{p^{2}}{2m}$, where $m$ is the mass of one of the carts. In Scenario 2, the carts stick together, and therefore to conserve momentum, each cart will have half of the initial momentum, which was $2p$. With each cart having momentum $p$, the total final kinetic energy will be $K_{2} = 2\\left(\\frac{p^{2}}{2m}\\right) = 2K_{1}$."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u4_44_q2.png}\n\nThe figure shows the speeds of two identical carts immediately before they collide. After the collision, the left cart has speed $v$. Frictional forces are negligible. Which of the following statements about the kinetic energy of the two-cart system is true?",
+      "images": [
+        {
+          "file": "ap1_u4_44_q2.png",
+          "rel": "media/ap1_u4_44_q2.png",
+          "width": 0.53
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "None of the kinetic energy is lost during the collision."
+        },
+        {
+          "label": "B",
+          "text": "More than zero, but less than half, of the kinetic energy is lost during the collision."
+        },
+        {
+          "label": "C",
+          "text": "More than half, but not all, of the kinetic energy is lost during the collision."
+        },
+        {
+          "label": "D",
+          "text": "All of the kinetic energy is lost during the collision."
+        }
+      ],
+      "answer": "A",
+      "solution": "Because the carts are identical, they have the same masses. Applying conservation of momentum yields the speed of the right cart after the collision.\n\n$m(2v) + mv = mv + mv_{\\mathrm{right}}$\n\n$v_{\\mathrm{right}} = 2v$\n\nThe system has the same kinetic energy before and after the collision.\n\n$K_{i} = \\frac{1}{2}m(2v)^{2} + \\frac{1}{2}mv^{2} = \\frac{5}{2}mv^{2}$\n\n$K_{f} = \\frac{1}{2}mv^{2} + \\frac{1}{2}m(2v)^{2} = \\frac{5}{2}mv^{2}$\n\nTherefore, the collision is elastic and no kinetic energy is lost."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.72\\linewidth]{media/ap1_u4_44_q3.png}\n\nThe graph shows the velocities of two carts as functions of time as the carts move toward each other, collide, and then move away from each other on a horizontal track. Which of the following correctly indicates whether the momentum and total kinetic energy of the two-cart system are the same before and after the collision?",
+      "images": [
+        {
+          "file": "ap1_u4_44_q3.png",
+          "rel": "media/ap1_u4_44_q3.png",
+          "width": 0.72
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Both momentum and total kinetic energy are the same before and after the collision."
+        },
+        {
+          "label": "B",
+          "text": "Only momentum is the same before and after the collision."
+        },
+        {
+          "label": "C",
+          "text": "Only total kinetic energy is the same before and after the collision."
+        },
+        {
+          "label": "D",
+          "text": "It can't be determined without knowing the relative masses of the carts."
+        }
+      ],
+      "answer": "A",
+      "solution": "Momentum is constant in all collisions where there is no net external force. These carts must have the same mass for conservation of momentum to hold true. Therefore, because the speed of Cart 2 after the collision is the same as the speed of Cart 1 before the collision, and vice versa, the total kinetic energy is the same before and after the collision."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "A ball of clay is thrown at and sticks to a target mounted on the back of a cart that is at rest. After the collision, the cart and clay move together. Which of the following correctly describes the kinetic energy of the clay-cart system following the collision?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The kinetic energy is greater than that of the clay just before the collision."
+        },
+        {
+          "label": "B",
+          "text": "The kinetic energy is less than that of the clay just before the collision."
+        },
+        {
+          "label": "C",
+          "text": "The kinetic energy is equal to that of the clay just before the collision."
+        },
+        {
+          "label": "D",
+          "text": "The kinetic energy cannot be determined without knowing if the cart has greater or less mass than the clay."
+        }
+      ],
+      "answer": "B",
+      "solution": "Kinetic energy is always lost during inelastic collisions, such as when two objects collide and stick together. The energy is transformed into other forms of energy such as sound and thermal energy."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "Coin 1 slides across a horizontal surface with speed $v$ and collides with identical Coin 2 that is initially at rest. Immediately after the collision, Coin 2 has speed $\\frac{3v}{4}$. Which of the following correctly describes the speed $v_{1}$ of Coin 1 immediately after the collision and how the kinetic energy of the two-coin system changes, if at all, during the collision? Frictional forces are negligible.",
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "",
+          "Speed of Coin 1",
+          "Kinetic Energy"
+        ],
+        "rows": [
+          [
+            "A",
+            "$v_{1} = 0$",
+            "Remains constant"
+          ],
+          [
+            "B",
+            "$v_{1} = 0$",
+            "Decreases"
+          ],
+          [
+            "C",
+            "$v_{1} = \\frac{v}{4}$",
+            "Remains constant"
+          ],
+          [
+            "D",
+            "$v_{1} = \\frac{v}{4}$",
+            "Decreases"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "D",
+      "solution": "The total momentum of the two-coin system after the collision must be the same as the momentum before the collision.\n\n$mv = mv_{1} + m\\left(\\frac{3v}{4}\\right)$\n\n$v_{1} = \\frac{v}{4}$\n\nThe total kinetic energy of the system before the collision was just the kinetic energy of Coin 1, $\\frac{1}{2}mv^{2}$, because Coin 2 was at rest. The final kinetic energy of the system is $\\frac{1}{2}m\\left(\\frac{v}{4}\\right)^{2} + \\frac{1}{2}m\\left(\\frac{3v}{4}\\right)^{2} = \\frac{5}{16}mv^{2}$, which is less than the initial kinetic energy of $\\frac{1}{2}mv^{2}$. Therefore, the kinetic energy decreases during the collision."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "Three identical pucks slide along a horizontal sheet of ice, strike a wall, and rebound. The initial velocity before impact and the rebound velocity immediately after the collision are indicated in the table. Which of the following correctly compares the amount of kinetic energy lost, $\\Delta K$, of the three pucks during the collisions?",
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Object",
+          "Impact velocity",
+          "Rebound velocity"
+        ],
+        "rows": [
+          [
+            "Puck 1",
+            "$+1.0\\ \\mathrm{m/s}$",
+            "$-0.5\\ \\mathrm{m/s}$"
+          ],
+          [
+            "Puck 2",
+            "$+4.0\\ \\mathrm{m/s}$",
+            "$-3.5\\ \\mathrm{m/s}$"
+          ],
+          [
+            "Puck 3",
+            "$+2.5\\ \\mathrm{m/s}$",
+            "$-1.5\\ \\mathrm{m/s}$"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "$(\\Delta K_{1} = \\Delta K_{2}) > \\Delta K_{3}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\Delta K_{3} > (\\Delta K_{1} = \\Delta K_{2})$"
+        },
+        {
+          "label": "C",
+          "text": "$\\Delta K_{2} > \\Delta K_{3} > \\Delta K_{1}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\Delta K_{3} > \\Delta K_{2} > \\Delta K_{1}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "The amount of kinetic energy lost is the difference between the initial and final kinetic energy. Since the masses of the pucks are the same, the kinetic energies will be proportional to the squares of the speeds. Therefore, the amount of kinetic energy lost will depend on the difference between the squares of the initial and final speeds. This ranking correctly compares the differences between the squares of the initial and final speeds for the three pucks."
+    },
+    {
+      "number": 7,
+      "page": 7,
+      "stem": "A bumper car of mass $m_{1}$ is moving at speed $v$ when it collides and sticks to a second bumper car of mass $m_{2}$ that is at rest. The two cars move together after the collision. What is the kinetic energy of the two-car system immediately after the collision?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{1}{2}(m_{1} + m_{2})v^{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{m_{1}v}{m_{1} + m_{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{1}{2}(m_{1} + m_{2})\\left(\\frac{m_{1}}{m_{2}}\\right)^{2}v^{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{1}{2}\\left(\\frac{m_{1}^{2}}{m_{1} + m_{2}}\\right)v^{2}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "The final speed of the two-car system can be found using conservation of momentum:\n\n$m_{1}v + m_{2}(0) = (m_{1} + m_{2})v_{f}$\n\n$v_{f} = \\frac{m_{1}v}{m_{1} + m_{2}}$\n\nThe kinetic energy of the system after the collision is:\n\n$K_{f} = \\frac{1}{2}(m_{1} + m_{2})v_{f}^{2} = \\frac{1}{2}(m_{1} + m_{2})\\left(\\frac{m_{1}v}{m_{1} + m_{2}}\\right)^{2}$\n\n$K_{f} = \\frac{1}{2}\\left(\\frac{m_{1}^{2}}{m_{1} + m_{2}}\\right)v^{2}$"
+    },
+    {
+      "number": 8,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.58\\linewidth]{media/ap1_u4_44_q8.png}\n\nA puck of mass $2m$ slides with speed $v$ toward a stationary puck of mass $m$, as shown. Friction between the pucks and the surface is negligible. The pucks collide and stick together. Which of the following correctly describes the change in the kinetic energy of the two-puck system during the collision?",
+      "images": [
+        {
+          "file": "ap1_u4_44_q8.png",
+          "rel": "media/ap1_u4_44_q8.png",
+          "width": 0.58
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "It decreases by $\\frac{1}{3}mv^{2}$."
+        },
+        {
+          "label": "B",
+          "text": "It decreases by $mv^{2}$."
+        },
+        {
+          "label": "C",
+          "text": "It increases by $\\frac{1}{3}mv^{2}$."
+        },
+        {
+          "label": "D",
+          "text": "It increases by $mv^{2}$."
+        }
+      ],
+      "answer": "A",
+      "solution": "Conservation of momentum can be used to find the speed of the two-puck system after the collision:\n\n$(2m)(v) + (m)(0) = (2m + m)v_{f}$\n\n$v_{f} = \\frac{2}{3}v$\n\nThe initial kinetic energy is the kinetic energy of the puck with mass $2m$:\n\n$K_{i} = \\frac{1}{2}(2m)v^{2} = mv^{2}$.\n\nThe final kinetic energy is the kinetic energy of the two-puck system after the collision:\n\n$K_{f} = \\frac{1}{2}(3m)\\left(\\frac{2}{3}v\\right)^{2} = \\frac{2}{3}mv^{2}$.\n\nTherefore, the change in kinetic energy is\n\n$K_{f} - K_{i} = \\frac{2}{3}mv^{2} - mv^{2} = -\\frac{1}{3}mv^{2}$."
+    },
+    {
+      "number": 9,
+      "page": 9,
+      "stem": "Block 1 of mass $m$ has speed $v_{i}$ immediately before colliding with identical Block 2 that is at rest. The blocks are on a horizontal surface and there is negligible friction between the blocks and the surface. During the collision, the amount of kinetic energy lost from the two-block system is $K_{\\mathrm{lost}}$. Immediately after the collision, Block 1 has speed $v_{1}$ and Block 2 has speed $v_{2}$. Which of the following equations could be combined to determine a correct expression for $K_{\\mathrm{lost}}$ in terms of $v_{1}$ and $v_{2}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\begin{cases} v_{i} = v_{1} + v_{2} \\\\ v_{i}^{2} = (v_{1} + v_{2})^{2} + \\frac{2}{m}K_{\\mathrm{lost}} \\end{cases}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\begin{cases} v_{i} = v_{1} + v_{2} \\\\ v_{i}^{2} = v_{1}^{2} + v_{2}^{2} + \\frac{2}{m}K_{\\mathrm{lost}} \\end{cases}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\begin{cases} v_{i} = v_{1} - v_{2} \\\\ v_{i}^{2} = v_{1}^{2} + v_{2}^{2} + \\frac{2}{m}K_{\\mathrm{lost}} \\end{cases}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\begin{cases} v_{i} = v_{1} - v_{2} \\\\ v_{i}^{2} = (v_{1} + v_{2})^{2} + \\frac{2}{m}K_{\\mathrm{lost}} \\end{cases}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Applying conservation of momentum yields\n\n$p_{i} = p_{f}$\n\n$mv_{i} = mv_{1} + mv_{2}$\n\n$v_{i} = v_{1} + v_{2}$\n\nThen, applying conservation of energy yields\n\n$E_{f} = E_{i} + \\Delta E$\n\n$K_{f} = K_{i} - K_{\\mathrm{lost}}$\n\n$\\frac{1}{2}mv_{i}^{2} = \\frac{1}{2}mv_{1}^{2} + \\frac{1}{2}mv_{2}^{2} + K_{\\mathrm{lost}}$\n\n$v_{i}^{2} = v_{1}^{2} + v_{2}^{2} + \\frac{2}{m}K_{\\mathrm{lost}}$\n\nBy substituting the expression for $v_{i}$ from conservation of momentum into the last equation, $K_{\\mathrm{lost}}$ can be solved for in terms of $v_{1}$ and $v_{2}$."
+    }
+  ]
+}

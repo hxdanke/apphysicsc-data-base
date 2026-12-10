@@ -1,0 +1,324 @@
+{
+  "course": "ap1",
+  "topic": "5.2",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ5.2",
+    "title": "AP Physics 1 — Topic Questions 5.2 (Scoring Guide)",
+    "file": "SG_TQ5.2-20261209-082345-073725ad-46b1-4dd8-9429-bd4e3a84d2a4.pdf",
+    "pages": 9
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u5_52_q1.png}\n\nPulleys X and Y are each attached to a block by a string that wraps around the pulley. Both blocks are released and have the same linear acceleration $a$. As the blocks fall, the pulleys rotate about their centers. Pulley Y has a larger radius than Pulley X. How does the angular acceleration $\\alpha_{X}$ of Pulley X compare to the angular acceleration $\\alpha_{Y}$ of Pulley Y?",
+      "images": [
+        {
+          "file": "ap1_u5_52_q1.png",
+          "rel": "media/ap1_u5_52_q1.png",
+          "width": 0.35
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\alpha_{X} > \\alpha_{Y}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\alpha_{X} < \\alpha_{Y}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\alpha_{X} = \\alpha_{Y}$"
+        },
+        {
+          "label": "D",
+          "text": "The angular accelerations cannot be determined without know the mass of each block."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Using the relationship between angular and linear acceleration $\\alpha = \\frac{a}{r}$, it is shown that a larger radius would correspond to a smaller angular acceleration for the same linear acceleration. Pulley Y has a larger radius, so a smaller angular acceleration."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.52\\linewidth]{media/ap1_u5_52_q2.png}\n\nA ball of radius $R$ starts from rest and rolls without slipping down a ramp in a time $t$, reaching a final speed $v_{f}$ at the bottom of the ramp. Which of the following is a correct expression for the angular acceleration of the ball as it rolls down the ramp?",
+      "images": [
+        {
+          "file": "ap1_u5_52_q2.png",
+          "rel": "media/ap1_u5_52_q2.png",
+          "width": 0.52
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$g$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{g}{R}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{v_{f}}{t}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{v_{f}}{tR}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Since the ball is rolling without slipping the linear speed of the ball's center of mass is equal to the linear speed of the point on the edge of the ball that touches the ramp. The angular acceleration is $a = \\frac{\\Delta v}{\\Delta t} = \\frac{v_{f} - 0}{t}$. Therefore, $\\alpha = \\frac{v_{f}}{tR}$."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.52\\linewidth]{media/ap1_u5_52_q3.png}\n\nWheels A and B are connected by a moving belt and are both free to rotate about their centers, as shown. The belt does not slip on the wheels. The radius of Wheel B is twice the radius of Wheel A. Wheel A has constant angular speed $\\omega_{A}$ and Wheel B has constant angular speed $\\omega_{B}$. Which of the following correctly relates $\\omega_{A}$ and $\\omega_{B}$?",
+      "images": [
+        {
+          "file": "ap1_u5_52_q3.png",
+          "rel": "media/ap1_u5_52_q3.png",
+          "width": 0.52
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\omega_{A} = \\frac{\\omega_{B}}{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\omega_{A} = \\omega_{B}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\omega_{A} = 2\\omega_{B}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\omega_{A} = 4\\omega_{B}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The linear speed of all points on the belt is the same. Therefore, the linear speed of all points on the edges of the wheels are the same. The angular speed is $\\omega = \\frac{v}{r}$. Wheel A has a radius half that of Wheel B, so Wheel A has twice the angular speed of Wheel B."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.14\\linewidth]{media/ap1_u5_52_q4.png}\n\nA solid, uniform cone is spinning with constant angular speed about a vertical axis through its center of mass, as shown. A small insect is initially standing on the surface of the cone at Point 1. At a later time, the insect has moved to Point 2. Which of the following statements about the motion of the insect is true?",
+      "images": [
+        {
+          "file": "ap1_u5_52_q4.png",
+          "rel": "media/ap1_u5_52_q4.png",
+          "width": 0.14
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The angular speed of the insect is greater at Point 1 than at Point 2."
+        },
+        {
+          "label": "B",
+          "text": "The angular speed of the insect is greater at Point 2 than at Point 1."
+        },
+        {
+          "label": "C",
+          "text": "The linear speed of the insect is greater at Point 1 than at Point 2."
+        },
+        {
+          "label": "D",
+          "text": "The linear speed of the insect is greater at Point 2 than at Point 1."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The linear speed is given by $v = r\\omega$, where $r$ is the distance from the rotational axis. The angular speed is the same at both locations, but the insect is a greater distance from the axis at Point 1 than at Point 2."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u5_52_q5.png}\n\nA horizontal disk is free to rotate about an axis through its center. Point P is located on the disk a distance $x$ from the center. At time $t = 0$, the disk begins spinning from rest with constant angular acceleration. At time $t_{1}$, the disk has rotated through an angle $\\theta_{1}$. Which of the following is a correct expression for the instantaneous linear speed of Point P at time $t_{1}$?",
+      "images": [
+        {
+          "file": "ap1_u5_52_q5.png",
+          "rel": "media/ap1_u5_52_q5.png",
+          "width": 0.36
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{\\theta_{1}}{t_{1}}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{x\\theta_{1}}{t_{1}}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{2\\theta_{1}}{t_{1}}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{2x\\theta_{1}}{t_{1}}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. At time $t_{1}$, the angular speed is $\\omega_{1} = \\alpha t_{1}$ since the disk begins at rest. The angular speed at $t_{1}$ can also be written in terms of the angular displacement as $\\omega_{1}^{2} = 2\\alpha\\theta_{1}$. Combining these equations yields $\\omega_{1} = \\frac{2\\theta_{1}}{t_{1}}$. The linear speed of Point P is the product of the distance $x$ of the point from the center of rotation and the angular speed, $\\frac{2x\\theta_{1}}{t_{1}}$."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u5_52_q6.png}\n\nTwo people are sitting on a large metal disk at a park. Person 1 is halfway between the center and the edge, while Person 2 is at the edge of the disk, as shown. The disk accelerates from rest until it reaches an angular velocity of $\\omega_{f}$. Which of the following correctly compares the angular acceleration, $\\alpha$, and the tangential acceleration, $a$, of Person 1 and Person 2?",
+      "images": [
+        {
+          "file": "ap1_u5_52_q6.png",
+          "rel": "media/ap1_u5_52_q6.png",
+          "width": 0.39
+        }
+      ],
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "",
+          "Angular",
+          "Tangential"
+        ],
+        "rows": [
+          [
+            "A",
+            "$\\alpha_{1} = \\alpha_{2}$",
+            "$a_{1} = a_{2}$"
+          ],
+          [
+            "B",
+            "$\\alpha_{1} = \\alpha_{2}$",
+            "$a_{1} < a_{2}$"
+          ],
+          [
+            "C",
+            "$a_{1} < a_{2}$",
+            "$a_{1} = a_{2}$"
+          ],
+          [
+            "D",
+            "$a_{1} < a_{2}$",
+            "$a_{1} < a_{2}$"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Both people have the same change in angular velocity, therefore they have the same angular acceleration. Person 2 reaches a greater tangential speed because Person 2 is a greater distance from the axis of rotation than Person 1. Therefore, Person 1 has a smaller tangential acceleration. Also, if both people have the same angular acceleration, and tangential acceleration is equal to $a = \\alpha r$, then Person 2 is a greater distance from the axis of rotation than Person 1."
+    },
+    {
+      "number": 7,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u5_52_q7.png}\n\nA horizontal disk has an axle of radius $r$ at its center, as shown. A string is wound around the axle and pulled at a constant speed $v$, causing the disk to rotate with angular speed $\\omega$. The string does not slip on the axle. If the axle is replaced with an axle with a radius larger than $r$, with what speed will the string need to be pulled so that the disk again rotates with angular speed $\\omega$?",
+      "images": [
+        {
+          "file": "ap1_u5_52_q7.png",
+          "rel": "media/ap1_u5_52_q7.png",
+          "width": 0.51
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Less than $v$"
+        },
+        {
+          "label": "B",
+          "text": "Equal to $v$"
+        },
+        {
+          "label": "C",
+          "text": "Greater than $v$"
+        },
+        {
+          "label": "D",
+          "text": "It cannot be determined without knowing the relative radii of the axles and the disk"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The speed of the string is related to the angular speed of the axle by $v = r\\omega$. Therefore, tangential speed is proportional to radius when the angular speed is the same. If the radius increases, then the linear speed of the string will have to increase by the same factor in order to keep the angular speed the same."
+    },
+    {
+      "number": 8,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u5_52_q8.png}\n\nAt the instant shown in the figure, the disk is spinning about an axle at its center and the angular speed of the disk is increasing at a constant rate. Points X and Y are labeled, with Point Y being farther from the rotational axis than Point X. Which of the following correctly compares the angular speed and the linear speed of points X and Y at this instant?",
+      "images": [
+        {
+          "file": "ap1_u5_52_q8.png",
+          "rel": "media/ap1_u5_52_q8.png",
+          "width": 0.38
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\omega_{X} = \\omega_{Y}$; $v_{X} = v_{Y}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\omega_{X} = \\omega_{Y}$; $v_{X} < v_{Y}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\omega_{X} < \\omega_{Y}$; $v_{X} = v_{Y}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\omega_{X} < \\omega_{Y}$; $v_{X} < v_{Y}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. All points on a rotating rigid body have the same angular speed. The linear speed is given by $v = r\\omega$, where $r$ is the distance from the rotational axis, so Point Y has a greater linear speed than Point X."
+    },
+    {
+      "number": 9,
+      "page": 9,
+      "stem": "A wheel of radius $R$ is initially at rest when it begins spinning about a central axis with constant angular acceleration. A point on the rim of the wheel moves a distance of $s$ of over a time interval $t$. Which of the following expressions is equal to the angular acceleration of the wheel?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{R}{st^{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{2Rs}{t^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{s}{2Rt^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{2s}{Rt^{2}}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The equation relating the distance $s$ and angular displacement $\\Delta\\theta$ is $s = R\\Delta\\theta$. Since the initial angular velocity is zero, the angular displacement is related to the angular acceleration by $\\Delta\\theta = \\frac{1}{2}\\alpha t^{2}$. Combining these equations yields:\n\n$\\Delta\\theta = \\frac{s}{R} = \\frac{1}{2}\\alpha t^{2}$\n\n$\\alpha = \\frac{2s}{Rt^{2}}$"
+    }
+  ]
+}

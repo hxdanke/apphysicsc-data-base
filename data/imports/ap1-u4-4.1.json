@@ -1,0 +1,326 @@
+{
+  "course": "ap1",
+  "topic": "4.1",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ4.1",
+    "title": "AP Physics 1 — Topic Questions 4.1 (Scoring Guide)",
+    "file": "SG_TQ4.1-20261209-082125-f61569ca-ef3f-4f65-98ff-0e5db225d329.pdf",
+    "pages": 8
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.64\\linewidth]{media/ap1_u4_41_q1.png}\n\nThree blocks slide along a horizontal surface, as shown. The masses of the blocks, as well as the magnitudes and directions of their momenta, are indicated in the figure. Which of the following correctly relates the speed $v$ of the three blocks?",
+      "images": [
+        {
+          "file": "ap1_u4_41_q1.png",
+          "rel": "media/ap1_u4_41_q1.png",
+          "width": 0.64
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$v_{A} > v_{C} > v_{B}$"
+        },
+        {
+          "label": "B",
+          "text": "$v_{C} > v_{A} > v_{B}$"
+        },
+        {
+          "label": "C",
+          "text": "$v_{B} > v_{C} > v_{A}$"
+        },
+        {
+          "label": "D",
+          "text": "$(v_{A} = v_{B}) > v_{C}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Using the definition of momentum, an expression relating speed to mass and momentum can be derived:\n\n$p = mv$\n\n$v = \\frac{p}{m}$\n\nSubstituting values of momentum and mass for each block shows that blocks A and B have speeds of $2\\ \\frac{\\mathrm{N\\cdot s}}{\\mathrm{m}}$ and Block C has a speed of $1\\ \\frac{\\mathrm{N\\cdot s}}{\\mathrm{m}}$."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "A cart carrying sand has a hole in the bottom that allows sand to spill out. At time $t_{1}$, the cart has speed 1.5 m/s. A short time later at time $t_{2}$, the cart still has speed 1.5 m/s but 0.02 kg of sand has fallen out of the hole in the cart between $t_{1}$ and $t_{2}$. What is the magnitude of the change in momentum of the cart and its contents between $t_{1}$ and $t_{2}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "0.02 N⋅s"
+        },
+        {
+          "label": "C",
+          "text": "0.03 N⋅s"
+        },
+        {
+          "label": "D",
+          "text": "It cannot be determined without knowing the initial mass of the cart and sand."
+        }
+      ],
+      "answer": "C",
+      "solution": "The change in the momentum can be calculated using the relationship between momentum, mass, and velocity:\n\n$|\\Delta p| = |p_{f} - p_{i}| = |m_{f}v_{f} - m_{i}v_{i}|$\n\nSince the speed is the same at the two times, it can be factored out.\n\n$\\Delta p = |\\Delta m|v = (0.02\\ \\mathrm{kg})(1.5\\ \\mathrm{m/s}) = 0.03\\ \\mathrm{N\\cdot s}$"
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "An object moving along the $x$-axis initially has momentum $p_{x} = +1\\ \\mathrm{N\\cdot s}$. The momentum of the object then changes by an amount $\\Delta p_{x} = -3\\ \\mathrm{N\\cdot s}$. Which of the following correctly compares the magnitude and direction of the final momentum to that of the initial momentum?",
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "",
+          "Magnitude",
+          "Direction"
+        ],
+        "rows": [
+          [
+            "A",
+            "Greater",
+            "Same"
+          ],
+          [
+            "B",
+            "Greater",
+            "Opposite"
+          ],
+          [
+            "C",
+            "Less",
+            "Same"
+          ],
+          [
+            "D",
+            "Less",
+            "Opposite"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "B",
+      "solution": "Because momentum is a vector quantity, the direction must be accounted for. The final momentum can be calculated by:\n\n$\\Delta p = p_{f} - p_{i}$\n\n$p_{f} = \\Delta p + p_{i}$\n\n$p_{f} = (-3\\ \\mathrm{N\\cdot s}) + (1\\ \\mathrm{N\\cdot s}) = -2\\ \\mathrm{N\\cdot s}$\n\nTherefore, the final momentum will have a larger magnitude than the initial momentum and be in the opposite direction."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u4_41_q4.png}\n\nA cart carrying a block moves to the right with constant speed. The block does not slip on the cart. Consider two systems: System 1 consists of only the block, and System 2 consists of the block and the cart. Which of the following correctly compares the speeds, $v_{1}$ and $v_{2}$, of System 1 and System 2, and the magnitudes of the momenta, $p_{1}$ and $p_{2}$, of the two systems, respectively?",
+      "images": [
+        {
+          "file": "ap1_u4_41_q4.png",
+          "rel": "media/ap1_u4_41_q4.png",
+          "width": 0.51
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$v_{1} < v_{2}$ and $p_{1} < p_{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$v_{1} < v_{2}$ and $p_{1} = p_{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$v_{1} = v_{2}$ and $p_{1} < p_{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$v_{1} = v_{2}$ and $p_{1} = p_{2}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Because the block is moving with the cart, they have the same speed. System 1 has a smaller momentum because momentum is also proportional to mass, and the mass of System 1 is less than that of System 2."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "In a controlled experiment, a small explosive device is placed inside of a cart that is designed to break apart easily. The device is activated and the cart splits evenly into two pieces of equal mass that move away from each other at equal constant speeds. Which of the following correctly indicates a model that could be used to describe the interactions involved in this scenario?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The device is external to the system and exerts a constant force on the two pieces as they move away from each other."
+        },
+        {
+          "label": "B",
+          "text": "The pieces of the cart are exerting constant repulsive forces on each other as they move away."
+        },
+        {
+          "label": "C",
+          "text": "The device is internal to the system and exerts a very brief force of equal magnitude but opposite direction on each piece of the cart."
+        },
+        {
+          "label": "D",
+          "text": "The device is internal to the system and therefore does not exert any forces on the pieces of the cart."
+        }
+      ],
+      "answer": "C",
+      "solution": "An explosion is modeled as an internal force that moves parts of a system apart. The force on each part is equal and opposite because of Newton's third law."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.74\\linewidth]{media/ap1_u4_41_q6.png}\n\nA truck is driving slowly in a straight line along a road through a forest. As the truck moves, large pieces of wood are tossed into the back, increasing its mass. The total mass of the truck and wood as well as the truck's position are recorded every 10 seconds and represented in the graphs. The magnitude of the momentum of the truck-wood system at time 40 seconds is most nearly",
+      "images": [
+        {
+          "file": "ap1_u4_41_q6.png",
+          "rel": "media/ap1_u4_41_q6.png",
+          "width": 0.74
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$4.0 \\times 10^{2}\\ \\mathrm{N\\cdot s}$"
+        },
+        {
+          "label": "B",
+          "text": "$4.0 \\times 10^{3}\\ \\mathrm{N\\cdot s}$"
+        },
+        {
+          "label": "C",
+          "text": "$5.5 \\times 10^{3}\\ \\mathrm{N\\cdot s}$"
+        },
+        {
+          "label": "D",
+          "text": "$2.2 \\times 10^{5}\\ \\mathrm{N\\cdot s}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "At 40 seconds, the slope of the position-time graph is approximately 4 m/s. To calculate momentum, this velocity is multiplied by the mass at 40 seconds $p = (1000\\ \\mathrm{kg})(4\\ \\mathrm{m/s}) = 4000\\ \\mathrm{N\\cdot s}$."
+    },
+    {
+      "number": 7,
+      "page": 7,
+      "stem": "At time $t_{1}$, a rocket in outer space has mass $m$, speed $v$, and the magnitude of the rocket's momentum is $p_{1}$. The rocket's engines eject fuel, and the mass of the rocket decreases. At a later time $t_{2}$, the rocket has mass $\\frac{m}{2}$, speed $2v$, and the magnitude of the rocket's momentum is $p_{2}$. Which of the following correctly relates $p_{2}$ and $p_{1}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$p_{2} = \\frac{p_{1}}{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$p_{2} = p_{1}$"
+        },
+        {
+          "label": "C",
+          "text": "$p_{2} = 2p_{1}$"
+        },
+        {
+          "label": "D",
+          "text": "$p_{2} = 4p_{1}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "The magnitude of the momentum is the product of the mass and the speed. At both times, this product is equal to $mv$."
+    },
+    {
+      "number": 8,
+      "page": 7,
+      "stem": "A satellite is in a circular orbit around Earth. Which of the following best describes the magnitude and direction of the momentum of the satellite?",
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "",
+          "Magnitude",
+          "Direction"
+        ],
+        "rows": [
+          [
+            "A",
+            "Constant",
+            "Constant"
+          ],
+          [
+            "B",
+            "Constant",
+            "Changing"
+          ],
+          [
+            "C",
+            "Changing",
+            "Constant"
+          ],
+          [
+            "D",
+            "Changing",
+            "Changing"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "B",
+      "solution": "Momentum is a vector quantity that is in the same direction as velocity. The velocity of an object in uniform circular motion has a constant magnitude but its direction is tangential to the circular path and therefore is changing."
+    },
+    {
+      "number": 9,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.52\\linewidth]{media/ap1_u4_41_q9.png}\n\nA ball of mass 0.50 kg rolls across a level surface with a momentum of $0.25\\ \\mathrm{N\\cdot s}$ directed to the right, as shown. Which of the following correctly indicates the magnitude and direction of the velocity of the ball?",
+      "images": [
+        {
+          "file": "ap1_u4_41_q9.png",
+          "rel": "media/ap1_u4_41_q9.png",
+          "width": 0.52
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.25 m/s to the right"
+        },
+        {
+          "label": "B",
+          "text": "0.25 m/s to the left"
+        },
+        {
+          "label": "C",
+          "text": "0.50 m/s to the right"
+        },
+        {
+          "label": "D",
+          "text": "0.50 m/s to the left"
+        }
+      ],
+      "answer": "C",
+      "solution": "The direction of the velocity is the same as the momentum, and the magnitude of the velocity can be calculated using the definition of momentum:\n\n$p = mv$\n\n$v = \\frac{p}{m} = \\frac{0.25\\ \\mathrm{N\\cdot s}}{0.50\\ \\mathrm{kg}} = 0.50\\ \\mathrm{m/s}$."
+    }
+  ]
+}

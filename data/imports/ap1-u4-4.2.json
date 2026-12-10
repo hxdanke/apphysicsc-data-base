@@ -1,0 +1,266 @@
+{
+  "course": "ap1",
+  "topic": "4.2",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ4.2",
+    "title": "AP Physics 1 — Topic Questions 4.2 (Scoring Guide)",
+    "file": "SG_TQ4.2-20261209-082149-47f55c7b-5264-4bb8-878b-6d20a8aa484a.pdf",
+    "pages": 8
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "A race car of mass $m$ is moving with speed $v_{0}$ on a straight road. It then accelerates in the direction of its motion at a constant rate $a$ for an amount of time $\\Delta t$. Which of the following expressions is equal to the magnitude of the impulse delivered to the car during this time?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$ma$"
+        },
+        {
+          "label": "B",
+          "text": "$ma\\Delta t$"
+        },
+        {
+          "label": "C",
+          "text": "$m(v_{0} + a\\Delta t)$"
+        },
+        {
+          "label": "D",
+          "text": "$v_{0}\\Delta t + \\frac{1}{2}a(\\Delta t)^{2}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "The total impulse is defined as $\\vec{J} = \\vec{F}_{\\mathrm{net}}\\Delta t$. Because the force, acceleration, and impulse are all in the same direction, only magnitudes need to be considered, and therefore $J = F_{\\mathrm{net}}\\Delta t$. Substituting $F_{\\mathrm{net}} = ma$ yields $J = ma\\Delta t$."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.67\\linewidth]{media/ap1_u4_42_q2.png}\n\nA box of mass $m$ is sliding with constant speed $v_{i}$ on a horizontal surface, as shown. The block encounters a rough section where the coefficient of kinetic friction between the block and the surface is $\\mu_{k}$. After the block completely passes through the rough section, the speed of the block is $v_{f}$. Which of the following expressions is equal to the magnitude of the impulse delivered to the block when it is on the rough section?",
+      "images": [
+        {
+          "file": "ap1_u4_42_q2.png",
+          "rel": "media/ap1_u4_42_q2.png",
+          "width": 0.67
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$mv_{f}$"
+        },
+        {
+          "label": "B",
+          "text": "$m(v_{i} - v_{f})$"
+        },
+        {
+          "label": "C",
+          "text": "$\\mu_{k}g$"
+        },
+        {
+          "label": "D",
+          "text": "$\\mu_{k}mg$"
+        }
+      ],
+      "answer": "B",
+      "solution": "The magnitude of the impulse is equal to the magnitude of the change in momentum: $J = |\\Delta p| = m|\\Delta v| = m|v_{f} - v_{i}| = m(v_{i} - v_{f})$."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "A block of mass $m$ slides along a horizontal surface and collides with a force sensor that reports the average force $F$ exerted by the block on the sensor and the total time $\\Delta t$ of the collision. Friction between the block and the surface is negligible. Which of the following expressions is equal to the magnitude of the change in the velocity of the block during the collision?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F\\Delta t$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{F\\Delta t}{m}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{F}{m}$"
+        },
+        {
+          "label": "D",
+          "text": "$Fm\\Delta t$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Applying the impulse-momentum theorem yields\n\n$F\\Delta t = \\Delta p$\n\n$F\\Delta t = m\\Delta v$\n\n$\\Delta v = \\frac{F\\Delta t}{m}$"
+    },
+    {
+      "number": 4,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.59\\linewidth]{media/ap1_u4_42_q4.png}\n\nA brick is dropped from the top of a building and falls toward the ground. In Case A, the brick lands on concrete and breaks into many pieces. In Case B, the brick lands on a thin foam pad and does not break. Why does the brick not break in Case B but breaks in Case A?",
+      "images": [
+        {
+          "file": "ap1_u4_42_q4.png",
+          "rel": "media/ap1_u4_42_q4.png",
+          "width": 0.59
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Because the foam pad reduces the impulse applied to the brick to stop it."
+        },
+        {
+          "label": "B",
+          "text": "Because the foam pad reduces the work done on the brick to stop it."
+        },
+        {
+          "label": "C",
+          "text": "Because the foam pad increases the magnitude of the force applied on the brick to stop it."
+        },
+        {
+          "label": "D",
+          "text": "Because the foam pad increases the time that the force is applied to the brick to stop it."
+        }
+      ],
+      "answer": "D",
+      "solution": "In both cases, the change in momentum of the brick is the same as it comes to rest. Therefore, a force that acts for a longer time would have a smaller magnitude, allowing for the block to slow down over the greater time period without breaking."
+    },
+    {
+      "number": 5,
+      "page": 4,
+      "stem": "A constant force of magnitude $F$ delivers an impulse $J$ to an object over time $t$. A second constant force delivers an impulse $2J$ to the same object over a time $\\frac{t}{2}$. What is the magnitude of the second force?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{F}{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$F$"
+        },
+        {
+          "label": "C",
+          "text": "$2F$"
+        },
+        {
+          "label": "D",
+          "text": "$4F$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Impulse is proportional to force and time: $\\vec{J} = \\vec{F}\\Delta t$. Therefore, to double the impulse in half the time, the force must increase by a factor of 4."
+    },
+    {
+      "number": 6,
+      "page": 4,
+      "stem": "Ball A and Ball B have the same mass. Each is dropped from a height of 1.0 m onto a platform scale. Ball A bounces off the scale, leaving the scale with nearly the same speed it had immediately before contacting the scale. Ball B barely bounces at all, leaving the scale with an almost negligible speed. Both balls are in contact with the scale for the same time interval during the collision. Which of the following correctly identifies which ball, if either, caused the scale the read a larger average force during the collision and provides valid justification?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Ball A, because its momentum changes by a greater amount during the collision."
+        },
+        {
+          "label": "B",
+          "text": "Ball A, because it gained kinetic energy during the collision."
+        },
+        {
+          "label": "C",
+          "text": "Neither ball, because both were dropped from the same height and thus had the same momentum before impact."
+        },
+        {
+          "label": "D",
+          "text": "Neither ball, because both had the same acceleration during the collision."
+        }
+      ],
+      "answer": "A",
+      "solution": "By $F = \\frac{\\Delta p}{\\Delta t}$, the greater force causes a greater change in momentum because the times are the same. Both balls have the same speed when they reach the scale, but because Ball A bounced off the scale with a greater speed, its momentum changed by a greater amount than Ball B."
+    },
+    {
+      "number": 7,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u4_42_q7.png}\n\nThe graph represents the force exerted by a barrier on a ball as the ball collides with and bounces off the barrier. The initial and final velocities of the ball have the same magnitude $v$ but opposite directions. Which of the following graphs could represent the force exerted on the ball if the initial and final speeds of the ball were $2v$ but the contact time remained the same?",
+      "images": [
+        {
+          "file": "ap1_u4_42_q7.png",
+          "rel": "media/ap1_u4_42_q7.png",
+          "width": 0.51
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u4_42_q7a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u4_42_q7b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u4_42_q7c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u4_42_q7d.png}"
+        }
+      ],
+      "answer": "A",
+      "solution": "In the initial case, the change in momentum of the ball is $\\Delta p = m\\Delta v = m(v - (-v)) = 2mv$. The area under the force versus time graph is equal to the change in momentum. Therefore, if the speeds double, the change in momentum will be doubled, $4mv$, and the peak of the graph will be doubled."
+    },
+    {
+      "number": 8,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u4_42_q8.png}\n\nThe graph shows force as a function of time for two carts of different masses. The carts are on straight, horizontal tracks and the forces are exerted parallel to the track. Cart A has mass $m_{0}$ and Cart B has mass $2m_{0}$. Is the impulse delivered to Cart B greater than that of Cart A for the time period from $t = 0$ to $t = t_{f}$? Why or why not?",
+      "images": [
+        {
+          "file": "ap1_u4_42_q8.png",
+          "rel": "media/ap1_u4_42_q8.png",
+          "width": 0.49
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the force on Cart B increases to a value greater than that of Cart A."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the slope of the graph is greater for Cart B than Cart A."
+        },
+        {
+          "label": "C",
+          "text": "No, because the mass of Cart B is twice that of Cart A."
+        },
+        {
+          "label": "D",
+          "text": "No, because the areas under the curve for both cars are equal."
+        }
+      ],
+      "answer": "D",
+      "solution": "Impulse is equal to the area under a force-time graph.\n\nCart A: Area $= F_{0}t_{f}$\n\nCart B: Area $= \\frac{1}{2}(2F_{0})(t_{f}) = F_{0}t_{f}$."
+    },
+    {
+      "number": 9,
+      "page": 8,
+      "stem": "A student catches a water balloon of mass $m$ that has speed $v$ just before the balloon reaches the student. The student brings the balloon to a complete stop by exerting an average force $F_{\\mathrm{avg}}$ over a time $t$. The student then catches a second water balloon that has mass $4m$, also traveling at speed $v$, by exerting a force over a time $2t$. What is the average force the student exerted on the second balloon?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{F_{\\mathrm{avg}}}{8}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{F_{\\mathrm{avg}}}{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$2F_{\\mathrm{avg}}$"
+        },
+        {
+          "label": "D",
+          "text": "$8F_{\\mathrm{avg}}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "The force exerted by the student is equal to the rate of change of momentum. Because the final speed in both cases is zero, the magnitude of the change in momentum is the same as the initial momentum. Therefore, the force is proportional to the mass and inversely proportional to the time.\n\n$|F_{\\mathrm{avg}}| = \\frac{|\\Delta p|}{\\Delta t} = \\frac{mv}{t}$.\n\nFor the second balloon, $F_{\\mathrm{avg},2} = \\frac{(4m)v}{2\\Delta t} = \\frac{2mv}{t} = 2F_{\\mathrm{avg}}$."
+    }
+  ]
+}

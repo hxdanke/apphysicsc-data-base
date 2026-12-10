@@ -1,0 +1,280 @@
+{
+  "course": "ap1",
+  "topic": "4.3",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ4.3",
+    "title": "AP Physics 1 — Topic Questions 4.3 (Scoring Guide)",
+    "file": "SG_TQ4.3-20261209-082219-474ddd3b-f3e1-48ef-97ee-8f09b80b1f75.pdf",
+    "pages": 8
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.72\\linewidth]{media/ap1_u4_43_q1.png}\n\nA block of mass $m$ is moving to the right with speed $2v$ toward a block of mass $3m$ that is moving to the right with speed $v$, as shown. There is negligible friction between the blocks and the horizontal surface they slide on. The blocks eventually collide and stick together. What is the speed of the two-block system immediately after they stick together?",
+      "images": [
+        {
+          "file": "ap1_u4_43_q1.png",
+          "rel": "media/ap1_u4_43_q1.png",
+          "width": 0.72
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{v}{4}$"
+        },
+        {
+          "label": "B",
+          "text": "$v$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{5v}{4}$"
+        },
+        {
+          "label": "D",
+          "text": "$3v$"
+        }
+      ],
+      "answer": "C",
+      "solution": "The total momentum of the two-block system immediately after the collision must be equal to the total momentum of the two-block system before the collision because no external horizontal forces are exerted on the blocks.\n\n$(m)(2v) + (3m)(v) = (m + 3m)v_{f}$\n\n$v_{f} = \\frac{5v}{4}$"
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "A student throws a small lump of clay directly upward. The student then swings a heavy rod at the clay and, at the instant the clay comes to rest at its maximum height, the rod collides with the clay. The clay immediately sticks to the rod. Which of the following correctly indicates which object, if either, experiences an impulse of greater magnitude because of the collision, and provides a valid justification?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The clay, because the rod is more massive and therefore delivers more impulse to the clay than the clay delivers to the rod."
+        },
+        {
+          "label": "B",
+          "text": "The clay, because the speed of the clay increases more than the speed of the rod decreases."
+        },
+        {
+          "label": "C",
+          "text": "Neither, because the clay and the rod have equal and opposite accelerations."
+        },
+        {
+          "label": "D",
+          "text": "Neither, because the change in momentum of the clay is equal and opposite to that of the rod."
+        }
+      ],
+      "answer": "D",
+      "solution": "The total momentum of the clay-rod system remains constant during the collision. Therefore, any change in momentum of the clay must correspond to an equal and opposite change in momentum of the rod. This is because the clay and the rod exert equal and opposite forces on each other for the same amount of time."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "In a controlled experiment, engineers test a firecracker. The firecracker has mass $m$ and is placed at rest on a horizontal surface. When the firecracker is lit, it explodes and breaks apart into two pieces. In the first trial, one piece with mass $\\frac{m}{2}$ moves to the left with speed $v_{L}$ and the other piece moves to the right with speed $v_{R}$. A second trial is performed with an identical firecracker, and one piece with mass $\\frac{3m}{4}$ moves to the left, again with speed $v_{L}$. What will the speed of the other piece be in this second trial?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{v_{R}}{4}$"
+        },
+        {
+          "label": "B",
+          "text": "$v_{R}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{3v_{R}}{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$3v_{R}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Conservation of momentum can be applied to this scenario to determine the relationship between the speeds of the two pieces. The initial momentum of the firecracker is zero, so the momentum of the two-piece system must be zero immediately after the firecracker explodes, which means the two pieces will have momenta of equal magnitudes and opposite directions. Also, the total mass of the two pieces must equal the initial mass of the firecracker. In the first explosion, the total momentum of the system is zero, and the mass of each piece after the explosion is $\\frac{m}{2}$. Therefore,\n\n$(m)(0) = \\left(\\frac{m}{2}\\right)v_{L} - \\left(\\frac{m}{2}\\right)v_{R}$\n\n$v_{L} = v_{R}$\n\nIn the second explosion, the total momentum of the system is still zero, but the firecracker splits into pieces of size $\\frac{3m}{4}$ and $\\frac{m}{4}$. Therefore,\n\n$(m)(0) = \\left(\\frac{3m}{4}\\right)v_{L} - \\left(\\frac{m}{4}\\right)v$\n\n$v = 3v_{L} = 3v_{R}$"
+    },
+    {
+      "number": 4,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u4_43_q4.png}\n\nTwo carts move in opposite directions, as shown, and collide simultaneously with a block that is at rest. The three objects stick together and do not move. Friction between the objects and the surface is negligible. The masses of the carts are then doubled, and the process is repeated with the carts having the same speeds as in the original scenario. How must the mass of the block change, if at all, so that after the three objects collide and stick together, they again do not move?",
+      "images": [
+        {
+          "file": "ap1_u4_43_q4.png",
+          "rel": "media/ap1_u4_43_q4.png",
+          "width": 0.51
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "It must decrease by a factor of 2."
+        },
+        {
+          "label": "B",
+          "text": "It must increase by a factor of 2."
+        },
+        {
+          "label": "C",
+          "text": "It must increase by a factor of 4."
+        },
+        {
+          "label": "D",
+          "text": "The three objects will not move for any value of block mass."
+        }
+      ],
+      "answer": "D",
+      "solution": "In the original scenario, because the momentum of the system after the collision is zero, the momentum before the collision must have been zero as well. Therefore, the two carts had equal and opposite momenta. If the masses of the carts are doubled and they have the same speeds, then each of the momenta will be doubled, which means they will still have equal and opposite momenta. Therefore, the momentum of the system is still zero before and after the collision. The block is at rest so it does not contribute any momentum to the system, so the mass of the block does not affect the outcome."
+    },
+    {
+      "number": 5,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u4_43_q5.png}\n\nA toy is made up of four pieces, with the relative masses indicated in the top-view figures shown. The toy is initially at rest on a horizontal surface, as shown in Figure 1. A mechanism internal to the toy causes the four pieces to move apart, as shown in Figure 2. Friction between the pieces of the toy and the surface is negligible. Which of the following indicates an equation or set of equations that correctly describes the magnitudes of the momenta of the four pieces?",
+      "images": [
+        {
+          "file": "ap1_u4_43_q5.png",
+          "rel": "media/ap1_u4_43_q5.png",
+          "width": 0.85
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$p_{A} + p_{C} = p_{B} + p_{D}$"
+        },
+        {
+          "label": "B",
+          "text": "$p_{A} + p_{C} + p_{B} + p_{D} = 0$"
+        },
+        {
+          "label": "C",
+          "text": "$p_{A} = p_{C}$ and $p_{B} = p_{D}$"
+        },
+        {
+          "label": "D",
+          "text": "$2p_{A} = p_{C}$ and $4p_{B} = 3p_{D}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "The momentum in each dimension can be considered separately. Because the initial momentum of the toy was zero, the total momentum after release must still be zero. Because each pair of pieces move in opposite directions, the magnitudes of the momenta must be equal."
+    },
+    {
+      "number": 6,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.62\\linewidth]{media/ap1_u4_43_q6.png}\n\nA spring-loaded launcher cart is initially at rest on a horizontal surface, as shown. When the launching mechanism is released, a marble leaves the launcher with speed $v_{1}$ and the cart moves in the opposite direction with speed $v_{2}$. Frictional forces are negligible. Is the momentum of the launcher-marble system before the launch equal to the momentum immediately after the launch? Why or why not?",
+      "images": [
+        {
+          "file": "ap1_u4_43_q6.png",
+          "rel": "media/ap1_u4_43_q6.png",
+          "width": 0.62
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because there is no net external force on the system in the horizontal direction."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because momentum stored in the spring was transferred to the cart and marble."
+        },
+        {
+          "label": "C",
+          "text": "No, because the total momentum of the system after the launch is greater than before the launch."
+        },
+        {
+          "label": "D",
+          "text": "No, because the mechanical energy was zero before launch but greater than zero after launch."
+        }
+      ],
+      "answer": "A",
+      "solution": "The spring acts on both the launcher and the marble with equal force in opposite directions, delivering impulses of equal magnitudes to each. The marble and launcher will therefore have equal momenta in opposite directions. Because momentum is a vector quantity, the total momentum of the system before and after the launch is zero."
+    },
+    {
+      "number": 7,
+      "page": 5,
+      "stem": "A space probe is traveling in the $+x$-direction with speed $v_{0}$ very far from any other objects. A small explosive device inside the space probe is detonated and the space probe breaks into two pieces with masses $m_{1}$ and $m_{2}$. The piece with mass $m_{1}$ moves in the $+x$-direction with speed $2v_{0}$. Which of the following is an expression for the velocity of the piece with mass $m_{2}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{m_{1}}{m_{2}}v_{0}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{2m_{1}}{m_{2}}v_{0}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{(m_{2} - m_{1})}{m_{2}}v_{0}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{(m_{2} + m_{1})}{m_{2}}v_{0}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "If $v_{2}$ represents the velocity of the piece of the space probe with mass $m_{2}$, applying conservation of momentum yields\n\n$(m_{1} + m_{2})v_{0} = m_{1}(2v_{0}) + m_{2}v_{2}$\n\n$v_{2} = \\frac{(m_{1} + m_{2})v_{0} - 2m_{1}v_{0}}{m_{2}} = \\frac{(m_{2} - m_{1})}{m_{2}}v_{0}$"
+    },
+    {
+      "number": 8,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u4_43_q8.png}\n\nA spaceship of mass $3m$ is in deep space, far from any other objects, traveling with speed $3v$ to the left, as shown in the top figure. The spaceship separates into two pieces, with masses $2m$ and $m$, as shown in the bottom figure. The piece with mass $2m$ moves to the left with speed $4v$. Why does the piece of mass $m$ move to the left with speed $v$?",
+      "images": [
+        {
+          "file": "ap1_u4_43_q8.png",
+          "rel": "media/ap1_u4_43_q8.png",
+          "width": 0.51
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "An external force on the system slows down the piece of mass $m$."
+        },
+        {
+          "label": "B",
+          "text": "An external force on the system increases the speed of the piece of mass $2m$."
+        },
+        {
+          "label": "C",
+          "text": "There is no external force on the system so the momentum of the system must remain constant."
+        },
+        {
+          "label": "D",
+          "text": "There is no external force on the system so kinetic energy must remain constant."
+        }
+      ],
+      "answer": "C",
+      "solution": "The momentum of the two pieces after the separation must be the same as the momentum of the spaceship before the separation because there are no external forces exerted on the system. Before and after the separation, the momentum of the system is equal to $9mv$."
+    },
+    {
+      "number": 9,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.70\\linewidth]{media/ap1_u4_43_q9.png}\n\nCart 1 of mass $m_{1}$ moves to the right with speed $v_{1}$ toward Cart 2 of mass $m_{2}$ that is at rest, as shown. The carts collide, stick together, and move with speed $v_{f}$. Friction between the carts and the horizontal surface is negligible. The process is repeated several times, each time increasing the mass $m_{2}$ of Cart 2 but keeping $m_{1}$ and $v_{1}$ the same. Which of the following graphs could represent the final speed $v_{f}$ as a function of $m_{2}$?",
+      "images": [
+        {
+          "file": "ap1_u4_43_q9.png",
+          "rel": "media/ap1_u4_43_q9.png",
+          "width": 0.7
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u4_43_q9a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u4_43_q9b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u4_43_q9c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u4_43_q9d.png}"
+        }
+      ],
+      "answer": "A",
+      "solution": "Applying conservation of momentum yields\n\n$m_{1}v_{1} = (m_{1} + m_{2})v_{f}$\n\n$v_{f} = \\frac{m_{1}}{m_{1} + m_{2}}v_{1}$\n\nBecause $m_{2}$ is in the denominator, $v_{f}$ will decrease with increasing $m_{2}$, as this graph indicates."
+    }
+  ]
+}
