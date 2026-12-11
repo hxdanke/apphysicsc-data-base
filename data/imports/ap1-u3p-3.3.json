@@ -1,0 +1,487 @@
+{
+  "course": "ap1",
+  "topic": "3.3",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice3.3",
+    "title": "AP Physics 1 — MCQ Practice 3.3 (Scoring Guide)",
+    "file": "2eee96d0-be22-4fcc-802f-4553eed47792_5910259e-a0b2-49bf-b845-d0f2212d6efa_SG_MCQPractice3.3-20261209-073920-dbf6ee54-9ec5-4c8f-a500-700e8bbd884e.pdf",
+    "pages": 13
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u3_33_pq1.png}\n\nA block on a horizontal surface of negligible friction is placed in contact with an ideal spring, as shown above. The block is moved to the left so that the spring is compressed a distance $x$ from equilibrium and then released from rest. The block has kinetic energy $K_{1}$ when it separates from the spring. When the spring is compressed a distance $2x$ and the block is released from rest, the kinetic energy of the block when it separates from the spring is",
+      "images": [
+        {
+          "file": "ap1_u3_33_pq1.png",
+          "rel": "media/ap1_u3_33_pq1.png",
+          "width": 0.24
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$K_{1}/2$"
+        },
+        {
+          "label": "B",
+          "text": "$K_{1}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\sqrt{2}K_{1}$"
+        },
+        {
+          "label": "D",
+          "text": "$2K_{1}$"
+        },
+        {
+          "label": "E",
+          "text": "$4K_{1}$"
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. The energy stored in the spring is $U_{s}=\\frac{1}{2}kx^{2}$ and all of it becomes kinetic energy when the block separates. Compressing the spring twice as far stores $\\frac{1}{2}k(2x)^{2}=4\\left(\\frac{1}{2}kx^{2}\\right)=4K_{1}$."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "A nonrotating spherical planet with no atmosphere has mass $M$ and radius $R$. A projectile of mass $m$ is launched radially from the surface of the planet with initial speed $v=\\sqrt{GM/2R}$. The potential energy of the projectile-planet system, as a function of the projectile's distance $r$ from the center of the planet, is given by $U=-GMm/r$. The greatest distance from the center of the planet that the projectile reaches is",
+      "choices": [
+        {
+          "label": "A",
+          "text": "infinity"
+        },
+        {
+          "label": "B",
+          "text": "$R$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{7}{5}R$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{4}{3}R$"
+        },
+        {
+          "label": "E",
+          "text": "$\\sqrt{2}R$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The total energy at launch is $E=\\frac{1}{2}mv^{2}-\\frac{GMm}{R}=\\frac{1}{2}m\\left(\\frac{GM}{2R}\\right)-\\frac{GMm}{R}=-\\frac{3GMm}{4R}$. At the greatest distance the speed is zero, so $E=-\\frac{GMm}{r_{max}}$, which gives $r_{max}=\\frac{4}{3}R$."
+    },
+    {
+      "number": 3,
+      "page": 1,
+      "stem": "A rubber ball with mass 0.20 kg is dropped vertically from a height of 1.5 m above a floor. The ball bounces off of the floor, and during the bounce 0.60 J of energy is dissipated. What is the maximum height of the ball after the bounce?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.30 m"
+        },
+        {
+          "label": "B",
+          "text": "0.90 m"
+        },
+        {
+          "label": "C",
+          "text": "1.2 m"
+        },
+        {
+          "label": "D",
+          "text": "1.5 m"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Before the bounce the ball has $mgh=(0.20)(10)(1.5)=3.0\\ \\mathrm{J}$ of gravitational potential energy. Dissipating 0.60 J leaves 2.4 J, which at the top of the bounce equals $mgh'$, so $h'=\\frac{2.4}{(0.20)(10)}=1.2\\ \\mathrm{m}$."
+    },
+    {
+      "number": 4,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u3_33_pq4.png}\n\nObjects X and Y are connected by a string of negligible mass and suspended vertically over a pulley of negligible mass, creating an Atwood's machine, as shown in the figure. The objects are initially at rest, and the mass of Object Y is greater than the mass of Object X. As Object Y falls, how does the gravitational potential energy of the Object X-Object Y-Earth system change? All frictional forces are considered to be negligible.",
+      "images": [
+        {
+          "file": "ap1_u3_33_pq4.png",
+          "rel": "media/ap1_u3_33_pq4.png",
+          "width": 0.36
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The gravitational potential energy increases because the center of mass of Object X and Object Y moves upward."
+        },
+        {
+          "label": "B",
+          "text": "The gravitational potential energy increases because the center of mass of Object X and Object Y moves downward."
+        },
+        {
+          "label": "C",
+          "text": "The gravitational potential energy decreases because the center of mass of Object X and Object Y moves upward."
+        },
+        {
+          "label": "D",
+          "text": "The gravitational potential energy decreases because the center of mass of Object X and Object Y moves downward."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The objects must have displacements equal in magnitude and opposite in direction because they are coupled masses experiencing accelerations equal in magnitude and opposite in direction. Since Object Y has a greater mass than Object X, and Object Y is falling, the center of mass of Object X and Object Y must move downward. This indicates a decrease in the system's overall gravitational potential energy."
+    },
+    {
+      "number": 5,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u3_33_pq5.png}\n\nA 4 kg block is pushed up an incline that makes a $30^{\\circ}$ angle with the horizontal, as shown in the figure. Once the block is pushed a distance $d=5.0$ m up the incline, the block remains at rest. What is the approximate change in the gravitational potential energy of the block-Earth system when the block is held at rest compared to its original location at the bottom of the incline?",
+      "images": [
+        {
+          "file": "ap1_u3_33_pq5.png",
+          "rel": "media/ap1_u3_33_pq5.png",
+          "width": 0.36
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0 J"
+        },
+        {
+          "label": "B",
+          "text": "100 J"
+        },
+        {
+          "label": "C",
+          "text": "$100\\sqrt{3}$ J"
+        },
+        {
+          "label": "D",
+          "text": "200 J"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Moving $d=5.0\\ \\mathrm{m}$ along the incline raises the block by $\\Delta y=d\\sin\\theta=(5.0)\\sin 30^{\\circ}=2.5\\ \\mathrm{m}$. The change in gravitational potential energy is $\\Delta U_{g}=mg\\Delta y=(4)(10)(2.5)=100\\ \\mathrm{J}$."
+    },
+    {
+      "number": 6,
+      "page": 4,
+      "stem": "Refer to the following material to answer the group of questions.\n\nA student is observing an object of unknown mass that is oscillating horizontally at the end of an ideal spring. The student measures the object's period of oscillation with a stopwatch. Using a number of measurements, the student determines the following.\n\n\\includegraphics[width=0.32\\linewidth]{media/ap1_u3_33_pq6.png}\n\nThe total energy of the object-spring system is most nearly",
+      "images": [
+        {
+          "file": "ap1_u3_33_pq6.png",
+          "rel": "media/ap1_u3_33_pq6.png",
+          "width": 0.32
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.98 J"
+        },
+        {
+          "label": "B",
+          "text": "3.8 J"
+        },
+        {
+          "label": "C",
+          "text": "7.6 J"
+        },
+        {
+          "label": "D",
+          "text": "12.8 J"
+        }
+      ],
+      "answer": "B",
+      "solution": "This option is correct. Either the maximum kinetic energy $\\frac{1}{2}mv^{2}$ or the maximum spring potential energy $\\frac{1}{2}kx^{2}$ can be calculated using the given values: $\\frac{1}{2}(85)(0.30)^{2}\\approx 3.8\\ \\mathrm{J}$ and $\\frac{1}{2}(0.50)(3.9)^{2}\\approx 3.8\\ \\mathrm{J}$."
+    },
+    {
+      "number": 7,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u3_33_pq7.png}\n\nA student is conducting an experiment to analyze the mechanical energy of a block-spring system. The student places a block of mass 2 kg on a horizontal surface and attaches the block to a horizontal spring of negligible mass and spring constant 100 N/m, as shown in the figure. There is negligible friction between the block and the horizontal surface. The other end of the spring is attached to a wall. The block-spring system is initially at the spring's equilibrium position.\n\nThe student wants to collect data of the block-spring system that can be used to determine the work done on the spring by the block when the spring is compressed. Which of the following includes only the measuring devices that the student will need in order to collect the data?",
+      "images": [
+        {
+          "file": "ap1_u3_33_pq7.png",
+          "rel": "media/ap1_u3_33_pq7.png",
+          "width": 0.3
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Force probe and meterstick"
+        },
+        {
+          "label": "B",
+          "text": "Stopwatch and meterstick"
+        },
+        {
+          "label": "C",
+          "text": "Stopwatch and force probe"
+        },
+        {
+          "label": "D",
+          "text": "Force probe, stopwatch, and meterstick"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. A force probe gives the force that the spring exerts on the block at each compression, and a meterstick gives the distance the spring is compressed at that position. The work done on the spring by the block is the area under the force-versus-compression graph, so no stopwatch is needed."
+    },
+    {
+      "number": 8,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u3_33_pq8.png}\n\nThree spheres, with masses indicated above, are initially far away from each other, and the gravitational potential energy of the three-sphere system is zero. The spheres are then brought together until each sphere is a distance $r$ from the other two, as shown above. What is the new gravitational potential energy of the three-sphere system?",
+      "images": [
+        {
+          "file": "ap1_u3_33_pq8.png",
+          "rel": "media/ap1_u3_33_pq8.png",
+          "width": 0.34
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$-\\frac{Gm^{2}}{r}$"
+        },
+        {
+          "label": "B",
+          "text": "$-\\frac{2Gm^{2}}{r}$"
+        },
+        {
+          "label": "C",
+          "text": "$-\\frac{4Gm^{2}}{r}$"
+        },
+        {
+          "label": "D",
+          "text": "$-\\frac{5Gm^{2}}{r}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Each pair of spheres contributes $-\\frac{Gm_{1}m_{2}}{r}$. The pair of two $m$ spheres contributes $-\\frac{Gm^{2}}{r}$, and each of the two $m$-$2m$ pairs contributes $-\\frac{2Gm^{2}}{r}$, so the total is $-\\frac{Gm^{2}}{r}-2\\left(\\frac{2Gm^{2}}{r}\\right)=-\\frac{5Gm^{2}}{r}$."
+    },
+    {
+      "number": 9,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u3_33_pq9.png}\n\nA block on a horizontal surface is placed in contact with a light spring with spring constant $k$, as shown in Figure 1. When the block is moved to the left so that the spring is compressed a distance $d$ from its equilibrium length, the potential energy stored in the spring-block system is $E_{m}$. When a second block of mass $2m$ is placed on the same surface and the spring is compressed a distance $2d$, as shown in Figure 2, how much potential energy is stored in the spring compared to the original potential energy $E_{m}$? All frictional forces are considered to be negligible.",
+      "images": [
+        {
+          "file": "ap1_u3_33_pq9.png",
+          "rel": "media/ap1_u3_33_pq9.png",
+          "width": 0.39
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{1}{2}E_{m}$"
+        },
+        {
+          "label": "B",
+          "text": "$E_{m}$"
+        },
+        {
+          "label": "C",
+          "text": "$2E_{m}$"
+        },
+        {
+          "label": "D",
+          "text": "$4E_{m}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The stored energy is $U_{s}=\\frac{1}{2}kx^{2}$. For the first case $U_{s}=\\frac{1}{2}kd^{2}=E_{m}$; for the second case $x=2d$, so $U_{s}=\\frac{1}{2}k(2d)^{2}=4\\left(\\frac{1}{2}kd^{2}\\right)=4E_{m}$. The mass of the block does not affect the spring potential energy."
+    },
+    {
+      "number": 10,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u3_33_pq10.png}\n\nAn object hangs in equilibrium from a spring, as shown above. The object is then displaced to one of the labeled points X, Y, or Z. Which of the following correctly ranks the elastic potential energy $U$ stored in the spring when the object is at each of the three positions?",
+      "images": [
+        {
+          "file": "ap1_u3_33_pq10.png",
+          "rel": "media/ap1_u3_33_pq10.png",
+          "width": 0.25
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$U_{Z} > (U_{X}=U_{Y})$"
+        },
+        {
+          "label": "B",
+          "text": "$U_{Y} > (U_{X}=U_{Z})$"
+        },
+        {
+          "label": "C",
+          "text": "$U_{Y} > U_{X} > U_{Z}$"
+        },
+        {
+          "label": "D",
+          "text": "$U_{Y} > U_{Z} > U_{X}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Elastic potential energy is $U_{s}=\\frac{1}{2}kx^{2}$ and increases with the stretch $x$. At point Z the spring is stretched by an amount less than $d$, at point X by exactly $d$, and at point Y by more than $d$, so $x_{Y} > x_{X} > x_{Z}$ and $U_{Y} > U_{X} > U_{Z}$."
+    },
+    {
+      "number": 11,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u3_33_pq11.png}\n\nA conveyor belt ramp of length 7 m is inclined at $20^{\\circ}$ with respect to the horizontal and is used to move objects from one location to another location. When an object is placed on the conveyor belt, the object travels up the incline with a constant speed of 1.5 m/s. A motor is used to keep the conveyor belt moving. The mass of the objects that are placed on the conveyor belt are varied.\n\nObject X and object Y are placed on the incline such that the motor moves the conveyor belt. The mass of object X is greater than the mass of object Y. After both objects have been placed on the conveyor belt and travel at a constant speed, how does the rate of change of the gravitational potential energy of the object X-Earth system per unit of time $\\frac{\\Delta U_{gX}}{\\Delta t}$ compare to that for the object Y-Earth system $\\frac{\\Delta U_{gY}}{\\Delta t}$?",
+      "images": [
+        {
+          "file": "ap1_u3_33_pq11.png",
+          "rel": "media/ap1_u3_33_pq11.png",
+          "width": 0.43
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{\\Delta U_{gX}}{\\Delta t}=\\frac{\\Delta U_{gY}}{\\Delta t}=0\\ \\mathrm{J/s}$, because the speed of the conveyor belt remains constant and both objects move at the same constant speed."
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{\\Delta U_{gX}}{\\Delta t}=\\frac{\\Delta U_{gY}}{\\Delta t}\\neq 0\\ \\mathrm{J/s}$, because the speed of the conveyor belt remains constant and both objects move at a constant speed."
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{\\Delta U_{gX}}{\\Delta t} > \\frac{\\Delta U_{gY}}{\\Delta t}$, because object X has a greater mass than object Y."
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{\\Delta U_{gX}}{\\Delta t} < \\frac{\\Delta U_{gY}}{\\Delta t}$, because object X has a greater mass than object Y."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. For a given object-Earth system the rate of change of gravitational potential energy is $\\frac{\\Delta U_{g}}{\\Delta t}=\\frac{mg\\Delta y}{\\Delta t}=mgv\\sin\\theta$. Both objects have the same change in vertical height per unit of time and are in the same gravitational field, so mass determines which system has the greater change. Object X has a greater mass than object Y, so its gravitational potential energy increases at a greater rate."
+    },
+    {
+      "number": 12,
+      "page": 10,
+      "stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u3_33_pq12.png}\n\nOne end of a string is attached to the ceiling and the other end is attached to a small sphere traveling in a circular path, as shown above, with a constant speed of 1 m/s. The string makes an angle of $30^{\\circ}$ to the vertical. If the tension in the string is 6 N and the circumference of the circle is 1 m, how much work is done on the sphere by the string as the sphere travels through one revolution?",
+      "images": [
+        {
+          "file": "ap1_u3_33_pq12.png",
+          "rel": "media/ap1_u3_33_pq12.png",
+          "width": 0.32
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0 J"
+        },
+        {
+          "label": "B",
+          "text": "3 J"
+        },
+        {
+          "label": "C",
+          "text": "6 J"
+        },
+        {
+          "label": "D",
+          "text": "12 J"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The work done by a force is $W=Fs\\cos\\theta$, where $\\theta$ is the angle between the force and the displacement. The tension points toward the center of the circular path while the sphere moves along the path, so the angle is always $90^{\\circ}$ and $W=Fs\\cos 90^{\\circ}=0$."
+    },
+    {
+      "number": 13,
+      "page": 11,
+      "stem": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u3_33_pq13.png}\n\nAn object with mass m is suspended at rest from a spring with a spring constant of 200 N/m. The length of the spring is 5.0 cm longer than its unstretched length $L$, as shown above. A person then exerts a force on the object and stretches the spring an additional 5.0 cm. What is the total energy stored in the spring at the new stretched length?",
+      "images": [
+        {
+          "file": "ap1_u3_33_pq13.png",
+          "rel": "media/ap1_u3_33_pq13.png",
+          "width": 0.54
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.25 J"
+        },
+        {
+          "label": "B",
+          "text": "1.0 J"
+        },
+        {
+          "label": "C",
+          "text": "10 J"
+        },
+        {
+          "label": "D",
+          "text": "20 J"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. At the new stretched length the spring is 10 cm from its unstretched length, so $x=0.10\\ \\mathrm{m}$ and the stored energy is $U_{s}=\\frac{1}{2}kx^{2}=\\frac{1}{2}(200)(0.10)^{2}=1.0\\ \\mathrm{J}$."
+    },
+    {
+      "number": 14,
+      "page": 12,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u3_33_pq14.png}\n\nThree identical massive bodies are at the corners of an equilateral triangle, each a distance $D_{0}$ from the center of mass of the other two bodies, as shown in the figure. Each body has mass $M$. What is the gravitational potential energy of the three-body system?",
+      "images": [
+        {
+          "file": "ap1_u3_33_pq14.png",
+          "rel": "media/ap1_u3_33_pq14.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero"
+        },
+        {
+          "label": "B",
+          "text": "$-\\frac{GM^{2}}{D_{0}}$"
+        },
+        {
+          "label": "C",
+          "text": "$-\\frac{2GM^{2}}{D_{0}}$"
+        },
+        {
+          "label": "D",
+          "text": "$-\\frac{3GM^{2}}{D_{0}}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Each pair of bodies contributes $-\\frac{GM^{2}}{D_{0}}$ to the total, and the three bodies form three pairs, so $\\Sigma U_{G}=3\\left(-\\frac{GM^{2}}{D_{0}}\\right)=-\\frac{3GM^{2}}{D_{0}}$."
+    },
+    {
+      "number": 15,
+      "page": 13,
+      "stem": "\\includegraphics[width=0.17\\linewidth]{media/ap1_u3_33_pq15.png}\n\nTwo blocks are connected by a string with negligible mass that passes over a pulley with nonzero rotational inertia $I$, as shown above. The axle of the pulley has negligible friction. The string does not slip on the pulley. Block 1 has mass 4 kg and block 2 has mass 6 kg. An additional force with magnitude $F$ is initially exerted on block 1 so that the blocks do not move and is then removed.\n\nAfter the additional force is removed, what happens to the gravitational potential energy of the pulley-blocks-Earth system?",
+      "images": [
+        {
+          "file": "ap1_u3_33_pq15.png",
+          "rel": "media/ap1_u3_33_pq15.png",
+          "width": 0.17
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "It remains constant and zero."
+        },
+        {
+          "label": "B",
+          "text": "It remains constant but is greater than zero."
+        },
+        {
+          "label": "C",
+          "text": "It increases."
+        },
+        {
+          "label": "D",
+          "text": "It decreases."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Block 2 accelerates downward and block 1 accelerates upward, and the pulley spins faster and faster, so the system gains kinetic energy. The only forces doing work are gravitational, and those are internal to the pulley-blocks-Earth system, so the kinetic energy gained must come from lost gravitational potential energy."
+    }
+  ]
+}

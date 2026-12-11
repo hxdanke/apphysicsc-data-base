@@ -1,0 +1,117 @@
+{
+  "course": "ap1",
+  "topic": "3.5",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice3.5",
+    "title": "AP Physics 1 — MCQ Practice 3.5 (Scoring Guide)",
+    "file": "b33e992f-e54c-44b5-8cb4-3b4bf961255c_d47c27c4-66ec-46bc-b679-22342cbc7bf6_SG_MCQPractice3.5-20261209-074012-a1f7c890-8124-4652-a4e7-8f7c0542e204.pdf",
+    "pages": 2
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.21\\linewidth]{media/ap1_u3_35_pq1.png}\n\nA 10 kg block is attached to a light cord that is wrapped around the pulley of an electric motor, as shown above. At what rate is the motor doing work when it is pulling the block upward with an instantaneous speed of 3 m/s and an upward acceleration of $2\\ \\mathrm{m/s^{2}}$?",
+      "images": [
+        {
+          "file": "ap1_u3_35_pq1.png",
+          "rel": "media/ap1_u3_35_pq1.png",
+          "width": 0.21
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "120 W"
+        },
+        {
+          "label": "B",
+          "text": "240 W"
+        },
+        {
+          "label": "C",
+          "text": "300 W"
+        },
+        {
+          "label": "D",
+          "text": "360 W"
+        },
+        {
+          "label": "E",
+          "text": "600 W"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The tension in the cord must both support the block's weight and accelerate it upward: $T=m(g+a)=(10)(10+2)=120\\ \\mathrm{N}$. The rate at which the motor does work is $P=Tv=(120)(3)=360\\ \\mathrm{W}$."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u3_35_pq2.png}\n\nTwo blocks, of mass $m$ and $2m$, are initially at rest on a horizontal frictionless surface. A force $F$ is exerted individually on each block, as shown above. The graph shows how $F$ varies with time $t$. Which block has the greatest average power provided to it between $t=0$ s and $t=3$ s?",
+      "images": [
+        {
+          "file": "ap1_u3_35_pq2.png",
+          "rel": "media/ap1_u3_35_pq2.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The block of mass $m$"
+        },
+        {
+          "label": "B",
+          "text": "The block of mass $2m$"
+        },
+        {
+          "label": "C",
+          "text": "Both blocks have the same power provided to them."
+        },
+        {
+          "label": "D",
+          "text": "It cannot be determined without knowing the ratio of the maximum force to the mass $m$."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The same force acts for the same time on both blocks, so they receive the same impulse and gain the same momentum. The kinetic energy gained is $K=\\frac{p^{2}}{2m}$, which is larger for the smaller mass, so the block of mass $m$ receives the greater average power."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u3_35_pq3.png}\n\nA constant force of 900 N pushes a 100 kg mass up the inclined plane shown above at a uniform speed of 4 m/s. The power developed by the 900 N force is most nearly",
+      "images": [
+        {
+          "file": "ap1_u3_35_pq3.png",
+          "rel": "media/ap1_u3_35_pq3.png",
+          "width": 0.33
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "400 W"
+        },
+        {
+          "label": "B",
+          "text": "800 W"
+        },
+        {
+          "label": "C",
+          "text": "900 W"
+        },
+        {
+          "label": "D",
+          "text": "1000 W"
+        },
+        {
+          "label": "E",
+          "text": "3600 W"
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. The 900 N force acts along the incline, in the same direction as the block's velocity, so the power it develops is $P=Fv=(900)(4)=3600\\ \\mathrm{W}$."
+    }
+  ]
+}

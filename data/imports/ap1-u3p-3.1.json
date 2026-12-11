@@ -1,0 +1,128 @@
+{
+  "course": "ap1",
+  "topic": "3.1",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice3.1",
+    "title": "AP Physics 1 — MCQ Practice 3.1 (Scoring Guide)",
+    "file": "bbee2ca1-1a10-49a5-88b3-14fc2528278b_5c76115d-10fe-44cd-bcc7-bd4d802e5a76_SG_MCQPractice3.1-20261209-073826-173fa86b-ed41-4f77-b5a1-ea85db0088df.pdf",
+    "pages": 2
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "A ball of mass $m$ and momentum $p$ has kinetic energy equal to which of the following?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{1}{2}\\frac{p^{2}}{m}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{p^{2}}{m}$"
+        },
+        {
+          "label": "C",
+          "text": "$2\\frac{p^{2}}{m}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{1}{2}\\frac{m}{p^{2}}$"
+        },
+        {
+          "label": "E",
+          "text": "$2\\frac{m}{p^{2}}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Substituting $v=p/m$ into $K=\\frac{1}{2}mv^{2}$ gives $K=\\frac{p^{2}}{2m}=\\frac{1}{2}\\frac{p^{2}}{m}$."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u3_31_pq2.png}\n\nThe graph above shows velocity $v$ as a function of time $t$ for a 0.50 kg object traveling along a straight line. The graph has three segments labeled 1, 2, and 3. A rope exerts a constant force of magnitude $F_{T}$ on the object along its direction of motion the whole time. During segment 2 only, a frictional force of magnitude $F_{f}$ is also exerted on the object.\n\nFor another identical object initially at rest, no frictional force is exerted during segment 2 (between $t=2$ s and $t=4$ s). A rope exerts the same constant force of magnitude $F_{T}$ as in the previous scenario. What is the change in the object's kinetic energy during segment 2?",
+      "images": [
+        {
+          "file": "ap1_u3_31_pq2.png",
+          "rel": "media/ap1_u3_31_pq2.png",
+          "width": 0.45
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "3.75 J"
+        },
+        {
+          "label": "B",
+          "text": "4.00 J"
+        },
+        {
+          "label": "C",
+          "text": "12.0 J"
+        },
+        {
+          "label": "D",
+          "text": "16.0 J"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. During segment 1 the object starts from rest and reaches 4 m/s in 2 s with no friction, so $a=\\frac{\\Delta v}{\\Delta t}=2\\ \\mathrm{m/s^{2}}$ and $F_{T}=ma=(0.50)(2)=1\\ \\mathrm{N}$. For the second object the rope is the only horizontal force, so its acceleration is also $2\\ \\mathrm{m/s^{2}}$ the whole time: at $t=2$ s it is already moving at 4 m/s, and during the 2 s of segment 2 it speeds up to 8 m/s. The change in kinetic energy is $\\Delta K=\\frac{1}{2}(0.50)(8^{2}-4^{2})=\\frac{1}{2}(0.50)(48)=12\\ \\mathrm{J}$."
+    },
+    {
+      "number": 3,
+      "page": 1,
+      "stem": "In which of the following situations is the kinetic energy of the object decreasing?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A sphere is dropped from a building."
+        },
+        {
+          "label": "B",
+          "text": "A satellite is moving in a circular orbit around Earth."
+        },
+        {
+          "label": "C",
+          "text": "A baseball is heading upward after being thrown at an angle."
+        },
+        {
+          "label": "D",
+          "text": "An elevator is moving upward at a constant velocity."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Because $K=\\frac{1}{2}mv^{2}$, the kinetic energy decreases only when the speed decreases. A baseball heading upward after being thrown at an angle slows down as it rises, so its kinetic energy decreases. A dropped sphere speeds up, a satellite in a circular orbit moves at constant speed, and an elevator moving at a constant velocity also has constant speed."
+    },
+    {
+      "number": 4,
+      "page": 2,
+      "stem": "What is the ratio of the kinetic energy of an object of mass $3m$ moving at speed $2v$ to an object of mass $m/2$ moving at a speed $v$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "2"
+        },
+        {
+          "label": "B",
+          "text": "3"
+        },
+        {
+          "label": "C",
+          "text": "6"
+        },
+        {
+          "label": "D",
+          "text": "12"
+        },
+        {
+          "label": "E",
+          "text": "24"
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. $K_{1}=\\frac{1}{2}(3m)(2v)^{2}=6mv^{2}$ and $K_{2}=\\frac{1}{2}\\left(\\frac{m}{2}\\right)v^{2}=\\frac{mv^{2}}{4}$, so the ratio is $\\frac{6mv^{2}}{mv^{2}/4}=24$."
+    }
+  ]
+}

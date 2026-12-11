@@ -1,0 +1,2117 @@
+{
+  "course": "ap1",
+  "topic": "3.4",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice3.4",
+    "title": "AP Physics 1 — MCQ Practice 3.4 (Scoring Guide)",
+    "file": "eda9b9fd-2238-407d-8d67-5b3036490a83_59bac68a-1a14-4bff-b269-27d2b652f6cd_SG_MCQPractice3.4-20261209-073954-51ef7f72-4fba-4029-b699-5534fb636e87.pdf",
+    "pages": 60
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u3_34_pq1.png}\n\nA 6 kg sled starts from rest at the top of a hill and slides down the hill, as shown above. As the sled passes through a point that is 30 m vertically below its starting point, it has a speed of 20 m/s. How much mechanical energy was dissipated by frictional forces during the interval shown?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq1.png",
+          "rel": "media/ap1_u3_34_pq1.png",
+          "width": 0.53
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0 J"
+        },
+        {
+          "label": "B",
+          "text": "600 J"
+        },
+        {
+          "label": "C",
+          "text": "1200 J"
+        },
+        {
+          "label": "D",
+          "text": "1800 J"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Mechanical energy is the sum of kinetic energy and potential energy. If the ice had been frictionless, with no mechanical energy dissipated, then all of the gravitational potential energy lost by the sled-Earth system would have transformed into the sled's kinetic energy. The gravitational potential energy lost as the sled descends 30 m is $\\Delta U_{g}=mg\\Delta h=(6\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}})(30\\ \\mathrm{m})=1800\\ \\mathrm{J}$. So, on frictionless ice, the sled would have gained $1800\\ \\mathrm{J}$ of kinetic energy. But the sled's kinetic energy at that point is only $K=\\frac{1}{2}mv^{2}=\\frac{1}{2}(6\\ \\mathrm{kg})(20\\ \\mathrm{m/s})^{2}=1200\\ \\mathrm{J}$. So, the mechanical energy dissipated instead of being converted to the sled's kinetic energy is $1800-1200=600\\ \\mathrm{J}$."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "A ball is dropped from rest and falls to the floor. The initial gravitational potential energy of the ball-Earth-floor system is 10 J. The ball then bounces back up to a height where the gravitational potential energy is 7 J. What was the mechanical energy of the ball-Earth-floor system the instant the ball left the floor?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0 J"
+        },
+        {
+          "label": "B",
+          "text": "3 J"
+        },
+        {
+          "label": "C",
+          "text": "7 J"
+        },
+        {
+          "label": "D",
+          "text": "10 J"
+        }
+      ],
+      "answer": "C",
+      "solution": "This option is correct. After the ball leaves the floor, the system no longer gains or loses mechanical energy as the ball rises to its peak. As it rises, kinetic energy converts to gravitational potential energy, but the mechanical energy $(K+U)$ stays the same. As a result, the system has the same mechanical energy immediately after the bounce as it has at the peak, that is, 7 J."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "A ball is tossed straight up and later returns to the point from which it was launched. If the ball is subject to air resistance as well as gravity, which of the following statements is correct?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The speed at which the ball returns to the point of launch is less than its speed when it was initially launched."
+        },
+        {
+          "label": "B",
+          "text": "The time for the ball to fall is the same as the time for the ball to rise."
+        },
+        {
+          "label": "C",
+          "text": "The force of air resistance is directed downward both when the ball is rising and when it is falling."
+        },
+        {
+          "label": "D",
+          "text": "The net work done by air resistance on the ball during its flight is zero."
+        },
+        {
+          "label": "E",
+          "text": "The net work done by gravity on the ball during its flight is greater than zero."
+        }
+      ],
+      "answer": "A",
+      "solution": "Air resistance always points opposite the velocity of the ball, so it does negative work on the ball during both the ascent and the descent. The mechanical energy of the ball-Earth system therefore decreases continuously, and when the ball returns to the launch point it has less kinetic energy, and hence a smaller speed, than it had when it was launched. Because air resistance reverses direction with the velocity, it points downward while the ball rises and upward while it falls, so choice C is wrong. The ball takes longer to fall than to rise, because the upward air resistance during the descent makes the downward acceleration smaller than $g$, so B is wrong. The net work done by air resistance is negative, not zero (D), and the net work done by gravity over the round trip is zero because the displacement is zero (E)."
+    },
+    {
+      "number": 4,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u3_34_pq4.png}\n\nA block released from rest at position A slides with negligible friction down an inclined track, around a vertical loop, and then along a horizontal portion of the track, as shown above. The block never leaves the track.\n\nAfter the block is released, in which of the following sequences of positions is the speed of the block ordered from fastest to slowest?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq4.png",
+          "rel": "media/ap1_u3_34_pq4.png",
+          "width": 0.4
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "B C D E"
+        },
+        {
+          "label": "B",
+          "text": "B E C D"
+        },
+        {
+          "label": "C",
+          "text": "D C E B"
+        },
+        {
+          "label": "D",
+          "text": "E B C D"
+        },
+        {
+          "label": "E",
+          "text": "E D C B"
+        }
+      ],
+      "answer": "B",
+      "solution": "Friction is negligible, so the mechanical energy of the block-Earth system is conserved and the kinetic energy is greatest where the gravitational potential energy is smallest. Point B is the lowest point of the track, so the block is fastest there, followed by point E on the horizontal section, then point C on the side of the loop and finally point D at the top of the loop. The speed ordered from fastest to slowest is therefore B, E, C, D."
+    },
+    {
+      "number": 5,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u3_34_pq5.png}\n\nA cylinder at rest is released from the top of a ramp, as shown above. The ramp is 1.0 m high, and the cylinder rolls down the ramp without slipping. At the bottom of the ramp, the cylinder makes a smooth transition to a small section of a horizontal table and then travels over the edge at a height of 1.0 m above the floor, eventually landing on the floor at a horizontal distance of 1.5 m from the table.\n\nAfter the cylinder leaves the table, but before it lands, how do the rotational kinetic energy and translational kinetic energy of the cylinder change, if at all?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq5.png",
+          "rel": "media/ap1_u3_34_pq5.png",
+          "width": 0.46
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Rotational Kinetic Energy",
+        "Translational Kinetic Energy"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Increases",
+          "text2": "Increases"
+        },
+        {
+          "label": "B",
+          "text": "Increases",
+          "text2": "Stays the same"
+        },
+        {
+          "label": "C",
+          "text": "Stays the same",
+          "text2": "Increases"
+        },
+        {
+          "label": "D",
+          "text": "Stays the same",
+          "text2": "Stays the same"
+        }
+      ],
+      "answer": "C",
+      "solution": "After the cylinder leaves the table it is in free fall, and the only force acting on it is gravity, which acts at the center of mass and therefore exerts no torque about the center of mass. With no torque, the angular speed of the cylinder does not change, so its rotational kinetic energy $\\frac{1}{2}I\\omega^{2}$ stays the same. Gravity does positive work on the cylinder as it falls, so its translational kinetic energy increases."
+    },
+    {
+      "number": 6,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u3_34_pq5.png}\n\nA cylinder at rest is released from the top of a ramp, as shown above. The ramp is 1.0 m high, and the cylinder rolls down the ramp without slipping. At the bottom of the ramp, the cylinder makes a smooth transition to a small section of a horizontal table and then travels over the edge at a height of 1.0 m above the floor, eventually landing on the floor at a horizontal distance of 1.5 m from the table.\n\nA sphere with the same mass and radius as the original cylinder, but a smaller rotational inertia, is released from rest from the top of the ramp. $K_{s}$ and $K_{c}$ are the sphere's and the cylinder's total kinetic energy at the bottom of the ramp, respectively. How do $K_{s}$ and $K_{c}$ compare, and why?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq5.png",
+          "rel": "media/ap1_u3_34_pq5.png",
+          "width": 0.46
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$K_{s}<K_{c}$, because the sphere will gain less rotational kinetic energy."
+        },
+        {
+          "label": "B",
+          "text": "$K_{s}<K_{c}$, because the sphere has a greater acceleration and therefore has less time to gain kinetic energy."
+        },
+        {
+          "label": "C",
+          "text": "$K_{s}=K_{c}$, because both objects accelerate at the same rate."
+        },
+        {
+          "label": "D",
+          "text": "$K_{s}=K_{c}$, because the gravitational force does equal work on each object as it rolls down the ramp."
+        }
+      ],
+      "answer": "D",
+      "solution": "Both objects are released from rest at the same height and have the same mass, so gravity does the same amount of work $mgh$ on each of them. No other force does work on either object: the static friction at the point of contact does no work because that point of the object is instantaneously at rest. Each object therefore arrives at the bottom of the ramp with the same total kinetic energy, $K=mgh$, so $K_{s}=K_{c}$. The smaller rotational inertia of the sphere only means that a larger share of that energy ends up as translational kinetic energy; the sphere has a greater translational acceleration and arrives with a greater translational speed, but its total kinetic energy is unchanged."
+    },
+    {
+      "number": 7,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u3_34_pq5.png}\n\nA cylinder at rest is released from the top of a ramp, as shown above. The ramp is 1.0 m high, and the cylinder rolls down the ramp without slipping. At the bottom of the ramp, the cylinder makes a smooth transition to a small section of a horizontal table and then travels over the edge at a height of 1.0 m above the floor, eventually landing on the floor at a horizontal distance of 1.5 m from the table.\n\nAs the cylinder rolls down the ramp, how do the potential energy of the cylinder-Earth system and the kinetic energy of the cylinder change, if at all?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq5.png",
+          "rel": "media/ap1_u3_34_pq5.png",
+          "width": 0.46
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Potential Energy of Cylinder-Earth System",
+        "Kinetic Energy of Cylinder"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Stays the same",
+          "text2": "Increases"
+        },
+        {
+          "label": "B",
+          "text": "Stays the same",
+          "text2": "Decreases"
+        },
+        {
+          "label": "C",
+          "text": "Decreases",
+          "text2": "Increases"
+        },
+        {
+          "label": "D",
+          "text": "Decreases",
+          "text2": "Decreases"
+        }
+      ],
+      "answer": "C",
+      "solution": "As the cylinder rolls down the ramp its height above the floor decreases, so the gravitational potential energy of the cylinder-Earth system decreases. The cylinder starts from rest and speeds up as it descends, so its kinetic energy, both the translational part and the rotational part, increases. The potential energy lost is converted into kinetic energy."
+    },
+    {
+      "number": 8,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u3_34_pq8.png}\n\nThe two blocks of masses $M$ and $2M$ shown above initially travel at the same speed $v$ but in opposite directions. They collide and stick together. How much mechanical energy is lost to other forms of energy during the collision?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq8.png",
+          "rel": "media/ap1_u3_34_pq8.png",
+          "width": 0.32
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{1}{2}Mv^{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{3}{4}Mv^{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{4}{3}Mv^{2}$"
+        },
+        {
+          "label": "E",
+          "text": "$\\frac{3}{2}Mv^{2}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Momentum is conserved in the collision. Taking the direction of the block of mass $2M$ as positive, the total momentum before the collision is $(2M)v-Mv=Mv$, so the joined blocks of mass $3M$ move with speed $v'=\\frac{Mv}{3M}=\\frac{v}{3}$. The kinetic energy before the collision is $\\frac{1}{2}(2M)v^{2}+\\frac{1}{2}Mv^{2}=\\frac{3}{2}Mv^{2}$, and after the collision it is $\\frac{1}{2}(3M)\\left(\\frac{v}{3}\\right)^{2}=\\frac{1}{6}Mv^{2}$. The mechanical energy lost is therefore $\\frac{3}{2}Mv^{2}-\\frac{1}{6}Mv^{2}=\\frac{4}{3}Mv^{2}$."
+    },
+    {
+      "number": 9,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u3_34_pq9.png}\n\nAn amusement park ride has two identical carriages that revolve around the center of the ride's axle, as shown in the figure. Both carts travel at a constant tangential speed at all points along the circular path. At what position is the total mechanical energy of the cart-cart-Earth system at its maximum value?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq9.png",
+          "rel": "media/ap1_u3_34_pq9.png",
+          "width": 0.85
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u3_34_pq9a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u3_34_pq9b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.61\\linewidth]{media/ap1_u3_34_pq9c.png}"
+        },
+        {
+          "label": "D",
+          "text": "The total energy of the Earth-Ferris wheel ride is constant."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The total mechanical energy is constant. The kinetic energy of each cart is constant at all points along the circular path. Each cart has the same mass. As the carts travel in a circular path, the vertical displacement of one cart is equal to the negative value of the vertical displacement of the other cart. Therefore, at all times, the gravitational potential energy of the cart-cart-Earth system remains constant."
+    },
+    {
+      "number": 10,
+      "page": 8,
+      "stem": "An apple is released from rest 500 m above the ground. Due to the combined forces of air resistance and gravity, it has a speed of 40 m/s when it reaches the ground. What percentage of the initial mechanical energy of the apple-Earth system was dissipated due to air resistance? Take the potential energy of the apple-Earth system to be zero when the apple reaches the ground.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "16%"
+        },
+        {
+          "label": "B",
+          "text": "40%"
+        },
+        {
+          "label": "C",
+          "text": "60%"
+        },
+        {
+          "label": "D",
+          "text": "84%"
+        }
+      ],
+      "answer": "D",
+      "solution": "Take $g=10\\ \\mathrm{m/s^{2}}$. The initial mechanical energy is the gravitational potential energy of the system, $mg\\Delta y=m(10\\ \\mathrm{m/s^{2}})(500\\ \\mathrm{m})=5000m\\ \\mathrm{J}$. Just before the apple reaches the ground all of that energy would be kinetic if nothing were dissipated, but the actual kinetic energy is $\\frac{1}{2}mv^{2}=\\frac{1}{2}m(40\\ \\mathrm{m/s})^{2}=800m\\ \\mathrm{J}$. The energy dissipated by air resistance is $5000m-800m=4200m\\ \\mathrm{J}$, which is $\\frac{4200}{5000}=0.84$, or 84%, of the initial mechanical energy."
+    },
+    {
+      "number": 11,
+      "page": 9,
+      "stem": "A simple pendulum consists of a sphere tied to the end of a string of negligible mass. The sphere is pulled back until the string is horizontal and then released from rest. Assume gravitational potential energy is zero when the sphere is at its lowest point. What angle will the string make with the horizontal when the kinetic energy and the potential energy of the sphere-Earth system are equal?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Greater than $45^{\\circ}$"
+        },
+        {
+          "label": "B",
+          "text": "Equal to $45^{\\circ}$"
+        },
+        {
+          "label": "C",
+          "text": "Less than $45^{\\circ}$"
+        },
+        {
+          "label": "D",
+          "text": "It cannot be determined without knowing the mass of the sphere."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. If the length of the string is $L$ and the mass of the sphere is $M$, then the total mechanical energy of the sphere-Earth system is the initial gravitational potential energy $MgL$. The kinetic and potential energies always sum to $MgL$, and are equal when each is half of this amount, or $0.5MgL$. This occurs when the sphere is at a vertical distance of $0.5L$ above the lowest point, which is also a vertical distance of $0.5L$ below the release point. It may be helpful to draw a figure with the string at an angle of $45^{\\circ}$. When the string angle is $45^{\\circ}$, the sphere is a vertical distance $\\frac{L}{\\sqrt{2}}$, or approximately $0.7L$, below the release point and approximately $0.3L$ above the lowest point. The potential energy is then approximately $0.3MgL$. The sphere must be higher in order for the potential energy to be the required $0.5MgL$, so the string angle must be closer to the horizontal release point — that is, at an angle smaller than $45^{\\circ}$."
+    },
+    {
+      "number": 12,
+      "page": 9,
+      "stem": "A person holds a book at rest a few feet above a table. The person then lowers the book at a slow constant speed and places it on the table. Which of the following accurately describes the change in the total mechanical energy of the Earth-book system?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The total mechanical energy is unchanged, because there is no change in the book's kinetic energy as it is lowered to the table."
+        },
+        {
+          "label": "B",
+          "text": "The total mechanical energy is unchanged, because no work is done on the Earth-book system while the book is lowered."
+        },
+        {
+          "label": "C",
+          "text": "The total mechanical energy decreases, because the person does positive work on the book by exerting a force that opposes the gravitational force."
+        },
+        {
+          "label": "D",
+          "text": "The total mechanical energy decreases, because the person does negative work on the book by exerting a force on the book in the direction opposite to its displacement."
+        }
+      ],
+      "answer": "D",
+      "solution": "The book is lowered at constant speed, so its kinetic energy does not change while its gravitational potential energy decreases; the total mechanical energy of the Earth-book system therefore decreases. The force the person exerts on the book is upward while the displacement of the book is downward, so the person does negative work on the Earth-book system, and that work equals the decrease in the mechanical energy of the system."
+    },
+    {
+      "number": 13,
+      "page": 10,
+      "stem": "A rocket is continuously firing its engines as it accelerates away from Earth. For the first kilometer of its ascent, the mass of fuel ejected is small compared to the mass of the rocket. For this distance, which of the following indicates the changes, if any, in the kinetic energy of the rocket, the gravitational potential energy of the Earth-rocket system, and the mechanical energy of the Earth-rocket system?",
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "",
+          "Rocket Kinetic Energy",
+          "System Gravitational Potential Energy",
+          "System Mechanical Energy"
+        ],
+        "rows": [
+          [
+            "A",
+            "Increasing",
+            "Increasing",
+            "Increasing"
+          ],
+          [
+            "B",
+            "Increasing",
+            "Increasing",
+            "Constant"
+          ],
+          [
+            "C",
+            "Increasing",
+            "Decreasing",
+            "Decreasing"
+          ],
+          [
+            "D",
+            "Decreasing",
+            "Increasing",
+            "Constant"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The rocket's velocity will increase with a negligible decrease in mass resulting in an increase in the rocket's kinetic energy. The gravitational potential energy is proportional to $-1/r$ resulting in an increase in potential energy as $r$ increases. The Earth-rocket system's energy resulting from the addition of the rocket's kinetic energy and the system's potential energy will also increase."
+    },
+    {
+      "number": 14,
+      "page": 11,
+      "stem": "A sled slides down a hill with friction between the sled and hill but negligible air resistance. Which of the following must be correct about the resulting change in energy of the sled-Earth system?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The sum of the kinetic energy and the gravitational potential energy changes by an amount equal to the energy dissipated by friction."
+        },
+        {
+          "label": "B",
+          "text": "The gravitational potential energy decreases and the kinetic energy is constant."
+        },
+        {
+          "label": "C",
+          "text": "The decrease in the gravitational potential energy is equal to the increase in kinetic energy."
+        },
+        {
+          "label": "D",
+          "text": "The gravitational potential energy and the kinetic energy must both decrease."
+        }
+      ],
+      "answer": "A",
+      "solution": "Friction between the sled and the hill does negative work on the sled-Earth system, so the total mechanical energy, that is the sum of the kinetic energy and the gravitational potential energy, changes by an amount equal to the energy dissipated by friction. The potential energy decreases and the sled speeds up, so the kinetic energy increases, but the kinetic energy gained is smaller than the potential energy lost, which rules out choice C. The kinetic energy need not be constant (B) or decreasing (D)."
+    },
+    {
+      "number": 15,
+      "page": 12,
+      "stem": "An asteroid orbits the Sun in a highly elliptical orbit. As the asteroid gets closer to the Sun, how are the total mechanical energy and the gravitational potential energy of the asteroid-Sun system changing, if at all?",
+      "choice_layout": "table",
+      "table_headers": [
+        "Total Mechanical Energy",
+        "Gravitational Potential Energy"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Not changing",
+          "text2": "Not changing"
+        },
+        {
+          "label": "B",
+          "text": "Not changing",
+          "text2": "Decreasing"
+        },
+        {
+          "label": "C",
+          "text": "Increasing",
+          "text2": "Not changing"
+        },
+        {
+          "label": "D",
+          "text": "Increasing",
+          "text2": "Decreasing"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. As the asteroid gets closer to the Sun, it gains kinetic energy at the expense of the gravitational potential energy of the Sun-asteroid system. So, the system's mechanical energy (the sum of kinetic and potential) stays constant, while the gravitational potential energy decreases."
+    },
+    {
+      "number": 16,
+      "page": 13,
+      "stem": "\\includegraphics[width=0.20\\linewidth]{media/ap1_u3_34_pq16.png}\n\nA clay ball of mass $2m$ is moving horizontally with speed $v_{0}$ just before colliding with a block of mass $m$, as shown above. The block is suspended from a light string with length $L$. The clay sticks to the block, and the block swings up to a maximum height $h_{0}$ above the block's initial position (where $h_{0}\\ll L$). The block then oscillates about its lowest position with period $T_{0}$.\n\nWhich of the following quantities is the same immediately after the collision and at the instant the block reaches height $h_{0}$?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq16.png",
+          "rel": "media/ap1_u3_34_pq16.png",
+          "width": 0.2
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Linear momentum of the clay-block system"
+        },
+        {
+          "label": "B",
+          "text": "Angular momentum of the clay-block system about the top of the string"
+        },
+        {
+          "label": "C",
+          "text": "Total mechanical energy of the clay-block system"
+        },
+        {
+          "label": "D",
+          "text": "Total mechanical energy of the clay-block-Earth system"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. After the collision, the block-clay object moves as a pendulum. There is no external force acting on the system, so the total mechanical energy stays the same. Once Earth is included in the system, gravity is an internal force, so the total mechanical energy of the clay-block-Earth system is constant, while the linear momentum of the clay-block system does not stay the same because the tension and gravity change its direction and magnitude."
+    },
+    {
+      "number": 17,
+      "page": 14,
+      "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u3_34_pq17.png}\n\nA block slides down an inclined plane whose roughness varies. Only during time interval 1 does the block slide with negligible friction. The coefficient of kinetic friction during time interval 3 is twice the coefficient of kinetic friction during time interval 2. The graph shows the block's velocity as a function of time. The table lists the mechanical energy dissipated due to friction over the different time intervals. Which of the following claims is true?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq17.png",
+          "rel": "media/ap1_u3_34_pq17.png",
+          "width": 0.56
+        }
+      ],
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Interval",
+          "Mechanical Energy Dissipated due to Friction"
+        ],
+        "rows": [
+          [
+            "1",
+            "0"
+          ],
+          [
+            "2",
+            "$W_{2}$"
+          ],
+          [
+            "3",
+            "$W_{3}$"
+          ],
+          [
+            "4",
+            "$W_{4}$"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "$|W_{4}|>|W_{3}|>|W_{2}|$"
+        },
+        {
+          "label": "B",
+          "text": "$|W_{2}|=|W_{3}|=|W_{4}|$"
+        },
+        {
+          "label": "C",
+          "text": "$|W_{3}|>|W_{2}|>|W_{4}|$"
+        },
+        {
+          "label": "D",
+          "text": "$(|W_{2}|=|W_{4}|)>|W_{3}|$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The mechanical energy dissipated by the force of friction during each interval is proportional to the magnitude of the frictional force as well as the displacement of the block during each interval. In interval 1, there is no friction and the velocity of the box increases, and so the block is accelerating at a rate of $\\frac{3v_{0}-2v_{0}}{t_{0}}$. During time interval 3, the acceleration is equal in magnitude to the acceleration in interval 1, but opposite in direction. This must mean that the force of friction in interval 3 is twice the component of the gravitational force exerted on the block down the ramp. During intervals 2 and 4, the block travels at a constant velocity, the acceleration of the block is zero, and so the force of friction must be equal to the component of the gravitational force exerted on the block down the ramp. The displacement of the block during each segment is equal to the area bounded by the velocity as a function of time graph. Therefore, the mechanical energy dissipated by the frictional force in each segment can be compared as follows: Segments 2 and 4 — the force of friction is the same, but the area under the curve is greater for segment 2, therefore, more energy is dissipated by friction in segment 2. Segment 3 — the force of friction is twice as large as it is in segments 2 and 4, and the area under the curve is only $\\frac{5}{6}$ as much displacement. Therefore, the mechanical energy dissipated by friction in segment 3 is larger than the mechanical energy dissipated in either segment 2 or 4."
+    },
+    {
+      "number": 18,
+      "page": 15,
+      "stem": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u3_34_pq18.png}\n\nNote: Figures not drawn to scale.\n\nThe figures above show a small block of mass 0.20 kg on a track in the shape of a circular arc. The block is released from rest at a height $H$ above the floor, as shown in Figure 1. The block slides along the track with negligible friction and leaves it at a height of 0.40 m above the floor and a speed of 3.0 m/s at a $30^{\\circ}$ angle, as shown in Figure 2.\n\nThe height $H$ is most nearly",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq18.png",
+          "rel": "media/ap1_u3_34_pq18.png",
+          "width": 0.85
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.45 m"
+        },
+        {
+          "label": "B",
+          "text": "0.51 m"
+        },
+        {
+          "label": "C",
+          "text": "0.86 m"
+        },
+        {
+          "label": "D",
+          "text": "1.7 m"
+        }
+      ],
+      "answer": "C",
+      "solution": "Mechanical energy is conserved while the block slides along the track. At the top the block has only gravitational potential energy, $mgH$; when it leaves the track it is at a height of 0.40 m with a speed of 3.0 m/s, so $mgH=mg(0.40\\ \\mathrm{m})+\\frac{1}{2}m(3.0\\ \\mathrm{m/s})^{2}$. Dividing by $mg$ and using $g=9.8\\ \\mathrm{m/s^{2}}$, $H=0.40\\ \\mathrm{m}+\\frac{(3.0\\ \\mathrm{m/s})^{2}}{2(9.8\\ \\mathrm{m/s^{2}})}=0.40\\ \\mathrm{m}+0.46\\ \\mathrm{m}\\approx 0.86\\ \\mathrm{m}$."
+    },
+    {
+      "number": 19,
+      "page": 16,
+      "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u3_34_pq19.png}\n\nA vertical spring has unstretched length $L_{0}$, as shown in Figure 1. A block is attached to the top of the spring and slowly lowered until it is at rest and the spring has length $L_{\\mathrm{eq}}$, as shown in Figure 2. The block is then pushed down until the spring is compressed to length $L_{\\mathrm{comp}}$, as shown in Figure 3, and then released. After release, at what height will the kinetic energy of the block be maximum?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq19.png",
+          "rel": "media/ap1_u3_34_pq19.png",
+          "width": 0.42
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$L_{0}$"
+        },
+        {
+          "label": "B",
+          "text": "$L_{\\mathrm{eq}}$"
+        },
+        {
+          "label": "C",
+          "text": "$L_{\\mathrm{comp}}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{(L_{\\mathrm{eq}}+L_{\\mathrm{comp}})}{2}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Since the block can remain at rest on the spring after being slowly lowered to a height $L_{\\mathrm{eq}}$, this height represents a minimum in the potential energy of the block-spring-Earth system. For the total mechanical energy of the system to remain constant after the block is released, this height must also represent a maximum in kinetic energy for the block."
+    },
+    {
+      "number": 20,
+      "page": 16,
+      "stem": "\\includegraphics[width=0.63\\linewidth]{media/ap1_u3_34_pq20.png}\n\nA 1.0 kg block is attached to an unstretched spring of spring constant 50 N/m and released from rest from the position shown in Figure 1 above. The block oscillates for a while and eventually stops moving 0.20 m below its starting point, as shown in Figure 2. What is the change in potential energy of the block-spring-Earth system between Figure 1 and Figure 2?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq20.png",
+          "rel": "media/ap1_u3_34_pq20.png",
+          "width": 0.63
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "-1.0 J"
+        },
+        {
+          "label": "B",
+          "text": "0 J"
+        },
+        {
+          "label": "C",
+          "text": "1.0 J"
+        },
+        {
+          "label": "D",
+          "text": "3.0 J"
+        }
+      ],
+      "answer": "A",
+      "solution": "The block starts and ends at rest, so its kinetic energy does not change. The gravitational potential energy decreases by $mg\\Delta y=(1.0\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}})(0.20\\ \\mathrm{m})=2.0\\ \\mathrm{J}$, and the elastic potential energy increases by $\\frac{1}{2}k(\\Delta y)^{2}=\\frac{1}{2}(50\\ \\mathrm{N/m})(0.20\\ \\mathrm{m})^{2}=1.0\\ \\mathrm{J}$. The change in the potential energy of the block-spring-Earth system is therefore $-2.0\\ \\mathrm{J}+1.0\\ \\mathrm{J}=-1.0\\ \\mathrm{J}$."
+    },
+    {
+      "number": 21,
+      "page": 17,
+      "stem": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u3_34_pq21.png}\n\nAn object of mass $M$ is attached to a string of negligible mass and spun in a vertical circle of radius $R$, as shown in the figure above. As the object's height increases, its speed decreases such that the object-Earth system's total mechanical energy remains constant. By how much does the object's kinetic energy decrease in moving from point O, the lowest point on the circle, to point P, the highest point on the circle?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq21.png",
+          "rel": "media/ap1_u3_34_pq21.png",
+          "width": 0.23
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{1}{2}MgR$"
+        },
+        {
+          "label": "B",
+          "text": "$MgR$"
+        },
+        {
+          "label": "C",
+          "text": "$\\sqrt{2}MgR$"
+        },
+        {
+          "label": "D",
+          "text": "$2MgR$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Since the system's total mechanical energy remains constant, as the object rises and slows down, the amount of kinetic energy the object loses is all converted to gravitational potential energy. Thus, the amount of gravitational potential energy gained is equal to the amount of kinetic energy lost. The gravitational potential energy gained is $Mg\\Delta h=Mg(2R)=2MgR$."
+    },
+    {
+      "number": 22,
+      "page": 18,
+      "stem": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u3_34_pq22.png}\n\nThe Atwood's machine shown consists of two blocks of mass $m_{1}$ and $m_{2}$ that are connected by a light string that passes over a pulley of negligible friction and negligible mass. The block of mass $m_{1}$ is a distance $h_{1}$ above the ground, and the block of mass $m_{2}$ is a distance $h_{2}$ above the ground. $m_{2}$ is larger than $m_{1}$. The two-block system is released from rest. Which of the following claims correctly describes the outcome after the blocks are released from rest but before the block of $m_{2}$ reaches the ground? Select two answers.",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq22.png",
+          "rel": "media/ap1_u3_34_pq22.png",
+          "width": 0.22
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "For the system consisting of the two blocks, the change in the kinetic energy of the system is equal to the work done by gravity on the system."
+        },
+        {
+          "label": "B",
+          "text": "For the system consisting of the two blocks, the change in kinetic energy of the system is equal to the sum of $m_{1}gh_{1}+m_{2}gh_{2}$."
+        },
+        {
+          "label": "C",
+          "text": "For the system consisting of the two blocks and the pulley, the increase in kinetic energy of the system is equal to the decrease in the gravitational potential energy of the system."
+        },
+        {
+          "label": "D",
+          "text": "For the system consisting of the two blocks, the pulley, and Earth, the change in the total mechanical energy of the system is zero."
+        }
+      ],
+      "answer": "A, D",
+      "solution": "Correct. As the block of mass $m_{1}$ rises, Earth's gravitational field does negative work on the block that attempts to decrease the speed of the system of masses as they move. As the block of mass $m_{2}$ falls, Earth's gravitational field does positive work on the block that attempts to increase the speed of the system of masses as they move. Since the block of mass $m_{2}$ is greater than the block of mass $m_{1}$, Earth's gravitational field does more positive work on the system than negative work. Therefore, the kinetic energy gained by the two-block system is equal to the negative of the change in the gravitational potential energy of the two-block system, so the work that Earth does on the system of the two blocks is equal to the change in kinetic energy of that system. From the law of the conservation of energy for the system containing the two blocks, the pulley, and Earth:\n\n$E_{0}=E_{f}$\n\n$U_{g0}+U_{s0}+K_{0}-W_{\\mathrm{nonconservative\\ force}}=U_{gf}+U_{sf}+K_{f}$\n\n$K_{f}-K_{0}=U_{g0}-U_{gf}$\n\n$\\Delta K=m_{1}gh_{1}+m_{2}gh_{2}-(m_{1}g(h_{1}+h_{2}))-m_{2}g(0)$\n\n$\\Delta K=m_{1}gh_{1}+m_{2}gh_{2}-m_{1}gh_{1}-m_{1}gh_{2}$\n\n$\\Delta K=m_{2}gh_{2}-m_{1}gh_{2}$\n\nBecause no external forces do work on the system of the two blocks, the pulley, and Earth, the total mechanical energy of that system remains constant, which makes statement D correct as well."
+    },
+    {
+      "number": 23,
+      "page": 20,
+      "stem": "\\includegraphics[width=0.62\\linewidth]{media/ap1_u3_34_pq23.png}\n\nA person holds a 4.0 kg block at position A shown above on the left, in contact with an uncompressed vertical spring with a spring constant of 500 N/m. The person gently lowers the block from rest at position A to rest at position B. Which of the following describes the change in the energy of the block-spring-Earth system as a result of the block being lowered?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq23.png",
+          "rel": "media/ap1_u3_34_pq23.png",
+          "width": 0.62
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The energy decreases by approximately 1.5 J."
+        },
+        {
+          "label": "B",
+          "text": "The energy decreases by approximately 2.5 J."
+        },
+        {
+          "label": "C",
+          "text": "The energy increases by approximately 4.0 J."
+        },
+        {
+          "label": "D",
+          "text": "The energy of the system does not change."
+        }
+      ],
+      "answer": "A",
+      "solution": "This option is correct. The gravitational potential energy of the system will decrease by $mg\\Delta h$, or approximately $(40\\ \\mathrm{N})(0.1\\ \\mathrm{m})=4\\ \\mathrm{J}$. The potential energy of the spring will increase by one-half times $k$ times $(\\Delta h)^{2}$, or $(0.5)(500\\ \\mathrm{N/m})(0.1\\ \\mathrm{m})^{2}=2.5\\ \\mathrm{J}$. There is no change in kinetic energy for the system, because it starts and ends at rest. The overall energy of the block-spring-Earth system therefore decreases by $4\\ \\mathrm{J}-2.5\\ \\mathrm{J}=1.5\\ \\mathrm{J}$."
+    },
+    {
+      "number": 24,
+      "page": 21,
+      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u3_34_pq24.png}\n\nBlock A is initially held at rest on a horizontal table and is connected to a horizontal ideal spring that is fixed to a wall. The spring is initially at its relaxed length. Block A is connected to Block B by a string passing over a pulley, as shown. There is friction between Block A and the table. When Block A is released, Block B moves downward, and Block A moves to the right along the surface of the table until the system returns to rest. How do the mechanical energies of the two-block-spring system and the two-block-spring-Earth system change from when Block A is held at rest to when the blocks return to rest?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq24.png",
+          "rel": "media/ap1_u3_34_pq24.png",
+          "width": 0.4
+        }
+      ],
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "",
+          "Two-Block-Spring System",
+          "Two-Block-Spring-Earth System"
+        ],
+        "rows": [
+          [
+            "A",
+            "Increases",
+            "Decreases"
+          ],
+          [
+            "B",
+            "Decreases",
+            "Increases"
+          ],
+          [
+            "C",
+            "Remains Constant",
+            "Decreases"
+          ],
+          [
+            "D",
+            "Remains Constant",
+            "Remains Constant"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The two-block-spring system initially has zero kinetic energy and has zero kinetic energy again when the system comes to rest, but when the system comes to rest again the spring is now stretched, so there is added potential energy and a net increase in mechanical energy. Earth has done positive work on the two-block-spring system, transferring energy into the system in the form of spring potential energy. When Earth is included in the system, there is a loss of mechanical energy because friction with the table transfers energy out of the system."
+    },
+    {
+      "number": 25,
+      "page": 22,
+      "stem": "While traveling in its elliptical orbit around the Sun, Mars gains speed during the part of the orbit where it is getting closer to the Sun. Which of the following can be used to explain this gain in speed?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "As Mars gets closer to the Sun, the Mars-Sun system loses potential energy and Mars gains kinetic energy."
+        },
+        {
+          "label": "B",
+          "text": "A component of the gravitational force exerted on Mars is perpendicular to the direction of motion, causing an acceleration and hence a gain in speed along that direction."
+        },
+        {
+          "label": "C",
+          "text": "The torque exerted on Mars by the Sun during this segment of the orbit increases the Mars-Sun system's angular momentum."
+        },
+        {
+          "label": "D",
+          "text": "The centripetal force exerted on Mars is greater than the gravitational force during this segment of the orbit, causing Mars to gain speed as it gets closer to the Sun."
+        }
+      ],
+      "answer": "A",
+      "solution": "Gravity is the only force acting on Mars and it is a conservative force, so the mechanical energy of the Mars-Sun system is conserved. As Mars moves closer to the Sun, the gravitational potential energy of the system decreases and that energy is converted into kinetic energy, so Mars speeds up. During this part of the orbit the gravitational force has a component in the direction of the motion that does positive work on Mars, so the force is not perpendicular to the velocity. Because the gravitational force is directed toward the Sun, it exerts no torque about the Sun and the angular momentum of the system does not change."
+    },
+    {
+      "number": 26,
+      "page": 23,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u3_34_pq26.png}\n\nA student conducts an experiment in which an object is released from rest and falls to the floor. In the experiment, frictional forces CANNOT be neglected. The student uses experimental data to create two graphs. Figure 1 is a graph of kinetic energy of the object as a function of time. Figure 2 is a graph of the object-Earth system's gravitational potential energy as a function of time. How should the student use one or both graphs to determine how much the total mechanical energy changes after 5 s?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq26.png",
+          "rel": "media/ap1_u3_34_pq26.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Calculate the magnitude of the difference between the final kinetic energy of the object and the final kinetic energy of the object by using the graph in Figure 1."
+        },
+        {
+          "label": "B",
+          "text": "Calculate the magnitude of the difference between the final gravitational potential energy of the system and the initial gravitational potential energy of the system by using the graph in Figure 2."
+        },
+        {
+          "label": "C",
+          "text": "Calculate the magnitude of the difference between the final kinetic energy of the object found from the graph in Figure 1 and the final gravitational potential energy of the object-Earth system found from the graph in Figure 2."
+        },
+        {
+          "label": "D",
+          "text": "Calculate the magnitude of the difference between the final kinetic energy of the object found from the graph in Figure 1 and the initial gravitational potential energy of the object-Earth system found from the graph in Figure 2."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The final kinetic energy of the object represents the final total mechanical energy of the system. The initial gravitational potential energy of the object-Earth system represents the initial total mechanical energy of the system. The magnitude of the difference between these two values represents how much the total mechanical energy of the system changed after 5 s. Furthermore, this also represents how much mechanical energy of the system is removed from frictional forces."
+    },
+    {
+      "number": 27,
+      "page": 24,
+      "stem": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u3_34_pq27.png}\n\nThe figure above shows the paths of two stars of equal mass as they orbit their common center of mass. The positions of the stars at four different times are labeled in the figure. At which of the positions do the stars have their greatest speed?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq27.png",
+          "rel": "media/ap1_u3_34_pq27.png",
+          "width": 0.26
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Position 2 only"
+        },
+        {
+          "label": "B",
+          "text": "Position 4 only"
+        },
+        {
+          "label": "C",
+          "text": "Positions 1 and 3 only"
+        },
+        {
+          "label": "D",
+          "text": "All of the positions, since the stars move with constant speed"
+        }
+      ],
+      "answer": "B",
+      "solution": "Each star moves along its elliptical path with the center of mass at a focus, so the two stars are closest together at position 4, where the gravitational force between them is greatest and the potential energy of the two-star system is lowest. The mechanical energy of the system is conserved, so the kinetic energy, and therefore the speed, is greatest where the potential energy is lowest — at position 4. At positions 1 and 3 the stars are farthest apart, so their speeds are the smallest."
+    },
+    {
+      "number": 28,
+      "page": 25,
+      "stem": "\\includegraphics[width=0.59\\linewidth]{media/ap1_u3_34_pq28.png}\n\nA student conducts an experiment in which an object is released from rest above a motion detector so that data can be collected about the object's motion as the object falls to the ground. The experiment is conducted near Earth's surface. All frictional forces are considered to be negligible unless otherwise stated.\n\nThe student collects the data necessary to graph the object's kinetic energy as a function of time, as shown. Which of the following graphs represents the sum of the kinetic energy $K$ and gravitational potential energy $U_{g}$ of the object-Earth system as a function of time?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq28.png",
+          "rel": "media/ap1_u3_34_pq28.png",
+          "width": 0.59
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u3_34_pq28a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u3_34_pq28b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u3_34_pq28c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u3_34_pq28d.png}"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The sum of the kinetic energy of the object as it falls and the gravitational potential energy of the object-Earth system is the same as the object-Earth system's total mechanical energy. Since frictional forces are considered to be negligible, no external forces do work on the system, which means that the total mechanical energy of the system should remain constant."
+    },
+    {
+      "number": 29,
+      "page": 27,
+      "stem": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u3_34_pq29.png}\n\nAn amusement park ride consists of a large vertical wheel of radius $R$ that rotates counterclockwise on a horizontal axis through its center, as shown above. The cars on the wheel move at a constant speed $v$. Points A and D represent the position of a car at the highest and lowest point of the ride, respectively. A person of weight $F_{g}$ sits upright on a seat in one of the cars. As the seat passes point A, the seat exerts a normal force with magnitude $0.8F_{g}$ on the person. While passing point A, the person releases a small rock of mass $m$, which falls to the ground without hitting anything.\n\nThe kinetic energy of the rock when it is at the same height as point D is most nearly",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq29.png",
+          "rel": "media/ap1_u3_34_pq29.png",
+          "width": 0.28
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{1}{2}mv^{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{1}{2}(2mgR)$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{1}{2}(4mgR)$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{1}{2}m(v^{2}+4gR)$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The rock is released at point A and has the same speed $v$ as the person when released. The kinetic energy will then increase by an amount equal to the decrease in potential energy of the rock-Earth system, $mg\\Delta y=mg(2R)$ or $2mgR$. Adding this to the initial kinetic energy of $\\frac{1}{2}mv^{2}$ gives a kinetic energy of $\\frac{1}{2}mv^{2}+2mgR=\\frac{1}{2}m(v^{2}+4gR)$. Alternatively, the kinematics equation $v_{y}^{2}=v_{y0}^{2}+2a_{y}(y-y_{0})$ can be applied to the rock's vertical motion, with downward taken as the positive direction, to find $v_{y}^{2}=0+2g(2R)=4gR$. Since $v_{x}=v$, the kinetic energy of the rock when it is at the same height as point D is $\\frac{1}{2}m(v_{x}^{2}+v_{y}^{2})=\\frac{1}{2}m(v^{2}+4gR)$."
+    },
+    {
+      "number": 30,
+      "page": 28,
+      "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u3_34_pq30.png}\n\nA box of mass $m$ is initially at rest at the top of a ramp that is at an angle $\\theta$ with the horizontal. The block is at a height $h$ and length $L$ from the bottom of the ramp. The block is released and slides down the ramp. The coefficient of kinetic friction between the block and the ramp is $\\mu$.\n\nWhat is the kinetic energy of the box at the bottom of the ramp?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq30.png",
+          "rel": "media/ap1_u3_34_pq30.png",
+          "width": 0.33
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$mgh$"
+        },
+        {
+          "label": "B",
+          "text": "$\\mu mgL\\cos\\theta$"
+        },
+        {
+          "label": "C",
+          "text": "$mgh-\\mu mgL\\cos\\theta$"
+        },
+        {
+          "label": "D",
+          "text": "$mgL-\\mu mgh\\cos\\theta$"
+        }
+      ],
+      "answer": "C",
+      "solution": "The block starts from rest, so its initial kinetic energy is zero. As the block slides a distance $L$ down the ramp, the gravitational potential energy changes by $-mgh$, and the normal force is $mg\\cos\\theta$, so kinetic friction does work $-\\mu F_{N}L=-\\mu mgL\\cos\\theta$. Applying the work-energy theorem, the kinetic energy at the bottom of the ramp is $K=mgh-\\mu mgL\\cos\\theta$."
+    },
+    {
+      "number": 31,
+      "page": 28,
+      "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u3_34_pq31.png}\n\nA rock of mass $m$ is thrown horizontally off a building from a height $h$, as shown above. The speed of the rock as it leaves the thrower's hand at the edge of the building is $v_{0}$.\n\nWhat is the kinetic energy of the rock just before it hits the ground?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq31.png",
+          "rel": "media/ap1_u3_34_pq31.png",
+          "width": 0.39
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$mgh$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{1}{2}mv_{0}^{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{1}{2}mv_{0}^{2}-mgh$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{1}{2}mv_{0}^{2}+mgh$"
+        },
+        {
+          "label": "E",
+          "text": "$mgh-\\frac{1}{2}mv_{0}^{2}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "The rock leaves the building with horizontal speed $v_{0}$ and falls a vertical distance $h$, so the gravitational potential energy of the rock-Earth system decreases by $mgh$ and the kinetic energy of the rock increases by the same amount. Its kinetic energy just before it hits the ground is therefore $\\frac{1}{2}mv_{0}^{2}+mgh$."
+    },
+    {
+      "number": 32,
+      "page": 29,
+      "stem": "\\includegraphics[width=0.3\\linewidth]{media/ap1_u3_34_pq32.png}\n\nThe graph above shows the potential energy $U$ of a system as one object in the system moves along the $x$-axis and the rest of the system does not move. Six evenly-spaced points along the $x$-axis are labeled. At point H, the object is moving in the positive $x$-direction and the mechanical energy of the system is 5.0 J. As the object moves, no energy enters or leaves the system.\n\nWhat is the kinetic energy of the object at point K?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq32.png",
+          "rel": "media/ap1_u3_34_pq32.png",
+          "width": 0.3
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "5 J"
+        },
+        {
+          "label": "B",
+          "text": "4 J"
+        },
+        {
+          "label": "C",
+          "text": "3 J"
+        },
+        {
+          "label": "D",
+          "text": "2 J"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The total mechanical energy of the system, which is 5 J, is the sum of the system's potential energy and the kinetic energies of all objects in the system. Since the object that moves along the $x$-axis is the only moving object in the system, it is the only contributor to the system's kinetic energy. According to the graph, the system's potential energy is 2 J at point K and so the object must have a kinetic energy of 3 J, for a total system mechanical energy of 5 J."
+    },
+    {
+      "number": 33,
+      "page": 30,
+      "stem": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u3_34_pq33.png}\n\nA 2 kg object is released from rest near and above Earth's surface such that the object-Earth system's gravitational potential energy as a function of time is shown in the graph. Which of the following graphs represents the kinetic energy of the object as a function of time? Assume all frictional forces are considered to be negligible.",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq33.png",
+          "rel": "media/ap1_u3_34_pq33.png",
+          "width": 0.46
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u3_34_pq33a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u3_34_pq33b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u3_34_pq33c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u3_34_pq33d.png}"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. At all points, the total mechanical energy of the block-Earth system should remain constant since the system is considered to be a closed system. Therefore, the gravitational potential energy of the block-Earth system plus the kinetic energy of the block should always equal 10,000 J. This value also represents the initial gravitational potential energy of the block-Earth system, which is the mechanical energy of the system. This graph, at all points, shows how the kinetic energy of the block changes as a result of the change in gravitational potential energy of the system as the block falls toward Earth's surface."
+    },
+    {
+      "number": 34,
+      "page": 31,
+      "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u3_34_pq34.png}\n\nConsider a system of two objects and Earth. Object X and object Y are held together by a light string as shown in the figure. $M_{Y}$ is larger than $M_{X}$. The two-object system is released from rest in the orientation shown in the figure at a height $H$ above Earth's surface. The change in the kinetic energy of the system from when it is released to the instant it hits the ground is most nearly",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq34.png",
+          "rel": "media/ap1_u3_34_pq34.png",
+          "width": 0.42
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$M_{Y}gH$"
+        },
+        {
+          "label": "B",
+          "text": "$M_{X}gH$"
+        },
+        {
+          "label": "C",
+          "text": "$(M_{Y}-M_{X})gH$"
+        },
+        {
+          "label": "D",
+          "text": "$(M_{Y}+M_{X})gH$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. By the work-energy theorem, the change in the kinetic energy of the system is equal to the negative change of the gravitational potential energy of the system. In other words, the initial gravitational potential energy of the Object X-Object Y-Earth system is equal to the change in kinetic energy of the Object X-Object Y system because the system does not have initial kinetic energy. An application of the law of the conservation of energy can be applied to determine how the kinetic energy of the two-object system changes as a result of the work done by Earth's gravitational field.\n\n$E_{0} = E_{f}$\n\n$U_{gX0} + U_{gY0} + K_{X0} + K_{Y0} = U_{gXf} + U_{gYf} + K_{Xf} + K_{Yf}$\n\n$\\Delta K_{\\mathrm{system}} = U_{gX0} + U_{gY0} - U_{gXf} - U_{gYf}$\n\n$\\Delta K_{\\mathrm{system}} = -\\Delta U_{g\\,\\mathrm{system}}$\n\n$\\Delta K_{\\mathrm{system}} = -(M_{X} + M_{Y})g\\Delta y$\n\n$\\Delta K_{\\mathrm{system}} = -(M_{X} + M_{Y})g(-H)$\n\n$\\Delta K_{\\mathrm{system}} = (M_{Y} + M_{X})gH$"
+    },
+    {
+      "number": 35,
+      "page": 32,
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u3_34_pq35.png}\n\nA block of mass $m$ is launched by a spring of negligible mass along a horizontal surface of negligible friction. The spring constant of the spring is $k$. The spring is initially compressed a distance $x_{0}$. The block is released from rest. Some time after the block is released and travels in the direction shown in the figure, the spring compression is $x_{f}$. Which of the following mathematical calculations can a student use to determine the speed $v_{f}$ of the block at this new position?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq35.png",
+          "rel": "media/ap1_u3_34_pq35.png",
+          "width": 0.35
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{1}{2}kx_{0}^{2} = \\frac{1}{2}mv_{f}^{2}$. Solve for $v_{f}$."
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{1}{2}kx_{0}^{2} = \\frac{1}{2}kx_{f}^{2} + \\frac{1}{2}mv_{f}^{2}$. Solve for $v_{f}$."
+        },
+        {
+          "label": "C",
+          "text": "$F_{\\parallel}d = \\frac{1}{2}m\\Delta v^{2}$ and $F_{\\parallel} = kx_{0}$. Solve for $\\Delta v$."
+        },
+        {
+          "label": "D",
+          "text": "$Fd\\cos\\theta = \\frac{1}{2}m\\Delta v^{2}$ and $F = kx_{0}$. Solve for $\\Delta v$."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. All quantities are known to solve for the speed of the block. Both sides of the equation account for the total mechanical energy that is contained in the block-spring system in both locations that are shown in the figure."
+    },
+    {
+      "number": 36,
+      "page": 33,
+      "stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u3_34_pq36.png}\n\nA block of mass $m$ slides with speed $v$ along a frictionless, horizontal surface toward an unstretched spring attached to a wall, as shown above. The block compresses the spring a maximum distance $\\Delta x$. Which of the following values of block mass and initial speed would result in the same maximum compression distance $\\Delta x$ for the spring?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq36.png",
+          "rel": "media/ap1_u3_34_pq36.png",
+          "width": 0.32
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Block Mass",
+        "Initial Speed"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$2m$",
+          "text2": "$v/4$"
+        },
+        {
+          "label": "B",
+          "text": "$2m$",
+          "text2": "$2v$"
+        },
+        {
+          "label": "C",
+          "text": "$4m$",
+          "text2": "$v/4$"
+        },
+        {
+          "label": "D",
+          "text": "$4m$",
+          "text2": "$v/2$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. As the spring compresses, the block's kinetic energy converts into the elastic potential energy stored in the spring. So, the distance by which the spring compresses is determined by the block's initial kinetic energy, $K = \\frac{1}{2}mv^{2}$. If the mass and speed are changed to $4m$ and $\\frac{v}{2}$, respectively, then the kinetic energy of the block would be $\\frac{1}{2}(4m)\\left(\\frac{v}{2}\\right)^{2} = \\frac{1}{2}mv^{2} = K$."
+    },
+    {
+      "number": 37,
+      "page": 34,
+      "stem": "\\includegraphics[width=0.5\\linewidth]{media/ap1_u3_34_pq37.png}\n\nA 50 kg athlete running at speed $v$ grabs a light rope that hangs from a 10-meter-high platform and swings to a maximum of 1.8 m above the ground. Later, a 100 kg athlete, running at the same speed, grabs a similar rope hanging from a 5-meter-high platform. What is the maximum height to which the 100 kg athlete swings?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq37.png",
+          "rel": "media/ap1_u3_34_pq37.png",
+          "width": 0.5
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.9 m"
+        },
+        {
+          "label": "B",
+          "text": "1.8 m"
+        },
+        {
+          "label": "C",
+          "text": "2.5 m"
+        },
+        {
+          "label": "D",
+          "text": "3.6 m"
+        }
+      ],
+      "answer": "B",
+      "solution": "The rope is light and does no work on the athlete, so the mechanical energy of the athlete-Earth system is conserved during the swing. At the highest point all of the athlete's initial kinetic energy has become gravitational potential energy, $\\frac{1}{2}mv^{2} = mgh$, so $h = \\frac{v^{2}}{2g}$. The mass cancels out, which means that the height gained depends only on the running speed. The second athlete runs at the same speed, so the greater mass and the lower platform (and hence the shorter rope) make no difference and the athlete also rises 1.8 m."
+    },
+    {
+      "number": 38,
+      "page": 35,
+      "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u3_34_pq38.png}\n\nAn athlete with mass $m$ running at speed $v$ grabs a light rope that hangs from a ceiling of height $H$ and swings to a maximum height of $h_{1}$. In another room with a lower ceiling of height $H/2$, a second athlete with mass $2m$ running at the same speed $v$ grabs a light rope hanging from the ceiling and swings to a maximum height of $h_{2}$. How does the maximum height reached by the two athletes compare, and why?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq38.png",
+          "rel": "media/ap1_u3_34_pq38.png",
+          "width": 0.51
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The first athlete reaches a greater height, because this athlete swings on a longer rope."
+        },
+        {
+          "label": "B",
+          "text": "The second athlete reaches a greater height, because this athlete has a greater mass."
+        },
+        {
+          "label": "C",
+          "text": "The two athletes reach the same height, because the effect of the rope length offsets the effect of the athletes' masses."
+        },
+        {
+          "label": "D",
+          "text": "The two athletes reach the same height, because the athletes run with the same speed."
+        }
+      ],
+      "answer": "D",
+      "solution": "No nonconservative forces do work on either athlete, so the mechanical energy of each athlete-Earth system is conserved: $\\frac{1}{2}mv^{2} = mgh$ and therefore $h = \\frac{v^{2}}{2g}$. The mass cancels out of the result, and a rope of different length changes only the shape of the path, not the height the athlete can rise. Since both athletes run at the same speed, they rise through the same height, so the answer is D."
+    },
+    {
+      "number": 39,
+      "page": 36,
+      "stem": "\\includegraphics[width=0.57\\linewidth]{media/ap1_u3_34_pq39.png}\n\nA block on a level surface is attached to one end of a spring, as shown in the figure above. The other end of the spring is attached to a wall. There is friction between the block and the surface. A person displaces the block from its equilibrium position and releases it. Which of the following shows the mechanical energy $E$ as a function of time $t$ for the system that includes only the block and the system that includes the block and spring?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq39.png",
+          "rel": "media/ap1_u3_34_pq39.png",
+          "width": 0.57
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u3_34_pq39a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u3_34_pq39b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u3_34_pq39c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u3_34_pq39d.png}"
+        }
+      ],
+      "answer": "D",
+      "solution": "This option is correct. The mechanical energy of the block is composed of the kinetic energy of the block only. The kinetic energy is a function of $v^{2}$ and will oscillate. The mechanical energy of the block and spring system is composed of the kinetic energy of the block and spring potential energy. While each of those values will oscillate with time, their combination will not oscillate. However, friction between the block and surface will result in the system losing mechanical energy, therefore both the energy of the block and the energy of the system will decrease."
+    },
+    {
+      "number": 40,
+      "page": 38,
+      "stem": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u3_34_pq40.png}\n\nA planet is in an elliptical orbit around a star, as shown above. Which of the following best represents the mechanical energy $E_{\\mathrm{planet}}$ of just the planet and the mechanical energy $E_{\\mathrm{star-planet}}$ of the star-planet system as functions of time for one complete orbit?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq40.png",
+          "rel": "media/ap1_u3_34_pq40.png",
+          "width": 0.34
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.82\\linewidth]{media/ap1_u3_34_pq40a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.82\\linewidth]{media/ap1_u3_34_pq40b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.82\\linewidth]{media/ap1_u3_34_pq40c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.84\\linewidth]{media/ap1_u3_34_pq40d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "The star-planet system is a closed system, so its total mechanical energy is constant for the whole orbit. The mechanical energy of the planet alone consists of its kinetic energy only, because the gravitational potential energy belongs to the star-planet system. The planet moves fastest at the point closest to the star and slowest at the farthest point, so its kinetic energy oscillates about a positive average value while the mechanical energy of the star-planet system stays constant at a negative value. Only choice C shows an oscillating $E_{\\mathrm{planet}}$ together with a constant $E_{\\mathrm{star-planet}}$."
+    },
+    {
+      "number": 41,
+      "page": 39,
+      "stem": "\\includegraphics[width=0.44\\linewidth]{media/ap1_u3_34_pq41.png}\n\nA conveyor belt ramp of length 7 m is inclined at $20^{\\circ}$ with respect to the horizontal and is used to move objects from one location to another location. When an object is placed on the conveyor belt, the object travels up the incline with a constant speed of 1.5 m/s. A motor is used to keep the conveyor belt moving. The mass of the objects that are placed on the conveyor belt are varied.\n\nFor the system that only includes the object, which of the following claims best describes what happens to the mechanical energy of the system while the object is moving from the bottom of the ramp to the top of the ramp?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq41.png",
+          "rel": "media/ap1_u3_34_pq41.png",
+          "width": 0.44
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The mechanical energy of the object increases because the gravitational potential energy increases as the object moves up the ramp."
+        },
+        {
+          "label": "B",
+          "text": "The mechanical energy of the object decreases because the force due to gravity from Earth does negative work on the object as it moves up the ramp."
+        },
+        {
+          "label": "C",
+          "text": "The mechanical energy of the object is constant because the kinetic energy of the object is constant."
+        },
+        {
+          "label": "D",
+          "text": "A determination of the change of the mechanical energy of the object cannot be made without knowing the power of the motor that is used to move the conveyor belt."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The speed of the object remains constant as it travels up the incline, so its kinetic energy must remain constant in this scenario. Earth is not part of this system, so there is no gravitational potential energy in it; the mechanical energy of the system that includes only the object is just its kinetic energy, which does not change. The work done by the motor and by gravity transfers energy into and out of the object in equal amounts."
+    },
+    {
+      "number": 42,
+      "page": 40,
+      "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u3_34_pq42.png}\n\nA person starting from rest at point 1 swings along a circular arc from a rope, as shown above. Point 2 is at a lower height than point 1. What is the trajectory of the person when the person lets go of the rope at Point 2?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq42.png",
+          "rel": "media/ap1_u3_34_pq42.png",
+          "width": 0.56
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.5\\linewidth]{media/ap1_u3_34_pq42a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.5\\linewidth]{media/ap1_u3_34_pq42b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.5\\linewidth]{media/ap1_u3_34_pq42c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.5\\linewidth]{media/ap1_u3_34_pq42d.png}"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. When the person lets go of the rope at point 2, the person has a velocity in the horizontal direction and a velocity in the vertical direction. The force due to gravity will not affect the person's horizontal velocity. However, the force due to gravity will affect the person's vertical velocity. Therefore, when the person lets go of the rope at point 2, the kinetic energy associated with the vertical component of the person's velocity will be converted into the gravitational potential energy of the person-Earth system when the person is at the maximum height after letting go of the rope. However, the kinetic energy associated with the horizontal motion of the person is not converted into the gravitational potential energy of the person-Earth system. Therefore, the person will not reach the same height as point 1 because not all of the kinetic energy of the person after letting go of the rope is converted back into the gravitational potential energy of the person-Earth system."
+    },
+    {
+      "number": 43,
+      "page": 41,
+      "stem": "\\includegraphics[width=0.4\\linewidth]{media/ap1_u3_34_pq43.png}\n\nA planet moves in an elliptical orbit around a star, as shown in the diagram. Which of the following is true as the planet moves from position 1 to position 2?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq43.png",
+          "rel": "media/ap1_u3_34_pq43.png",
+          "width": 0.4
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The planet loses kinetic energy due to negative gravitational work; thus, the total energy in the planet-star system decreases."
+        },
+        {
+          "label": "B",
+          "text": "The planet's kinetic energy increases due to positive gravitational work; thus, the total energy in the planet-star system increases."
+        },
+        {
+          "label": "C",
+          "text": "Kinetic energy decreases and gravitational potential energy increases, but the total energy in the planet-star system stays constant."
+        },
+        {
+          "label": "D",
+          "text": "Potential energy decreases and kinetic energy increases, but the total energy in the planet-star system stays constant."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The planet slows down as it moves from point 1 to point 2, so it loses kinetic energy. Gravitational potential energy, $U_{G} = -\\frac{Gm_{1}m_{2}}{r}$, is negative. As the planet moves from point 1 to point 2, the gravitational potential energy of the planet-star system becomes less negative, which means that the system gains gravitational potential energy."
+    },
+    {
+      "number": 44,
+      "page": 42,
+      "stem": "\\includegraphics[width=0.7\\linewidth]{media/ap1_u3_34_pq44.png}\n\nA block is held at rest against a compressed spring at point A at the top of a frictionless track of height $h$, as shown above. The block is released, loses contact with the spring at point B, and slides along the track until it passes point C, also at height $h$. How do the potential energy $U$ of the block-Earth system and the kinetic energy $K$ of the block at point C compare with those at point A?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq44.png",
+          "rel": "media/ap1_u3_34_pq44.png",
+          "width": 0.7
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Potential Energy of Block-Earth System",
+        "Kinetic Energy of Block"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$U_{C} = U_{A}$",
+          "text2": "$K_{C} = K_{A}$"
+        },
+        {
+          "label": "B",
+          "text": "$U_{C} = U_{A}$",
+          "text2": "$K_{C} > K_{A}$"
+        },
+        {
+          "label": "C",
+          "text": "$U_{C} > U_{A}$",
+          "text2": "$K_{C} = K_{A}$"
+        },
+        {
+          "label": "D",
+          "text": "$U_{C} > U_{A}$",
+          "text2": "$K_{C} > K_{A}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Points A and C are at the same height $h$ above the bottom of the track, so the gravitational potential energy of the block-Earth system is the same at both positions, $U_{C} = U_{A}$. The track is frictionless, so the mechanical energy of the block-Earth system is conserved after the block leaves the spring at point B: the elastic potential energy stored in the spring at point A has become kinetic energy by the time the block reaches point C. The block is therefore moving at C and at rest at A, so $K_{C} > K_{A}$."
+    },
+    {
+      "number": 45,
+      "page": 43,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u3_34_pq45.png}\n\nA child slides from rest down slides A and B shown above. The slides are the same height, and the coefficient of friction between the slides and the child is the same. Which of the following compares the change $\\Delta K$ in the kinetic energy of the child and the change $\\Delta U$ in the potential energy of the child-Earth system for the two slides?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq45.png",
+          "rel": "media/ap1_u3_34_pq45.png",
+          "width": 0.45
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\Delta K_{A} = \\Delta K_{B}$; $\\Delta U_{A} = \\Delta U_{B}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\Delta K_{A} < \\Delta K_{B}$; $\\Delta U_{A} > \\Delta U_{B}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\Delta K_{A} > \\Delta K_{B}$; $\\Delta U_{A} = \\Delta U_{B}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\Delta K_{A} > \\Delta K_{B}$; $\\Delta U_{A} > \\Delta U_{B}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "This option is correct. There is friction between the child and the slides, which is greater for slide B since the normal force is greater there. The displacement is also larger for slide B so it does more negative work. Therefore slide B will leave the child with a smaller amount of kinetic energy than slide A. The change in height of both slides is the same, leading to equal changes in potential energy for the system."
+    },
+    {
+      "number": 46,
+      "page": 43,
+      "stem": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u3_34_pq46.png}\n\nA 0.5 kg pendulum bob is raised to 1.0 m above the floor, as shown in the figure above. The bob is then released from rest. When the bob is 0.8 m above the floor, its speed is most nearly",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq46.png",
+          "rel": "media/ap1_u3_34_pq46.png",
+          "width": 0.23
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "5 m/s"
+        },
+        {
+          "label": "B",
+          "text": "4 m/s"
+        },
+        {
+          "label": "C",
+          "text": "2 m/s"
+        },
+        {
+          "label": "D",
+          "text": "1 m/s"
+        }
+      ],
+      "answer": "C",
+      "solution": "The pendulum bob-Earth system is conservative, so the kinetic energy the bob gains equals the gravitational potential energy the system loses: $\\frac{1}{2}mv^{2} = mg\\Delta y$, which gives $v = \\sqrt{2g\\Delta y}$. The bob falls $\\Delta y = 1.0\\ \\mathrm{m} - 0.8\\ \\mathrm{m} = 0.20\\ \\mathrm{m}$, so $v = \\sqrt{2(10\\ \\mathrm{m/s^{2}})(0.20\\ \\mathrm{m})} = 2.0\\ \\mathrm{m/s}$."
+    },
+    {
+      "number": 47,
+      "page": 44,
+      "stem": "\\includegraphics[width=0.72\\linewidth]{media/ap1_u3_34_pq47.png}\n\nA block of mass $M = 0.10\\ \\mathrm{kg}$ is attached to one end of a spring with spring constant $k = 100\\ \\mathrm{N/m}$. The other end of the spring is attached to a fixed wall. The block is pushed against the spring, compressing it a distance $x = 0.04\\ \\mathrm{m}$. The block is then released from rest, and the block-spring system travels along a horizontal, rough track. Data collected from a motion detector are used to create a graph of the kinetic energy $K$ and spring potential energy $U_{s}$ of the system as a function of the block's position as the spring expands. How can the student determine the amount of mechanical energy dissipated by friction as the spring expanded to its natural spring length?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq47.png",
+          "rel": "media/ap1_u3_34_pq47.png",
+          "width": 0.72
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Use $Fd$ with $F$ equal to the distance the spring is compressed. Then multiply the value by the spring constant of the spring. Then multiply this value by $d$ equal to the total displacement of the center of mass of the block."
+        },
+        {
+          "label": "B",
+          "text": "Subtract the final kinetic energy of the block-spring system from the initial spring potential energy stored within the block-spring system."
+        },
+        {
+          "label": "C",
+          "text": "Use $\\frac{1}{2}kx^{2}$ with $k$ equal to $100\\ \\mathrm{N/m}$ and $x$ equal to the maximum compression of the spring."
+        },
+        {
+          "label": "D",
+          "text": "Use the value of the kinetic energy of the block-spring system when the block is at a position of 0 m."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The initial spring potential energy stored in the block-spring system represents the initial total mechanical energy of the block-spring system. The final kinetic energy of the block-spring system represents the final total mechanical energy of the block-spring system. Since mechanical energy is converted into nonmechanical forms in this scenario, the magnitude of the difference in the two energies will represent the amount of mechanical energy removed from the system."
+    },
+    {
+      "number": 48,
+      "page": 45,
+      "stem": "\\includegraphics[width=0.44\\linewidth]{media/ap1_u3_34_pq48.png}\n\nA block of mass $M$ is at rest on a ramp that is inclined at an angle $\\theta$ with respect to the horizontal. Frictional forces are considered to be nonnegligible. The block is pushed against a spring and then held in place. The spring is compressed a distance of $x_{1}$, and the spring is not secured to the block. The block is then released from rest, travels up the incline, and comes to rest after traveling a distance $D$, as shown above. Which of the following claims correctly describes the energy of the system under consideration from when the block compressed the spring and when the block has traveled a distance $D$ along the incline? Select two answers.",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq48.png",
+          "rel": "media/ap1_u3_34_pq48.png",
+          "width": 0.44
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The mechanical energy of the system consisting of the spring increases by $\\frac{1}{2}kx_{1}^{2}$."
+        },
+        {
+          "label": "B",
+          "text": "The mechanical energy of the system consisting of the block does not change."
+        },
+        {
+          "label": "C",
+          "text": "The mechanical energy of the system consisting of the block and Earth increases by more than zero but less than $\\frac{1}{2}kx_{1}^{2}$."
+        },
+        {
+          "label": "D",
+          "text": "The mechanical energy of the system consisting of the spring, block, and Earth increases by $\\frac{1}{2}kx_{1}^{2}$."
+        }
+      ],
+      "answer": "B, C",
+      "solution": "Correct. When only the block is considered, it has an initial mechanical energy of zero because it is released from rest. The block comes to rest at its highest point along the incline, which means that it has a final mechanical energy of zero. Therefore, the mechanical energy of the block does not change.\n\nCorrect. If the reference level for zero gravitational potential energy of the block-Earth system is at the lowest point of the block's path up the incline, then the spring potential energy stored in the spring is converted into kinetic energy of the block after the spring is no longer compressed. As the block travels up the incline, some of its kinetic energy is lost due to the frictional force exerted on the block from the surface of the incline. Therefore, when the block reaches its maximum height above its initial position, the block-Earth system will have gravitational potential energy that is less than the initial spring potential energy."
+    },
+    {
+      "number": 49,
+      "page": 46,
+      "stem": "\\includegraphics[width=0.7\\linewidth]{media/ap1_u3_34_pq49.png}\n\nA planet orbits a star along an elliptical path, as shown in the figure above. How do the planet's kinetic energy and the total mechanical energy of the star-planet system change as the planet moves from point X to point Y?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq49.png",
+          "rel": "media/ap1_u3_34_pq49.png",
+          "width": 0.7
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Planet's Kinetic Energy",
+        "System's Total Mechanical Energy"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Increases",
+          "text2": "Remains the same"
+        },
+        {
+          "label": "B",
+          "text": "Increases",
+          "text2": "Increases"
+        },
+        {
+          "label": "C",
+          "text": "Decreases",
+          "text2": "Remains the same"
+        },
+        {
+          "label": "D",
+          "text": "Decreases",
+          "text2": "Decreases"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. As the planet moves from point X to point Y, a component of the force due to gravity between the star and the planet will be parallel to the planet's displacement, meaning the force due to gravity between the planet and the star does positive work on the planet, thus, according to the work-energy theorem, the planet's kinetic energy increases. Since there are no external forces doing work on the star-planet system, the system's total mechanical energy will remain constant."
+    },
+    {
+      "number": 50,
+      "page": 47,
+      "stem": "\\includegraphics[width=0.83\\linewidth]{media/ap1_u3_34_pq50.png}\n\nA block of mass 10 kg moves from position A to position B shown in the figure above. The speed of the block is 10 m/s at A and 4.0 m/s at B. The work done by friction on the block as it moves from A to B is most nearly",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq50.png",
+          "rel": "media/ap1_u3_34_pq50.png",
+          "width": 0.83
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "-280 J"
+        },
+        {
+          "label": "B",
+          "text": "-220 J"
+        },
+        {
+          "label": "C",
+          "text": "-200 J"
+        },
+        {
+          "label": "D",
+          "text": "0 J"
+        }
+      ],
+      "answer": "B",
+      "solution": "The work done by friction equals the change in the mechanical energy of the block-Earth system, $W_{f} = \\Delta K + \\Delta U$. With the lower level taken as zero for gravitational potential energy, point B is 2 m higher than point A, so $\\Delta U = mg\\Delta y = (10\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}})(2\\ \\mathrm{m}) = 200\\ \\mathrm{J}$ and $\\Delta K = \\frac{1}{2}m(v_{B}^{2} - v_{A}^{2}) = \\frac{1}{2}(10\\ \\mathrm{kg})\\left[(4.0\\ \\mathrm{m/s})^{2} - (10\\ \\mathrm{m/s})^{2}\\right] = -420\\ \\mathrm{J}$. Therefore $W_{f} = -420\\ \\mathrm{J} + 200\\ \\mathrm{J} = -220\\ \\mathrm{J}$."
+    },
+    {
+      "number": 51,
+      "page": 47,
+      "stem": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u3_34_pq51.png}\n\nThe pendulum shown in the figure above reaches a maximum height $h$ above the equilibrium position as it oscillates. Assuming friction and air resistance are negligible, which of the following is true about the total energy of the Earth-pendulum system as the pendulum oscillates?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq51.png",
+          "rel": "media/ap1_u3_34_pq51.png",
+          "width": 0.22
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "It is at a maximum when the pendulum is at its lowest position."
+        },
+        {
+          "label": "B",
+          "text": "It is at a maximum when the pendulum is at its maximum height $h$."
+        },
+        {
+          "label": "C",
+          "text": "It is constant throughout the pendulum's motion."
+        },
+        {
+          "label": "D",
+          "text": "It is at a minimum when the pendulum is somewhere between its lowest and highest positions."
+        }
+      ],
+      "answer": "C",
+      "solution": "With friction and air resistance negligible, no force outside the Earth-pendulum system does work on the system, so its total mechanical energy is conserved. The kinetic energy and the gravitational potential energy continually interchange, but their sum, the total energy of the system, has the same value at every point of the motion, so it is constant."
+    },
+    {
+      "number": 52,
+      "page": 48,
+      "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u3_34_pq52.png}\n\nA ball is suspended by a lightweight string, as shown in the figure above. The ball is displaced to position 1 and released. The four labeled positions are evenly spaced along the arc of the ball's motion. Between which adjacent pairs of positions is the change in kinetic energy of the ball greatest?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq52.png",
+          "rel": "media/ap1_u3_34_pq52.png",
+          "width": 0.27
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "1 and 2"
+        },
+        {
+          "label": "B",
+          "text": "2 and 3"
+        },
+        {
+          "label": "C",
+          "text": "3 and 4"
+        },
+        {
+          "label": "D",
+          "text": "The change is the same for all adjacent pairs."
+        }
+      ],
+      "answer": "A",
+      "solution": "This option is correct. Mechanical energy stays constant during the ball's swing. During each segment, the kinetic energy gained by the ball equals the gravitational potential energy lost by the ball/Earth system. Between 1 and 2, the ball loses the most height, and hence, the system loses the most gravitational potential energy ($\\Delta U_{\\mathrm{grav}} = mg\\Delta y$)."
+    },
+    {
+      "number": 53,
+      "page": 49,
+      "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u3_34_pq53.png}\n\nThe Atwood's machine shown consists of two blocks connected by a light string that passes over a pulley of negligible mass and negligible friction. The blocks are released from rest, and $m_{2}$ is greater than $m_{1}$. Assume that the reference line of zero gravitational potential energy is the floor. Which of the following best represents the total gravitational potential energy $U$ and total kinetic energy $K$ of the block-block-Earth system as a function of the height $h$ of block $m_{1}$?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq53.png",
+          "rel": "media/ap1_u3_34_pq53.png",
+          "width": 0.27
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u3_34_pq53a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u3_34_pq53b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u3_34_pq53c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u3_34_pq53d.png}"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The features of this graph are consistent with what happens to the gravitational potential energy $U$ and total kinetic energy $K$ of the block-block-Earth system as the blocks move:\n\n1. The sum of $U$ and $K$ remains the same, indicating that the total energy of the system does not change.\n\n2. $U$ is a linear function of $h$, consistent with the formula $U_{g} = mg\\Delta y$.\n\n3. When the block of mass $m_{2}$ reaches the floor, the block of mass $m_{1}$ will then be above the floor, so $U$ is always greater than zero."
+    },
+    {
+      "number": 54,
+      "page": 51,
+      "stem": "\\includegraphics[width=0.3\\linewidth]{media/ap1_u3_34_pq54.png}\n\nBlocks X and Y are connected by a string that passes over a pulley, as shown in the figure. Block Y has more mass than Block X. The string and pulley have negligible mass, and the pulley rotates with negligible friction. After the blocks are released from rest, what happens to the mechanical energy $E_{\\mathrm{mech}}$ of the system consisting of the two blocks and Earth?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq54.png",
+          "rel": "media/ap1_u3_34_pq54.png",
+          "width": 0.3
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$E_{\\mathrm{mech}}$ decreases."
+        },
+        {
+          "label": "B",
+          "text": "$E_{\\mathrm{mech}}$ remains constant."
+        },
+        {
+          "label": "C",
+          "text": "$E_{\\mathrm{mech}}$ increases."
+        },
+        {
+          "label": "D",
+          "text": "The change of $E_{\\mathrm{mech}}$ cannot be determined without knowing the ratio of the blocks' masses and their initial distances from Earth's surface."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Although the rope exerts an external force on each individual block, that force does positive work on block X (making it increase in speed). An equal amount of negative work is done on block Y (preventing it from speeding up as fast as it would if block X weren't present). Therefore, zero net work is done on the system. Furthermore, the rope exerts forces on the blocks that are internal to the system under consideration. Also, the negative change in the system's gravitational potential energy is equal to the change in the kinetic energy of the system. Since the system consists of Earth and the two blocks, there are no external forces from the environment outside of the system to change the internal mechanical energy of the system."
+    },
+    {
+      "number": 55,
+      "page": 52,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u3_34_pq55.png}\n\nBlock A is set on a rough horizontal table and is connected to a horizontal spring that is fixed to a wall, as shown. Block A is then also connected to hanging block B by a lightweight string that passes over an ideal pulley, as shown. The friction force exerted on block A by the table is not negligible. The blocks are initially held at rest so that the spring is not stretched. When the blocks are released, hanging block B moves downward and block A on the table moves to the right until the system comes again to rest. Let $E_{1}$ be the mechanical energy of the blocks-spring system, and let $E_{2}$ be the mechanical energy of the blocks-spring-Earth system. How do these two energies change from when the blocks are held at rest to when the blocks come to rest again?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq55.png",
+          "rel": "media/ap1_u3_34_pq55.png",
+          "width": 0.45
+        }
+      ],
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "",
+          "Blocks-Spring System",
+          "Blocks-Springs-Earth System"
+        ],
+        "rows": [
+          [
+            "A",
+            "Increases",
+            "Decreases"
+          ],
+          [
+            "B",
+            "Decreases",
+            "Increases"
+          ],
+          [
+            "C",
+            "Remains constant",
+            "Decreases"
+          ],
+          [
+            "D",
+            "Remains constant",
+            "Remains constant"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Initially the energy $E_{1}$ of the blocks-spring system is zero. The spring is not stretched, and the blocks are not moving so there is no spring potential energy, or kinetic energy. Since Earth is not part of the system there is no gravitational potential energy. The system is released and comes to rest again. At the time when the system again comes to rest, the spring is stretched, so there is spring potential energy stored in the system, but no kinetic energy because the system is again at rest. $E_{1}$ has increased.\n\nInitially the energy $E_{2}$ of the blocks-spring-Earth system includes only gravitational potential energy because the system is at rest and the spring is unstretched. After the system moves and again comes to rest, there is still zero kinetic energy. As block B is lowered and the spring stretches, the gravitational potential energy of the system decreases and there is non-zero spring energy. However, the total energy of the system must decrease because friction exerted on block A by the rough table dissipates some of the system's mechanical energy into thermal energy. $E_{2}$ decreases from when the blocks are held at rest to when they come to rest again."
+    },
+    {
+      "number": 56,
+      "page": 53,
+      "stem": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u3_34_pq56.png}\n\nTwo identical blocks are connected by a lightweight string that passes over a lightweight pulley that can rotate about its axle with negligible friction. The two-block system is released from rest and the blocks accelerate. Which of the following correctly relates the potential energy gained by the block 1-Earth system $|\\Delta U_{1}|$ to the potential energy lost by the block 2-Earth system $|\\Delta U_{2}|$ and provides correct evidence?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq56.png",
+          "rel": "media/ap1_u3_34_pq56.png",
+          "width": 0.48
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$|\\Delta U_{1}| = |\\Delta U_{2}|$, because both blocks travel the same distance."
+        },
+        {
+          "label": "B",
+          "text": "$|\\Delta U_{1}| = |\\Delta U_{2}|$, because both blocks gain the same amount of kinetic energy."
+        },
+        {
+          "label": "C",
+          "text": "$|\\Delta U_{1}| < |\\Delta U_{2}|$, because the two-block system gains kinetic energy."
+        },
+        {
+          "label": "D",
+          "text": "$|\\Delta U_{1}| < |\\Delta U_{2}|$, because the tension exerted on block 1 by the string is less than the tension exerted on block 2 by the string."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Initially, the system consisting of the two blocks and the earth is at rest and can be said to have some gravitational potential energy. The potential energy lost by the block 2-earth system has to be greater than the potential energy gained by the block 1-earth system because the height change of block 2 is greater than the height change of block 1, even though they travel the same distance. The difference in the change of gravitational potential energy for each block is converted into kinetic energy in the system."
+    },
+    {
+      "number": 57,
+      "page": 54,
+      "stem": "\\includegraphics[width=0.61\\linewidth]{media/ap1_u3_34_pq57.png}\n\nFigure 1 shows the kinetic energy as a function of time for a 2 kg object that is released from rest and falls toward Earth's surface. Figure 2 shows the kinetic energy as a function of time for a 5 kg object that is released from rest and falls toward Earth's surface. Both objects are released simultaneously from the same height. How much does the gravitational potential energy of the object-object-Earth system change from 0 s to 10 s?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq57.png",
+          "rel": "media/ap1_u3_34_pq57.png",
+          "width": 0.61
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "400 J"
+        },
+        {
+          "label": "B",
+          "text": "600 J"
+        },
+        {
+          "label": "C",
+          "text": "1000 J"
+        },
+        {
+          "label": "D",
+          "text": "1400 J"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The kinetic energy gained by the 2 kg object after it falls 10 s is equal to the original gravitational potential energy of the 2 kg object-Earth system. The kinetic energy gained by the 2 kg object is 400 J. The kinetic energy gained by the 5 kg object after it falls 10 s is equal to the original gravitational potential energy of the 5 kg object-Earth system. The kinetic energy gained by the 5 kg object is 1000 J. Therefore, the change in gravitational potential energy of the object-object-Earth system is the sum of the kinetic energy of both objects after they have fallen for 10 s."
+    },
+    {
+      "number": 58,
+      "page": 55,
+      "stem": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u3_34_pq58.png}\n\nA block of mass $m$ is at rest on top of a spring of spring constant $k$ as shown above. The block is then pushed down a distance $y$ below its initial position $y_{0}$ and released from rest. What is the block's kinetic energy when it first returns to position $y_{0}$?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq58.png",
+          "rel": "media/ap1_u3_34_pq58.png",
+          "width": 0.29
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$2mgy$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{1}{2}ky^{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{1}{2}ky^{2} + mgy$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{1}{2}ky^{2} - mgy$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Set gravitational potential energy of the mass-earth system to zero at $y_{0}$. At this point the spring is compressed a distance $d$, say. The elastic potential energy is hence $\\frac{1}{2}kd^{2}$ at $y_{0}$. When the mass and spring is compressed by an additional distance $y$, the gravitational potential energy is $-mgy$ and the elastic potential energy changes to $\\frac{1}{2}k(y + d)^{2}$. This energy is converted to gravitational potential energy 0, elastic potential energy $\\frac{1}{2}kd^{2}$ and kinetic energy $\\frac{1}{2}mv^{2}$ when returning to $y_{0}$:\n\n$-mgy + \\frac{1}{2}k(y + d)^{2} = 0 + \\frac{1}{2}kd^{2} + \\frac{1}{2}mv^{2}$\n\nExpanding the square, we get\n\n$-mgy + \\frac{1}{2}ky^{2} + kyd + \\frac{1}{2}kd^{2} = \\frac{1}{2}kd^{2} + \\frac{1}{2}mv^{2}$\n\nSimplification, using that at the loaded equilibrium $kd = mg$, we get $\\frac{1}{2}ky^{2} = \\frac{1}{2}mv^{2}$."
+    },
+    {
+      "number": 59,
+      "page": 56,
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u3_34_pq59.png}\n\nA cart is going around a circular loop, as shown in the figure. The cart moves with the smallest speed necessary to stay in contact with the loop to complete a circular path at point 1. What is the speed of the cart at point 2?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq59.png",
+          "rel": "media/ap1_u3_34_pq59.png",
+          "width": 0.35
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero"
+        },
+        {
+          "label": "B",
+          "text": "$\\sqrt{gR}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\sqrt{3gR}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\sqrt{5gR}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. At the top of the vertical circle, Newton's second law of motion may be applied in the case in which an object experiences a centripetal force to find the speed of the cart at the top of the circle when the normal force is considered to be zero because the cart has a minimum speed. The following steps can be used to find the speed of the cart:\n\n$\\Sigma F_{c} = ma_{c}$\n\n$F_{Ty} + mg = ma_{c}$\n\n$mg = ma_{c}$\n\n$g = a_{c}$\n\n$g = \\frac{v^{2}}{R}$\n\n$v = \\pm\\sqrt{gR}$\n\n$v = \\sqrt{gR}$\n\nTo find the speed of the cart at point 2, the conservation of energy can be applied, as shown, by using the following equation:\n\n$E_{0} = E_{f}$\n\n$U_{g0} + K_{0} = K_{f}$\n\n$2mgR + \\frac{1}{2}mgR = K_{f}$\n\n$\\frac{5}{2}mgR = K_{f}$\n\n$\\frac{5}{2}mgR = \\frac{1}{2}mv_{f2}^{2}$\n\n$5gR = v_{f2}^{2}$\n\n$v_{f2} = \\pm\\sqrt{5gR}$\n\n$v_{f2} = \\sqrt{5gR}$"
+    },
+    {
+      "number": 60,
+      "page": 58,
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u3_34_pq60.png}\n\nA 2 kg block is placed at the top of an incline and released from rest near Earth's surface and unknown distance $H$ above the ground. The angle $\\theta$ between the ground and the incline is also unknown. Frictional forces between the block and the incline are considered to be negligible. The block eventually slides to the bottom of the incline after 0.75 s. The block's velocity $v$ as a function of time $t$ is shown in the graph starting from the instant it is released. How could a student use the graph to determine the total energy of the block-Earth system?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq60.png",
+          "rel": "media/ap1_u3_34_pq60.png",
+          "width": 0.35
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Use $mgy_{0}$ with $m = 2\\ \\mathrm{kg}$ and $y_{0}$ equal to the area bound between the horizontal axis and the curve."
+        },
+        {
+          "label": "B",
+          "text": "Use $\\frac{1}{2}mv_{f}^{2}$ with $m = 2\\ \\mathrm{kg}$ and $v_{f}$ equal to the final velocity of the object that can be found from the graph."
+        },
+        {
+          "label": "C",
+          "text": "Use $Fd$ with $F$ equal to the normal force exerted on the block and $d$ equal to the area bound between the horizontal axis and the curve."
+        },
+        {
+          "label": "D",
+          "text": "The answer cannot be determined without knowing the initial height of the object above the ground."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. An application of the conservation of energy should be used.\n\n$E_{0} = E_{f}$\n\n$U_{g0} + U_{s0} + K_{0} + W_{\\mathrm{External}} = U_{gf} + U_{sf} + K_{f}$\n\n$U_{g0} = K_{f}$\n\n$E_{\\mathrm{Total}} = \\frac{1}{2}mv_{f}^{2}$\n\nWhen the block has reached the bottom of the ramp, the energy of the system is completely due to the block's kinetic energy, which is $\\frac{1}{2}mv_{f}^{2}$, where $m$ is 2 kg and $v_{f}$ can be read from the graph as 1.5 m/s."
+    },
+    {
+      "number": 61,
+      "page": 59,
+      "stem": "Refer to the following material to answer the group of questions.\n\nA student is observing an object of unknown mass that is oscillating horizontally at the end of an ideal spring. The student measures the object's period of oscillation with a stopwatch.\n\nWhile the object is continuously oscillating, the student determines the maximum speed of the object during two oscillations. The first speed is 3.5 m/s and the second speed is 2.7 m/s. Which of the following could account for the decrease in the object's maximum kinetic energy?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Energy was transferred from the object to the spring, which increased the maximum potential energy of the spring."
+        },
+        {
+          "label": "B",
+          "text": "Energy was transferred from the spring to the object, which decreased the maximum potential energy of the spring."
+        },
+        {
+          "label": "C",
+          "text": "As energy was transferred back and forth between the object and the spring, a greater average share of the energy became potential energy of the spring."
+        },
+        {
+          "label": "D",
+          "text": "The object-spring system lost energy to its surroundings."
+        }
+      ],
+      "answer": "D",
+      "solution": "This option is correct. For a system's energy to be lost it must be transferred out of the system, not within the system."
+    },
+    {
+      "number": 62,
+      "page": 60,
+      "stem": "\\includegraphics[width=0.63\\linewidth]{media/ap1_u3_34_pq62.png}\n\nRefer to the following material to give answers to the group of questions.\n\nThree identical blocks each take a different path from a height $h$ to the ground. Block A is released from rest and falls vertically. Block B is released from rest and slides down a frictionless incline. Block C is projected horizontally with an initial speed $v$.\n\nWhich block has the greatest speed just before hitting the ground?",
+      "images": [
+        {
+          "file": "ap1_u3_34_pq62.png",
+          "rel": "media/ap1_u3_34_pq62.png",
+          "width": 0.63
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "The blocks reach the ground with the same speed."
+        }
+      ],
+      "answer": "C",
+      "solution": "This option is correct. In all three cases, the same potential energy is lost and hence the same kinetic energy is gained. But block C, unlike A and B, starts with nonzero kinetic energy. This initial kinetic energy adds onto the kinetic energy it gains, giving C the biggest final kinetic energy and therefore the most speed."
+    }
+  ]
+}

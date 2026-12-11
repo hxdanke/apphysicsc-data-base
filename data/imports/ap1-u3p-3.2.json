@@ -1,0 +1,1150 @@
+{
+  "course": "ap1",
+  "topic": "3.2",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice3.2",
+    "title": "AP Physics 1 — MCQ Practice 3.2 (Scoring Guide)",
+    "file": "50425a6b-ecb6-41a2-99fa-ea68df83dcea_0ea134ef-4077-40aa-9bf7-d5d7d8a8b525_SG_MCQPractice3.2-20261209-073852-ff0cca2e-f246-463b-8760-0d2c75759c5c.pdf",
+    "pages": 33
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u3_32_pq1.png}\n\nA crate is on a horizontal frictionless surface. A force of magnitude $F$ is exerted on the crate at an angle $\\theta$ to the horizontal, as shown in the figure above, causing the crate to slide to the right. The surface exerts a normal force of magnitude $F_{N}$ on the crate. As the crate slides a distance $d$, it gains an amount of kinetic energy $\\Delta K$. While $F$ is kept constant, the angle $\\theta$ is now doubled but is still less than $90^{\\circ}$. Assume the crate remains in contact with the surface.\n\nAs the crate slides a distance $d$, how does the new gain in kinetic energy compare to $\\Delta K$?",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq1.png",
+          "rel": "media/ap1_u3_32_pq1.png",
+          "width": 0.33
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The new gain is greater than $\\Delta K$."
+        },
+        {
+          "label": "B",
+          "text": "The new gain is less than $\\Delta K$."
+        },
+        {
+          "label": "C",
+          "text": "The new gain is equal to $\\Delta K$."
+        },
+        {
+          "label": "D",
+          "text": "The new gain is greater or less than $\\Delta K$ depending on the value of $\\theta$."
+        }
+      ],
+      "answer": "B",
+      "solution": "This option is correct. An increase in the angle $\\theta$ results in a decrease in the horizontal component of the applied force, $F\\cos\\theta$. Less work is done on the crate over the same distance $d$, so by the work-energy theorem the gain in kinetic energy is less than $\\Delta K$."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "A student is asked to determine the work done on a block of wood when the block is pulled horizontally using an attached string. The student is supplied with a spring scale, a stopwatch, and a meterstick.\n\nWhich of the following graphical analysis techniques will allow the student to determine the work done on the block by the string?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Graphing the force as a function of time and calculating the slope"
+        },
+        {
+          "label": "B",
+          "text": "Graphing the force as a function of time and calculating the area under the curve"
+        },
+        {
+          "label": "C",
+          "text": "Graphing the force as a function of distance and calculating the slope"
+        },
+        {
+          "label": "D",
+          "text": "Graphing the force as a function of distance and calculating the area under the curve"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The work done by a force is $W=Fd\\cos\\theta$, and when the force varies with position the work equals the area under the force-versus-position graph, $W=\\int F\\,dx$. A graph of force as a function of distance whose area under the curve is calculated therefore gives the work done by the string on the block, while a force-versus-time graph would give information about impulse, not work."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "A student uses a spring scale to exert a horizontal force on a block, pulling the block over a smooth floor. The student repeats the procedure several times, each time pulling the block from rest through a distance of 1.0 m. For which of the following graphs of force as a function of distance will the block be moving the fastest at the end of the 1.0 m?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u3_32_pq3a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u3_32_pq3b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u3_32_pq3c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u3_32_pq3d.png}"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The block starts from rest in every trial and is pulled through the same 1.0 m, so its final speed is greatest in the trial in which the most work is done on it. The work done is the area under the force-versus-distance graph: choice A gives $3.0\\ \\mathrm{J}$, choice B gives $4.5\\ \\mathrm{J}$, choice C gives $3.0\\ \\mathrm{J}$, and choice D gives about $3.8\\ \\mathrm{J}$. The graph in choice B encloses the greatest area, so the block in that trial has the largest gain in kinetic energy and is moving the fastest at the end of the 1.0 m."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.81\\linewidth]{media/ap1_u3_32_pq4.png}\n\nThe graphs above show the magnitude $F$ of a force exerted on an object as a function of the object's position $x$ for two trials in an experiment. $W_{1}$ and $W_{2}$ are the work done on the object by force 1 and force 2, respectively. How do $W_{1}$ and $W_{2}$ compare, and why?",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq4.png",
+          "rel": "media/ap1_u3_32_pq4.png",
+          "width": 0.81
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$W_{1}>W_{2}$, because the maximum value of force 1 is greater than the maximum value of force 2."
+        },
+        {
+          "label": "B",
+          "text": "$W_{1}>W_{2}$, because the slope of force 1's graph increases, while the slope of force 2's graph decreases."
+        },
+        {
+          "label": "C",
+          "text": "$W_{1}<W_{2}$, because the average value of force 1 is smaller than the average value of force 2."
+        },
+        {
+          "label": "D",
+          "text": "$W_{1}<W_{2}$, because at the midpoint, $x=0.5\\ \\mathrm{m}$, the value of force 1 is less than the value of force 2."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The work done by each force is the area under its force-versus-position graph. Force 1 reaches a larger maximum value, but force 2 stays near its maximum over most of the interval, so the average value of force 1 is smaller than the average value of force 2 and the area under the force 2 graph is larger. Therefore $W_{1}<W_{2}$."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u3_32_pq5.png}\n\nA 1.0 kg block can slide along the frictionless track shown above. A student moves the block along the track so that the block has the same speed at point A, point B, and point C. The work done by the student on the block as it moves from A to C is most nearly",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq5.png",
+          "rel": "media/ap1_u3_32_pq5.png",
+          "width": 0.36
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "+28 J"
+        },
+        {
+          "label": "B",
+          "text": "+8 J"
+        },
+        {
+          "label": "C",
+          "text": "$-12$ J"
+        },
+        {
+          "label": "D",
+          "text": "$-20$ J"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The block has the same speed at point C as it has at point A, so the total work done on the block must be zero. Therefore the work done by the student on the block is the opposite of the work done by gravity on the block: $W_{\\mathrm{grav}}=mg\\Delta y=(1.0\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}})(2.0\\ \\mathrm{m}-0.8\\ \\mathrm{m})=12\\ \\mathrm{J}$. Therefore the work done by the student is $-12\\ \\mathrm{J}$."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u3_32_pq6.png}\n\nA cart is traveling in the positive direction with speed $v_{0}$ on a horizontal, frictionless track when it reaches position $x=0$. The graph above shows the net horizontal force exerted on the cart as a function of position between $x=0$ and $x=1\\ \\mathrm{m}$. The cart's speed at $x=1\\ \\mathrm{m}$ is $v_{f}$.\n\nHow does $v_{f}$ compare to $v_{0}$?",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq6.png",
+          "rel": "media/ap1_u3_32_pq6.png",
+          "width": 0.36
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$v_{f}>v_{0}$"
+        },
+        {
+          "label": "B",
+          "text": "$v_{f}=v_{0}$"
+        },
+        {
+          "label": "C",
+          "text": "$v_{f}<v_{0}$"
+        },
+        {
+          "label": "D",
+          "text": "The relationship cannot be determined without knowing the numerical value of $v_{0}$."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The area under the curve represents the work done on the cart. The total area from $x=0$ to $x=1\\ \\mathrm{m}$ is positive, resulting in a positive change in kinetic energy, so $v_{f}$ must be greater than $v_{0}$."
+    },
+    {
+      "number": 7,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u3_32_pq7.png}\n\nA cart is moving on a level track in the positive $x$-direction. A force acting parallel to the $x$-axis is exerted on the cart. The graph above shows the net force exerted on the cart as a function of displacement. As the cart travels from $x=0\\ \\mathrm{m}$ to $x=4\\ \\mathrm{m}$, what is the net change in the kinetic energy of the cart?",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq7.png",
+          "rel": "media/ap1_u3_32_pq7.png",
+          "width": 0.42
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "An increase of 20 J"
+        },
+        {
+          "label": "B",
+          "text": "An increase of 10 J"
+        },
+        {
+          "label": "C",
+          "text": "A decrease of 20 J"
+        },
+        {
+          "label": "D",
+          "text": "A decrease of 10 J"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The net change in kinetic energy equals the net work done on the cart, which is the area under the net-force-versus-displacement graph. From $x=0$ to $x=2\\ \\mathrm{m}$ the force is $+10\\ \\mathrm{N}$, giving $W=(10\\ \\mathrm{N})(2\\ \\mathrm{m})=20\\ \\mathrm{J}$, and from $x=2\\ \\mathrm{m}$ to $x=4\\ \\mathrm{m}$ the force is $-5\\ \\mathrm{N}$, giving $W=(-5\\ \\mathrm{N})(2\\ \\mathrm{m})=-10\\ \\mathrm{J}$. The net work is therefore $20\\ \\mathrm{J}-10\\ \\mathrm{J}=10\\ \\mathrm{J}$, so the kinetic energy increases by 10 J."
+    },
+    {
+      "number": 8,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u3_32_pq8.png}\n\nThe figure above shows the net force exerted on an object as a function of the position of the object. The object starts from rest at position $x=0\\ \\mathrm{m}$ and acquires a speed of 3.0 m/s after traveling a distance of 0.090 m. What is the mass of the object?",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq8.png",
+          "rel": "media/ap1_u3_32_pq8.png",
+          "width": 0.32
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.015 kg"
+        },
+        {
+          "label": "B",
+          "text": "0.030 kg"
+        },
+        {
+          "label": "C",
+          "text": "0.045 kg"
+        },
+        {
+          "label": "D",
+          "text": "0.060 kg"
+        }
+      ],
+      "answer": "B",
+      "solution": "This option is correct. The work-energy theorem is used by calculating the area under the line and equating it to the change in kinetic energy. The area under the line from $x=0$ to $x=0.090\\ \\mathrm{m}$ is $\\frac{1}{2}(0.090\\ \\mathrm{m})F_{\\mathrm{max}}$, and because the object starts from rest this area equals $\\frac{1}{2}mv^{2}$ with $v=3.0\\ \\mathrm{m/s}$. Solving for the mass gives $m=\\frac{(0.090\\ \\mathrm{m})F_{\\mathrm{max}}}{(3.0\\ \\mathrm{m/s})^{2}}$, which for the force shown in the graph gives $m=0.030\\ \\mathrm{kg}$."
+    },
+    {
+      "number": 9,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u3_32_pq9.png}\n\nA cart is constrained to move along a straight line. A varying net force along the direction of motion is exerted on the cart. The cart's velocity $v$ as a function of time $t$ is shown in the graph above. The five labeled points divide the graph into four sections.\n\nDuring some part of the motion, the work done on the cart is negative. What feature of the motion indicates this?",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq9.png",
+          "rel": "media/ap1_u3_32_pq9.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The speed is increasing."
+        },
+        {
+          "label": "B",
+          "text": "The speed is decreasing."
+        },
+        {
+          "label": "C",
+          "text": "The acceleration is positive."
+        },
+        {
+          "label": "D",
+          "text": "The acceleration is negative."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The work done on the cart equals its change in kinetic energy, $W_{\\mathrm{net}}=\\Delta K$. Negative work therefore means that the kinetic energy, and hence the speed, is decreasing. In the graph this is the section in which the magnitude of the velocity is getting smaller, so the feature of the motion that indicates negative work is that the speed is decreasing."
+    },
+    {
+      "number": 10,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.69\\linewidth]{media/ap1_u3_32_pq10.png}\n\nA box experiences a varying net force that changes its velocity. The graph shows the velocity of the box as a function of time.\n\nWhich of the following correctly describes the net work, $W_{\\mathrm{net}}$, done on the box for the given intervals of time?",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq10.png",
+          "rel": "media/ap1_u3_32_pq10.png",
+          "width": 0.69
+        }
+      ],
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "",
+          "Between 0 and $t_{1}$",
+          "Between $t_{1}$ and $t_{2}$",
+          "Between $t_{2}$ and $t_{3}$"
+        ],
+        "rows": [
+          [
+            "A",
+            "$W_{\\mathrm{net}}>0$",
+            "$W_{\\mathrm{net}}=0$",
+            "$W_{\\mathrm{net}}<0$"
+          ],
+          [
+            "B",
+            "$W_{\\mathrm{net}}=0$",
+            "$W_{\\mathrm{net}}>0$",
+            "$W_{\\mathrm{net}}>0$"
+          ],
+          [
+            "C",
+            "$W_{\\mathrm{net}}=0$",
+            "$W_{\\mathrm{net}}=0$",
+            "$W_{\\mathrm{net}}<0$"
+          ],
+          [
+            "D",
+            "$W_{\\mathrm{net}}>0$",
+            "$W_{\\mathrm{net}}>0$",
+            "$W_{\\mathrm{net}}>0$"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The net work done on the box is equal to the change in kinetic energy of the box: $W_{\\mathrm{net}}=\\Delta K=K-K_{0}=\\frac{1}{2}m(v^{2}-v_{0}^{2})$. Because kinetic energy is a scalar, it depends on the speed of the box and is independent of the direction of the box's velocity. Between 0 and $t_{1}$ the change in kinetic energy is zero because the initial and final speeds of the box are the same. Between $t_{1}$ and $t_{2}$ the speed of the box is constant, so the kinetic energy of the box remains constant and there is no net work done on the box. Between $t_{2}$ and $t_{3}$ the speed changes from $v$ to zero, which means that the kinetic energy decreases. Therefore negative work was done on the box during this time interval and $W_{\\mathrm{net}}<0$."
+    },
+    {
+      "number": 11,
+      "page": 10,
+      "stem": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u3_32_pq11.png}\n\nA force $F_{0}$ is applied continuously to a box initially at rest on a horizontal surface. The box slides with negligible friction for equal distances $d_{1}$ and $d_{2}$, as shown. How does the kinetic energy gained by the block over distance interval $d_{2}$, $\\Delta K_{2}$, compare to the kinetic energy gained over distance interval $d_{1}$, $\\Delta K_{1}$, and why?",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq11.png",
+          "rel": "media/ap1_u3_32_pq11.png",
+          "width": 0.48
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\Delta K_{2}=\\Delta K_{1}$, because the velocity increases by the same amount over intervals $d_{1}$ and $d_{2}$."
+        },
+        {
+          "label": "B",
+          "text": "$\\Delta K_{2}=\\Delta K_{1}$, because the applied force does the same work on the block over intervals $d_{1}$ and $d_{2}$."
+        },
+        {
+          "label": "C",
+          "text": "$\\Delta K_{2}>\\Delta K_{1}$, because the block is moving faster on average over interval $d_{2}$."
+        },
+        {
+          "label": "D",
+          "text": "$\\Delta K_{2}>\\Delta K_{1}$, because the rate of change of kinetic energy is greater over interval $d_{2}$."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The change in kinetic energy of the box is equal to the work done by the external force. In this situation the net external force is equal in both the first and the second section, and the distance traveled through each section is equal. Therefore equal work is done on the box and the change in the kinetic energy is also equal."
+    },
+    {
+      "number": 12,
+      "page": 11,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u3_32_pq12.png}\n\nA block is set on a table, where there is negligible friction between the block and the table. The block is connected to an identical hanging block by a lightweight string that passes over an ideal pulley as shown. When the blocks are released from rest, the two-block system gains kinetic energy because work is done on the system. Which type of force or forces make a nonzero contribution to the net work done on the two-block system?",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq12.png",
+          "rel": "media/ap1_u3_32_pq12.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Gravitational force only"
+        },
+        {
+          "label": "B",
+          "text": "Gravitational force and tension only"
+        },
+        {
+          "label": "C",
+          "text": "Gravitational force and normal force only"
+        },
+        {
+          "label": "D",
+          "text": "Gravitational force, tension, and normal force"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The normal force exerted by the table on the sliding block is exerted upwards, while the object slides to the right, so there is no work done by that force. The gravitational force exerted by Earth on the sliding block is also perpendicular to the motion of the sliding block, and so the gravitational force does no work on the sliding block. The force of tension is inside the system of two blocks, and so the net work done by tension on the two-block system is equal to zero. The only force that is doing work on the two-block system is the force of gravity exerted on the hanging block."
+    },
+    {
+      "number": 13,
+      "page": 12,
+      "stem": "An object of mass $m$ is initially at rest and free to move without friction in any direction in the $xy$-plane. A constant net force of magnitude $F$ directed in the $+x$ direction acts on the object for 1 s. Immediately thereafter a constant net force of the same magnitude $F$ directed in the $+y$ direction acts on the object for 1 s. After this, no forces act on the object.\n\nWhich of the following graphs best represents the kinetic energy $K$ of the object as a function of time?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.67\\linewidth]{media/ap1_u3_32_pq13a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.67\\linewidth]{media/ap1_u3_32_pq13b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.67\\linewidth]{media/ap1_u3_32_pq13c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u3_32_pq13d.png}"
+        },
+        {
+          "label": "E",
+          "text": "\\includegraphics[width=0.67\\linewidth]{media/ap1_u3_32_pq13e.png}"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. From $t=0$ to $t=1\\ \\mathrm{s}$ the object accelerates from rest in the $+x$ direction, so its kinetic energy increases as $K=\\frac{F^{2}}{2m}t^{2}$ and reaches $\\frac{F^{2}}{2m}$ at $t=1\\ \\mathrm{s}$. At that instant the force is redirected in the $+y$ direction, perpendicular to the velocity, so the power delivered to the object, $P=Fv\\cos\\theta$, is momentarily zero and the rise in kinetic energy flattens. From $t=1\\ \\mathrm{s}$ to $t=2\\ \\mathrm{s}$ the perpendicular force adds a $+y$ component to the velocity while the $+x$ component stays fixed, so the speed and the kinetic energy keep increasing, reaching $K=\\frac{F^{2}}{m}$ at $t=2\\ \\mathrm{s}$. After $t=2\\ \\mathrm{s}$ no force acts, so the kinetic energy stays constant. The graph in choice B shows this behaviour."
+    },
+    {
+      "number": 14,
+      "page": 15,
+      "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u3_32_pq14.png}\n\nA student is conducting an experiment to analyze the mechanical energy of a block-spring system. The student places a block of mass 2 kg on a horizontal surface and attaches the block to a horizontal spring of negligible mass and spring constant 100 N/m, as shown in the figure. There is negligible friction between the block and the horizontal surface. The other end of the spring is attached to a wall. The block-spring system is initially at the spring's equilibrium position.\n\n\\includegraphics[width=0.63\\linewidth]{media/ap1_u3_32_pq14b.png}\n\nBased on data collected from the experiment, the student creates the graph that shows the force exerted on the spring as a function of the distance the spring is compressed. How can the student use the data to experimentally determine the work done on the spring by the block?",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq14.png",
+          "rel": "media/ap1_u3_32_pq14.png",
+          "width": 0.3
+        },
+        {
+          "file": "ap1_u3_32_pq14b.png",
+          "rel": "media/ap1_u3_32_pq14b.png",
+          "width": 0.63
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Determine the slope of the line of best fit through the data from 0.0 m to 1.0 m."
+        },
+        {
+          "label": "B",
+          "text": "Determine the area bound by the line of best fit through the data and the horizontal axis from 0.0 m to 1.0 m."
+        },
+        {
+          "label": "C",
+          "text": "Use the maximum value of the force exerted on the spring and multiply that value by the maximum distance that the spring is compressed."
+        },
+        {
+          "label": "D",
+          "text": "This graph cannot be used to determine the work done by the block on the spring because the force exerted on the spring by the block is not constant."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The area bound by the curve and the horizontal axis of a force-versus-distance graph can be used to determine the work done on an object or the work done by an object."
+    },
+    {
+      "number": 15,
+      "page": 16,
+      "stem": "\\includegraphics[width=0.44\\linewidth]{media/ap1_u3_32_pq15.png}\n\nA conveyor belt ramp of length 7 m is inclined at $20^{\\circ}$ with respect to the horizontal and is used to move objects from one location to another location. When an object is placed on the conveyor belt, the object travels up the incline with a constant speed of 1.5 m/s. A motor is used to keep the conveyor belt moving. The mass of the objects that are placed on the conveyor belt are varied.\n\nSuppose the motor breaks and a person must push an object of mass 30 kg from the bottom of the incline to the top of the incline. The person can exert a force of 150 N on the object parallel to the incline. What is the approximate amount of work that the person does on the object to move it to the top of the incline? Assume that all frictional forces are negligible.",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq15.png",
+          "rel": "media/ap1_u3_32_pq15.png",
+          "width": 0.44
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0 J"
+        },
+        {
+          "label": "B",
+          "text": "1050 J"
+        },
+        {
+          "label": "C",
+          "text": "658 J"
+        },
+        {
+          "label": "D",
+          "text": "239 J"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The amount of work that the person does on the object can be found by applying the mathematical definition of work, $\\Delta E=W=F_{\\parallel}d$. $W_{\\mathrm{Person}}=(150\\ \\mathrm{N})(7\\ \\mathrm{m})$, so $W_{\\mathrm{Person}}=1050\\ \\mathrm{J}$."
+    },
+    {
+      "number": 16,
+      "page": 16,
+      "stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u3_32_pq16.png}\n\nA force $F$ is exerted on a 5 kg block to move it across a rough surface, as shown above. The magnitude of the force is initially 5 N, and the block moves at a constant velocity. While the block is moving, the force is instantaneously increased to 12 N. How much kinetic energy does the block now gain as it moves a distance of 2 m?",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq16.png",
+          "rel": "media/ap1_u3_32_pq16.png",
+          "width": 0.32
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "10 J"
+        },
+        {
+          "label": "B",
+          "text": "14 J"
+        },
+        {
+          "label": "C",
+          "text": "24 J"
+        },
+        {
+          "label": "D",
+          "text": "34 J"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. While the 5 N force acts the block moves at constant velocity, so the kinetic friction force is also 5 N. When the applied force is increased to 12 N the net force becomes $12\\ \\mathrm{N}-5\\ \\mathrm{N}=7\\ \\mathrm{N}$, and the work done by that net force over 2 m is $W=F_{\\mathrm{net}}d=(7\\ \\mathrm{N})(2\\ \\mathrm{m})=14\\ \\mathrm{J}$. By the work-energy theorem the block gains 14 J of kinetic energy."
+    },
+    {
+      "number": 17,
+      "page": 17,
+      "stem": "\\includegraphics[width=0.44\\linewidth]{media/ap1_u3_32_pq17.png}\n\nA student is asked to move a box from ground level to the top of a loading dock platform, as shown in the figures above. In Figure 1, the student pushes the box up an incline with negligible friction. In Figure 2, the student lifts the box straight up from ground level to the loading dock platform. In which case does the student do more work on the box, and why?",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq17.png",
+          "rel": "media/ap1_u3_32_pq17.png",
+          "width": 0.44
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Lifting the box straight up, because it requires a larger applied force to lift it straight up"
+        },
+        {
+          "label": "B",
+          "text": "Pushing the box up the incline, because the force is applied for a longer distance"
+        },
+        {
+          "label": "C",
+          "text": "Lifting the box straight up, because the incline acts as a simple machine and reduces the force required"
+        },
+        {
+          "label": "D",
+          "text": "Neither method, because the work is the same in both cases, since using the ramp decreases the force by the same factor that it increases the distance"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. In both cases the box is moved between the same two levels, so the work done on the box equals its change in gravitational potential energy, $W=mg\\Delta y$, which is the same for the two methods. The incline reduces the required force by the factor $\\sin\\theta$ and increases the distance by the same factor, so $Fd$ does not change and the work done is the same in both cases."
+    },
+    {
+      "number": 18,
+      "page": 18,
+      "stem": "A block of mass $M$ is sliding with an initial speed $v_{i}$ along a horizontal surface with negligible friction. A constant force of magnitude $F_{\\mathrm{A}}$ is exerted on the object at an upward angle of $60^{\\circ}$ from the horizontal, causing the object to speed up. If the block remains in contact with the floor, what is the change in the block's kinetic energy as it moves a horizontal distance $\\Delta x$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{1}{2}F_{\\mathrm{A}}\\Delta x$"
+        },
+        {
+          "label": "B",
+          "text": "$F_{\\mathrm{A}}\\Delta x$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{1}{2}Mv_{i}^{2}+\\frac{1}{2}F_{\\mathrm{A}}\\Delta x$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{1}{2}Mv_{i}^{2}+F_{\\mathrm{A}}\\Delta x$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The change in the block's kinetic energy is equal to the work done on the block, which can be determined as follows: $W=Fd\\cos\\theta=F_{\\mathrm{A}}(\\Delta x)\\cos 60^{\\circ}=F_{\\mathrm{A}}(\\Delta x)\\left(\\frac{1}{2}\\right)=\\frac{1}{2}F_{\\mathrm{A}}\\Delta x$."
+    },
+    {
+      "number": 19,
+      "page": 19,
+      "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u3_32_pq19.png}\n\nAn object of mass $m$ is attached to a spring on a frictionless inclined plane that makes an angle $\\theta$ with the horizontal, as shown above. The object is released from rest with the spring in its unstretched position. As the object moves on the plane, its displacement from the unstretched position is $x$.\n\nWhat is the magnitude of the work done by gravity as the object slides down the incline?",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq19.png",
+          "rel": "media/ap1_u3_32_pq19.png",
+          "width": 0.3
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$mgx\\sin\\theta$"
+        },
+        {
+          "label": "B",
+          "text": "$mgx\\cos\\theta$"
+        },
+        {
+          "label": "C",
+          "text": "$mgx\\sin\\theta\\cos\\theta$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{mgx}{\\sin\\theta}$"
+        },
+        {
+          "label": "E",
+          "text": "$\\frac{mgx}{\\cos\\theta}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The gravitational force on the object has magnitude $mg$ and points vertically downward. As the object slides a distance $x$ along the incline, its downward vertical displacement is $x\\sin\\theta$, so the work done by gravity is $W = F_{\\parallel}d = mgx\\sin\\theta$. The magnitude of the work is therefore $mgx\\sin\\theta$."
+    },
+    {
+      "number": 20,
+      "page": 19,
+      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u3_32_pq20.png}\n\nA block is released from rest and slides down a frictionless ramp inclined at $30^{\\circ}$ from the horizontal. When the block reaches the bottom, the block-Earth system has mechanical energy $E_{0}$. The experiment is repeated, but now horizontal and vertical forces of magnitude $F$ are exerted on the block while it slides, as shown above. When the block reaches the bottom, the mechanical energy of the block-Earth system",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq20.png",
+          "rel": "media/ap1_u3_32_pq20.png",
+          "width": 0.43
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "is greater than $E_{0}$"
+        },
+        {
+          "label": "B",
+          "text": "is equal to $E_{0}$"
+        },
+        {
+          "label": "C",
+          "text": "is less than $E_{0}$"
+        },
+        {
+          "label": "D",
+          "text": "cannot be determined without knowing $F$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. While the block slides a distance $L$ down the ramp, its horizontal displacement is $L\\cos 30^{\\circ}$ and its vertical displacement is $L\\sin 30^{\\circ}$. The horizontal force points along the horizontal part of the motion, so it does positive work $FL\\cos 30^{\\circ}$, while the upward vertical force does negative work $-FL\\sin 30^{\\circ}$. The total work done by the two forces is $FL(\\cos 30^{\\circ}-\\sin 30^{\\circ}) = FL(0.866-0.500)$, which is positive, so the mechanical energy of the block-Earth system at the bottom is greater than $E_{0}$."
+    },
+    {
+      "number": 21,
+      "page": 20,
+      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u3_32_pq21.png}\n\nA block is set on a rough horizontal table where frictional forces are not negligible. The block is pushed against a horizontal spring, and it is released at time $t = 0$. The spring pushes the block across the table. At time $t = t_{1}$, the block leaves the table. The block strikes the ground at time $t = t_{2}$. Which of the following describes the change in mechanical energy of the block-spring system for times $0 < t < t_{1}$ and $t_{1} < t < t_{2}$?",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq21.png",
+          "rel": "media/ap1_u3_32_pq21.png",
+          "width": 0.4
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "$0 < t < t_{1}$",
+        "$t_{1} < t < t_{2}$"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Stays the same",
+          "text2": "Stays the same"
+        },
+        {
+          "label": "B",
+          "text": "Increases",
+          "text2": "Decreases"
+        },
+        {
+          "label": "C",
+          "text": "Stays the same",
+          "text2": "Increases"
+        },
+        {
+          "label": "D",
+          "text": "Decreases",
+          "text2": "Increases"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. During the time $0 < t < t_{1}$ there are three forces exerted on the block-spring system: the normal force exerted by the table (which does no work since it is perpendicular to the motion of the system), the gravitational force (which does no work since it is perpendicular to the motion of the system), and the force of friction, which dissipates mechanical energy. At time $t = 0$ there is elastic potential energy stored in the spring. As the block moves forward, mechanical energy is dissipated by friction, and the mechanical energy of the block-spring system decreases.\n\nDuring time $t_{1} < t < t_{2}$ the box is no longer attached to the spring, and there is one net external force on the system, which is the force exerted by Earth on the block. During this time there is net work done on the block-spring system by the gravitational force, so the mechanical energy of the block-spring system increases."
+    },
+    {
+      "number": 22,
+      "page": 21,
+      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u3_32_pq22.png}\n\nA 2 kg box is pushed from rest across a horizontal surface where friction between the box and the surface is negligible. Students record the applied force at several equally spaced positions while pushing the box and create the graph shown. The change in momentum of the box is most nearly",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq22.png",
+          "rel": "media/ap1_u3_32_pq22.png",
+          "width": 0.43
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "2 kg⋅m/s"
+        },
+        {
+          "label": "B",
+          "text": "6 kg⋅m/s"
+        },
+        {
+          "label": "C",
+          "text": "12 kg⋅m/s"
+        },
+        {
+          "label": "D",
+          "text": "36 kg⋅m/s"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The area under a force graph as a function of displacement is equal to the work done on the box, which is equal to\n\n$W = Fd = \\frac{1}{2}(12\\ \\mathrm{N})(6\\ \\mathrm{m}) = 36\\ \\mathrm{N\\cdot m}$\n\nThere are no other forces doing work on the box, and the box was initially at rest, so the work calculated above is equal to the final kinetic energy of the box, and the final speed of the object after being pushed can be determined:\n\n$36\\ \\mathrm{N\\cdot m} = \\frac{1}{2}mv^{2} = \\frac{1}{2}(2\\ \\mathrm{kg})v^{2}$\n\n$v = 6\\ \\mathrm{m/s}$\n\nThe change in momentum of the box is equal to\n\n$\\Delta p = p_{f} - p_{i} = (2\\ \\mathrm{kg})(6\\ \\mathrm{m/s}) - (2\\ \\mathrm{kg})(0\\ \\mathrm{m/s}) = 12\\ \\mathrm{kg\\cdot m/s}$"
+    },
+    {
+      "number": 23,
+      "page": 22,
+      "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u3_32_pq23.png}\n\nThe graph above shows the potential energy $U$ of a system as one object in the system moves along the $x$-axis and the rest of the system does not move. Six evenly-spaced points along the $x$-axis are labeled. At point H, the object is moving in the positive $x$-direction and the mechanical energy of the system is 5.0 J. As the object moves, no energy enters or leaves the system.\n\nIn which segment does the net force exerted on the object have the greatest magnitude?",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq23.png",
+          "rel": "media/ap1_u3_32_pq23.png",
+          "width": 0.3
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "HI"
+        },
+        {
+          "label": "B",
+          "text": "IJ"
+        },
+        {
+          "label": "C",
+          "text": "JL"
+        },
+        {
+          "label": "D",
+          "text": "LM"
+        }
+      ],
+      "answer": "D",
+      "solution": "The change in the kinetic energy of the object is directly proportional to the net force exerted on the object, and equal in magnitude to the change in potential energy $U$ of the system. ($\\Delta E = F_{\\parallel}d$, and the distance $d$ is the same for any pair of adjacent points.) Therefore, the greatest net force occurs between adjacent points with the greatest magnitude of change in $U$. This interval is segment LM, where $U$ changes by 3 J."
+    },
+    {
+      "number": 24,
+      "page": 23,
+      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u3_32_pq24.png}\n\nAn object is moving in the positive $x$-direction while a net force directed along the $x$-axis is exerted on the object. The figure above shows the force as a function of position. What is the net work done on the object over the distance shown?",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq24.png",
+          "rel": "media/ap1_u3_32_pq24.png",
+          "width": 0.4
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{0}d$"
+        },
+        {
+          "label": "B",
+          "text": "$3F_{0}d/2$"
+        },
+        {
+          "label": "C",
+          "text": "$2F_{0}d$"
+        },
+        {
+          "label": "D",
+          "text": "$4F_{0}d$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The work done by the force is the area between the force-versus-position graph and the horizontal axis. From $x = 0$ to $x = d$ the force is constant at $F_{0}$, giving $F_{0}d$. From $x = d$ to $x = 2d$ the force decreases linearly from $F_{0}$ to zero, giving $\\frac{1}{2}F_{0}d$, and from $x = 2d$ to $x = 3d$ the force goes from zero to $-F_{0}$, giving $-\\frac{1}{2}F_{0}d$. The two triangular areas cancel, so the net work is $W = F_{0}d$."
+    },
+    {
+      "number": 25,
+      "page": 24,
+      "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u3_32_pq25.png}\n\nA person exerts an upward force on a box, as shown above. The box may be moving upward, downward, or not at all while the person exerts the upward force. For which of the following motions of the box is the work done by the person on the box correctly indicated?",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq25.png",
+          "rel": "media/ap1_u3_32_pq25.png",
+          "width": 0.24
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Motion of Box",
+        "Work Done by Person on Box"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "No motion",
+          "text2": "Positive"
+        },
+        {
+          "label": "B",
+          "text": "Upward with decreasing speed",
+          "text2": "Negative"
+        },
+        {
+          "label": "C",
+          "text": "Downward with constant speed",
+          "text2": "Zero"
+        },
+        {
+          "label": "D",
+          "text": "Downward with increasing speed",
+          "text2": "Negative"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The work done by a force is $W = Fd\\cos\\theta$, where $\\theta$ is the angle between the force and the displacement. The force the person exerts is upward, so it does positive work only when the box moves upward. If the box moves downward, the force and the displacement are in opposite directions and the work done by the person is negative. No motion means zero work, not positive work, and downward motion always gives negative work no matter how the speed changes, so zero work is impossible in the downward cases."
+    },
+    {
+      "number": 26,
+      "page": 25,
+      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u3_32_pq26.png}\n\nThree identical rocks are launched with identical speeds from the top of a platform of height $h_{0}$. The rocks are launched in the directions indicated above.\n\nRock 1, of mass $m$, reaches a maximum height $h_{\\mathrm{max}}$ after being launched. During the time between the instant rock 1 is launched from height $h_{0}$ and the instant it returns to height $h_{0}$, the work done on the rock by the gravitational force is",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq26.png",
+          "rel": "media/ap1_u3_32_pq26.png",
+          "width": 0.47
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "$-mgh_{0}$"
+        },
+        {
+          "label": "C",
+          "text": "$-mg(h_{\\mathrm{max}} - h_{0})$"
+        },
+        {
+          "label": "D",
+          "text": "$2mg(h_{\\mathrm{max}} - h_{0})$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The rock is launched from height $h_{0}$ and returns to height $h_{0}$, so its net vertical displacement over that interval is zero. Gravity does $-mg(h_{\\mathrm{max}} - h_{0})$ while the rock rises to its maximum height and $+mg(h_{\\mathrm{max}} - h_{0})$ while it falls back down to $h_{0}$, and the sum of the two is zero."
+    },
+    {
+      "number": 27,
+      "page": 26,
+      "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u3_32_pq27.png}\n\nThe small block shown in the figure above was released from rest at point O and slid down the track such that friction was considered to be negligible. The block reached point P with speed $v_{1}$. Between points O and P, what kind of work did the track do on the block, and why?",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq27.png",
+          "rel": "media/ap1_u3_32_pq27.png",
+          "width": 0.42
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Positive work, because the block's kinetic energy increased."
+        },
+        {
+          "label": "B",
+          "text": "Positive work, because a component of the gravitational force is directed along the track, making the block gain kinetic energy."
+        },
+        {
+          "label": "C",
+          "text": "Zero work, because the average force exerted by the track on the block is zero."
+        },
+        {
+          "label": "D",
+          "text": "Zero work, because the track does not exert a force on the block directed along the block's direction of motion."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Since the work done by the track on the block is zero, the block's gain in kinetic energy equals the gravitational potential energy lost by the block-Earth system. The only force that the track could exert on the block that would be parallel to its instantaneous direction of motion at all points would be the force of friction, which is considered to be negligible."
+    },
+    {
+      "number": 28,
+      "page": 27,
+      "stem": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u3_32_pq28.png}\n\nA block attached to a spring is oscillating in simple harmonic motion between $x = +A$ and $x = -A$. A graph of position $x$ as a function of time $t$ for the block is shown above. At which of the labeled times is negative work being done on the block by the spring?",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq28.png",
+          "rel": "media/ap1_u3_32_pq28.png",
+          "width": 0.37
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$t_{A}$"
+        },
+        {
+          "label": "B",
+          "text": "$t_{B}$"
+        },
+        {
+          "label": "C",
+          "text": "$t_{C}$"
+        },
+        {
+          "label": "D",
+          "text": "$t_{D}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. A force does negative work on an object when the force is exerted in the opposite direction of the object's motion. At time $t_{C}$, $x$ is positive and increasing, so the block is moving in the positive direction. The force, which for a spring is proportional to negative $x$, is negative since $x$ is positive. Since the force and the block's motion are in opposite directions, the force is doing negative work. Alternatively, note that the slope of the graph becomes less steep after $t_{C}$ and is steeper before $t_{C}$. This means that the speed, and therefore the kinetic energy, of the block is decreasing, so negative work is being done on the block at time $t_{C}$."
+    },
+    {
+      "number": 29,
+      "page": 28,
+      "stem": "\\includegraphics[width=0.66\\linewidth]{media/ap1_u3_32_pq29.png}\n\nUsing the three methods shown above, a small block is raised from rest on the ground until it is again at rest a distance $d$ above the ground. In method 1 a rope pulls the block straight up, and in methods 2 and 3 the block is pushed up frictionless ramps of different lengths. Which of the following ranks the total work $W$ done on the block by external forces as the block is raised using each method?",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq29.png",
+          "rel": "media/ap1_u3_32_pq29.png",
+          "width": 0.66
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$W_{1} = W_{2} = W_{3}$"
+        },
+        {
+          "label": "B",
+          "text": "$W_{1} > W_{2} > W_{3}$"
+        },
+        {
+          "label": "C",
+          "text": "$W_{1} > (W_{2} = W_{3})$"
+        },
+        {
+          "label": "D",
+          "text": "$W_{3} > W_{2} > W_{1}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The net (total) work done on the block is the energy transferred to it. Here, all the work done on the block increases the potential energy of the block-Earth system, since the block starts and ends at rest and therefore gains no kinetic energy. In each method, the block rises through the same height and therefore gains the same gravitational potential energy. So, the total work must have been the same in each case."
+    },
+    {
+      "number": 30,
+      "page": 29,
+      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u3_32_pq30.png}\n\nA 2.0 kg disk is able to move on a straight, level track with negligible friction. With the disk initially at rest, a horizontal force is applied to the disk. The force is measured as a function of the disk's displacement, and the data are shown in the graph. When the disk's displacement is 2.0 m, the speed of the disk is most nearly",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq30.png",
+          "rel": "media/ap1_u3_32_pq30.png",
+          "width": 0.47
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "2.8 m/s"
+        },
+        {
+          "label": "B",
+          "text": "4.0 m/s"
+        },
+        {
+          "label": "C",
+          "text": "5.6 m/s"
+        },
+        {
+          "label": "D",
+          "text": "8.0 m/s"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The area bounded by the graph of force exerted on an object as a function of position represents the work done on the object. The net work done on the object is equal to the change in kinetic energy of the object, so the final speed of the object can be determined from the area under the curve:\n\n$W = \\left(\\frac{1}{2}\\right)(16\\ \\mathrm{N})(1.0\\ \\mathrm{m}) + \\left(\\frac{1}{2}\\right)(16\\ \\mathrm{N})(1.0\\ \\mathrm{m}) = 16\\ \\mathrm{N\\cdot m}$\n\n$16\\ \\mathrm{N\\cdot m} = \\frac{1}{2}mv^{2}$\n\n$16\\ \\mathrm{N\\cdot m} = \\frac{1}{2}(2.0\\ \\mathrm{kg})v^{2}$\n\n$v = 4.0\\ \\mathrm{m/s}$"
+    },
+    {
+      "number": 31,
+      "page": 29,
+      "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u3_32_pq31.png}\n\nA 2.5 g marshmallow is placed in one end of a 40 cm pipe, as shown in the figure above. A person blows into the left end of the pipe to eject the marshmallow from the right end. The average net force exerted on the marshmallow while it is in the pipe is 0.7 N. The speed of the marshmallow as it leaves the pipe is most nearly",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq31.png",
+          "rel": "media/ap1_u3_32_pq31.png",
+          "width": 0.51
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "4.7 m/s"
+        },
+        {
+          "label": "B",
+          "text": "11 m/s"
+        },
+        {
+          "label": "C",
+          "text": "15 m/s"
+        },
+        {
+          "label": "D",
+          "text": "280 m/s"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The net force acts over the length of the pipe, so the work done on the marshmallow is $W = F_{\\mathrm{net}}d = (0.7\\ \\mathrm{N})(0.40\\ \\mathrm{m}) = 0.28\\ \\mathrm{J}$. By the work-energy theorem this equals the kinetic energy the marshmallow gains from rest:\n\n$0.28\\ \\mathrm{J} = \\frac{1}{2}mv^{2} = \\frac{1}{2}(2.5 \\times 10^{-3}\\ \\mathrm{kg})v^{2}$\n\n$v = \\sqrt{\\frac{2(0.28\\ \\mathrm{J})}{2.5 \\times 10^{-3}\\ \\mathrm{kg}}} \\approx 15\\ \\mathrm{m/s}$"
+    },
+    {
+      "number": 32,
+      "page": 30,
+      "stem": "Two identical spaceships are moving through space both with speed $v_{0}$. Both spaceships experience a net force of magnitude $F_{0}$ over the same time interval. For spaceship 1, the net force acts in the same direction as the spaceship is moving; for spaceship 2, the net force is directed opposite to the spaceship's motion, causing spaceship 2 to slow down but not stop. For which spaceship, if either, does the kinetic energy change by a greater magnitude, and why?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Spaceship 1 will have a greater change in kinetic energy because the distance traveled is greater than that of spaceship 2."
+        },
+        {
+          "label": "B",
+          "text": "Spaceship 2 will have a greater change in kinetic energy because the force slows down the spaceship."
+        },
+        {
+          "label": "C",
+          "text": "Spaceship 1 and 2 have the same change in kinetic energy because the time and the force are the same."
+        },
+        {
+          "label": "D",
+          "text": "Spaceship 1 and 2 have the same change in kinetic energy because the net work done on each has the same magnitude."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The change in kinetic energy of the spaceships is equal to the work done on each spaceship. Because each ship has the same force exerted on it, the work done on each ship is proportional to the displacement of each ship. Because spaceship 1 is speeding up, it will have a greater displacement and so a greater change in kinetic energy than spaceship 2."
+    },
+    {
+      "number": 33,
+      "page": 31,
+      "stem": "A student wants to approximate the amount of work that the force due to gravity does on the student as the student walks up a set of stairs. Which of the following measurements must the student collect in order to approximate the amount of work done by Earth on the student? Select two answers.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The mass of the student."
+        },
+        {
+          "label": "B",
+          "text": "The angle between the inclined portion of the stairs and the horizontal."
+        },
+        {
+          "label": "C",
+          "text": "The total inclined length of the stairs."
+        },
+        {
+          "label": "D",
+          "text": "The final vertical height above the initial vertical position."
+        }
+      ],
+      "answer": "A, D",
+      "solution": "Correct. The work done by the force due to gravity of Earth can be determined using the following mathematical procedure:\n\n$W = F_{\\parallel}d$\n\n$W_{\\mathrm{Gravity}} = F_{\\mathrm{Gravity}}y_{f}$\n\n$W_{\\mathrm{Gravity}} = mgy_{f}$\n\nThe strength of Earth's gravitational field is known. Therefore, the mass of the student should be determined along with the final vertical position of the student above the initial vertical position. The angle of the stairs and the inclined length are not needed, because only the vertical displacement enters the expression for the work done by gravity."
+    },
+    {
+      "number": 34,
+      "page": 32,
+      "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u3_32_pq34.png}\n\nAn experiment is conducted such that an applied force is exerted on a 2 kg object as it travels across a horizontal surface. A graph of the net force exerted on the object as a function of the object's distance traveled is shown. How could a student use the graph to determine the work done by the applied force?",
+      "images": [
+        {
+          "file": "ap1_u3_32_pq34.png",
+          "rel": "media/ap1_u3_32_pq34.png",
+          "width": 0.49
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Multiply the maximum value of the applied force by the total distance the object traveled."
+        },
+        {
+          "label": "B",
+          "text": "Multiply the weight of the object by the total distance traveled by the object."
+        },
+        {
+          "label": "C",
+          "text": "Calculate the slope of the line of best fit."
+        },
+        {
+          "label": "D",
+          "text": "Calculate the area bound by the line of best fit and the horizontal axis from 0 m to 3 m."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The area bounded by the line of best fit and the horizontal axis from 0 m to 3 m is equal to the work done by the applied force on the object."
+    },
+    {
+      "number": 35,
+      "page": 33,
+      "stem": "A student conducts an experiment in which an object is released from rest above a motion detector so that data can be collected about the object's motion as the object falls to the ground. The experiment is conducted near Earth's surface. All frictional forces are considered to be negligible unless otherwise stated.\n\nThe student wants to collect data to determine the work done by the force due to gravity on the object as it falls. Which of the following lists contains the fewest number of measuring devices, in addition to the motion detector, that the student can use?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Spring scale"
+        },
+        {
+          "label": "B",
+          "text": "Spring scale and meterstick"
+        },
+        {
+          "label": "C",
+          "text": "Stopwatch and meterstick"
+        },
+        {
+          "label": "D",
+          "text": "Spring scale, meterstick, and stopwatch"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The students already have access to a motion detector, which will collect data about the object's position, velocity, and acceleration as a function of time. To determine the work done by the gravitational force on the object, the gravitational force must be measured. The spring scale can be used to measure the gravitational force."
+    }
+  ]
+}
