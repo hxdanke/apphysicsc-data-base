@@ -1,0 +1,294 @@
+{
+  "course": "ap1",
+  "topic": "5.5",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ5.5",
+    "title": "AP Physics 1 — Topic Questions 5.5 (Scoring Guide)",
+    "file": "SG_TQ5.5-20261209-082459-6973d816-0948-4ed8-9711-946ef3b7b111.pdf",
+    "pages": 9
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u5_55_q1.png}\n\nA rectangular block of mass $m$, width $w$, and height $h$ is attached to a tabletop by a hinge at the block's lower right corner, as shown. To hold the block in place, a force of magnitude $F$ is exerted perpendicular to the block at a distance $y$ above the bottom of the left edge of the block. The block is in rotational equilibrium. Which of the following expressions is equal to the distance $y$?",
+      "images": [
+        {
+          "file": "ap1_u5_55_q1.png",
+          "rel": "media/ap1_u5_55_q1.png",
+          "width": 0.45
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{wmg}{2F}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{wmg}{F}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{hmg}{2F}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{hmg}{F}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The block is in rotational equilibrium so the net torque exerted on the block about the hinge is zero. Force $F$ has a lever arm equal to $y$ and exerts a clockwise torque; the gravitational force exerts a counterclockwise torque with equal magnitude. The gravitational force acts at the center of mass of the block, which corresponds to a lever arm of $\\frac{w}{2}$. Setting the torques equal to each other yields\n\n$yF = \\left(\\frac{w}{2}\\right)mg$\n\n$y = \\frac{wmg}{2F}$"
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u5_55_q2.png}\n\nA pulley has an outer and an inner rim. The inner rim has radius $R_{1}$ and the outer rim has radius $R_{2}$. A string is wrapped around each rim. The string wrapped around the inner rim is attached to a block of mass $m_{1}$ and the string wrapped around the outer rim is attached to a block of mass $m_{2}$. In this configuration, the pulley-blocks system is in rotational equilibrium. Which of the following equations is correct for this system?",
+      "images": [
+        {
+          "file": "ap1_u5_55_q2.png",
+          "rel": "media/ap1_u5_55_q2.png",
+          "width": 0.23
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$m_{1} = m_{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$R_{1}m_{1} = R_{2}m_{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$R_{2}m_{1} = R_{1}m_{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$R_{1}^{2}m_{1} = R_{2}^{2}m_{2}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The blocks must be in translational equilibrium, because if they were not they would be accelerating and the pulley would have nonzero angular acceleration. Therefore, the tension in each string is equal to the weight of the block it is attached to. Because the system is in rotational equilibrium the net torque on the pulley must be zero, therefore the torques exerted by each string on the pulley will be in opposite directions and have equal magnitudes.\n\n$\\tau_{1} = \\tau_{2}$\n\n$R_{1}F_{\\perp,1} = R_{2}F_{\\perp,2}$\n\n$R_{1}m_{1}g = R_{2}m_{2}g$\n\n$R_{1}m_{1} = R_{2}m_{2}$"
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u5_55_q3.png}\n\nA disk is initially at rest on a tabletop when four forces, all with the same magnitude, are briefly exerted on the disk at the locations and in the directions shown in the top-view diagram. There is negligible friction between the disk and the tabletop. Which of the following correctly describes the motion of the disk immediately after the forces have been exerted?",
+      "images": [
+        {
+          "file": "ap1_u5_55_q3.png",
+          "rel": "media/ap1_u5_55_q3.png",
+          "width": 0.28
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The disk will rotate at a constant angular speed."
+        },
+        {
+          "label": "B",
+          "text": "The disk will rotate with an increasing angular speed."
+        },
+        {
+          "label": "C",
+          "text": "The disk will rotate with a decreasing angular speed."
+        },
+        {
+          "label": "D",
+          "text": "The disk will be at rest and not rotating."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The net torque acting on the block is directed clockwise while the forces are exerted, resulting in a brief clockwise acceleration. After the forces are exerted, there is no net torque. Therefore, the disk is in rotational equilibrium and continues rotating at a constant angular speed."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u5_55_q4.png}\n\nThe four graphs show the angular velocity $\\omega$ of identical disks as a function of time $t$ over the same time interval. In which of the graphs is the disk in rotational equilibrium?",
+      "images": [
+        {
+          "file": "ap1_u5_55_q4.png",
+          "rel": "media/ap1_u5_55_q4.png",
+          "width": 0.42
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Graph 1 only"
+        },
+        {
+          "label": "B",
+          "text": "Graphs 1 and 2"
+        },
+        {
+          "label": "C",
+          "text": "Graph 3 only"
+        },
+        {
+          "label": "D",
+          "text": "Graphs 3 and 4"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Rotational equilibrium means no angular acceleration, which corresponds to a constant angular velocity. In both Graphs 1 and 2, the angular velocity is constant."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "Static friction in the hinges of a classroom door can exert a maximum total torque on the door of $100\\ \\mathrm{N\\cdot m}$. A student can push on the door with a force of 200 N. What is the maximum perpendicular distance from the hinges that the student can push on the door without the door moving?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.005 m"
+        },
+        {
+          "label": "B",
+          "text": "0.01 m"
+        },
+        {
+          "label": "C",
+          "text": "0.5 m"
+        },
+        {
+          "label": "D",
+          "text": "2.0 m"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. To maintain rotational equilibrium, the net torque on the door must be zero. Therefore, the maximum torque exerted by the student must be equal to the maximum torque exerted by the hinge. If the student exerts a torque less than $100\\ \\mathrm{N\\cdot m}$, the static friction will match the magnitude of the student's torque.\n\n$\\Sigma\\tau = 0$\n\n$\\tau_{\\mathrm{hinge}} - \\tau_{\\mathrm{student}} = 0$\n\n$(100\\ \\mathrm{N\\cdot m}) - r(200\\ \\mathrm{N}) = 0$\n\n$r = 0.5\\ \\mathrm{m}$"
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.63\\linewidth]{media/ap1_u5_55_q6.png}\n\nA bar is attached to a pivot at one end of the bar, as shown, and initially held in place in a horizontal orientation above the ground. The bar is then released and swings with negligible friction about the pivot. The bar passes through the labeled orientations A, B, and C before momentarily coming to rest at orientation D. In which of the following orientations, if any, is the bar in rotational equilibrium about the pivot?",
+      "images": [
+        {
+          "file": "ap1_u5_55_q6.png",
+          "rel": "media/ap1_u5_55_q6.png",
+          "width": 0.63
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "A and C"
+        },
+        {
+          "label": "B",
+          "text": "B only"
+        },
+        {
+          "label": "C",
+          "text": "D only"
+        },
+        {
+          "label": "D",
+          "text": "The bar is not in rotational equilibrium in any of the orientations."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. For the bar to be in rotational equilibrium, the net torque on the bar must be zero. In orientation B, the only forces exerted on the bar are by the pivot and the gravitational force. The force exerted by the pivot exerts no torque on the bar because the force is exerted at the axis of rotation. The gravitational force also exerts no torque because it is exerted parallel to the line connecting the force and the axis of rotation, therefore the lever arm is zero."
+    },
+    {
+      "number": 7,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u5_55_q7.png}\n\nA meterstick of negligible mass is free to rotate about an axis at its left end and is in rotational equilibrium. In addition to a force exerted at the axis of rotation, three forces are exerted on the meterstick. Two of the forces are indicated in the figure. The third force is exerted at the dot at the midpoint of the meterstick. The magnitude of the torque exerted by the third force is most nearly",
+      "images": [
+        {
+          "file": "ap1_u5_55_q7.png",
+          "rel": "media/ap1_u5_55_q7.png",
+          "width": 0.85
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$5\\ \\mathrm{N\\cdot m}$"
+        },
+        {
+          "label": "B",
+          "text": "$15\\ \\mathrm{N\\cdot m}$"
+        },
+        {
+          "label": "C",
+          "text": "$25\\ \\mathrm{N\\cdot m}$"
+        },
+        {
+          "label": "D",
+          "text": "$40\\ \\mathrm{N\\cdot m}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The two forces indicated in the diagram exert counterclockwise torques. The sum of the torques exerted by the two forces is:\n\n$(0.25\\ \\mathrm{m})(20\\ \\mathrm{N}) + (1.0\\ \\mathrm{m})(20\\ \\mathrm{N})\\sin(30^{\\circ}) = 15\\ \\mathrm{N\\cdot m}$.\n\nTherefore, the third force must exert a torque equal in magnitude and opposite in direction to the sum of the other two torques for the net torque to be zero."
+    },
+    {
+      "number": 8,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u5_55_q8.png}\n\nThe uniform rod shown in the figure is fixed to a table by a pivot through the center. The rod is free to rotate about its center. The left end of the rod is at position $x = 0$ and the right end is at $x = L$. A force of magnitude $F$ is exerted at position $x = \\frac{3}{4}L$ and directed toward the top of the page. At what position would an additional force of magnitude $2F$ directed toward the top of the page need to be exerted so that the rod is in rotational equilibrium?",
+      "images": [
+        {
+          "file": "ap1_u5_55_q8.png",
+          "rel": "media/ap1_u5_55_q8.png",
+          "width": 0.5
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$x = \\frac{1}{8}L$"
+        },
+        {
+          "label": "B",
+          "text": "$x = \\frac{1}{4}L$"
+        },
+        {
+          "label": "C",
+          "text": "$x = \\frac{3}{8}L$"
+        },
+        {
+          "label": "D",
+          "text": "$x = \\frac{1}{2}L$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. For the rod to be in rotational equilibrium, the torques exerted by the two forces must be in opposite directions and equal in magnitude. Since the force of magnitude $2F$ will be directed upward, it will be located to the left of the pivot point to exert a clockwise torque to oppose the counterclockwise torque from the force of magnitude $F$. The location $x$ of the second force can be found by applying the definition of torque, $\\tau = rF_{\\perp}$, where $r$ is the distance from the axis to the point of application of the force. Setting the magnitudes of the torques from the two forces equal:\n\n$\\left(\\frac{3}{4}L - \\frac{1}{2}L\\right)F = \\left(\\frac{1}{2}L - x\\right)(2F)$\n\n$\\frac{1}{4}L = 2\\left(\\frac{1}{2}L - x\\right)$\n\n$x = \\frac{3}{8}L$"
+    },
+    {
+      "number": 9,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u5_55_q9.png}\n\nThe axle of a wheel with rotational inertia $0.25\\ \\mathrm{kg\\cdot m^{2}}$ around the center of the wheel is attached to a motor. A brake can be applied at the rim of the wheel at a distance of 0.5 m from the axle, as shown. With the motor exerting a constant torque on the wheel, the brake exerts a force of 2.0 N on the wheel, causing the wheel to rotate with a constant angular speed of 3.0 rad/s. The magnitude of the torque exerted by the motor is most nearly",
+      "images": [
+        {
+          "file": "ap1_u5_55_q9.png",
+          "rel": "media/ap1_u5_55_q9.png",
+          "width": 0.31
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "$0.25\\ \\mathrm{N\\cdot m}$"
+        },
+        {
+          "label": "C",
+          "text": "$1.0\\ \\mathrm{N\\cdot m}$"
+        },
+        {
+          "label": "D",
+          "text": "$2.0\\ \\mathrm{N\\cdot m}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Because the wheel is rotating with constant angular speed, it is in rotational equilibrium. Therefore, the net torque is equal to zero and the brake is exerting a torque equal in magnitude but opposite in direction to that of the torque exerted by the motor. The torque exerted by the brake is $(0.5\\ \\mathrm{m})(2.0\\ \\mathrm{N}) = 1.0\\ \\mathrm{N\\cdot m}$."
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "course": "ap1",
+  "topic": "5.6",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ5.6",
+    "title": "AP Physics 1 — Topic Questions 5.6 (Scoring Guide)",
+    "file": "SG_TQ5.6-20261209-082525-e2e9901f-9957-4b8f-a153-9e226339694f.pdf",
+    "pages": 9
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u5_56_q1.png}\n\nA disk is free to rotate about an axle at the disk's center. A force of magnitude $F$ is exerted tangentially at the edge of the disk, as shown in the left figure, and the disk has angular acceleration $\\alpha$. The disk is returned to rest and a second identical disk is placed on top of the first disk, as shown in the middle figure. The disks move together and do not slip. A force with magnitude $F$ is again exerted tangentially at the edge of the first disk, as shown in the right figure. A student claims that the angular acceleration will again be $\\alpha$ when the force of magnitude $F$ is exerted on the two-disk system. Is the claim correct? Why or why not?",
+      "images": [
+        {
+          "file": "ap1_u5_56_q1.png",
+          "rel": "media/ap1_u5_56_q1.png",
+          "width": 0.51
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "No, because the rotational inertia of the two-disk system is greater than that of the single disk."
+        },
+        {
+          "label": "B",
+          "text": "No, because the two-disk system has twice the mass as the first disk and will therefore have twice the angular acceleration."
+        },
+        {
+          "label": "C",
+          "text": "Yes, because the net torque exerted by the force is the same in both cases."
+        },
+        {
+          "label": "D",
+          "text": "Yes, because the force is exerted at the same distance from the axis in both cases."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Angular acceleration is proportional to the net torque and inversely proportional to the rotational inertia. The force will exert the same torque on the two-disk system as it did on the single disk. But the two-disk system has a greater rotational inertia, so the angular acceleration of the two-disk system will be smaller than for the single disk."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u5_56_q2.png}\n\nTwo spheres, with masses $m$ and $3m$, are connected by a rod of negligible mass, as shown. Three rotational axes are labeled in the figure. Axis B passes through the center of mass of the spheres-rod system, which is represented by the dot, and axes A and C are both a distance $d$ from Axis B. If the same torque is exerted on the system as it rotates about each of the three axes, which of the following correctly compares the angular accelerations $\\alpha_{A}$, $\\alpha_{B}$, and $\\alpha_{C}$ of the spheres-rod system about axes A, B, and C, respectively?",
+      "images": [
+        {
+          "file": "ap1_u5_56_q2.png",
+          "rel": "media/ap1_u5_56_q2.png",
+          "width": 0.4
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\alpha_{A} = \\alpha_{B} = \\alpha_{C}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\alpha_{C} > \\alpha_{B} > \\alpha_{A}$"
+        },
+        {
+          "label": "C",
+          "text": "$(\\alpha_{A} = \\alpha_{C}) > \\alpha_{B}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\alpha_{B} > (\\alpha_{A} = \\alpha_{C})$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The angular acceleration is given by $\\alpha = \\frac{\\tau}{I_{\\mathrm{sys}}}$, where $I_{\\mathrm{sys}}$ is the rotational inertia of the spheres-rod system. Therefore, the angular acceleration is inversely proportional to the rotational inertia of the system. The rotational inertia is a minimum when the axis passes through the center of mass, and the rotational inertia increases as the axis moves away from the center of mass but remains parallel to the original axis, as described by the parallel axis theorem. Axes A and C are equal distances away from the center of mass, so they will have the same rotational inertia. Because the same torque is exerted about each axis, the angular acceleration will be greatest for Axis B, and will be equal but less for axes A and C."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.13\\linewidth]{media/ap1_u5_56_q3.png}\n\nOne end of a string of negligible mass is wrapped around a pulley and the other end is connected to a hanging block of mass $m$. A motor exerts a torque of magnitude $\\tau$ on the pulley and causes it to rotate in the clockwise direction, lifting the block. The radius of the pulley is $R$ and the rotational inertia of the pulley is $I$. Which of the following equations accurately represents this scenario and could be used to solve for the angular acceleration $\\alpha$ of the pulley?",
+      "images": [
+        {
+          "file": "ap1_u5_56_q3.png",
+          "rel": "media/ap1_u5_56_q3.png",
+          "width": 0.13
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\tau - m(\\alpha R - g)R = I\\alpha$"
+        },
+        {
+          "label": "B",
+          "text": "$\\tau - m(\\alpha R + g)R = I\\alpha$"
+        },
+        {
+          "label": "C",
+          "text": "$\\tau - m\\alpha R^{2} = I\\alpha$"
+        },
+        {
+          "label": "D",
+          "text": "$\\tau + m\\alpha R^{2} = I\\alpha$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Applying Newton's second law to the block and substituting $a = \\alpha R$ yields:\n\n$F_{T} - mg = ma$\n\n$F_{T} = m(g + a) = m(g + \\alpha R)$\n\nwhere $F_{T}$ is the tension in the string. Then, applying the rotational form of Newton's second law for the pulley yields:\n\n$\\Sigma\\tau = I\\alpha$\n\n$\\tau - F_{T}R = I\\alpha$\n\nSubstituting the expression for $F_{T}$ into this equation then yields:\n\n$\\tau - m(\\alpha R + g)R = I\\alpha$.\n\nThis equation can be solved for $\\alpha$."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u5_56_q4.png}\n\nA uniform metal pole is fixed to an axle at its center and has two blocks attached to it. Each block is free to slide along the pole and the blocks are initially placed as shown in the diagram. A string is wrapped around the axle and connected over a pulley to a motor, as shown. The motor pulls the string downward, causing the axle and the pole to rotate. As the pole rotates, the blocks begin to slide apart toward the ends of the pole. There is negligible friction between the blocks and the pole. As the blocks are sliding, the angular acceleration of the axle and pole is constant. Which of the following correctly describes how the magnitude of the force exerted by the motor on the string changes, if at all, as the blocks slide apart?",
+      "images": [
+        {
+          "file": "ap1_u5_56_q4.png",
+          "rel": "media/ap1_u5_56_q4.png",
+          "width": 0.51
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The force decreases the entire time."
+        },
+        {
+          "label": "B",
+          "text": "The force increases the entire time."
+        },
+        {
+          "label": "C",
+          "text": "The force increases at first, then decreases."
+        },
+        {
+          "label": "D",
+          "text": "The force is constant the entire time."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. As the blocks slide toward the ends of the pole, the rotational inertia of the pole-blocks system increases. Therefore, because the angular acceleration is constant, the torque that the string exerts on the axle must increase, as described by $\\tau = I\\alpha$. The tension force in the string exerts the torque on the axle, therefore the force exerted by the motor on the string must increase."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.13\\linewidth]{media/ap1_u5_56_q5.png}\n\nA uniform bar is initially at rest on a horizontal surface when the two forces indicated in the top-view figure are exerted at the ends of the rod. The bar is free to rotate about a fixed a pivot at the bar's center that anchors the center of the bar to the horizontal surface. Friction forces are negligible. As indicated by the arrows in the figure, $F_{1} > F_{2}$. A student claims that at the instant shown in the figure the pivot is exerting a nonzero force on the bar and exerting a nonzero torque on the bar about the pivot. Is the student's claim correct? Why or why not?",
+      "images": [
+        {
+          "file": "ap1_u5_56_q5.png",
+          "rel": "media/ap1_u5_56_q5.png",
+          "width": 0.13
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the forces and torques are unbalanced. Therefore, the pivot must balance the forces and torques."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the pivot will act to prevent the rotation and sliding of the bar."
+        },
+        {
+          "label": "C",
+          "text": "No, because while the pivot does exert a nonzero force on the bar to balance the applied forces, the pivot exerts no torque because the force is applied at the axis of rotation."
+        },
+        {
+          "label": "D",
+          "text": "No, because frictional forces are negligible, and therefore the bar slides freely on the pivot and the pivot exerts no force or torque on the bar."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The lever arm of the force exerted by the pivot is zero, so the pivot exerts no torque on the bar. The pivot does apply a leftward force to the bar to keep the bar in translational equilibrium."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u5_56_q6.png}\n\nIn Figure 1, a hoop is spinning in place with constant angular velocity $\\omega$ on a smooth surface with negligible friction. In Figure 2, the same hoop is rolling without slipping to the right with constant angular velocity $\\omega$ on a rough surface where friction is not negligible. Which of the following correctly compares the net torque and net force exerted on the hoop in Figures 1 and 2?",
+      "images": [
+        {
+          "file": "ap1_u5_56_q6.png",
+          "rel": "media/ap1_u5_56_q6.png",
+          "width": 0.46
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The net force and the net torque are zero in both figures."
+        },
+        {
+          "label": "B",
+          "text": "The net force is zero in both figures, but the net torque is nonzero in Figure 2."
+        },
+        {
+          "label": "C",
+          "text": "The net torque is zero in both figures, but the net force is nonzero in Figure 2."
+        },
+        {
+          "label": "D",
+          "text": "The net force and net torque are both zero in Figure 1, but the net torque and net force are both nonzero in Figure 2."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. In both figures, the angular and linear velocities of the hoop are constant. Therefore, the net torque and net force are zero."
+    },
+    {
+      "number": 7,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u5_56_q7.png}\n\nAs shown in the top view diagram, a person exerts a perpendicular force of magnitude $F$ on a door at a distance $d$ from the hinge. The length of the door is $L$, and the door has rotational inertia $I$ about the hinge. The door rotates about the hinge with negligible friction. Which of the following expressions is equal to the tangential acceleration of the right end of the door?",
+      "images": [
+        {
+          "file": "ap1_u5_56_q7.png",
+          "rel": "media/ap1_u5_56_q7.png",
+          "width": 0.45
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{dF}{I}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{d^{2}F}{I}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{LFd}{I}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{L^{2}F}{I}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The tangential acceleration at a distance $r$ is $a = r\\alpha$, where $\\alpha = \\frac{\\Sigma\\tau}{I} = \\frac{Fd}{I}$ because the angular acceleration is caused by the torque exerted by the person. Therefore, at the end of the door, which $L$ is away from the rotational axis, $a = L\\alpha = (L)\\left(\\frac{Fd}{I}\\right)$."
+    },
+    {
+      "number": 8,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u5_56_q8.png}\n\nA disk with mass $M$, radius $R$, and rotational inertia $I = \\frac{1}{2}MR^{2}$ around its center is free to rotate with negligible friction forces about a horizontal axle at its center, as shown. A string with negligible mass is wrapped around the disk multiple times and a small block with mass $m$ is attached to its free end. The block is released and the disk begins to rotate. Which of the following expressions is equal to the tension in the string after the block is released?",
+      "images": [
+        {
+          "file": "ap1_u5_56_q8.png",
+          "rel": "media/ap1_u5_56_q8.png",
+          "width": 0.27
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$mg$"
+        },
+        {
+          "label": "B",
+          "text": "$\\left(m + \\frac{M}{2}\\right)g$"
+        },
+        {
+          "label": "C",
+          "text": "$M\\left(\\frac{mg}{M+m}\\right)$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{M}{2}\\left(\\frac{mg}{\\frac{M}{2}+m}\\right)$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The string tension force exerts a torque on the disk. Applying Newton's second law in rotational form yields:\n\n$\\Sigma\\tau = I\\alpha$\n\n$F_{T}R = \\left(\\frac{1}{2}MR^{2}\\right)\\left(\\frac{a}{R}\\right)$\n\n$F_{T} = \\frac{1}{2}Ma$\n\nThe tangential acceleration $a$ of the edge of the disk is the same as the downward acceleration of the block. Newton's second law for the block yields:\n\n$mg - F_{T} = ma$\n\n$mg - \\frac{1}{2}Ma = ma$\n\n$a = \\frac{mg}{\\frac{M}{2} + m}$\n\nSubstituting this expression for the acceleration into the expression for the tension force yields:\n\n$F_{T} = \\frac{M}{2}\\left(\\frac{mg}{\\frac{M}{2} + m}\\right)$."
+    },
+    {
+      "number": 9,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u5_56_q9.png}\n\nThe disk shown in the top-view figures is on a horizontal surface and is free to move with negligible friction. In both figures, two forces of magnitude $F$ are exerted on the disk at the locations and in the directions shown. Which of the following correctly indicates whether the net torque exerted on the disk about its center of mass is greater in Figure 1 or Figure 2, and provides a valid justification?",
+      "images": [
+        {
+          "file": "ap1_u5_56_q9.png",
+          "rel": "media/ap1_u5_56_q9.png",
+          "width": 0.48
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Figure 1, because both forces exert a clockwise torque."
+        },
+        {
+          "label": "B",
+          "text": "Figure 1, because the net force on the disk is greater."
+        },
+        {
+          "label": "C",
+          "text": "Figure 2, because the line of action of one of the forces passes through the center of mass."
+        },
+        {
+          "label": "D",
+          "text": "Figure 2, because the forces in Figure 1 cancel each other out."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. In Figure 1, both forces have a lever arm equal to the radius of the disk and the torques are in the same direction. In Figure 2, the rightward force does not exert a torque on the disk because the line of action passes through the center of mass. Therefore, in Figure 2, the net torque is half that in Figure 1."
+    }
+  ]
+}

@@ -10449,6 +10449,1209 @@
    "needs_review": false,
    "stem_blocks": [],
    "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.4-Q1",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.4",
+   "topic_title": "Rotational Inertia",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u5_54_q1.png}\n\nThree spheres, with masses indicated in the figure, are connected by rods of negligible mass. The spheres-rods system makes a rigid body. Axes 1, 2, and 3 are also indicated in the figure. The rotational inertia of the spheres-rod system about Axis 1, Axis 2, and Axis 3 is $I_{1}$, $I_{2}$, and $I_{3}$, respectively. Which of the following correctly compares $I_{1}$, $I_{2}$, and $I_{3}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$I_{1} = I_{2} = I_{3}$"
+    },
+    {
+     "label": "B",
+     "text": "$(I_{1} = I_{3}) > I_{2}$"
+    },
+    {
+     "label": "C",
+     "text": "$I_{2} > (I_{1} = I_{3})$"
+    },
+    {
+     "label": "D",
+     "text": "$I_{1} > I_{2} > I_{3}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The rotational inertia of the spheres-rods system about an axis is the sum of the rotational inertias of the individual spheres about that axis. The rotational inertia of each sphere is defined as $I = mr^{2}$, where $r$ is the distance from the center of the sphere to the axis of rotation. For axes 1 and 3, the same amount of mass is the same distance from the axis of rotation, so the rotational inertia about axes 2 and 3 is the same.\n\n$I_{1} = I_{3} = (2m)d^{2} + m(2d)^{2} = 6md^{2}$.\n\nFor Axis 2, both masses are the shorter distance from the axis, so the rotational inertia is less.\n\n$I_{2} = md^{2} + md^{2} = 2md^{2}$.",
+   "images": [
+    {
+     "file": "ap1_u5_54_q1.png",
+     "rel": "media/ap1_u5_54_q1.png",
+     "width": 0.43
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.4-Q2",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.4",
+   "topic_title": "Rotational Inertia",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "Which of the following claims about the rotational inertia of a rigid object is true?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Moving the rotational axis from the center of mass to another axis parallel to the original axis will always increase the rotational inertia of the object about the axis."
+    },
+    {
+     "label": "B",
+     "text": "Moving the rotational axis from the center of mass to another axis parallel to the original axis will only increase the rotational inertia of the object about the axis if the mass is distributed symmetrically about the center of mass."
+    },
+    {
+     "label": "C",
+     "text": "Moving the rotational axis from the center of mass to another axis parallel to the original axis will always decrease the rotational inertia of the object about the axis."
+    },
+    {
+     "label": "D",
+     "text": "Moving the rotational axis from the center of mass to another axis parallel to the original axis will only decrease the rotational inertia of the object about the axis if the mass is distributed symmetrically about the center of mass."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. Because more mass will be distributed further from the axis of rotation, moving the axis away from the center of mass will always increase the rotational inertia. This is shown by the parallel axis theorem which states that $I' = I_{\\mathrm{cm}} + md^{2}$, where $I_{\\mathrm{cm}}$ is the rotational inertia about an axis through the center of mass, $m$ is the mass of the object, and $d$ is the distance of the new rotational axis from the center of mass. Moving the axis of rotation away from the center of mass to a new location parallel to the original axis can only increase the rotational inertia.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.4-Q3",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.4",
+   "topic_title": "Rotational Inertia",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.73\\linewidth]{media/ap1_u5_54_q3.png}\n\nA uniformly dense cylinder can rotate about any of four axes, as shown. The cylinder has radius $r$ and length $L$, where $r \\ll L$. About which axis does the cylinder have the greatest rotational inertia?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Axis 1"
+    },
+    {
+     "label": "B",
+     "text": "Axis 2"
+    },
+    {
+     "label": "C",
+     "text": "Axis 3"
+    },
+    {
+     "label": "D",
+     "text": "Axis 4"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. About this axis, the cylinder has the most mass farthest from the axis of rotation.",
+   "images": [
+    {
+     "file": "ap1_u5_54_q3.png",
+     "rel": "media/ap1_u5_54_q3.png",
+     "width": 0.73
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.4-Q4",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.4",
+   "topic_title": "Rotational Inertia",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u5_54_q4.png}\n\nThe symmetrical object shown in the figure is made of a material with uniform density and the object has mass 5 kg and length 4.0 m. The object has rotational inertia $10\\ \\mathrm{kg\\cdot m^{2}}$ about a vertical axis through its center of mass, which is indicated by the solid line in the figure. What would the rotational inertia of the object be about a vertical axis at the right edge of the object, as indicated by the dashed line in the figure?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$20\\ \\mathrm{kg\\cdot m^{2}}$"
+    },
+    {
+     "label": "B",
+     "text": "$27\\ \\mathrm{kg\\cdot m^{2}}$"
+    },
+    {
+     "label": "C",
+     "text": "$30\\ \\mathrm{kg\\cdot m^{2}}$"
+    },
+    {
+     "label": "D",
+     "text": "$90\\ \\mathrm{kg\\cdot m^{2}}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The parallel axis theorem states that the rotational inertia of an object about an axis parallel to an axis through the center of mass is equal to $I' = I_{\\mathrm{cm}} + md^{2}$, where $I_{\\mathrm{cm}}$ is the rotational inertia about the center of mass, $m$ is the mass of the object, and $d$ is the distance between the center of mass and the axis of rotation. In this case, $d = 2.0\\ \\mathrm{m}$, and therefore $I' = (10\\ \\mathrm{kg\\cdot m^{2}}) + (5\\ \\mathrm{kg})(2.0\\ \\mathrm{m})^{2} = 30\\ \\mathrm{kg\\cdot m^{2}}$.",
+   "images": [
+    {
+     "file": "ap1_u5_54_q4.png",
+     "rel": "media/ap1_u5_54_q4.png",
+     "width": 0.55
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.4-Q5",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.4",
+   "topic_title": "Rotational Inertia",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u5_54_q5.png}\n\nA rectangular rigid body consists of four spheres of equal mass connected by rods with negligible mass. The length of the long side of the rectangle is twice that of the short side. In Figure 1, the system is oriented as shown and rotates about the dashed axis that passes through the center of mass of the system. The rotational inertia about the axis is $I_{1}$. In Figure 2, the system is turned $90^{\\circ}$ and rotates about the dashed axis shown that also passes through the center of mass of the system. The rotational inertia of the system about the axis is $I_{2}$. Which of the following correctly compares $I_{2}$ and $I_{1}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$I_{2} > 2I_{1}$"
+    },
+    {
+     "label": "B",
+     "text": "$I_{2} = 2I_{1}$"
+    },
+    {
+     "label": "C",
+     "text": "$I_{2} = \\frac{I_{1}}{2}$"
+    },
+    {
+     "label": "D",
+     "text": "$I_{2} < \\frac{I_{1}}{2}$"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The rotational inertia of the system is the sum of the rotational inertias of each sphere about the axis. In both figures, the masses of the spheres do not change, but the distance of the spheres from the axis changes. The rotational inertia is defined as $I = mr^{2}$, where is the distance from the rotational axis. Therefore, because all of the spheres are twice as far from the rotational axis in Figure 2, the rotational inertia will be a factor of four greater than that in Figure 1. Therefore, $I_{2} > 2I_{1}$.",
+   "images": [
+    {
+     "file": "ap1_u5_54_q5.png",
+     "rel": "media/ap1_u5_54_q5.png",
+     "width": 0.43
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.4-Q6",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.4",
+   "topic_title": "Rotational Inertia",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u5_54_q6.png}\n\nA cylindrical rod is attached to a disk, as shown. The mass of the rod is equal to the mass of the disk and both the rod and disk have uniform density. The rod-disk system rotates about the dashed axis shown, which goes through the center of mass of the system. Which of the following claims about the rotational inertia of the system is true?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The rod and the disk both contribute the same amount to the system's rotational inertia."
+    },
+    {
+     "label": "B",
+     "text": "The rod contributes more to the system's rotational inertia than the disk."
+    },
+    {
+     "label": "C",
+     "text": "The disk contributes more to the system's rotational inertia than the rod."
+    },
+    {
+     "label": "D",
+     "text": "The faster the system spins, the more the disk contributes to the system's rotational inertia."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The disk has more mass that is located further away from the rotational axis than the rod does. The rotational inertia increases when mass is further from the axis.",
+   "images": [
+    {
+     "file": "ap1_u5_54_q6.png",
+     "rel": "media/ap1_u5_54_q6.png",
+     "width": 0.24
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.4-Q7",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.4",
+   "topic_title": "Rotational Inertia",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u5_54_q7.png}\n\nThree small spheres are attached to a rod of negligible mass that is parallel to the $x$-axis and free to rotate about a pivot at $x = 0$, as shown. The masses and locations of the spheres are indicated in the figure. The rotational inertia of the spheres-rod system about the pivot is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$3.5 \\times 10^{-3}\\ \\mathrm{kg\\cdot m^{2}}$"
+    },
+    {
+     "label": "B",
+     "text": "$5.0 \\times 10^{-3}\\ \\mathrm{kg\\cdot m^{2}}$"
+    },
+    {
+     "label": "C",
+     "text": "$8.5 \\times 10^{-3}\\ \\mathrm{kg\\cdot m^{2}}$"
+    },
+    {
+     "label": "D",
+     "text": "$2.4 \\times 10^{-2}\\ \\mathrm{kg\\cdot m^{2}}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The rotational inertial of the system is the sum of the individual rotational inertias of the spheres about the pivot, each of which is defined as $I = mr^{2}$, where $r$ is the distance between the center of the sphere and the rotational axis at $x = 0$.\n\n$I_{\\mathrm{tot}} = (0.3\\ \\mathrm{kg})(0.05\\ \\mathrm{m})^{2} + (0.2\\ \\mathrm{kg})(0.10\\ \\mathrm{m})^{2} + (0.1\\ \\mathrm{kg})(0.15\\ \\mathrm{m})^{2}$\n\n$I_{\\mathrm{tot}} = 0.005\\ \\mathrm{kg\\cdot m^{2}} = 5.0 \\times 10^{-3}\\ \\mathrm{kg\\cdot m^{2}}$",
+   "images": [
+    {
+     "file": "ap1_u5_54_q7.png",
+     "rel": "media/ap1_u5_54_q7.png",
+     "width": 0.5
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.4-Q8",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.4",
+   "topic_title": "Rotational Inertia",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.15\\linewidth]{media/ap1_u5_54_q8.png}\n\nThe rotational inertia of a uniform rod of mass $m$ and length $L$ about the rod's center is $\\frac{1}{12}mL^{2}$. Four identical rods, each with length 0.50 m and mass 6.0 kg, are connected at their ends to form a square, as shown. What is the rotational inertia of the square about a vertical axis through the center of the square, as indicated by the dashed line?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$0.25\\ \\mathrm{kg\\cdot m^{2}}$"
+    },
+    {
+     "label": "B",
+     "text": "$0.50\\ \\mathrm{kg\\cdot m^{2}}$"
+    },
+    {
+     "label": "C",
+     "text": "$0.75\\ \\mathrm{kg\\cdot m^{2}}$"
+    },
+    {
+     "label": "D",
+     "text": "$1.00\\ \\mathrm{kg\\cdot m^{2}}$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The rotational inertia of the square about the vertical axis is the sum of the rotational inertias of the four rods about the vertical axis. The two horizontal rods each have rotational inertia\n\n$I_{\\mathrm{horiz}} = \\frac{1}{12}mL^{2} = \\frac{1}{12}(6\\ \\mathrm{kg})(0.5\\ \\mathrm{m})^{2} = 0.125\\ \\mathrm{kg\\cdot m^{2}}$.\n\nTherefore, the sum of the rotational inertias of the horizontal rods is $2I_{\\mathrm{horiz}} = 0.25\\ \\mathrm{kg\\cdot m^{2}}$. In the two vertical rods, all of the mass is a distance $\\frac{L}{2} = 0.25\\ \\mathrm{m}$ from the axis of rotation, so each vertical rod will have rotational inertia $I_{\\mathrm{vert}} = m\\left(\\frac{L}{2}\\right)^{2} = (6\\ \\mathrm{kg})(0.25\\ \\mathrm{m})^{2} = 0.375\\ \\mathrm{kg\\cdot m^{2}}$. The sum of the rotational inertias of the vertical rods is $2I_{\\mathrm{vert}} = 0.75\\ \\mathrm{kg\\cdot m^{2}}$. Therefore, the rotational inertia of the square is $0.25\\ \\mathrm{kg\\cdot m^{2}} + 0.75\\ \\mathrm{kg\\cdot m^{2}} = 1.00\\ \\mathrm{kg\\cdot m^{2}}$.",
+   "images": [
+    {
+     "file": "ap1_u5_54_q8.png",
+     "rel": "media/ap1_u5_54_q8.png",
+     "width": 0.15
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.4-Q9",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.4",
+   "topic_title": "Rotational Inertia",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.60\\linewidth]{media/ap1_u5_54_q9.png}\n\nTwo spheres, each of mass $m$, are attached to the ends of a bar of length $L$ and negligible mass. Figure 1 shows the spheres-bar system, which has rotational inertia $I_{1}$, rotating about the center of the bar with angular velocity $\\omega$. Figure 2 shows the system, which has rotational inertia $I_{2}$, rotating with angular velocity $\\frac{\\omega}{2}$ about the left sphere. Which of the following correctly compares $I_{1}$ and $I_{2}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$I_{1} = \\frac{I_{2}}{4}$"
+    },
+    {
+     "label": "B",
+     "text": "$I_{1} = \\frac{I_{2}}{2}$"
+    },
+    {
+     "label": "C",
+     "text": "$I_{1} = I_{2}$"
+    },
+    {
+     "label": "D",
+     "text": "$I_{1} = 2I_{2}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The rotational inertia of the system is the sum of the rotational inertias of the individual components of the system. In Figure 1, the rotational inertia is the sum of the rotational inertias of each sphere about the rotational axis:\n\n$I_{1} = m\\left(\\frac{L}{2}\\right)^{2} + m\\left(\\frac{L}{2}\\right)^{2} = \\frac{mL^{2}}{2}$.\n\nIn Figure 2, only the right sphere contributes to the rotational inertia because the left sphere is at the axis of rotation: $I_{2} = mL^{2}$.",
+   "images": [
+    {
+     "file": "ap1_u5_54_q9.png",
+     "rel": "media/ap1_u5_54_q9.png",
+     "width": 0.6
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-Q1",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u5_55_q1.png}\n\nA rectangular block of mass $m$, width $w$, and height $h$ is attached to a tabletop by a hinge at the block's lower right corner, as shown. To hold the block in place, a force of magnitude $F$ is exerted perpendicular to the block at a distance $y$ above the bottom of the left edge of the block. The block is in rotational equilibrium. Which of the following expressions is equal to the distance $y$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{wmg}{2F}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{wmg}{F}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{hmg}{2F}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{hmg}{F}$"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The block is in rotational equilibrium so the net torque exerted on the block about the hinge is zero. Force $F$ has a lever arm equal to $y$ and exerts a clockwise torque; the gravitational force exerts a counterclockwise torque with equal magnitude. The gravitational force acts at the center of mass of the block, which corresponds to a lever arm of $\\frac{w}{2}$. Setting the torques equal to each other yields\n\n$yF = \\left(\\frac{w}{2}\\right)mg$\n\n$y = \\frac{wmg}{2F}$",
+   "images": [
+    {
+     "file": "ap1_u5_55_q1.png",
+     "rel": "media/ap1_u5_55_q1.png",
+     "width": 0.45
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-Q2",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u5_55_q2.png}\n\nA pulley has an outer and an inner rim. The inner rim has radius $R_{1}$ and the outer rim has radius $R_{2}$. A string is wrapped around each rim. The string wrapped around the inner rim is attached to a block of mass $m_{1}$ and the string wrapped around the outer rim is attached to a block of mass $m_{2}$. In this configuration, the pulley-blocks system is in rotational equilibrium. Which of the following equations is correct for this system?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$m_{1} = m_{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$R_{1}m_{1} = R_{2}m_{2}$"
+    },
+    {
+     "label": "C",
+     "text": "$R_{2}m_{1} = R_{1}m_{2}$"
+    },
+    {
+     "label": "D",
+     "text": "$R_{1}^{2}m_{1} = R_{2}^{2}m_{2}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The blocks must be in translational equilibrium, because if they were not they would be accelerating and the pulley would have nonzero angular acceleration. Therefore, the tension in each string is equal to the weight of the block it is attached to. Because the system is in rotational equilibrium the net torque on the pulley must be zero, therefore the torques exerted by each string on the pulley will be in opposite directions and have equal magnitudes.\n\n$\\tau_{1} = \\tau_{2}$\n\n$R_{1}F_{\\perp,1} = R_{2}F_{\\perp,2}$\n\n$R_{1}m_{1}g = R_{2}m_{2}g$\n\n$R_{1}m_{1} = R_{2}m_{2}$",
+   "images": [
+    {
+     "file": "ap1_u5_55_q2.png",
+     "rel": "media/ap1_u5_55_q2.png",
+     "width": 0.23
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-Q3",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u5_55_q3.png}\n\nA disk is initially at rest on a tabletop when four forces, all with the same magnitude, are briefly exerted on the disk at the locations and in the directions shown in the top-view diagram. There is negligible friction between the disk and the tabletop. Which of the following correctly describes the motion of the disk immediately after the forces have been exerted?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The disk will rotate at a constant angular speed."
+    },
+    {
+     "label": "B",
+     "text": "The disk will rotate with an increasing angular speed."
+    },
+    {
+     "label": "C",
+     "text": "The disk will rotate with a decreasing angular speed."
+    },
+    {
+     "label": "D",
+     "text": "The disk will be at rest and not rotating."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The net torque acting on the block is directed clockwise while the forces are exerted, resulting in a brief clockwise acceleration. After the forces are exerted, there is no net torque. Therefore, the disk is in rotational equilibrium and continues rotating at a constant angular speed.",
+   "images": [
+    {
+     "file": "ap1_u5_55_q3.png",
+     "rel": "media/ap1_u5_55_q3.png",
+     "width": 0.28
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-Q4",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u5_55_q4.png}\n\nThe four graphs show the angular velocity $\\omega$ of identical disks as a function of time $t$ over the same time interval. In which of the graphs is the disk in rotational equilibrium?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Graph 1 only"
+    },
+    {
+     "label": "B",
+     "text": "Graphs 1 and 2"
+    },
+    {
+     "label": "C",
+     "text": "Graph 3 only"
+    },
+    {
+     "label": "D",
+     "text": "Graphs 3 and 4"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Rotational equilibrium means no angular acceleration, which corresponds to a constant angular velocity. In both Graphs 1 and 2, the angular velocity is constant.",
+   "images": [
+    {
+     "file": "ap1_u5_55_q4.png",
+     "rel": "media/ap1_u5_55_q4.png",
+     "width": 0.42
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-Q5",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "Static friction in the hinges of a classroom door can exert a maximum total torque on the door of 100 N\\cdot m. A student can push on the door with a force of 200 N. What is the maximum perpendicular distance from the hinges that the student can push on the door without the door moving?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0.005 m"
+    },
+    {
+     "label": "B",
+     "text": "0.01 m"
+    },
+    {
+     "label": "C",
+     "text": "0.5 m"
+    },
+    {
+     "label": "D",
+     "text": "2.0 m"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. To maintain rotational equilibrium, the net torque on the door must be zero. Therefore, the maximum torque exerted by the student must be equal to the maximum torque exerted by the hinge. If the student exerts a torque less than 100 N\\cdot m, the static friction will match the magnitude of the student's torque.\n\n$\\Sigma\\tau = 0$\n\n$\\tau_{\\mathrm{hinge}} - \\tau_{\\mathrm{student}} = 0$\n\n$(100\\ \\mathrm{N\\cdot m}) - r(200\\ \\mathrm{N}) = 0$\n\n$r = 0.5\\ \\mathrm{m}$",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-Q6",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.95\\linewidth]{media/ap1_u5_55_q6.png}\n\nA bar is attached to a pivot at one end of the bar, as shown, and initially held in place in a horizontal orientation above the ground. The bar is then released and swings with negligible friction about the pivot. The bar passes through the labeled orientations A, B, and C before momentarily coming to rest at orientation D. In which of the following orientations, if any, is the bar in rotational equilibrium about the pivot?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "A and C"
+    },
+    {
+     "label": "B",
+     "text": "B only"
+    },
+    {
+     "label": "C",
+     "text": "D only"
+    },
+    {
+     "label": "D",
+     "text": "The bar is not in rotational equilibrium in any of the orientations."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. For the bar to be in rotational equilibrium, the net torque on the bar must be zero. In orientation B, the only forces exerted on the bar are by the pivot and the gravitational force. The force exerted by the pivot exerts no torque on the bar because the force is exerted at the axis of rotation. The gravitational force also exerts no torque because it is exerted parallel to the line connecting the force and the axis of rotation, therefore the lever arm is zero.",
+   "images": [
+    {
+     "file": "ap1_u5_55_q6.png",
+     "rel": "media/ap1_u5_55_q6.png",
+     "width": 0.95
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-Q7",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=1.00\\linewidth]{media/ap1_u5_55_q7.png}\n\nA meterstick of negligible mass is free to rotate about an axis at its left end and is in rotational equilibrium. In addition to a force exerted at the axis of rotation, three forces are exerted on the meterstick. Two of the forces are indicated in the figure. The third force is exerted at the dot at the midpoint of the meterstick. The magnitude of the torque exerted by the third force is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "5 N\\cdot m"
+    },
+    {
+     "label": "B",
+     "text": "15 N\\cdot m"
+    },
+    {
+     "label": "C",
+     "text": "25 N\\cdot m"
+    },
+    {
+     "label": "D",
+     "text": "40 N\\cdot m"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The two forces indicated in the diagram exert counterclockwise torques. The sum of the torques exerted by the two forces is:\n\n$(0.25\\ \\mathrm{m})(20\\ \\mathrm{N}) + (1.0\\ \\mathrm{m})(20\\ \\mathrm{N})\\sin(30^{\\circ}) = 15\\ \\mathrm{N\\cdot m}$.\n\nTherefore, the third force must exert a torque equal in magnitude and opposite in direction to the sum of the other two torques for the net torque to be zero.",
+   "images": [
+    {
+     "file": "ap1_u5_55_q7.png",
+     "rel": "media/ap1_u5_55_q7.png",
+     "width": 1.0
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-Q8",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u5_55_q8.png}\n\nThe uniform rod shown in the figure is fixed to a table by a pivot through the center. The rod is free to rotate about its center. The left end of the rod is at position $x = 0$ and the right end is at $x = L$. A force of magnitude $F$ is exerted at position $x = \\frac{3}{4}L$ and directed toward the top of the page. At what position would an additional force of magnitude $2F$ directed toward the top of the page need to be exerted so that the rod is in rotational equilibrium?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$x = \\frac{1}{8}L$"
+    },
+    {
+     "label": "B",
+     "text": "$x = \\frac{1}{4}L$"
+    },
+    {
+     "label": "C",
+     "text": "$x = \\frac{3}{8}L$"
+    },
+    {
+     "label": "D",
+     "text": "$x = \\frac{1}{2}L$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. For the rod to be in rotational equilibrium, the torques exerted by the two forces must be in opposite directions and equal in magnitude. Since the force of magnitude $2F$ will be directed upward, it will be located to the left of the pivot point to exert a clockwise torque to oppose the counterclockwise torque from the force of magnitude $F$. The location $x$ of the second force can be found by applying the definition of torque, $\\tau = rF_{\\perp}$, where $r$ is the distance from the axis to the point of application of the force. Setting the magnitudes of the torques from the two forces equal:\n\n$\\left(\\frac{3}{4}L - \\frac{1}{2}L\\right)F = \\left(\\frac{1}{2}L - x\\right)(2F)$\n\n$\\frac{1}{4}L = 2\\left(\\frac{1}{2}L - x\\right)$\n\n$x = \\frac{3}{8}L$",
+   "images": [
+    {
+     "file": "ap1_u5_55_q8.png",
+     "rel": "media/ap1_u5_55_q8.png",
+     "width": 0.5
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-Q9",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u5_55_q9.png}\n\nThe axle of a wheel with rotational inertia $0.25\\ \\mathrm{kg\\cdot m^{2}}$ around the center of the wheel is attached to a motor. A brake can be applied at the rim of the wheel at a distance of 0.5 m from the axle, as shown. With the motor exerting a constant torque on the wheel, the brake exerts a force of 2.0 N on the wheel, causing the wheel to rotate with a constant angular speed of 3.0 rad/s. The magnitude of the torque exerted by the motor is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0"
+    },
+    {
+     "label": "B",
+     "text": "0.25 N\\cdot m"
+    },
+    {
+     "label": "C",
+     "text": "1.0 N\\cdot m"
+    },
+    {
+     "label": "D",
+     "text": "2.0 N\\cdot m"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. Because the wheel is rotating with constant angular speed, it is in rotational equilibrium. Therefore, the net torque is equal to zero and the brake is exerting a torque equal in magnitude but opposite in direction to that of the torque exerted by the motor. The torque exerted by the brake is $(0.5\\ \\mathrm{m})(2.0\\ \\mathrm{N}) = 1.0\\ \\mathrm{N\\cdot m}$.",
+   "images": [
+    {
+     "file": "ap1_u5_55_q9.png",
+     "rel": "media/ap1_u5_55_q9.png",
+     "width": 0.31
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.6-Q1",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.6",
+   "topic_title": "Newton's Second Law in Rotational Form",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u5_56_q1.png}\n\nA disk is free to rotate about an axle at the disk's center. A force of magnitude $F$ is exerted tangentially at the edge of the disk, as shown in the left figure, and the disk has angular acceleration $\\alpha$. The disk is returned to rest and a second identical disk is placed on top of the first disk, as shown in the middle figure. The disks move together and do not slip. A force with magnitude $F$ is again exerted tangentially at the edge of the first disk, as shown in the right figure. A student claims that the angular acceleration will again be $\\alpha$ when the force of magnitude $F$ is exerted on the two-disk system. Is the claim correct? Why or why not?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "No, because the rotational inertia of the two-disk system is greater than that of the single disk."
+    },
+    {
+     "label": "B",
+     "text": "No, because the two-disk system has twice the mass as the first disk and will therefore have twice the angular acceleration."
+    },
+    {
+     "label": "C",
+     "text": "Yes, because the net torque exerted by the force is the same in both cases."
+    },
+    {
+     "label": "D",
+     "text": "Yes, because the force is exerted at the same distance from the axis in both cases."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. Angular acceleration is proportional to the net torque and inversely proportional to the rotational inertia. The force will exert the same torque on the two-disk system as it did on the single disk. But the two-disk system has a greater rotational inertia, so the angular acceleration of the two-disk system will be smaller than for the single disk.",
+   "images": [
+    {
+     "file": "ap1_u5_56_q1.png",
+     "rel": "media/ap1_u5_56_q1.png",
+     "width": 0.51
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.6-Q2",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.6",
+   "topic_title": "Newton's Second Law in Rotational Form",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u5_56_q2.png}\n\nTwo spheres, with masses $m$ and $3m$, are connected by a rod of negligible mass, as shown. Three rotational axes are labeled in the figure. Axis B passes through the center of mass of the spheres-rod system, which is represented by the dot, and axes A and C are both a distance $d$ from Axis B. If the same torque is exerted on the system as it rotates about each of the three axes, which of the following correctly compares the angular accelerations $\\alpha_{A}$, $\\alpha_{B}$, and $\\alpha_{C}$ of the spheres-rod system about axes A, B, and C, respectively?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\alpha_{A} = \\alpha_{B} = \\alpha_{C}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\alpha_{C} > \\alpha_{B} > \\alpha_{A}$"
+    },
+    {
+     "label": "C",
+     "text": "$(\\alpha_{A} = \\alpha_{C}) > \\alpha_{B}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\alpha_{B} > (\\alpha_{A} = \\alpha_{C})$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The angular acceleration is given by $\\alpha = \\frac{\\tau}{I_{\\mathrm{sys}}}$, where $I_{\\mathrm{sys}}$ is the rotational inertia of the spheres-rod system. Therefore, the angular acceleration is inversely proportional to the rotational inertia of the system. The rotational inertia is a minimum when the axis passes through the center of mass, and the rotational inertia increases as the axis moves away from the center of mass but remains parallel to the original axis, as described by the parallel axis theorem. Axes A and C are equal distances away from the center of mass, so they will have the same rotational inertia. Because the same torque is exerted about each axis, the angular acceleration will be greatest for Axis B, and will be equal but less for axes A and C.",
+   "images": [
+    {
+     "file": "ap1_u5_56_q2.png",
+     "rel": "media/ap1_u5_56_q2.png",
+     "width": 0.4
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.6-Q3",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.6",
+   "topic_title": "Newton's Second Law in Rotational Form",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.13\\linewidth]{media/ap1_u5_56_q3.png}\n\nOne end of a string of negligible mass is wrapped around a pulley and the other end is connected to a hanging block of mass $m$. A motor exerts a torque of magnitude $\\tau$ on the pulley and causes it to rotate in the clockwise direction, lifting the block. The radius of the pulley is $R$ and the rotational inertia of the pulley is $I$. Which of the following equations accurately represents this scenario and could be used to solve for the angular acceleration $\\alpha$ of the pulley?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\tau - m(\\alpha R - g)R = I\\alpha$"
+    },
+    {
+     "label": "B",
+     "text": "$\\tau - m(\\alpha R + g)R = I\\alpha$"
+    },
+    {
+     "label": "C",
+     "text": "$\\tau - m\\alpha R^{2} = I\\alpha$"
+    },
+    {
+     "label": "D",
+     "text": "$\\tau + m\\alpha R^{2} = I\\alpha$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Applying Newton's second law to the block and substituting $a = \\alpha R$ yields:\n\n$F_{T} - mg = ma$\n\n$F_{T} = m(g + a) = m(g + \\alpha R)$\n\nwhere $F_{T}$ is the tension in the string. Then, applying the rotational form of Newton's second law for the pulley yields:\n\n$\\Sigma\\tau = I\\alpha$\n\n$\\tau - F_{T}R = I\\alpha$\n\nSubstituting the expression for $F_{T}$ into this equation then yields:\n\n$\\tau - m(\\alpha R + g)R = I\\alpha$.\n\nThis equation can be solved for $\\alpha$.",
+   "images": [
+    {
+     "file": "ap1_u5_56_q3.png",
+     "rel": "media/ap1_u5_56_q3.png",
+     "width": 0.13
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.6-Q4",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.6",
+   "topic_title": "Newton's Second Law in Rotational Form",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u5_56_q4.png}\n\nA uniform metal pole is fixed to an axle at its center and has two blocks attached to it. Each block is free to slide along the pole and the blocks are initially placed as shown in the diagram. A string is wrapped around the axle and connected over a pulley to a motor, as shown. The motor pulls the string downward, causing the axle and the pole to rotate. As the pole rotates, the blocks begin to slide apart toward the ends of the pole. There is negligible friction between the blocks and the pole. As the blocks are sliding, the angular acceleration of the axle and pole is constant. Which of the following correctly describes how the magnitude of the force exerted by the motor on the string changes, if at all, as the blocks slide apart?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The force decreases the entire time."
+    },
+    {
+     "label": "B",
+     "text": "The force increases the entire time."
+    },
+    {
+     "label": "C",
+     "text": "The force increases at first, then decreases."
+    },
+    {
+     "label": "D",
+     "text": "The force is constant the entire time."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. As the blocks slide toward the ends of the pole, the rotational inertia of the pole-blocks system increases. Therefore, because the angular acceleration is constant, the torque that the string exerts on the axle must increase, as described by $\\tau = I\\alpha$. The tension force in the string exerts the torque on the axle, therefore the force exerted by the motor on the string must increase.",
+   "images": [
+    {
+     "file": "ap1_u5_56_q4.png",
+     "rel": "media/ap1_u5_56_q4.png",
+     "width": 0.51
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.6-Q5",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.6",
+   "topic_title": "Newton's Second Law in Rotational Form",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.13\\linewidth]{media/ap1_u5_56_q5.png}\n\nA uniform bar is initially at rest on a horizontal surface when the two forces indicated in the top-view figure are exerted at the ends of the rod. The bar is free to rotate about a fixed a pivot at the bar's center that anchors the center of the bar to the horizontal surface. Friction forces are negligible. As indicated by the arrows in the figure, $F_{1} > F_{2}$. A student claims that at the instant shown in the figure the pivot is exerting a nonzero force on the bar and exerting a nonzero torque on the bar about the pivot. Is the student's claim correct? Why or why not?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Yes, because the forces and torques are unbalanced. Therefore, the pivot must balance the forces and torques."
+    },
+    {
+     "label": "B",
+     "text": "Yes, because the pivot will act to prevent the rotation and sliding of the bar."
+    },
+    {
+     "label": "C",
+     "text": "No, because while the pivot does exert a nonzero force on the bar to balance the applied forces, the pivot exerts no torque because the force is applied at the axis of rotation."
+    },
+    {
+     "label": "D",
+     "text": "No, because frictional forces are negligible, and therefore the bar slides freely on the pivot and the pivot exerts no force or torque on the bar."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The lever arm of the force exerted by the pivot is zero, so the pivot exerts no torque on the bar. The pivot does apply a leftward force to the bar to keep the bar in translational equilibrium.",
+   "images": [
+    {
+     "file": "ap1_u5_56_q5.png",
+     "rel": "media/ap1_u5_56_q5.png",
+     "width": 0.13
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.6-Q6",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.6",
+   "topic_title": "Newton's Second Law in Rotational Form",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u5_56_q6.png}\n\nIn Figure 1, a hoop is spinning in place with constant angular velocity $\\omega$ on a smooth surface with negligible friction. In Figure 2, the same hoop is rolling without slipping to the right with constant angular velocity $\\omega$ on a rough surface where friction is not negligible. Which of the following correctly compares the net torque and net force exerted on the hoop in Figures 1 and 2?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The net force and the net torque are zero in both figures."
+    },
+    {
+     "label": "B",
+     "text": "The net force is zero in both figures, but the net torque is nonzero in Figure 2."
+    },
+    {
+     "label": "C",
+     "text": "The net torque is zero in both figures, but the net force is nonzero in Figure 2."
+    },
+    {
+     "label": "D",
+     "text": "The net force and net torque are both zero in Figure 1, but the net torque and net force are both nonzero in Figure 2."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. In both figures, the angular and linear velocities of the hoop are constant. Therefore, the net torque and net force are zero.",
+   "images": [
+    {
+     "file": "ap1_u5_56_q6.png",
+     "rel": "media/ap1_u5_56_q6.png",
+     "width": 0.46
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.6-Q7",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.6",
+   "topic_title": "Newton's Second Law in Rotational Form",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u5_56_q7.png}\n\nAs shown in the top view diagram, a person exerts a perpendicular force of magnitude $F$ on a door at a distance $d$ from the hinge. The length of the door is $L$, and the door has rotational inertia $I$ about the hinge. The door rotates about the hinge with negligible friction. Which of the following expressions is equal to the tangential acceleration of the right end of the door?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{dF}{I}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{d^{2}F}{I}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{LFd}{I}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{L^{2}F}{I}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The tangential acceleration at a distance $r$ is $a = r\\alpha$, where $\\alpha = \\frac{\\Sigma\\tau}{I} = \\frac{Fd}{I}$ because the angular acceleration is caused by the torque exerted by the person. Therefore, at the end of the door, which $L$ is away from the rotational axis, $a = L\\alpha = (L)\\left(\\frac{Fd}{I}\\right)$.",
+   "images": [
+    {
+     "file": "ap1_u5_56_q7.png",
+     "rel": "media/ap1_u5_56_q7.png",
+     "width": 0.45
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.6-Q8",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.6",
+   "topic_title": "Newton's Second Law in Rotational Form",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u5_56_q8.png}\n\nA disk with mass $M$, radius $R$, and rotational inertia $I = \\frac{1}{2}MR^{2}$ around its center is free to rotate with negligible friction forces about a horizontal axle at its center, as shown. A string with negligible mass is wrapped around the disk multiple times and a small block with mass $m$ is attached to its free end. The block is released and the disk begins to rotate. Which of the following expressions is equal to the tension in the string after the block is released?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$mg$"
+    },
+    {
+     "label": "B",
+     "text": "$\\left(m + \\frac{M}{2}\\right)g$"
+    },
+    {
+     "label": "C",
+     "text": "$M\\left(\\frac{mg}{M+m}\\right)$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{M}{2}\\left(\\frac{mg}{\\frac{M}{2}+m}\\right)$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The string tension force exerts a torque on the disk. Applying Newton's second law in rotational form yields:\n\n$\\Sigma\\tau = I\\alpha$\n\n$F_{T}R = \\left(\\frac{1}{2}MR^{2}\\right)\\left(\\frac{a}{R}\\right)$\n\n$F_{T} = \\frac{1}{2}Ma$\n\nThe tangential acceleration $a$ of the edge of the disk is the same as the downward acceleration of the block. Newton's second law for the block yields:\n\n$mg - F_{T} = ma$\n\n$mg - \\frac{1}{2}Ma = ma$\n\n$a = \\frac{mg}{\\frac{M}{2} + m}$\n\nSubstituting this expression for the acceleration into the expression for the tension force yields:\n\n$F_{T} = \\frac{M}{2}\\left(\\frac{mg}{\\frac{M}{2} + m}\\right)$.",
+   "images": [
+    {
+     "file": "ap1_u5_56_q8.png",
+     "rel": "media/ap1_u5_56_q8.png",
+     "width": 0.27
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.6-Q9",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.6",
+   "topic_title": "Newton's Second Law in Rotational Form",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u5_56_q9.png}\n\nThe disk shown in the top-view figures is on a horizontal surface and is free to move with negligible friction. In both figures, two forces of magnitude $F$ are exerted on the disk at the locations and in the directions shown. Which of the following correctly indicates whether the net torque exerted on the disk about its center of mass is greater in Figure 1 or Figure 2, and provides a valid justification?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Figure 1, because both forces exert a clockwise torque."
+    },
+    {
+     "label": "B",
+     "text": "Figure 1, because the net force on the disk is greater."
+    },
+    {
+     "label": "C",
+     "text": "Figure 2, because the line of action of one of the forces passes through the center of mass."
+    },
+    {
+     "label": "D",
+     "text": "Figure 2, because the forces in Figure 1 cancel each other out."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. In Figure 1, both forces have a lever arm equal to the radius of the disk and the torques are in the same direction. In Figure 2, the rightward force does not exert a torque on the disk because the line of action passes through the center of mass. Therefore, in Figure 2, the net torque is half that in Figure 1.",
+   "images": [
+    {
+     "file": "ap1_u5_56_q9.png",
+     "rel": "media/ap1_u5_56_q9.png",
+     "width": 0.48
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
   }
  ]
 }

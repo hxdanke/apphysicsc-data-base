@@ -1,0 +1,294 @@
+{
+  "course": "ap1",
+  "topic": "5.4",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ5.4",
+    "title": "AP Physics 1 — Topic Questions 5.4 (Scoring Guide)",
+    "file": "SG_TQ5.4-20261209-082433-ed1188d8-cba4-451f-ab54-77d2a494813f.pdf",
+    "pages": 9
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u5_54_q1.png}\n\nThree spheres, with masses indicated in the figure, are connected by rods of negligible mass. The spheres-rods system makes a rigid body. Axes 1, 2, and 3 are also indicated in the figure. The rotational inertia of the spheres-rod system about Axis 1, Axis 2, and Axis 3 is $I_{1}$, $I_{2}$, and $I_{3}$, respectively. Which of the following correctly compares $I_{1}$, $I_{2}$, and $I_{3}$?",
+      "images": [
+        {
+          "file": "ap1_u5_54_q1.png",
+          "rel": "media/ap1_u5_54_q1.png",
+          "width": 0.43
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$I_{1} = I_{2} = I_{3}$"
+        },
+        {
+          "label": "B",
+          "text": "$(I_{1} = I_{3}) > I_{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$I_{2} > (I_{1} = I_{3})$"
+        },
+        {
+          "label": "D",
+          "text": "$I_{1} > I_{2} > I_{3}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The rotational inertia of the spheres-rods system about an axis is the sum of the rotational inertias of the individual spheres about that axis. The rotational inertia of each sphere is defined as $I = mr^{2}$, where $r$ is the distance from the center of the sphere to the axis of rotation. For axes 1 and 3, the same amount of mass is the same distance from the axis of rotation, so the rotational inertia about axes 2 and 3 is the same.\n\n$I_{1} = I_{3} = (2m)d^{2} + m(2d)^{2} = 6md^{2}$.\n\nFor Axis 2, both masses are the shorter distance from the axis, so the rotational inertia is less.\n\n$I_{2} = md^{2} + md^{2} = 2md^{2}$."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "Which of the following claims about the rotational inertia of a rigid object is true?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Moving the rotational axis from the center of mass to another axis parallel to the original axis will always increase the rotational inertia of the object about the axis."
+        },
+        {
+          "label": "B",
+          "text": "Moving the rotational axis from the center of mass to another axis parallel to the original axis will only increase the rotational inertia of the object about the axis if the mass is distributed symmetrically about the center of mass."
+        },
+        {
+          "label": "C",
+          "text": "Moving the rotational axis from the center of mass to another axis parallel to the original axis will always decrease the rotational inertia of the object about the axis."
+        },
+        {
+          "label": "D",
+          "text": "Moving the rotational axis from the center of mass to another axis parallel to the original axis will only decrease the rotational inertia of the object about the axis if the mass is distributed symmetrically about the center of mass."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Because more mass will be distributed further from the axis of rotation, moving the axis away from the center of mass will always increase the rotational inertia. This is shown by the parallel axis theorem which states that $I' = I_{\\mathrm{cm}} + md^{2}$, where $I_{\\mathrm{cm}}$ is the rotational inertia about an axis through the center of mass, $m$ is the mass of the object, and $d$ is the distance of the new rotational axis from the center of mass. Moving the axis of rotation away from the center of mass to a new location parallel to the original axis can only increase the rotational inertia."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.73\\linewidth]{media/ap1_u5_54_q3.png}\n\nA uniformly dense cylinder can rotate about any of four axes, as shown. The cylinder has radius $r$ and length $L$, where $r \\ll L$. About which axis does the cylinder have the greatest rotational inertia?",
+      "images": [
+        {
+          "file": "ap1_u5_54_q3.png",
+          "rel": "media/ap1_u5_54_q3.png",
+          "width": 0.73
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Axis 1"
+        },
+        {
+          "label": "B",
+          "text": "Axis 2"
+        },
+        {
+          "label": "C",
+          "text": "Axis 3"
+        },
+        {
+          "label": "D",
+          "text": "Axis 4"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. About this axis, the cylinder has the most mass farthest from the axis of rotation."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u5_54_q4.png}\n\nThe symmetrical object shown in the figure is made of a material with uniform density and the object has mass 5 kg and length 4.0 m. The object has rotational inertia $10\\ \\mathrm{kg\\cdot m^{2}}$ about a vertical axis through its center of mass, which is indicated by the solid line in the figure. What would the rotational inertia of the object be about a vertical axis at the right edge of the object, as indicated by the dashed line in the figure?",
+      "images": [
+        {
+          "file": "ap1_u5_54_q4.png",
+          "rel": "media/ap1_u5_54_q4.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$20\\ \\mathrm{kg\\cdot m^{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "$27\\ \\mathrm{kg\\cdot m^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$30\\ \\mathrm{kg\\cdot m^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$90\\ \\mathrm{kg\\cdot m^{2}}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The parallel axis theorem states that the rotational inertia of an object about an axis parallel to an axis through the center of mass is equal to $I' = I_{\\mathrm{cm}} + md^{2}$, where $I_{\\mathrm{cm}}$ is the rotational inertia about the center of mass, $m$ is the mass of the object, and $d$ is the distance between the center of mass and the axis of rotation. In this case, $d = 2.0\\ \\mathrm{m}$, and therefore $I' = (10\\ \\mathrm{kg\\cdot m^{2}}) + (5\\ \\mathrm{kg})(2.0\\ \\mathrm{m})^{2} = 30\\ \\mathrm{kg\\cdot m^{2}}$."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u5_54_q5.png}\n\nA rectangular rigid body consists of four spheres of equal mass connected by rods with negligible mass. The length of the long side of the rectangle is twice that of the short side. In Figure 1, the system is oriented as shown and rotates about the dashed axis that passes through the center of mass of the system. The rotational inertia about the axis is $I_{1}$. In Figure 2, the system is turned $90^{\\circ}$ and rotates about the dashed axis shown that also passes through the center of mass of the system. The rotational inertia of the system about the axis is $I_{2}$. Which of the following correctly compares $I_{2}$ and $I_{1}$?",
+      "images": [
+        {
+          "file": "ap1_u5_54_q5.png",
+          "rel": "media/ap1_u5_54_q5.png",
+          "width": 0.43
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$I_{2} > 2I_{1}$"
+        },
+        {
+          "label": "B",
+          "text": "$I_{2} = 2I_{1}$"
+        },
+        {
+          "label": "C",
+          "text": "$I_{2} = \\frac{I_{1}}{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$I_{2} < \\frac{I_{1}}{2}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The rotational inertia of the system is the sum of the rotational inertias of each sphere about the axis. In both figures, the masses of the spheres do not change, but the distance of the spheres from the axis changes. The rotational inertia is defined as $I = mr^{2}$, where is the distance from the rotational axis. Therefore, because all of the spheres are twice as far from the rotational axis in Figure 2, the rotational inertia will be a factor of four greater than that in Figure 1. Therefore, $I_{2} > 2I_{1}$."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u5_54_q6.png}\n\nA cylindrical rod is attached to a disk, as shown. The mass of the rod is equal to the mass of the disk and both the rod and disk have uniform density. The rod-disk system rotates about the dashed axis shown, which goes through the center of mass of the system. Which of the following claims about the rotational inertia of the system is true?",
+      "images": [
+        {
+          "file": "ap1_u5_54_q6.png",
+          "rel": "media/ap1_u5_54_q6.png",
+          "width": 0.24
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The rod and the disk both contribute the same amount to the system's rotational inertia."
+        },
+        {
+          "label": "B",
+          "text": "The rod contributes more to the system's rotational inertia than the disk."
+        },
+        {
+          "label": "C",
+          "text": "The disk contributes more to the system's rotational inertia than the rod."
+        },
+        {
+          "label": "D",
+          "text": "The faster the system spins, the more the disk contributes to the system's rotational inertia."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The disk has more mass that is located further away from the rotational axis than the rod does. The rotational inertia increases when mass is further from the axis."
+    },
+    {
+      "number": 7,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u5_54_q7.png}\n\nThree small spheres are attached to a rod of negligible mass that is parallel to the $x$-axis and free to rotate about a pivot at $x = 0$, as shown. The masses and locations of the spheres are indicated in the figure. The rotational inertia of the spheres-rod system about the pivot is most nearly",
+      "images": [
+        {
+          "file": "ap1_u5_54_q7.png",
+          "rel": "media/ap1_u5_54_q7.png",
+          "width": 0.5
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$3.5 \\times 10^{-3}\\ \\mathrm{kg\\cdot m^{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "$5.0 \\times 10^{-3}\\ \\mathrm{kg\\cdot m^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$8.5 \\times 10^{-3}\\ \\mathrm{kg\\cdot m^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$2.4 \\times 10^{-2}\\ \\mathrm{kg\\cdot m^{2}}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The rotational inertial of the system is the sum of the individual rotational inertias of the spheres about the pivot, each of which is defined as $I = mr^{2}$, where $r$ is the distance between the center of the sphere and the rotational axis at $x = 0$.\n\n$I_{\\mathrm{tot}} = (0.3\\ \\mathrm{kg})(0.05\\ \\mathrm{m})^{2} + (0.2\\ \\mathrm{kg})(0.10\\ \\mathrm{m})^{2} + (0.1\\ \\mathrm{kg})(0.15\\ \\mathrm{m})^{2}$\n\n$I_{\\mathrm{tot}} = 0.005\\ \\mathrm{kg\\cdot m^{2}} = 5.0 \\times 10^{-3}\\ \\mathrm{kg\\cdot m^{2}}$"
+    },
+    {
+      "number": 8,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.15\\linewidth]{media/ap1_u5_54_q8.png}\n\nThe rotational inertia of a uniform rod of mass $m$ and length $L$ about the rod's center is $\\frac{1}{12}mL^{2}$. Four identical rods, each with length 0.50 m and mass 6.0 kg, are connected at their ends to form a square, as shown. What is the rotational inertia of the square about a vertical axis through the center of the square, as indicated by the dashed line?",
+      "images": [
+        {
+          "file": "ap1_u5_54_q8.png",
+          "rel": "media/ap1_u5_54_q8.png",
+          "width": 0.15
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0.25\\ \\mathrm{kg\\cdot m^{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "$0.50\\ \\mathrm{kg\\cdot m^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$0.75\\ \\mathrm{kg\\cdot m^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$1.00\\ \\mathrm{kg\\cdot m^{2}}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The rotational inertia of the square about the vertical axis is the sum of the rotational inertias of the four rods about the vertical axis. The two horizontal rods each have rotational inertia\n\n$I_{\\mathrm{horiz}} = \\frac{1}{12}mL^{2} = \\frac{1}{12}(6\\ \\mathrm{kg})(0.5\\ \\mathrm{m})^{2} = 0.125\\ \\mathrm{kg\\cdot m^{2}}$.\n\nTherefore, the sum of the rotational inertias of the horizontal rods is $2I_{\\mathrm{horiz}} = 0.25\\ \\mathrm{kg\\cdot m^{2}}$. In the two vertical rods, all of the mass is a distance $\\frac{L}{2} = 0.25\\ \\mathrm{m}$ from the axis of rotation, so each vertical rod will have rotational inertia $I_{\\mathrm{vert}} = m\\left(\\frac{L}{2}\\right)^{2} = (6\\ \\mathrm{kg})(0.25\\ \\mathrm{m})^{2} = 0.375\\ \\mathrm{kg\\cdot m^{2}}$. The sum of the rotational inertias of the vertical rods is $2I_{\\mathrm{vert}} = 0.75\\ \\mathrm{kg\\cdot m^{2}}$. Therefore, the rotational inertia of the square is $0.25\\ \\mathrm{kg\\cdot m^{2}} + 0.75\\ \\mathrm{kg\\cdot m^{2}} = 1.00\\ \\mathrm{kg\\cdot m^{2}}$."
+    },
+    {
+      "number": 9,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.60\\linewidth]{media/ap1_u5_54_q9.png}\n\nTwo spheres, each of mass $m$, are attached to the ends of a bar of length $L$ and negligible mass. Figure 1 shows the spheres-bar system, which has rotational inertia $I_{1}$, rotating about the center of the bar with angular velocity $\\omega$. Figure 2 shows the system, which has rotational inertia $I_{2}$, rotating with angular velocity $\\frac{\\omega}{2}$ about the left sphere. Which of the following correctly compares $I_{1}$ and $I_{2}$?",
+      "images": [
+        {
+          "file": "ap1_u5_54_q9.png",
+          "rel": "media/ap1_u5_54_q9.png",
+          "width": 0.6
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$I_{1} = \\frac{I_{2}}{4}$"
+        },
+        {
+          "label": "B",
+          "text": "$I_{1} = \\frac{I_{2}}{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$I_{1} = I_{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$I_{1} = 2I_{2}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The rotational inertia of the system is the sum of the rotational inertias of the individual components of the system. In Figure 1, the rotational inertia is the sum of the rotational inertias of each sphere about the rotational axis:\n\n$I_{1} = m\\left(\\frac{L}{2}\\right)^{2} + m\\left(\\frac{L}{2}\\right)^{2} = \\frac{mL^{2}}{2}$.\n\nIn Figure 2, only the right sphere contributes to the rotational inertia because the left sphere is at the axis of rotation: $I_{2} = mL^{2}$."
+    }
+  ]
+}
