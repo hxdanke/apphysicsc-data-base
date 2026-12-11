@@ -1,0 +1,270 @@
+{
+  "course": "ap1",
+  "topic": "8.1",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "TB_TQ8.1",
+    "title": "AP Physics 1 — Topic Questions 8.1 (Test Booklet)",
+    "file": "TB_TQ8.1-20261209-083035-a2d5bdb5-c25a-43c7-8723-a86fc64bab89.pdf",
+    "pages": 3
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u8_81_q1.png}\n\nThe cubical box shown in the figure has edges with length 0.50 m. The box, which has negligible mass, is filled with 125 identical spheres that each has a density of $100\\ \\mathrm{kg/m^{3}}$ and a radius of 0.050 m. The average density of the box with the spheres inside is most nearly",
+      "images": [
+        {
+          "file": "ap1_u8_81_q1.png",
+          "rel": "media/ap1_u8_81_q1.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0.082\\ \\mathrm{kg/m^{3}}$"
+        },
+        {
+          "label": "B",
+          "text": "$6.5\\ \\mathrm{kg/m^{3}}$"
+        },
+        {
+          "label": "C",
+          "text": "$52\\ \\mathrm{kg/m^{3}}$"
+        },
+        {
+          "label": "D",
+          "text": "$100\\ \\mathrm{kg/m^{3}}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The average density is the total mass of the spheres divided by the volume of the box. Each sphere has a volume of $\\frac{4}{3}\\pi(0.050\\ \\mathrm{m})^{3} = 5.2 \\times 10^{-4}\\ \\mathrm{m^{3}}$, so its mass is $m = \\rho V = (100\\ \\mathrm{kg/m^{3}})(5.2 \\times 10^{-4}\\ \\mathrm{m^{3}}) = 0.052\\ \\mathrm{kg}$. The 125 spheres therefore have a total mass of about 6.5 kg, and the volume of the box is $(0.50\\ \\mathrm{m})^{3} = 0.125\\ \\mathrm{m^{3}}$. The average density is $\\frac{6.5\\ \\mathrm{kg}}{0.125\\ \\mathrm{m^{3}}} = 52\\ \\mathrm{kg/m^{3}}$."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "Block X and Block Y are made of the same material. The volume of Block X is $V$ and the volume of Block Y is $3V$. Which of the following correctly compares $\\rho_{X}$, the density of Block X, to $\\rho_{Y}$, the density of Block Y?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\rho_{X} < \\rho_{Y}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\rho_{X} = \\rho_{Y}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\rho_{X} > \\rho_{Y}$"
+        },
+        {
+          "label": "D",
+          "text": "The comparison cannot be made without knowing the mass of each block."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Density is a property of the material from which an object is made, so two blocks made of the same material have the same density regardless of their volumes or masses."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "Spheres X, Y, and Z have the radii and masses indicated in the table. Which of the following correctly compares $\\rho_{X}$, $\\rho_{Y}$, and $\\rho_{Z}$, the densities of spheres X, Y, and Z, respectively?",
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Sphere",
+          "Radius",
+          "Mass"
+        ],
+        "rows": [
+          [
+            "X",
+            "$R$",
+            "$2M$"
+          ],
+          [
+            "Y",
+            "$2R$",
+            "$M$"
+          ],
+          [
+            "Z",
+            "$2R$",
+            "$4M$"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\rho_{X} > (\\rho_{Y} = \\rho_{Z})$"
+        },
+        {
+          "label": "B",
+          "text": "$\\rho_{X} > \\rho_{Z} > \\rho_{Y}$"
+        },
+        {
+          "label": "C",
+          "text": "$(\\rho_{Y} = \\rho_{Z}) > \\rho_{X}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\rho_{Z} > \\rho_{Y} > \\rho_{X}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Density is mass divided by volume, and the volume of a sphere is proportional to the cube of its radius. Using $\\frac{4}{3}\\pi R^{3} = V_{0}$, the densities are $\\rho_{X} = \\frac{2M}{V_{0}}$, $\\rho_{Y} = \\frac{M}{8V_{0}}$, and $\\rho_{Z} = \\frac{4M}{8V_{0}} = \\frac{0.5M}{V_{0}}$. Therefore $\\rho_{X} > \\rho_{Z} > \\rho_{Y}$."
+    },
+    {
+      "number": 4,
+      "page": 2,
+      "stem": "A student wants to determine the density of an irregularly shaped object. The student partially fills a large graduated cylinder with water, records the initial volume $V_{i}$, and then places the graduated cylinder on a scale and records the mass $M_{i}$. The student then places the object in the water and it comes to rest on the bottom of the graduated cylinder. The student then records the mass reading on the scale, $M_{f}$, and the volume reading on the graduated cylinder, $V_{f}$. Which of the following correctly indicates a method that could be used to determine the density of the object, and provides a valid justification?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Dividing $M_{f}$ by $V_{f}$, because density is the ratio of mass to volume."
+        },
+        {
+          "label": "B",
+          "text": "Dividing $M_{f}$ by $V_{f}$, because the scale reading represents the mass of the object and the volume reading represents the volume of the object."
+        },
+        {
+          "label": "C",
+          "text": "Dividing $(M_{f} - M_{i})$ by $(V_{f} - V_{i})$, because the difference in mass is equal to the mass of the object and the difference in volume is equal to the volume of the object."
+        },
+        {
+          "label": "D",
+          "text": "Dividing $(M_{f} - M_{i})$ by $(V_{f} - V_{i})$, because the difference in mass represents the mass of the object and the difference in volume represents the volume of the water."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The scale reading includes the mass of the cylinder and the water, so the object's mass is the difference between the final and initial readings, $M_{f} - M_{i}$. Because the object is fully submerged and rests on the bottom, the rise in the water level is equal to the volume of the object, $V_{f} - V_{i}$. Dividing these differences gives the density of the object."
+    },
+    {
+      "number": 5,
+      "page": 2,
+      "stem": "During an experiment, a flexible spherical balloon containing air is compressed. During the compression, the volume of the balloon decreases, but the balloon maintains its spherical shape and the number of gas atoms inside the balloon is constant. Which of the following correctly indicates how the density of the gas changes, if at all, as it is compressed?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The density of the gas will remain the same because the same amount of gas is in the balloon."
+        },
+        {
+          "label": "B",
+          "text": "The density of the gas will remain the same because the shape of the balloon does not change."
+        },
+        {
+          "label": "C",
+          "text": "The density of the gas will increase because the mass of the gas is constant and the volume of the balloon decreases."
+        },
+        {
+          "label": "D",
+          "text": "The density of the gas will increase because the mass of the gas increases."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Density is mass divided by volume. Because the number of gas atoms does not change, the mass of the gas is constant, but the volume of the balloon decreases, so the density of the gas increases."
+    },
+    {
+      "number": 6,
+      "page": 2,
+      "stem": "The density of copper is $8960\\ \\mathrm{kg/m^{3}}$. The mass of a copper sphere with a radius of 0.03 m is most nearly",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$1.26 \\times 10^{-8}\\ \\mathrm{kg}$"
+        },
+        {
+          "label": "B",
+          "text": "$1.01\\ \\mathrm{kg}$"
+        },
+        {
+          "label": "C",
+          "text": "$25.3\\ \\mathrm{kg}$"
+        },
+        {
+          "label": "D",
+          "text": "$7.92 \\times 10^{7}\\ \\mathrm{kg}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The volume of the sphere is $\\frac{4}{3}\\pi(0.03\\ \\mathrm{m})^{3} = 1.13 \\times 10^{-4}\\ \\mathrm{m^{3}}$, so the mass is $m = \\rho V = (8960\\ \\mathrm{kg/m^{3}})(1.13 \\times 10^{-4}\\ \\mathrm{m^{3}}) = 1.01\\ \\mathrm{kg}$."
+    },
+    {
+      "number": 7,
+      "page": 3,
+      "stem": "Fluid X has density $\\rho_{0}$ and Fluid Y has density $\\frac{3\\rho_{0}}{2}$. A volume $V$ of Fluid X and a volume $2V$ of Fluid Y are added to a container and mixed together. Assume the total volume of the mixture is equal to the sum of the volumes of the fluids. Which of the following correctly describes the average density $\\rho_{\\mathrm{avg}}$ of the fluid mixture?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\rho_{\\mathrm{avg}} < \\rho_{0}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\rho_{\\mathrm{avg}} = \\rho_{0}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\rho_{0} < \\rho_{\\mathrm{avg}} < 2\\rho_{0}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\rho_{\\mathrm{avg}} \\geq 2\\rho_{0}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The mass of the mixture is $\\rho_{0}V + \\frac{3\\rho_{0}}{2}(2V) = 4\\rho_{0}V$, and the total volume is $3V$. The average density is therefore $\\frac{4\\rho_{0}V}{3V} = 1.33\\rho_{0}$, which is greater than $\\rho_{0}$ but less than $2\\rho_{0}$."
+    },
+    {
+      "number": 8,
+      "page": 3,
+      "stem": "Identical Cylinders 1 and 2 each have mass $m$ and are partially filled with different fluids. The fluid in Cylinder 1 has a volume $V$ and the fluid in Cylinder 2 has a volume $2V$. When Cylinder 1 is placed on a scale calibrated to measure mass, the scale reads a mass $M$. When Cylinder 2 is placed on the scale, the scale reads a mass $2M$. A student claims that this indicates the densities of the two fluids are equal. Is the claim correct? Why or why not?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the ratio of mass to volume of the two fluids is the same."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the containers are identical."
+        },
+        {
+          "label": "C",
+          "text": "No, because the student neglected to account for the effect that the mass of the cylinders has on the scale reading."
+        },
+        {
+          "label": "D",
+          "text": "No, because the student neglected to account for the total volume of the cylinders."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The scale reading includes the mass of the cylinder, so $M = m + \\rho_{1}V$ and $2M = m + \\rho_{2}(2V)$. Solving this system gives $m = 2V(\\rho_{2} - \\rho_{1})$, which means the densities are equal only if the mass of the cylinders were zero. Because the student did not account for the mass of the cylinders, the claim is incorrect."
+    },
+    {
+      "number": 9,
+      "page": 3,
+      "stem": "A cylindrical container is filled with water of density $1000\\ \\mathrm{kg/m^{3}}$ to a depth of 0.05 m. If the container holds 0.40 kg of water, the radius of the container is most nearly",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0.05\\ \\mathrm{m}$"
+        },
+        {
+          "label": "B",
+          "text": "$0.01\\ \\mathrm{m}$"
+        },
+        {
+          "label": "C",
+          "text": "$0.008\\ \\mathrm{m}$"
+        },
+        {
+          "label": "D",
+          "text": "$0.0004\\ \\mathrm{m}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The volume of the water is $V = \\frac{m}{\\rho} = \\frac{0.40\\ \\mathrm{kg}}{1000\\ \\mathrm{kg/m^{3}}} = 4.0 \\times 10^{-4}\\ \\mathrm{m^{3}}$. For a cylinder $V = \\pi r^{2}h$, so $r = \\sqrt{\\frac{V}{\\pi h}} = \\sqrt{\\frac{4.0 \\times 10^{-4}\\ \\mathrm{m^{3}}}{\\pi(0.05\\ \\mathrm{m})}} = 0.050\\ \\mathrm{m}$."
+    }
+  ]
+}

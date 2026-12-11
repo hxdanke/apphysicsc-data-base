@@ -14379,6 +14379,1591 @@
    "needs_review": false,
    "stem_blocks": [],
    "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.1-Q1",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.1",
+   "topic_title": "Internal Structure and Density",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u8_81_q1.png}\n\nThe cubical box shown in the figure has edges with length 0.50 m. The box, which has negligible mass, is filled with 125 identical spheres that each has a density of $100\\ \\mathrm{kg/m^{3}}$ and a radius of 0.050 m. The average density of the box with the spheres inside is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$0.082\\ \\mathrm{kg/m^{3}}$"
+    },
+    {
+     "label": "B",
+     "text": "$6.5\\ \\mathrm{kg/m^{3}}$"
+    },
+    {
+     "label": "C",
+     "text": "$52\\ \\mathrm{kg/m^{3}}$"
+    },
+    {
+     "label": "D",
+     "text": "$100\\ \\mathrm{kg/m^{3}}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The average density is the total mass of the spheres divided by the volume of the box. Each sphere has a volume of $\\frac{4}{3}\\pi(0.050\\ \\mathrm{m})^{3} = 5.2 \\times 10^{-4}\\ \\mathrm{m^{3}}$, so its mass is $m = \\rho V = (100\\ \\mathrm{kg/m^{3}})(5.2 \\times 10^{-4}\\ \\mathrm{m^{3}}) = 0.052\\ \\mathrm{kg}$. The 125 spheres therefore have a total mass of about 6.5 kg, and the volume of the box is $(0.50\\ \\mathrm{m})^{3} = 0.125\\ \\mathrm{m^{3}}$. The average density is $\\frac{6.5\\ \\mathrm{kg}}{0.125\\ \\mathrm{m^{3}}} = 52\\ \\mathrm{kg/m^{3}}$.",
+   "images": [
+    {
+     "file": "ap1_u8_81_q1.png",
+     "rel": "media/ap1_u8_81_q1.png",
+     "width": 0.41
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.1-Q2",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.1",
+   "topic_title": "Internal Structure and Density",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "Block X and Block Y are made of the same material. The volume of Block X is $V$ and the volume of Block Y is $3V$. Which of the following correctly compares $\\rho_{X}$, the density of Block X, to $\\rho_{Y}$, the density of Block Y?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\rho_{X} < \\rho_{Y}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\rho_{X} = \\rho_{Y}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\rho_{X} > \\rho_{Y}$"
+    },
+    {
+     "label": "D",
+     "text": "The comparison cannot be made without knowing the mass of each block."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Density is a property of the material from which an object is made, so two blocks made of the same material have the same density regardless of their volumes or masses.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.1-Q3",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.1",
+   "topic_title": "Internal Structure and Density",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "Spheres X, Y, and Z have the radii and masses indicated in the table. Which of the following correctly compares $\\rho_{X}$, $\\rho_{Y}$, and $\\rho_{Z}$, the densities of spheres X, Y, and Z, respectively?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\rho_{X} > (\\rho_{Y} = \\rho_{Z})$"
+    },
+    {
+     "label": "B",
+     "text": "$\\rho_{X} > \\rho_{Z} > \\rho_{Y}$"
+    },
+    {
+     "label": "C",
+     "text": "$(\\rho_{Y} = \\rho_{Z}) > \\rho_{X}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\rho_{Z} > \\rho_{Y} > \\rho_{X}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Density is mass divided by volume, and the volume of a sphere is proportional to the cube of its radius. Using $\\frac{4}{3}\\pi R^{3} = V_{0}$, the densities are $\\rho_{X} = \\frac{2M}{V_{0}}$, $\\rho_{Y} = \\frac{M}{8V_{0}}$, and $\\rho_{Z} = \\frac{4M}{8V_{0}} = \\frac{0.5M}{V_{0}}$. Therefore $\\rho_{X} > \\rho_{Z} > \\rho_{Y}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "stem_table": {
+    "position": "before",
+    "headers": [
+     "Sphere",
+     "Radius",
+     "Mass"
+    ],
+    "rows": [
+     [
+      "X",
+      "$R$",
+      "$2M$"
+     ],
+     [
+      "Y",
+      "$2R$",
+      "$M$"
+     ],
+     [
+      "Z",
+      "$2R$",
+      "$4M$"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "AP1-U8-8.1-Q4",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.1",
+   "topic_title": "Internal Structure and Density",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "A student wants to determine the density of an irregularly shaped object. The student partially fills a large graduated cylinder with water, records the initial volume $V_{i}$, and then places the graduated cylinder on a scale and records the mass $M_{i}$. The student then places the object in the water and it comes to rest on the bottom of the graduated cylinder. The student then records the mass reading on the scale, $M_{f}$, and the volume reading on the graduated cylinder, $V_{f}$. Which of the following correctly indicates a method that could be used to determine the density of the object, and provides a valid justification?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Dividing $M_{f}$ by $V_{f}$, because density is the ratio of mass to volume."
+    },
+    {
+     "label": "B",
+     "text": "Dividing $M_{f}$ by $V_{f}$, because the scale reading represents the mass of the object and the volume reading represents the volume of the object."
+    },
+    {
+     "label": "C",
+     "text": "Dividing $(M_{f} - M_{i})$ by $(V_{f} - V_{i})$, because the difference in mass is equal to the mass of the object and the difference in volume is equal to the volume of the object."
+    },
+    {
+     "label": "D",
+     "text": "Dividing $(M_{f} - M_{i})$ by $(V_{f} - V_{i})$, because the difference in mass represents the mass of the object and the difference in volume represents the volume of the water."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The scale reading includes the mass of the cylinder and the water, so the object's mass is the difference between the final and initial readings, $M_{f} - M_{i}$. Because the object is fully submerged and rests on the bottom, the rise in the water level is equal to the volume of the object, $V_{f} - V_{i}$. Dividing these differences gives the density of the object.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.1-Q5",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.1",
+   "topic_title": "Internal Structure and Density",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "During an experiment, a flexible spherical balloon containing air is compressed. During the compression, the volume of the balloon decreases, but the balloon maintains its spherical shape and the number of gas atoms inside the balloon is constant. Which of the following correctly indicates how the density of the gas changes, if at all, as it is compressed?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The density of the gas will remain the same because the same amount of gas is in the balloon."
+    },
+    {
+     "label": "B",
+     "text": "The density of the gas will remain the same because the shape of the balloon does not change."
+    },
+    {
+     "label": "C",
+     "text": "The density of the gas will increase because the mass of the gas is constant and the volume of the balloon decreases."
+    },
+    {
+     "label": "D",
+     "text": "The density of the gas will increase because the mass of the gas increases."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. Density is mass divided by volume. Because the number of gas atoms does not change, the mass of the gas is constant, but the volume of the balloon decreases, so the density of the gas increases.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.1-Q6",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.1",
+   "topic_title": "Internal Structure and Density",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "The density of copper is $8960\\ \\mathrm{kg/m^{3}}$. The mass of a copper sphere with a radius of 0.03 m is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$1.26 \\times 10^{-8}\\ \\mathrm{kg}$"
+    },
+    {
+     "label": "B",
+     "text": "1.01 kg"
+    },
+    {
+     "label": "C",
+     "text": "25.3 kg"
+    },
+    {
+     "label": "D",
+     "text": "$7.92 \\times 10^{7}\\ \\mathrm{kg}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The volume of the sphere is $\\frac{4}{3}\\pi(0.03\\ \\mathrm{m})^{3} = 1.13 \\times 10^{-4}\\ \\mathrm{m^{3}}$, so the mass is $m = \\rho V = (8960\\ \\mathrm{kg/m^{3}})(1.13 \\times 10^{-4}\\ \\mathrm{m^{3}}) = 1.01\\ \\mathrm{kg}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.1-Q7",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.1",
+   "topic_title": "Internal Structure and Density",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "Fluid X has density $\\rho_{0}$ and Fluid Y has density $\\frac{3\\rho_{0}}{2}$. A volume $V$ of Fluid X and a volume $2V$ of Fluid Y are added to a container and mixed together. Assume the total volume of the mixture is equal to the sum of the volumes of the fluids. Which of the following correctly describes the average density $\\rho_{\\mathrm{avg}}$ of the fluid mixture?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\rho_{\\mathrm{avg}} < \\rho_{0}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\rho_{\\mathrm{avg}} = \\rho_{0}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\rho_{0} < \\rho_{\\mathrm{avg}} < 2\\rho_{0}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\rho_{\\mathrm{avg}} \\geq 2\\rho_{0}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The mass of the mixture is $\\rho_{0}V + \\frac{3\\rho_{0}}{2}(2V) = 4\\rho_{0}V$, and the total volume is $3V$. The average density is therefore $\\frac{4\\rho_{0}V}{3V} = 1.33\\rho_{0}$, which is greater than $\\rho_{0}$ but less than $2\\rho_{0}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.1-Q8",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.1",
+   "topic_title": "Internal Structure and Density",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "Identical Cylinders 1 and 2 each have mass $m$ and are partially filled with different fluids. The fluid in Cylinder 1 has a volume $V$ and the fluid in Cylinder 2 has a volume $2V$. When Cylinder 1 is placed on a scale calibrated to measure mass, the scale reads a mass $M$. When Cylinder 2 is placed on the scale, the scale reads a mass $2M$. A student claims that this indicates the densities of the two fluids are equal. Is the claim correct? Why or why not?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Yes, because the ratio of mass to volume of the two fluids is the same."
+    },
+    {
+     "label": "B",
+     "text": "Yes, because the containers are identical."
+    },
+    {
+     "label": "C",
+     "text": "No, because the student neglected to account for the effect that the mass of the cylinders has on the scale reading."
+    },
+    {
+     "label": "D",
+     "text": "No, because the student neglected to account for the total volume of the cylinders."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The scale reading includes the mass of the cylinder, so $M = m + \\rho_{1}V$ and $2M = m + \\rho_{2}(2V)$. Solving this system gives $m = 2V(\\rho_{2} - \\rho_{1})$, which means the densities are equal only if the mass of the cylinders were zero. Because the student did not account for the mass of the cylinders, the claim is incorrect.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.1-Q9",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.1",
+   "topic_title": "Internal Structure and Density",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "A cylindrical container is filled with water of density $1000\\ \\mathrm{kg/m^{3}}$ to a depth of 0.05 m. If the container holds 0.40 kg of water, the radius of the container is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0.05 m"
+    },
+    {
+     "label": "B",
+     "text": "0.01 m"
+    },
+    {
+     "label": "C",
+     "text": "0.008 m"
+    },
+    {
+     "label": "D",
+     "text": "0.0004 m"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The volume of the water is $V = \\frac{m}{\\rho} = \\frac{0.40\\ \\mathrm{kg}}{1000\\ \\mathrm{kg/m^{3}}} = 4.0 \\times 10^{-4}\\ \\mathrm{m^{3}}$. For a cylinder $V = \\pi r^{2}h$, so $r = \\sqrt{\\frac{V}{\\pi h}} = \\sqrt{\\frac{4.0 \\times 10^{-4}\\ \\mathrm{m^{3}}}{\\pi(0.05\\ \\mathrm{m})}} = 0.050\\ \\mathrm{m}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.2-Q1",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.2",
+   "topic_title": "Pressure",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u8_82_q1.png}\n\nA rectangular box of uniform density can be placed on a table in any of the three orientations shown in the figure. The surface area of the box touching the table in each orientation is $A_{X}$, $A_{Y}$, $A_{Z}$, for orientation X, Y, and Z, respectively, where $A_{X} > A_{Y} > A_{Z}$. A student claims that the pressure exerted by the box on the table is greatest in Orientation X. Is the student's claim correct? Why or why not?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Yes, because the pressure increases with increasing surface area in contact with the table."
+    },
+    {
+     "label": "B",
+     "text": "Yes, because the weight of the box is greatest in Orientation X."
+    },
+    {
+     "label": "C",
+     "text": "No, because the pressure is the same regardless of orientation."
+    },
+    {
+     "label": "D",
+     "text": "No, because the pressure decreases with increasing surface area in contact with the table."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The pressure exerted by the box on the table is its weight divided by the area of the surface in contact with the table. The weight is the same in every orientation, so the pressure is greatest when the contact area is smallest (Orientation Z) and decreases as the contact area increases. Orientation X has the greatest contact area, so the pressure is the least, not the greatest.",
+   "images": [
+    {
+     "file": "ap1_u8_82_q1.png",
+     "rel": "media/ap1_u8_82_q1.png",
+     "width": 0.53
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.2-Q2",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.2",
+   "topic_title": "Pressure",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u8_82_q2.png}\n\nA tank with a rectangular base is filled to a depth of 3 m with water of density $1000\\ \\mathrm{kg/m^{3}}$. The tank is open on top. The base of the tank is 4 m long by 2 m wide, as shown in the figure. The absolute pressure of the water at the bottom of the tank is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "30,000 Pa"
+    },
+    {
+     "label": "B",
+     "text": "130,000 Pa"
+    },
+    {
+     "label": "C",
+     "text": "240,000 Pa"
+    },
+    {
+     "label": "D",
+     "text": "$1.04 \\times 10^{6}\\ \\mathrm{Pa}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The absolute pressure at the bottom is the atmospheric pressure plus the gauge pressure due to the water: $P = P_{\\mathrm{atm}} + \\rho gh = 1.0 \\times 10^{5}\\ \\mathrm{Pa} + (1000\\ \\mathrm{kg/m^{3}})(10\\ \\mathrm{m/s^{2}})(3\\ \\mathrm{m}) = 1.3 \\times 10^{5}\\ \\mathrm{Pa}$.",
+   "images": [
+    {
+     "file": "ap1_u8_82_q2.png",
+     "rel": "media/ap1_u8_82_q2.png",
+     "width": 0.47
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.2-Q3",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.2",
+   "topic_title": "Pressure",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u8_82_q3.png}\n\nTwo cubes made of the same material, sit at rest on the floor. The density of each cube is $\\rho$. Cube A has side length $s$ and Cube B has side length $2s$ as shown in the figure. The gauge pressure exerted by the floor on the bottom surface of cubes A and B is $P_{A}$ and $P_{B}$, respectively. Which of the following correctly relates $P_{A}$ and $P_{B}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$P_{B} < \\frac{1}{2}P_{A}$"
+    },
+    {
+     "label": "B",
+     "text": "$P_{B} = \\frac{1}{2}P_{A}$"
+    },
+    {
+     "label": "C",
+     "text": "$P_{B} = 2P_{A}$"
+    },
+    {
+     "label": "D",
+     "text": "$P_{B} > 2P_{A}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The gauge pressure exerted by a cube on the floor is its weight divided by the area of its bottom surface: $P = \\frac{\\rho g s^{3}}{s^{2}} = \\rho gs$. Because Cube B has twice the side length of Cube A, $P_{B} = 2P_{A}$.",
+   "images": [
+    {
+     "file": "ap1_u8_82_q3.png",
+     "rel": "media/ap1_u8_82_q3.png",
+     "width": 0.56
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.2-Q4",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.2",
+   "topic_title": "Pressure",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u8_82_q4.png}\n\nThree cylindrical containers are filled with water to the same height $h$, as shown. Container A is open at the top. Container B and Container C each have a solid cap, made of the same material and with the same thickness, that rests on the top surface of the water. Assume that the cap makes a seal with the edges of the container and that frictional forces between the cap and the container are negligible. The diameters of Container A and B are equal, while the diameter of Container C is greater than that of Containers A and B. Which of the following correctly compares the absolute pressure $P_{A}$, $P_{B}$, and $P_{C}$ at the bottom of Containers A, B, and C, respectively?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$P_{A} = P_{B} = P_{C}$"
+    },
+    {
+     "label": "B",
+     "text": "$(P_{A} = P_{B}) > P_{C}$"
+    },
+    {
+     "label": "C",
+     "text": "$(P_{B} = P_{C}) > P_{A}$"
+    },
+    {
+     "label": "D",
+     "text": "$P_{C} > P_{B} > P_{A}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. For Container A the pressure at the bottom is $P_{\\mathrm{atm}} + \\rho gh$. For Containers B and C the cap presses on the water with a pressure equal to its weight divided by its area, $\\rho_{\\mathrm{cap}}gt$, which is the same for both caps because they have the same material and thickness. Therefore $P_{B} = P_{C} > P_{A}$.",
+   "images": [
+    {
+     "file": "ap1_u8_82_q4.png",
+     "rel": "media/ap1_u8_82_q4.png",
+     "width": 0.51
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.2-Q5",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.2",
+   "topic_title": "Pressure",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "A student measures the absolute pressure at various depths below the surface of the water in a swimming pool. The distance below the surface is also measured for each location at which the pressure is measured. Which of the following correctly indicates and justifies a method that could be used to determine the density of the water?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Divide the pressure at the very bottom of the pool by the product of the depth of the water and $g$ because the pressure at the surface of the pool is zero."
+    },
+    {
+     "label": "B",
+     "text": "Divide the pressure at the very bottom of the pool by the depth of the water because the pressure at the surface of the pool is zero."
+    },
+    {
+     "label": "C",
+     "text": "Graph pressure as a function of distance below the surface and divide the slope of the line by $g$ because pressure is given by $P = P_{\\mathrm{atm}} + \\rho gh$."
+    },
+    {
+     "label": "D",
+     "text": "Graph pressure as a function of distance below the surface. The density of the water is the slope of the line because pressure is given by $P = P_{\\mathrm{atm}} + \\rho gh$."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The pressure at a distance $d$ below the surface is $P = P_{\\mathrm{atm}} + \\rho gd$, so a graph of pressure as a function of distance below the surface is a line with slope $\\rho g$. Dividing the slope by $g$ gives the density of the water.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.2-Q6",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.2",
+   "topic_title": "Pressure",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u8_82_q6.png}\n\nThe swimming pool shown in the figure is filled to a depth of 5.0 m with water of density $1000\\ \\mathrm{kg/m^{3}}$. A toy submarine is lowered into the water until it is 3.0 m from the bottom of the pool. What is the absolute pressure at the depth of the submarine?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$2.0 \\times 10^{4}\\ \\mathrm{Pa}$"
+    },
+    {
+     "label": "B",
+     "text": "$3.0 \\times 10^{4}\\ \\mathrm{Pa}$"
+    },
+    {
+     "label": "C",
+     "text": "$12 \\times 10^{4}\\ \\mathrm{Pa}$"
+    },
+    {
+     "label": "D",
+     "text": "$13 \\times 10^{4}\\ \\mathrm{Pa}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The submarine is $5.0\\ \\mathrm{m} - 3.0\\ \\mathrm{m} = 2.0\\ \\mathrm{m}$ below the surface. The absolute pressure is $P = P_{\\mathrm{atm}} + \\rho gd = 1.0 \\times 10^{5}\\ \\mathrm{Pa} + (1000\\ \\mathrm{kg/m^{3}})(10\\ \\mathrm{m/s^{2}})(2.0\\ \\mathrm{m}) = 1.2 \\times 10^{5}\\ \\mathrm{Pa} = 12 \\times 10^{4}\\ \\mathrm{Pa}$.",
+   "images": [
+    {
+     "file": "ap1_u8_82_q6.png",
+     "rel": "media/ap1_u8_82_q6.png",
+     "width": 0.53
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.2-Q7",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.2",
+   "topic_title": "Pressure",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u8_82_q7.png}\n\nThree fluids are poured into a triangular container, as shown. The fluids separate into three layers, with thicknesses of the layers indicated in the figure. The absolute pressure at the boundary between Fluid A and Fluid B is $P_{AB}$ and the absolute pressure at the boundary between Fluid B and Fluid C is $P_{BC}$. Which of the following correctly compares $P_{AB}$ and $P_{BC}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$P_{AB} < P_{BC}$"
+    },
+    {
+     "label": "B",
+     "text": "$P_{AB} = P_{BC}$"
+    },
+    {
+     "label": "C",
+     "text": "$P_{AB} > P_{BC}$"
+    },
+    {
+     "label": "D",
+     "text": "The comparison cannot be made without knowing the relative densities of the fluids."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The pressure in a fluid increases with depth. The boundary between Fluids B and C is below the boundary between Fluids A and B, so the pressure at that deeper boundary is greater: $P_{BC} > P_{AB}$.",
+   "images": [
+    {
+     "file": "ap1_u8_82_q7.png",
+     "rel": "media/ap1_u8_82_q7.png",
+     "width": 0.49
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.2-Q8",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.2",
+   "topic_title": "Pressure",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "A submarine whose top surface has an area of $7500\\ \\mathrm{m^{2}}$ is at a depth of 4000 m below the surface of the ocean. Ocean water has a density of $1025\\ \\mathrm{kg/m^{3}}$. The force exerted on the top surface of the submarine by the water is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$5.48 \\times 10^{3}\\ \\mathrm{N}$"
+    },
+    {
+     "label": "B",
+     "text": "$4.11 \\times 10^{7}\\ \\mathrm{N}$"
+    },
+    {
+     "label": "C",
+     "text": "$7.70 \\times 10^{7}\\ \\mathrm{N}$"
+    },
+    {
+     "label": "D",
+     "text": "$3.08 \\times 10^{11}\\ \\mathrm{N}$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The gauge pressure exerted by the water at the top surface is $\\rho gh = (1025\\ \\mathrm{kg/m^{3}})(10\\ \\mathrm{m/s^{2}})(4000\\ \\mathrm{m}) = 4.1 \\times 10^{7}\\ \\mathrm{Pa}$. The force on the top surface is $F = PA = (4.1 \\times 10^{7}\\ \\mathrm{Pa})(7500\\ \\mathrm{m^{2}}) = 3.08 \\times 10^{11}\\ \\mathrm{N}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.2-Q9",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.2",
+   "topic_title": "Pressure",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u8_82_q9.png}\n\nTwo small cylinders have the same height $h$ but different diameters. The diameters of cylinders 1 and 2 are $d$ and $2d$, respectively. The cylinders are resting on a flat surface at the bottom of a pool, as shown in the figure. A student claims the force exerted by the water on the top surface each cylinder is the same. Which of the following indicates whether the claim is correct and provides a valid justification?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The claim is correct, because the pressure on the top surface of each cylinder is the same."
+    },
+    {
+     "label": "B",
+     "text": "The claim is correct, because the density and height of the fluid above each cylinder is the same."
+    },
+    {
+     "label": "C",
+     "text": "The claim is incorrect, because the pressure at the surface of each cylinder is the same but the area of the top surface of each cylinder is different."
+    },
+    {
+     "label": "D",
+     "text": "The claim is incorrect, because Cylinder 1 has a smaller surface area so the pressure at the top surface of Cylinder 1 is greater than the pressure at the top surface of Cylinder 2."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. Both cylinders are at the same depth, so the pressure on the top surface of each cylinder is the same. Because Cylinder 2 has twice the diameter, the area of its top surface is four times as large, so the force exerted by the water on it is four times as great. The claim is therefore incorrect.",
+   "images": [
+    {
+     "file": "ap1_u8_82_q9.png",
+     "rel": "media/ap1_u8_82_q9.png",
+     "width": 0.53
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.3-Q1",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.3",
+   "topic_title": "Fluids and Newton's Laws",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "An inflated spherical balloon is fully submerged just below the surface of a pool. The radius of the balloon is $3r$ and the buoyant force on the balloon is $F_{B,1}$. The balloon is then pushed further beneath the surface to a point where the water pressure has caused the radius of the balloon to be reduced to $2r$ and the buoyant force on the balloon is $F_{B,2}$. What is the ratio $F_{B,1} : F_{B,2}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$1 : 1$"
+    },
+    {
+     "label": "B",
+     "text": "$3 : 2$"
+    },
+    {
+     "label": "C",
+     "text": "$9 : 4$"
+    },
+    {
+     "label": "D",
+     "text": "$27 : 8$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The buoyant force equals the weight of the displaced water, which is proportional to the volume of the balloon. The volume of a sphere is proportional to $r^{3}$, so $\\frac{F_{B,1}}{F_{B,2}} = \\frac{(3r)^{3}}{(2r)^{3}} = \\frac{27}{8}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.3-Q2",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.3",
+   "topic_title": "Fluids and Newton's Laws",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.66\\linewidth]{media/ap1_u8_83_q2.png}\n\nA student designs an experiment to determine the density of an unknown fluid. The student pours the fluid into a graduated cylinder and attaches an object to a force probe. The object has a density greater than the density of the fluid. The student partially submerges the object into the fluid and records both the volume of fluid displaced in the graduated cylinder and the force probe reading. The student then submerges the object further and remeasures both values, repeating the trials until the object is fully submerged, and creates a graph of the reading on the force probe as a function of volume of fluid displaced. Which of the following statements correctly describes how a feature of the graph is related to the density of the fluid?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The density is equal to the vertical intercept of the graph."
+    },
+    {
+     "label": "B",
+     "text": "The density is related to but not equal to the vertical intercept of the graph."
+    },
+    {
+     "label": "C",
+     "text": "The density is equal to the slope of the graph."
+    },
+    {
+     "label": "D",
+     "text": "The density is related to but not equal to the slope of the graph."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The force probe reads the weight of the object minus the buoyant force: $F = mg - \\rho gV$, where $\\rho$ is the density of the fluid and $V$ is the displaced volume. A graph of the reading as a function of displaced volume is therefore a line with slope $-\\rho g$, so the density is $\\rho = \\frac{|\\text{slope}|}{g}$. The density is related to the slope but is not equal to it.",
+   "images": [
+    {
+     "file": "ap1_u8_83_q2.png",
+     "rel": "media/ap1_u8_83_q2.png",
+     "width": 0.66
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.3-Q3",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.3",
+   "topic_title": "Fluids and Newton's Laws",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u8_83_q3.png}\n\nAt the instant shown, a spherical object is momentarily at rest in a fluid. Which of the following claims about the buoyant force on the object is correct?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The magnitude of the buoyant force must be zero because the object is at rest."
+    },
+    {
+     "label": "B",
+     "text": "The magnitude of the buoyant force may be zero or nonzero, depending on the density of the object."
+    },
+    {
+     "label": "C",
+     "text": "The buoyant force may be directed upward or downward, depending on the density of the object."
+    },
+    {
+     "label": "D",
+     "text": "The buoyant force is directed upward."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The buoyant force is exerted by the fluid on the object and is always directed upward, regardless of the density of the object and regardless of whether the object is at rest.",
+   "images": [
+    {
+     "file": "ap1_u8_83_q3.png",
+     "rel": "media/ap1_u8_83_q3.png",
+     "width": 0.18
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.3-Q4",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.3",
+   "topic_title": "Fluids and Newton's Laws",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u8_83_q4.png}\n\nA large container holds a volume $V_{w}$ of water that has a density $\\rho_{w}$. A cube with volume $V_{c}$ and density $\\rho_{c}$ floats partially submerged in the water. Which of the following expressions is equal to the buoyant force on the cube?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\rho_{c}V_{c}g$"
+    },
+    {
+     "label": "B",
+     "text": "$\\rho_{w}V_{c}g$"
+    },
+    {
+     "label": "C",
+     "text": "$\\rho_{c}V_{w}g$"
+    },
+    {
+     "label": "D",
+     "text": "$\\rho_{w}V_{w}g$"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. Because the cube floats, it is in equilibrium, so the buoyant force is equal to the weight of the cube, $\\rho_{c}V_{c}g$. The buoyant force is also equal to the weight of the displaced water, but the displaced volume is not one of the given quantities.",
+   "images": [
+    {
+     "file": "ap1_u8_83_q4.png",
+     "rel": "media/ap1_u8_83_q4.png",
+     "width": 0.45
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.3-Q5",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.3",
+   "topic_title": "Fluids and Newton's Laws",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=1.00\\linewidth]{media/ap1_u8_83_q5.png}\n\nA raft of density $0.7\\rho_{w}$ floats partially submerged in a body of water of density $\\rho_{w}$. The raft has dimensions of length $L$, width $W$, and height $H$, as shown in the figure. The height of the raft beneath the surface of the water is $h$. Which of the following expressions is equal to $h$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$0.3H$"
+    },
+    {
+     "label": "B",
+     "text": "$0.7H$"
+    },
+    {
+     "label": "C",
+     "text": "$0.7LWH$"
+    },
+    {
+     "label": "D",
+     "text": "$0.7\\rho_{w}LWH$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Because the raft floats, the buoyant force equals its weight: $\\rho_{w}g(LWh) = (0.7\\rho_{w})g(LWH)$. Solving for $h$ gives $h = 0.7H$.",
+   "images": [
+    {
+     "file": "ap1_u8_83_q5.png",
+     "rel": "media/ap1_u8_83_q5.png",
+     "width": 1.0
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.3-Q6",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.3",
+   "topic_title": "Fluids and Newton's Laws",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "A block of iron, which has a density that is greater than the density of water, is at rest on the bottom of a pool. Which of the following claims about the magnitude of the normal force on the block and the weight of the block is true?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The magnitude of the normal force on the block is less than the weight of the block."
+    },
+    {
+     "label": "B",
+     "text": "The magnitude of the normal force on the block is equal to the weight of the block."
+    },
+    {
+     "label": "C",
+     "text": "The magnitude of the normal force on the block is greater than the weight of the block."
+    },
+    {
+     "label": "D",
+     "text": "The forces cannot be compared without knowing the ratio of the densities of iron and water."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. Three forces are exerted on the block: the weight downward, the normal force upward, and the buoyant force upward. Because the block is at rest, $N + F_{B} = mg$, so the normal force is less than the weight of the block.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.3-Q7",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.3",
+   "topic_title": "Fluids and Newton's Laws",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.21\\linewidth]{media/ap1_u8_83_q7.png}\n\nA spherical balloon is inflated while it is under water, as shown. The balloon is inflated so that the diameter of the balloon increases linearly with time. Which of the following graphs best represents the buoyant force exerted on the balloon as a function of the balloon's radius?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u8_83_q7a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u8_83_q7b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u8_83_q7c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u8_83_q7d.png}"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The buoyant force equals the weight of the displaced water, which is proportional to the volume of the balloon. Because the volume of a sphere is proportional to $r^{3}$, the buoyant force increases with the cube of the radius, so the graph curves upward with increasing slope, as shown in option (C).",
+   "images": [
+    {
+     "file": "ap1_u8_83_q7.png",
+     "rel": "media/ap1_u8_83_q7.png",
+     "width": 0.21
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.3-Q8",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.3",
+   "topic_title": "Fluids and Newton's Laws",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "Cubes 1 and 2 are made of the same material. Cube 1 has edges of length $L$ and is fully submerged in a fluid of density $0.5\\rho$. Cube 2 has edges of length $2L$ and is fully submerged in a fluid of density $\\rho$. The buoyant force on Cube 1 is $F_{B,1}$ and the buoyant force on Cube 2 is $F_{B,2}$. What is the ratio $F_{B,1} : F_{B,2}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$1 : 1$"
+    },
+    {
+     "label": "B",
+     "text": "$1 : 4$"
+    },
+    {
+     "label": "C",
+     "text": "$1 : 8$"
+    },
+    {
+     "label": "D",
+     "text": "$1 : 16$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The buoyant force equals the weight of the displaced fluid. For Cube 1, $F_{B,1} = (0.5\\rho)gL^{3}$. For Cube 2, $F_{B,2} = \\rho g(2L)^{3} = 8\\rho gL^{3}$. Therefore $\\frac{F_{B,1}}{F_{B,2}} = \\frac{0.5}{8} = \\frac{1}{16}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.3-Q9",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.3",
+   "topic_title": "Fluids and Newton's Laws",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u8_83_q9.png}\n\nA large, empty plastic jug with mass $m_{j}$ and volume $V_{j}$ floats in a pool of water, as shown in the figure. If the density of water is $\\rho_{w}$, which of the following expressions is equal to the volume of water $V_{w}$ that must be added to the jug so that the top of the jug will be at the level of the water?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{m_{j}}{\\rho_{w}}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{m_{j}}{\\rho_{w}} - V_{j}$"
+    },
+    {
+     "label": "C",
+     "text": "$V_{j}$"
+    },
+    {
+     "label": "D",
+     "text": "$V_{j} - \\frac{m_{j}}{\\rho_{w}}$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. For the top of the jug to be at the level of the water, the jug must displace its full volume $V_{j}$ of water, so the buoyant force is $\\rho_{w}V_{j}g$. This must equal the total weight $m_{j}g + \\rho_{w}V_{w}g$, so $V_{w} = V_{j} - \\frac{m_{j}}{\\rho_{w}}$.",
+   "images": [
+    {
+     "file": "ap1_u8_83_q9.png",
+     "rel": "media/ap1_u8_83_q9.png",
+     "width": 0.54
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.4-Q1",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.4",
+   "topic_title": "Fluids and Conservation Laws",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u8_84_q1.png}\n\nA container, which is open at the top, is filled to a height $H$ with water. A small hole is located near the bottom of the container. Water flows from the hole and lands on the floor a horizontal distance $D$ from the container as shown in the figure. Which of the following claims about the distance the water lands from the container is correct?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "If the container were filled to the top with water, the water would land further from the container."
+    },
+    {
+     "label": "B",
+     "text": "If the container were filled to a height $H$ with saltwater, which is more dense than fresh water, the water would land closer to the container."
+    },
+    {
+     "label": "C",
+     "text": "If the container were filled to the top with water, and the container was sealed with a lid, the water would land further from the container."
+    },
+    {
+     "label": "D",
+     "text": "If the container had a larger diameter, the water would land closer to the container."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The water leaves the hole with speed $v = \\sqrt{2gh}$, where $h$ is the depth of the hole below the surface. Filling the container to the top increases that depth, so the water leaves with a greater speed and travels a greater horizontal distance before reaching the floor. Increasing the density of the fluid does not change the exit speed, and sealing the container or increasing its diameter does not increase the exit speed.",
+   "images": [
+    {
+     "file": "ap1_u8_84_q1.png",
+     "rel": "media/ap1_u8_84_q1.png",
+     "width": 0.53
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.4-Q2",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.4",
+   "topic_title": "Fluids and Conservation Laws",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "Four tubes each have one section of radius $r$ and one section of radius $2r$, that are at different heights. Water flows in the tubes, past point X and then point Y, which are each located in a section of the tube that has a constant radius. The vertical distance between points X and Y is always $h$. Which of the following figures shows a configuration of the tubes where the pressure at point Y must be greater than the pressure at point X?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u8_84_q2a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u8_84_q2b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u8_84_q2c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u8_84_q2d.png}"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. By the continuity equation the fluid moves faster in the section with the smaller radius, and by Bernoulli's equation the pressure is lower where the fluid moves faster and where the fluid is higher. In configuration (C), point X is in the narrow section and is higher than point Y, which is in the wide section, so the fluid moves more slowly at Y and Y is lower. Both effects make the pressure at Y greater than the pressure at X.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.4-Q3",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.4",
+   "topic_title": "Fluids and Conservation Laws",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u8_84_q3.png}\n\nA fluid of density $\\rho$ is flowing with speed $v_{1}$ through a horizontal tube of cross-sectional area $A_{1}$. The tube splits into two smaller tubes, each at the same vertical height as the first tube. Each of the two smaller vessels has a cross-sectional area $A_{2}$, as shown in the top view figure. The pressure of the fluid in the regions where the cross-sectional areas are $A_{1}$ and $A_{2}$ is $P_{1}$ and $P_{2}$, respectively. Which of the following expressions is equal to the pressure difference $P_{2} - P_{1}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Zero"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{1}{2}\\rho v_{1}^{2}\\left(1 - \\frac{A_{1}^{2}}{4A_{2}^{2}}\\right)$"
+    },
+    {
+     "label": "C",
+     "text": "$-\\frac{15}{2}\\rho v_{1}^{2}$"
+    },
+    {
+     "label": "D",
+     "text": "$-\\frac{3}{2}\\rho v_{1}^{2}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. By continuity, $A_{1}v_{1} = 2A_{2}v_{2}$, so $v_{2} = \\frac{A_{1}v_{1}}{2A_{2}}$. By Bernoulli's equation, $P_{1} + \\frac{1}{2}\\rho v_{1}^{2} = P_{2} + \\frac{1}{2}\\rho v_{2}^{2}$, so\n\n$P_{2} - P_{1} = \\frac{1}{2}\\rho\\left(v_{1}^{2} - v_{2}^{2}\\right) = \\frac{1}{2}\\rho v_{1}^{2}\\left(1 - \\frac{A_{1}^{2}}{4A_{2}^{2}}\\right)$.",
+   "images": [
+    {
+     "file": "ap1_u8_84_q3.png",
+     "rel": "media/ap1_u8_84_q3.png",
+     "width": 0.53
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.4-Q4",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.4",
+   "topic_title": "Fluids and Conservation Laws",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.64\\linewidth]{media/ap1_u8_84_q4.png}\n\nA cylindrical water reservoir connected to a hose is used to fill a small cup, as shown in the figure. The diameter of the reservoir is $D$ and the diameter of the hose is $d$, where $D > d$. Point 1, inside the reservoir, and Point 2, inside the hose, are at the same height. Which of the following correctly compares $P_{1}$, the pressure at Point 1, to $P_{2}$, the pressure at Point 2?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$P_{1} > P_{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$P_{1} = P_{2}$"
+    },
+    {
+     "label": "C",
+     "text": "$P_{1} < P_{2}$"
+    },
+    {
+     "label": "D",
+     "text": "The pressures cannot be compared without knowing the ratio of the diameters of the reservoir and tube"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. Because the reservoir has a much larger cross-sectional area than the hose, the water moves much more slowly at Point 1 than at Point 2. By Bernoulli's equation, at the same height the pressure is greater where the fluid moves more slowly, so $P_{1} > P_{2}$.",
+   "images": [
+    {
+     "file": "ap1_u8_84_q4.png",
+     "rel": "media/ap1_u8_84_q4.png",
+     "width": 0.64
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.4-Q5",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.4",
+   "topic_title": "Fluids and Conservation Laws",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.59\\linewidth]{media/ap1_u8_84_q5.png}\n\nFluid is flowing in the tube with circular cross-sections shown in the figure. Section 1 of the tube has diameter $2d$ and Section 2 has diameter $d$. Which of the following correctly compares the volume flow rate $Q_{1}$ in Section 1 to the volume flow rate $Q_{2}$ in Section 2 and the speed of the fluid $v_{1}$ in Section 1 to the speed of the fluid $v_{2}$ in Section 2?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "A"
+    },
+    {
+     "label": "B",
+     "text": "B"
+    },
+    {
+     "label": "C",
+     "text": "C"
+    },
+    {
+     "label": "D",
+     "text": "D"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The fluid is incompressible and flows through a single tube, so the volume flow rate is the same in both sections, $Q_{1} = Q_{2}$. By continuity, $v = \\frac{Q}{A}$, and because Section 1 has twice the diameter, and therefore four times the cross-sectional area, of Section 2, $v_{1} < v_{2}$.",
+   "images": [
+    {
+     "file": "ap1_u8_84_q5.png",
+     "rel": "media/ap1_u8_84_q5.png",
+     "width": 0.59
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "stem_table": {
+    "position": "after",
+    "headers": [
+     "",
+     "Flow Rate",
+     "Speed"
+    ],
+    "rows": [
+     [
+      "A",
+      "$Q_{1} = Q_{2}$",
+      "$v_{1} = v_{2}$"
+     ],
+     [
+      "B",
+      "$Q_{1} = Q_{2}$",
+      "$v_{1} < v_{2}$"
+     ],
+     [
+      "C",
+      "$Q_{1} > Q_{2}$",
+      "$v_{1} = v_{2}$"
+     ],
+     [
+      "D",
+      "$Q_{1} > Q_{2}$",
+      "$v_{1} < v_{2}$"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "AP1-U8-8.4-Q6",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.4",
+   "topic_title": "Fluids and Conservation Laws",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.70\\linewidth]{media/ap1_u8_84_q6.png}\n\nA cylindrical toy water launcher has an interior radius $R$. There is a plunger at the end of the cylinder that can be pushed inward, causing water to exit through a small circular opening with radius $r$, where $r < R$. When the toy is held horizontally with its center located a distance $h$ above the ground and the plunger is compressed at a speed $v$, the stream of water travels a horizontal distance $x$ before reaching the ground, as shown. Which of the following expressions is equal to the speed $v$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$x\\sqrt{\\frac{g}{2h}}$"
+    },
+    {
+     "label": "B",
+     "text": "$x\\left(\\frac{R^{2}}{r^{2}}\\right)\\sqrt{\\frac{g}{2h}}$"
+    },
+    {
+     "label": "C",
+     "text": "$x\\left(\\frac{r^{2}}{R^{2}}\\right)\\sqrt{\\frac{g}{2h}}$"
+    },
+    {
+     "label": "D",
+     "text": "$x\\left(\\frac{r^{2}}{R^{2}}\\right)\\sqrt{\\frac{2h}{g}}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. By continuity, the water leaves the opening at a speed $v_{\\mathrm{exit}} = v\\frac{R^{2}}{r^{2}}$. The water then falls a vertical distance $h$, taking a time $t = \\sqrt{\\frac{2h}{g}}$, and travels a horizontal distance $x = v_{\\mathrm{exit}}t$. Solving for the speed of the plunger gives $v = x\\left(\\frac{r^{2}}{R^{2}}\\right)\\sqrt{\\frac{g}{2h}}$.",
+   "images": [
+    {
+     "file": "ap1_u8_84_q6.png",
+     "rel": "media/ap1_u8_84_q6.png",
+     "width": 0.7
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.4-Q7",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.4",
+   "topic_title": "Fluids and Conservation Laws",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u8_84_q7.png}\n\nAn incompressible fluid flows in a clear pipe with circular cross-sections whose diameters vary. A small bead with the same density as the fluid is inside the pipe, moving along with the fluid at the same speed as the fluid. The discontinuous graph shown indicates the speed of the bead as a function of time for the following time intervals: $0 - 1\\ \\mathrm{s}$, $2 - 3\\ \\mathrm{s}$, and $4 - 5\\ \\mathrm{s}$. Which of the following claims is supported by the graph?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The radius of the section through which the bead flows is less during $0 - 1\\ \\mathrm{s}$ than it is during $2 - 3\\ \\mathrm{s}$."
+    },
+    {
+     "label": "B",
+     "text": "The radius of the section through which the bead flows is greater during $2 - 3\\ \\mathrm{s}$ than it is during $4 - 5\\ \\mathrm{s}$."
+    },
+    {
+     "label": "C",
+     "text": "The radius of the section through which the bead flows during $4 - 5\\ \\mathrm{s}$ is the largest of all the sections shown."
+    },
+    {
+     "label": "D",
+     "text": "The radius of the section through which the bead flows during $2 - 3\\ \\mathrm{s}$ is one-third of the radius of the section through which the bead flows during $4 - 5\\ \\mathrm{s}$."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. By continuity, the speed of the fluid in a pipe is inversely proportional to the cross-sectional area, so the radius is largest where the speed is smallest. The graph shows that the speed is largest (3 m/s) during $2 - 3\\ \\mathrm{s}$ and smallest (1 m/s) during $4 - 5\\ \\mathrm{s}$, so the radius of the section is largest during $4 - 5\\ \\mathrm{s}$. The radius is proportional to $\\frac{1}{\\sqrt{v}}$, not $\\frac{1}{v}$, so the radius during $2 - 3\\ \\mathrm{s}$ is not one-third of the radius during $4 - 5\\ \\mathrm{s}$.",
+   "images": [
+    {
+     "file": "ap1_u8_84_q7.png",
+     "rel": "media/ap1_u8_84_q7.png",
+     "width": 0.41
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.4-Q8",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.4",
+   "topic_title": "Fluids and Conservation Laws",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "A pipe with a rectangular cross-section has width $w$ and height $h$. Water leaves the pipe with speed $v$ and fills a pool with volume $V$. Which of the following expressions is equal to the time it takes the pool to be completely filled?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{V}{whv}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{whv}{V}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{1}{whv}$"
+    },
+    {
+     "label": "D",
+     "text": "$whv$"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The volume flow rate of the water is $Q = whv$, so the time required to fill a volume $V$ is $t = \\frac{V}{Q} = \\frac{V}{whv}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U8-8.4-Q9",
+   "unit": 8,
+   "unit_title": "Fluids",
+   "topic": "8.4",
+   "topic_title": "Fluids and Conservation Laws",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.57\\linewidth]{media/ap1_u8_84_q9.png}\n\nA cylindrical container has two small tubes of the same size, each with a valve that can be opened, as shown in the figure. The diameter of the container is very large compared to the diameter of the tubes. Tube 1 is at the bottom of the container and Tube 2 is a distance $d$ above the bottom of the container. With the valves closed, the container is filled with a fluid to a depth $2d$. The valve on Tube 1 is opened and the fluid initially exits the tube at a speed $v_{1}$. The valve on Tube 1 is then closed and the container is refilled to a depth $2d$ with the same fluid. When the valve on Tube 2 is opened, the fluid initially exits with a speed $v_{2}$. Which of the following correctly compares $v_{1}$ and $v_{2}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$v_{1} < v_{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$v_{1} = v_{2}$"
+    },
+    {
+     "label": "C",
+     "text": "$v_{1} > v_{2}$"
+    },
+    {
+     "label": "D",
+     "text": "The speeds cannot be compared without knowing the density of the fluid."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The fluid exits a small hole with speed $v = \\sqrt{2gh}$, where $h$ is the depth of the hole below the surface and the density of the fluid does not matter. Tube 1 is a depth $2d$ below the surface and Tube 2 is a depth $d$ below the surface, so $v_{1} > v_{2}$.",
+   "images": [
+    {
+     "file": "ap1_u8_84_q9.png",
+     "rel": "media/ap1_u8_84_q9.png",
+     "width": 0.57
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
   }
  ]
 }

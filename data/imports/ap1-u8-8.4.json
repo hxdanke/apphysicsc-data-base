@@ -1,0 +1,317 @@
+{
+  "course": "ap1",
+  "topic": "8.4",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "TB_TQ8.4",
+    "title": "AP Physics 1 — Topic Questions 8.4 (Test Booklet)",
+    "file": "TB_TQ8.4-20261209-083158-eeefaa4f-ab83-4023-a68e-3dc50f188044.pdf",
+    "pages": 7
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u8_84_q1.png}\n\nA container, which is open at the top, is filled to a height $H$ with water. A small hole is located near the bottom of the container. Water flows from the hole and lands on the floor a horizontal distance $D$ from the container as shown in the figure. Which of the following claims about the distance the water lands from the container is correct?",
+      "images": [
+        {
+          "file": "ap1_u8_84_q1.png",
+          "rel": "media/ap1_u8_84_q1.png",
+          "width": 0.53
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "If the container were filled to the top with water, the water would land further from the container."
+        },
+        {
+          "label": "B",
+          "text": "If the container were filled to a height $H$ with saltwater, which is more dense than fresh water, the water would land closer to the container."
+        },
+        {
+          "label": "C",
+          "text": "If the container were filled to the top with water, and the container was sealed with a lid, the water would land further from the container."
+        },
+        {
+          "label": "D",
+          "text": "If the container had a larger diameter, the water would land closer to the container."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The water leaves the hole with speed $v = \\sqrt{2gh}$, where $h$ is the depth of the hole below the surface. Filling the container to the top increases that depth, so the water leaves with a greater speed and travels a greater horizontal distance before reaching the floor. Increasing the density of the fluid does not change the exit speed, and sealing the container or increasing its diameter does not increase the exit speed."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "Four tubes each have one section of radius $r$ and one section of radius $2r$, that are at different heights. Water flows in the tubes, past point X and then point Y, which are each located in a section of the tube that has a constant radius. The vertical distance between points X and Y is always $h$. Which of the following figures shows a configuration of the tubes where the pressure at point Y must be greater than the pressure at point X?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u8_84_q2a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u8_84_q2b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u8_84_q2c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u8_84_q2d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. By the continuity equation the fluid moves faster in the section with the smaller radius, and by Bernoulli's equation the pressure is lower where the fluid moves faster and where the fluid is higher. In configuration (C), point X is in the narrow section and is higher than point Y, which is in the wide section, so the fluid moves more slowly at Y and Y is lower. Both effects make the pressure at Y greater than the pressure at X."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u8_84_q3.png}\n\nA fluid of density $\\rho$ is flowing with speed $v_{1}$ through a horizontal tube of cross-sectional area $A_{1}$. The tube splits into two smaller tubes, each at the same vertical height as the first tube. Each of the two smaller vessels has a cross-sectional area $A_{2}$, as shown in the top view figure. The pressure of the fluid in the regions where the cross-sectional areas are $A_{1}$ and $A_{2}$ is $P_{1}$ and $P_{2}$, respectively. Which of the following expressions is equal to the pressure difference $P_{2} - P_{1}$?",
+      "images": [
+        {
+          "file": "ap1_u8_84_q3.png",
+          "rel": "media/ap1_u8_84_q3.png",
+          "width": 0.53
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{1}{2}\\rho v_{1}^{2}\\left(1 - \\frac{A_{1}^{2}}{4A_{2}^{2}}\\right)$"
+        },
+        {
+          "label": "C",
+          "text": "$-\\frac{15}{2}\\rho v_{1}^{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$-\\frac{3}{2}\\rho v_{1}^{2}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. By continuity, $A_{1}v_{1} = 2A_{2}v_{2}$, so $v_{2} = \\frac{A_{1}v_{1}}{2A_{2}}$. By Bernoulli's equation, $P_{1} + \\frac{1}{2}\\rho v_{1}^{2} = P_{2} + \\frac{1}{2}\\rho v_{2}^{2}$, so\n\n$P_{2} - P_{1} = \\frac{1}{2}\\rho\\left(v_{1}^{2} - v_{2}^{2}\\right) = \\frac{1}{2}\\rho v_{1}^{2}\\left(1 - \\frac{A_{1}^{2}}{4A_{2}^{2}}\\right)$."
+    },
+    {
+      "number": 4,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.64\\linewidth]{media/ap1_u8_84_q4.png}\n\nA cylindrical water reservoir connected to a hose is used to fill a small cup, as shown in the figure. The diameter of the reservoir is $D$ and the diameter of the hose is $d$, where $D > d$. Point 1, inside the reservoir, and Point 2, inside the hose, are at the same height. Which of the following correctly compares $P_{1}$, the pressure at Point 1, to $P_{2}$, the pressure at Point 2?",
+      "images": [
+        {
+          "file": "ap1_u8_84_q4.png",
+          "rel": "media/ap1_u8_84_q4.png",
+          "width": 0.64
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$P_{1} > P_{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$P_{1} = P_{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$P_{1} < P_{2}$"
+        },
+        {
+          "label": "D",
+          "text": "The pressures cannot be compared without knowing the ratio of the diameters of the reservoir and tube"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Because the reservoir has a much larger cross-sectional area than the hose, the water moves much more slowly at Point 1 than at Point 2. By Bernoulli's equation, at the same height the pressure is greater where the fluid moves more slowly, so $P_{1} > P_{2}$."
+    },
+    {
+      "number": 5,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.59\\linewidth]{media/ap1_u8_84_q5.png}\n\nFluid is flowing in the tube with circular cross-sections shown in the figure. Section 1 of the tube has diameter $2d$ and Section 2 has diameter $d$. Which of the following correctly compares the volume flow rate $Q_{1}$ in Section 1 to the volume flow rate $Q_{2}$ in Section 2 and the speed of the fluid $v_{1}$ in Section 1 to the speed of the fluid $v_{2}$ in Section 2?",
+      "images": [
+        {
+          "file": "ap1_u8_84_q5.png",
+          "rel": "media/ap1_u8_84_q5.png",
+          "width": 0.59
+        }
+      ],
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "",
+          "Flow Rate",
+          "Speed"
+        ],
+        "rows": [
+          [
+            "A",
+            "$Q_{1} = Q_{2}$",
+            "$v_{1} = v_{2}$"
+          ],
+          [
+            "B",
+            "$Q_{1} = Q_{2}$",
+            "$v_{1} < v_{2}$"
+          ],
+          [
+            "C",
+            "$Q_{1} > Q_{2}$",
+            "$v_{1} = v_{2}$"
+          ],
+          [
+            "D",
+            "$Q_{1} > Q_{2}$",
+            "$v_{1} < v_{2}$"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The fluid is incompressible and flows through a single tube, so the volume flow rate is the same in both sections, $Q_{1} = Q_{2}$. By continuity, $v = \\frac{Q}{A}$, and because Section 1 has twice the diameter, and therefore four times the cross-sectional area, of Section 2, $v_{1} < v_{2}$."
+    },
+    {
+      "number": 6,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.70\\linewidth]{media/ap1_u8_84_q6.png}\n\nA cylindrical toy water launcher has an interior radius $R$. There is a plunger at the end of the cylinder that can be pushed inward, causing water to exit through a small circular opening with radius $r$, where $r < R$. When the toy is held horizontally with its center located a distance $h$ above the ground and the plunger is compressed at a speed $v$, the stream of water travels a horizontal distance $x$ before reaching the ground, as shown. Which of the following expressions is equal to the speed $v$?",
+      "images": [
+        {
+          "file": "ap1_u8_84_q6.png",
+          "rel": "media/ap1_u8_84_q6.png",
+          "width": 0.7
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$x\\sqrt{\\frac{g}{2h}}$"
+        },
+        {
+          "label": "B",
+          "text": "$x\\left(\\frac{R^{2}}{r^{2}}\\right)\\sqrt{\\frac{g}{2h}}$"
+        },
+        {
+          "label": "C",
+          "text": "$x\\left(\\frac{r^{2}}{R^{2}}\\right)\\sqrt{\\frac{g}{2h}}$"
+        },
+        {
+          "label": "D",
+          "text": "$x\\left(\\frac{r^{2}}{R^{2}}\\right)\\sqrt{\\frac{2h}{g}}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. By continuity, the water leaves the opening at a speed $v_{\\mathrm{exit}} = v\\frac{R^{2}}{r^{2}}$. The water then falls a vertical distance $h$, taking a time $t = \\sqrt{\\frac{2h}{g}}$, and travels a horizontal distance $x = v_{\\mathrm{exit}}t$. Solving for the speed of the plunger gives $v = x\\left(\\frac{r^{2}}{R^{2}}\\right)\\sqrt{\\frac{g}{2h}}$."
+    },
+    {
+      "number": 7,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u8_84_q7.png}\n\nAn incompressible fluid flows in a clear pipe with circular cross-sections whose diameters vary. A small bead with the same density as the fluid is inside the pipe, moving along with the fluid at the same speed as the fluid. The discontinuous graph shown indicates the speed of the bead as a function of time for the following time intervals: $0 - 1\\ \\mathrm{s}$, $2 - 3\\ \\mathrm{s}$, and $4 - 5\\ \\mathrm{s}$. Which of the following claims is supported by the graph?",
+      "images": [
+        {
+          "file": "ap1_u8_84_q7.png",
+          "rel": "media/ap1_u8_84_q7.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The radius of the section through which the bead flows is less during $0 - 1\\ \\mathrm{s}$ than it is during $2 - 3\\ \\mathrm{s}$."
+        },
+        {
+          "label": "B",
+          "text": "The radius of the section through which the bead flows is greater during $2 - 3\\ \\mathrm{s}$ than it is during $4 - 5\\ \\mathrm{s}$."
+        },
+        {
+          "label": "C",
+          "text": "The radius of the section through which the bead flows during $4 - 5\\ \\mathrm{s}$ is the largest of all the sections shown."
+        },
+        {
+          "label": "D",
+          "text": "The radius of the section through which the bead flows during $2 - 3\\ \\mathrm{s}$ is one-third of the radius of the section through which the bead flows during $4 - 5\\ \\mathrm{s}$."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. By continuity, the speed of the fluid in a pipe is inversely proportional to the cross-sectional area, so the radius is largest where the speed is smallest. The graph shows that the speed is largest (3 m/s) during $2 - 3\\ \\mathrm{s}$ and smallest (1 m/s) during $4 - 5\\ \\mathrm{s}$, so the radius of the section is largest during $4 - 5\\ \\mathrm{s}$. The radius is proportional to $\\frac{1}{\\sqrt{v}}$, not $\\frac{1}{v}$, so the radius during $2 - 3\\ \\mathrm{s}$ is not one-third of the radius during $4 - 5\\ \\mathrm{s}$."
+    },
+    {
+      "number": 8,
+      "page": 6,
+      "stem": "A pipe with a rectangular cross-section has width $w$ and height $h$. Water leaves the pipe with speed $v$ and fills a pool with volume $V$. Which of the following expressions is equal to the time it takes the pool to be completely filled?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{V}{whv}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{whv}{V}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{1}{whv}$"
+        },
+        {
+          "label": "D",
+          "text": "$whv$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The volume flow rate of the water is $Q = whv$, so the time required to fill a volume $V$ is $t = \\frac{V}{Q} = \\frac{V}{whv}$."
+    },
+    {
+      "number": 9,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.57\\linewidth]{media/ap1_u8_84_q9.png}\n\nA cylindrical container has two small tubes of the same size, each with a valve that can be opened, as shown in the figure. The diameter of the container is very large compared to the diameter of the tubes. Tube 1 is at the bottom of the container and Tube 2 is a distance $d$ above the bottom of the container. With the valves closed, the container is filled with a fluid to a depth $2d$. The valve on Tube 1 is opened and the fluid initially exits the tube at a speed $v_{1}$. The valve on Tube 1 is then closed and the container is refilled to a depth $2d$ with the same fluid. When the valve on Tube 2 is opened, the fluid initially exits with a speed $v_{2}$. Which of the following correctly compares $v_{1}$ and $v_{2}$?",
+      "images": [
+        {
+          "file": "ap1_u8_84_q9.png",
+          "rel": "media/ap1_u8_84_q9.png",
+          "width": 0.57
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$v_{1} < v_{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$v_{1} = v_{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$v_{1} > v_{2}$"
+        },
+        {
+          "label": "D",
+          "text": "The speeds cannot be compared without knowing the density of the fluid."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The fluid exits a small hole with speed $v = \\sqrt{2gh}$, where $h$ is the depth of the hole below the surface and the density of the fluid does not matter. Tube 1 is a depth $2d$ below the surface and Tube 2 is a depth $d$ below the surface, so $v_{1} > v_{2}$."
+    }
+  ]
+}

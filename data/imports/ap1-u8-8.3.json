@@ -1,0 +1,280 @@
+{
+  "course": "ap1",
+  "topic": "8.3",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "TB_TQ8.3",
+    "title": "AP Physics 1 — Topic Questions 8.3 (Test Booklet)",
+    "file": "TB_TQ8.3-20261209-083136-8b6c424f-adca-4242-8593-09dcf427cd00.pdf",
+    "pages": 6
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "An inflated spherical balloon is fully submerged just below the surface of a pool. The radius of the balloon is $3r$ and the buoyant force on the balloon is $F_{B,1}$. The balloon is then pushed further beneath the surface to a point where the water pressure has caused the radius of the balloon to be reduced to $2r$ and the buoyant force on the balloon is $F_{B,2}$. What is the ratio $F_{B,1} : F_{B,2}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$1 : 1$"
+        },
+        {
+          "label": "B",
+          "text": "$3 : 2$"
+        },
+        {
+          "label": "C",
+          "text": "$9 : 4$"
+        },
+        {
+          "label": "D",
+          "text": "$27 : 8$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The buoyant force equals the weight of the displaced water, which is proportional to the volume of the balloon. The volume of a sphere is proportional to $r^{3}$, so $\\frac{F_{B,1}}{F_{B,2}} = \\frac{(3r)^{3}}{(2r)^{3}} = \\frac{27}{8}$."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.66\\linewidth]{media/ap1_u8_83_q2.png}\n\nA student designs an experiment to determine the density of an unknown fluid. The student pours the fluid into a graduated cylinder and attaches an object to a force probe. The object has a density greater than the density of the fluid. The student partially submerges the object into the fluid and records both the volume of fluid displaced in the graduated cylinder and the force probe reading. The student then submerges the object further and remeasures both values, repeating the trials until the object is fully submerged, and creates a graph of the reading on the force probe as a function of volume of fluid displaced. Which of the following statements correctly describes how a feature of the graph is related to the density of the fluid?",
+      "images": [
+        {
+          "file": "ap1_u8_83_q2.png",
+          "rel": "media/ap1_u8_83_q2.png",
+          "width": 0.66
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The density is equal to the vertical intercept of the graph."
+        },
+        {
+          "label": "B",
+          "text": "The density is related to but not equal to the vertical intercept of the graph."
+        },
+        {
+          "label": "C",
+          "text": "The density is equal to the slope of the graph."
+        },
+        {
+          "label": "D",
+          "text": "The density is related to but not equal to the slope of the graph."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The force probe reads the weight of the object minus the buoyant force: $F = mg - \\rho gV$, where $\\rho$ is the density of the fluid and $V$ is the displaced volume. A graph of the reading as a function of displaced volume is therefore a line with slope $-\\rho g$, so the density is $\\rho = \\frac{|\\text{slope}|}{g}$. The density is related to the slope but is not equal to it."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u8_83_q3.png}\n\nAt the instant shown, a spherical object is momentarily at rest in a fluid. Which of the following claims about the buoyant force on the object is correct?",
+      "images": [
+        {
+          "file": "ap1_u8_83_q3.png",
+          "rel": "media/ap1_u8_83_q3.png",
+          "width": 0.26
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The magnitude of the buoyant force must be zero because the object is at rest."
+        },
+        {
+          "label": "B",
+          "text": "The magnitude of the buoyant force may be zero or nonzero, depending on the density of the object."
+        },
+        {
+          "label": "C",
+          "text": "The buoyant force may be directed upward or downward, depending on the density of the object."
+        },
+        {
+          "label": "D",
+          "text": "The buoyant force is directed upward."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The buoyant force is exerted by the fluid on the object and is always directed upward, regardless of the density of the object and regardless of whether the object is at rest."
+    },
+    {
+      "number": 4,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u8_83_q4.png}\n\nA large container holds a volume $V_{w}$ of water that has a density $\\rho_{w}$. A cube with volume $V_{c}$ and density $\\rho_{c}$ floats partially submerged in the water. Which of the following expressions is equal to the buoyant force on the cube?",
+      "images": [
+        {
+          "file": "ap1_u8_83_q4.png",
+          "rel": "media/ap1_u8_83_q4.png",
+          "width": 0.45
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\rho_{c}V_{c}g$"
+        },
+        {
+          "label": "B",
+          "text": "$\\rho_{w}V_{c}g$"
+        },
+        {
+          "label": "C",
+          "text": "$\\rho_{c}V_{w}g$"
+        },
+        {
+          "label": "D",
+          "text": "$\\rho_{w}V_{w}g$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Because the cube floats, it is in equilibrium, so the buoyant force is equal to the weight of the cube, $\\rho_{c}V_{c}g$. The buoyant force is also equal to the weight of the displaced water, but the displaced volume is not one of the given quantities."
+    },
+    {
+      "number": 5,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.74\\linewidth]{media/ap1_u8_83_q5.png}\n\nA raft of density $0.7\\rho_{w}$ floats partially submerged in a body of water of density $\\rho_{w}$. The raft has dimensions of length $L$, width $W$, and height $H$, as shown in the figure. The height of the raft beneath the surface of the water is $h$. Which of the following expressions is equal to $h$?",
+      "images": [
+        {
+          "file": "ap1_u8_83_q5.png",
+          "rel": "media/ap1_u8_83_q5.png",
+          "width": 0.74
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0.3H$"
+        },
+        {
+          "label": "B",
+          "text": "$0.7H$"
+        },
+        {
+          "label": "C",
+          "text": "$0.7LWH$"
+        },
+        {
+          "label": "D",
+          "text": "$0.7\\rho_{w}LWH$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Because the raft floats, the buoyant force equals its weight: $\\rho_{w}g(LWh) = (0.7\\rho_{w})g(LWH)$. Solving for $h$ gives $h = 0.7H$."
+    },
+    {
+      "number": 6,
+      "page": 3,
+      "stem": "A block of iron, which has a density that is greater than the density of water, is at rest on the bottom of a pool. Which of the following claims about the magnitude of the normal force on the block and the weight of the block is true?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The magnitude of the normal force on the block is less than the weight of the block."
+        },
+        {
+          "label": "B",
+          "text": "The magnitude of the normal force on the block is equal to the weight of the block."
+        },
+        {
+          "label": "C",
+          "text": "The magnitude of the normal force on the block is greater than the weight of the block."
+        },
+        {
+          "label": "D",
+          "text": "The forces cannot be compared without knowing the ratio of the densities of iron and water."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Three forces are exerted on the block: the weight downward, the normal force upward, and the buoyant force upward. Because the block is at rest, $N + F_{B} = mg$, so the normal force is less than the weight of the block."
+    },
+    {
+      "number": 7,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u8_83_q7.png}\n\nA spherical balloon is inflated while it is under water, as shown. The balloon is inflated so that the diameter of the balloon increases linearly with time. Which of the following graphs best represents the buoyant force exerted on the balloon as a function of the balloon's radius?",
+      "images": [
+        {
+          "file": "ap1_u8_83_q7.png",
+          "rel": "media/ap1_u8_83_q7.png",
+          "width": 0.3
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u8_83_q7a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u8_83_q7b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u8_83_q7c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u8_83_q7d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The buoyant force equals the weight of the displaced water, which is proportional to the volume of the balloon. Because the volume of a sphere is proportional to $r^{3}$, the buoyant force increases with the cube of the radius, so the graph curves upward with increasing slope, as shown in option (C)."
+    },
+    {
+      "number": 8,
+      "page": 6,
+      "stem": "Cubes 1 and 2 are made of the same material. Cube 1 has edges of length $L$ and is fully submerged in a fluid of density $0.5\\rho$. Cube 2 has edges of length $2L$ and is fully submerged in a fluid of density $\\rho$. The buoyant force on Cube 1 is $F_{B,1}$ and the buoyant force on Cube 2 is $F_{B,2}$. What is the ratio $F_{B,1} : F_{B,2}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$1 : 1$"
+        },
+        {
+          "label": "B",
+          "text": "$1 : 4$"
+        },
+        {
+          "label": "C",
+          "text": "$1 : 8$"
+        },
+        {
+          "label": "D",
+          "text": "$1 : 16$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The buoyant force equals the weight of the displaced fluid. For Cube 1, $F_{B,1} = (0.5\\rho)gL^{3}$. For Cube 2, $F_{B,2} = \\rho g(2L)^{3} = 8\\rho gL^{3}$. Therefore $\\frac{F_{B,1}}{F_{B,2}} = \\frac{0.5}{8} = \\frac{1}{16}$."
+    },
+    {
+      "number": 9,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u8_83_q9.png}\n\nA large, empty plastic jug with mass $m_{j}$ and volume $V_{j}$ floats in a pool of water, as shown in the figure. If the density of water is $\\rho_{w}$, which of the following expressions is equal to the volume of water $V_{w}$ that must be added to the jug so that the top of the jug will be at the level of the water?",
+      "images": [
+        {
+          "file": "ap1_u8_83_q9.png",
+          "rel": "media/ap1_u8_83_q9.png",
+          "width": 0.54
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{m_{j}}{\\rho_{w}}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{m_{j}}{\\rho_{w}} - V_{j}$"
+        },
+        {
+          "label": "C",
+          "text": "$V_{j}$"
+        },
+        {
+          "label": "D",
+          "text": "$V_{j} - \\frac{m_{j}}{\\rho_{w}}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. For the top of the jug to be at the level of the water, the jug must displace its full volume $V_{j}$ of water, so the buoyant force is $\\rho_{w}V_{j}g$. This must equal the total weight $m_{j}g + \\rho_{w}V_{w}g$, so $V_{w} = V_{j} - \\frac{m_{j}}{\\rho_{w}}$."
+    }
+  ]
+}
