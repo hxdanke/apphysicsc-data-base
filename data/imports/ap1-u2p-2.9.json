@@ -1,0 +1,1463 @@
+{
+  "course": "ap1",
+  "topic": "2.9",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice2.9",
+    "title": "AP Physics 1 — MCQ Practice 2.9 (Scoring Guide)",
+    "file": "36472a41-4bba-45c6-bdf9-edfbfc763b34_12027a20-d83e-4796-b6d9-890ee9e9f62e_SG_MCQPractice2.9-20261209-073800-cef7cb1c-c6a0-4aa9-aab7-b17ad8a72699.pdf",
+    "pages": 40
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "A 100 kg cart goes around the inside of a vertical loop of a roller coaster. The radius of the loop is 3 m and the cart moves at a speed of 6 m/s at the top. The force exerted by the track on the cart at the top of the loop is",
+      "choices": [
+        {
+          "label": "A",
+          "text": "200 N"
+        },
+        {
+          "label": "B",
+          "text": "800 N"
+        },
+        {
+          "label": "C",
+          "text": "1000 N"
+        },
+        {
+          "label": "D",
+          "text": "1200 N"
+        },
+        {
+          "label": "E",
+          "text": "2200 N"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. At the top of the loop the gravitational force and the normal force exerted by the track both point downward, toward the center of the circle, so $F_{N} + mg = \\frac{mv^{2}}{r}$. The required centripetal force is $\\frac{mv^{2}}{r} = \\frac{(100\\ \\mathrm{kg})(6\\ \\mathrm{m/s})^{2}}{3\\ \\mathrm{m}} = 1200\\ \\mathrm{N}$, and the weight of the cart is $1000\\ \\mathrm{N}$, so the track must exert $F_{N} = 1200\\ \\mathrm{N} - 1000\\ \\mathrm{N} = 200\\ \\mathrm{N}$."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "A car with speed $v$ and an identical car with speed $2v$ both travel the same circular section of an unbanked road. If the frictional force required to keep the faster car on the road without skidding is $F$, then the frictional force required to keep the slower car on the road without skidding is",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$4F$"
+        },
+        {
+          "label": "B",
+          "text": "$2F$"
+        },
+        {
+          "label": "C",
+          "text": "$F$"
+        },
+        {
+          "label": "D",
+          "text": "$F/2$"
+        },
+        {
+          "label": "E",
+          "text": "$F/4$"
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. The friction force provides the centripetal force, $F_{f} = \\frac{mv^{2}}{r}$, so the force required is proportional to the square of the speed. The faster car has twice the speed of the slower car, so its required force is four times as large: $F = 4F_{\\mathrm{slow}}$, which gives $F_{\\mathrm{slow}} = F/4$."
+    },
+    {
+      "number": 3,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u2_29_pq3.png}\n\nThe toy car shown in the figure above enters the vertical circular loop with an initial velocity and moves completely around the loop without friction. If the car has no means of self-propulsion, which of the following is true of the car's acceleration at the instant it is at point $P$?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq3.png",
+          "rel": "media/ap1_u2_29_pq3.png",
+          "width": 0.31
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "It is vertically upward."
+        },
+        {
+          "label": "B",
+          "text": "It is in the direction of the velocity."
+        },
+        {
+          "label": "C",
+          "text": "It is directly toward the center of the circle."
+        },
+        {
+          "label": "D",
+          "text": "It has components both downward and toward the center of the circle."
+        },
+        {
+          "label": "E",
+          "text": "It has components both downward and away from the center of the circle."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. At point $P$ the car travels along a circular path, so its acceleration has a component directed toward the center of the loop. Because the car has no means of self-propulsion and the track is frictionless, the only other force exerted on the car is the gravitational force from Earth, which points downward, so the acceleration also has a downward component."
+    },
+    {
+      "number": 4,
+      "page": 1,
+      "stem": "An object attached to one end of a string moves in a circle at constant speed. Which of the following is correct?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The object is accelerating as it moves."
+        },
+        {
+          "label": "B",
+          "text": "The object's velocity is the same as its speed."
+        },
+        {
+          "label": "C",
+          "text": "The object does not require a force to keep its state of circular motion."
+        },
+        {
+          "label": "D",
+          "text": "If the string breaks, the object will keep its circular motion."
+        },
+        {
+          "label": "E",
+          "text": "If the string breaks, the object will move radially away from the center of the circle."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The speed of the object is constant, but the direction of its motion changes continuously, so its velocity changes and the object is accelerating. A force directed toward the center of the circle is required to produce that acceleration, and if the string breaks the object moves along the tangent to the circle at the point where it was released."
+    },
+    {
+      "number": 5,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u2_29_pq5.png}\n\nA student rides a bicycle in a circle at a constant speed and constant radius. A force diagram for the student-bicycle system is shown in the figure above. The value for each force is shown in the figure. What is the acceleration of the student-bicycle system?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq5.png",
+          "rel": "media/ap1_u2_29_pq5.png",
+          "width": 0.28
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "$0.2\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$5\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$25\\ \\mathrm{m/s^{2}}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The correct solution applies Newton's second law of motion for an object that travels in a circle. By using the equation for the force due to gravity on the student-bicycle system, the mass of the system can be determined. Since the centripetal (friction) force has a magnitude of 250 N, the equation for Newton's second law of motion can be used to determine that the acceleration of the system is $5\\ \\mathrm{m/s^{2}}$."
+    },
+    {
+      "number": 6,
+      "page": 2,
+      "stem": "A child has a toy tied to the end of a string and whirls the toy at constant speed in a horizontal circular path of radius $R$. The toy completes each revolution of its motion in a time period $T$. What is the magnitude of the acceleration of the toy?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero"
+        },
+        {
+          "label": "B",
+          "text": "$4\\pi^{2}R/T^{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\pi R/T^{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$g$"
+        },
+        {
+          "label": "E",
+          "text": "$2\\pi g$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The toy travels the circumference of the circle in one period, so its speed is $v = \\frac{2\\pi R}{T}$. The centripetal acceleration is $a = \\frac{v^{2}}{R} = \\frac{4\\pi^{2}R}{T^{2}}$. The acceleration is not zero, because the direction of the toy's velocity changes continuously even though its speed is constant."
+    },
+    {
+      "number": 7,
+      "page": 3,
+      "stem": "An object is moving to the right with speed $v_{i}$ when a force of magnitude $F$ is exerted on it. In which of the following situations is the object's direction of motion changing and kinetic energy decreasing at the instant shown?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u2_29_pq7a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u2_29_pq7b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u2_29_pq7c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u2_29_pq7d.png}"
+        }
+      ],
+      "answer": "D",
+      "solution": "This option is correct. Break the force direction into components parallel and perpendicular to the object's motion. The leftward parallel component points backwards compared to the velocity, so the object slows down. And the perpendicular (up-the-page) component changes the object's direction of motion."
+    },
+    {
+      "number": 8,
+      "page": 4,
+      "stem": "A planet of mass $m$ orbits a star of mass $M$, where $m \\ll M$. The orbit is circular, its radius is $r$, and its period is $T$. True statements about the planet's orbit include which of the following?\n\nI. The orbital speed equals $2\\pi r/T$\n\nII. The gravitational force equals $GMm/r^{2}$\n\nIII. If the orbital radius $r$ were greater, $T$ would also be greater.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "I only"
+        },
+        {
+          "label": "B",
+          "text": "II only"
+        },
+        {
+          "label": "C",
+          "text": "I and III only"
+        },
+        {
+          "label": "D",
+          "text": "II and III only"
+        },
+        {
+          "label": "E",
+          "text": "I, II, and III"
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. The planet travels the circumference of its orbit in one period, so its orbital speed is $v = 2\\pi r/T$ and statement I is true. The gravitational force exerted by the star on the planet is $F_{g} = \\frac{GMm}{r^{2}}$, so statement II is true. Setting that force equal to the centripetal force, $\\frac{GMm}{r^{2}} = \\frac{mv^{2}}{r}$, and using $v = 2\\pi r/T$ gives $T^{2} = \\frac{4\\pi^{2}r^{3}}{GM}$, so a greater orbital radius means a greater period and statement III is true."
+    },
+    {
+      "number": 9,
+      "page": 4,
+      "stem": "A small car with mass $m$ and speed $2v$ and a large car with mass $2m$ and speed $v$ both travel the same circular section of an unbanked road. If the frictional force required to keep the small car on the road without skidding is $F$, then the frictional force required to keep the large car on the road without skidding is",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$4F$"
+        },
+        {
+          "label": "B",
+          "text": "$2F$"
+        },
+        {
+          "label": "C",
+          "text": "$F$"
+        },
+        {
+          "label": "D",
+          "text": "$F/2$"
+        },
+        {
+          "label": "E",
+          "text": "$F/4$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The friction force provides the centripetal force, $F_{f} = \\frac{mv^{2}}{r}$. For the small car, $F = \\frac{m(2v)^{2}}{r} = \\frac{4mv^{2}}{r}$. For the large car, $F_{\\mathrm{large}} = \\frac{(2m)v^{2}}{r} = \\frac{2mv^{2}}{r} = F/2$."
+    },
+    {
+      "number": 10,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u2_29_pq10.png}\n\nA ball of mass $M$ swings in a horizontal circle at the end of a string of radius $R$ at a constant tangential speed $v_{0}$. A student gradually pulls the string inward such that the radius of the circle decreases while keeping the tangential speed $v_{0}$ of the ball constant, as shown above. Which of the following graphs best represents the acceleration $a$ of the ball as a function of time $t$?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq10.png",
+          "rel": "media/ap1_u2_29_pq10.png",
+          "width": 0.85
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_29_pq10a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_29_pq10b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_29_pq10c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_29_pq10d.png}"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The centripetal acceleration of the ball is inversely proportional to the radius of revolution. Therefore, even if the tangential speed of the ball is kept constant, the acceleration will increase as a result of the decreasing radius. Since the acceleration as a function of time is considered, a nonlinear increasing acceleration as a function of time best represents the centripetal acceleration of the ball."
+    },
+    {
+      "number": 11,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.44\\linewidth]{media/ap1_u2_29_pq11.png}\n\nDuring an experiment, an object is placed on a disk that rotates about an axle through its center, as shown in Figure 1. The block is a distance $R = 0.10\\ \\mathrm{m}$ from the center and rotates with a constant tangential speed of $0.60\\ \\mathrm{m/s}$. A free body diagram of the forces exerted on the block is shown in Figure 2 with an unknown force of friction. What is the force of friction exerted on the block?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq11.png",
+          "rel": "media/ap1_u2_29_pq11.png",
+          "width": 0.44
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.50 N"
+        },
+        {
+          "label": "B",
+          "text": "0.72 N"
+        },
+        {
+          "label": "C",
+          "text": "5.0 N"
+        },
+        {
+          "label": "D",
+          "text": "7.2 N"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The mass of the object must first be determined by applying the equation for the object's weight.\n\n$F_{g} = mg$\n\n$m = \\frac{F_{g}}{g} = \\frac{2\\ \\mathrm{N}}{10\\ \\mathrm{N/kg}} = 0.20\\ \\mathrm{kg}$\n\nWith the mass known, Newton's second law of motion can be applied in the case for a centripetal force exerted on an object.\n\n$\\Sigma F_{c} = ma_{c}$\n\n$F_{f} = m\\frac{v^{2}}{r} = (0.20\\ \\mathrm{kg})\\frac{(0.60\\ \\mathrm{m/s})^{2}}{(0.1\\ \\mathrm{m})}$\n\n$F_{f} = 0.72\\ \\mathrm{N}$"
+    },
+    {
+      "number": 12,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.57\\linewidth]{media/ap1_u2_29_pq12.png}\n\nDuring an experiment, a block of mass $M = 0.20\\ \\mathrm{kg}$ is placed on a disk that rotates about an axle through its center, as shown in the diagram. The block is moved to different distances $R$ from the axle, and the tangential speed of the block is gradually increased until the mass begins to slip. The distance and maximum tangential speed before slipping, $v_{\\mathrm{max}}$, are recorded. A student creates a graph of $v_{\\mathrm{max}}^{2}$ as a function of $R$, as shown. How should the student use the graph to most accurately determine the experimental value of the coefficient of static friction $\\mu_{S}$ between the block and the disk?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq12.png",
+          "rel": "media/ap1_u2_29_pq12.png",
+          "width": 0.57
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Determine the slope of the best fit line, and it will be equal to $\\mu_{S}$."
+        },
+        {
+          "label": "B",
+          "text": "Determine the slope of the best fit line and set it equal to $\\mu_{S}g$."
+        },
+        {
+          "label": "C",
+          "text": "Determine the maximum value on the curve and use the data from that point in the equation $v^{2} = \\mu_{S}gR$."
+        },
+        {
+          "label": "D",
+          "text": "Determine the midpoint value on the curve and use the data from that point in the equation $v^{2} = \\mu_{S}gR$."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Applying Newton's second law of motion in the case in which an object is in circular motion under the influence of a centripetal force of friction: $F_{f} = \\mu_{S}mg = m\\frac{v^{2}}{r}$. Then $v^{2} = \\mu_{S}gR$. The slope of the line is $\\mu_{S}g$."
+    },
+    {
+      "number": 13,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u2_29_pq13.png}\n\nA cart of mass $m$ rolls past the circular bottom of a hill (point $P$). Which of the following statements about the normal force $F_{n}$ exerted on the cart at point $P$ is correct?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq13.png",
+          "rel": "media/ap1_u2_29_pq13.png",
+          "width": 0.51
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{n} = mg$, because the normal force on an incline is equal to $mg\\cos\\theta$ and $\\theta = 0$ at point $P$."
+        },
+        {
+          "label": "B",
+          "text": "$F_{n} = mg$, because the speed of the cart is neither increasing nor decreasing at point $P$."
+        },
+        {
+          "label": "C",
+          "text": "$F_{n}$ is equal to the centripetal force on the cart at point $P$, because only the track can exert a force toward the center of the circle."
+        },
+        {
+          "label": "D",
+          "text": "$F_{n}$ is greater than $mg$ at point $P$, because the cart is experiencing an upward acceleration."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. There are two forces exerted on the cart at point P, the gravitational force, which is exerted vertically downwards and the normal force from the track, which at point P is exerted vertically upwards. At point P the cart is moving along a circular path, and so is accelerating towards the center of that circular path. The acceleration of the cart must be directed upwards, and so the net force must be vertically upward. The net force can only be upwards if the normal force from the track is larger than the weight."
+    },
+    {
+      "number": 14,
+      "page": 10,
+      "stem": "\\includegraphics[width=0.70\\linewidth]{media/ap1_u2_29_pq14.png}\n\nThe figures show a cart moving over the top of a hill (Case 1), moving at the bottom of a dip (Case 2), and moving at the top of a vertical loop (Case 3). In each case, the normal force acting on the car is $F_{n}$ and the weight of the car is $F_{g}$. In which case is it always true that $F_{n} > F_{g}$, and in which case is it always true that $F_{n} < F_{g}$?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq14.png",
+          "rel": "media/ap1_u2_29_pq14.png",
+          "width": 0.7
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "$F_{n} > F_{g}$ Always",
+        "$F_{n} < F_{g}$ Always"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Case 1",
+          "text2": "Case 3"
+        },
+        {
+          "label": "B",
+          "text": "Case 2",
+          "text2": "Case 1"
+        },
+        {
+          "label": "C",
+          "text": "Case 2",
+          "text2": "Case 3"
+        },
+        {
+          "label": "D",
+          "text": "Case 3",
+          "text2": "Case 1"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. In case 2, since the cart is moving through the bottom of the dip, the cart is accelerating directly upward at the bottom. This means that the net force must be upward, and so $F_{N} > mg$. In case 1, since the cart is over the top of the hill, the cart is accelerating toward the center of the circle, which is directly downward. Since the acceleration is downward, the net force is downward, which means that $F_{N} < mg$. In case 3, the normal force could be greater than or less than the weight of the cart, depending on the speed of the cart."
+    },
+    {
+      "number": 15,
+      "page": 11,
+      "stem": "Which of the following is constant for an object in uniform circular motion?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Kinetic energy"
+        },
+        {
+          "label": "B",
+          "text": "Velocity"
+        },
+        {
+          "label": "C",
+          "text": "Acceleration"
+        },
+        {
+          "label": "D",
+          "text": "Displacement"
+        },
+        {
+          "label": "E",
+          "text": "Linear momentum"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. In uniform circular motion the speed of the object is constant, so the kinetic energy, $\\frac{1}{2}mv^{2}$, is constant. The velocity, the acceleration, the displacement, and the linear momentum all change direction continuously as the object moves around the circle."
+    },
+    {
+      "number": 16,
+      "page": 12,
+      "stem": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u2_29_pq16.png}\n\nAn object of unknown mass is swung in a vertical circle at the end of a light string, as seen in the figure above. A measurement is made of the object's tangential speed at the bottom circular path. A student must determine the tension in the string at the bottom of the circular path. Which of the following measurements, in conjunction with the object's tangential speed, are required to determine the tension in the string? Select two answers.",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq16.png",
+          "rel": "media/ap1_u2_29_pq16.png",
+          "width": 0.18
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The object's tangential speed at the top of the circle"
+        },
+        {
+          "label": "B",
+          "text": "The object's mass"
+        },
+        {
+          "label": "C",
+          "text": "The diameter of the circular path"
+        },
+        {
+          "label": "D",
+          "text": "The time required for the object to complete one revolution"
+        }
+      ],
+      "answer": "B, C",
+      "solution": "Correct. The free-body diagram of the object at the bottom of the circle would show that an upward tension force and a downward force due to gravity are exerted on the object. An application of Newton's second law of motion can be used in this scenario. $\\sum \\vec{F} = m\\vec{a}$ The net force must be in the direction toward the center of the circle because the object experiences a net centripetal force. Therefore, the net centripetal force can be represented as: $F_{c} = T - mg = ma_{c}$ At this point, one must then solve for the force of tension: $T - mg = m\\frac{v^{2}}{r}$, so $T = mg + m\\frac{v^{2}}{r}$. In order to determine the tension, the student needs to have measurements for the object's mass, tangential speed at the bottom of the circular path, and the radius of the circular path. Since the tangential speed of the object at the bottom of the circular path is known, the radius can be determined by taking half the diameter of the circular path."
+    },
+    {
+      "number": 17,
+      "page": 13,
+      "stem": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u2_29_pq17.png}\n\nThe figure above represents the orbits of two planets of equal mass that orbit their star in the counterclockwise direction as a double-planet system. From the point of view of an observer on either planet, the planets appear to orbit each other while also orbiting the star. The dots on the orbits represent the position of the planets at time $t_{0}$, and $X$ is the position of their center of mass at that time. Which of the following arrows best represents the acceleration of the center of mass of the double-planet system when it is at point $X$?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq17.png",
+          "rel": "media/ap1_u2_29_pq17.png",
+          "width": 0.29
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.12\\linewidth]{media/ap1_u2_29_pq17a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.17\\linewidth]{media/ap1_u2_29_pq17b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.13\\linewidth]{media/ap1_u2_29_pq17c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.13\\linewidth]{media/ap1_u2_29_pq17d.png}"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The gravitational forces the two planets exert on each other are internal to the double-planet system, so they cannot accelerate its center of mass. The only external force on the system is the gravitational force exerted by the star, which acts along the line from the center of mass toward the star. At point $X$ the acceleration of the center of mass therefore points down and to the left, toward the star."
+    },
+    {
+      "number": 18,
+      "page": 14,
+      "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_29_pq18.png}\n\nA steel ball supported by a stick rotates in a circle of radius $r$, as shown above. The direction of the net force acting on the ball when it is in the position shown is indicated by which of the following?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq18.png",
+          "rel": "media/ap1_u2_29_pq18.png",
+          "width": 0.27
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_29_pq18a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_29_pq18b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u2_29_pq18c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_29_pq18d.png}"
+        },
+        {
+          "label": "E",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_29_pq18e.png}"
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. The ball travels in a horizontal circle at constant speed, so its acceleration is the centripetal acceleration, directed toward the center of the circle. By Newton's second law the net force on the ball must point in the same direction, so in the position shown the net force points horizontally toward the center of the circular path."
+    },
+    {
+      "number": 19,
+      "page": 15,
+      "stem": "\\includegraphics[width=0.19\\linewidth]{media/ap1_u2_29_pq19.png}\n\nA disk is sliding to the west with speed $v$, as shown in the figure above. As the disk slides by, a child will use a rubber mallet to hit the disk at one of the four labeled points. The child will exert a force directly toward the center of the disk. To change the kinetic energy of the disk by the smallest amount, the child should hit the disk at which point?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq19.png",
+          "rel": "media/ap1_u2_29_pq19.png",
+          "width": 0.19
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Intuitively, a forward hit—a hit with a westward component—will make the disk gain forward velocity, increasing its kinetic energy. Conversely, a backward hit—a hit with an eastward component—will make the disk lose forward velocity, decreasing its kinetic energy. Hitting the disk at point C, i.e., applying a northward hit perpendicular to the current direction of motion, supplies no westward or eastward component. It will therefore neither increase nor decrease the disk's forward motion. Indeed, a series of sufficiently gentle, sufficiently frequent hits always directed perpendicular to the disk's current direction of motion would result in circular motion but with the disk neither speeding up nor slowing down."
+    },
+    {
+      "number": 20,
+      "page": 16,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u2_29_pq20.png}\n\nA block is attached to the end of a string and initially moves at a constant speed in a horizontal circle of constant radius, as shown. The radius is then increased slowly while the speed remains the same. Which of the following graphs best represents the force exerted on the block by the string as a function of the radius?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq20.png",
+          "rel": "media/ap1_u2_29_pq20.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u2_29_pq20a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u2_29_pq20b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u2_29_pq20c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u2_29_pq20d.png}"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The centripetal force exerted on the block is related to the radius of the circle made by the block by: $F_{c} = \\frac{mv^{2}}{R}$, so the centripetal force is inversely proportional to $R$, as shown in this graph."
+    },
+    {
+      "number": 21,
+      "page": 17,
+      "stem": "\\includegraphics[width=0.20\\linewidth]{media/ap1_u2_29_pq21.png}\n\nA ball is attached to one end of a string such that the ball travels in a vertical circular path near Earth's surface. The force diagram of the ball at its lowest point in the circular path is shown above. What is the net centripetal force exerted on the ball?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq21.png",
+          "rel": "media/ap1_u2_29_pq21.png",
+          "width": 0.2
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "10 N"
+        },
+        {
+          "label": "B",
+          "text": "15 N"
+        },
+        {
+          "label": "C",
+          "text": "25 N"
+        },
+        {
+          "label": "D",
+          "text": "35 N"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The net centripetal force is the vector sum of all of the forces that are exerted on the ball in the direction that is toward or opposite of the center of the circular path. Applying Newton's second law of motion in the context of centripetal forces yields:\n\n$\\Sigma F_{c} = ma_{c}$\n\n$\\Sigma F_{c} = F_{\\mathrm{Tension}} - F_{\\mathrm{Gravity}}$\n\n$\\Sigma F_{c} = 25\\ \\mathrm{N} - 10\\ \\mathrm{N}$\n\n$\\Sigma F_{c} = 15\\ \\mathrm{N}$"
+    },
+    {
+      "number": 22,
+      "page": 18,
+      "stem": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u2_29_pq22.png}\n\nThe figures above show a small block of mass 0.20 kg on a track in the shape of a circular arc. The block is released from rest at a height $H$ above the floor, as shown in Figure 1. The block slides along the track with negligible friction and leaves it at a height of 0.40 m above the floor and a speed of 3.0 m/s at a 30° angle, as shown in Figure 2.\n\nThe magnitude of the gravitational force exerted on the block is $F_{g}$, and the magnitude of the normal force exerted by the track on the block is $F_{n}$. Which of the following correctly compares the magnitudes of these two forces when the block is at the lowest point on the track?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq22.png",
+          "rel": "media/ap1_u2_29_pq22.png",
+          "width": 0.85
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{n} > F_{g}$"
+        },
+        {
+          "label": "B",
+          "text": "$F_{n} = F_{g}$"
+        },
+        {
+          "label": "C",
+          "text": "$F_{n} < F_{g}$"
+        },
+        {
+          "label": "D",
+          "text": "The magnitudes cannot be compared without knowing the radius of the arc of the track."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. At the lowest point of the track the block is moving along a circular path, so it has a centripetal acceleration directed upward, toward the center of the arc. The net force on the block must therefore point upward, and since $F_{n} - F_{g} = \\frac{mv^{2}}{r}$ is positive, the normal force is greater than the gravitational force."
+    },
+    {
+      "number": 23,
+      "page": 19,
+      "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u2_29_pq23.png}\n\nA cart of mass $m$ is moving with speed $v$ on a smooth track when it encounters a vertical loop of radius $R$, as shown above. The cart moves along the inside of the entire loop without leaving the track. All frictional forces are negligible.\n\nWhich of the following must be true for the cart to remain on the track when it is at point $P$?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq23.png",
+          "rel": "media/ap1_u2_29_pq23.png",
+          "width": 0.42
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The net force exerted on the cart must be less than the force that the track exerts on the cart."
+        },
+        {
+          "label": "B",
+          "text": "The net force exerted on the cart must be equal to or greater than the weight of the cart."
+        },
+        {
+          "label": "C",
+          "text": "The track must exert an upward force on the cart to prevent it from falling."
+        },
+        {
+          "label": "D",
+          "text": "The track must exert a force on the cart that is equal to the weight of the cart."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The net force is equal to the sum of the weight and normal force vectors, which both point downward. The normal force can be zero, but it does not have to be in this situation."
+    },
+    {
+      "number": 24,
+      "page": 20,
+      "stem": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u2_29_pq24.png}\n\nA bus is initially traveling north at a constant speed, as shown in the figure above. As the bus starts to make a left turn without changing speed, a passenger notices that a box on the floor starts sliding toward the right side of the bus. Which of the following top views of the box, when correctly labeled, would best represent all of the horizontal forces exerted on the box as it starts sliding?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq24.png",
+          "rel": "media/ap1_u2_29_pq24.png",
+          "width": 0.23
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u2_29_pq24a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.69\\linewidth]{media/ap1_u2_29_pq24b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.13\\linewidth]{media/ap1_u2_29_pq24c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_29_pq24d.png}"
+        }
+      ],
+      "answer": "B",
+      "solution": "This option is correct. While the box slides rightward relative to the bus, the floor of the bus exerts a frictional force that opposes the box's motion, so that force is directed to the left. No other horizontal force is exerted on the box."
+    },
+    {
+      "number": 25,
+      "page": 21,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u2_29_pq25.png}\n\nAn object of mass $m=3.0\\ \\mathrm{kg}$ is attached to one end of a string with negligible mass and length $L=0.80\\ \\mathrm{m}$. The object is released from rest at time $t=0$, when the string is horizontal. At time $t=t_{1}$ the object is at the location shown in the figure, where the string is vertical. Which of the following is most nearly the magnitude of the tension in the string at time $t=t_{1}$?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq25.png",
+          "rel": "media/ap1_u2_29_pq25.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$4\\ \\mathrm{N}$"
+        },
+        {
+          "label": "B",
+          "text": "$30\\ \\mathrm{N}$"
+        },
+        {
+          "label": "C",
+          "text": "$60\\ \\mathrm{N}$"
+        },
+        {
+          "label": "D",
+          "text": "$90\\ \\mathrm{N}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. At time $t=t_{1}$ the object is at the bottom of its circular path, so the net force toward the center is $F_{T}-mg=\\frac{mv^{2}}{L}$ and $F_{T}=\\frac{mv^{2}}{L}+mg$. Conservation of energy from $t=0$ to $t=t_{1}$ gives $mgL=\\frac{1}{2}mv^{2}$, so $\\frac{v^{2}}{L}=2g$. Therefore $F_{T}=m(2g)+mg=3mg=3(3.0\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}})=90\\ \\mathrm{N}$."
+    },
+    {
+      "number": 26,
+      "page": 22,
+      "stem": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u2_29_pq26.png}\n\nAn amusement park ride consists of a large vertical wheel of radius $R$ that rotates counterclockwise on a horizontal axis through its center, as shown above. The cars on the wheel move at a constant speed $v$. Points A and D represent the position of a car at the highest and lowest point of the ride, respectively. A person of weight $F_{g}$ sits upright on a seat in one of the cars. As the seat passes point A, the seat exerts a normal force with magnitude $0.8F_{g}$ on the person. While passing point A, the person releases a small rock of mass $m$, which falls to the ground without hitting anything.\n\nWhich of the following best describes the passenger's linear and angular velocity while passing point A?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq26.png",
+          "rel": "media/ap1_u2_29_pq26.png",
+          "width": 0.31
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Linear Velocity",
+        "Angular Velocity"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Constant",
+          "text2": "Changing"
+        },
+        {
+          "label": "B",
+          "text": "Constant",
+          "text2": "Constant"
+        },
+        {
+          "label": "C",
+          "text": "Changing",
+          "text2": "Changing"
+        },
+        {
+          "label": "D",
+          "text": "Changing",
+          "text2": "Constant"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The passenger is undergoing uniform circular motion. While the linear speed is constant, the linear velocity is a vector whose direction is changing, so the linear velocity is changing. Because the linear speed is constant, the wheel turns at a constant rate, so the angular velocity is constant."
+    },
+    {
+      "number": 27,
+      "page": 24,
+      "stem": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u2_29_pq26.png}\n\nAn amusement park ride consists of a large vertical wheel of radius $R$ that rotates counterclockwise on a horizontal axis through its center, as shown above. The cars on the wheel move at a constant speed $v$. Points A and D represent the position of a car at the highest and lowest point of the ride, respectively. A person of weight $F_{g}$ sits upright on a seat in one of the cars. As the seat passes point A, the seat exerts a normal force with magnitude $0.8F_{g}$ on the person. While passing point A, the person releases a small rock of mass $m$, which falls to the ground without hitting anything.\n\nWhat is the normal force exerted on the rider when passing point D?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq26.png",
+          "rel": "media/ap1_u2_29_pq26.png",
+          "width": 0.31
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0.2F_{g}$"
+        },
+        {
+          "label": "B",
+          "text": "$0.8F_{g}$"
+        },
+        {
+          "label": "C",
+          "text": "$1.0F_{g}$"
+        },
+        {
+          "label": "D",
+          "text": "$1.2F_{g}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The rider undergoes uniform circular motion, so the net force on the rider has constant magnitude $F_{c}$ and always points toward the center of the circular path. At point A, taking downward as positive, $F_{c}=\\Sigma F=F_{g}-F_{nA}=F_{g}-0.8F_{g}=0.2F_{g}$. At point D, taking upward as positive, $F_{c}=\\Sigma F=F_{nD}-F_{g}$, so $F_{nD}=F_{c}+F_{g}=0.2F_{g}+F_{g}=1.2F_{g}$."
+    },
+    {
+      "number": 28,
+      "page": 24,
+      "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u2_29_pq28.png}\n\nA small block slides without friction along a track toward a circular loop. The block has more than enough speed to remain firmly in contact with the track as it goes around the loop. The magnitude of the block's acceleration at the top of the loop is",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq28.png",
+          "rel": "media/ap1_u2_29_pq28.png",
+          "width": 0.38
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero"
+        },
+        {
+          "label": "B",
+          "text": "greater than zero but less than $g$"
+        },
+        {
+          "label": "C",
+          "text": "equal to $g$"
+        },
+        {
+          "label": "D",
+          "text": "greater than $g$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. At the top of the loop both the normal force from the track and the weight of the block point toward the center of the loop, so the centripetal acceleration is $a=\\frac{F_{N}+mg}{m}=g+\\frac{F_{N}}{m}$. Because the block has more than enough speed to stay in contact, $F_{N}>0$, so the acceleration is greater than $g$."
+    },
+    {
+      "number": 29,
+      "page": 25,
+      "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_29_pq29.png}\n\nA ball of mass $m$ is attached to a vertical rod by two massless strings. The rod is rotated about its axis so that both strings are taut, with tensions $T_{1}$ and $T_{2}$, respectively. The strings and rod form the right triangle shown in the figure above. The ball rotates in a horizontal circle of radius $r$ with speed $v$. What is the magnitude of the net force on the ball?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq29.png",
+          "rel": "media/ap1_u2_29_pq29.png",
+          "width": 0.3
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$mv^{2}/r$"
+        },
+        {
+          "label": "B",
+          "text": "$mg$"
+        },
+        {
+          "label": "C",
+          "text": "$T_{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$T_{2}+mv^{2}r$"
+        },
+        {
+          "label": "E",
+          "text": "$T_{1}+mg$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The ball moves in a horizontal circle at constant speed, so the net force on the ball is the centripetal force, which has magnitude $F_{\\mathrm{net}}=\\frac{mv^{2}}{r}$ and points toward the center of the circle."
+    },
+    {
+      "number": 30,
+      "page": 26,
+      "stem": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u2_29_pq30.png}\n\nA student builds the apparatus shown. One end of a light string is attached to an object of mass $m_{0}$, and the other end of the string is passed through a tube and attached to a second object of mass $M$. The student holds on to the tube and swings the object of mass $m_{0}$ in a horizontal circle while the object of mass $M$ remains at a constant height. The time it takes for the object of mass $m_{0}$ to travel around its circular path is $T$. Which of the following options represents the essential measuring devices needed by the student to collect the necessary data to experimentally determine the gravitational field strength of the object of mass $m_{0}$ due to Earth's gravitational field?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq30.png",
+          "rel": "media/ap1_u2_29_pq30.png",
+          "width": 0.31
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Mass balance"
+        },
+        {
+          "label": "B",
+          "text": "Mass balance and meterstick"
+        },
+        {
+          "label": "C",
+          "text": "Mass balance, meterstick, and timer"
+        },
+        {
+          "label": "D",
+          "text": "Mass balance, meterstick, timer, and motion detector"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. For mass $m_{0}$ the centripetal force is $F_{c}=m_{0}a_{c}$ with $a_{c}=\\frac{v^{2}}{L}$ and $v=\\frac{2\\pi L}{T}$. The tension in the string provides that force, and the tension equals the weight of the hanging mass $M$, so $F_{c}=Mg$. Combining these equations gives $g=\\frac{4\\pi^{2}m_{0}L}{MT^{2}}$. A mass balance is needed for both masses, a meterstick for the length of the string, and a timer for the period, so no motion detector is required."
+    },
+    {
+      "number": 31,
+      "page": 27,
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_29_pq31.png}\n\nA solid disk of diameter $D$ spins counterclockwise about its center at a constant speed. One end of a string of length $l$ is attached to the edge of the disk with the other end attached to an object of mass $M$. At time $t_{0}$, as the disk spins, the string makes an angle $\\theta$ with respect to the vertical, as shown in Figure 1. A force diagram of all of the forces exerted on the object at time $t_{0}$ are shown in Figure 2. The direction of the centripetal acceleration of the object at $t_{0}$ is shown in Figure 3. What is the magnitude of the acceleration of the object of mass $M$ at time $t_{0}$?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq31.png",
+          "rel": "media/ap1_u2_29_pq31.png",
+          "width": 0.35
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$T\\cos\\theta$"
+        },
+        {
+          "label": "B",
+          "text": "$T\\tan\\theta$"
+        },
+        {
+          "label": "C",
+          "text": "$g\\sin\\theta$"
+        },
+        {
+          "label": "D",
+          "text": "$g\\tan\\theta$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Only the horizontal component of the tension points along the centripetal acceleration, so $T\\sin\\theta=ma_{c}$, while the vertical forces balance, so $T\\cos\\theta=mg$ and $T=\\frac{mg}{\\cos\\theta}$. Substituting gives $mg\\tan\\theta=ma_{c}$, so $a_{c}=g\\tan\\theta$."
+    },
+    {
+      "number": 32,
+      "page": 28,
+      "stem": "Planet 1 orbits Star 1 and Planet 2 orbits Star 2 in circular orbits of the same radius. However, the orbital period of Planet 1 is longer than the orbital period of Planet 2. What could explain this?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Star 1 has less mass than Star 2."
+        },
+        {
+          "label": "B",
+          "text": "Star 1 has more mass than Star 2."
+        },
+        {
+          "label": "C",
+          "text": "Planet 1 has less mass than Planet 2."
+        },
+        {
+          "label": "D",
+          "text": "Planet 1 has more mass than Planet 2."
+        },
+        {
+          "label": "E",
+          "text": "The masses of the planets are much less than the masses of the stars."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. For a circular orbit, $T=2\\pi\\sqrt{\\frac{R^{3}}{GM}}$, so at the same orbital radius a longer period means a smaller mass $M$ of the central star. Star 1 must therefore have less mass than Star 2, while the masses of the planets do not affect the period."
+    },
+    {
+      "number": 33,
+      "page": 29,
+      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u2_29_pq33.png}\n\nOne end of a string is attached to the ceiling with the other end attached to a toy. The toy can be set into motion such that it travels in a horizontal circular path at a constant tangential speed, as shown above. The toy experiences a component of the tension force toward the center of the circular path that serves as the centripetal force exerted on the toy. Which of the following measurements could a student use to determine the net centripetal force exerted on the toy? Select two answers.",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq33.png",
+          "rel": "media/ap1_u2_29_pq33.png",
+          "width": 0.4
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Use a scale to determine the mass of the toy. Use a protractor to determine the angle $\\theta$ between a vertical line and the angle that the string makes with the vertical line."
+        },
+        {
+          "label": "B",
+          "text": "Use a stopwatch to determine the time for the toy to complete one revolution. Use a meterstick to measure the radius of the toy's circular path, $R$. Use a scale to determine the mass of the toy."
+        },
+        {
+          "label": "C",
+          "text": "Use a stopwatch to determine the time for the toy to complete one revolution. Use a meterstick to determine the length, $l$, of the string. Use a meterstick to measure the radius of the toy's circular path, $R$."
+        },
+        {
+          "label": "D",
+          "text": "Use a stopwatch to determine the time for the toy to complete one revolution. Use a meterstick to determine the length, $l$, of the string. Use a scale to determine the mass of the toy."
+        }
+      ],
+      "answer": "A, B",
+      "solution": "Answer A is correct. Measuring the mass of the toy allows the student to calculate the vertical component of the tension, because it must balance the weight of the toy: $F_{g}=T\\cos\\theta$. With the vertical component of the tension determined and the angle measured directly, the net centripetal force toward the center of the circle can be determined from $F_{\\mathrm{net}}=T\\sin\\theta$.\n\nAnswer B is also correct. The tangential speed of the toy can be determined from the time for one revolution $T$ together with the measured radius, $v=\\frac{2\\pi r}{T}$, and the net centripetal force can then be calculated from $F_{\\mathrm{net}}=\\frac{mv^{2}}{r}$."
+    },
+    {
+      "number": 34,
+      "page": 30,
+      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u2_29_pq34.png}\n\nA block released from rest at position A slides with negligible friction down an inclined track, around a vertical loop, and then along a horizontal portion of the track, as shown above. The block never leaves the track. Which of the following is true of the net force on the block when it is at position C?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq34.png",
+          "rel": "media/ap1_u2_29_pq34.png",
+          "width": 0.4
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "It is directed vertically downward only."
+        },
+        {
+          "label": "B",
+          "text": "It is directed vertically upward only."
+        },
+        {
+          "label": "C",
+          "text": "It is directed to the left only."
+        },
+        {
+          "label": "D",
+          "text": "It is directed to the right only."
+        },
+        {
+          "label": "E",
+          "text": "It has components both to the left and vertically downward."
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. At position C the block is on the right side of the loop, so the centripetal acceleration, and with it the net force, points toward the center of the loop, to the left. The gravitational force on the block also acts vertically downward. The net force therefore has a leftward component and a vertically downward component."
+    },
+    {
+      "number": 35,
+      "page": 30,
+      "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_29_pq35.png}\n\nAn object of mass $M_{1}$ travels in a circular path of radius $R$ on a horizontal table. The object is attached to a string that passes through a hole in the center of the table. An object of mass $M_{2}$ is attached to the other end of the string and hangs vertically under the table, which produces a force on $M_{1}$. All frictional forces are considered to be negligible. Which quantity or quantities must be measured to determine the tangential speed required to keep the system in equilibrium?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq35.png",
+          "rel": "media/ap1_u2_29_pq35.png",
+          "width": 0.25
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$R$ only"
+        },
+        {
+          "label": "B",
+          "text": "$M_{2}$ only"
+        },
+        {
+          "label": "C",
+          "text": "$M_{1}$ and $M_{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$R$, $M_{1}$, and $M_{2}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. To hold the system in equilibrium the centripetal force on the moving object must balance the weight of the hanging object: $\\frac{M_{1}v^{2}}{R}=M_{2}g$, so $v=\\sqrt{\\frac{M_{2}Rg}{M_{1}}}$. Each of the listed quantities is required to determine the tangential speed."
+    },
+    {
+      "number": 36,
+      "page": 31,
+      "stem": "Two satellites are in circular orbits around Earth. Satellite A has speed $v_{A}$. Satellite B has an orbital radius nine times that of satellite A. What is the speed of satellite B?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$v_{A}/9$"
+        },
+        {
+          "label": "B",
+          "text": "$v_{A}/3$"
+        },
+        {
+          "label": "C",
+          "text": "$3v_{A}$"
+        },
+        {
+          "label": "D",
+          "text": "$9v_{A}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. For a circular orbit $v=\\sqrt{\\frac{GM}{r}}$, so $v$ is inversely proportional to $\\sqrt{r}$. Satellite B has nine times the orbital radius of satellite A, so its speed is $\\frac{1}{\\sqrt{9}}=\\frac{1}{3}$ of $v_{A}$."
+    },
+    {
+      "number": 37,
+      "page": 31,
+      "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_29_pq37.png}\n\nA satellite of mass $m$ orbits a moon of mass $M$ in uniform circular motion with a constant tangential speed of $v$.\n\nThe figure shows the net force exerted on the satellite by the moon and the direction of the tangential velocity of the satellite at time $t_{0}$. Which of the following statements is true regarding the motion of the satellite?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq37.png",
+          "rel": "media/ap1_u2_29_pq37.png",
+          "width": 0.3
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The gravitational force exerted on the satellite by the moon will increase after time $t_{0}$."
+        },
+        {
+          "label": "B",
+          "text": "The satellite accelerates in a direction that is parallel to the direction of the tangential velocity."
+        },
+        {
+          "label": "C",
+          "text": "The satellite will move toward the moon after time $t_{0}$."
+        },
+        {
+          "label": "D",
+          "text": "The tangential velocity of the satellite does not remain constant."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The centripetal force, which is the gravitational force exerted on the satellite by the moon, is perpendicular to the tangential velocity. The speed of the satellite therefore remains unchanged, but the direction of its motion changes continuously, so the tangential velocity does not remain constant."
+    },
+    {
+      "number": 38,
+      "page": 32,
+      "stem": "A satellite of mass $m$ orbits a moon of mass $M$ in uniform circular motion with a constant tangential speed of $v$.\n\nThe satellite orbits at a distance $R$ from the center of the moon. Which of the following is a correct expression for the time $T$ it takes the satellite to make one complete revolution around the moon?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$T=2\\pi\\sqrt{\\frac{R^{3}}{Gm}}$"
+        },
+        {
+          "label": "B",
+          "text": "$T=2\\pi\\sqrt{\\frac{R^{3}}{GM}}$"
+        },
+        {
+          "label": "C",
+          "text": "$T=2\\pi\\sqrt{\\frac{Gm}{R^{3}}}$"
+        },
+        {
+          "label": "D",
+          "text": "$T=2\\pi\\sqrt{\\frac{GM}{R^{3}}}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Setting the gravitational force equal to the centripetal force gives $\\frac{GmM}{R^{2}}=\\frac{mv^{2}}{R}$, and with $v=\\frac{2\\pi R}{T}$ this becomes $T=2\\pi\\sqrt{\\frac{R^{3}}{GM}}$. The mass $m$ of the satellite cancels out."
+    },
+    {
+      "number": 39,
+      "page": 33,
+      "stem": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u2_29_pq39.png}\n\nA student swings a ball on a light rod at a constant speed in a vertical circle, as shown in the figure. Which of the following correctly ranks the magnitudes of the forces exerted by the rod on the ball $F_{1}$, $F_{2}$, $F_{3}$, and $F_{4}$ when the ball is at locations 1, 2, 3, and 4, respectively?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq39.png",
+          "rel": "media/ap1_u2_29_pq39.png",
+          "width": 0.5
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{1}=F_{2}=F_{3}=F_{4}$"
+        },
+        {
+          "label": "B",
+          "text": "$(F_{2}=F_{3})>F_{4}>F_{1}$"
+        },
+        {
+          "label": "C",
+          "text": "$F_{4}>F_{1}>(F_{2}=F_{3})$"
+        },
+        {
+          "label": "D",
+          "text": "$F_{1}>F_{4}>(F_{2}=F_{3})$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The radial component of the vector sum of the gravitational force and the force exerted by the rod provides the centripetal acceleration. Because the radius and the speed are constant, that centripetal acceleration is constant, and the force exerted by the rod always points toward the center of the circle while gravity always points vertically downward. Near the bottom of the circle the rod must both support the weight of the ball and provide the centripetal force, so the force exerted by the rod is largest; near the top gravity helps provide the centripetal force, so the force exerted by the rod is smallest. Points 2 and 3 are equally close to the bottom and the force is equal at those two points, while point 1 is closest to the top. The ranking is therefore $(F_{2}=F_{3})>F_{4}>F_{1}$."
+    },
+    {
+      "number": 40,
+      "page": 34,
+      "stem": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u2_29_pq40.png}\n\nA ball that is attached to a string travels in a horizontal, circular path, as shown in Figure 1. At time $t_{0}$, the ball has a speed $v_{0}$. The forces exerted on the ball at $t_{0}$ are represented by the free-body diagram, as shown in Figure 2. At a later time $t_{1}$, the tangential speed of the ball is increased to $2v_{0}$. What is the magnitude of the force that the ball exerts on the string at time $t_{1}$?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq40.png",
+          "rel": "media/ap1_u2_29_pq40.png",
+          "width": 0.22
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{\\mathrm{Tension}}$"
+        },
+        {
+          "label": "B",
+          "text": "$2F_{\\mathrm{Tension}}$"
+        },
+        {
+          "label": "C",
+          "text": "$4F_{\\mathrm{Tension}}$"
+        },
+        {
+          "label": "D",
+          "text": "The answer cannot be determined unless the force that the ball exerts on the string at time $t_{0}$ is known."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. By Newton's third law the force the ball exerts on the string has the same magnitude as the force the string exerts on the ball, and that tension is the net centripetal force: $F_{\\mathrm{Tension}}=m\\frac{v^{2}}{r}$, so $F_{\\mathrm{Tension}}\\propto v^{2}$. If the speed is doubled while the mass and the radius stay the same, the tension increases by a factor of 4."
+    },
+    {
+      "number": 41,
+      "page": 35,
+      "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u2_29_pq41.png}\n\nAn object is spun in a horizontal circle such that it has a constant tangential speed at all points along its circular path of constant radius. A graph of the magnitude of the object's tangential speed as a function of time is shown in the graph. Which of the following graphs could show the magnitude of the object's centripetal acceleration as a function of time?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq41.png",
+          "rel": "media/ap1_u2_29_pq41.png",
+          "width": 0.39
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u2_29_pq41a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u2_29_pq41b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u2_29_pq41c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u2_29_pq41d.png}"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. A constant tangential speed with a constant radius gives a constant centripetal acceleration, $a_{c}=\\frac{v^{2}}{r}$. Only the graph of choice B shows a constant, nonzero centripetal acceleration."
+    },
+    {
+      "number": 42,
+      "page": 37,
+      "stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u2_29_pq42.png}\n\nA ball of mass $M$ is on a horizontal surface with negligible friction. One end of a string is attached to the ball so that it is spun in a horizontal circle of radius $R$ at tangential speed $v_{0}$, as shown in Figure 1. A free-body diagram for the ball at an instant in time is shown in Figure 2. The magnitude of the tension force is also indicated in Figure 2. Which of the following equations represents the centripetal acceleration of the ball if its tangential speed is increased to $2v_{0}$?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq42.png",
+          "rel": "media/ap1_u2_29_pq42.png",
+          "width": 0.32
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$a_{c}=\\frac{v_{0}^{2}}{2R}$"
+        },
+        {
+          "label": "B",
+          "text": "$a_{c}=\\frac{v_{0}^{2}}{R}$"
+        },
+        {
+          "label": "C",
+          "text": "$a_{c}=\\frac{2v_{0}^{2}}{R}$"
+        },
+        {
+          "label": "D",
+          "text": "$a_{c}=\\frac{4v_{0}^{2}}{R}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The centripetal acceleration is $a_{c}=\\frac{v^{2}}{R}$, so $a_{c}\\propto v^{2}$. If the tangential speed is increased by a factor of 2, the centripetal acceleration increases by a factor of 4, giving $a_{c}=\\frac{4v_{0}^{2}}{R}$."
+    },
+    {
+      "number": 43,
+      "page": 38,
+      "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_29_pq43.png}\n\nA planet has two moons, Moon A and Moon B, that orbit at different distances from the planet's center, as shown. Astronomers collect data regarding the planet, the two moons, and their orbits. The astronomers are able to estimate the planet's radius and mass.\n\nWhat additional information is needed to determine the time required for one of the moons to make one complete revolution around the planet?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq43.png",
+          "rel": "media/ap1_u2_29_pq43.png",
+          "width": 0.27
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The mass of each moon"
+        },
+        {
+          "label": "B",
+          "text": "The radius of each moon"
+        },
+        {
+          "label": "C",
+          "text": "The distance between the center of each moon and the planet."
+        },
+        {
+          "label": "D",
+          "text": "No additional information is needed."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Setting the gravitational force equal to the centripetal force, $\\frac{GmM}{R^{2}}=\\frac{mv^{2}}{R}$ with $v=\\frac{2\\pi R}{T}$, gives $T=2\\pi\\sqrt{\\frac{R^{3}}{GM}}$. The mass of the planet is known and $G$ is a known constant, so the only additional quantity needed is the distance $R$ between the center of the moon and the center of the planet."
+    },
+    {
+      "number": 44,
+      "page": 39,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u2_29_pq44.png}\n\nA block of known mass $M$ is on a disk that rotates about its center, as shown above. The block travels with the disk and does not slip. The block travels at a constant tangential speed $v$ when at a distance $R$ from the center with a centripetal force of magnitude $F$ exerted on it. The tangential speed $v$ of the block represents the maximum speed of the block without the block slipping on the disk. Which of the following statements about other quantities that might be determined is correct? Select two answers.",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq44.png",
+          "rel": "media/ap1_u2_29_pq44.png",
+          "width": 0.55
+        }
+      ],
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "",
+          ""
+        ],
+        "rows": [
+          [
+            "Distance (m)",
+            "0.05"
+          ],
+          [
+            "Speed (m/s)",
+            "0.16"
+          ],
+          [
+            "Force (N)",
+            "0.050"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "The centripetal force exerted on the block at a larger radius can be determined, since $F=mv^{2}/R$ can be applied using the given known quantities."
+        },
+        {
+          "label": "B",
+          "text": "The centripetal acceleration of the block can be determined, since $a_{c}=\\frac{v^{2}}{r}$, because the block's tangential speed is known and the radius is known."
+        },
+        {
+          "label": "C",
+          "text": "The coefficient of friction between the block and the disk can be determined, since friction provides the centripetal force and the equation $F=\\mu mg$ can be applied."
+        },
+        {
+          "label": "D",
+          "text": "The total distance traveled by the block can be determined by using $\\Delta x=x-x_{0}$ using the known quantities."
+        }
+      ],
+      "answer": "B, C",
+      "solution": "Answer B is correct. The distance between the center of mass of the block and the axis of revolution is the radius of the block's circular path. The tangential speed is also known, so the centripetal acceleration of the block can be determined.\n\nAnswer C is also correct. The mass of the block is known and the centripetal force exerted on the block is known. Because the strength of the gravitational field is constant near Earth's surface, $F=\\mu mg$ can be used to determine the coefficient of friction between the block and the disk."
+    },
+    {
+      "number": 45,
+      "page": 40,
+      "stem": "\\includegraphics[width=0.69\\linewidth]{media/ap1_u2_29_pq45.png}\n\nA student builds the apparatus shown above. A light string is attached to an object of unknown mass and passed through a tube such that the other end of the string is attached to a second object of mass $M$. By holding on to the tube, the student swings the object of unknown mass in a horizontal circle of radius $r$ while the object of mass $M$ hanging from the string remains at a constant height. In each trial, the radius $r$ of the circular path is changed and the tangential speed $v$ of the object of unknown mass is calculated. How can the student determine the value of the unknown mass by using the radius of its circular path and its speed?",
+      "images": [
+        {
+          "file": "ap1_u2_29_pq45.png",
+          "rel": "media/ap1_u2_29_pq45.png",
+          "width": 0.69
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Use the slope of a graph of $r$ as a function of $v^{2}$."
+        },
+        {
+          "label": "B",
+          "text": "Use the $y$-intercept of a graph of $r$ as a function of $v^{2}$."
+        },
+        {
+          "label": "C",
+          "text": "Use the slope of a graph of $v$ as a function of $r$."
+        },
+        {
+          "label": "D",
+          "text": "Use the $y$-intercept of a graph of $v$ as a function of $r$."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Because the hanging object of mass $M$ stays at rest, the tension in the string equals its weight, and that tension provides the centripetal force: $Mg=m_{\\mathrm{unknown}}\\frac{v^{2}}{r}$. Solving for the radius gives $r=\\frac{m_{\\mathrm{unknown}}}{Mg}v^{2}$, so a graph of $r$ as a function of $v^{2}$ is a straight line whose slope is $\\frac{m_{\\mathrm{unknown}}}{Mg}$. The unknown mass is the slope multiplied by $Mg$."
+    }
+  ]
+}

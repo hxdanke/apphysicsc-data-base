@@ -1,0 +1,1869 @@
+{
+  "course": "ap1",
+  "topic": "2.5",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice2.5",
+    "title": "AP Physics 1 — MCQ Practice 2.5 (Scoring Guide)",
+    "file": "d321be67-970d-40dc-b6c0-17467853e354_b3b69eae-7dc2-4837-9935-a0af8809ca2b_SG_MCQPractice2.5-20261209-073614-b046fe18-b88b-4259-83d6-99593c5d3bca.pdf",
+    "pages": 35
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "Two frictionless lab carts start from rest and are pushed along a level surface by a constant force. Students measure the magnitude and duration of the force on each cart, as shown in the partially completed data table above, and calculate final kinetic energy and momentum. Which cart has a greater kinetic energy at the end of the push?",
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Cart Mass (kg)",
+          "Applied Force (N)",
+          "Time Force is Exerted (s)",
+          "Final Momentum (kg·m/s)",
+          "Final Kinetic Energy (J)"
+        ],
+        "rows": [
+          [
+            "1",
+            "5",
+            "2",
+            "10",
+            "50"
+          ],
+          [
+            "2",
+            "5",
+            "2",
+            "10",
+            ""
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "The 1 kg cart"
+        },
+        {
+          "label": "B",
+          "text": "The 2 kg cart"
+        },
+        {
+          "label": "C",
+          "text": "Both carts have the same amount of kinetic energy."
+        },
+        {
+          "label": "D",
+          "text": "The relationship cannot be determined without knowing the distance each cart moved as the force was being applied."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Both carts have the same final momentum. But since the mass of the 1 kg cart is half that of the 2 kg cart, the final speed of the 1 kg cart must be twice that of the 2 kg cart in order for the momentum $\\vec{p} = m\\vec{v}$ to be the same for both carts. Since kinetic energy $K = \\frac{1}{2}mv^{2}$ is proportional to both mass and the square of the speed, the final kinetic energy of the 2 kg cart is half that of the 1 kg cart, or 25 J."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.52\\linewidth]{media/ap1_u2_25_pq2.png}\n\nBlocks X and Y are glued together and released from rest on a ramp with negligible friction, as shown in trial 1. The blocks are then separated and connected by a light spring, as shown in trial 2. The spring is compressed and the blocks are again released from rest on the ramp. Immediately after the blocks are released, is the net force on the two-block system the same or different between trial 1 and trial 2? Immediately after the blocks are released, is the net force on block Y the same or different between trial 1 and trial 2?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq2.png",
+          "rel": "media/ap1_u2_25_pq2.png",
+          "width": 0.52
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Force on System",
+        "Force on Block Y"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Different",
+          "text2": "Different"
+        },
+        {
+          "label": "B",
+          "text": "Different",
+          "text2": "The same"
+        },
+        {
+          "label": "C",
+          "text": "The same",
+          "text2": "Different"
+        },
+        {
+          "label": "D",
+          "text": "The same",
+          "text2": "The same"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. In trial 2, the force that the spring exerts on block X is equal and opposite to the force that the spring exerts on block Y. Therefore, the net force exerted by the spring on the system is zero. So, the net force exerted on the system in trial 1 and 2 is the same. However, in trial 2, when analyzing only block Y, there is the additional force exerted on the block by the spring, so the net force on block Y is different in trial 2."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_25_pq3.png}\n\nIn Figure 1, cart Y is connected to cart X by a tight string and is also connected to the hanging block of mass $m_{0}$ by a light string that passes over a pulley. Figure 2 shows a system that is identical except for one change: cart Y and X are connected by a spring at its equilibrium length. Both systems are released from rest. Is the hanging block's acceleration as a function of time the same in both systems, and why or why not?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq3.png",
+          "rel": "media/ap1_u2_25_pq3.png",
+          "width": 0.35
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the net external force exerted on both systems is the same."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the tension in the string connecting the block to cart Y is determined by the masses of cart Y and the block."
+        },
+        {
+          "label": "C",
+          "text": "No, because the net external force exerted on each system is different."
+        },
+        {
+          "label": "D",
+          "text": "No, because the tension in the string connected to the block is constant in one system but not in the other."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The net force on the system is constant, so the acceleration of the center of mass of each system is the same. However, the net force on each individual piece of the system can be different between the two systems. In case 1 the acceleration of the system and of each object in the system is equal because the string is assumed to be ideal and so will not stretch.\n\nWhen the string is replaced with the spring, the spring stretches, exerting a changing force on cart X and changing the tension in the string supporting the block Y. The changing net force on each individual cart results in their respective accelerations being different in each system, even though the acceleration of the center of mass of each system is the same."
+    },
+    {
+      "number": 4,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.12\\linewidth]{media/ap1_u2_25_pq4.png}\n\nA block of mass 2 kg is suspended from a rope, as shown above. If the tension in the rope is 10 N, the acceleration of the block is most nearly",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq4.png",
+          "rel": "media/ap1_u2_25_pq4.png",
+          "width": 0.12
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "zero"
+        },
+        {
+          "label": "B",
+          "text": "$2\\ \\mathrm{m/s^{2}}$ up"
+        },
+        {
+          "label": "C",
+          "text": "$2\\ \\mathrm{m/s^{2}}$ down"
+        },
+        {
+          "label": "D",
+          "text": "$5\\ \\mathrm{m/s^{2}}$ up"
+        },
+        {
+          "label": "E",
+          "text": "$5\\ \\mathrm{m/s^{2}}$ down"
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. The weight of the block is $mg = (2\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}}) = 20\\ \\mathrm{N}$ downward, and the rope pulls upward with $10\\ \\mathrm{N}$. The net force is therefore $10\\ \\mathrm{N}$ downward, so $a = F_{\\mathrm{net}}/m = (10\\ \\mathrm{N})/(2\\ \\mathrm{kg}) = 5\\ \\mathrm{m/s^{2}}$ downward."
+    },
+    {
+      "number": 5,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_25_pq5.png}\n\nStudents work together during an experiment about Newton's laws. The students use a setup that consists of a cart of known mass connected to one end of a string that is looped over a pulley of negligible friction, with its other end connected to a hanging mass. The cart is initially at rest on a horizontal surface and rolls without slipping when released. The inertia of the cart's wheels is negligible. Students have access to common laboratory equipment to make measurements of components of the system.\n\nBy collecting the appropriate data, the students can determine the relationship between the acceleration of the cart and the net force exerted on the cart. Which of the following graphs should the students produce to show the correct relationship?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq5.png",
+          "rel": "media/ap1_u2_25_pq5.png",
+          "width": 0.3
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.20\\linewidth]{media/ap1_u2_25_pq5a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.20\\linewidth]{media/ap1_u2_25_pq5b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.20\\linewidth]{media/ap1_u2_25_pq5c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.20\\linewidth]{media/ap1_u2_25_pq5d.png}"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The acceleration of the cart is directly proportional to the net force exerted on the cart."
+    },
+    {
+      "number": 6,
+      "page": 5,
+      "stem": "The students double the mass that hangs from the string. They also replace the original cart with a new cart that has double the mass. By doubling both masses, how will the tension in the string and the acceleration of the cart change?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The tension and the acceleration will double."
+        },
+        {
+          "label": "B",
+          "text": "The tension will double, but the acceleration will stay the same."
+        },
+        {
+          "label": "C",
+          "text": "The tension will stay the same, but the acceleration will double."
+        },
+        {
+          "label": "D",
+          "text": "The tension and the acceleration will stay the same."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. There is twice the amount of mass pulling on the cord, so the tension will double in this situation. Nevertheless, the cart has the same acceleration since the mass of the hanging mass doubled and the mass of the cart doubled. Using Newton's second law, the acceleration of the cart can be shown to be $a = \\frac{m_{\\mathrm{hanging\\ mass}}}{m_{\\mathrm{cart}} + m_{\\mathrm{hanging\\ mass}}}g$. Doubling the mass of the hanging mass and the mass of the cart in this situation will algebraically and physically produce the same acceleration as the situation in which the masses were not doubled."
+    },
+    {
+      "number": 7,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u2_25_pq7.png}\n\nBlock 1 slides rightward on the floor toward an ideal spring attached to block 2, as shown. At time $t_{1}$, block 1 reaches the spring and starts compressing it as block 2 also starts to slide to the right. At a later time, $t_{2}$, block 1 loses contact with the spring. Both blocks slide with negligible friction. Taking rightward as positive, which pair of graphs could represent the acceleration of block 2 and the center-of-mass acceleration of the two-block system?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq7.png",
+          "rel": "media/ap1_u2_25_pq7.png",
+          "width": 0.5
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u2_25_pq7a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u2_25_pq7b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u2_25_pq7c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u2_25_pq7d.png}"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Between $t_{1}$ and $t_{2}$, there is a net force on block 2 exerted from the spring, because block 1 collides with and compresses the spring. This causes a rightward acceleration that increases and returns to zero as the spring compresses and returns to its original length during the time $t_{1}$ to $t_{2}$. There are no external forces acting on the blocks-spring system, so the center of mass of the two-block system during the time $t_{1}$ to $t_{2}$."
+    },
+    {
+      "number": 8,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u2_25_pq8.png}\n\nIn a lab, a block weighing 80 N is attached to a spring scale, and both are pulled to the right on a horizontal surface, as shown above. Friction between the block and the surface is negligible. What is the acceleration of the block when the scale reads 32 N?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq8.png",
+          "rel": "media/ap1_u2_25_pq8.png",
+          "width": 0.26
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$2.0\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "$2.5\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$4.0\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$6.0\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "E",
+          "text": "$8.0\\ \\mathrm{m/s^{2}}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The mass of the block is $m = F_{g}/g = (80\\ \\mathrm{N})/(10\\ \\mathrm{m/s^{2}}) = 8\\ \\mathrm{kg}$. With negligible friction the net force is the reading of the scale, so $a = F/m = (32\\ \\mathrm{N})/(8\\ \\mathrm{kg}) = 4.0\\ \\mathrm{m/s^{2}}$."
+    },
+    {
+      "number": 9,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u2_25_pq9.png}\n\nA box of mass $m$ slides up a ramp with initial velocity $+v_{0}$. The kinetic friction force on the box has magnitude $f$. Which of the following is a correct equation that could be used to determine the acceleration $a$ of the box?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq9.png",
+          "rel": "media/ap1_u2_25_pq9.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$-f = ma$"
+        },
+        {
+          "label": "B",
+          "text": "$mg\\sin\\theta - f = ma$"
+        },
+        {
+          "label": "C",
+          "text": "$f - mg\\sin\\theta = ma$"
+        },
+        {
+          "label": "D",
+          "text": "$-f - mg\\sin\\theta = ma$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The frictional force is exerted by the ramp in the $-x$ direction, and the component of the gravitational force also points down the ramp in the $-x$ direction. It is the sum of these two that can be used to determine the acceleration of the box."
+    },
+    {
+      "number": 10,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u2_25_pq10.png}\n\nThe force diagram above shows a box accelerating to the right on a horizontal surface of non-negligible friction. The tension $T$ is exerted at an angle of $30^{\\circ}$ above the horizontal. If $\\mu$ is the coefficient of kinetic friction between the box and the surface, which of the following is a correct mathematical equation derived by applying Newton's second law to the box?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq10.png",
+          "rel": "media/ap1_u2_25_pq10.png",
+          "width": 0.29
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$a = \\frac{T\\cos(\\theta) - \\mu Mg}{M}$"
+        },
+        {
+          "label": "B",
+          "text": "$a = \\frac{T\\sin(\\theta) - \\mu Mg}{M}$"
+        },
+        {
+          "label": "C",
+          "text": "$a = \\frac{T\\cos(\\theta) - \\mu(Mg + T\\sin(\\theta))}{M}$"
+        },
+        {
+          "label": "D",
+          "text": "$a = \\frac{T\\cos(\\theta) - \\mu(Mg - T\\sin(\\theta))}{M}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Setting up Newton's second law for the box gives the following:\n\n$\\Sigma \\vec{F} = m\\vec{a}$\n\n$T_{x} - f = Ma_{x}$\n\n$T_{x} - \\mu N = Ma_{x}$\n\n$T_{x} - \\mu(Mg - T_{y}) = Ma_{x}$\n\n$T\\cos(\\theta) - \\mu\\left(Mg - T\\sin(\\theta)\\right) = Ma_{x}$\n\n$a_{x} = \\frac{T\\cos(\\theta) - \\mu(Mg - T\\sin(\\theta))}{M}$"
+    },
+    {
+      "number": 11,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_25_pq11.png}\n\nThe system shown above is released from rest. If friction is negligible, the acceleration of the 4.0 kg block sliding on the table shown above is most nearly",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq11.png",
+          "rel": "media/ap1_u2_25_pq11.png",
+          "width": 0.25
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "$1.7\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$3.3\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$5.0\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "E",
+          "text": "$10.0\\ \\mathrm{m/s^{2}}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The hanging 2.0 kg block pulls the whole system, so Newton's second law for the system of both blocks is $m_{2}g = (m_{1} + m_{2})a$. Therefore $a = \\frac{m_{2}g}{m_{1} + m_{2}} = \\frac{(2.0\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}})}{4.0\\ \\mathrm{kg} + 2.0\\ \\mathrm{kg}} = 3.3\\ \\mathrm{m/s^{2}}$."
+    },
+    {
+      "number": 12,
+      "page": 9,
+      "stem": "A toy doll and a toy robot are standing on a frictionless surface facing each other. The doll has a mass of 0.20 kg, and the robot has a mass of 0.30 kg. The robot pushes on the doll with a force of 0.30 N. The magnitude of the acceleration of the robot is",
+      "choices": [
+        {
+          "label": "A",
+          "text": "zero"
+        },
+        {
+          "label": "B",
+          "text": "$0.60\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$1.0\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$1.5\\ \\mathrm{m/s^{2}}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. According to Newton's third law of motion, if object A exerts a force on object B, then object B exerts a force of equal magnitude but opposite direction on object A. Therefore, if the robot pushes the doll with a force of 0.3 N, the doll exerts a force on the robot of 0.3 N. Newton's second law of motion can then be used to calculate the robot's acceleration.\n\n$\\vec{a} = \\frac{\\Sigma \\vec{F}}{m}$\n\n$a_{\\mathrm{robot}} = \\frac{F_{\\mathrm{doll}}}{m_{\\mathrm{robot}}}$\n\n$a_{\\mathrm{robot}} = \\frac{0.3\\ \\mathrm{N}}{0.3\\ \\mathrm{kg}}$\n\n$a_{\\mathrm{robot}} = 1\\ \\mathrm{m/s^{2}}$"
+    },
+    {
+      "number": 13,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u2_25_pq13.png}\n\nTwo blocks of masses 1.0 kg and 2.0 kg, respectively, are pushed by a constant applied force $F$ across a horizontal frictionless table with constant acceleration such that the blocks remain in contact with each other, as shown above. The 1.0 kg block pushes the 2.0 kg block with a force of 2.0 N. The acceleration of the two blocks is",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq13.png",
+          "rel": "media/ap1_u2_25_pq13.png",
+          "width": 0.26
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "$1.0\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$1.5\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$2.0\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "E",
+          "text": "$3.0\\ \\mathrm{m/s^{2}}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The 2.0 N force is the only horizontal force on the 2.0 kg block, so its acceleration is $a = F/m = (2.0\\ \\mathrm{N})/(2.0\\ \\mathrm{kg}) = 1.0\\ \\mathrm{m/s^{2}}$. Because the blocks stay in contact they move together with the same acceleration."
+    },
+    {
+      "number": 14,
+      "page": 9,
+      "stem": "A projectile fired into the air explodes and splits into two halves of equal mass that hit the ground at the same time. If the projectile had not exploded, it would have landed at point X, which is a distance $R$ to the right of the launch point. After the explosion, one of the halves lands at point Y, which is a distance $2R$ to the right of the launch point. If air resistance is negligible, where did the other half land?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "To the left of the launch point"
+        },
+        {
+          "label": "B",
+          "text": "At the launch point"
+        },
+        {
+          "label": "C",
+          "text": "Between the launch point and point X"
+        },
+        {
+          "label": "D",
+          "text": "Between points X and Y"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The explosion is caused by internal forces, so the horizontal motion of the system's center of mass is unchanged and the center of mass still lands at point X, a distance $R$ from the launch point. Both halves are in the air for the same time and have equal mass, so the landing point of the center of mass is the average of the two landing points. With one half at $2R$, the other half must land at the launch point, so that $(2R + 0)/2 = R$."
+    },
+    {
+      "number": 15,
+      "page": 9,
+      "stem": "An elevator carrying a person of mass $m$ is moving upward and slowing down. How does the magnitude $F$ of the force exerted on the person by the elevator floor compare with the magnitude $mg$ of the gravitational force?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F < mg$"
+        },
+        {
+          "label": "B",
+          "text": "$F = mg$"
+        },
+        {
+          "label": "C",
+          "text": "$F > mg$"
+        },
+        {
+          "label": "D",
+          "text": "$F$ can be greater than or less than $mg$, depending on the speed of the elevator."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The person is moving upward and slowing down, so the acceleration is directed downward. The net force must therefore point downward as well, which means the upward normal force from the floor is smaller than the downward gravitational force, so $F < mg$."
+    },
+    {
+      "number": 16,
+      "page": 10,
+      "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_25_pq16.png}\n\nRefer to the following material to answer the questions.\n\nThe stacks of boxes shown in the figure above are inside an elevator that is moving upward. The masses of the boxes are given in terms of the mass $M$ of the lightest box.\n\nAssume the elevator has upward acceleration $a$, and consider the stack that has two boxes of mass $M$. What is the magnitude of the force exerted on the top box by the bottom box?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq16.png",
+          "rel": "media/ap1_u2_25_pq16.png",
+          "width": 0.3
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$Mg$"
+        },
+        {
+          "label": "B",
+          "text": "$Ma$"
+        },
+        {
+          "label": "C",
+          "text": "$M(a - g)$"
+        },
+        {
+          "label": "D",
+          "text": "$M(a + g)$"
+        }
+      ],
+      "answer": "D",
+      "solution": "This option is correct. The forces acting on the top box are the downward gravitational force by the Earth ($Mg$) and an upward normal force on the top box by the bottom box $F_{N}$. Because the top box is accelerating upward, there must be a net upward force on it equal to $Ma$. From Newton's second law we have $F_{N} - Mg = Ma$, so $F_{N} = M(a + g)$."
+    },
+    {
+      "number": 17,
+      "page": 10,
+      "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u2_25_pq17.png}\n\nAn Atwood's machine is set up by suspending two blocks connected by a string of negligible mass over a pulley, as shown above. The blocks are initially held at rest and then released at time $t_{0} = 0\\ \\mathrm{s}$. The speed of the 3 kg block at time $t_{1} = 2.0\\ \\mathrm{s}$ is most nearly",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq17.png",
+          "rel": "media/ap1_u2_25_pq17.png",
+          "width": 0.24
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$2.0\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "B",
+          "text": "$4.0\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "C",
+          "text": "$7.0\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "D",
+          "text": "$10.0\\ \\mathrm{m/s}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. To determine the speed of the block, the acceleration of the block must first be determined so that it can be used with the appropriate kinematic equation. Therefore, Newton's second law of motion may be applied in the case in which two masses are considered as a single system. Setting up Newton's second law gives the following result:\n\n$\\Sigma F_{\\mathrm{system}} = m_{\\mathrm{system}}a$\n\n$m_{3}g - m_{2}g = (m_{2} + m_{3})a$\n\nTherefore, $a = \\frac{(m_{3} - m_{2})g}{m_{3} + m_{2}} = \\frac{(3\\ \\mathrm{kg} - 2\\ \\mathrm{kg})g}{3\\ \\mathrm{kg} + 2\\ \\mathrm{kg}} = \\frac{g}{5} = 2.0\\ \\mathrm{m/s^{2}}$. Then applying kinematics gives $v = at + v_{0} = (2.0\\ \\mathrm{m/s^{2}})(2.0\\ \\mathrm{s}) + 0\\ \\mathrm{m/s} = 4.0\\ \\mathrm{m/s}$."
+    },
+    {
+      "number": 18,
+      "page": 11,
+      "stem": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u2_25_pq18.png}\n\nAn Atwood machine is set up by suspending two blocks connected by a string of negligible mass over a pulley, as shown in the figure above. The pulley has negligible mass but there is friction as it rotates. The system is released from rest, and after 1.0 s the speed of the 3 kg block is 1.8 m/s. Which of the following is the best estimate of the external frictional force acting on the two-block system?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq18.png",
+          "rel": "media/ap1_u2_25_pq18.png",
+          "width": 0.22
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.4 N"
+        },
+        {
+          "label": "B",
+          "text": "0.6 N"
+        },
+        {
+          "label": "C",
+          "text": "1.0 N"
+        },
+        {
+          "label": "D",
+          "text": "1.3 N"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Using Newton's second law, if there was no friction in the pulley the system should accelerate at $2.0\\ \\mathrm{m/s^{2}}$. However, the data table indicates the system accelerates at about $1.8\\ \\mathrm{m/s^{2}}$. The frictional force acting on the total 5 kg mass accounts for the difference; $(0.2\\ \\mathrm{m/s^{2}})(5\\ \\mathrm{kg}) = 1.0\\ \\mathrm{N}$."
+    },
+    {
+      "number": 19,
+      "page": 11,
+      "stem": "A cart with an unknown mass is at rest on one side of a track. A student must find the mass of the cart by using Newton's second law. The student attaches a force probe to the cart and pulls it while keeping the force constant. A motion detector rests on the opposite end of the track to record the acceleration of the cart as it is pulled. The student uses the measured force and acceleration values and determines that the cart's mass is 0.4 kg. When placed on a balance, the cart's mass is found to be 0.5 kg. Which of the following could explain the difference in mass?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The track was not level and was tilted slightly downward."
+        },
+        {
+          "label": "B",
+          "text": "The student did not pull the cart with a force parallel to the track."
+        },
+        {
+          "label": "C",
+          "text": "The wheels contain bearings that were rough and caused a significant amount of friction."
+        },
+        {
+          "label": "D",
+          "text": "The motion sensor setting was incorrect. The student set it up so that motion away from the sensor would be the negative direction."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. If the track were tilted so that the cart would roll downhill, there would be a component of weight that would cause the cart to accelerate along with the force applied by the student. This would lead the student to calculate that the cart is less massive than it actually is."
+    },
+    {
+      "number": 20,
+      "page": 12,
+      "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u2_25_pq20.png}\n\nTwo blocks are connected by a rope, as shown above. The masses of the blocks are 5 kg for the upper block and 10 kg for the lower block. An upward applied force of magnitude $F$ acts on the upper block.\n\nIf the net acceleration is downward but has a magnitude less than $g$, then which has the larger magnitude, the force $F$ or the tension in the rope?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq20.png",
+          "rel": "media/ap1_u2_25_pq20.png",
+          "width": 0.24
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The tension in the rope"
+        },
+        {
+          "label": "B",
+          "text": "Force $F$"
+        },
+        {
+          "label": "C",
+          "text": "Neither. They have equal but nonzero magnitudes."
+        },
+        {
+          "label": "D",
+          "text": "Neither. They have equal zero magnitudes."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Setting up Newton's second law for the system gives a statement of\n\n$F_{\\mathrm{net}} = F - T - W = ma$\n\n$\\therefore F = T + mg + ma$\n\n$\\therefore F = T + m(g + a)$\n\nTherefore, even though the acceleration is downward and thus negative, it is less than $g$, so $F > T$."
+    },
+    {
+      "number": 21,
+      "page": 12,
+      "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u2_25_pq20.png}\n\nTwo blocks are connected by a rope, as shown above. The masses of the blocks are 5 kg for the upper block and 10 kg for the lower block. An upward applied force of magnitude $F$ acts on the upper block.\n\nIf $F = 300\\ \\mathrm{N}$, which of the following predictions about the acceleration of the two-block system is correct?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq20.png",
+          "rel": "media/ap1_u2_25_pq20.png",
+          "width": 0.24
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The acceleration is downward with a magnitude of $g$."
+        },
+        {
+          "label": "B",
+          "text": "The acceleration is downward with a magnitude of $2g$."
+        },
+        {
+          "label": "C",
+          "text": "The acceleration is upward with a magnitude of $g$."
+        },
+        {
+          "label": "D",
+          "text": "The acceleration is upward with a magnitude of $2g$."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Setting up Newton's second law for the system gives a statement of\n\n$F_{\\mathrm{net}} = F - W = ma$\n\n$\\therefore a = \\frac{F - mg}{m} = \\frac{300\\ \\mathrm{N} - 150\\ \\mathrm{N}}{15\\ \\mathrm{kg}} = 10\\ \\mathrm{m/s^{2}}$."
+    },
+    {
+      "number": 22,
+      "page": 13,
+      "stem": "The system is moving and accelerating upward. A pair of scissors cuts the rope. Which of the following describes the motion of the 10 kg block immediately after the rope has been cut?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The block continues to move upward and to accelerate upward."
+        },
+        {
+          "label": "B",
+          "text": "The block begins to move downward but continues to accelerate upward."
+        },
+        {
+          "label": "C",
+          "text": "The block continues to move upward but begins to accelerate downward."
+        },
+        {
+          "label": "D",
+          "text": "The block begins to move downward and to accelerate downward."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The block's inertia causes it to continue moving upward, but it is now in free fall and the acceleration is downward as soon as the rope is cut."
+    },
+    {
+      "number": 23,
+      "page": 13,
+      "stem": "In trial 1 of an experiment, a cart moves with speed $v_{0}$ on a frictionless, horizontal track and collides elastically with another cart that is initially at rest. In trial 2, the setup is identical except that the carts stick together during the collision. How does the speed of the two-cart system's center of mass change, if at all, during the collision in each trial?",
+      "choice_layout": "table",
+      "table_headers": [
+        "Trial 1",
+        "Trial 2"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Does not change",
+          "text2": "Does not change"
+        },
+        {
+          "label": "B",
+          "text": "Does not change",
+          "text2": "Decreases"
+        },
+        {
+          "label": "C",
+          "text": "Decreases",
+          "text2": "Does not change"
+        },
+        {
+          "label": "D",
+          "text": "Decreases",
+          "text2": "Decreases"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. In both trials the net external force on the two-cart system is zero, so the acceleration of the center of mass is zero and its speed cannot change during the collision. Whether the collision is elastic, as in trial 1, or perfectly inelastic, as in trial 2, the velocity of the center of mass stays the same."
+    },
+    {
+      "number": 24,
+      "page": 14,
+      "stem": "\\includegraphics[width=0.16\\linewidth]{media/ap1_u2_25_pq24.png}\n\nA potato falling vertically downward is struck by a dart that is traveling vertically upward, as shown above. The dart and potato then collide, stick together, and continue moving after the collision.\n\nConsider the dart-potato system. Which of the following graphs best represents the speed $v$ of the center-of-mass of the dart-potato system, as a function of time $t$, before, during, and after the collision?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq24.png",
+          "rel": "media/ap1_u2_25_pq24.png",
+          "width": 0.16
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.17\\linewidth]{media/ap1_u2_25_pq24a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.17\\linewidth]{media/ap1_u2_25_pq24b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.17\\linewidth]{media/ap1_u2_25_pq24c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.17\\linewidth]{media/ap1_u2_25_pq24d.png}"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The only external force acting on the system is gravity, which is constant, so the speed changes with a constant slope."
+    },
+    {
+      "number": 25,
+      "page": 15,
+      "stem": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u2_25_pq25.png}\n\nThe figure above shows the forces exerted on a block that is sliding on a horizontal surface: the gravitational force of 40 N, the 40 N normal force exerted by the surface, and a frictional force exerted to the left. The coefficient of friction between the block and the surface is 0.20. The acceleration of the block is most nearly",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq25.png",
+          "rel": "media/ap1_u2_25_pq25.png",
+          "width": 0.18
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$1.0\\ \\mathrm{m/s^{2}}$ to the right"
+        },
+        {
+          "label": "B",
+          "text": "$1.0\\ \\mathrm{m/s^{2}}$ to the left"
+        },
+        {
+          "label": "C",
+          "text": "$2.0\\ \\mathrm{m/s^{2}}$ to the right"
+        },
+        {
+          "label": "D",
+          "text": "$2.0\\ \\mathrm{m/s^{2}}$ to the left"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The frictional force has magnitude $f = \\mu F_{N} = (0.20)(40\\ \\mathrm{N}) = 8\\ \\mathrm{N}$, and the mass of the block is $m = F_{g}/g = (40\\ \\mathrm{N})/(10\\ \\mathrm{m/s^{2}}) = 4\\ \\mathrm{kg}$. The only horizontal force is friction, directed to the left, so $a = f/m = (8\\ \\mathrm{N})/(4\\ \\mathrm{kg}) = 2.0\\ \\mathrm{m/s^{2}}$ to the left."
+    },
+    {
+      "number": 26,
+      "page": 16,
+      "stem": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u2_25_pq26.png}\n\nBlocks A and B, of masses $m_{A}$ and $m_{B}$, are at rest on a frictionless surface, as shown above, with block A fixed to the table. Block C of mass $m_{C}$ is suspended by a string that is tied to block B over an ideal pulley. Which of the following gives the magnitude of the force exerted by block A on block B?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq26.png",
+          "rel": "media/ap1_u2_25_pq26.png",
+          "width": 0.31
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$m_{B}g$"
+        },
+        {
+          "label": "B",
+          "text": "$m_{C}g$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{m_{A}m_{C}}{m_{A} + m_{B}}g$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{m_{B}m_{C}}{m_{A} + m_{B}}g$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Block B is at rest, so the horizontal forces on it must balance. Block A exerts a force on block B that is equal in magnitude to the tension in the string. Because block C is also at rest, the tension in the string is equal to the weight of block C, $m_{C}g$. Therefore the force exerted by block A on block B has magnitude $m_{C}g$."
+    },
+    {
+      "number": 27,
+      "page": 16,
+      "stem": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u2_25_pq27.png}\n\nThe figure above shows the forces exerted on a block that is sliding on a rough horizontal surface: The weight of the block is 500 N, the normal force is 500 N, the frictional force is 100 N, and there is an unknown force $F$ exerted to the right. The acceleration of the block is $0.4\\ \\mathrm{m/s^{2}}$. The value of $F$ is most nearly",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq27.png",
+          "rel": "media/ap1_u2_25_pq27.png",
+          "width": 0.26
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "20 N"
+        },
+        {
+          "label": "B",
+          "text": "80 N"
+        },
+        {
+          "label": "C",
+          "text": "110 N"
+        },
+        {
+          "label": "D",
+          "text": "120 N"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Setting up Newton's second law for the block gives the following:\n\n$F_{\\mathrm{net}} = m\\vec{a}$\n\n$\\therefore F - f = \\frac{F_{g}}{g}a$\n\n$\\therefore F = f + \\frac{F_{g}}{g}a = (100\\ \\mathrm{N}) + \\left(\\frac{500\\ \\mathrm{N}}{10\\ \\mathrm{m/s^{2}}}\\right)(0.4\\ \\mathrm{m/s^{2}}) = 120\\ \\mathrm{N}$."
+    },
+    {
+      "number": 28,
+      "page": 17,
+      "stem": "An object travels down a ramp at a constant acceleration. The object experiences a force of friction and a gravitational force. Which of the following could be true about the motion of the object?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The force of friction between the surface and the object is less than the component of the gravitational force that is parallel to the ramp."
+        },
+        {
+          "label": "B",
+          "text": "If the object increased in mass, the object's acceleration would change."
+        },
+        {
+          "label": "C",
+          "text": "If the object increased in mass, the normal force exerted on the object would remain the same."
+        },
+        {
+          "label": "D",
+          "text": "The force of friction acts in the same direction as the object travels."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. If the force of friction between the surface and the object is less than the component of the gravitational force that is parallel to the ramp, the car will accelerate. Using Newton's second law of motion equation, the mass term divides out in the expression for the acceleration of the object.\n\n$\\Sigma \\vec{F} = m\\vec{a}$ (down the ramp)\n\n$F_{gx} - F_{f} = ma_{x}$\n\n$mg\\sin(\\theta) - \\mu_{k}mg\\cos(\\theta) = ma_{x}$\n\n$g\\sin(\\theta) - \\mu_{k}g\\cos(\\theta) = a_{x}$"
+    },
+    {
+      "number": 29,
+      "page": 17,
+      "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_25_pq29.png}\n\nGiven the net forces on and the masses of the blocks shown above, which two blocks have the same acceleration? Select two answers.",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq29.png",
+          "rel": "media/ap1_u2_25_pq29.png",
+          "width": 0.49
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Block A"
+        },
+        {
+          "label": "B",
+          "text": "Block B"
+        },
+        {
+          "label": "C",
+          "text": "Block C"
+        },
+        {
+          "label": "D",
+          "text": "Block D"
+        }
+      ],
+      "answer": "A, D",
+      "solution": "Correct. Using $F = ma$, the acceleration of block A is $20\\ \\mathrm{N}/5\\ \\mathrm{kg} = 4\\ \\mathrm{m/s^{2}}$, the same as the acceleration of block D, $80\\ \\mathrm{N}/20\\ \\mathrm{kg} = 4\\ \\mathrm{m/s^{2}}$. Block B accelerates at $25\\ \\mathrm{N}/10\\ \\mathrm{kg} = 2.5\\ \\mathrm{m/s^{2}}$ and block C at $100\\ \\mathrm{N}/20\\ \\mathrm{kg} = 5\\ \\mathrm{m/s^{2}}$, so neither of those matches another block."
+    },
+    {
+      "number": 30,
+      "page": 18,
+      "stem": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u2_25_pq30.png}\n\nA student must determine the inertial mass of a block that is pulled across a horizontal surface using a force probe and an accelerometer. The student's data are represented in the graph above. What must the student do to determine the inertial mass of the block?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq30.png",
+          "rel": "media/ap1_u2_25_pq30.png",
+          "width": 0.26
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Determine the $y$-intercept."
+        },
+        {
+          "label": "B",
+          "text": "Calculate the slope."
+        },
+        {
+          "label": "C",
+          "text": "Calculate the area under the line."
+        },
+        {
+          "label": "D",
+          "text": "Determine the $x$-intercept."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The slope of the line represents the force per unit of acceleration, which is equivalent to the application of Newton's second law of motion equation that is solved for the inertial mass."
+    },
+    {
+      "number": 31,
+      "page": 19,
+      "stem": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u2_25_pq31.png}\n\nA box of mass $m$ is released from rest and accelerates down a ramp that is at an angle $\\theta$ to the horizontal, as shown. The coefficient of kinetic friction between the box and the ramp is $\\mu$. As the box is sliding down the ramp, how are the magnitudes of the horizontal and vertical components of the box's velocity changing, if at all?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq31.png",
+          "rel": "media/ap1_u2_25_pq31.png",
+          "width": 0.28
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Horizontal Component",
+        "Vertical Component"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Not changing",
+          "text2": "Not changing"
+        },
+        {
+          "label": "B",
+          "text": "Not changing",
+          "text2": "Increasing"
+        },
+        {
+          "label": "C",
+          "text": "Increasing",
+          "text2": "Not changing"
+        },
+        {
+          "label": "D",
+          "text": "Increasing",
+          "text2": "Increasing"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The box is accelerating down the ramp, so the acceleration vector has components in both the horizontal and the vertical directions. Since the box is released from rest, the velocity is increasing in both the vertical and horizontal directions."
+    },
+    {
+      "number": 32,
+      "page": 20,
+      "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_25_pq32.png}\n\nRefer to the following material for answering group of questions.\n\nA crate is on a horizontal frictionless surface. A force of magnitude $F$ is exerted on the crate at an angle $\\theta$ to the horizontal, as shown in the figure above, causing the crate to slide to the right. The surface exerts a normal force of magnitude $F_{N}$ on the crate. As the crate slides a distance $d$, it gains an amount of kinetic energy $\\Delta K$. While $F$ is kept constant, the angle $\\theta$ is now doubled but is still less than $90^{\\circ}$. Assume the crate remains in contact with the surface.\n\nHow does the new normal force exerted on the crate compare to $F_{N}$?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq32.png",
+          "rel": "media/ap1_u2_25_pq32.png",
+          "width": 0.25
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The new normal force is greater than $F_{N}$."
+        },
+        {
+          "label": "B",
+          "text": "The new normal force is less than $F_{N}$."
+        },
+        {
+          "label": "C",
+          "text": "The new normal force is equal to $F_{N}$."
+        },
+        {
+          "label": "D",
+          "text": "The new normal force is greater or less than $F_{N}$ depending on the value of $\\theta$."
+        }
+      ],
+      "answer": "B",
+      "solution": "This option is correct. If the angle is doubled, the vertical component of the applied force is increased. The net vertical force remains zero and the gravitational force remains the same, so the normal force must compensate by decreasing."
+    },
+    {
+      "number": 33,
+      "page": 21,
+      "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u2_25_pq33.png}\n\nBlocks 1 and 2 are connected by a light string that passes over a pulley with negligible mass and friction, as shown in the figure. Block 1 is on a table covered with two different materials, A and B. The two-block system is released from rest, and the speed of block 1 begins to increase. When block 1 reaches material B, its speed increases at a greater rate. Which of the following correctly compares the coefficient of kinetic friction $\\mu$ between block 1 and the two materials and describes the change in the magnitude of the net force on block 2 as block 1 slides from material A to material B?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq33.png",
+          "rel": "media/ap1_u2_25_pq33.png",
+          "width": 0.24
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Coefficients",
+        "Net Force"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\mu_{A} > \\mu_{B}$",
+          "text2": "Decreases"
+        },
+        {
+          "label": "B",
+          "text": "$\\mu_{A} > \\mu_{B}$",
+          "text2": "Increases"
+        },
+        {
+          "label": "C",
+          "text": "$\\mu_{A} < \\mu_{B}$",
+          "text2": "Increases"
+        },
+        {
+          "label": "D",
+          "text": "$\\mu_{A} < \\mu_{B}$",
+          "text2": "Decreases"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The prompt states that when block 1 reaches material B, its speed increases at a greater rate. This means that the acceleration of block 1 is larger when it is on material B than it is when it is on material A. For the acceleration of block 1 to be larger, there must be a larger net force exerted on the block, therefore the net force must have increased. For the net force to increase, the frictional force must have decreased, meaning that the coefficient of friction between block 1 and material B must be smaller than the coefficient of friction between block 1 and material A, so $\\mu_{A} > \\mu_{B}$."
+    },
+    {
+      "number": 34,
+      "page": 22,
+      "stem": "\\includegraphics[width=0.16\\linewidth]{media/ap1_u2_25_pq34.png}\n\nA rope of negligible mass supports a block that weighs 30 N, as shown above. The breaking strength of the rope is 50 N. The largest acceleration that can be given to the block by pulling up on it with the rope without breaking the rope is most nearly",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq34.png",
+          "rel": "media/ap1_u2_25_pq34.png",
+          "width": 0.16
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$6\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "$6.7\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$10\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$15\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "E",
+          "text": "$16.7\\ \\mathrm{m/s^{2}}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The mass of the block is $m = W/g = 30\\ \\mathrm{N}/10\\ \\mathrm{m/s^{2}} = 3\\ \\mathrm{kg}$. The largest tension the rope can exert without breaking is 50 N, so the largest net upward force on the block is $50\\ \\mathrm{N} - 30\\ \\mathrm{N} = 20\\ \\mathrm{N}$ and the largest acceleration is $a = \\frac{20\\ \\mathrm{N}}{3\\ \\mathrm{kg}} \\approx 6.7\\ \\mathrm{m/s^{2}}$."
+    },
+    {
+      "number": 35,
+      "page": 22,
+      "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_25_pq35.png}\n\nThe cart of mass 10 kg shown above moves without frictional loss on a level table. A 10 N force pulls on the cart horizontally to the right. At the same time, a 30 N force at an angle of $60^{\\circ}$ above the horizontal pulls on the cart to the left. What is the magnitude of the horizontal acceleration of the cart?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq35.png",
+          "rel": "media/ap1_u2_25_pq35.png",
+          "width": 0.25
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0.5\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "$1.6\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$2.0\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$2.5\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "E",
+          "text": "$2.6\\ \\mathrm{m/s^{2}}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Only the horizontal component of the 30 N force affects the horizontal motion: $30\\cos 60^{\\circ} = 15\\ \\mathrm{N}$ directed to the left. The net horizontal force is $10\\ \\mathrm{N} - 15\\ \\mathrm{N} = -5\\ \\mathrm{N}$, so the acceleration has magnitude $a = \\frac{5\\ \\mathrm{N}}{10\\ \\mathrm{kg}} = 0.5\\ \\mathrm{m/s^{2}}$."
+    },
+    {
+      "number": 36,
+      "page": 23,
+      "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_25_pq36.png}\n\nTwo astronauts are connected by a taut cable and are initially at rest with respect to a nearby space station. Astronaut X throws a large container to Astronaut Y. Figure 1 above shows the astronauts immediately after the container is thrown by Astronaut X, and Figure 2 shows the astronauts immediately after the container is caught by Astronaut Y. Which of the following describes the motion of Astronaut Y in Figures 1 and 2?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq36.png",
+          "rel": "media/ap1_u2_25_pq36.png",
+          "width": 0.33
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Figure 1",
+        "Figure 2"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Does not move",
+          "text2": "Moves to the right"
+        },
+        {
+          "label": "B",
+          "text": "Moves to the left",
+          "text2": "Moves to the right"
+        },
+        {
+          "label": "C",
+          "text": "Does not move",
+          "text2": "Does not move"
+        },
+        {
+          "label": "D",
+          "text": "Moves to the left",
+          "text2": "Does not move"
+        }
+      ],
+      "answer": "D",
+      "solution": "This option is correct. Throwing the container to the right gives the container rightward momentum and Astronaut X leftward momentum. The taut cable then pulls Astronaut Y to the left along with Astronaut X, so in Figure 1 Astronaut Y moves to the left. When Astronaut Y catches the container, the rightward momentum of the container cancels the leftward momentum Astronaut Y already had, so in Figure 2 Astronaut Y does not move."
+    },
+    {
+      "number": 37,
+      "page": 24,
+      "stem": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u2_25_pq37.png}\n\nThree blocks, A, B, and C, are pushed by a constant force $F$ that is applied on block A as shown. There is negligible friction between the blocks and the surface. When a small object is attached to the top of block B, the normal force between blocks A and B is $F_{AB}$ and the normal force between blocks B and C is $F_{BC}$. How will the values of $F_{AB}$ and $F_{BC}$ change if the small object is moved to the top of block C and the experiment is repeated?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq37.png",
+          "rel": "media/ap1_u2_25_pq37.png",
+          "width": 0.28
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "$F_{AB}$",
+        "$F_{BC}$"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Increases",
+          "text2": "Stays the same"
+        },
+        {
+          "label": "B",
+          "text": "Decreases",
+          "text2": "Increases"
+        },
+        {
+          "label": "C",
+          "text": "Stays the same",
+          "text2": "Decreases"
+        },
+        {
+          "label": "D",
+          "text": "Stays the same",
+          "text2": "Increases"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The net force on the system of three blocks is the same in both situations, so the acceleration of each block is equal to the acceleration of the system, which is equal regardless of which block the object is attached to.\n\nBlock A has two horizontal forces exerted on it, force $F$, which does not change, and the force exerted on A from B. The acceleration of A remains constant between the two situations, which means the net force exerted on A is the same between situations. The force exerted by block B on block A must stay the same.\n\nBlock C has only one horizontal force exerted on it, which is the force from block B exerted on block C. Since the acceleration of block C remains constant, but the mass of block C increases when the small object is attached to it, the net force on C must also increase. The force exerted by block B on block C must increase."
+    },
+    {
+      "number": 38,
+      "page": 25,
+      "stem": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u2_25_pq38.png}\n\nA meterstick is held as shown above and then released from rest. The tabletop has negligible friction. Which figure below best indicates the path of the center of mass of the meterstick as it falls?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq38.png",
+          "rel": "media/ap1_u2_25_pq38.png",
+          "width": 0.18
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.11\\linewidth]{media/ap1_u2_25_pq38a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.11\\linewidth]{media/ap1_u2_25_pq38b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.11\\linewidth]{media/ap1_u2_25_pq38c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.11\\linewidth]{media/ap1_u2_25_pq38d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "This option is correct. The only forces exerted on the meterstick are the gravitational force and the normal force from the tabletop, and both are vertical because the tabletop has negligible friction. With no horizontal force on the stick, its center of mass has no horizontal acceleration, so it stays on the same vertical line while the stick rotates as it falls."
+    },
+    {
+      "number": 39,
+      "page": 25,
+      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u2_25_pq39.png}\n\nAt time $t = 0$ two figure skaters are moving together over ice with negligible friction, as shown above. Skater 1, represented by the large black dot, is twice as massive as skater 2, represented by the gray dot. At $t = 2\\ \\mathrm{s}$ the skaters push off of one another. The location of skater 1 is shown at $t = 4\\ \\mathrm{s}$. At $t = 4\\ \\mathrm{s}$, skater 2 is located at which of the labeled points?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq39.png",
+          "rel": "media/ap1_u2_25_pq39.png",
+          "width": 0.4
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Point A"
+        },
+        {
+          "label": "B",
+          "text": "Point B"
+        },
+        {
+          "label": "C",
+          "text": "Point C"
+        },
+        {
+          "label": "D",
+          "text": "Point D"
+        }
+      ],
+      "answer": "D",
+      "solution": "This option is correct. The forces the skaters exert on each other when they push off are internal to the two-skater system, so the center of mass keeps moving with the same velocity as before the push. Between $t = 2\\ \\mathrm{s}$ and $t = 4\\ \\mathrm{s}$ the center of mass therefore covers the same distance it covered in the previous interval, and the skaters separate symmetrically about it. Because skater 2 has half the mass of skater 1, skater 2 moves twice as far from the center of mass as skater 1 does, which places skater 2 at point D."
+    },
+    {
+      "number": 40,
+      "page": 26,
+      "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u2_25_pq40.png}\n\nBox A of mass $m$ sits on the floor of an elevator, with box B of mass $2m$ on top of it, as shown in the figure above. The elevator is moving upward and slowing down. $F_{A}$ is the magnitude of the force exerted on box A by box B, $F_{B}$ is the magnitude of the force exerted on box B by box A, and $F_{g}$ is the magnitude of the gravitational force exerted on box B. Which of the following ranks the forces in order of increasing magnitude?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq40.png",
+          "rel": "media/ap1_u2_25_pq40.png",
+          "width": 0.24
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{B} = F_{A} = F_{g}$"
+        },
+        {
+          "label": "B",
+          "text": "$(F_{B} = F_{A}) < F_{g}$"
+        },
+        {
+          "label": "C",
+          "text": "$F_{B} < (F_{A} = F_{g})$"
+        },
+        {
+          "label": "D",
+          "text": "$F_{g} < F_{B} < F_{A}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "This option is correct. The elevator moves upward and slows down, so both boxes accelerate downward. For box B the net force must therefore be downward, which means the downward gravitational force $F_{g}$ is larger than the upward force $F_{A}$ that box A exerts on box B. The forces that boxes A and B exert on each other are a Newton's third law pair, so $F_{B} = F_{A}$, and the ranking is $(F_{B} = F_{A}) < F_{g}$."
+    },
+    {
+      "number": 41,
+      "page": 26,
+      "stem": "A student must design an experiment to determine the relationship between the mass of an object and the resulting acceleration when the object is under the influence of a net force. Which of the following experiments should the student conduct in order to determine the relationship between all three quantities?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Drop objects of different masses from a known height above the ground for multiple trials such that they reach their respective terminal speeds. Use a stopwatch to measure the time it takes each object to reach the ground, and record the mass of each object by using a mass scale."
+        },
+        {
+          "label": "B",
+          "text": "Slide objects of different masses across the same rough surface so that each object travels at a constant speed while under the influence of the force of kinetic friction. Then measure the force required to keep each object at a constant speed by using a force sensor, and record the mass of each object by using a mass scale. Perform this experiment multiple times with objects of different masses."
+        },
+        {
+          "label": "C",
+          "text": "Place an object on a rough surface so that the object is at rest. Use a force sensor to exert a force on the object until just after the object overcomes the force of static friction. Record this force. Repeat the experiment for objects of different masses."
+        },
+        {
+          "label": "D",
+          "text": "Slide an object of known mass across a rough surface, using a constant applied force that can be measured by a force sensor. Place a motion detector behind the object so that its speed can be measured as it slides across the surface. Repeat the experiment for different applied forces."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The motion detector will provide information about the object's speed as a function of time as it slides as a result of the applied force. The information about the object's speed as a function of time can be used to determine the acceleration of the object. The force sensor measures the applied force exerted on the object, and the mass of the object is known. Therefore, this experiment can be used to determine how an object's mass is related to the net force exerted on the object and the acceleration of the object."
+    },
+    {
+      "number": 42,
+      "page": 27,
+      "stem": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u2_25_pq42.png}\n\nA rock and a firecracker are each thrown into the air at the same angle and with the same initial speed. The rock follows the trajectory shown above on the left. The firecracker initially follows the same trajectory as the rock but explodes into three pieces at the point indicated above on the right. Which of the following describes the motion of the center of mass of the firecracker pieces after the explosion?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq42.png",
+          "rel": "media/ap1_u2_25_pq42.png",
+          "width": 0.37
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "It follows a path identical to the path of the rock."
+        },
+        {
+          "label": "B",
+          "text": "It remains at rest as the firecracker pieces move away."
+        },
+        {
+          "label": "C",
+          "text": "It falls vertically downward."
+        },
+        {
+          "label": "D",
+          "text": "It continues to move in a straight line with the same velocity that the firecracker had just before the explosion."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. During the explosion, no external force other than the gravitational force acts on the firecracker. Therefore, the center of mass of the firecracker pieces behaves just like the center of mass of the firecracker; it follows the usual path of an object moving under the influence of gravity, based on its initial speed and direction of motion."
+    },
+    {
+      "number": 43,
+      "page": 27,
+      "stem": "A 2 kg object is initially at rest at time $t = 0\\ \\mathrm{s}$. It then slides across a rough, horizontal surface under the influence of only the four forces shown in the table above. What is the speed of the object at time $t = 3\\ \\mathrm{s}$?",
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Force Label",
+          "Magnitude of Force (N)"
+        ],
+        "rows": [
+          [
+            "$F_{\\mathrm{Applied}}$",
+            "28"
+          ],
+          [
+            "$F_{\\mathrm{Friction}}$",
+            "4"
+          ],
+          [
+            "$F_{\\mathrm{Gravity}}$",
+            "20"
+          ],
+          [
+            "$F_{\\mathrm{Normal}}$",
+            "20"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "$12\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "B",
+          "text": "$14\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "C",
+          "text": "$24\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "D",
+          "text": "$36\\ \\mathrm{m/s}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The normal force and gravity are vertical forces and cancel each other. Newton's second law of motion is used to find the acceleration from the other two forces: $ma = F_{\\mathrm{Applied}} - F_{\\mathrm{Friction}}$, so $a = \\frac{F_{\\mathrm{Applied}} - F_{\\mathrm{Friction}}}{m} = \\frac{28\\ \\mathrm{N} - 4\\ \\mathrm{N}}{2\\ \\mathrm{kg}} = 12\\ \\mathrm{m/s^{2}}$. Then kinematics is applied to calculate the speed: $v = at = (12\\ \\mathrm{m/s^{2}})(3\\ \\mathrm{s}) = 36\\ \\mathrm{m/s}$."
+    },
+    {
+      "number": 44,
+      "page": 28,
+      "stem": "Two students wish to determine the value of $g$, the acceleration due to gravity at Earth's surface. The students have a collection of blocks of different masses, a string of negligible mass, a pulley of negligible mass, and a device for measuring acceleration. The students attach two of the blocks to the ends of the string and pass the string over the pulley so the blocks hang vertically on either side. The blocks are then released from rest, and their acceleration is measured. The students' data for one trial are shown below, with $m_{1}$ and $m_{2}$ equal to the masses of the blocks. Considering the gravitational forces acting on the blocks, do the data provide a reasonable determination of the value of $g$, and what is a possible justification for why or why not?",
+      "stem_table": {
+        "position": "after",
+        "headers": [],
+        "rows": [
+          [
+            "$m_{1}$ (grams)",
+            "400"
+          ],
+          [
+            "$m_{2}$ (grams)",
+            "600"
+          ],
+          [
+            "$a$ (m/s$^{2}$)",
+            "1.0"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the value of $g$ may be calculated by applying Newton's second law and using the gravitational forces to determine the net force on the blocks-string system."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the value of $g$ may be calculated by applying Newton's third law and using the gravitational forces as an action-reaction force pair."
+        },
+        {
+          "label": "C",
+          "text": "No, because the blocks' acceleration has a magnitude significantly less than $g$."
+        },
+        {
+          "label": "D",
+          "text": "No, because the calculated value of $g$ is too small, possibly due to an additional force exerted on the blocks-string system."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Using Newton's second law and assuming the weights of the blocks are the only forces present, the acceleration is $a = \\frac{(m_{2} - m_{1})g}{m_{1} + m_{2}}$, so the value of $g$ obtained from the data is $g = \\frac{(m_{1} + m_{2})a}{m_{2} - m_{1}} = \\frac{(1.0\\ \\mathrm{kg})(1.0\\ \\mathrm{m/s^{2}})}{0.2\\ \\mathrm{kg}} = 5\\ \\mathrm{m/s^{2}}$. The calculated value of $g$ is about half as large as the accepted value. There must be an additional force present, possibly friction in the pulley."
+    },
+    {
+      "number": 45,
+      "page": 28,
+      "stem": "\\includegraphics[width=0.06\\linewidth]{media/ap1_u2_25_pq45.png}\n\nTwo blocks of masses $m$ and $M$ are suspended as shown above by strings of negligible mass. If a person holding the upper string lowers the blocks so that they have a constant downward acceleration $a$, the tension in the string at point P is",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq45.png",
+          "rel": "media/ap1_u2_25_pq45.png",
+          "width": 0.06
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$(M + m)g - ma$"
+        },
+        {
+          "label": "B",
+          "text": "$(M + m)g - Ma$"
+        },
+        {
+          "label": "C",
+          "text": "$Mg - (M + m)a$"
+        },
+        {
+          "label": "D",
+          "text": "$Mg$"
+        },
+        {
+          "label": "E",
+          "text": "$M(g - a)$"
+        }
+      ],
+      "answer": "E",
+      "solution": "This option is correct. Point P is in the string between the two blocks, so the tension there supports only the lower block, of mass $M$. That block has a downward acceleration $a$, so Newton's second law for it gives $Mg - T_{P} = Ma$ and therefore $T_{P} = M(g - a)$."
+    },
+    {
+      "number": 46,
+      "page": 29,
+      "stem": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u2_25_pq46.png}\n\nBlock A hangs from a light string that passes over a light pulley and is attached to block B, which is on a level horizontal frictionless table, as shown above. Students are to determine the mass of block B from the motion of the two-block system after it is released from rest. They plan to measure the time block A takes to reach the floor. The students must also take which of the following measurements to determine the mass of block B?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq46.png",
+          "rel": "media/ap1_u2_25_pq46.png",
+          "width": 0.28
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Only the mass of block A"
+        },
+        {
+          "label": "B",
+          "text": "Only the distance block A falls to reach the floor"
+        },
+        {
+          "label": "C",
+          "text": "Only the mass of block A and the distance block A falls to reach the floor"
+        },
+        {
+          "label": "D",
+          "text": "The mass of block A, the distance block A falls to reach the floor, and the radius of the pulley"
+        }
+      ],
+      "answer": "C",
+      "solution": "This option is correct. The distance that block A falls and the time it takes give the acceleration of the system, $a = 2d/t^{2}$. With the mass of block A known, $m_{A}g - T = m_{A}a$ and $T = m_{B}a$ together give $m_{B} = \\frac{m_{A}(g - a)}{a}$, so the radius of the light pulley is not needed."
+    },
+    {
+      "number": 47,
+      "page": 30,
+      "stem": "The table above shows equations describing the forces and acceleration $a$ of three blocks that are connected by light strings, some of which run over pulleys. The pulleys are all massless and frictionless, and the coefficient of kinetic friction between each block and surface is $\\mu$. In the diagrams below, the mass of each block and the tension in each of the two strings are labeled. Which of the following arrangements could be described by the equations in the table above?",
+      "stem_table": {
+        "position": "before",
+        "headers": [],
+        "rows": [
+          [
+            "Block X",
+            "$T_{1} - m_{X}g\\sin\\theta - \\mu m_{X}g\\cos\\theta = m_{X}a$"
+          ],
+          [
+            "Block Y",
+            "$T_{2} - T_{1} - \\mu m_{Y}g = m_{Y}a$"
+          ],
+          [
+            "Block Z",
+            "$m_{Z}g - T_{2} = m_{Z}a$"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u2_25_pq47a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u2_25_pq47b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u2_25_pq47c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u2_25_pq47d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Block X's equation has $m_{X}g\\sin\\theta$ and $\\mu m_{X}g\\cos\\theta$, which is the force of gravity acting on a block on a ramp and the frictional force acting on a block on a ramp, respectively, which is true for this case. Block Y's equation has $\\mu m_{Y}g$, which is the frictional force that acts on an object on a flat surface, which is also true for this case. Block Z's equation has $m_{Z}g$, which is the force of gravity pulling on a hanging object, which is also true for this case. Since all blocks are properly represented, this answer is correct."
+    },
+    {
+      "number": 48,
+      "page": 31,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u2_25_pq48.png}\n\nThree blocks are connected by strings and pulled to the right by a force with magnitude $F_{0}$, as shown in the figure above. All frictional forces are negligible. The tension in the right and left strings have magnitudes $T_{1}$ and $T_{2}$, respectively. Taking the positive direction to be toward the right, which of the following is a correct equation of motion for the block of mass $m_{2}$?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq48.png",
+          "rel": "media/ap1_u2_25_pq48.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$T_{1} + T_{2} = m_{2}a$"
+        },
+        {
+          "label": "B",
+          "text": "$T_{1} - T_{2} = m_{2}a$"
+        },
+        {
+          "label": "C",
+          "text": "$T_{1} + F_{0} - T_{2} = m_{2}a$"
+        },
+        {
+          "label": "D",
+          "text": "$T_{1} = m_{2}a$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Tension must be directed away from the object that it is acting on. As such, $T_{1}$ points to the right (positive direction) while $T_{2}$ points to the left (negative direction). Subtracting these two tensions gives the net force. $T_{1}$ is in the direction of motion, which is defined as the positive direction, and $T_{2}$ is to the left and negative."
+    },
+    {
+      "number": 49,
+      "page": 31,
+      "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_25_pq49.png}\n\nBlocks A and B, of masses $m$ and $2m$, respectively, are connected by a light string and pulled across a surface of negligible friction with a constant force $F_{1}$, as shown above. The acceleration of the blocks is $a$. The force of the string pulling block B forward has magnitude $F_{2}$. Which of the following claims correctly describes the relationship between the magnitude of the forces acting on the blocks?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq49.png",
+          "rel": "media/ap1_u2_25_pq49.png",
+          "width": 0.33
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{1}$ is equal to $F_{2}$."
+        },
+        {
+          "label": "B",
+          "text": "$F_{1}$ is greater than $F_{2}$."
+        },
+        {
+          "label": "C",
+          "text": "$F_{2}$ is equal to $3ma$."
+        },
+        {
+          "label": "D",
+          "text": "$F_{2}$ is greater than $3ma$."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Setting up Newton's second law for block A gives a statement of $F_{1} - F_{2} = ma$. Writing an equation for block B yields $F_{2} = 2ma$. This shows an understanding that the force of the string between the two blocks, according to Newton's third law, acts on each mass equally yet in opposite directions. Based on these two statements, it can be determined that $F_{1} = 3ma$."
+    },
+    {
+      "number": 50,
+      "page": 32,
+      "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_25_pq50.png}\n\nTwo blocks, with masses indicated in the figure above, are at rest on a horizontal surface and connected by a string of negligible mass and a compressed spring. There is negligible friction between the blocks and the surface. The string is cut, and the spring pushes the blocks away from each other. Which of the following statements are true about the motion of the blocks immediately after the string is cut? Select two answers.",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq50.png",
+          "rel": "media/ap1_u2_25_pq50.png",
+          "width": 0.27
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The velocity of the center of mass of the two-block system is zero."
+        },
+        {
+          "label": "B",
+          "text": "The velocity of the center of mass of the two-block system is directed toward the right."
+        },
+        {
+          "label": "C",
+          "text": "The magnitude of the acceleration of the left block is equal to that of the right block."
+        },
+        {
+          "label": "D",
+          "text": "The magnitude of the acceleration of the left block is greater than that of the right block."
+        }
+      ],
+      "answer": "A, D",
+      "solution": "Correct. No external forces acted on the system, so the center of mass has zero acceleration (according to Newton's second law $a = F_{\\mathrm{net}}/m$) and therefore a constant velocity. The velocity remains zero.\n\nCorrect. Both blocks experience the same force, but the left block has less mass, so it has a larger acceleration (according to Newton's second law $a = F_{\\mathrm{net}}/m$)."
+    },
+    {
+      "number": 51,
+      "page": 32,
+      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u2_25_pq51.png}\n\nTwo identical blocks A and B are connected by a lightweight rope. Block A is pulled to the right by a constant force $F_{0}$. The blocks are moving to the right across a rough surface and approach point P, where the rough surface transitions to a surface with negligible friction. How does the tension, $T$, in the rope connecting the blocks change, if at all, as block A passes point P?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq51.png",
+          "rel": "media/ap1_u2_25_pq51.png",
+          "width": 0.43
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$T$ decreases."
+        },
+        {
+          "label": "B",
+          "text": "$T$ increases."
+        },
+        {
+          "label": "C",
+          "text": "$T$ remains constant."
+        },
+        {
+          "label": "D",
+          "text": "The change in $T$ cannot be determined without knowing the coefficient of friction and the mass of the blocks."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. As block A passes point P, the net force on the block A – block B system increases because there is no longer a frictional force exerted on block A from the surface. Because the net force on the system increases, the acceleration of the system must also increase. Looking at block B only, there are only two horizontal forces, the force of tension and the frictional force. Since the frictional force remains constant on block B, but the acceleration of block B increases, the force of tension exerted on block B must also increase."
+    },
+    {
+      "number": 52,
+      "page": 33,
+      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u2_25_pq52.png}\n\nA block of mass $m_{1}$ collides with a block of mass $m_{2}$ such that block of mass $m_{1}$ becomes at rest while block of mass $m_{2}$ slides across a surface of negligible friction as it travels with a constant speed toward the frictional surface, as shown above. The coefficient of kinetic friction between block of mass $m_{2}$ and the frictional surface is $\\mu_{k}$. What is the rate of change of the speed of the center of mass of the two-block system after the block of mass $m_{2}$ enters the frictional surface?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq52.png",
+          "rel": "media/ap1_u2_25_pq52.png",
+          "width": 0.47
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{\\mu_{k}m_{2}g}{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\mu_{k}m_{2}g$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{\\mu_{k}m_{2}g}{2(m_{1} + m_{2})}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{\\mu_{k}m_{2}g}{m_{1} + m_{2}}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The acceleration is equal to the rate of change of velocity with time, and velocity is equal to the rate of change of position with time. Therefore, Newton's second law of motion should be applied in this situation in order to solve for the acceleration.\n\n$\\Sigma F_{\\mathrm{system}} = m_{\\mathrm{system}}a_{\\mathrm{system}}$\n\n$F_{f} = m_{\\mathrm{system}}a_{\\mathrm{system}}$\n\n$\\mu_{k}m_{2}g = (m_{1} + m_{2})a_{\\mathrm{system}}$\n\n$a_{\\mathrm{system}} = \\frac{\\mu_{k}m_{2}g}{m_{1} + m_{2}}$"
+    },
+    {
+      "number": 53,
+      "page": 33,
+      "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_25_pq53.png}\n\nRefer to the following material to give answers to the group of questions.\n\nThree identical blocks each take a different path from a height $h$ to the ground. Block A is released from rest and falls vertically. Block B is released from rest and slides down a frictionless incline. Block C is projected horizontally with an initial speed $v$.\n\nWhich block takes the longest time to reach the ground?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq53.png",
+          "rel": "media/ap1_u2_25_pq53.png",
+          "width": 0.49
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "The blocks take the same time to reach the ground."
+        }
+      ],
+      "answer": "B",
+      "solution": "This option is correct. Block B arrives at the ground with just as much speed as block A. But block B takes more time to reach the ground, for two reasons. First, B covers more distance than A. Second, B has a smaller acceleration, because the normal force exerted by the ramp partially opposes the downward force exerted by gravity on B."
+    },
+    {
+      "number": 54,
+      "page": 34,
+      "stem": "A student predicts that a block sliding down a ramp inclined at 45 degrees should have an acceleration of approximately $7\\ \\mathrm{m/s^{2}}$. The block is released from rest, and the student measures the distance the block travels and the time it takes to travel that distance. The student determines that the block's acceleration is only $5.5\\ \\mathrm{m/s^{2}}$. Which of the following is the most likely reason for the difference between the predicted and calculated accelerations?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The student's model used to make the prediction did not account for the mass of the block."
+        },
+        {
+          "label": "B",
+          "text": "The student's model used to make the prediction did not account for all of the forces that are exerted on the block."
+        },
+        {
+          "label": "C",
+          "text": "The student's experimental procedure did not measure the correct quantities needed to calculate the acceleration."
+        },
+        {
+          "label": "D",
+          "text": "The student's experimental procedure did not use enough trials to accurately determine the block's acceleration."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. This is the likely reason. The $7\\ \\mathrm{m/s^{2}}$ comes from using $a = g\\sin 45^{\\circ}$, which is a model that assumes there is no friction between the ramp and the block. The fact that the student obtained a value significantly less than $7\\ \\mathrm{m/s^{2}}$ is well explained by the force of friction reducing the block's acceleration."
+    },
+    {
+      "number": 55,
+      "page": 34,
+      "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u2_25_pq55.png}\n\nA person exerts a continually increasing force on an object in a constant direction. A graph of the acceleration of the object as a function of the applied force is shown above. Which of the following best explains why a best-fit line would not pass through the origin?",
+      "images": [
+        {
+          "file": "ap1_u2_25_pq55.png",
+          "rel": "media/ap1_u2_25_pq55.png",
+          "width": 0.38
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "An additional force is exerted on the object in the same direction as the applied force."
+        },
+        {
+          "label": "B",
+          "text": "An additional force is exerted on the object in the direction opposite the applied force."
+        },
+        {
+          "label": "C",
+          "text": "The object was moving at constant speed before the force was applied."
+        },
+        {
+          "label": "D",
+          "text": "Data was not collected for applied forces less than 20 N."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The data show that even though an increasing force is constantly being applied to an object, the object does not begin to accelerate until the applied force reaches a threshold force. This is most likely due to a force that is opposing the applied force on the object, so there is no net force on the object until the threshold force is reached. After this threshold force is reached, the acceleration begins to increase with direct proportionality to the applied force."
+    },
+    {
+      "number": 56,
+      "page": 35,
+      "stem": "A constant force $F_{0}$ is exerted continuously on a block that is initially at rest on a horizontal surface. The change in kinetic energy of the block while the block is moved from position $x = 0$ to $x = 50\\ \\mathrm{cm}$ is $\\Delta K_{1}$, and the change in kinetic energy of the block as the block is moved from $x = 50\\ \\mathrm{cm}$ to $x = 100\\ \\mathrm{cm}$ is $\\Delta K_{2}$. How does $\\Delta K_{1}$ compare to $\\Delta K_{2}$, and why?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\Delta K_{2} = \\Delta K_{1}$ because the velocity increases by the same amount between 0 cm to 50 cm and between 50 cm to 100 cm."
+        },
+        {
+          "label": "B",
+          "text": "$\\Delta K_{2} = \\Delta K_{1}$ because the applied force does the same work on the block between 0 cm to 50 cm and between 50 cm to 100 cm."
+        },
+        {
+          "label": "C",
+          "text": "$\\Delta K_{2} > \\Delta K_{1}$ because the block is moving faster on average between 50 cm to 100 cm than it is between 0 cm to 50 cm."
+        },
+        {
+          "label": "D",
+          "text": "$\\Delta K_{2} > \\Delta K_{1}$ because the rate of change of kinetic energy is greater between 50 cm to 100 cm than it is between 0 cm to 50 cm."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The change in kinetic energy of the box is equal to the work done on the block by the external force. In this situation, the net external force on the block is equal in both the first and second section, and the distance traveled by the block through each section is equal. Therefore, the work done on the block in both sections is equal, so the change in the kinetic energy is also equal because of the work-kinetic energy theorem."
+    }
+  ]
+}

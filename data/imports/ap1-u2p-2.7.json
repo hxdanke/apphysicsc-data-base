@@ -1,0 +1,354 @@
+{
+  "course": "ap1",
+  "topic": "2.7",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice2.7",
+    "title": "AP Physics 1 — MCQ Practice 2.7 (Scoring Guide)",
+    "file": "b626a25c-31c2-48e3-a790-3b5f55f2ae66_414da028-241b-41f1-a200-2cd22eba4251_SG_MCQPractice2.7-20261209-073709-7e7d130b-04be-4389-8a26-0f5b726ad98c.pdf",
+    "pages": 9
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.44\\linewidth]{media/ap1_u2_27_pq1.png}\n\nTwo students need to move two identical boxes of mass $M_{0}$ across a room where friction between the floor and the boxes cannot be neglected. One student moves the first box by pushing with a force of magnitude $F_{0}$ at an angle $\\theta$ from the horizontal, as shown in the figure for scenario 1. The other student moves the second box by pulling with a force of magnitude $F_{0}$ at the same angle $\\theta$ from the horizontal, as shown in the figure for scenario 2.\n\nWhich of the following is a correct expression for the acceleration of the box in scenario 2?",
+      "images": [
+        {
+          "file": "ap1_u2_27_pq1.png",
+          "rel": "media/ap1_u2_27_pq1.png",
+          "width": 0.44
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$a=\\frac{F_{0}\\cos\\theta-\\mu(M_{0}g-F_{0}\\sin\\theta)}{M_{0}}$"
+        },
+        {
+          "label": "B",
+          "text": "$a=\\frac{F_{0}\\cos\\theta-\\mu(M_{0}g+F_{0}\\sin\\theta)}{M_{0}}$"
+        },
+        {
+          "label": "C",
+          "text": "$a=\\frac{F_{0}\\cos\\theta+\\mu(M_{0}g-F_{0}\\sin\\theta)}{M_{0}}$"
+        },
+        {
+          "label": "D",
+          "text": "$a=\\frac{F_{0}\\cos\\theta+\\mu(M_{0}g+F_{0}\\sin\\theta)}{M_{0}}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Applying Newton's second law in the vertical direction to the pulling case, $0=\\frac{F_{N}+F_{0}\\sin\\theta-F_{g}}{M_{0}}$, so $F_{N}=M_{0}g-F_{0}\\sin\\theta$. The horizontal acceleration is then $a_{x}=\\frac{F_{0}\\cos\\theta-F_{f}}{M_{0}}=\\frac{F_{0}\\cos\\theta-\\mu F_{N}}{M_{0}}=\\frac{F_{0}\\cos\\theta-\\mu(M_{0}g-F_{0}\\sin\\theta)}{M_{0}}$."
+    },
+    {
+      "number": 2,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.44\\linewidth]{media/ap1_u2_27_pq1.png}\n\nTwo students need to move two identical boxes of mass $M_{0}$ across a room where friction between the floor and the boxes cannot be neglected. One student moves the first box by pushing with a force of magnitude $F_{0}$ at an angle $\\theta$ from the horizontal, as shown in the figure for scenario 1. The other student moves the second box by pulling with a force of magnitude $F_{0}$ at the same angle $\\theta$ from the horizontal, as shown in the figure for scenario 2.\n\nWhich of the following graphs could describe the motion of the two boxes as they are moved across the room?",
+      "images": [
+        {
+          "file": "ap1_u2_27_pq1.png",
+          "rel": "media/ap1_u2_27_pq1.png",
+          "width": 0.44
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u2_27_pq2a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u2_27_pq2b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u2_27_pq2c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u2_27_pq2d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The horizontal component of $F_{0}$ is the same in both scenarios, but in scenario 1 the student also pushes downward, which increases the normal force and therefore the friction force on the box. In scenario 2 the vertical component of the pull is upward, which reduces the normal force and the friction force. The acceleration of the box in scenario 2 is therefore greater than in scenario 1, and the magnitude of the acceleration is the slope of a speed versus time graph. The graphs in choice C show that the acceleration in scenario 2 is greater than the acceleration in scenario 1 and that the box stays at a constant speed in scenario 1. For the box to move at constant speed in scenario 1 the horizontal forces must sum to zero; if the forces balance in scenario 1 they cannot balance in scenario 2, where the horizontal component of $F_{0}$ is unchanged while the friction force decreases, so the box in scenario 2 has a nonzero acceleration."
+    },
+    {
+      "number": 3,
+      "page": 4,
+      "stem": "A 50.0 N box is at rest on a horizontal surface. The coefficient of static friction between the box and the surface is 0.50, and the coefficient of kinetic friction is 0.30. A horizontal 20.0 N force is then exerted on the box. The magnitude of the acceleration of the box is most nearly",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "$0.5\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$1.0\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$4.0\\ \\mathrm{m/s^{2}}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "This option is correct. The maximum force of static friction that the floor can exert on the box is $\\mu_{s}F_{N}=\\mu_{s}F_{g}=(0.50)(50.0\\ \\mathrm{N})=25\\ \\mathrm{N}$. Therefore the 20.0 N horizontal force cannot overcome the static friction force, and the box remains at rest."
+    },
+    {
+      "number": 4,
+      "page": 5,
+      "stem": "A block moving to the right on a level surface with friction is pulled by an increasing horizontal force also directed to the right. As the applied force increases, which of the following is true of the normal force and the frictional force on the block?",
+      "choice_layout": "table",
+      "table_headers": [
+        "Normal Force",
+        "Frictional Force"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Increases",
+          "text2": "Increases"
+        },
+        {
+          "label": "B",
+          "text": "Increases",
+          "text2": "Remains constant"
+        },
+        {
+          "label": "C",
+          "text": "Remains constant",
+          "text2": "Increases"
+        },
+        {
+          "label": "D",
+          "text": "Remains constant",
+          "text2": "Decreases"
+        },
+        {
+          "label": "E",
+          "text": "Remains constant",
+          "text2": "Remains constant"
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. The block moves on a horizontal surface and has no vertical acceleration, so the normal force stays equal to the block's weight no matter how large the horizontal applied force becomes. Because the block is already sliding, the friction is kinetic friction, $f_{k}=\\mu_{k}F_{N}$, which therefore also remains constant."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "A student wants to determine the coefficient of static friction $\\mu$ between a block of wood and an adjustable inclined plane. Of the following, the minimum additional equipment the student needs to determine a value for $\\mu$ is",
+      "choices": [
+        {
+          "label": "A",
+          "text": "protractor only"
+        },
+        {
+          "label": "B",
+          "text": "timer only"
+        },
+        {
+          "label": "C",
+          "text": "protractor and timer"
+        },
+        {
+          "label": "D",
+          "text": "meterstick and timer"
+        },
+        {
+          "label": "E",
+          "text": "meterstick and string"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The student only needs the angle of the incline. At the angle $\\theta$ where the block just begins to slide, the component of gravity down the incline equals the maximum static friction, $Mg\\sin\\theta=\\mu Mg\\cos\\theta$, so $\\mu=\\tan\\theta$. A protractor alone is enough to measure that angle, and neither a timer nor a meterstick is required."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u2_27_pq6.png}\n\nThe free body diagram shown above is for a 5 kg box on a rough surface being pulled to the right at a constant speed by a string that is at an angle of $30^{\\circ}$ above the horizontal. The coefficient of kinetic friction between the box and the surface is 0.30. The tension in this string is most nearly",
+      "images": [
+        {
+          "file": "ap1_u2_27_pq6.png",
+          "rel": "media/ap1_u2_27_pq6.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$14.47\\ \\mathrm{N}$"
+        },
+        {
+          "label": "B",
+          "text": "$16.97\\ \\mathrm{N}$"
+        },
+        {
+          "label": "C",
+          "text": "$20.53\\ \\mathrm{N}$"
+        },
+        {
+          "label": "D",
+          "text": "$29.40\\ \\mathrm{N}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Using Newton's second law: $F_{\\mathrm{net}}=T\\cos\\theta-f=ma=0$, so $T\\cos\\theta=f=\\mu N=\\mu(mg-T\\sin\\theta)$, which gives $T(\\cos\\theta+\\mu\\sin\\theta)=\\mu mg$ and $T=\\frac{\\mu mg}{\\cos\\theta+\\mu\\sin\\theta}=\\frac{(0.30)(5\\ \\mathrm{kg})(9.8\\ \\mathrm{m/s^{2}})}{\\cos 30^{\\circ}+(0.30)\\sin 30^{\\circ}}=14.47\\ \\mathrm{N}$."
+    },
+    {
+      "number": 7,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u2_27_pq7.png}\n\nA block of mass 2 kg slides along a horizontal tabletop. A horizontal applied force of 12 N and a vertical applied force of 15 N act on the block, as shown above. If the coefficient of kinetic friction between the block and the table is 0.2, the frictional force exerted on the block is most nearly",
+      "images": [
+        {
+          "file": "ap1_u2_27_pq7.png",
+          "rel": "media/ap1_u2_27_pq7.png",
+          "width": 0.37
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$1\\ \\mathrm{N}$"
+        },
+        {
+          "label": "B",
+          "text": "$3\\ \\mathrm{N}$"
+        },
+        {
+          "label": "C",
+          "text": "$4\\ \\mathrm{N}$"
+        },
+        {
+          "label": "D",
+          "text": "$5\\ \\mathrm{N}$"
+        },
+        {
+          "label": "E",
+          "text": "$7\\ \\mathrm{N}$"
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. The downward applied force adds to the block's weight, so the normal force is $F_{N}=mg+15\\ \\mathrm{N}=20\\ \\mathrm{N}+15\\ \\mathrm{N}=35\\ \\mathrm{N}$. The kinetic friction force is then $f_{k}=\\mu_{k}F_{N}=(0.2)(35\\ \\mathrm{N})=7\\ \\mathrm{N}$."
+    },
+    {
+      "number": 8,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u2_27_pq8.png}\n\nA box of mass $m$ slides a distance $d$ down a rough incline from an initial height $h$, as shown in the figure above. The surface of the incline has a coefficient of kinetic friction $\\mu$ and makes an angle $\\theta$ with the horizontal. How much mechanical energy is dissipated as the box slides to the bottom of the incline?",
+      "images": [
+        {
+          "file": "ap1_u2_27_pq8.png",
+          "rel": "media/ap1_u2_27_pq8.png",
+          "width": 0.38
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\mu dmg\\cos\\theta$"
+        },
+        {
+          "label": "B",
+          "text": "$\\mu dmg\\sin\\theta$"
+        },
+        {
+          "label": "C",
+          "text": "$\\mu mgh$"
+        },
+        {
+          "label": "D",
+          "text": "$\\mu mgd$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The friction force $F_{f}$ is opposite to the direction of motion, so it dissipates an amount of energy equal to $F_{f}d$. The kinetic friction force is $F_{f}=\\mu N=\\mu mg\\cos\\theta$, where $N$ is the normal force and is equal to the component of the gravitational force perpendicular to the surface of the incline. Therefore the energy dissipated by friction is $\\mu dmg\\cos\\theta$."
+    },
+    {
+      "number": 9,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u2_27_pq9.png}\n\nThe inclined plane in the figure above has two sections of equal length and different roughness. The dashed line shows where section 1 ends and section 2 begins. A block of mass $M$ is placed at different locations on the incline. The coefficients of kinetic and static friction between the block and each section are shown in the table below.\n\nIf the block is sliding up section 2, what is the magnitude of the force of friction that is exerted on the block by the incline?",
+      "images": [
+        {
+          "file": "ap1_u2_27_pq9.png",
+          "rel": "media/ap1_u2_27_pq9.png",
+          "width": 0.43
+        }
+      ],
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "Coefficient of Friction",
+          "Section 1",
+          "Section 2"
+        ],
+        "rows": [
+          [
+            "Static",
+            "$\\mu_{s1}$",
+            "$\\mu_{s2}\\ (>\\mu_{s1})$"
+          ],
+          [
+            "Kinetic",
+            "$\\mu_{k}$",
+            "$2\\mu_{k}$"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "$2\\mu_{k}Mg\\cos\\theta$"
+        },
+        {
+          "label": "B",
+          "text": "$2\\mu_{k}Mg\\tan\\theta$"
+        },
+        {
+          "label": "C",
+          "text": "$Mg\\sin\\theta$"
+        },
+        {
+          "label": "D",
+          "text": "$Mg/\\tan\\theta$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. On section 2 the coefficient of kinetic friction is $2\\mu_{k}$ and the normal force on the block is $Mg\\cos\\theta$, so the kinetic friction force is $f_{k}=(2\\mu_{k})(Mg\\cos\\theta)=2\\mu_{k}Mg\\cos\\theta$. Because the block is sliding, static friction does not apply."
+    },
+    {
+      "number": 10,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u2_27_pq10.png}\n\nIdentical blocks A and B are initially at rest on ramps inclined at different angles and with their centers of mass at the same height, as shown above. The ramps are frictionless except for rough sections 1 and 2 represented by the jagged lines, which have the same coefficient of kinetic friction. The blocks are released. How do the speeds of the blocks compare when they are at the locations represented by the dashed rectangles at the bottom of each ramp?",
+      "images": [
+        {
+          "file": "ap1_u2_27_pq10.png",
+          "rel": "media/ap1_u2_27_pq10.png",
+          "width": 0.56
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Block A has a greater speed."
+        },
+        {
+          "label": "B",
+          "text": "Block B has a greater speed."
+        },
+        {
+          "label": "C",
+          "text": "The blocks have the same speed."
+        },
+        {
+          "label": "D",
+          "text": "The speeds cannot be compared without knowing the angles of the ramps or the coefficient of kinetic friction in sections 1 and 2."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Without the rough sections both blocks would have the same speed at the bottom because they descend the same vertical distance. The rough section dissipates energy and slows each block, but the force it exerts is $F_{f}=\\mu N$, and the normal force is the component of gravity perpendicular to the ramp, which is smaller for the steeper ramp of block B. Block B therefore experiences a smaller friction force, and its rough section is also shorter, so less energy is dissipated on block B's ramp. Block B loses less mechanical energy and is moving faster at the bottom."
+    }
+  ]
+}

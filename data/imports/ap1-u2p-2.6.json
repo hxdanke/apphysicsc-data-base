@@ -1,0 +1,1276 @@
+{
+  "course": "ap1",
+  "topic": "2.6",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice2.6",
+    "title": "AP Physics 1 — MCQ Practice 2.6 (Scoring Guide)",
+    "file": "21607494-5000-4ae1-8338-9b26ebd5f1cc_b392b8e1-ffe0-4bec-a686-bb5ce3bf5920_SG_MCQPractice2.6-20261209-073645-cb811b04-7720-4b69-bfa0-0c99a8c15756.pdf",
+    "pages": 32
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.64\\linewidth]{media/ap1_u2_26_pq1.png}\n\nAn object of mass 10 kg is released from rest above the surface of a planet such that the object's speed as a function of time is shown by the graph above. The force due to gravity exerted on the object is most nearly",
+      "images": [
+        {
+          "file": "ap1_u2_26_pq1.png",
+          "rel": "media/ap1_u2_26_pq1.png",
+          "width": 0.64
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "3.5 N"
+        },
+        {
+          "label": "B",
+          "text": "7 N"
+        },
+        {
+          "label": "C",
+          "text": "35 N"
+        },
+        {
+          "label": "D",
+          "text": "70 N"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The slope of the graph can be used to determine the acceleration due to gravity on the planet (the gravitational field strength): $g = \\frac{(7-0)\\ \\mathrm{m/s}}{(2-0)\\ \\mathrm{s}} = 3.5\\ \\mathrm{m/s^{2}}$. With $g$ known, the force due to gravity exerted on the object can be found:\n\n$F_{g} = mg$\n\n$F_{g} = (10\\ \\mathrm{kg})(3.5\\ \\mathrm{m/s^{2}}) = 35\\ \\mathrm{N}$"
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "An artificial satellite orbits Earth at a speed of 7800 m/s and a height of 200 km above Earth's surface. The satellite experiences an acceleration due to gravity of",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$39\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "less than $39\\ \\mathrm{m/s^{2}}$ but greater than $9.8\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$9.8\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "less than $9.8\\ \\mathrm{m/s^{2}}$ but greater than zero"
+        },
+        {
+          "label": "E",
+          "text": "zero"
+        }
+      ],
+      "answer": "D",
+      "solution": "The satellite is 200 km above Earth's surface, so its distance from Earth's center is $6370\\ \\mathrm{km} + 200\\ \\mathrm{km} = 6570\\ \\mathrm{km}$, only slightly greater than Earth's radius. The acceleration due to gravity is $a = \\frac{GM}{r^{2}}$, which decreases as $r$ increases but is not zero at that height: $a = (9.8\\ \\mathrm{m/s^{2}})\\left(\\frac{6370}{6570}\\right)^{2} \\approx 9.2\\ \\mathrm{m/s^{2}}$. The acceleration is therefore less than $9.8\\ \\mathrm{m/s^{2}}$ but greater than zero."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "A meteoroid is in a circular orbit 600 km above the surface of a distant planet. The planet has the same mass as Earth but has a radius that is 90% of Earth's (where Earth's radius is approximately 6370 km).\n\nThe acceleration of the meteoroid due to the gravitational force exerted by the planet is most nearly",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$9\\ \\mathrm{m/s^{2}}$ toward the center of the planet"
+        },
+        {
+          "label": "B",
+          "text": "$9\\ \\mathrm{m/s^{2}}$ in the direction of the meteoroid's motion"
+        },
+        {
+          "label": "C",
+          "text": "$10\\ \\mathrm{m/s^{2}}$ toward the center of the planet"
+        },
+        {
+          "label": "D",
+          "text": "$10\\ \\mathrm{m/s^{2}}$ in the direction of the meteoroid's motion"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The meteoroid's acceleration must be in the same direction as the net force exerted on the meteoroid. The net force is entirely due to the gravitational force exerted by the planet, which is toward the center of the planet.\n\nNewton's law of universal gravitation can be used to determine the magnitude of the meteoroid's acceleration. First, note that the distance from the meteoroid to the planet's center is $(0.9 \\times 6370 + 600)\\ \\mathrm{km} = 6333\\ \\mathrm{km}$, which is very nearly (99.4% of) the radius of Earth. The gravitational force on the meteoroid is then\n\n$F_{g} = G\\frac{m_{1}m_{2}}{r^{2}} \\approx G\\frac{m_{\\mathrm{Earth}}m_{\\mathrm{meteoroid}}}{r_{\\mathrm{Earth}}^{2}}$\n\nDividing by the mass of the meteoroid gives an acceleration for the meteoroid of\n\n$a_{\\mathrm{meteoroid}} = \\frac{F_{g}}{m_{\\mathrm{meteoroid}}} \\approx G\\frac{m_{\\mathrm{Earth}}}{r_{\\mathrm{Earth}}^{2}} = g \\approx 10\\ \\frac{\\mathrm{m}}{\\mathrm{s^{2}}}$"
+    },
+    {
+      "number": 4,
+      "page": 3,
+      "stem": "A newly discovered planet is found to have density $2/3\\ \\rho_{E}$ and radius $2R_{E}$, where $\\rho_{E}$ and $R_{E}$ are the density and radius of Earth, respectively. The surface gravitational field of the planet is most nearly",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.7 N/kg"
+        },
+        {
+          "label": "B",
+          "text": "3.3 N/kg"
+        },
+        {
+          "label": "C",
+          "text": "6.7 N/kg"
+        },
+        {
+          "label": "D",
+          "text": "13 N/kg"
+        }
+      ],
+      "answer": "D",
+      "solution": "This option is correct. Other things being equal, doubling a planet's radius would cut the gravitational field to one-fourth, due to the square in $g = F_{\\mathrm{grav}}/m = GM/r^{2}$. But the new planet also has more mass than Earth. Doubling the radius increases the volume by a factor of 8; but this does not mean the mass increases by 8 times, because the planet's density is two-thirds that of Earth. Instead, the new planet's mass is two-thirds of 8 times the Earth's, i.e., $2/3 \\times 8 = 5.3$ times the mass of Earth. Taking both mass and radius into account, the new planet's $g$ is $(5.3)/4$ times the Earth's: $9.8\\ \\mathrm{m/s^{2}} \\times (5.3)/4 = 13\\ \\mathrm{N/kg}$."
+    },
+    {
+      "number": 5,
+      "page": 3,
+      "stem": "A new planet is discovered that has twice the Earth's mass and twice the Earth's radius. On the surface of this new planet, a person who weighs 500 N on Earth would experience a gravitational force of",
+      "choices": [
+        {
+          "label": "A",
+          "text": "125 N"
+        },
+        {
+          "label": "B",
+          "text": "250 N"
+        },
+        {
+          "label": "C",
+          "text": "500 N"
+        },
+        {
+          "label": "D",
+          "text": "1000 N"
+        },
+        {
+          "label": "E",
+          "text": "2000 N"
+        }
+      ],
+      "answer": "B",
+      "solution": "The gravitational field at the surface of a planet is $g = \\frac{GM}{R^{2}}$. Doubling the mass doubles $g$, and doubling the radius divides $g$ by $2^{2} = 4$, so the field on the new planet is $2/4 = 1/2$ of Earth's field. The gravitational force on the person is $F = mg$, so the person experiences half the weight on Earth, 250 N."
+    },
+    {
+      "number": 6,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.19\\linewidth]{media/ap1_u2_26_pq6.png}\n\nTwo solid spheres of radius $R$ made of the same type of steel are placed in contact, as shown in the figures above. The magnitude of the gravitational force that they exert on each other is $F_{1}$. When two other solid spheres of radius $3R$ made of this steel are placed in contact, what is the magnitude of the gravitational force that they exert on each other?",
+      "images": [
+        {
+          "file": "ap1_u2_26_pq6.png",
+          "rel": "media/ap1_u2_26_pq6.png",
+          "width": 0.19
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{1}$"
+        },
+        {
+          "label": "B",
+          "text": "$3F_{1}$"
+        },
+        {
+          "label": "C",
+          "text": "$9F_{1}$"
+        },
+        {
+          "label": "D",
+          "text": "$81F_{1}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Each sphere is made of the same steel, so its mass is proportional to its volume, $m \\propto R^{3}$. Tripling the radius multiplies each mass by $3^{3} = 27$, and it also triples the distance between the two centers, from $2R$ to $6R$:\n\n$F = G\\frac{m_{1}m_{2}}{r^{2}} \\to G\\frac{(27m)^{2}}{(3r)^{2}} = 81\\,G\\frac{m^{2}}{r^{2}} = 81F_{1}$"
+    },
+    {
+      "number": 7,
+      "page": 4,
+      "stem": "An object has a weight $W$ when it is on the surface of a planet of radius $R$. What will be the gravitational force on the object after it has been moved to a distance of $4R$ from the center of the planet?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "16W"
+        },
+        {
+          "label": "B",
+          "text": "4W"
+        },
+        {
+          "label": "C",
+          "text": "W"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{1}{4}W$"
+        },
+        {
+          "label": "E",
+          "text": "$\\frac{1}{16}W$"
+        }
+      ],
+      "answer": "E",
+      "solution": "The gravitational force is inversely proportional to the square of the distance from the planet's center, $F = \\frac{GMm}{r^{2}}$. Moving from $R$ to $4R$ multiplies the distance by 4, so the force becomes $\\frac{W}{4^{2}} = \\frac{W}{16}$."
+    },
+    {
+      "number": 8,
+      "page": 4,
+      "stem": "A planet with half Earth's mass and half Earth's radius is discovered. What would an astronaut who weighs 800 N on Earth weigh on the planet?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "100 N"
+        },
+        {
+          "label": "B",
+          "text": "200 N"
+        },
+        {
+          "label": "C",
+          "text": "400 N"
+        },
+        {
+          "label": "D",
+          "text": "800 N"
+        },
+        {
+          "label": "E",
+          "text": "1600 N"
+        }
+      ],
+      "answer": "E",
+      "solution": "The gravitational field is $g = \\frac{GM}{R^{2}}$. Halving the mass halves $g$, and halving the radius multiplies $g$ by $2^{2} = 4$, so the field on the new planet is $\\frac{1/2}{(1/2)^{2}} = 2$ times Earth's field. The astronaut's weight is therefore $2(800\\ \\mathrm{N}) = 1600\\ \\mathrm{N}$."
+    },
+    {
+      "number": 9,
+      "page": 4,
+      "stem": "A rocket lifts a payload upward from the surface of Earth. The radius of Earth is $R$, and the weight of the payload on the surface of Earth is $W$. The force of Earth's gravity on the payload is $\\frac{W}{2}$ when the rocket's distance from the center of Earth is",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$R$"
+        },
+        {
+          "label": "B",
+          "text": "$\\sqrt{2}R$"
+        },
+        {
+          "label": "C",
+          "text": "$2R$"
+        },
+        {
+          "label": "D",
+          "text": "$2\\sqrt{2}R$"
+        },
+        {
+          "label": "E",
+          "text": "$4R$"
+        }
+      ],
+      "answer": "B",
+      "solution": "The force is $F = \\frac{GMm}{r^{2}}$, so at the surface $W = \\frac{GMm}{R^{2}}$. Halving the force requires $r^{2} = 2R^{2}$, that is, $r = \\sqrt{2}R$."
+    },
+    {
+      "number": 10,
+      "page": 4,
+      "stem": "A satellite of mass $m$ and speed $v$ moves in a stable, circular orbit around a planet of mass $M$. What is the radius of the satellite's orbit?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$GM/mv$"
+        },
+        {
+          "label": "B",
+          "text": "$Gv/mM$"
+        },
+        {
+          "label": "C",
+          "text": "$GM/v^{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$GmM/v$"
+        },
+        {
+          "label": "E",
+          "text": "$GmM/v^{2}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "For a stable circular orbit the gravitational force supplies the centripetal force: $\\frac{GMm}{r^{2}} = \\frac{mv^{2}}{r}$. Solving for $r$ gives $r = \\frac{GM}{v^{2}}$; the mass of the satellite cancels."
+    },
+    {
+      "number": 11,
+      "page": 5,
+      "stem": "A spacecraft is placed in a circular orbit around a planet with mass $6.4 \\times 10^{23}\\ \\mathrm{kg}$. The spacecraft orbits at a height of $4.5 \\times 10^{7}\\ \\mathrm{m}$ above the planet's surface. What additional information is needed to calculate the speed of the spacecraft in the orbit?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "No additional information"
+        },
+        {
+          "label": "B",
+          "text": "The planet's radius only"
+        },
+        {
+          "label": "C",
+          "text": "The spacecraft's mass only"
+        },
+        {
+          "label": "D",
+          "text": "Both the planet's radius and the spacecraft's mass"
+        }
+      ],
+      "answer": "B",
+      "solution": "This option is correct. Orbital velocity is found by equating gravitational force from Newton's law of gravitation with the product of spacecraft mass and centripetal acceleration, and solving for velocity. The result depends only on $G$, planet mass and distance from the center of the planet. Because height above the surface is given, the planet radius is also needed to find the orbit radius."
+    },
+    {
+      "number": 12,
+      "page": 5,
+      "stem": "A spaceship is traveling from Earth to the Moon. Which of the following is true of the gravitational force on the ship due to the two objects when the ship is equidistant from Earth and the Moon?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "There is no net force because the ship is beyond the influence of Earth and the Moon."
+        },
+        {
+          "label": "B",
+          "text": "There is no net force because the forces exerted by Earth and the Moon balance."
+        },
+        {
+          "label": "C",
+          "text": "There is a net force because the force exerted by Earth is smaller than that exerted by the Moon."
+        },
+        {
+          "label": "D",
+          "text": "There is a net force because the force exerted by Earth is greater than that exerted by the Moon."
+        },
+        {
+          "label": "E",
+          "text": "There is a net force because the ship must be accelerating toward the Moon."
+        }
+      ],
+      "answer": "D",
+      "solution": "At the midpoint the ship is the same distance from Earth and from the Moon, so the two forces differ only through the masses of the attracting bodies: $F = \\frac{GMm}{r^{2}}$ is proportional to $M$, and Earth's mass is much greater than the Moon's. Earth therefore pulls on the ship harder than the Moon does, the two forces do not balance, and there is a net force toward Earth."
+    },
+    {
+      "number": 13,
+      "page": 6,
+      "stem": "An astronaut stands on the surface of an asteroid. The astronaut then jumps such that the astronaut is no longer in contact with the surface. The astronaut falls back down to the surface after a short time interval. Which of the following forces CANNOT be neglected when analyzing the motion of the astronaut?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The electromagnetic force between the subatomic particles of the astronaut and the subatomic particles of the asteroid"
+        },
+        {
+          "label": "B",
+          "text": "The strong nuclear force between the subatomic particles of the astronaut and the subatomic particles of the asteroid"
+        },
+        {
+          "label": "C",
+          "text": "The weak nuclear force between the subatomic particles of the astronaut and the subatomic particles of the asteroid"
+        },
+        {
+          "label": "D",
+          "text": "The gravitational force between the astronaut and the asteroid"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The force due to gravity from the asteroid on the astronaut is the same force that is responsible for pulling the astronaut back down to the asteroid's surface when the astronaut is in free fall. Therefore, this force cannot be neglected."
+    },
+    {
+      "number": 14,
+      "page": 6,
+      "stem": "A ball is moved from Earth to a planet that has a gravitational acceleration that is double that of Earth. How does the gravitational force on the ball when it is on the new planet compare to the gravitational force on the ball when it is on Earth?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The gravitational force on the ball when it is on the new planet is double the force on the ball when it is on Earth."
+        },
+        {
+          "label": "B",
+          "text": "The gravitational force on the ball when it is on the new planet is half the force on the ball when it is on Earth."
+        },
+        {
+          "label": "C",
+          "text": "The gravitational force on the ball when it is on the new planet is the same as the force on the ball when it is on Earth."
+        },
+        {
+          "label": "D",
+          "text": "The gravitational force on the ball when it is on the new planet is one-fourth the force on the ball when it is on Earth."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The gravitational force is proportional to the gravitational field, which is equal to the gravitational acceleration. So when the acceleration is doubled, the force is doubled."
+    },
+    {
+      "number": 15,
+      "page": 7,
+      "stem": "On Earth, when a box slides across a horizontal board, the board exerts a frictional force of magnitude $F_{0}$ on the box. The board and the box are moved to a planet with twice the radius but one-third the mass of Earth. When the box slides across the board, the frictional force exerted by the board on the box is now",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{1}{12}F_{0}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{1}{6}F_{0}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{2}{3}F_{0}$"
+        },
+        {
+          "label": "D",
+          "text": "$F_{0}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The frictional force between the board and the box is proportional to the normal force exerted on the box by the board.\n\n$F_{f} = \\mu F_{N}$\n\nThe board is horizontal and the box does not accelerate vertically, so the normal force is equal to the weight of the box.\n\n$F_{N,\\mathrm{Earth}} = F_{g,\\mathrm{Earth}} = \\frac{GM_{E}m}{R_{E}^{2}}$\n\nA planet that has twice the radius and one-third the mass of Earth will exert a gravitational force on the box equal to:\n\n$F_{g,\\mathrm{new}} = \\frac{G\\left(\\frac{1}{3}M_{E}\\right)m}{(2R_{E})^{2}} = \\frac{1}{12}\\frac{GM_{E}m}{R_{E}^{2}}$\n\nSince the weight of the box on the new planet is $\\frac{1}{12}$ of the weight of the box on Earth, the frictional force exerted by the board on the box on the new planet is $\\frac{1}{12}$ of the frictional force exerted by the board on the box on Earth."
+    },
+    {
+      "number": 16,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u2_26_pq16.png}\n\nA block of mass $M$ and a block of mass $3M$ are connected by a string, as shown above. The blocks are held with the string horizontally and are released from rest at the same time from a height $H$ above the ground. How does the acceleration of the center of mass of the system compare to the acceleration of the object of mass $M$?",
+      "images": [
+        {
+          "file": "ap1_u2_26_pq16.png",
+          "rel": "media/ap1_u2_26_pq16.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The acceleration of the center of mass is 4 times the acceleration of the object of mass $M$."
+        },
+        {
+          "label": "B",
+          "text": "The acceleration of the center of mass is one fourth the acceleration of the object of mass $M$."
+        },
+        {
+          "label": "C",
+          "text": "The acceleration of the center of mass is the same as the acceleration of the object of mass $M$."
+        },
+        {
+          "label": "D",
+          "text": "The acceleration of the center of mass is initially 4 times smaller than the acceleration of the object of mass $3M$, but the accelerations are the same after a long time."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The acceleration of the blocks is independent of mass. If both blocks have acceleration $a$, so does the center of mass of the system."
+    },
+    {
+      "number": 17,
+      "page": 8,
+      "stem": "A moon of mass $1 \\times 10^{20}\\ \\mathrm{kg}$ is in a circular orbit around a planet. The planet exerts a gravitational force of $2 \\times 10^{21}\\ \\mathrm{N}$ on the moon. The centripetal acceleration of the moon is most nearly",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0.05\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "$10\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$20\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$2 \\times 10^{41}\\ \\mathrm{m/s^{2}}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. By applying the appropriate equation, the acceleration due to gravity of the moon can be determined, since this acceleration also represents the moon's centripetal acceleration.\n\n$F_{g} = mg$\n\n$\\frac{F_{g}}{m} = g$\n\n$\\frac{2 \\times 10^{21}\\ \\mathrm{N}}{1 \\times 10^{20}\\ \\mathrm{kg}} = g$\n\n$g = 20\\ \\frac{\\mathrm{N}}{\\mathrm{kg}} = 20\\ \\frac{\\mathrm{m}}{\\mathrm{s^{2}}}$"
+    },
+    {
+      "number": 18,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u2_26_pq18.png}\n\nA planet has two moons, Moon A and Moon B, that orbit at different distances from the planet's center, as shown. Astronomers collect data regarding the planet, the two moons, and their orbits. The astronomers are able to estimate the planet's radius and mass.\n\nThe masses of the two moons are determined to be $2M$ for Moon A and $M$ for Moon B. It is observed that the distance between Moon B and the planet is two times that of the distance between Moon A and the planet. How does force exerted from the planet on Moon A compare to the force exerted from the planet on Moon B ?",
+      "images": [
+        {
+          "file": "ap1_u2_26_pq18.png",
+          "rel": "media/ap1_u2_26_pq18.png",
+          "width": 0.29
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The gravitational force exerted from the planet on Moon A is two times larger than the gravitational force exerted from the planet on Moon B."
+        },
+        {
+          "label": "B",
+          "text": "The gravitational force exerted from the planet on Moon A is eight times larger than the gravitational force exerted from the planet on Moon B."
+        },
+        {
+          "label": "C",
+          "text": "The gravitational force exerted from the planet on Moon A is two times smaller than the gravitational force exerted from the planet on Moon B."
+        },
+        {
+          "label": "D",
+          "text": "The gravitational force exerted from the planet on Moon A is eight times smaller than the gravitational force exerted from the planet on Moon B."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. By applying Newton's law of universal gravitation $\\left|\\vec{F}_{g}\\right| = G\\frac{m_{1}m_{2}}{r^{2}}$, one can determine the force due to gravity on Moon A exerted by the planet and the force due to gravity on Moon B by the planet. Then, one can take the ratio of the values to determine that Moon A has a gravitational force that is eight times that of the gravitational force on Moon B."
+    },
+    {
+      "number": 19,
+      "page": 10,
+      "stem": "A student must design an experiment to determine the gravitational mass of an object. Which of the following experiments could the student use? Select two answers.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Place the object on one side of a lever at a known distance away from a fulcrum. Place known masses on the other side of the fulcrum so that they are also placed on the lever at known distances from the fulcrum. Move the known masses to a known distance such that the lever is in static equilibrium."
+        },
+        {
+          "label": "B",
+          "text": "Place the object on a surface of negligible friction, and pull the object horizontally across the surface with a spring scale at a nonconstant speed such that a motion detector can measure how the object's speed as a function of time changes."
+        },
+        {
+          "label": "C",
+          "text": "Place the object on a surface that provides friction between the object and the surface. Use a surface such that the coefficient of friction between the object and the surface is known. Pull the object horizontally across the surface with a spring scale at a nonconstant speed such that a motion detector can measure how the object's speed as a function of time changes."
+        },
+        {
+          "label": "D",
+          "text": "Place the object on the end of a vertically hanging spring with a known spring constant. Allow the spring to stretch to a new equilibrium position, and measure the distance the spring is stretched from its original equilibrium position."
+        }
+      ],
+      "answer": "A, D",
+      "solution": "Choice A is correct. The option pertaining to the use of a lever can be used to determine the gravitational mass of the object. The weight of the object of unknown mass on one side of the lever is responsible for the system remaining in static equilibrium. Once the net force and location of the center of mass of the system of known masses is determined, one can determine the mass of the object on the other side of the lever.\n\nChoice D is correct. The option pertaining to the use of a vertically hanging spring can be used to determine the gravitational mass of the object. The forces on the hanging object are balanced because the system is in static equilibrium. The force of the spring on the object and the weight of the object are equal. Calculating the force of the spring using Hooke's law will allow the student to calculate the gravitational mass of the object."
+    },
+    {
+      "number": 20,
+      "page": 11,
+      "stem": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u2_26_pq20.png}\n\nThe figure above shows the position of a moon that orbits a planet in an elliptical path. Two specific locations of the moon, position A and position B, are labeled.\n\nIn what direction is the net force exerted on the moon?",
+      "images": [
+        {
+          "file": "ap1_u2_26_pq20.png",
+          "rel": "media/ap1_u2_26_pq20.png",
+          "width": 0.46
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Toward the planet"
+        },
+        {
+          "label": "B",
+          "text": "Toward the center of the ellipse"
+        },
+        {
+          "label": "C",
+          "text": "Away from the center of the ellipse"
+        },
+        {
+          "label": "D",
+          "text": "Parallel to the direction that the moon is moving at any given instant"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The only force exerted on the moon is the gravitational force from the planet. Therefore, the net force exerted on the moon is always directed toward the center of mass of the planet."
+    },
+    {
+      "number": 21,
+      "page": 12,
+      "stem": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u2_26_pq20.png}\n\nAs the moon orbits the planet from position A to position B, is the magnitude of the planet's force due to gravity exerted on the moon constant? Why or why not?",
+      "images": [
+        {
+          "file": "ap1_u2_26_pq20.png",
+          "rel": "media/ap1_u2_26_pq20.png",
+          "width": 0.46
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the masses of the planet and moon remain constant."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the elliptical path that the moon travels around the planet is the same for all revolutions."
+        },
+        {
+          "label": "C",
+          "text": "No, because the tangential speed of the moon is always changing."
+        },
+        {
+          "label": "D",
+          "text": "No, because the moon's distance from the planet is always changing."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. According to Newton's law of universal gravitation, the force due to gravity that object A exerts on object B changes as the distance between the two objects changes. As the two objects separate and the distance between them increases, the force due to gravity decreases. Since the force due to gravity represents the net force that is exerted on the moon from the planet, this decrease in the net force decreases the net centripetal force exerted on the moon."
+    },
+    {
+      "number": 22,
+      "page": 12,
+      "stem": "A 2 kg object is a distance of 10,000,000 m away from the center of Earth, which has a mass of nearly $6 \\times 10^{24}\\ \\mathrm{kg}$. What is the approximate gravitational field strength of Earth's gravitational field at the location of the 2 kg object?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$2\\ \\frac{\\mathrm{N}}{\\mathrm{kg}}$"
+        },
+        {
+          "label": "B",
+          "text": "$4\\ \\frac{\\mathrm{N}}{\\mathrm{kg}}$"
+        },
+        {
+          "label": "C",
+          "text": "$10\\ \\frac{\\mathrm{N}}{\\mathrm{kg}}$"
+        },
+        {
+          "label": "D",
+          "text": "The gravitational field strength is negligible and, therefore, approximately zero."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. An application of the equation for Newton's law of universal gravitation can be used to determine the gravitational field strength at the 2 kg object's location.\n\n$\\left|\\vec{F}_{g}\\right| = G\\frac{m_{1}m_{2}}{r^{2}}$\n\n$\\vec{g} = \\frac{\\vec{F}_{g}}{m}$\n\n$g = G\\frac{M}{r^{2}}$\n\n$g = \\frac{(6.67 \\times 10^{-11}\\ \\mathrm{m^{3}kg^{-1}s^{-2}})(6 \\times 10^{24}\\ \\mathrm{kg})}{(10{,}000{,}000\\ \\mathrm{m})^{2}}$\n\n$g \\approx 4\\ \\frac{\\mathrm{N}}{\\mathrm{kg}}$"
+    },
+    {
+      "number": 23,
+      "page": 13,
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_26_pq23.png}\n\nA space station has a mass $M$ and orbits Earth in a circular orbit at a height above Earth's surface.\n\nA payload of mass $m$, where $m<M$, is delivered to the space station. Soon after, the space station's orbit is adjusted so that it is 50 km farther away from Earth's surface than before. Which of the following best describes the effects of these changes on Earth's gravitational field strength at the space station's new location?",
+      "images": [
+        {
+          "file": "ap1_u2_26_pq23.png",
+          "rel": "media/ap1_u2_26_pq23.png",
+          "width": 0.35
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The increase in mass of the space station has no effect on the field strength, and the increase in orbital radius decreases the field strength."
+        },
+        {
+          "label": "B",
+          "text": "The increase in mass increases the field strength, and the increase in orbital radius decreases the field strength; however, the field strength decreases overall."
+        },
+        {
+          "label": "C",
+          "text": "The increase in mass increases the field strength, and the increase in orbital radius decreases the field strength; however, the field strength increases overall."
+        },
+        {
+          "label": "D",
+          "text": "The field strength is unchanged because there is no gravitational field in space."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Earth's gravitational field, $g=G\\frac{M}{r^{2}}$, is an inverse square relationship. The mass in the equation refers to the mass of Earth, not the mass of the space station. The change in mass of the space station has no effect on the field strength. The radius of the orbit, which is measured from the center of Earth, increases and therefore the gravitational field strength decreases."
+    },
+    {
+      "number": 24,
+      "page": 14,
+      "stem": "\\includegraphics[width=0.58\\linewidth]{media/ap1_u2_26_pq24.png}\n\nA planet travels in an elliptical orbit around its star, as shown above. Which arrow best shows the direction of the net force exerted on the planet?",
+      "images": [
+        {
+          "file": "ap1_u2_26_pq24.png",
+          "rel": "media/ap1_u2_26_pq24.png",
+          "width": 0.58
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The gravitational force between the planet and its sun, which is directed along a line joining the sun and planet, is the only force exerted in this situation. Since Newton's second law is a vector relation, the direction of the planet's acceleration must be in the direction of the net force, in this case, only the gravitational force, which is directed toward the sun from the planet. For the elliptical orbit, there are only two points at which this force would be normal to the path of the planet. At all other points the force would have a component tangent to the path, which would speed up or slow down the planet, as well as a component normal to the path, which would cause the path to curve."
+    },
+    {
+      "number": 25,
+      "page": 15,
+      "stem": "A satellite is a large distance from a planet, and the gravitational force from the planet is the only significant force exerted on the satellite. The satellite begins falling toward the planet, eventually colliding with the surface of the planet. As the satellite falls, which of the following claims is correct about how the force that the planet exerts on the satellite $F_{\\mathrm{ps}}$ changes and how the force that the satellite exerts on the planet $F_{\\mathrm{sp}}$ changes, if at all? What reasoning supports this claim?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{\\mathrm{ps}}$ and $F_{\\mathrm{sp}}$ both increase. The gravitational forces that two objects exert on one another decrease as the separation between the objects increases, and these forces are always equal in magnitude."
+        },
+        {
+          "label": "B",
+          "text": "$F_{\\mathrm{ps}}$ increases while $F_{\\mathrm{sp}}$ remains constant. The gravitational force exerted by a planet on a satellite decreases as the separation between the two objects increases, and the force exerted by the satellite on the planet remains negligibly small."
+        },
+        {
+          "label": "C",
+          "text": "$F_{\\mathrm{ps}}$ remains constant while $F_{\\mathrm{sp}}$ increases. The gravitational force exerted by a planet on a satellite is a constant equal to the weight of the satellite, and the gravitational force exerted by the satellite on the planet decreases as the separation between the two objects increases."
+        },
+        {
+          "label": "D",
+          "text": "$F_{\\mathrm{ps}}$ and $F_{\\mathrm{sp}}$ both remain constant. The gravitational forces that a planet and a satellite exert on one another is a constant equal to the weight of the satellite."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Claim: The force that the planet exerts on the satellite will increase, and the force that the satellite exerts on the planet will increase. Evidence: The satellite moves toward the planet from far away until it hits the planet's surface. The planet's gravity provides the only significant force exerted on the satellite. By Newton's third law, if an object exerts a force on a second object, the second object exerts a force of equal magnitude and opposite direction back on the first object. Reasoning: The force of gravity has an inverse-square dependence on the distance between two objects, decreasing at larger separations and increasing as the objects get closer together. The forces that the two objects exert on each other are always equal in magnitude."
+    },
+    {
+      "number": 26,
+      "page": 16,
+      "stem": "A 10 kg object is near a planet's surface such that the gravitational field strength is $4\\ \\mathrm{N/kg}$. With what force is the planet attracted to the 10 kg object?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$4\\ \\mathrm{N/kg}$"
+        },
+        {
+          "label": "B",
+          "text": "10 N"
+        },
+        {
+          "label": "C",
+          "text": "40 N"
+        },
+        {
+          "label": "D",
+          "text": "100 N"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. By Newton's third law of motion, the force that the planet exerts on the 10 kg is the force that the object exerts on the planet. Therefore, if a determination of the force due to gravity exerted on the 10 kg by the planet is made, it will be the same magnitude of the force that the 10 kg object exerts on the planet. $F_{g}=(10\\ \\mathrm{kg})(4\\ \\mathrm{N/kg})=40\\ \\mathrm{N}$."
+    },
+    {
+      "number": 27,
+      "page": 17,
+      "stem": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u2_26_pq27.png}\n\nA 0.5 kg object is in free fall as it falls downward near the surface of a planet. A graph of the object's velocity as a function of time is shown. What is the force due to gravity exerted on the object by the planet?",
+      "images": [
+        {
+          "file": "ap1_u2_26_pq27.png",
+          "rel": "media/ap1_u2_26_pq27.png",
+          "width": 0.37
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.5 N"
+        },
+        {
+          "label": "B",
+          "text": "1.25 N"
+        },
+        {
+          "label": "C",
+          "text": "2.5 N"
+        },
+        {
+          "label": "D",
+          "text": "5 N"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The slope of a graph of an object's velocity as a function of time represents the acceleration of the object. In this case, the acceleration of the object is the object's acceleration due to gravity. This value also represents the gravitational field strength around the object's location at all times as it falls.\n\n$a_{y}=\\frac{\\Delta v_{y}}{\\Delta t}=\\frac{-30\\ \\mathrm{m/s}-(-5\\ \\mathrm{m/s})}{10\\ \\mathrm{s}-0\\ \\mathrm{s}}=-2.5\\ \\mathrm{m/s^{2}}$, so $g=2.5\\ \\mathrm{N/kg}$.\n\nThe force due to gravity exerted on the object by the planet can now be determined: $F_{g}=mg=(0.5\\ \\mathrm{kg})(2.5\\ \\mathrm{m/s^{2}})=1.25\\ \\mathrm{N}$."
+    },
+    {
+      "number": 28,
+      "page": 18,
+      "stem": "A ball of mass $m$ is found to have a weight $W_{x}$ on Planet X. Which of the following is a correct expression for the gravitational field strength of Planet X?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The gravitational field strength of Planet X is $mg$."
+        },
+        {
+          "label": "B",
+          "text": "The gravitational field strength of Planet X is $W_{x}/m$."
+        },
+        {
+          "label": "C",
+          "text": "The gravitational field strength of Planet X is $9.8\\ \\mathrm{N/kg}$."
+        },
+        {
+          "label": "D",
+          "text": "The gravitational field strength of Planet X is $mW_{x}$."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The force due to gravity can be calculated by multiplying the mass of an object by the strength of the gravitational field $g$ at the object's location with respect to the mass that creates the gravitational field. The gravitational field strength may also be referred to as an object's acceleration due to gravity when the object is allowed to move exclusively under the influence of a gravitational force. Therefore, the gravitational field strength is an object's weight (force due to gravity) divided by the mass of the object under consideration."
+    },
+    {
+      "number": 29,
+      "page": 18,
+      "stem": "A satellite of mass 1000 kg is in a circular orbit around a planet. The centripetal acceleration of the satellite in its orbit is $5\\ \\mathrm{m/s^{2}}$. What is the gravitational force exerted on the satellite by the planet?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0 N"
+        },
+        {
+          "label": "B",
+          "text": "200 N"
+        },
+        {
+          "label": "C",
+          "text": "5000 N"
+        },
+        {
+          "label": "D",
+          "text": "10,000 N"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The centripetal acceleration of the satellite is due to the centripetal force due to gravity that the planet exerts on the satellite. The centripetal acceleration of the object also represents the strength of the gravitational field at the satellite's location. Therefore, the following equation may be used to determine the gravitational force that the planet exerts on the satellite: $F_{g}=mg=(1000\\ \\mathrm{kg})(5\\ \\mathrm{m/s^{2}})=5000\\ \\mathrm{N}$."
+    },
+    {
+      "number": 30,
+      "page": 19,
+      "stem": "An astronaut with mass $M_{A}$ is within a satellite that orbits Earth at a height $H$ above its surface. Earth has a mass $M_{E}$ and radius $R_{E}$. Which of the following is a correct expression for the gravitational force exerted on the astronaut by Earth?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{g}=G\\frac{M_{E}M_{A}}{H^{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "$F_{g}=G\\frac{M_{E}M_{A}}{R_{E}^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$F_{g}=G\\frac{M_{E}M_{A}}{(R_{E}+H)^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$F_{g}=0$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The term in the denominator of Newton's universal law of gravitation is the distance that separates the two masses from their centers. The distance in this option includes the total distance from Earth's center to the astronaut."
+    },
+    {
+      "number": 31,
+      "page": 19,
+      "stem": "Planet X has twice Earth's mass and three times Earth's radius. The magnitude of the gravitational field near Planet X's surface is most nearly",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$2\\ \\mathrm{N/kg}$"
+        },
+        {
+          "label": "B",
+          "text": "$7\\ \\mathrm{N/kg}$"
+        },
+        {
+          "label": "C",
+          "text": "$10\\ \\mathrm{N/kg}$"
+        },
+        {
+          "label": "D",
+          "text": "$20\\ \\mathrm{N/kg}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The gravitational field at the surface of a planet is $g=\\frac{GM}{R^{2}}$. Doubling the mass doubles the field, while tripling the radius divides it by $9$, so $g_{X}=\\frac{2}{9}g_{E}=\\frac{2}{9}(9.8\\ \\mathrm{N/kg})\\approx 2\\ \\mathrm{N/kg}$."
+    },
+    {
+      "number": 32,
+      "page": 20,
+      "stem": "An astronaut performs an experiment near the surface of a moon by releasing an object at rest above a motion detector such that data can be collected about the object's vertical velocity as a function of time. The data are provided in the table. Which of the following graphs most likely represents the shape of the curve of the magnitude of the gravitational field strength near the surface of the moon as a function of time?",
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Time (s)",
+          "Vertical Velocity (m)"
+        ],
+        "rows": [
+          [
+            "0",
+            "0.0"
+          ],
+          [
+            "1",
+            "-4.9"
+          ],
+          [
+            "2",
+            "-10.2"
+          ],
+          [
+            "3",
+            "-15.6"
+          ],
+          [
+            "4",
+            "-19.7"
+          ],
+          [
+            "5",
+            "-24.4"
+          ],
+          [
+            "6",
+            "-30.9"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_26_pq32a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u2_26_pq32b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_26_pq32c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_26_pq32d.png}"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Since the change in velocity per unit of time in the data remains relatively constant within experimental error, the acceleration of the object and thus the gravitational field strength should remain constant as the object falls near the moon's surface."
+    },
+    {
+      "number": 33,
+      "page": 22,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u2_26_pq33.png}\n\nAn object is thrown upward with a speed of 20 m/s near the surface of a planet where the gravitational field strength is a constant magnitude of $6\\ \\mathrm{N/kg}$. The vertical position versus time of the object is shown in the graph. Is the object considered to be in free fall?",
+      "images": [
+        {
+          "file": "ap1_u2_26_pq33.png",
+          "rel": "media/ap1_u2_26_pq33.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the only force exerted on the object is the force due to gravity from the planet."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because any object that falls is considered to be in free fall."
+        },
+        {
+          "label": "C",
+          "text": "No, because the object does not fall with an acceleration of nearly $10\\ \\mathrm{m/s^{2}}$."
+        },
+        {
+          "label": "D",
+          "text": "No, because the object has an acceleration due to gravity that is different from the gravitational field strength of the planet."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Using the correct kinematic equation will show that the acceleration due to gravity for the object is the same as the gravitational field strength.\n\n$y=y_{0}+v_{y0}t+\\frac{1}{2}a_{y}t^{2}=(100\\ \\mathrm{m})+(20\\ \\mathrm{m/s})(10\\ \\mathrm{s})+\\frac{1}{2}(-6\\ \\mathrm{m/s^{2}})(10\\ \\mathrm{s})^{2}=0\\ \\mathrm{m}$\n\nSince the gravitational field strength is the same as the object's acceleration, the only force exerted on the object must be the gravitational force from the planet."
+    },
+    {
+      "number": 34,
+      "page": 23,
+      "stem": "A satellite of mass $m$ orbits a moon of mass $M$ in uniform circular motion with a constant tangential speed of $v$.\n\nThe gravitational field strength at a distance $R$ from the center of moon is $g_{R}$. The satellite is moved to a new circular orbit that is $2R$ from the center of the moon. What is the gravitational field strength of the moon at this new distance?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{g_{R}}{4}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{g_{R}}{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$2g_{R}$"
+        },
+        {
+          "label": "D",
+          "text": "$4g_{R}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. According to the relationship $g=\\frac{GM}{R^{2}}$, if the distance of the satellite's orbit from the center of the moon is doubled, then the gravitational acceleration is one-fourth of the original gravitational field strength."
+    },
+    {
+      "number": 35,
+      "page": 24,
+      "stem": "On the surface of a spherical asteroid, a small object of mass $1\\times10^{-5}\\ \\mathrm{kg}$ and has a weight of $1\\times10^{-10}\\ \\mathrm{N}$ is held above the surface. Which of the following graphs correctly shows the rock's motion if it is dropped from rest near the asteroid's surface? Select two answers.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u2_26_pq35a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u2_26_pq35b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u2_26_pq35c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u2_26_pq35d.png}"
+        }
+      ],
+      "answer": "B, C",
+      "solution": "Correct. The acceleration due to gravity of the object must first be determined, as shown by the application of the following equation: $F_{g}=mg$, so $g=\\frac{F_{g}}{m}=\\frac{1\\times10^{-10}\\ \\mathrm{N}}{1\\times10^{-5}\\ \\mathrm{kg}}=0.00001\\ \\mathrm{m/s^{2}}$. The slope of a velocity versus time graph is the acceleration of the object that is in motion. Therefore, the slope of this graph represents an object with an acceleration of magnitude $0.00001\\ \\mathrm{m/s^{2}}$.\n\nCorrect. The acceleration due to gravity of the object must first be determined, as shown by the application of the following equation: $F_{g}=mg$, so $g=\\frac{F_{g}}{m}=\\frac{1\\times10^{-10}\\ \\mathrm{N}}{1\\times10^{-5}\\ \\mathrm{kg}}=0.00001\\ \\mathrm{m/s^{2}}$. Therefore, this graph shows the correct constant acceleration for the object as it falls."
+    },
+    {
+      "number": 36,
+      "page": 26,
+      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u2_26_pq36.png}\n\nA spaceship travels from a planet to a moon and passes through the three positions $A$, $B$, and $C$, shown above. Position $B$ is midway between the centers of the planet and the moon. The planet has a larger mass than the moon. At which location could the net gravitational force exerted on the spaceship be approximately zero?",
+      "images": [
+        {
+          "file": "ap1_u2_26_pq36.png",
+          "rel": "media/ap1_u2_26_pq36.png",
+          "width": 0.43
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Position $A$"
+        },
+        {
+          "label": "B",
+          "text": "Position $B$"
+        },
+        {
+          "label": "C",
+          "text": "Position $C$"
+        },
+        {
+          "label": "D",
+          "text": "It cannot be determined without knowing the masses of the planet, the moon, and the spaceship, and the exact distance the spaceship is from the planet and the moon."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Newton's law of universal gravitation can be expressed as $\\left|\\vec{F}_{g}\\right|=G\\frac{m_{1}m_{2}}{r^{2}}$. The equation can then be applied to the situation under consideration. $F_{P}=G\\frac{M_{P}M_{\\mathrm{spaceship}}}{r^{2}}$ and $F_{m}=G\\frac{M_{m}M_{\\mathrm{spaceship}}}{r^{2}}$. At the same distance $r$, the planet exerts a greater force $F_{P}$ on the spaceship than the moon does due to the planet's larger mass. But when the spaceship is closer to the moon, the force $F_{m}$ exerted by the moon is stronger due to the smaller distance. Therefore, as the distance from the planet increases, the force from the moon increases, until their strengths become equal."
+    },
+    {
+      "number": 37,
+      "page": 27,
+      "stem": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u2_26_pq37.png}\n\nIdentical spheres are dropped from a height of 100 m above the surfaces of Planet X and Planet Y. The speed of the spheres as a function of time is recorded for each planet in the graph above. Which planet exerts the greater force of gravity on the sphere, and what evidence supports this conclusion?",
+      "images": [
+        {
+          "file": "ap1_u2_26_pq37.png",
+          "rel": "media/ap1_u2_26_pq37.png",
+          "width": 0.48
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Planet X, because its line has the greater area under it."
+        },
+        {
+          "label": "B",
+          "text": "Planet X, because its line has the greater slope."
+        },
+        {
+          "label": "C",
+          "text": "Planet Y, because it falls for the smaller amount of time."
+        },
+        {
+          "label": "D",
+          "text": "Planet Y, because the object's final speed is greater."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The force due to gravity is directly proportional to the acceleration due to gravity, as seen in $F_{g}=mg$. Planet X causes the mass to have the greater acceleration, as seen by the slope of that line being greater."
+    },
+    {
+      "number": 38,
+      "page": 28,
+      "stem": "\\includegraphics[width=0.58\\linewidth]{media/ap1_u2_26_pq38.png}\n\nThe figure shows three cases where two spheres are touching and attract each other with the gravitational force. The radii of the spheres in each case are shown. All of the spheres are made of material with the same density. Which of the following correctly ranks these cases based on the gravitational force between the spheres?",
+      "images": [
+        {
+          "file": "ap1_u2_26_pq38.png",
+          "rel": "media/ap1_u2_26_pq38.png",
+          "width": 0.58
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$(A=B)>C$"
+        },
+        {
+          "label": "B",
+          "text": "$A>C>B$"
+        },
+        {
+          "label": "C",
+          "text": "$B>C>A$"
+        },
+        {
+          "label": "D",
+          "text": "$C>(A=B)$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The planets all have the same density, so the mass of each planet is related to the radius of the planet cubed.\n\n$\\rho=\\frac{M}{V}$\n\n$M=\\rho V$\n\n$M=\\rho\\left(\\frac{4}{3}\\pi R^{3}\\right)$\n\nThe force of gravity between each sphere can be determined.\n\n$F_{g}=\\frac{Gm_{1}m_{2}}{r^{2}}$\n\n$F_{gA}=\\frac{G\\left(\\frac{4}{3}\\pi R^{3}\\right)\\left(\\frac{4}{3}\\pi R^{3}\\right)}{R^{2}}\\propto\\frac{16}{9}R^{4}$\n\n$F_{gB}=\\frac{G\\left(\\frac{4}{3}\\pi(2R)^{3}\\right)\\left(\\frac{4}{3}\\pi(2R)^{3}\\right)}{(2R)^{2}}\\propto\\frac{64}{9}R^{4}$\n\n$F_{gC}=\\frac{G\\left(\\frac{4}{3}\\pi(3R)^{3}\\right)\\left(\\frac{4}{3}\\pi R^{3}\\right)}{(4R)^{2}}\\propto\\frac{27}{9}R^{4}$\n\n$B>C>A$"
+    },
+    {
+      "number": 39,
+      "page": 29,
+      "stem": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u2_26_pq39.png}\n\nAn object is dropped from the top of a building near Earth's surface. After 2 s, a second identical object is dropped from the same building from the same height. After 4 s, the first object strikes the ground. The graph shows the speeds $v$ of both objects as a function of time $t$. What is the approximate acceleration of the center of mass of the two-object system at the moment right before the first object reaches the ground?",
+      "images": [
+        {
+          "file": "ap1_u2_26_pq39.png",
+          "rel": "media/ap1_u2_26_pq39.png",
+          "width": 0.37
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "$5\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$10\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$20\\ \\mathrm{m/s^{2}}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. At the moment before the first object reaches the ground, it has an acceleration of nearly $10\\ \\mathrm{m/s^{2}}$. The second object is also still falling toward the ground with an acceleration of nearly $10\\ \\mathrm{m/s^{2}}$. Since the objects are identical and have the same acceleration, the center of mass of the system of the two objects has an acceleration of nearly $10\\ \\mathrm{m/s^{2}}$."
+    },
+    {
+      "number": 40,
+      "page": 30,
+      "stem": "Two satellites are in circular orbits around Earth. Satellite 1 has mass $m_{0}$ and an orbital radius of $2R_{E}$, where $R_{E}$ is the radius of Earth. Satellite 2 has mass $2m_{0}$ and an orbital radius of $3R_{E}$. Which of the following correctly compares the magnitude $F$ of the force exerted by Earth on each satellite and the speed $v$ of each satellite?",
+      "choice_layout": "table",
+      "table_headers": [
+        "Force",
+        "Speed"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{1}>F_{2}$",
+          "text2": "$v_{1}>v_{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$F_{1}>F_{2}$",
+          "text2": "$v_{2}>v_{1}$"
+        },
+        {
+          "label": "C",
+          "text": "$F_{2}>F_{1}$",
+          "text2": "$v_{1}>v_{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$F_{2}>F_{1}$",
+          "text2": "$v_{2}>v_{1}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The force exerted by Earth on a satellite is $F=\\frac{GmM_{E}}{r^{2}}$, so satellite 1, with half the mass but the smaller orbital radius, experiences the greater force and $F_{1}>F_{2}$. The orbital speed is $v=\\sqrt{\\frac{GM_{E}}{r}}$, which decreases as the orbital radius increases, so $v_{1}>v_{2}$."
+    },
+    {
+      "number": 41,
+      "page": 31,
+      "stem": "Two experiments are performed on an object to determine how much the object resists a change in its state of motion while at rest and while in motion. In the first experiment, the object is pushed with a constant known force along a horizontal surface. There is negligible friction between the surface and the object. A motion sensor is used to measure the speed of the object as it is pushed. In a second experiment, the object is tied to a string and pulled upward with a constant known force, and a motion sensor is used to measure the speed of the object as it is pulled upward. The student uses the data collected from the motion sensor to determine the mass of the object in both experiments. Which of the following classifies the type of mass that was determined in each experiment?",
+      "choice_layout": "table",
+      "table_headers": [
+        "Experiment 1",
+        "Experiment 2"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Gravitational mass",
+          "text2": "Gravitational mass"
+        },
+        {
+          "label": "B",
+          "text": "Inertial mass",
+          "text2": "Gravitational mass"
+        },
+        {
+          "label": "C",
+          "text": "Gravitational mass",
+          "text2": "Inertial mass"
+        },
+        {
+          "label": "D",
+          "text": "Inertial mass",
+          "text2": "Inertial mass"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. An experiment that can be used to determine the acceleration of a mass when there is a net force applied to the object will determine the inertial mass $F_{\\mathrm{net}}=ma$, where $m$ is the inertial mass. An experiment that can be used to the determine the force of gravity on a mass when it is in a gravitational field will determine the gravitational mass $F_{g}=mg$, where $m$ is the gravitational mass."
+    },
+    {
+      "number": 42,
+      "page": 32,
+      "stem": "A 2 kg object is released from rest near the surface of a planet such that its gravitational field is considered to be constant. The mass of the planet is unknown. The object's speed after falling for 3 s is 75 m/s. Air resistance is considered to be negligible. Calculate the weight of the 2 kg object on the planet of unknown mass.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "2 N"
+        },
+        {
+          "label": "B",
+          "text": "25 N"
+        },
+        {
+          "label": "C",
+          "text": "50 N"
+        },
+        {
+          "label": "D",
+          "text": "75 N"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. First the acceleration at which the object falls to the planet's surface must be determined: $\\vec{a}=\\frac{\\Delta\\vec{v}}{\\Delta t}=\\frac{(75-0)\\ \\mathrm{m/s}}{(3-0)\\ \\mathrm{s}}=25\\ \\mathrm{m/s^{2}}$. The equation for weight can then be used to calculate the weight of the 2 kg object: $\\sum\\vec{F}=m\\vec{a}=(2\\ \\mathrm{kg})\\left(25\\ \\mathrm{m/s^{2}}\\right)=50\\ \\mathrm{N}$."
+    },
+    {
+      "number": 43,
+      "page": 32,
+      "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_26_pq43.png}\n\nObjects 1 and 2 have masses $M_{1}$ and $M_{2}$, respectively, where $M_{1}<M_{2}$. The objects are in outer space far away from any other objects, as shown above. Point P is located halfway between their centers. At what location, if any, is the gravitational field due to the two objects equal to zero?",
+      "images": [
+        {
+          "file": "ap1_u2_26_pq43.png",
+          "rel": "media/ap1_u2_26_pq43.png",
+          "width": 0.3
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Somewhere between object 1 and point P"
+        },
+        {
+          "label": "B",
+          "text": "At point P"
+        },
+        {
+          "label": "C",
+          "text": "Somewhere between point P and object 2"
+        },
+        {
+          "label": "D",
+          "text": "The gravitational field due to the two objects is nonzero everywhere."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. For the gravitational field to be zero, the magnitude of the field due to object 1 must be the same as the magnitude of the field due to object 2 (because they will be in opposite directions). The strength of the gravitational field is proportional to the object mass and inversely proportional to the square of the distance from the object. Therefore, the point at which the magnitudes will be equal will be a point closer to object 1 because it has a smaller mass."
+    }
+  ]
+}

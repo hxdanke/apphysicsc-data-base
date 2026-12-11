@@ -1,0 +1,151 @@
+{
+  "course": "ap1",
+  "topic": "2.8",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice2.8",
+    "title": "AP Physics 1 — MCQ Practice 2.8 (Scoring Guide)",
+    "file": "3286276f-9b1d-4d99-8392-0475eb9cc034_18d187b3-47a4-4095-9fd6-be54df5a1679_SG_MCQPractice2.8-20261209-073735-037823a2-2366-405e-9477-c3035a9f42de.pdf",
+    "pages": 3
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "A block of mass 0.5 kg on a horizontal surface is attached to a horizontal spring of negligible mass and spring constant $50\\ \\mathrm{N/m}$. The other end of the spring is attached to a wall, and there is negligible friction between the block and the horizontal surface. When the spring is unstretched, the block is located at $x=0\\ \\mathrm{m}$. The block is then pulled to $x=0.3\\ \\mathrm{m}$ and released from rest so that the block-spring system oscillates between $x=-0.3\\ \\mathrm{m}$ and $x=0.3\\ \\mathrm{m}$. What is the magnitude of the acceleration of the block and the direction of the net force exerted on the block when it is located at $x=0.3\\ \\mathrm{m}$?",
+      "choice_layout": "table",
+      "table_headers": [
+        "Magnitude of Acceleration",
+        "Direction of Net Force"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$30\\ \\mathrm{m/s^{2}}$",
+          "text2": "Positive"
+        },
+        {
+          "label": "B",
+          "text": "$30\\ \\mathrm{m/s^{2}}$",
+          "text2": "Negative"
+        },
+        {
+          "label": "C",
+          "text": "$0\\ \\mathrm{m/s^{2}}$",
+          "text2": "Positive"
+        },
+        {
+          "label": "D",
+          "text": "$0\\ \\mathrm{m/s^{2}}$",
+          "text2": "Negative"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Applying Newton's second law, $\\Sigma F_{x}=ma_{x}$, and the spring exerts a restoring force of magnitude $k|x|$, so $|a_{x}|=\\frac{k|x|}{m}=\\frac{(50\\ \\mathrm{N/m})(0.3\\ \\mathrm{m})}{0.5\\ \\mathrm{kg}}=30\\ \\mathrm{m/s^{2}}$. Because the block is at a positive position, the restoring force exerted on it points in the negative direction, so the block accelerates in the negative direction."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u2_28_pq2.png}\n\nThe graph above shows the force exerted by a spring as a function of the length of the spring. A block on a frictionless table is pushed against the spring that is fastened to a wall. The spring is compressed until its length is 20 cm. The block is then released. Which of the following values is closest to the kinetic energy with which the block leaves the spring?",
+      "images": [
+        {
+          "file": "ap1_u2_28_pq2.png",
+          "rel": "media/ap1_u2_28_pq2.png",
+          "width": 0.42
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$3\\ \\mathrm{J}$"
+        },
+        {
+          "label": "B",
+          "text": "$6\\ \\mathrm{J}$"
+        },
+        {
+          "label": "C",
+          "text": "$12\\ \\mathrm{J}$"
+        },
+        {
+          "label": "D",
+          "text": "$15\\ \\mathrm{J}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The kinetic energy with which the block leaves the spring equals the elastic potential energy that was stored in the spring, which is the area under the force versus length graph between the compressed length of 0.20 m and the spring's natural length. Reading the graph, the force falls from about 60 N at a length of 0.20 m toward zero, and the best-fit line reaches zero force about 0.10 m further along, so the stored energy is roughly $\\frac{1}{2}(60\\ \\mathrm{N})(0.10\\ \\mathrm{m})\\approx 3\\ \\mathrm{J}$."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u2_28_pq3.png}\n\nAn object of mass $m$ is attached to a spring on a frictionless inclined plane that makes an angle $\\theta$ with the horizontal, as shown above. The object is released from rest with the spring in its unstretched position. As the object moves on the plane, its displacement from the unstretched position is $x$.\n\nThe object subsequently oscillates about an equilibrium position at a displacement $x_{0}$ from the unstretched position of the spring. What is the spring constant of the spring?",
+      "images": [
+        {
+          "file": "ap1_u2_28_pq3.png",
+          "rel": "media/ap1_u2_28_pq3.png",
+          "width": 0.31
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{mg}{x_{0}\\cos\\theta}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{mg}{x_{0}\\sin\\theta}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{mg\\tan\\theta}{x_{0}}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{mg\\cos\\theta}{x_{0}}$"
+        },
+        {
+          "label": "E",
+          "text": "$\\frac{mg\\sin\\theta}{x_{0}}$"
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. At the equilibrium position the component of the gravitational force along the incline is balanced by the spring force, so $kx_{0}=mg\\sin\\theta$. Solving for the spring constant gives $k=\\frac{mg\\sin\\theta}{x_{0}}$."
+    },
+    {
+      "number": 4,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u2_28_pq4.png}\n\nA board is hung from two springs, as shown in the figure above, with the board in equilibrium. Each spring has a spring constant of $10{,}000\\ \\mathrm{N/m}$. How far will each spring stretch when a person of mass 50 kg sits on the board and the board again comes to equilibrium?",
+      "images": [
+        {
+          "file": "ap1_u2_28_pq4.png",
+          "rel": "media/ap1_u2_28_pq4.png",
+          "width": 0.29
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{1}{400}\\ \\mathrm{m}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{1}{200}\\ \\mathrm{m}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{1}{40}\\ \\mathrm{m}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{1}{20}\\ \\mathrm{m}$"
+        },
+        {
+          "label": "E",
+          "text": "$\\frac{1}{10}\\ \\mathrm{m}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The two identical springs share the person's weight equally, so each spring supports $\\frac{1}{2}(50\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}})=250\\ \\mathrm{N}$. The stretch of each spring is then $\\Delta x=\\frac{F}{k}=\\frac{250\\ \\mathrm{N}}{10{,}000\\ \\mathrm{N/m}}=0.025\\ \\mathrm{m}=\\frac{1}{40}\\ \\mathrm{m}$."
+    }
+  ]
+}
