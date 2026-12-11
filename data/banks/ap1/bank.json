@@ -15964,6 +15964,1313 @@
    "needs_review": false,
    "stem_blocks": [],
    "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.1-PQ1",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.1",
+   "topic_title": "Scalars and Vectors in One Dimension",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.61\\linewidth]{media/ap1_u1_11_pq1.png}\n\nThe position as a function of time for two objects moving along a straight line is shown in the graph. Which statement is true about the distances the two objects have traveled at time $t_{f}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Object 1 has traveled a greater distance."
+    },
+    {
+     "label": "B",
+     "text": "Object 2 has traveled a greater distance."
+    },
+    {
+     "label": "C",
+     "text": "Both objects have traveled the same distance."
+    },
+    {
+     "label": "D",
+     "text": "The total distance traveled by each object cannot be compared using the graph."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The graph shows the position of each object as a function of time. Object 1 is at the same position at $t_{f}$ as object 2 was at time $t_{A}$, so the two objects have the same displacement. However, object 1 travels a longer distance because it moves backward and then forward again during the time between $t_{A}$ and $t_{f}$.",
+   "images": [
+    {
+     "file": "ap1_u1_11_pq1.png",
+     "rel": "media/ap1_u1_11_pq1.png",
+     "width": 0.61
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.2-PQ1",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.2",
+   "topic_title": "Displacement, Velocity, and Acceleration",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "A person driving a car suddenly applies the brakes. The car takes 4 s to come to rest while traveling 20 m at constant acceleration. Can the speed of the car immediately before the brakes were applied be determined without first determining the car's acceleration?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Yes, by dividing the distance (20 m) by the time (4 s)."
+    },
+    {
+     "label": "B",
+     "text": "Yes, by determining the average speed while braking and doubling it."
+    },
+    {
+     "label": "C",
+     "text": "No, because the acceleration is needed to use standard equations such as $\\Delta x = v_{0}t + \\frac{1}{2}at^{2}$."
+    },
+    {
+     "label": "D",
+     "text": "No, because the fundamental relationship that defines velocity contains acceleration."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. With constant acceleration, the average speed is the average of the initial and final speeds, $v_{\\mathrm{avg}} = \\frac{v_{i} + 0}{2}$. The average speed is $\\frac{20\\ \\mathrm{m}}{4\\ \\mathrm{s}} = 5\\ \\mathrm{m/s}$, so the initial speed is $2(5\\ \\mathrm{m/s}) = 10\\ \\mathrm{m/s}$. The acceleration is not needed.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.2-PQ2",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.2",
+   "topic_title": "Displacement, Velocity, and Acceleration",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u1_12_pq2.png}\n\nThe graph above represents position $x$ versus time $t$ for an object being acted on by a constant force. The average speed during the interval between 1 s and 2 s is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "2 m/s"
+    },
+    {
+     "label": "B",
+     "text": "4 m/s"
+    },
+    {
+     "label": "C",
+     "text": "5 m/s"
+    },
+    {
+     "label": "D",
+     "text": "6 m/s"
+    },
+    {
+     "label": "E",
+     "text": "8 m/s"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. From the graph the object is at about $x = 2.5\\ \\mathrm{m}$ at $t = 1\\ \\mathrm{s}$ and at about $x = 8\\ \\mathrm{m}$ at $t = 2\\ \\mathrm{s}$, so it travels about 5.5 m in 1 s. The average speed is therefore most nearly 6 m/s.",
+   "images": [
+    {
+     "file": "ap1_u1_12_pq2.png",
+     "rel": "media/ap1_u1_12_pq2.png",
+     "width": 0.43
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.2-PQ3",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.2",
+   "topic_title": "Displacement, Velocity, and Acceleration",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "For which of the following motions of an object must the acceleration always be zero?\n\nI. Any motion in a straight line\n\nII. Simple harmonic motion\n\nIII. Any motion in a circle",
+   "choices": [
+    {
+     "label": "A",
+     "text": "I only"
+    },
+    {
+     "label": "B",
+     "text": "II only"
+    },
+    {
+     "label": "C",
+     "text": "III only"
+    },
+    {
+     "label": "D",
+     "text": "Either I or III, but not II"
+    },
+    {
+     "label": "E",
+     "text": "None of these motions guarantees zero acceleration."
+    }
+   ],
+   "answer": "E",
+   "solution": "Correct. An object can move in a straight line while speeding up or slowing down, so motion in a straight line does not require zero acceleration. Simple harmonic motion has a nonzero acceleration directed toward equilibrium, and circular motion has a centripetal acceleration. None of the listed motions guarantees zero acceleration.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.2-PQ4",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.2",
+   "topic_title": "Displacement, Velocity, and Acceleration",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u1_12_pq4.png}\n\nThe motion of a particle along a straight line is represented by the position versus time graph above. At which of the labeled points on the graph is the magnitude of the acceleration of the particle greatest?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "A"
+    },
+    {
+     "label": "B",
+     "text": "B"
+    },
+    {
+     "label": "C",
+     "text": "C"
+    },
+    {
+     "label": "D",
+     "text": "D"
+    },
+    {
+     "label": "E",
+     "text": "E"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The acceleration is the rate at which the velocity changes, which on a position-time graph is the rate at which the slope changes. The slope of the graph changes most abruptly at point C, where the motion turns from a downward slope to a nearly flat one, so the magnitude of the acceleration is greatest there.",
+   "images": [
+    {
+     "file": "ap1_u1_12_pq4.png",
+     "rel": "media/ap1_u1_12_pq4.png",
+     "width": 0.38
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.2-PQ5",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.2",
+   "topic_title": "Displacement, Velocity, and Acceleration",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u1_12_pq5.png}\n\nA block is released from rest and slides down a ramp. The surface of the ramp has three rough sections where the friction between the surface and the block is not negligible, as shown by the shaded regions above. Measuring which of the following will allow for the best estimate of the block's instantaneous acceleration when the block is at the midpoint of the ramp?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The total distance traveled by the block and the total elapsed time"
+    },
+    {
+     "label": "B",
+     "text": "The final speed of the block and the total elapsed time"
+    },
+    {
+     "label": "C",
+     "text": "The distance between points just before and just after the midpoint and the time it takes the block to travel between them"
+    },
+    {
+     "label": "D",
+     "text": "The speed of the block at points just before and just after the midpoint and the time it takes the block to travel between them"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The instantaneous acceleration is the rate of change of velocity. Measuring the speed just before and just after the midpoint gives the change in velocity across a short interval centred on the midpoint, and dividing by the time between those measurements gives the best estimate of the acceleration there.",
+   "images": [
+    {
+     "file": "ap1_u1_12_pq5.png",
+     "rel": "media/ap1_u1_12_pq5.png",
+     "width": 0.34
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.2-PQ6",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.2",
+   "topic_title": "Displacement, Velocity, and Acceleration",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u1_12_pq6.png}\n\nA cart is constrained to move along a straight line. A varying net force along the direction of motion is exerted on the cart. The cart's velocity $v$ as a function of time $t$ is shown in the graph above. The five labeled points divide the graph into four sections.\n\nWhich of the following correctly ranks the magnitude of the average acceleration of the cart during the four sections of the graph?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$a_{CD} > a_{AB} > a_{BC} > a_{DE}$"
+    },
+    {
+     "label": "B",
+     "text": "$a_{BC} > a_{AB} > a_{CD} > a_{DE}$"
+    },
+    {
+     "label": "C",
+     "text": "$a_{AB} > a_{BC} > a_{DE} > a_{CD}$"
+    },
+    {
+     "label": "D",
+     "text": "$a_{CD} > a_{AB} > a_{DE} > a_{BC}$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The magnitude of the average acceleration over each section is the magnitude of the slope of the velocity-time graph in that section. Section CD is the steepest, followed by AB, then DE, and section BC is nearly flat. Therefore $a_{CD} > a_{AB} > a_{DE} > a_{BC}$.",
+   "images": [
+    {
+     "file": "ap1_u1_12_pq6.png",
+     "rel": "media/ap1_u1_12_pq6.png",
+     "width": 0.55
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.3-PQ1",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.3",
+   "topic_title": "Representing Motion",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.74\\linewidth]{media/ap1_u1_13_pq1.png}\n\nCar A is traveling to the right at a constant velocity $v_{A}$. At time $t = 0$, it passes Car B, which is at rest. At the same time ($t = 0$), Car B begins to accelerate with a constant acceleration of magnitude $a_{B}$, as shown in Figure 1. Car B has a velocity of $v_{B}$ when it reaches the same position as Car A at time $t = t_{f}$, as shown in Figure 2. Which of the following, if any, is an expression for the time it takes for Car B to catch up to Car A?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{v_{A}}{a_{B}}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{2v_{A}}{a_{B}}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{2v_{A}^{2}}{a_{B}}$"
+    },
+    {
+     "label": "D",
+     "text": "It cannot be determined without knowing the distance traveled by the cars."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Knowing that the cars are at the same position at $t_{f}$ lets us set their position equations equal. Car A travels at constant velocity, so $x_{A} = v_{A}t_{f}$. Car B starts from rest, so $x_{B} = \\frac{1}{2}a_{B}t_{f}^{2}$. Setting $x_{A} = x_{B}$ gives $v_{A}t_{f} = \\frac{1}{2}a_{B}t_{f}^{2}$, and solving for $t_{f}$ gives $t_{f} = \\frac{2v_{A}}{a_{B}}$.",
+   "images": [
+    {
+     "file": "ap1_u1_13_pq1.png",
+     "rel": "media/ap1_u1_13_pq1.png",
+     "width": 0.74
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.3-PQ2",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.3",
+   "topic_title": "Representing Motion",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u1_13_pq2.png}\n\nA cart moves along a horizontal, one-dimensional track according to the position-time graph shown, where positive position values represent locations to the right of the origin. Which of the following statements correctly describe the cart's instantaneous velocity at time 5 s?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The cart is moving left with speed 1.0 cm/s."
+    },
+    {
+     "label": "B",
+     "text": "The cart is moving right with speed 1.0 cm/s."
+    },
+    {
+     "label": "C",
+     "text": "The cart is moving left with speed 0.5 cm/s."
+    },
+    {
+     "label": "D",
+     "text": "The cart is moving right with speed 0.5 cm/s."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. Velocity is $\\frac{\\Delta x}{\\Delta t}$, the slope of a position-time graph. The slope of the graph is -0.5 cm/s. Since the positive direction is to the right, a negative velocity means motion to the left at 0.5 cm/s.",
+   "images": [
+    {
+     "file": "ap1_u1_13_pq2.png",
+     "rel": "media/ap1_u1_13_pq2.png",
+     "width": 0.53
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.3-PQ3",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.3",
+   "topic_title": "Representing Motion",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=1.00\\linewidth]{media/ap1_u1_13_pq3.png}\n\nThe graphs represent the speed of a ball thrown downward as a function of time near the surface of two planets. Which of the following correctly relates the acceleration $a_{1}$ of the ball near the surface of Planet 1 and the acceleration $a_{2}$ of the ball near the surface of Planet 2?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$a_{1} > a_{2} > 0$"
+    },
+    {
+     "label": "B",
+     "text": "$a_{2} > a_{1} > 0$"
+    },
+    {
+     "label": "C",
+     "text": "$(a_{1} = a_{2}) > 0$"
+    },
+    {
+     "label": "D",
+     "text": "$a_{1} = a_{2} = 0$"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The acceleration is the slope of the speed-time graph, and the slope of the graph for Planet 1 is greater than the slope of the graph for Planet 2. Therefore $a_{1} > a_{2} > 0$.",
+   "images": [
+    {
+     "file": "ap1_u1_13_pq3.png",
+     "rel": "media/ap1_u1_13_pq3.png",
+     "width": 1.0
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.3-PQ4",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.3",
+   "topic_title": "Representing Motion",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.58\\linewidth]{media/ap1_u1_13_pq4.png}\n\nAt time $t = 0$, a car starts from rest and begins to drive along a straight, horizontal track. The graph shown represents the position of the car as a function of time squared. Which of the following statements correctly describes the motion of the car?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The car moves with constant speed, momentarily stops, and then moves again with the same speed."
+    },
+    {
+     "label": "B",
+     "text": "The car is slowing down at a constant rate, then speeds up but at a slower rate."
+    },
+    {
+     "label": "C",
+     "text": "The car moves with constant speed."
+    },
+    {
+     "label": "D",
+     "text": "The car speeds up at a constant rate."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The graph of position versus time squared is a straight line, so position is proportional to the square of time. Since the car starts from rest, this means the car speeds up at a constant rate, that is, with constant acceleration.",
+   "images": [
+    {
+     "file": "ap1_u1_13_pq4.png",
+     "rel": "media/ap1_u1_13_pq4.png",
+     "width": 0.58
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.3-PQ5",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.3",
+   "topic_title": "Representing Motion",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "A car is moving with constant speed $v_{0}$ when a tree falls into the roadway at $t = 0$. It takes the driver a time $T$ to react and apply the brakes. The car then slows with a constant acceleration of magnitude $a$. Which of the following equations correctly expresses the distance $D$ traveled by the car from time $t = 0$ to the instant the car comes to rest?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$D = v_{0}T + \\frac{1}{2}aT^{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$D = \\frac{1}{2}aT^{2} + \\frac{v_{0}^{2}}{2a}$"
+    },
+    {
+     "label": "C",
+     "text": "$D = v_{0}T + \\frac{v_{0}^{2}}{2a}$"
+    },
+    {
+     "label": "D",
+     "text": "$D = v_{0}T + \\frac{1}{2}aT^{2} + \\frac{v_{0}^{2}}{2a}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The first term, $v_{0}T$, is the distance traveled at constant speed during the reaction time. The second term is the distance traveled while braking. It comes from $v^{2} = v_{0}^{2} + 2a(x - x_{0})$ with final speed zero and acceleration $-a$, which gives $\\frac{v_{0}^{2}}{2a}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.3-PQ6",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.3",
+   "topic_title": "Representing Motion",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "A car on a straight track is at position $x_{i}$ and has initial speed $v_{i}$ when it begins to slow down with constant acceleration of magnitude $a$. When the car reaches position $x_{f}$ it has speed $v_{f}$. Which of the following is a correct expression for $x_{f}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{v_{f}^{2} - v_{i}^{2}}{2a} + x_{i}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{v_{i}^{2} - v_{f}^{2}}{2a} + x_{i}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{v_{f}^{2} - v_{i}^{2}}{2a} - x_{i}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{v_{i}^{2} - v_{f}^{2}}{2a} - x_{i}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Starting with $v_{f}^{2} = v_{i}^{2} + 2(-a)(x_{f} - x_{i})$ and solving for $x_{f}$ gives $x_{f} = \\frac{v_{i}^{2} - v_{f}^{2}}{2a} + x_{i}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.3-PQ7",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.3",
+   "topic_title": "Representing Motion",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "An object is dropped from a tall building at time $t = 0\\ \\mathrm{s}$ and reaches the ground at $t = 10\\ \\mathrm{s}$. Which of the following correctly compares the distance $\\Delta x_{0-2}$ traveled by the object between $t = 0\\ \\mathrm{s}$ and $t = 2\\ \\mathrm{s}$, the distance $\\Delta x_{4-6}$ traveled between $t = 4\\ \\mathrm{s}$ and $t = 6\\ \\mathrm{s}$, and the distance $\\Delta x_{8-10}$ traveled between $t = 8\\ \\mathrm{s}$ and $t = 10\\ \\mathrm{s}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\Delta x_{0-2} > \\Delta x_{4-6} > \\Delta x_{8-10}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\Delta x_{0-2} = \\Delta x_{4-6} = \\Delta x_{8-10}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\Delta x_{8-10} > \\Delta x_{4-6} > \\Delta x_{0-2}$"
+    },
+    {
+     "label": "D",
+     "text": "$(\\Delta x_{0-2} = \\Delta x_{8-10}) > \\Delta x_{4-6}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The velocity increases as the object falls, so the average velocity in each successive time interval is larger. Because the displacement equals the average velocity times the elapsed time, the distance traveled increases with each successive interval: $\\Delta x_{8-10} > \\Delta x_{4-6} > \\Delta x_{0-2}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.3-PQ8",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.3",
+   "topic_title": "Representing Motion",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u1_13_pq8.png}\n\nThe graph shows the position $x$ of an object as a function of time $t$ as it moves along the $x$-axis. Which of the following claims about the motion of the object during the time interval shown is correct?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The object is moving with constant speed in the $-x$-direction."
+    },
+    {
+     "label": "B",
+     "text": "The object is moving with constant speed in the $+x$-direction."
+    },
+    {
+     "label": "C",
+     "text": "The velocity and acceleration are both in the $-x$-direction"
+    },
+    {
+     "label": "D",
+     "text": "The velocity is in the $+x$-direction and the acceleration is in the $-x$-direction"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The slope of the position-time graph is the velocity. The position is decreasing with time, so the object moves in the $-x$-direction. The slope is also becoming more negative, so the velocity is changing in the $-x$-direction and the acceleration is negative as well.",
+   "images": [
+    {
+     "file": "ap1_u1_13_pq8.png",
+     "rel": "media/ap1_u1_13_pq8.png",
+     "width": 0.45
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.3-PQ9",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.3",
+   "topic_title": "Representing Motion",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u1_13_pq9.png}\n\nA cart starts from rest and moves to the right along a flat surface. The velocity of the cart as a function of time is represented in the graph. Which of the following quantities are the same for both segment A and segment B of the graph?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Acceleration"
+    },
+    {
+     "label": "B",
+     "text": "Displacement"
+    },
+    {
+     "label": "C",
+     "text": "Elapsed time"
+    },
+    {
+     "label": "D",
+     "text": "Average velocity"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The area between the velocity-time graph and the horizontal axis is the displacement of the cart. The areas under segment A and segment B are equal, so the displacements are the same.",
+   "images": [
+    {
+     "file": "ap1_u1_13_pq9.png",
+     "rel": "media/ap1_u1_13_pq9.png",
+     "width": 0.37
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.4-PQ1",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.4",
+   "topic_title": "Reference Frames and Relative Motion",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.68\\linewidth]{media/ap1_u1_14_pq1.png}\n\nA vertical spring launcher is attached to the top of a block and a ball is placed in the launcher, as shown in the figure. While the block slides at constant speed to the right across a horizontal surface with negligible friction between the block and the surface, the ball is launched upward. When the ball reaches its maximum height, what will be the position of the ball relative to the spring launcher?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Above and to the right of the spring launcher"
+    },
+    {
+     "label": "B",
+     "text": "Directly above the spring launcher"
+    },
+    {
+     "label": "C",
+     "text": "Above and to the left of the spring launcher"
+    },
+    {
+     "label": "D",
+     "text": "The relative position of the ball depends on the horizontal speed of the block."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. While the ball is in the launcher it travels with the launcher and has the same horizontal speed as the block and launcher. There is no net horizontal force on either the ball or the launcher-block system, so the horizontal speed of both does not change. As the ball rises and reaches its maximum height, both the ball and the launcher-block continue forward at the same speed, so the ball is still directly above the launcher.",
+   "images": [
+    {
+     "file": "ap1_u1_14_pq1.png",
+     "rel": "media/ap1_u1_14_pq1.png",
+     "width": 0.68
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.4-PQ2",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.4",
+   "topic_title": "Reference Frames and Relative Motion",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u1_14_pq2.png}\n\nA train is traveling east with constant speed $v_{t}$. Two identical spheres are rolling on the floor of one train car. In the frame of reference of the train, the spheres are moving directly toward each other at one instant with the same speed $v_{p}$ parallel to the train's motion, as shown in the figure above. What is the velocity of the center of mass of the spheres in the frame of reference of the train and in the frame of reference of a person standing at rest alongside the train?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Zero",
+     "text2": "Zero"
+    },
+    {
+     "label": "B",
+     "text": "Zero",
+     "text2": "$v_{t}$ east"
+    },
+    {
+     "label": "C",
+     "text": "$v_{t}$ east",
+     "text2": "$v_{t} + v_{p}$ east"
+    },
+    {
+     "label": "D",
+     "text": "$v_{t} + v_{p}$ east",
+     "text2": "Zero"
+    }
+   ],
+   "answer": "B",
+   "solution": "This option is correct. The spheres are identical and are traveling at the same speed in opposite directions in the frame of reference of the train, so the center of mass of the spheres has zero velocity in that frame. Because the train has velocity $v_{t}$ east in the frame of the person alongside the train, and the center of mass of the spheres is at rest in the frame of the train, the center of mass has velocity $v_{t}$ east in the frame of the person.",
+   "images": [
+    {
+     "file": "ap1_u1_14_pq2.png",
+     "rel": "media/ap1_u1_14_pq2.png",
+     "width": 0.25
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "choice_layout": "table",
+   "table_headers": [
+    "Train",
+    "Person"
+   ]
+  },
+  {
+   "id": "AP1-U1-1.4-PQ3",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.4",
+   "topic_title": "Reference Frames and Relative Motion",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "A student rolls a ball along the floor so that the ball has a speed of 16 m/s. What is the speed of the ball relative to a second student who is running at 6 m/s in the same direction that the ball is rolling?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "6 m/s"
+    },
+    {
+     "label": "B",
+     "text": "10 m/s"
+    },
+    {
+     "label": "C",
+     "text": "16 m/s"
+    },
+    {
+     "label": "D",
+     "text": "22 m/s"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Subtract the running student's velocity from the ball's velocity: $16\\ \\mathrm{m/s} - 6\\ \\mathrm{m/s} = 10\\ \\mathrm{m/s}$ is the ball's velocity as observed by the running student.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.5-PQ1",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.5",
+   "topic_title": "Vectors and Motion in Two Dimensions",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "A ball is thrown with an initial speed of 20 m/s at an angle of $60^{\\circ}$ to the ground. If air resistance is negligible, what is the ball's speed at the instant it reaches its maximum height from the ground?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Zero"
+    },
+    {
+     "label": "B",
+     "text": "10 m/s"
+    },
+    {
+     "label": "C",
+     "text": "14 m/s"
+    },
+    {
+     "label": "D",
+     "text": "17 m/s"
+    },
+    {
+     "label": "E",
+     "text": "20 m/s"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. At maximum height the vertical component of the velocity is zero, so the speed is the horizontal component: $v_{x} = v_{0}\\cos 60^{\\circ} = (20\\ \\mathrm{m/s})(0.50) = 10\\ \\mathrm{m/s}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.5-PQ2",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.5",
+   "topic_title": "Vectors and Motion in Two Dimensions",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "A block is projected up a frictionless plane with an initial speed $v_{0}$. The plane is inclined $30^{\\circ}$ above the horizontal. What is the approximate acceleration of the block at the instant that it reaches its highest point on the inclined plane?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Zero"
+    },
+    {
+     "label": "B",
+     "text": "$5\\ \\mathrm{m/s^{2}}$ down the incline"
+    },
+    {
+     "label": "C",
+     "text": "$10\\ \\mathrm{m/s^{2}}$ down the incline"
+    },
+    {
+     "label": "D",
+     "text": "$10\\ \\mathrm{m/s^{2}}$ up the incline"
+    },
+    {
+     "label": "E",
+     "text": "It cannot be calculated without knowing the value of $v_{0}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. At the highest point the block is instantaneously at rest, but the acceleration is still that due to gravity along the incline: $a = g\\sin 30^{\\circ} = (10\\ \\mathrm{m/s^{2}})(0.50) \\approx 5\\ \\mathrm{m/s^{2}}$ down the incline.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.5-PQ3",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.5",
+   "topic_title": "Vectors and Motion in Two Dimensions",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "A student throws a rock horizontally from the edge of a cliff that is 20 m high. The rock has an initial speed of 10 m/s. If air resistance is negligible, the distance from the base of the cliff to where the rock hits the level ground below the cliff is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "5 m"
+    },
+    {
+     "label": "B",
+     "text": "10 m"
+    },
+    {
+     "label": "C",
+     "text": "20 m"
+    },
+    {
+     "label": "D",
+     "text": "40 m"
+    },
+    {
+     "label": "E",
+     "text": "200 m"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The time to fall 20 m from rest is $t = \\sqrt{2h/g} = \\sqrt{2(20\\ \\mathrm{m})/(10\\ \\mathrm{m/s^{2}})} = 2\\ \\mathrm{s}$. The horizontal distance is $x = v_{x}t = (10\\ \\mathrm{m/s})(2\\ \\mathrm{s}) = 20\\ \\mathrm{m}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.5-PQ4",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.5",
+   "topic_title": "Vectors and Motion in Two Dimensions",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.86\\linewidth]{media/ap1_u1_15_pq4.png}\n\nThe figures above show a small block of mass 0.20 kg on a track in the shape of a circular arc. The block is released from rest at a height $H$ above the floor, as shown in Figure 1. The block slides along the track with negligible friction and leaves it at a height of 0.40 m above the floor and a speed of 3.0 m/s at a $30^{\\circ}$ angle, as shown in Figure 2.\n\nAfter the block leaves the track, what is the block's speed when it reaches the highest point of its motion?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0"
+    },
+    {
+     "label": "B",
+     "text": "1.5 m/s"
+    },
+    {
+     "label": "C",
+     "text": "2.6 m/s"
+    },
+    {
+     "label": "D",
+     "text": "3.0 m/s"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. At the highest point of its motion the vertical component of the velocity is zero, so the speed is the horizontal component of the velocity with which it leaves the track: $v_{x} = v\\cos 30^{\\circ} = (3.0\\ \\mathrm{m/s})(0.87) \\approx 2.6\\ \\mathrm{m/s}$.",
+   "images": [
+    {
+     "file": "ap1_u1_15_pq4.png",
+     "rel": "media/ap1_u1_15_pq4.png",
+     "width": 0.86
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.5-PQ5",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.5",
+   "topic_title": "Vectors and Motion in Two Dimensions",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.52\\linewidth]{media/ap1_u1_15_pq5.png}\n\nA pump provides water to a hose at a constant rate. When the hose is at a height of 2 m above level ground, the stream of water hits the ground a distance of 6 m from the end of the hose, as shown in the figure. If the end of the hose is moved to 4 m above the ground, about how far will the stream travel before hitting the ground?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "3 m"
+    },
+    {
+     "label": "B",
+     "text": "6 m"
+    },
+    {
+     "label": "C",
+     "text": "8.5 m"
+    },
+    {
+     "label": "D",
+     "text": "12 m"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. Because the pump provides water at a constant rate, the speed of the water leaving the hose does not change. The horizontal distance is $x = vt$, and the time of fall is found from the vertical distance: $t = \\sqrt{2y/g}$. Therefore $x = v\\sqrt{2y/10}$. Doubling $y$ multiplies $x$ by $\\sqrt{2}$, and $\\sqrt{2}(6\\ \\mathrm{m}) \\approx 8.5\\ \\mathrm{m}$.",
+   "images": [
+    {
+     "file": "ap1_u1_15_pq5.png",
+     "rel": "media/ap1_u1_15_pq5.png",
+     "width": 0.52
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.5-PQ6",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.5",
+   "topic_title": "Vectors and Motion in Two Dimensions",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.20\\linewidth]{media/ap1_u1_15_pq6.png}\n\nA hollow plastic ball is projected into the air. There is significant air resistance opposing the ball's motion, so the magnitude of the ball's acceleration is not equal to $g$. At time $t$, the ball is moving up and to the right at an angle of $45^{\\circ}$ to the horizontal, as shown above. Which of the following best shows the magnitude $a$ and the direction of the ball's acceleration at time $t$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.11\\linewidth]{media/ap1_u1_15_pq6a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.11\\linewidth]{media/ap1_u1_15_pq6b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.11\\linewidth]{media/ap1_u1_15_pq6c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.11\\linewidth]{media/ap1_u1_15_pq6d.png}"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. At time $t$ the ball moves up and to the right, so air resistance points down and to the left, opposite the velocity. The weight is downward. The sum of these forces, and therefore the acceleration, points downward and slightly to the left with a magnitude greater than $g$.",
+   "images": [
+    {
+     "file": "ap1_u1_15_pq6.png",
+     "rel": "media/ap1_u1_15_pq6.png",
+     "width": 0.2
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.5-PQ7",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.5",
+   "topic_title": "Vectors and Motion in Two Dimensions",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u1_15_pq7.png}\n\nA 2 kg block, starting from rest, slides 20 m down a frictionless inclined plane from X to Y, dropping a vertical distance of 10 m as shown above.\n\nThe magnitude of the net force on the block while it is sliding is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0.1 N"
+    },
+    {
+     "label": "B",
+     "text": "0.4 N"
+    },
+    {
+     "label": "C",
+     "text": "2.5 N"
+    },
+    {
+     "label": "D",
+     "text": "5.0 N"
+    },
+    {
+     "label": "E",
+     "text": "10.0 N"
+    }
+   ],
+   "answer": "E",
+   "solution": "Correct. While sliding, the net force along the incline is $mg\\sin\\theta$, where $\\sin\\theta = \\frac{10\\ \\mathrm{m}}{20\\ \\mathrm{m}} = 0.50$. Thus $F_{\\mathrm{net}} = (2\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}})(0.50) = 10\\ \\mathrm{N}$.",
+   "images": [
+    {
+     "file": "ap1_u1_15_pq7.png",
+     "rel": "media/ap1_u1_15_pq7.png",
+     "width": 0.55
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.5-PQ8",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.5",
+   "topic_title": "Vectors and Motion in Two Dimensions",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u1_15_pq8.png}\n\nA box of mass $m$ is on a rough inclined plane that is at an angle $\\theta$ with the horizontal. A force of magnitude $F$ at an angle $\\Phi$ with the plane is exerted on the block, as shown above. As the block moves up the plane, there is a frictional force between the box and the plane of magnitude $f$. What is the magnitude of the net force acting on the box?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$F\\sin\\Phi - mg\\cos\\theta - f$"
+    },
+    {
+     "label": "B",
+     "text": "$F\\cos(\\Phi + \\theta) + mg\\sin\\theta - f$"
+    },
+    {
+     "label": "C",
+     "text": "$F\\cos\\Phi - mg\\sin\\theta - f$"
+    },
+    {
+     "label": "D",
+     "text": "$F\\cos(\\Phi + \\theta) - mg\\sin\\theta - f$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The component of the applied force along the plane is $F\\cos\\Phi$ up the plane. The component of the weight along the plane is $mg\\sin\\theta$ down the plane, and friction $f$ also acts down the plane. The net force is therefore $F\\cos\\Phi - mg\\sin\\theta - f$.",
+   "images": [
+    {
+     "file": "ap1_u1_15_pq8.png",
+     "rel": "media/ap1_u1_15_pq8.png",
+     "width": 0.28
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.5-PQ9",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.5",
+   "topic_title": "Vectors and Motion in Two Dimensions",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.21\\linewidth]{media/ap1_u1_15_pq9.png}\n\nA stone disk is sliding on frictionless ice to the west with speed $v$, as shown in the figure above. As the disk slides by, a child uses a rubber mallet to hit the disk at point X, exerting a force directly toward the center of the disk. The child hits point X every half second for about 10 s, changing the trajectory of the disk but not causing it to rotate. Which of the following most closely approximates the path of the disk while the child is hitting it?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "A northward linear path \\includegraphics[width=0.02\\linewidth]{media/ap1_u1_15_pq9a.png}"
+    },
+    {
+     "label": "B",
+     "text": "A northwestward linear path \\includegraphics[width=0.08\\linewidth]{media/ap1_u1_15_pq9b.png}"
+    },
+    {
+     "label": "C",
+     "text": "A parabolic path \\includegraphics[width=0.10\\linewidth]{media/ap1_u1_15_pq9c.png}"
+    },
+    {
+     "label": "D",
+     "text": "A circular path \\includegraphics[width=0.11\\linewidth]{media/ap1_u1_15_pq9d.png}"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. Point X is fixed on the disk and the disk does not rotate, so every hit pushes the disk in the same direction relative to the disk — perpendicular to its initial westward velocity. Each hit adds the same southward velocity increment, which is equivalent to a constant acceleration at right angles to the initial motion. The path therefore curves into a parabola.",
+   "images": [
+    {
+     "file": "ap1_u1_15_pq9.png",
+     "rel": "media/ap1_u1_15_pq9.png",
+     "width": 0.21
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U1-1.5-PQ10",
+   "unit": 1,
+   "unit_title": "Kinematics",
+   "topic": "1.5",
+   "topic_title": "Vectors and Motion in Two Dimensions",
+   "number": 10,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u1_15_pq10a.png}\n\nA student wants to launch a toy dart toward a target that hangs from a light string. At time $t = 0$, the dart is launched with an initial speed $v_{0}$ at an angle $\\theta_{0}$ above the horizontal ground. At the instant the dart is launched, the string is cut such that the target begins to fall straight down. The positive horizontal direction is considered to be to the right, and the positive vertical direction is considered to be up.\n\n\\includegraphics[width=0.29\\linewidth]{media/ap1_u1_15_pq10b.png} \\includegraphics[width=0.29\\linewidth]{media/ap1_u1_15_pq10c.png}\n\nFigure 1 shows a displacement-versus-time graph for the dart. Figure 2 shows a displacement-versus-time graph for the target. For both graphs, the component of the displacement is not indicated.\n\nWhich displacement component, horizontal or vertical, is represented by the graph for each object?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Horizontal",
+     "text2": "Horizontal"
+    },
+    {
+     "label": "B",
+     "text": "Vertical",
+     "text2": "Horizontal"
+    },
+    {
+     "label": "C",
+     "text": "Horizontal",
+     "text2": "Vertical"
+    },
+    {
+     "label": "D",
+     "text": "Vertical",
+     "text2": "Vertical"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The dart is launched with an upward initial speed, so the slope at the beginning of its displacement-versus-time graph is steep and positive. Gravity gives the dart a downward acceleration, so the vertical speed decreases and the positive slope becomes less steep until it is zero. Figure 1 shows exactly this behaviour for the dart's vertical displacement. Figure 2 has an initial slope of zero, so the target starts from rest, and the slope then becomes increasingly negative, which is the vertical motion of an object accelerating downward. Both graphs therefore represent the vertical displacement.",
+   "images": [
+    {
+     "file": "ap1_u1_15_pq10a.png",
+     "rel": "media/ap1_u1_15_pq10a.png",
+     "width": 0.48
+    },
+    {
+     "file": "ap1_u1_15_pq10b.png",
+     "rel": "media/ap1_u1_15_pq10b.png",
+     "width": 0.29
+    },
+    {
+     "file": "ap1_u1_15_pq10c.png",
+     "rel": "media/ap1_u1_15_pq10c.png",
+     "width": 0.29
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "choice_layout": "table",
+   "table_headers": [
+    "Dart",
+    "Target"
+   ]
   }
  ]
 }

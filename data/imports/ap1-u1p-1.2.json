@@ -1,0 +1,203 @@
+{
+  "course": "ap1",
+  "topic": "1.2",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice1.2",
+    "title": "AP Physics 1 — MCQ Practice 1.2 (Scoring Guide)",
+    "file": "74edc183-9f2f-414e-9c75-7822eaf6a450_d76d0d04-d212-4719-b082-b2c8818d8cde_SG_MCQPractice1.2-20261209-073210-74b4625d-ecbd-4078-b035-f60eb24cde38.pdf",
+    "pages": 3
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "A person driving a car suddenly applies the brakes. The car takes 4 s to come to rest while traveling 20 m at constant acceleration. Can the speed of the car immediately before the brakes were applied be determined without first determining the car's acceleration?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, by dividing the distance (20 m) by the time (4 s)."
+        },
+        {
+          "label": "B",
+          "text": "Yes, by determining the average speed while braking and doubling it."
+        },
+        {
+          "label": "C",
+          "text": "No, because the acceleration is needed to use standard equations such as $\\Delta x = v_{0}t + \\frac{1}{2}at^{2}$."
+        },
+        {
+          "label": "D",
+          "text": "No, because the fundamental relationship that defines velocity contains acceleration."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. With constant acceleration, the average speed is the average of the initial and final speeds, $v_{\\mathrm{avg}} = \\frac{v_{i} + 0}{2}$. The average speed is $\\frac{20\\ \\mathrm{m}}{4\\ \\mathrm{s}} = 5\\ \\mathrm{m/s}$, so the initial speed is $2(5\\ \\mathrm{m/s}) = 10\\ \\mathrm{m/s}$. The acceleration is not needed."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u1_12_pq2.png}\n\nThe graph above represents position $x$ versus time $t$ for an object being acted on by a constant force. The average speed during the interval between 1 s and 2 s is most nearly",
+      "images": [
+        {
+          "file": "ap1_u1_12_pq2.png",
+          "rel": "media/ap1_u1_12_pq2.png",
+          "width": 0.33
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$2\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "B",
+          "text": "$4\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "C",
+          "text": "$5\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "D",
+          "text": "$6\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "E",
+          "text": "$8\\ \\mathrm{m/s}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. From the graph the object is at about $x = 2.5\\ \\mathrm{m}$ at $t = 1\\ \\mathrm{s}$ and at about $x = 8\\ \\mathrm{m}$ at $t = 2\\ \\mathrm{s}$, so it travels about 5.5 m in 1 s. The average speed is therefore most nearly $6\\ \\mathrm{m/s}$."
+    },
+    {
+      "number": 3,
+      "page": 1,
+      "stem": "For which of the following motions of an object must the acceleration always be zero?\n\nI. Any motion in a straight line\n\nII. Simple harmonic motion\n\nIII. Any motion in a circle",
+      "choices": [
+        {
+          "label": "A",
+          "text": "I only"
+        },
+        {
+          "label": "B",
+          "text": "II only"
+        },
+        {
+          "label": "C",
+          "text": "III only"
+        },
+        {
+          "label": "D",
+          "text": "Either I or III, but not II"
+        },
+        {
+          "label": "E",
+          "text": "None of these motions guarantees zero acceleration."
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. An object can move in a straight line while speeding up or slowing down, so motion in a straight line does not require zero acceleration. Simple harmonic motion has a nonzero acceleration directed toward equilibrium, and circular motion has a centripetal acceleration. None of the listed motions guarantees zero acceleration."
+    },
+    {
+      "number": 4,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u1_12_pq4.png}\n\nThe motion of a particle along a straight line is represented by the position versus time graph above. At which of the labeled points on the graph is the magnitude of the acceleration of the particle greatest?",
+      "images": [
+        {
+          "file": "ap1_u1_12_pq4.png",
+          "rel": "media/ap1_u1_12_pq4.png",
+          "width": 0.38
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        },
+        {
+          "label": "E",
+          "text": "E"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The acceleration is the rate at which the velocity changes, which on a position-time graph is the rate at which the slope changes. The slope of the graph changes most abruptly at point C, where the motion turns from a downward slope to a nearly flat one, so the magnitude of the acceleration is greatest there."
+    },
+    {
+      "number": 5,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u1_12_pq5.png}\n\nA block is released from rest and slides down a ramp. The surface of the ramp has three rough sections where the friction between the surface and the block is not negligible, as shown by the shaded regions above. Measuring which of the following will allow for the best estimate of the block's instantaneous acceleration when the block is at the midpoint of the ramp?",
+      "images": [
+        {
+          "file": "ap1_u1_12_pq5.png",
+          "rel": "media/ap1_u1_12_pq5.png",
+          "width": 0.56
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The total distance traveled by the block and the total elapsed time"
+        },
+        {
+          "label": "B",
+          "text": "The final speed of the block and the total elapsed time"
+        },
+        {
+          "label": "C",
+          "text": "The distance between points just before and just after the midpoint and the time it takes the block to travel between them"
+        },
+        {
+          "label": "D",
+          "text": "The speed of the block at points just before and just after the midpoint and the time it takes the block to travel between them"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The instantaneous acceleration is the rate of change of velocity. Measuring the speed just before and just after the midpoint gives the change in velocity across a short interval centred on the midpoint, and dividing by the time between those measurements gives the best estimate of the acceleration there."
+    },
+    {
+      "number": 6,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u1_12_pq6.png}\n\nA cart is constrained to move along a straight line. A varying net force along the direction of motion is exerted on the cart. The cart's velocity $v$ as a function of time $t$ is shown in the graph above. The five labeled points divide the graph into four sections.\n\nWhich of the following correctly ranks the magnitude of the average acceleration of the cart during the four sections of the graph?",
+      "images": [
+        {
+          "file": "ap1_u1_12_pq6.png",
+          "rel": "media/ap1_u1_12_pq6.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$a_{CD} > a_{AB} > a_{BC} > a_{DE}$"
+        },
+        {
+          "label": "B",
+          "text": "$a_{BC} > a_{AB} > a_{CD} > a_{DE}$"
+        },
+        {
+          "label": "C",
+          "text": "$a_{AB} > a_{BC} > a_{DE} > a_{CD}$"
+        },
+        {
+          "label": "D",
+          "text": "$a_{CD} > a_{AB} > a_{DE} > a_{BC}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The magnitude of the average acceleration over each section is the magnitude of the slope of the velocity-time graph in that section. Section CD is the steepest, followed by AB, then DE, and section BC is nearly flat. Therefore $a_{CD} > a_{AB} > a_{DE} > a_{BC}$."
+    }
+  ]
+}

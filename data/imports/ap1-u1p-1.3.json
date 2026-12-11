@@ -1,0 +1,280 @@
+{
+  "course": "ap1",
+  "topic": "1.3",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice1.3",
+    "title": "AP Physics 1 — MCQ Practice 1.3 (Scoring Guide)",
+    "file": "0b31b2d9-3d95-400c-941e-f273d78db794_2b7dc5ba-d438-4b7d-af41-05cd8626d59c_SG_MCQPractice1.3-20261209-073247-88829161-56b1-4134-93b9-97d0c1a9d3ec.pdf",
+    "pages": 8
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.74\\linewidth]{media/ap1_u1_13_pq1.png}\n\nCar A is traveling to the right at a constant velocity $v_{A}$. At time $t = 0$, it passes Car B, which is at rest. At the same time ($t = 0$), Car B begins to accelerate with a constant acceleration of magnitude $a_{B}$, as shown in Figure 1. Car B has a velocity of $v_{B}$ when it reaches the same position as Car A at time $t = t_{f}$, as shown in Figure 2. Which of the following, if any, is an expression for the time it takes for Car B to catch up to Car A?",
+      "images": [
+        {
+          "file": "ap1_u1_13_pq1.png",
+          "rel": "media/ap1_u1_13_pq1.png",
+          "width": 0.74
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{v_{A}}{a_{B}}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{2v_{A}}{a_{B}}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{2v_{A}^{2}}{a_{B}}$"
+        },
+        {
+          "label": "D",
+          "text": "It cannot be determined without knowing the distance traveled by the cars."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Knowing that the cars are at the same position at $t_{f}$ lets us set their position equations equal. Car A travels at constant velocity, so $x_{A} = v_{A}t_{f}$. Car B starts from rest, so $x_{B} = \\frac{1}{2}a_{B}t_{f}^{2}$. Setting $x_{A} = x_{B}$ gives $v_{A}t_{f} = \\frac{1}{2}a_{B}t_{f}^{2}$, and solving for $t_{f}$ gives $t_{f} = \\frac{2v_{A}}{a_{B}}$."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u1_13_pq2.png}\n\nA cart moves along a horizontal, one-dimensional track according to the position-time graph shown, where positive position values represent locations to the right of the origin. Which of the following statements correctly describe the cart's instantaneous velocity at time 5 s?",
+      "images": [
+        {
+          "file": "ap1_u1_13_pq2.png",
+          "rel": "media/ap1_u1_13_pq2.png",
+          "width": 0.53
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The cart is moving left with speed $1.0\\ \\mathrm{cm/s}$."
+        },
+        {
+          "label": "B",
+          "text": "The cart is moving right with speed $1.0\\ \\mathrm{cm/s}$."
+        },
+        {
+          "label": "C",
+          "text": "The cart is moving left with speed $0.5\\ \\mathrm{cm/s}$."
+        },
+        {
+          "label": "D",
+          "text": "The cart is moving right with speed $0.5\\ \\mathrm{cm/s}$."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Velocity is $\\frac{\\Delta x}{\\Delta t}$, the slope of a position-time graph. The slope of the graph is $-0.5\\ \\mathrm{cm/s}$. Since the positive direction is to the right, a negative velocity means motion to the left at $0.5\\ \\mathrm{cm/s}$."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u1_13_pq3.png}\n\nThe graphs represent the speed of a ball thrown downward as a function of time near the surface of two planets. Which of the following correctly relates the acceleration $a_{1}$ of the ball near the surface of Planet 1 and the acceleration $a_{2}$ of the ball near the surface of Planet 2?",
+      "images": [
+        {
+          "file": "ap1_u1_13_pq3.png",
+          "rel": "media/ap1_u1_13_pq3.png",
+          "width": 0.85
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$a_{1} > a_{2} > 0$"
+        },
+        {
+          "label": "B",
+          "text": "$a_{2} > a_{1} > 0$"
+        },
+        {
+          "label": "C",
+          "text": "$(a_{1} = a_{2}) > 0$"
+        },
+        {
+          "label": "D",
+          "text": "$a_{1} = a_{2} = 0$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The acceleration is the slope of the speed-time graph, and the slope of the graph for Planet 1 is greater than the slope of the graph for Planet 2. Therefore $a_{1} > a_{2} > 0$."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.58\\linewidth]{media/ap1_u1_13_pq4.png}\n\nAt time $t = 0$, a car starts from rest and begins to drive along a straight, horizontal track. The graph shown represents the position of the car as a function of time squared. Which of the following statements correctly describes the motion of the car?",
+      "images": [
+        {
+          "file": "ap1_u1_13_pq4.png",
+          "rel": "media/ap1_u1_13_pq4.png",
+          "width": 0.58
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The car moves with constant speed, momentarily stops, and then moves again with the same speed."
+        },
+        {
+          "label": "B",
+          "text": "The car is slowing down at a constant rate, then speeds up but at a slower rate."
+        },
+        {
+          "label": "C",
+          "text": "The car moves with constant speed."
+        },
+        {
+          "label": "D",
+          "text": "The car speeds up at a constant rate."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The graph of position versus time squared is a straight line, so position is proportional to the square of time. Since the car starts from rest, this means the car speeds up at a constant rate, that is, with constant acceleration."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "A car is moving with constant speed $v_{0}$ when a tree falls into the roadway at $t = 0$. It takes the driver a time $T$ to react and apply the brakes. The car then slows with a constant acceleration of magnitude $a$. Which of the following equations correctly expresses the distance $D$ traveled by the car from time $t = 0$ to the instant the car comes to rest?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$D = v_{0}T + \\frac{1}{2}aT^{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$D = \\frac{1}{2}aT^{2} + \\frac{v_{0}^{2}}{2a}$"
+        },
+        {
+          "label": "C",
+          "text": "$D = v_{0}T + \\frac{v_{0}^{2}}{2a}$"
+        },
+        {
+          "label": "D",
+          "text": "$D = v_{0}T + \\frac{1}{2}aT^{2} + \\frac{v_{0}^{2}}{2a}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The first term, $v_{0}T$, is the distance traveled at constant speed during the reaction time. The second term is the distance traveled while braking. It comes from $v^{2} = v_{0}^{2} + 2a(x - x_{0})$ with final speed zero and acceleration $-a$, which gives $\\frac{v_{0}^{2}}{2a}$."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "A car on a straight track is at position $x_{i}$ and has initial speed $v_{i}$ when it begins to slow down with constant acceleration of magnitude $a$. When the car reaches position $x_{f}$ it has speed $v_{f}$. Which of the following is a correct expression for $x_{f}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{v_{f}^{2} - v_{i}^{2}}{2a} + x_{i}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{v_{i}^{2} - v_{f}^{2}}{2a} + x_{i}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{v_{f}^{2} - v_{i}^{2}}{2a} - x_{i}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{v_{i}^{2} - v_{f}^{2}}{2a} - x_{i}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Starting with $v_{f}^{2} = v_{i}^{2} + 2(-a)(x_{f} - x_{i})$ and solving for $x_{f}$ gives $x_{f} = \\frac{v_{i}^{2} - v_{f}^{2}}{2a} + x_{i}$."
+    },
+    {
+      "number": 7,
+      "page": 6,
+      "stem": "An object is dropped from a tall building at time $t = 0\\ \\mathrm{s}$ and reaches the ground at $t = 10\\ \\mathrm{s}$. Which of the following correctly compares the distance $\\Delta x_{0-2}$ traveled by the object between $t = 0\\ \\mathrm{s}$ and $t = 2\\ \\mathrm{s}$, the distance $\\Delta x_{4-6}$ traveled between $t = 4\\ \\mathrm{s}$ and $t = 6\\ \\mathrm{s}$, and the distance $\\Delta x_{8-10}$ traveled between $t = 8\\ \\mathrm{s}$ and $t = 10\\ \\mathrm{s}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\Delta x_{0-2} > \\Delta x_{4-6} > \\Delta x_{8-10}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\Delta x_{0-2} = \\Delta x_{4-6} = \\Delta x_{8-10}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\Delta x_{8-10} > \\Delta x_{4-6} > \\Delta x_{0-2}$"
+        },
+        {
+          "label": "D",
+          "text": "$(\\Delta x_{0-2} = \\Delta x_{8-10}) > \\Delta x_{4-6}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The velocity increases as the object falls, so the average velocity in each successive time interval is larger. Because the displacement equals the average velocity times the elapsed time, the distance traveled increases with each successive interval: $\\Delta x_{8-10} > \\Delta x_{4-6} > \\Delta x_{0-2}$."
+    },
+    {
+      "number": 8,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u1_13_pq8.png}\n\nThe graph shows the position $x$ of an object as a function of time $t$ as it moves along the $x$-axis. Which of the following claims about the motion of the object during the time interval shown is correct?",
+      "images": [
+        {
+          "file": "ap1_u1_13_pq8.png",
+          "rel": "media/ap1_u1_13_pq8.png",
+          "width": 0.45
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The object is moving with constant speed in the $-x$-direction."
+        },
+        {
+          "label": "B",
+          "text": "The object is moving with constant speed in the $+x$-direction."
+        },
+        {
+          "label": "C",
+          "text": "The velocity and acceleration are both in the $-x$-direction"
+        },
+        {
+          "label": "D",
+          "text": "The velocity is in the $+x$-direction and the acceleration is in the $-x$-direction"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The slope of the position-time graph is the velocity. The position is decreasing with time, so the object moves in the $-x$-direction. The slope is also becoming more negative, so the velocity is changing in the $-x$-direction and the acceleration is negative as well."
+    },
+    {
+      "number": 9,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u1_13_pq9.png}\n\nA cart starts from rest and moves to the right along a flat surface. The velocity of the cart as a function of time is represented in the graph. Which of the following quantities are the same for both segment A and segment B of the graph?",
+      "images": [
+        {
+          "file": "ap1_u1_13_pq9.png",
+          "rel": "media/ap1_u1_13_pq9.png",
+          "width": 0.37
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acceleration"
+        },
+        {
+          "label": "B",
+          "text": "Displacement"
+        },
+        {
+          "label": "C",
+          "text": "Elapsed time"
+        },
+        {
+          "label": "D",
+          "text": "Average velocity"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The area between the velocity-time graph and the horizontal axis is the displacement of the cart. The areas under segment A and segment B are equal, so the displacements are the same."
+    }
+  ]
+}

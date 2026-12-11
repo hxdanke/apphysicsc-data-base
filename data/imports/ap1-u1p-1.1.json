@@ -1,0 +1,45 @@
+{
+  "course": "ap1",
+  "topic": "1.1",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice1.1",
+    "title": "AP Physics 1 — MCQ Practice 1.1 (Scoring Guide)",
+    "file": "153103a3-ad7a-4dcb-89c6-8671a113a333_4daa6929-2e09-46d4-8f7d-84bd028a3ea5_SG_MCQPractice1.1-20261209-073148-a59f3dea-08cf-4039-ab2d-f2e6df7413c0.pdf",
+    "pages": 1
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.61\\linewidth]{media/ap1_u1_11_pq1.png}\n\nThe position as a function of time for two objects moving along a straight line is shown in the graph. Which statement is true about the distances the two objects have traveled at time $t_{f}$?",
+      "images": [
+        {
+          "file": "ap1_u1_11_pq1.png",
+          "rel": "media/ap1_u1_11_pq1.png",
+          "width": 0.61
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Object 1 has traveled a greater distance."
+        },
+        {
+          "label": "B",
+          "text": "Object 2 has traveled a greater distance."
+        },
+        {
+          "label": "C",
+          "text": "Both objects have traveled the same distance."
+        },
+        {
+          "label": "D",
+          "text": "The total distance traveled by each object cannot be compared using the graph."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The graph shows the position of each object as a function of time. Object 1 is at the same position at $t_{f}$ as object 2 was at time $t_{A}$, so the two objects have the same displacement. However, object 1 travels a longer distance because it moves backward and then forward again during the time between $t_{A}$ and $t_{f}$."
+    }
+  ]
+}

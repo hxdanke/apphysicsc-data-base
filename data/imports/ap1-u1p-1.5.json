@@ -1,0 +1,347 @@
+{
+  "course": "ap1",
+  "topic": "1.5",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice1.5",
+    "title": "AP Physics 1 — MCQ Practice 1.5 (Scoring Guide)",
+    "file": "f2fa39fc-b266-4d2a-9469-f8677b1bccdd_4d91cc85-0e5c-460d-9b06-52876c8b9933_SG_MCQPractice1.5-20261209-073335-dfd86b9a-ad5c-4878-8b2c-1ca75891d1d6.pdf",
+    "pages": 8
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "A ball is thrown with an initial speed of $20\\ \\mathrm{m/s}$ at an angle of $60^{\\circ}$ to the ground. If air resistance is negligible, what is the ball's speed at the instant it reaches its maximum height from the ground?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero"
+        },
+        {
+          "label": "B",
+          "text": "$10\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "C",
+          "text": "$14\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "D",
+          "text": "$17\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "E",
+          "text": "$20\\ \\mathrm{m/s}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. At maximum height the vertical component of the velocity is zero, so the speed is the horizontal component: $v_{x} = v_{0}\\cos 60^{\\circ} = (20\\ \\mathrm{m/s})(0.50) = 10\\ \\mathrm{m/s}$."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "A block is projected up a frictionless plane with an initial speed $v_{0}$. The plane is inclined $30^{\\circ}$ above the horizontal. What is the approximate acceleration of the block at the instant that it reaches its highest point on the inclined plane?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero"
+        },
+        {
+          "label": "B",
+          "text": "$5\\ \\mathrm{m/s^{2}}$ down the incline"
+        },
+        {
+          "label": "C",
+          "text": "$10\\ \\mathrm{m/s^{2}}$ down the incline"
+        },
+        {
+          "label": "D",
+          "text": "$10\\ \\mathrm{m/s^{2}}$ up the incline"
+        },
+        {
+          "label": "E",
+          "text": "It cannot be calculated without knowing the value of $v_{0}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. At the highest point the block is instantaneously at rest, but the acceleration is still that due to gravity along the incline: $a = g\\sin 30^{\\circ} = (10\\ \\mathrm{m/s^{2}})(0.50) \\approx 5\\ \\mathrm{m/s^{2}}$ down the incline."
+    },
+    {
+      "number": 3,
+      "page": 1,
+      "stem": "A student throws a rock horizontally from the edge of a cliff that is 20 m high. The rock has an initial speed of $10\\ \\mathrm{m/s}$. If air resistance is negligible, the distance from the base of the cliff to where the rock hits the level ground below the cliff is most nearly",
+      "choices": [
+        {
+          "label": "A",
+          "text": "5 m"
+        },
+        {
+          "label": "B",
+          "text": "10 m"
+        },
+        {
+          "label": "C",
+          "text": "20 m"
+        },
+        {
+          "label": "D",
+          "text": "40 m"
+        },
+        {
+          "label": "E",
+          "text": "200 m"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The time to fall 20 m from rest is $t = \\sqrt{2h/g} = \\sqrt{2(20\\ \\mathrm{m})/(10\\ \\mathrm{m/s^{2}})} = 2\\ \\mathrm{s}$. The horizontal distance is $x = v_{x}t = (10\\ \\mathrm{m/s})(2\\ \\mathrm{s}) = 20\\ \\mathrm{m}$."
+    },
+    {
+      "number": 4,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u1_15_pq4.png}\n\nThe figures above show a small block of mass 0.20 kg on a track in the shape of a circular arc. The block is released from rest at a height $H$ above the floor, as shown in Figure 1. The block slides along the track with negligible friction and leaves it at a height of 0.40 m above the floor and a speed of $3.0\\ \\mathrm{m/s}$ at a $30^{\\circ}$ angle, as shown in Figure 2.\n\nAfter the block leaves the track, what is the block's speed when it reaches the highest point of its motion?",
+      "images": [
+        {
+          "file": "ap1_u1_15_pq4.png",
+          "rel": "media/ap1_u1_15_pq4.png",
+          "width": 0.85
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "$1.5\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "C",
+          "text": "$2.6\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "D",
+          "text": "$3.0\\ \\mathrm{m/s}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. At the highest point of its motion the vertical component of the velocity is zero, so the speed is the horizontal component of the velocity with which it leaves the track: $v_{x} = v\\cos 30^{\\circ} = (3.0\\ \\mathrm{m/s})(0.87) \\approx 2.6\\ \\mathrm{m/s}$."
+    },
+    {
+      "number": 5,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.52\\linewidth]{media/ap1_u1_15_pq5.png}\n\nA pump provides water to a hose at a constant rate. When the hose is at a height of 2 m above level ground, the stream of water hits the ground a distance of 6 m from the end of the hose, as shown in the figure. If the end of the hose is moved to 4 m above the ground, about how far will the stream travel before hitting the ground?",
+      "images": [
+        {
+          "file": "ap1_u1_15_pq5.png",
+          "rel": "media/ap1_u1_15_pq5.png",
+          "width": 0.52
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "3 m"
+        },
+        {
+          "label": "B",
+          "text": "6 m"
+        },
+        {
+          "label": "C",
+          "text": "8.5 m"
+        },
+        {
+          "label": "D",
+          "text": "12 m"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Because the pump provides water at a constant rate, the speed of the water leaving the hose does not change. The horizontal distance is $x = vt$, and the time of fall is found from the vertical distance: $t = \\sqrt{2y/g}$. Therefore $x = v\\sqrt{2y/10}$. Doubling $y$ multiplies $x$ by $\\sqrt{2}$, and $\\sqrt{2}(6\\ \\mathrm{m}) \\approx 8.5\\ \\mathrm{m}$."
+    },
+    {
+      "number": 6,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.20\\linewidth]{media/ap1_u1_15_pq6.png}\n\nA hollow plastic ball is projected into the air. There is significant air resistance opposing the ball's motion, so the magnitude of the ball's acceleration is not equal to $g$. At time $t$, the ball is moving up and to the right at an angle of $45^{\\circ}$ to the horizontal, as shown above. Which of the following best shows the magnitude $a$ and the direction of the ball's acceleration at time $t$?",
+      "images": [
+        {
+          "file": "ap1_u1_15_pq6.png",
+          "rel": "media/ap1_u1_15_pq6.png",
+          "width": 0.2
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.11\\linewidth]{media/ap1_u1_15_pq6a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.11\\linewidth]{media/ap1_u1_15_pq6b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.11\\linewidth]{media/ap1_u1_15_pq6c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.11\\linewidth]{media/ap1_u1_15_pq6d.png}"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. At time $t$ the ball moves up and to the right, so air resistance points down and to the left, opposite the velocity. The weight is downward. The sum of these forces, and therefore the acceleration, points downward and slightly to the left with a magnitude greater than $g$."
+    },
+    {
+      "number": 7,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u1_15_pq7.png}\n\nA 2 kg block, starting from rest, slides 20 m down a frictionless inclined plane from X to Y, dropping a vertical distance of 10 m as shown above.\n\nThe magnitude of the net force on the block while it is sliding is most nearly",
+      "images": [
+        {
+          "file": "ap1_u1_15_pq7.png",
+          "rel": "media/ap1_u1_15_pq7.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.1 N"
+        },
+        {
+          "label": "B",
+          "text": "0.4 N"
+        },
+        {
+          "label": "C",
+          "text": "2.5 N"
+        },
+        {
+          "label": "D",
+          "text": "5.0 N"
+        },
+        {
+          "label": "E",
+          "text": "10.0 N"
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. While sliding, the net force along the incline is $mg\\sin\\theta$, where $\\sin\\theta = \\frac{10\\ \\mathrm{m}}{20\\ \\mathrm{m}} = 0.50$. Thus $F_{\\mathrm{net}} = (2\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}})(0.50) = 10\\ \\mathrm{N}$."
+    },
+    {
+      "number": 8,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u1_15_pq8.png}\n\nA box of mass $m$ is on a rough inclined plane that is at an angle $\\theta$ with the horizontal. A force of magnitude $F$ at an angle $\\Phi$ with the plane is exerted on the block, as shown above. As the block moves up the plane, there is a frictional force between the box and the plane of magnitude $f$. What is the magnitude of the net force acting on the box?",
+      "images": [
+        {
+          "file": "ap1_u1_15_pq8.png",
+          "rel": "media/ap1_u1_15_pq8.png",
+          "width": 0.28
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F\\sin\\Phi - mg\\cos\\theta - f$"
+        },
+        {
+          "label": "B",
+          "text": "$F\\cos(\\Phi + \\theta) + mg\\sin\\theta - f$"
+        },
+        {
+          "label": "C",
+          "text": "$F\\cos\\Phi - mg\\sin\\theta - f$"
+        },
+        {
+          "label": "D",
+          "text": "$F\\cos(\\Phi + \\theta) - mg\\sin\\theta - f$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The component of the applied force along the plane is $F\\cos\\Phi$ up the plane. The component of the weight along the plane is $mg\\sin\\theta$ down the plane, and friction $f$ also acts down the plane. The net force is therefore $F\\cos\\Phi - mg\\sin\\theta - f$."
+    },
+    {
+      "number": 9,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.21\\linewidth]{media/ap1_u1_15_pq9.png}\n\nA stone disk is sliding on frictionless ice to the west with speed $v$, as shown in the figure above. As the disk slides by, a child uses a rubber mallet to hit the disk at point X, exerting a force directly toward the center of the disk. The child hits point X every half second for about 10 s, changing the trajectory of the disk but not causing it to rotate. Which of the following most closely approximates the path of the disk while the child is hitting it?",
+      "images": [
+        {
+          "file": "ap1_u1_15_pq9.png",
+          "rel": "media/ap1_u1_15_pq9.png",
+          "width": 0.21
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "A northward linear path \\includegraphics[width=0.03\\linewidth]{media/ap1_u1_15_pq9a.png}"
+        },
+        {
+          "label": "B",
+          "text": "A northwestward linear path \\includegraphics[width=0.12\\linewidth]{media/ap1_u1_15_pq9b.png}"
+        },
+        {
+          "label": "C",
+          "text": "A parabolic path \\includegraphics[width=0.14\\linewidth]{media/ap1_u1_15_pq9c.png}"
+        },
+        {
+          "label": "D",
+          "text": "A circular path \\includegraphics[width=0.16\\linewidth]{media/ap1_u1_15_pq9d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Point X is fixed on the disk and the disk does not rotate, so every hit pushes the disk in the same direction relative to the disk — perpendicular to its initial westward velocity. Each hit adds the same southward velocity increment, which is equivalent to a constant acceleration at right angles to the initial motion. The path therefore curves into a parabola."
+    },
+    {
+      "number": 10,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u1_15_pq10a.png}\n\nA student wants to launch a toy dart toward a target that hangs from a light string. At time $t = 0$, the dart is launched with an initial speed $v_{0}$ at an angle $\\theta_{0}$ above the horizontal ground. At the instant the dart is launched, the string is cut such that the target begins to fall straight down. The positive horizontal direction is considered to be to the right, and the positive vertical direction is considered to be up.\n\n\\includegraphics[width=0.29\\linewidth]{media/ap1_u1_15_pq10b.png} \\includegraphics[width=0.29\\linewidth]{media/ap1_u1_15_pq10c.png}\n\nFigure 1 shows a displacement-versus-time graph for the dart. Figure 2 shows a displacement-versus-time graph for the target. For both graphs, the component of the displacement is not indicated.\n\nWhich displacement component, horizontal or vertical, is represented by the graph for each object?",
+      "images": [
+        {
+          "file": "ap1_u1_15_pq10a.png",
+          "rel": "media/ap1_u1_15_pq10a.png",
+          "width": 0.48
+        },
+        {
+          "file": "ap1_u1_15_pq10b.png",
+          "rel": "media/ap1_u1_15_pq10b.png",
+          "width": 0.29
+        },
+        {
+          "file": "ap1_u1_15_pq10c.png",
+          "rel": "media/ap1_u1_15_pq10c.png",
+          "width": 0.29
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Dart",
+        "Target"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Horizontal",
+          "text2": "Horizontal"
+        },
+        {
+          "label": "B",
+          "text": "Vertical",
+          "text2": "Horizontal"
+        },
+        {
+          "label": "C",
+          "text": "Horizontal",
+          "text2": "Vertical"
+        },
+        {
+          "label": "D",
+          "text": "Vertical",
+          "text2": "Vertical"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The dart is launched with an upward initial speed, so the slope at the beginning of its displacement-versus-time graph is steep and positive. Gravity gives the dart a downward acceleration, so the vertical speed decreases and the positive slope becomes less steep until it is zero. Figure 1 shows exactly this behaviour for the dart's vertical displacement. Figure 2 has an initial slope of zero, so the target starts from rest, and the slope then becomes increasingly negative, which is the vertical motion of an object accelerating downward. Both graphs therefore represent the vertical displacement."
+    }
+  ]
+}

@@ -87,7 +87,10 @@ def build_entry(payload: dict, question: dict, course, unit: int,
     if unknown:
         raise SystemExit(f"Q{number}: unknown field(s) {sorted(unknown)}")
 
-    qid = f"{course.id_prefix}-U{unit}-{topic}-Q{number}"
+    # A practice-question import shares a topic with its topic questions, so it
+    # needs its own id prefix to avoid replacing them.
+    infix = "PQ" if (payload.get("tag") or "").strip() == "Practice Questions" else "Q"
+    qid = f"{course.id_prefix}-U{unit}-{topic}-{infix}{number}"
     entry = bank_mod.blank_question(qid, unit, topic)
     entry["unit_title"] = unit_title
     entry["topic_title"] = topic_title

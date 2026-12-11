@@ -1,0 +1,111 @@
+{
+  "course": "ap1",
+  "topic": "1.4",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice1.4",
+    "title": "AP Physics 1 — MCQ Practice 1.4 (Scoring Guide)",
+    "file": "1136c19d-ba76-496c-a496-660ea00b1b97_e83e4ce6-23fa-45e3-9398-2c5046506015_SG_MCQPractice1.4-20261209-073308-cfd4ce26-ea5d-4dfa-8f67-d32c474936e1.pdf",
+    "pages": 3
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.68\\linewidth]{media/ap1_u1_14_pq1.png}\n\nA vertical spring launcher is attached to the top of a block and a ball is placed in the launcher, as shown in the figure. While the block slides at constant speed to the right across a horizontal surface with negligible friction between the block and the surface, the ball is launched upward. When the ball reaches its maximum height, what will be the position of the ball relative to the spring launcher?",
+      "images": [
+        {
+          "file": "ap1_u1_14_pq1.png",
+          "rel": "media/ap1_u1_14_pq1.png",
+          "width": 0.68
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Above and to the right of the spring launcher"
+        },
+        {
+          "label": "B",
+          "text": "Directly above the spring launcher"
+        },
+        {
+          "label": "C",
+          "text": "Above and to the left of the spring launcher"
+        },
+        {
+          "label": "D",
+          "text": "The relative position of the ball depends on the horizontal speed of the block."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. While the ball is in the launcher it travels with the launcher and has the same horizontal speed as the block and launcher. There is no net horizontal force on either the ball or the launcher-block system, so the horizontal speed of both does not change. As the ball rises and reaches its maximum height, both the ball and the launcher-block continue forward at the same speed, so the ball is still directly above the launcher."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u1_14_pq2.png}\n\nA train is traveling east with constant speed $v_{t}$. Two identical spheres are rolling on the floor of one train car. In the frame of reference of the train, the spheres are moving directly toward each other at one instant with the same speed $v_{p}$ parallel to the train's motion, as shown in the figure above. What is the velocity of the center of mass of the spheres in the frame of reference of the train and in the frame of reference of a person standing at rest alongside the train?",
+      "images": [
+        {
+          "file": "ap1_u1_14_pq2.png",
+          "rel": "media/ap1_u1_14_pq2.png",
+          "width": 0.25
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Train",
+        "Person"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero",
+          "text2": "Zero"
+        },
+        {
+          "label": "B",
+          "text": "Zero",
+          "text2": "$v_{t}$ east"
+        },
+        {
+          "label": "C",
+          "text": "$v_{t}$ east",
+          "text2": "$v_{t} + v_{p}$ east"
+        },
+        {
+          "label": "D",
+          "text": "$v_{t} + v_{p}$ east",
+          "text2": "Zero"
+        }
+      ],
+      "answer": "B",
+      "solution": "This option is correct. The spheres are identical and are traveling at the same speed in opposite directions in the frame of reference of the train, so the center of mass of the spheres has zero velocity in that frame. Because the train has velocity $v_{t}$ east in the frame of the person alongside the train, and the center of mass of the spheres is at rest in the frame of the train, the center of mass has velocity $v_{t}$ east in the frame of the person."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "A student rolls a ball along the floor so that the ball has a speed of $16\\ \\mathrm{m/s}$. What is the speed of the ball relative to a second student who is running at $6\\ \\mathrm{m/s}$ in the same direction that the ball is rolling?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$6\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "B",
+          "text": "$10\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "C",
+          "text": "$16\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "D",
+          "text": "$22\\ \\mathrm{m/s}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Subtract the running student's velocity from the ball's velocity: $16\\ \\mathrm{m/s} - 6\\ \\mathrm{m/s} = 10\\ \\mathrm{m/s}$ is the ball's velocity as observed by the running student."
+    }
+  ]
+}
