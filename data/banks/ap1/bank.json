@@ -12884,6 +12884,1501 @@
    "needs_review": false,
    "stem_blocks": [],
    "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.1-Q1",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.1",
+   "topic_title": "Defining Simple Harmonic Motion (SHM)",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u7_71_q1.png}\n\nThe figure shows a graph of acceleration $a_{x}$ as a function of position $x$ for an object moving along the $x$-axis. Is the graph shown consistent with simple harmonic motion? Why or why not?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Yes, because the magnitude of the acceleration is proportional to the displacement from equilibrium and its direction is opposite that of the displacement."
+    },
+    {
+     "label": "B",
+     "text": "Yes, because the graph is linear and passes through the origin."
+    },
+    {
+     "label": "C",
+     "text": "No, because the acceleration is negative when the displacement from equilibrium is positive, and positive when the displacement is negative."
+    },
+    {
+     "label": "D",
+     "text": "No, because the acceleration is always decreasing with increasing position."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. Simple harmonic motion requires a restoring force that is proportional to the displacement from equilibrium and is directed opposite the displacement. Because acceleration is proportional to force, the same requirement holds for the acceleration.",
+   "images": [
+    {
+     "file": "ap1_u7_71_q1.png",
+     "rel": "media/ap1_u7_71_q1.png",
+     "width": 0.33
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.1-Q2",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.1",
+   "topic_title": "Defining Simple Harmonic Motion (SHM)",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u7_71_q2.png}\n\nA cart is attached to a horizontal spring and pulled back from its equilibrium position, which is indicated by the dashed line, to Point A, as shown. When the cart is released from rest, it moves through Point B, then continues to undergo simple harmonic motion. If, instead of being released from rest, the cart is given a push to the left at Point A, which of the following claims about the motion of the cart is correct?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The spring will exert a force with a greater magnitude on the cart at Point B than in the first scenario."
+    },
+    {
+     "label": "B",
+     "text": "The spring will exert a force with a smaller magnitude on the cart at Point B than in the first scenario."
+    },
+    {
+     "label": "C",
+     "text": "The cart will have the same acceleration at Point B as it did in the first scenario."
+    },
+    {
+     "label": "D",
+     "text": "The cart will reach equilibrium at a different position than in the first scenario."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. At that point, the displacement of the cart from equilibrium is the same. Therefore, the force exerted by the spring, and thus the acceleration of the cart, will be the same.",
+   "images": [
+    {
+     "file": "ap1_u7_71_q2.png",
+     "rel": "media/ap1_u7_71_q2.png",
+     "width": 0.45
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.1-Q3",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.1",
+   "topic_title": "Defining Simple Harmonic Motion (SHM)",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.63\\linewidth]{media/ap1_u7_71_q3.png}\n\nA block of mass 2.0 kg on a horizontal surface is attached to one end of a spring with spring constant 30 N/m, as shown in Figure 1. The other end of the spring is attached to a wall. There is negligible friction between the block and the surface. The block is displaced a distance 0.1 m from equilibrium as shown in Figure 2, and released from rest, after which the block undergoes simple harmonic motion. The magnitude of the maximum acceleration of the block is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$10\\ \\mathrm{m/s^{2}}$"
+    },
+    {
+     "label": "B",
+     "text": "$6.0\\ \\mathrm{m/s^{2}}$"
+    },
+    {
+     "label": "C",
+     "text": "$3.0\\ \\mathrm{m/s^{2}}$"
+    },
+    {
+     "label": "D",
+     "text": "$1.5\\ \\mathrm{m/s^{2}}$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. Applying Newton's second law yields\n\n$ma_{x} = -k\\Delta x$\n\n$|a_{x}| = \\frac{k\\Delta x}{m} = \\frac{(30\\ \\mathrm{N/m})(0.10\\ \\mathrm{m})}{2.0\\ \\mathrm{kg}} = 1.5\\ \\mathrm{m/s^{2}}$.",
+   "images": [
+    {
+     "file": "ap1_u7_71_q3.png",
+     "rel": "media/ap1_u7_71_q3.png",
+     "width": 0.63
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.1-Q4",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.1",
+   "topic_title": "Defining Simple Harmonic Motion (SHM)",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "One end of a horizontal spring with spring constant 100 N/m is attached to a block of mass 0.50 kg, and the other end is attached to a wall. The block can slide with negligible friction along the $x$-axis on a horizontal surface. When the block is at position $x = 0.75\\ \\mathrm{m}$, the spring is at its unstretched length. From which of the following positions can the block be released and have a maximum acceleration with magnitude $20\\ \\mathrm{m/s^{2}}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0.10 m"
+    },
+    {
+     "label": "B",
+     "text": "0.20 m"
+    },
+    {
+     "label": "C",
+     "text": "0.65 m"
+    },
+    {
+     "label": "D",
+     "text": "0.95 m"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The acceleration is related to the displacement by $ma_{x} = -k\\Delta x$. Solving for displacement and substituting values yields\n\n$m|a_{x}| = k\\Delta x$\n\n$\\Delta x = \\frac{m|a_{x}|}{k} = \\frac{(0.50\\ \\mathrm{kg})(20\\ \\mathrm{m/s^{2}})}{100\\ \\mathrm{N/m}} = 0.10\\ \\mathrm{m}$.\n\nBecause $\\Delta x$ represents displacement from equilibrium and the block is at equilibrium at position $x = 0.75\\ \\mathrm{m}$, the block could be released at either $x = 0.65\\ \\mathrm{m}$ or $x = 0.85\\ \\mathrm{m}$ and have maximum acceleration with magnitude $20\\ \\mathrm{m/s^{2}}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.1-Q5",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.1",
+   "topic_title": "Defining Simple Harmonic Motion (SHM)",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "A block of mass 0.40 kg attached to a horizontal spring is undergoing simple harmonic motion along a horizontal surface. The maximum acceleration of the block has a magnitude of $1.5\\ \\mathrm{m/s^{2}}$ and occurs when the block is displaced by a distance of 0.20 m from its equilibrium position. The spring constant of the spring is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0.12 N/m"
+    },
+    {
+     "label": "B",
+     "text": "0.60 N/m"
+    },
+    {
+     "label": "C",
+     "text": "3.0 N/m"
+    },
+    {
+     "label": "D",
+     "text": "7.5 N/m"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The relationship between the acceleration, the mass of the block, the spring constant, and the displacement is $ma_{x} = -k\\Delta x$. Solving for the spring constant yields $k = \\frac{m|a_{x}|}{|\\Delta x|} = \\frac{(0.40\\ \\mathrm{kg})(1.5\\ \\mathrm{m/s^{2}})}{0.20\\ \\mathrm{m}} = 3.0\\ \\mathrm{N/m}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.1-Q6",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.1",
+   "topic_title": "Defining Simple Harmonic Motion (SHM)",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "A block attached to a horizontal spring undergoes simple harmonic motion along a horizontal surface. When the block is at its maximum displacement, the force exerted on the block by the spring has magnitude $F_{A}$, and when the block is at its equilibrium position, the force exerted on the block by the spring has magnitude $F_{\\mathrm{eq}}$. Which of the following correctly compares $F_{A}$ and $F_{\\mathrm{eq}}$, and provides a valid justification?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$F_{A} = F_{\\mathrm{eq}}$ because the force is zero when the block is at its equilibrium position and when it is at its maximum displacement."
+    },
+    {
+     "label": "B",
+     "text": "$F_{A} = F_{\\mathrm{eq}}$ because the force on the block is constant throughout the block's motion."
+    },
+    {
+     "label": "C",
+     "text": "$F_{A} > F_{\\mathrm{eq}}$ because the speed of the block is a maximum when the displacement is a maximum and zero when the displacement is zero."
+    },
+    {
+     "label": "D",
+     "text": "$F_{A} > F_{\\mathrm{eq}}$ because the force is zero at the equilibrium position and a maximum at maximum displacement."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. An object undergoing simple harmonic motion will have a restoring force exerted on it that is proportional in magnitude to the object's displacement from equilibrium.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.1-Q7",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.1",
+   "topic_title": "Defining Simple Harmonic Motion (SHM)",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "Which of the following types of motion could be described as simple harmonic motion?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "An ice cube sliding down one side of a curved bowl, past the bottom and back up the other side"
+    },
+    {
+     "label": "B",
+     "text": "A ball rolling down a ramp and back up another ramp where the angle of both ramps with the vertical is the same"
+    },
+    {
+     "label": "C",
+     "text": "A cart sliding back and forth on a surface while attached to a spring"
+    },
+    {
+     "label": "D",
+     "text": "A dropped ball that collides elastically with the floor and returns to its initial height"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The force exerted by the spring will be proportional to the cart's displacement from equilibrium and directed opposite the displacement, which is required for simple harmonic motion.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.1-Q8",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.1",
+   "topic_title": "Defining Simple Harmonic Motion (SHM)",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u7_71_q8.png}\n\nA block is attached to a horizontal spring and undergoes simple harmonic motion along a horizontal surface. The two free-body diagrams, shown in the figure, represent the object at two different positions. Which of the following correctly indicates which of the two positions could be the equilibrium location, and provides a valid justification?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Location 1, because the spring is exerting an upward force that counteracts gravity."
+    },
+    {
+     "label": "B",
+     "text": "Location 1, because equilibrium position is a location at which the net force is zero."
+    },
+    {
+     "label": "C",
+     "text": "Location 2, because the spring exerts a force opposite to the block's displacement from equilibrium."
+    },
+    {
+     "label": "D",
+     "text": "Location 2, because the horizontal force exerted by the spring is equal in magnitude to the weight of the block."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The equilibrium position is defined to be the position at which the net force exerted on the block is zero, which is indicated in the free-body diagram for Location 1.",
+   "images": [
+    {
+     "file": "ap1_u7_71_q8.png",
+     "rel": "media/ap1_u7_71_q8.png",
+     "width": 0.56
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.1-Q9",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.1",
+   "topic_title": "Defining Simple Harmonic Motion (SHM)",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "Which of the following must be true for an object undergoing simple harmonic motion?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The force exerted on the object is in the direction of the object's displacement."
+    },
+    {
+     "label": "B",
+     "text": "The magnitude of the force exerted on the object is proportional to the object's displacement from equilibrium."
+    },
+    {
+     "label": "C",
+     "text": "The magnitude of the acceleration of the object is at its maximum value when the object is at its equilibrium position."
+    },
+    {
+     "label": "D",
+     "text": "The speed of the object is at its maximum value when the object is at its maximum displacement."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Simple harmonic motion requires a restoring force that is proportional to the object's displacement from equilibrium.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-Q1",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.60\\linewidth]{media/ap1_u7_72_q1.png}\n\nA sled of mass $m$ is attached to one end of a horizontal spring with spring constant $k$, as shown. The other end of the spring is attached to a wall. The sled is free to move along a horizontal surface with negligible friction. A block of mass $2m$ is placed in and secured to the sled. The sled-block system is displaced a distance $x_{0}$ and then released. Which of the following expressions is equal to the time the sled-block system takes to travel a distance $8x_{0}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$4\\pi\\sqrt{\\frac{m}{k}}$"
+    },
+    {
+     "label": "B",
+     "text": "$16\\pi\\sqrt{\\frac{m}{k}}$"
+    },
+    {
+     "label": "C",
+     "text": "$4\\pi\\sqrt{\\frac{3m}{k}}$"
+    },
+    {
+     "label": "D",
+     "text": "$16\\pi\\sqrt{\\frac{3m}{k}}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The amplitude of oscillation is $x_{0}$, which corresponds to one quarter of a full oscillation, and therefore the time to travel a distance $x_{0}$ is one quarter of one period. Therefore, the time to travel eight amplitudes is twice the period. The total mass of the sled-block system is $3m$, so the period is $T_{s} = 2\\pi\\sqrt{\\frac{3m}{k}}$. Therefore,\n\n$t_{8x_{0}} = 2T_{s} = 4\\pi\\sqrt{\\frac{3m}{k}}$.",
+   "images": [
+    {
+     "file": "ap1_u7_72_q1.png",
+     "rel": "media/ap1_u7_72_q1.png",
+     "width": 0.6
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-Q2",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "A small sphere of mass $m_{0}$ is attached to a string of length $\\ell$ to form a simple pendulum that moves with a frequency $f_{0}$ when it is displaced by a small angle and released from rest. The sphere is removed and replaced with a sphere with mass $2m_{0}$ and the length of the string is reduced to $\\frac{\\ell}{2}$. Is the frequency of the pendulum the same in both situations? Why or why not?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Yes, because the effect of increasing the mass of the sphere counteracts the effect of decreasing the string length."
+    },
+    {
+     "label": "B",
+     "text": "Yes, because the frequency of the pendulum is independent of the mass of the sphere and the length of string."
+    },
+    {
+     "label": "C",
+     "text": "No, because the greater sphere mass will cause the pendulum to have a smaller frequency."
+    },
+    {
+     "label": "D",
+     "text": "No, because the shorter string will cause the pendulum to have a greater frequency."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The frequency of the pendulum is independent of the mass of the sphere. The period of a pendulum is defined as $T_{\\mathrm{pend}} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$, which indicates decreasing the length of the string will decrease the period and therefore increase the frequency.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-Q3",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "A pendulum undergoes simple harmonic motion with period $T$ after being displaced by a small angle $\\Delta\\theta$ and then released from rest. A student claims that if the pendulum is displaced by an angle $\\frac{\\Delta\\theta}{2}$, it will oscillate with period $\\frac{T}{2}$. Is the student's claim correct? Why or why not?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Yes, because the amplitude of the pendulum's oscillation will be smaller."
+    },
+    {
+     "label": "B",
+     "text": "Yes, because the period is proportional to the angular displacement."
+    },
+    {
+     "label": "C",
+     "text": "No, because for small angles the period of an object undergoing simple harmonic motion does not depend on the amplitude of oscillation."
+    },
+    {
+     "label": "D",
+     "text": "No, because the pendulum will have a smaller average speed, so will take longer to complete a full oscillation."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The period does not depend on the amplitude, only the length of the string and the acceleration due to gravity.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-Q4",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "A cart of mass $m$ is attached to a horizontal spring with spring constant $k$ and undergoes simple harmonic motion on a horizontal surface with period $T$. A student claims that quadrupling both the mass and the spring constant will cause the cart to undergo simple harmonic motion with a period of $2T$. Is the claim correct? Why or why not?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Yes, because the period is proportional to the square root of the mass."
+    },
+    {
+     "label": "B",
+     "text": "Yes, because the period is proportional to the square root of the ratio $\\frac{m}{k}$."
+    },
+    {
+     "label": "C",
+     "text": "No, because quadrupling the mass and the spring constant will cause the period to quadruple."
+    },
+    {
+     "label": "D",
+     "text": "No, because the ratio $\\frac{m}{k}$ will not change if both quantities are quadrupled."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The period is proportional to the square root of the ratio $\\frac{m}{k}$ and the ratio will not change if both quantities increase by the same factor.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-Q5",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "An object of mass $m$ is attached to a horizontal spring and undergoes simple harmonic motion with frequency $f$ on a horizontal surface. Which of the following expressions is equal to the spring constant of the spring?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$4\\pi^{2}mf^{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{4\\pi^{2}m}{f^{2}}$"
+    },
+    {
+     "label": "C",
+     "text": "$2\\pi\\sqrt{mf}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{2\\pi\\sqrt{m}}{f}$"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. Combining $f = \\frac{1}{T}$ and $T = 2\\pi\\sqrt{\\frac{m}{k}}$ and solving for the spring constant $k$ yields\n\n$\\frac{1}{f} = 2\\pi\\sqrt{\\frac{m}{k}}$\n\n$\\frac{1}{f^{2}} = 4\\pi^{2}\\left(\\frac{m}{k}\\right)$\n\n$k = 4\\pi^{2}mf^{2}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-Q6",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "A block of mass $m$ is attached to a horizontal spring and undergoes simple harmonic motion with frequency $f_{1}$. The block is then removed from the spring and replaced with a block of mass $\\frac{m}{4}$, and this new block undergoes simple harmonic motion with frequency $f_{2}$. What is the ratio $f_{2} : f_{1}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$1 : 4$"
+    },
+    {
+     "label": "B",
+     "text": "$1 : 2$"
+    },
+    {
+     "label": "C",
+     "text": "$2 : 1$"
+    },
+    {
+     "label": "D",
+     "text": "$4 : 1$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The period of a block on a spring is given by $T = 2\\pi\\sqrt{\\frac{m}{k}}$. The frequency is the inverse of the period, $f = \\frac{1}{T} = \\frac{1}{2\\pi}\\sqrt{\\frac{k}{m}}$, and therefore the frequency is inversely proportional to the square root of the block's mass. Decreasing the mass by a factor of four will increase the frequency by a factor of two, and therefore $f_{2} = 2f_{1}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-Q7",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "A sphere of mass $m$ is attached to one end of a string of negligible mass and length $L$. The other end of the string is attached to the ceiling. The sphere is displaced slightly from its equilibrium position and released from rest, undergoing simple harmonic motion. Which of the following expressions correctly represents the number of oscillations the sphere completes in one second, assuming the quantities are in conventional SI units?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$2\\pi\\sqrt{\\frac{L}{g}}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{1}{2\\pi}\\sqrt{\\frac{g}{L}}$"
+    },
+    {
+     "label": "C",
+     "text": "$2\\pi\\sqrt{\\frac{L}{mg}}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{1}{2\\pi}\\sqrt{\\frac{mg}{L}}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The number of oscillations per unit time is the frequency, which is the inverse of the period:\n\n$f = \\frac{1}{T} = \\frac{1}{\\left(2\\pi\\sqrt{\\frac{L}{g}}\\right)} = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{L}}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-Q8",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "A pendulum consists of a sphere suspended from a string with negligible mass. When the sphere is displaced by a small angle and released, the sphere undergoes simple harmonic motion with a frequency $f_{0}$. The pendulum is then taken into an elevator that is accelerating upward with an acceleration of magnitude $a = 0.21g$. If the pendulum is displaced by the same small angle while in the elevator and released, the frequency of its oscillation will be most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$0.46f_{0}$"
+    },
+    {
+     "label": "B",
+     "text": "$f_{0}$"
+    },
+    {
+     "label": "C",
+     "text": "$1.10f_{0}$"
+    },
+    {
+     "label": "D",
+     "text": "$1.21f_{0}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The period of a pendulum undergoing simple harmonic motion is given by $T_{\\mathrm{pend}} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$, where $\\ell$ is the length of the string and $g$ is the acceleration due to gravity. The frequency of the pendulum in the original scenario is therefore $f_{0} = \\frac{1}{T} = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{\\ell}}$. When the pendulum is in the accelerating elevator, the effective acceleration due to gravity is the sum of $g$ and the acceleration of the elevator (analogous to an object's apparent weight changing when it is in an accelerating reference frame). Therefore, the frequency of the pendulum in the elevator is $f_{\\mathrm{elev}} = \\frac{1}{2\\pi}\\sqrt{\\frac{g+a}{\\ell}} = \\frac{1}{2\\pi}\\sqrt{\\frac{g+0.21g}{\\ell}} = \\frac{1}{2\\pi}\\sqrt{\\frac{1.21g}{\\ell}}$. Comparing this to $f_{0}$ yields\n\n$f_{\\mathrm{elev}} = \\left(\\sqrt{1.21}\\right)\\frac{1}{2\\pi}\\sqrt{\\frac{g}{\\ell}} = 1.10f_{0}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-Q9",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "A block of mass $m$ is attached to a horizontal spring with spring constant $k$. The block is displaced by a distance $\\Delta x$ from equilibrium and released. The block takes time $t_{0}$ to return to its equilibrium position. The spring is then replaced with a different spring, and the block is displaced by a distance $2\\Delta x$ from equilibrium. The block returns to equilibrium in time $\\frac{t_{0}}{4}$. What is the spring constant of the new spring?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$k$"
+    },
+    {
+     "label": "B",
+     "text": "$2k$"
+    },
+    {
+     "label": "C",
+     "text": "$4k$"
+    },
+    {
+     "label": "D",
+     "text": "$16k$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The time it takes to return to equilibrium represents one quarter of a full period. The period is defined as $T_{\\mathrm{sp}} = 2\\pi\\sqrt{\\frac{m}{k}}$, which indicates that the period is inversely proportional to the square root of the spring constant and that the period does not depend on the initial displacement (which is the amplitude). The period of the block's oscillation when attached to the second spring is one quarter that for the original spring. Therefore, the spring constant of the second spring must be a factor of 16 greater than the original spring.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.3-Q1",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.3",
+   "topic_title": "Representing and Analyzing SHM",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "Equations for the positions of Object 1 and Object 2 as functions of time are shown. Which of the following correctly compares the amplitudes and periods of the objects' motion?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Object 1 has twice the amplitude and twice the period of Object 2."
+    },
+    {
+     "label": "B",
+     "text": "Object 1 has twice the amplitude and half the period of Object 2."
+    },
+    {
+     "label": "C",
+     "text": "Object 1 has half the amplitude and twice the period of Object 2."
+    },
+    {
+     "label": "D",
+     "text": "Object 1 has half the amplitude and half the period of Object 2."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The general equation for simple harmonic motion is $x = A\\cos(2\\pi ft)$, where $A$ is the amplitude and $f$ is the frequency. Therefore, the amplitude of Object 1 is 0.1 m, which is half of 0.2 m, the amplitude of Object 2. The frequency of Object 1 can be found from the argument in the cosine function:\n\n$2\\pi f_{1}t = (12\\pi\\ \\mathrm{s^{-1}})t$\n\n$f_{1} = 6\\ \\mathrm{s^{-1}}$.\n\nTherefore, the period is $T_{1} = \\frac{1}{f_{1}} = \\frac{1}{6}\\ \\mathrm{s}$, which is half that of Object 2, $T_{2} = \\frac{1}{f_{2}} = \\frac{1}{3}\\ \\mathrm{s}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "stem_table": {
+    "position": "before",
+    "headers": [
+     "Object 1",
+     "Object 2"
+    ],
+    "rows": [
+     [
+      "$x = (0.1\\ \\mathrm{m})\\cos\\left[(12\\pi\\ \\mathrm{s^{-1}})t\\right]$",
+      "$x = (0.2\\ \\mathrm{m})\\cos\\left[(6\\pi\\ \\mathrm{s^{-1}})t\\right]$"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "AP1-U7-7.3-Q2",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.3",
+   "topic_title": "Representing and Analyzing SHM",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.69\\linewidth]{media/ap1_u7_73_q2.png}\n\nA block is attached to a horizontal spring with spring constant $k_{1}$ and undergoes simple harmonic motion. Figure 1 shows a graph of the position of the block as a function of time over a time interval. The same block is then attached to a different horizontal spring, which has spring constant $k_{2}$, and is again set into simple harmonic motion as represented by the position-time graph in Figure 2. Which of the following correctly compares $k_{2}$ and $k_{1}$, and provides a valid justification?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$k_{2} < k_{1}$, because the period in Figure 2 is greater than that in Figure 1."
+    },
+    {
+     "label": "B",
+     "text": "$k_{2} < k_{1}$, because the amplitude in Figure 2 is greater than that in Figure 1."
+    },
+    {
+     "label": "C",
+     "text": "$k_{2} > k_{1}$, because the period in Figure 2 is greater than that in Figure 1."
+    },
+    {
+     "label": "D",
+     "text": "$k_{2} > k_{1}$, because the amplitude in Figure 2 is greater than that in Figure 1."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The period of an object oscillating on a spring is described by $T = 2\\pi\\sqrt{\\frac{m}{k}}$. The graph in Figure 2 shows a period that is larger than that in Figure 1. The mass of the block is the same in both graphs, so the larger period must correspond to a smaller spring constant.",
+   "images": [
+    {
+     "file": "ap1_u7_73_q2.png",
+     "rel": "media/ap1_u7_73_q2.png",
+     "width": 0.69
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.3-Q3",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.3",
+   "topic_title": "Representing and Analyzing SHM",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "A block of mass $m$ is attached to a horizontal spring with spring constant $k$. The block is displaced from equilibrium and released from rest, undergoing simple harmonic motion along the $x$-axis. The position of the block as a function of time is described by $x = (0.20\\ \\mathrm{m})\\cos\\left[\\frac{t}{(2\\ \\mathrm{s})}\\right]$. The block is removed and a new block with mass $16m$ is attached to the same spring and set into simple harmonic motion with an amplitude of 0.60 m. Which of the following equations could describe the motion of the new block?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$x = (0.60\\ \\mathrm{m})\\cos\\left[\\frac{t}{6\\ \\mathrm{s}}\\right]$"
+    },
+    {
+     "label": "B",
+     "text": "$x = (0.60\\ \\mathrm{m})\\cos\\left[\\frac{t}{8\\ \\mathrm{s}}\\right]$"
+    },
+    {
+     "label": "C",
+     "text": "$x = (0.60\\ \\mathrm{m})\\cos\\left[\\frac{t}{24\\ \\mathrm{s}}\\right]$"
+    },
+    {
+     "label": "D",
+     "text": "$x = (0.60\\ \\mathrm{m})\\cos\\left[\\frac{t}{32\\ \\mathrm{s}}\\right]$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The general equation for the position of an object that is released from rest and undergoes simple harmonic motion is $x = A\\cos(2\\pi ft)$, where $A$ is the amplitude and $f$ is the frequency. This can be written in terms of the period by substituting $T = \\frac{1}{f}$: $x = A\\cos\\left(\\frac{2\\pi t}{T}\\right)$. The amplitude of the new block is $A = 0.60\\ \\mathrm{m}$. The period will be four times that of the original block because the mass is sixteen times larger, and the period is proportional to the square root of the mass. The position is therefore described by $x = (0.60\\ \\mathrm{m})\\cos\\left[\\frac{t}{(8\\ \\mathrm{s})}\\right]$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.3-Q4",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.3",
+   "topic_title": "Representing and Analyzing SHM",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u7_73_q4.png}\n\nA block is attached to a spring and undergoes simple harmonic motion. The graph represents the position $x$ as a function of time $t$ of the block. Which of the following expressions correctly describes the block's position $x$ as a function of $t$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$x_{0}\\cos\\left(\\frac{2\\pi t}{3t_{0}}\\right)$"
+    },
+    {
+     "label": "B",
+     "text": "$x_{0}\\cos\\left(\\frac{4\\pi t}{3t_{0}}\\right)$"
+    },
+    {
+     "label": "C",
+     "text": "$2x_{0}\\cos\\left(\\frac{2\\pi t}{3t_{0}}\\right)$"
+    },
+    {
+     "label": "D",
+     "text": "$2x_{0}\\cos\\left(\\frac{4\\pi t}{3t_{0}}\\right)$"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The general equation for an object undergoing simple harmonic motion that starts from rest at its maximum displacement is $x = A\\cos(2\\pi ft)$. In this case, the amplitude, which is the maximum distance from equilibrium, is $x_{0}$. The frequency is the inverse of the period, which is the time for one complete oscillation, so $f = \\frac{1}{T} = \\frac{1}{3t_{0}}$.",
+   "images": [
+    {
+     "file": "ap1_u7_73_q4.png",
+     "rel": "media/ap1_u7_73_q4.png",
+     "width": 0.56
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.3-Q5",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.3",
+   "topic_title": "Representing and Analyzing SHM",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "A block of mass $m$ is attached to a horizontal spring with spring constant $k$ and undergoes simple harmonic motion with amplitude $A$ along the $x$-axis. Which of the following equations could represent the position $x$ of the object as a function of time?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$x = A\\cos\\left[\\left(\\sqrt{\\frac{k}{m}}\\right)t\\right]$"
+    },
+    {
+     "label": "B",
+     "text": "$x = A\\cos\\left[\\left(\\frac{1}{2\\pi}\\sqrt{\\frac{k}{m}}\\right)t\\right]$"
+    },
+    {
+     "label": "C",
+     "text": "$x = A\\cos\\left[2\\pi\\left(\\sqrt{\\frac{m}{k}}\\right)t\\right]$"
+    },
+    {
+     "label": "D",
+     "text": "$x = A\\cos\\left[4\\pi^{2}\\left(\\sqrt{\\frac{m}{k}}\\right)t\\right]$"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The position of an object undergoing simple harmonic motion can be described by $x = A\\cos(2\\pi ft)$. For an object of mass $m$ attached to a spring with spring constant $k$, the period of oscillation is given by $T_{\\mathrm{sp}} = 2\\pi\\sqrt{\\frac{m}{k}}$, which means the frequency $f$ is equal to $f = \\frac{1}{T} = \\frac{1}{2\\pi}\\sqrt{\\frac{k}{m}}$. Substituting this into the position equation yields\n\n$x = A\\cos\\left[2\\pi\\left(\\frac{1}{2\\pi}\\sqrt{\\frac{k}{m}}\\right)t\\right] = A\\cos\\left[\\left(\\sqrt{\\frac{k}{m}}\\right)t\\right]$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.3-Q6",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.3",
+   "topic_title": "Representing and Analyzing SHM",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u7_73_q6.png}\n\nA block is attached to a vertical spring that is attached to the ceiling of an elevator, as shown in the figure on the left. The elevator is accelerating upward with constant acceleration and the block is initially at rest with respect to the elevator. The block is then displaced a distance $D$ from equilibrium and released from rest at time $t = 0$. A motion detector on the floor of the elevator records the distance of the block from the motion detector as a function of time, which is represented in the graph on the right. The elevator then comes to rest and the block is returned to its equilibrium position. The block is again displaced a distance $D$ from equilibrium and released from rest. Which of the following correctly indicates how the position-time graph of the block would be different, if at all, than the graph above, and provides a valid justification?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The graph would shift upward, because the equilibrium position has shifted upward and the spring constant remains the same."
+    },
+    {
+     "label": "B",
+     "text": "The graph would shift upward, because the spring constant has increased."
+    },
+    {
+     "label": "C",
+     "text": "The graph would be compressed horizontally, because the block has a smaller effective mass."
+    },
+    {
+     "label": "D",
+     "text": "The graph would be compressed horizontally, because the spring constant has decreased."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. When the elevator is at rest, the equilibrium position corresponds to a stretched length of the spring, balancing the downward force of gravity acting on the block. When the elevator is accelerating upward, the block at its equilibrium position will also be accelerating upward. The spring must be exerting an upward net force on the block and therefor be stretched farther from its unstretched length, which is closer to the motion detector. Therefore the equilibrium position when the elevator is at rest will be farther from the motion detector.",
+   "images": [
+    {
+     "file": "ap1_u7_73_q6.png",
+     "rel": "media/ap1_u7_73_q6.png",
+     "width": 0.5
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.3-Q7",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.3",
+   "topic_title": "Representing and Analyzing SHM",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "A block of mass $m$ is attached to a horizontal spring. The block is displaced a distance $d_{1}$ from the equilibrium position and released from rest. The block then undergoes simple harmonic motion with a period $T_{1}$. The block is then stopped, displaced a distance $d_{2} = 4d_{1}$ from the equilibrium position, and again released from rest. The block undergoes simple harmonic motion with period $T_{2}$. The ratio $T_{2} : T_{1}$ is equal to",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$4 : 1$"
+    },
+    {
+     "label": "B",
+     "text": "$2 : 1$"
+    },
+    {
+     "label": "C",
+     "text": "$1 : 1$"
+    },
+    {
+     "label": "D",
+     "text": "$1 : 4$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The period of oscillation depends only on the mass of the block and the spring constant of the spring, not the initial displacement. The mass and spring constant do not change, so the period will be the same.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.3-Q8",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.3",
+   "topic_title": "Representing and Analyzing SHM",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u7_73_q8.png}\n\nThe graph represents the position $x$ as a function of time $t$ for an object undergoing simple harmonic motion. Which of the following equations could represent the position $x$ as a function of time $t$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$x = x_{0}\\cos\\left(\\frac{3\\pi t}{2t_{0}}\\right)$"
+    },
+    {
+     "label": "B",
+     "text": "$x = x_{0}\\cos\\left(\\frac{2\\pi t}{t_{0}}\\right)$"
+    },
+    {
+     "label": "C",
+     "text": "$x = x_{0}\\sin\\left(\\frac{3\\pi t}{2t_{0}}\\right)$"
+    },
+    {
+     "label": "D",
+     "text": "$x = x_{0}\\sin\\left(\\frac{2\\pi t}{t_{0}}\\right)$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The object is at equilibrium ($x = 0$) at time $t = 0$, which corresponds to a sine function. The general form is $x = A\\sin(2\\pi ft)$, where $A$ is the amplitude and $f$ is the frequency of oscillation. The frequency is the number of oscillations per unit time, which can be determined from the graph because during the interval shown, the object completes 1.5 oscillations in time $2t_{0}$. Therefore, the frequency is $\\frac{1.5}{2t_{0}} = \\frac{3}{4t_{0}}$. The amplitude of the oscillation is $x_{0}$, and substituting these values into the general equation yields $x = x_{0}\\sin\\left(\\frac{3\\pi t}{2t_{0}}\\right)$.",
+   "images": [
+    {
+     "file": "ap1_u7_73_q8.png",
+     "rel": "media/ap1_u7_73_q8.png",
+     "width": 0.4
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.3-Q9",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.3",
+   "topic_title": "Representing and Analyzing SHM",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "Block 1 of mass $m_{1}$ and Block 2 of mass $m_{2} = 2m_{1}$ are each attached to identical horizontal springs. Each block is displaced from equilibrium by an unknown amount and the blocks are released from rest simultaneously, undergoing simple harmonic motion. A student claims that Block 1 will make its first return to its equilibrium position before Block 2 first returns to its equilibrium position. Is this claim correct? Why or why not?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Yes, because the maximum force exerted by the spring on Block 1 is less than that exerted on Block 2."
+    },
+    {
+     "label": "B",
+     "text": "Yes, because the period of oscillation for Block 1 is less than that of Block 2."
+    },
+    {
+     "label": "C",
+     "text": "No, because the initial displacements of the blocks are unknown."
+    },
+    {
+     "label": "D",
+     "text": "No, because the springs are identical."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The spring constants of the springs are the same, so the period will only depend on the mass of the block, as described by $T_{\\mathrm{sp}} = 2\\pi\\sqrt{\\frac{m}{k}}$. The time to return to equilibrium is one quarter of a period, so Block 1 will return to equilibrium before Block 2 because it has a smaller period.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-Q1",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u7_74_q1.png}\n\nA sphere is connected to a string with negligible mass, as shown, and set into simple harmonic motion by displacing it by a small angle and releasing it from rest. When the sphere is released, it is a height of 2 cm above its lowest position (where the gravitational potential energy of the sphere-Earth system is defined to be zero). Shortly after release, the kinetic energy of the sphere is equal to the gravitational potential energy of the sphere-Earth system. At this instant, the speed of the sphere will be most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0 m/s"
+    },
+    {
+     "label": "B",
+     "text": "0.20 m/s"
+    },
+    {
+     "label": "C",
+     "text": "0.45 m/s"
+    },
+    {
+     "label": "D",
+     "text": "0.63 m/s"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The total mechanical energy of the sphere-Earth system is constant throughout the sphere's motion. The initial potential energy is therefore equal to the total mechanical energy. Because the total mechanical energy is equal to the sum of the kinetic and potential energies, when the kinetic and potential energies are equal, they must both be equal to half the total energy. Therefore, conservation of energy yields:\n\n$\\frac{1}{2}mv^{2} + mgh = mgh_{0}$\n\n$\\frac{1}{2}mv^{2} + \\frac{1}{2}mgh_{0} = mgh_{0}$\n\n$mv^{2} = mgh_{0}$\n\n$v^{2} = gh_{0}$\n\n$v = \\sqrt{gh_{0}} = \\sqrt{(10\\ \\mathrm{m/s^{2}})(0.02\\ \\mathrm{m})} = 0.45\\ \\mathrm{m/s}$.",
+   "images": [
+    {
+     "file": "ap1_u7_74_q1.png",
+     "rel": "media/ap1_u7_74_q1.png",
+     "width": 0.39
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-Q2",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "A block attached to a horizontal spring undergoes simple harmonic motion. The total mechanical energy of the block-spring system is 2 J. At a particular instant, the block has a kinetic energy of 0.5 J. What is the potential energy of the block-spring system at this instant?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0.5 J"
+    },
+    {
+     "label": "B",
+     "text": "1.5 J"
+    },
+    {
+     "label": "C",
+     "text": "2.0 J"
+    },
+    {
+     "label": "D",
+     "text": "2.5 J"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The total mechanical energy of the system is constant, therefore the sum of the kinetic and potential energies must be equal to the total mechanical energy.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-Q3",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u7_74_q3.png}\n\nA block is attached to a horizontal spring and is initially at rest at the equilibrium position $x = 0$, as shown in Figure 1. The block is then moved to position $x = -A$, as shown in Figure 2, and released from rest, undergoing simple harmonic motion. At the instant the block reaches position $x = +A$, another identical block is dropped onto and sticks to the block, as shown in Figure 3. The two-block-spring system then continues to undergo simple harmonic motion. Which of the following correctly compares the total mechanical energy $E_{\\mathrm{tot},2}$ of the two-block-spring system after the collision to the total mechanical energy $E_{\\mathrm{tot},1}$ of the one-block-spring system before the collision?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$E_{\\mathrm{tot},2} < E_{\\mathrm{tot},1}$"
+    },
+    {
+     "label": "B",
+     "text": "$E_{\\mathrm{tot},2} = E_{\\mathrm{tot},1}$"
+    },
+    {
+     "label": "C",
+     "text": "$E_{\\mathrm{tot},1} < E_{\\mathrm{tot},2} < 2E_{\\mathrm{tot},1}$"
+    },
+    {
+     "label": "D",
+     "text": "$E_{\\mathrm{tot},2} = 2E_{\\mathrm{tot},1}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Because the amplitude of oscillation does not change, the total mechanical energy of the two-block-spring system will be the same as that of the one-block-spring system.",
+   "images": [
+    {
+     "file": "ap1_u7_74_q3.png",
+     "rel": "media/ap1_u7_74_q3.png",
+     "width": 0.42
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-Q4",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "Block 1 of mass $m$ and Block 2 of mass $2m$ are attached to identical horizontal springs. Both blocks are displaced the same distance from equilibrium and released from rest, undergoing simple harmonic motion. Block 1 has maximum kinetic energy $K_{1,\\max}$ and maximum speed $v_{1,\\max}$, and Block 2 has maximum kinetic energy $K_{2,\\max}$ and maximum speed $v_{2,\\max}$. Which of the following correctly compares the maximum kinetic energies and maximum speeds of Block 1 and Block 2?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$K_{1,\\max} = K_{2,\\max}$; $v_{1,\\max} = v_{2,\\max}$"
+    },
+    {
+     "label": "B",
+     "text": "$K_{1,\\max} = K_{2,\\max}$; $v_{1,\\max} > v_{2,\\max}$"
+    },
+    {
+     "label": "C",
+     "text": "$K_{1,\\max} < K_{2,\\max}$; $v_{1,\\max} = v_{2,\\max}$"
+    },
+    {
+     "label": "D",
+     "text": "$K_{1,\\max} < K_{2,\\max}$; $v_{1,\\max} > v_{2,\\max}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Because the springs are identical and the springs are compressed by the same amount, they will have the same initial potential energy, and therefore the same total mechanical energy. Because the maximum kinetic energy is equal to the total mechanical energy, both blocks will have the same maximum kinetic energy. The speed is proportional to the kinetic energy and inversely proportional to the mass, as given by $v^{2} = \\frac{2K}{m}$, so Block 1 will have a greater speed because it has a smaller mass.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-Q5",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.63\\linewidth]{media/ap1_u7_74_q5.png}\n\nA block of mass $m = 2.0\\ \\mathrm{kg}$ is attached to a horizontal spring with spring constant $k = 25\\ \\mathrm{N/m}$. The block is displaced a distance 0.10 m from equilibrium and released from rest, as shown. The block oscillates in simple harmonic motion. The maximum speed that the block obtains is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "1.3 m/s"
+    },
+    {
+     "label": "B",
+     "text": "0.50 m/s"
+    },
+    {
+     "label": "C",
+     "text": "0.35 m/s"
+    },
+    {
+     "label": "D",
+     "text": "0.13 m/s"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The total mechanical energy of the block-spring system is constant because there is no external net force exerted on the system. Immediately before the block is released, the total mechanical energy is equal to the spring potential energy, $U_{s} = \\frac{1}{2}k(\\Delta x)^{2}$. When the block reaches its maximum speed, the total mechanical energy is equal to the block's kinetic energy, $K_{\\max} = \\frac{1}{2}mv_{\\max}^{2}$ because the spring will be at its unstretched length. Solving for $v_{\\max}$ yields\n\n$U_{s} = K_{\\max}$\n\n$\\frac{1}{2}k(\\Delta x)^{2} = \\frac{1}{2}mv_{\\max}^{2}$\n\n$v_{\\max} = \\sqrt{\\frac{k(\\Delta x)^{2}}{m}}$\n\nSubstituting values yields\n\n$v_{\\max} = \\sqrt{\\frac{(25\\ \\mathrm{N/m})(0.10\\ \\mathrm{m})^{2}}{(2.0\\ \\mathrm{kg})}} = 0.35\\ \\mathrm{m/s}$.",
+   "images": [
+    {
+     "file": "ap1_u7_74_q5.png",
+     "rel": "media/ap1_u7_74_q5.png",
+     "width": 0.63
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-Q6",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "A block of mass 0.25 kg is attached to a horizontal spring with spring constant 100 N/m. The block is displaced a distance 0.020 m from equilibrium and released from rest, undergoing simple harmonic motion. The kinetic energy of the block when it is 0.010 m from equilibrium is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0 J"
+    },
+    {
+     "label": "B",
+     "text": "0.005 J"
+    },
+    {
+     "label": "C",
+     "text": "0.015 J"
+    },
+    {
+     "label": "D",
+     "text": "0.020 J"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The total mechanical energy of the block-spring system is constant because there is zero external net force exerted on the system. Therefore, the total mechanical energy of the spring-block system is equal to the initial potential energy of the system. When the block is 0.010 m from equilibrium, the system will have both potential and kinetic energy:\n\n$U_{i} = U_{0.1\\ \\mathrm{m}} + K_{0.1\\ \\mathrm{m}}$\n\n$K_{0.1\\ \\mathrm{m}} = U_{i} - U_{0.1\\ \\mathrm{m}} = \\frac{1}{2}kx_{i}^{2} - \\frac{1}{2}kx_{0.1\\ \\mathrm{m}}^{2} = \\frac{1}{2}k\\left(x_{i}^{2} - x_{0.1\\ \\mathrm{m}}^{2}\\right) = \\frac{1}{2}(100\\ \\mathrm{N/m})\\left((0.020\\ \\mathrm{m})^{2} - (0.010\\ \\mathrm{m})^{2}\\right)$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-Q7",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.52\\linewidth]{media/ap1_u7_74_q7.png}\n\nPendulum 1 and Pendulum 2 each consist of a sphere attached to an identical string fixed to a ceiling. The sphere in Pendulum 1 has mass $m$ and the sphere in Pendulum 2 has mass $2m$. Both pendulums are held in place at the same angular displacement from equilibrium, as shown, and released from rest, undergoing simple harmonic motion. Which of the following correctly compares the maximum kinetic energies $K_{\\max,1}$ and $K_{\\max,2}$ of Pendulum 1 and Pendulum 2, respectively?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$K_{\\max,1} < K_{\\max,2}$"
+    },
+    {
+     "label": "B",
+     "text": "$K_{\\max,1} = K_{\\max,2}$"
+    },
+    {
+     "label": "C",
+     "text": "$K_{\\max,1} > K_{\\max,2}$"
+    },
+    {
+     "label": "D",
+     "text": "It cannot be determined without knowing the length of the strings."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. When the pendulum has maximum kinetic energy, the potential energy is defined to be zero. In the case of a pendulum, the potential energy is defined as the potential energy of the sphere-Earth system relative to the lowest position of the sphere (i.e., the equilibrium position). The maximum kinetic energy therefore equals the maximum potential energy, which corresponds to the maximum displacement from equilibrium. Because the gravitational potential energy is given by $U_{g} = mg\\Delta h$, and $\\Delta h$ is the same for both pendulums, pendulum 2 will have a greater potential energy because it has a greater mass.",
+   "images": [
+    {
+     "file": "ap1_u7_74_q7.png",
+     "rel": "media/ap1_u7_74_q7.png",
+     "width": 0.52
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-Q8",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "A block-spring system is undergoing simple harmonic motion. Which of the following statements about the relative values of the maximum kinetic and potential energies of the system is correct?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The maximum kinetic energy is greater than the maximum potential energy."
+    },
+    {
+     "label": "B",
+     "text": "The maximum kinetic energy is equal to the maximum potential energy."
+    },
+    {
+     "label": "C",
+     "text": "The maximum kinetic energy is less than the maximum potential energy."
+    },
+    {
+     "label": "D",
+     "text": "The relative values of the maximum kinetic and potential energies depend on the mass of the block and the spring constant of the spring."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The total mechanical energy of the system is constant. When the kinetic energy is at its maximum value, the potential energy will be zero (because the block will be at the equilibrium position). Similarly, when the potential energy is at its maximum, the kinetic energy will be zero (because the block will be momentarily at rest). Therefore, the maximum energies must be equal to conserve energy.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-Q9",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "A simple pendulum is undergoing simple harmonic motion. Which of the following correctly indicates how the kinetic energy, $K$, of the pendulum and the gravitational potential energy, $U$, of the pendulum-Earth system are changing as the pendulum moves away from the equilibrium position?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Both $K$ and $U$ are decreasing."
+    },
+    {
+     "label": "B",
+     "text": "$K$ is decreasing and $U$ is increasing."
+    },
+    {
+     "label": "C",
+     "text": "$K$ is increasing and $U$ is decreasing."
+    },
+    {
+     "label": "D",
+     "text": "Both $K$ and $U$ are increasing."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The equilibrium position corresponds to the maximum speed, so the speed and therefore the kinetic energy will start to decrease. The equilibrium position also corresponds to the lowest point of the pendulum, so the height of the pendulum and therefore the gravitational potential energy of the system will begin to increase.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
   }
  ]
 }

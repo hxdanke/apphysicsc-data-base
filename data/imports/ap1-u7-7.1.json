@@ -1,0 +1,266 @@
+{
+  "course": "ap1",
+  "topic": "7.1",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ7.1",
+    "title": "AP Physics 1 — Topic Questions 7.1 (Scoring Guide)",
+    "file": "SG_TQ7.1-20261209-082839-41c11c52-a0ca-401f-a0d4-397488e657bf.pdf",
+    "pages": 7
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u7_71_q1.png}\n\nThe figure shows a graph of acceleration $a_{x}$ as a function of position $x$ for an object moving along the $x$-axis. Is the graph shown consistent with simple harmonic motion? Why or why not?",
+      "images": [
+        {
+          "file": "ap1_u7_71_q1.png",
+          "rel": "media/ap1_u7_71_q1.png",
+          "width": 0.33
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the magnitude of the acceleration is proportional to the displacement from equilibrium and its direction is opposite that of the displacement."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the graph is linear and passes through the origin."
+        },
+        {
+          "label": "C",
+          "text": "No, because the acceleration is negative when the displacement from equilibrium is positive, and positive when the displacement is negative."
+        },
+        {
+          "label": "D",
+          "text": "No, because the acceleration is always decreasing with increasing position."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Simple harmonic motion requires a restoring force that is proportional to the displacement from equilibrium and is directed opposite the displacement. Because acceleration is proportional to force, the same requirement holds for the acceleration."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u7_71_q2.png}\n\nA cart is attached to a horizontal spring and pulled back from its equilibrium position, which is indicated by the dashed line, to Point A, as shown. When the cart is released from rest, it moves through Point B, then continues to undergo simple harmonic motion. If, instead of being released from rest, the cart is given a push to the left at Point A, which of the following claims about the motion of the cart is correct?",
+      "images": [
+        {
+          "file": "ap1_u7_71_q2.png",
+          "rel": "media/ap1_u7_71_q2.png",
+          "width": 0.45
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The spring will exert a force with a greater magnitude on the cart at Point B than in the first scenario."
+        },
+        {
+          "label": "B",
+          "text": "The spring will exert a force with a smaller magnitude on the cart at Point B than in the first scenario."
+        },
+        {
+          "label": "C",
+          "text": "The cart will have the same acceleration at Point B as it did in the first scenario."
+        },
+        {
+          "label": "D",
+          "text": "The cart will reach equilibrium at a different position than in the first scenario."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. At that point, the displacement of the cart from equilibrium is the same. Therefore, the force exerted by the spring, and thus the acceleration of the cart, will be the same."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.63\\linewidth]{media/ap1_u7_71_q3.png}\n\nA block of mass 2.0 kg on a horizontal surface is attached to one end of a spring with spring constant 30 N/m, as shown in Figure 1. The other end of the spring is attached to a wall. There is negligible friction between the block and the surface. The block is displaced a distance 0.1 m from equilibrium as shown in Figure 2, and released from rest, after which the block undergoes simple harmonic motion. The magnitude of the maximum acceleration of the block is most nearly",
+      "images": [
+        {
+          "file": "ap1_u7_71_q3.png",
+          "rel": "media/ap1_u7_71_q3.png",
+          "width": 0.63
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$10\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "$6.0\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$3.0\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$1.5\\ \\mathrm{m/s^{2}}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Applying Newton's second law yields\n\n$ma_{x} = -k\\Delta x$\n\n$|a_{x}| = \\frac{k\\Delta x}{m} = \\frac{(30\\ \\mathrm{N/m})(0.10\\ \\mathrm{m})}{2.0\\ \\mathrm{kg}} = 1.5\\ \\mathrm{m/s^{2}}$."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "One end of a horizontal spring with spring constant 100 N/m is attached to a block of mass 0.50 kg, and the other end is attached to a wall. The block can slide with negligible friction along the $x$-axis on a horizontal surface. When the block is at position $x = 0.75\\ \\mathrm{m}$, the spring is at its unstretched length. From which of the following positions can the block be released and have a maximum acceleration with magnitude $20\\ \\mathrm{m/s^{2}}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0.10\\ \\mathrm{m}$"
+        },
+        {
+          "label": "B",
+          "text": "$0.20\\ \\mathrm{m}$"
+        },
+        {
+          "label": "C",
+          "text": "$0.65\\ \\mathrm{m}$"
+        },
+        {
+          "label": "D",
+          "text": "$0.95\\ \\mathrm{m}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The acceleration is related to the displacement by $ma_{x} = -k\\Delta x$. Solving for displacement and substituting values yields\n\n$m|a_{x}| = k\\Delta x$\n\n$\\Delta x = \\frac{m|a_{x}|}{k} = \\frac{(0.50\\ \\mathrm{kg})(20\\ \\mathrm{m/s^{2}})}{100\\ \\mathrm{N/m}} = 0.10\\ \\mathrm{m}$.\n\nBecause $\\Delta x$ represents displacement from equilibrium and the block is at equilibrium at position $x = 0.75\\ \\mathrm{m}$, the block could be released at either $x = 0.65\\ \\mathrm{m}$ or $x = 0.85\\ \\mathrm{m}$ and have maximum acceleration with magnitude $20\\ \\mathrm{m/s^{2}}$."
+    },
+    {
+      "number": 5,
+      "page": 4,
+      "stem": "A block of mass 0.40 kg attached to a horizontal spring is undergoing simple harmonic motion along a horizontal surface. The maximum acceleration of the block has a magnitude of $1.5\\ \\mathrm{m/s^{2}}$ and occurs when the block is displaced by a distance of 0.20 m from its equilibrium position. The spring constant of the spring is most nearly",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0.12\\ \\mathrm{N/m}$"
+        },
+        {
+          "label": "B",
+          "text": "$0.60\\ \\mathrm{N/m}$"
+        },
+        {
+          "label": "C",
+          "text": "$3.0\\ \\mathrm{N/m}$"
+        },
+        {
+          "label": "D",
+          "text": "$7.5\\ \\mathrm{N/m}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The relationship between the acceleration, the mass of the block, the spring constant, and the displacement is $ma_{x} = -k\\Delta x$. Solving for the spring constant yields $k = \\frac{m|a_{x}|}{|\\Delta x|} = \\frac{(0.40\\ \\mathrm{kg})(1.5\\ \\mathrm{m/s^{2}})}{0.20\\ \\mathrm{m}} = 3.0\\ \\mathrm{N/m}$."
+    },
+    {
+      "number": 6,
+      "page": 5,
+      "stem": "A block attached to a horizontal spring undergoes simple harmonic motion along a horizontal surface. When the block is at its maximum displacement, the force exerted on the block by the spring has magnitude $F_{A}$, and when the block is at its equilibrium position, the force exerted on the block by the spring has magnitude $F_{\\mathrm{eq}}$. Which of the following correctly compares $F_{A}$ and $F_{\\mathrm{eq}}$, and provides a valid justification?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{A} = F_{\\mathrm{eq}}$ because the force is zero when the block is at its equilibrium position and when it is at its maximum displacement."
+        },
+        {
+          "label": "B",
+          "text": "$F_{A} = F_{\\mathrm{eq}}$ because the force on the block is constant throughout the block's motion."
+        },
+        {
+          "label": "C",
+          "text": "$F_{A} > F_{\\mathrm{eq}}$ because the speed of the block is a maximum when the displacement is a maximum and zero when the displacement is zero."
+        },
+        {
+          "label": "D",
+          "text": "$F_{A} > F_{\\mathrm{eq}}$ because the force is zero at the equilibrium position and a maximum at maximum displacement."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. An object undergoing simple harmonic motion will have a restoring force exerted on it that is proportional in magnitude to the object's displacement from equilibrium."
+    },
+    {
+      "number": 7,
+      "page": 5,
+      "stem": "Which of the following types of motion could be described as simple harmonic motion?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "An ice cube sliding down one side of a curved bowl, past the bottom and back up the other side"
+        },
+        {
+          "label": "B",
+          "text": "A ball rolling down a ramp and back up another ramp where the angle of both ramps with the vertical is the same"
+        },
+        {
+          "label": "C",
+          "text": "A cart sliding back and forth on a surface while attached to a spring"
+        },
+        {
+          "label": "D",
+          "text": "A dropped ball that collides elastically with the floor and returns to its initial height"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The force exerted by the spring will be proportional to the cart's displacement from equilibrium and directed opposite the displacement, which is required for simple harmonic motion."
+    },
+    {
+      "number": 8,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u7_71_q8.png}\n\nA block is attached to a horizontal spring and undergoes simple harmonic motion along a horizontal surface. The two free-body diagrams, shown in the figure, represent the object at two different positions. Which of the following correctly indicates which of the two positions could be the equilibrium location, and provides a valid justification?",
+      "images": [
+        {
+          "file": "ap1_u7_71_q8.png",
+          "rel": "media/ap1_u7_71_q8.png",
+          "width": 0.56
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Location 1, because the spring is exerting an upward force that counteracts gravity."
+        },
+        {
+          "label": "B",
+          "text": "Location 1, because equilibrium position is a location at which the net force is zero."
+        },
+        {
+          "label": "C",
+          "text": "Location 2, because the spring exerts a force opposite to the block's displacement from equilibrium."
+        },
+        {
+          "label": "D",
+          "text": "Location 2, because the horizontal force exerted by the spring is equal in magnitude to the weight of the block."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The equilibrium position is defined to be the position at which the net force exerted on the block is zero, which is indicated in the free-body diagram for Location 1."
+    },
+    {
+      "number": 9,
+      "page": 7,
+      "stem": "Which of the following must be true for an object undergoing simple harmonic motion?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The force exerted on the object is in the direction of the object's displacement."
+        },
+        {
+          "label": "B",
+          "text": "The magnitude of the force exerted on the object is proportional to the object's displacement from equilibrium."
+        },
+        {
+          "label": "C",
+          "text": "The magnitude of the acceleration of the object is at its maximum value when the object is at its equilibrium position."
+        },
+        {
+          "label": "D",
+          "text": "The speed of the object is at its maximum value when the object is at its maximum displacement."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Simple harmonic motion requires a restoring force that is proportional to the object's displacement from equilibrium."
+    }
+  ]
+}

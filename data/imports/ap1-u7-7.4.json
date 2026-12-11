@@ -1,0 +1,266 @@
+{
+  "course": "ap1",
+  "topic": "7.4",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ7.4",
+    "title": "AP Physics 1 — Topic Questions 7.4 (Scoring Guide)",
+    "file": "SG_TQ7.4-20261209-083019-85d89a12-c531-49a6-bed2-4a70edd35952.pdf",
+    "pages": 8
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u7_74_q1.png}\n\nA sphere is connected to a string with negligible mass, as shown, and set into simple harmonic motion by displacing it by a small angle and releasing it from rest. When the sphere is released, it is a height of 2 cm above its lowest position (where the gravitational potential energy of the sphere-Earth system is defined to be zero). Shortly after release, the kinetic energy of the sphere is equal to the gravitational potential energy of the sphere-Earth system. At this instant, the speed of the sphere will be most nearly",
+      "images": [
+        {
+          "file": "ap1_u7_74_q1.png",
+          "rel": "media/ap1_u7_74_q1.png",
+          "width": 0.39
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "B",
+          "text": "$0.20\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "C",
+          "text": "$0.45\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "D",
+          "text": "$0.63\\ \\mathrm{m/s}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The total mechanical energy of the sphere-Earth system is constant throughout the sphere's motion. The initial potential energy is therefore equal to the total mechanical energy. Because the total mechanical energy is equal to the sum of the kinetic and potential energies, when the kinetic and potential energies are equal, they must both be equal to half the total energy. Therefore, conservation of energy yields:\n\n$\\frac{1}{2}mv^{2} + mgh = mgh_{0}$\n\n$\\frac{1}{2}mv^{2} + \\frac{1}{2}mgh_{0} = mgh_{0}$\n\n$mv^{2} = mgh_{0}$\n\n$v^{2} = gh_{0}$\n\n$v = \\sqrt{gh_{0}} = \\sqrt{(10\\ \\mathrm{m/s^{2}})(0.02\\ \\mathrm{m})} = 0.45\\ \\mathrm{m/s}$."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "A block attached to a horizontal spring undergoes simple harmonic motion. The total mechanical energy of the block-spring system is 2 J. At a particular instant, the block has a kinetic energy of 0.5 J. What is the potential energy of the block-spring system at this instant?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0.5\\ \\mathrm{J}$"
+        },
+        {
+          "label": "B",
+          "text": "$1.5\\ \\mathrm{J}$"
+        },
+        {
+          "label": "C",
+          "text": "$2.0\\ \\mathrm{J}$"
+        },
+        {
+          "label": "D",
+          "text": "$2.5\\ \\mathrm{J}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The total mechanical energy of the system is constant, therefore the sum of the kinetic and potential energies must be equal to the total mechanical energy."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u7_74_q3.png}\n\nA block is attached to a horizontal spring and is initially at rest at the equilibrium position $x = 0$, as shown in Figure 1. The block is then moved to position $x = -A$, as shown in Figure 2, and released from rest, undergoing simple harmonic motion. At the instant the block reaches position $x = +A$, another identical block is dropped onto and sticks to the block, as shown in Figure 3. The two-block-spring system then continues to undergo simple harmonic motion. Which of the following correctly compares the total mechanical energy $E_{\\mathrm{tot},2}$ of the two-block-spring system after the collision to the total mechanical energy $E_{\\mathrm{tot},1}$ of the one-block-spring system before the collision?",
+      "images": [
+        {
+          "file": "ap1_u7_74_q3.png",
+          "rel": "media/ap1_u7_74_q3.png",
+          "width": 0.42
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$E_{\\mathrm{tot},2} < E_{\\mathrm{tot},1}$"
+        },
+        {
+          "label": "B",
+          "text": "$E_{\\mathrm{tot},2} = E_{\\mathrm{tot},1}$"
+        },
+        {
+          "label": "C",
+          "text": "$E_{\\mathrm{tot},1} < E_{\\mathrm{tot},2} < 2E_{\\mathrm{tot},1}$"
+        },
+        {
+          "label": "D",
+          "text": "$E_{\\mathrm{tot},2} = 2E_{\\mathrm{tot},1}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Because the amplitude of oscillation does not change, the total mechanical energy of the two-block-spring system will be the same as that of the one-block-spring system."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "Block 1 of mass $m$ and Block 2 of mass $2m$ are attached to identical horizontal springs. Both blocks are displaced the same distance from equilibrium and released from rest, undergoing simple harmonic motion. Block 1 has maximum kinetic energy $K_{1,\\max}$ and maximum speed $v_{1,\\max}$, and Block 2 has maximum kinetic energy $K_{2,\\max}$ and maximum speed $v_{2,\\max}$. Which of the following correctly compares the maximum kinetic energies and maximum speeds of Block 1 and Block 2?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$K_{1,\\max} = K_{2,\\max}$; $v_{1,\\max} = v_{2,\\max}$"
+        },
+        {
+          "label": "B",
+          "text": "$K_{1,\\max} = K_{2,\\max}$; $v_{1,\\max} > v_{2,\\max}$"
+        },
+        {
+          "label": "C",
+          "text": "$K_{1,\\max} < K_{2,\\max}$; $v_{1,\\max} = v_{2,\\max}$"
+        },
+        {
+          "label": "D",
+          "text": "$K_{1,\\max} < K_{2,\\max}$; $v_{1,\\max} > v_{2,\\max}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Because the springs are identical and the springs are compressed by the same amount, they will have the same initial potential energy, and therefore the same total mechanical energy. Because the maximum kinetic energy is equal to the total mechanical energy, both blocks will have the same maximum kinetic energy. The speed is proportional to the kinetic energy and inversely proportional to the mass, as given by $v^{2} = \\frac{2K}{m}$, so Block 1 will have a greater speed because it has a smaller mass."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.63\\linewidth]{media/ap1_u7_74_q5.png}\n\nA block of mass $m = 2.0\\ \\mathrm{kg}$ is attached to a horizontal spring with spring constant $k = 25\\ \\mathrm{N/m}$. The block is displaced a distance 0.10 m from equilibrium and released from rest, as shown. The block oscillates in simple harmonic motion. The maximum speed that the block obtains is most nearly",
+      "images": [
+        {
+          "file": "ap1_u7_74_q5.png",
+          "rel": "media/ap1_u7_74_q5.png",
+          "width": 0.63
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$1.3\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "B",
+          "text": "$0.50\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "C",
+          "text": "$0.35\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "D",
+          "text": "$0.13\\ \\mathrm{m/s}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The total mechanical energy of the block-spring system is constant because there is no external net force exerted on the system. Immediately before the block is released, the total mechanical energy is equal to the spring potential energy, $U_{s} = \\frac{1}{2}k(\\Delta x)^{2}$. When the block reaches its maximum speed, the total mechanical energy is equal to the block's kinetic energy, $K_{\\max} = \\frac{1}{2}mv_{\\max}^{2}$ because the spring will be at its unstretched length. Solving for $v_{\\max}$ yields\n\n$U_{s} = K_{\\max}$\n\n$\\frac{1}{2}k(\\Delta x)^{2} = \\frac{1}{2}mv_{\\max}^{2}$\n\n$v_{\\max} = \\sqrt{\\frac{k(\\Delta x)^{2}}{m}}$\n\nSubstituting values yields\n\n$v_{\\max} = \\sqrt{\\frac{(25\\ \\mathrm{N/m})(0.10\\ \\mathrm{m})^{2}}{(2.0\\ \\mathrm{kg})}} = 0.35\\ \\mathrm{m/s}$."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "A block of mass 0.25 kg is attached to a horizontal spring with spring constant 100 N/m. The block is displaced a distance 0.020 m from equilibrium and released from rest, undergoing simple harmonic motion. The kinetic energy of the block when it is 0.010 m from equilibrium is most nearly",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0\\ \\mathrm{J}$"
+        },
+        {
+          "label": "B",
+          "text": "$0.005\\ \\mathrm{J}$"
+        },
+        {
+          "label": "C",
+          "text": "$0.015\\ \\mathrm{J}$"
+        },
+        {
+          "label": "D",
+          "text": "$0.020\\ \\mathrm{J}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The total mechanical energy of the block-spring system is constant because there is zero external net force exerted on the system. Therefore, the total mechanical energy of the spring-block system is equal to the initial potential energy of the system. When the block is 0.010 m from equilibrium, the system will have both potential and kinetic energy:\n\n$U_{i} = U_{0.1\\ \\mathrm{m}} + K_{0.1\\ \\mathrm{m}}$\n\n$K_{0.1\\ \\mathrm{m}} = U_{i} - U_{0.1\\ \\mathrm{m}} = \\frac{1}{2}kx_{i}^{2} - \\frac{1}{2}kx_{0.1\\ \\mathrm{m}}^{2} = \\frac{1}{2}k\\left(x_{i}^{2} - x_{0.1\\ \\mathrm{m}}^{2}\\right) = \\frac{1}{2}(100\\ \\mathrm{N/m})\\left((0.020\\ \\mathrm{m})^{2} - (0.010\\ \\mathrm{m})^{2}\\right)$."
+    },
+    {
+      "number": 7,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.52\\linewidth]{media/ap1_u7_74_q7.png}\n\nPendulum 1 and Pendulum 2 each consist of a sphere attached to an identical string fixed to a ceiling. The sphere in Pendulum 1 has mass $m$ and the sphere in Pendulum 2 has mass $2m$. Both pendulums are held in place at the same angular displacement from equilibrium, as shown, and released from rest, undergoing simple harmonic motion. Which of the following correctly compares the maximum kinetic energies $K_{\\max,1}$ and $K_{\\max,2}$ of Pendulum 1 and Pendulum 2, respectively?",
+      "images": [
+        {
+          "file": "ap1_u7_74_q7.png",
+          "rel": "media/ap1_u7_74_q7.png",
+          "width": 0.52
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$K_{\\max,1} < K_{\\max,2}$"
+        },
+        {
+          "label": "B",
+          "text": "$K_{\\max,1} = K_{\\max,2}$"
+        },
+        {
+          "label": "C",
+          "text": "$K_{\\max,1} > K_{\\max,2}$"
+        },
+        {
+          "label": "D",
+          "text": "It cannot be determined without knowing the length of the strings."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. When the pendulum has maximum kinetic energy, the potential energy is defined to be zero. In the case of a pendulum, the potential energy is defined as the potential energy of the sphere-Earth system relative to the lowest position of the sphere (i.e., the equilibrium position). The maximum kinetic energy therefore equals the maximum potential energy, which corresponds to the maximum displacement from equilibrium. Because the gravitational potential energy is given by $U_{g} = mg\\Delta h$, and $\\Delta h$ is the same for both pendulums, pendulum 2 will have a greater potential energy because it has a greater mass."
+    },
+    {
+      "number": 8,
+      "page": 8,
+      "stem": "A block-spring system is undergoing simple harmonic motion. Which of the following statements about the relative values of the maximum kinetic and potential energies of the system is correct?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The maximum kinetic energy is greater than the maximum potential energy."
+        },
+        {
+          "label": "B",
+          "text": "The maximum kinetic energy is equal to the maximum potential energy."
+        },
+        {
+          "label": "C",
+          "text": "The maximum kinetic energy is less than the maximum potential energy."
+        },
+        {
+          "label": "D",
+          "text": "The relative values of the maximum kinetic and potential energies depend on the mass of the block and the spring constant of the spring."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The total mechanical energy of the system is constant. When the kinetic energy is at its maximum value, the potential energy will be zero (because the block will be at the equilibrium position). Similarly, when the potential energy is at its maximum, the kinetic energy will be zero (because the block will be momentarily at rest). Therefore, the maximum energies must be equal to conserve energy."
+    },
+    {
+      "number": 9,
+      "page": 8,
+      "stem": "A simple pendulum is undergoing simple harmonic motion. Which of the following correctly indicates how the kinetic energy, $K$, of the pendulum and the gravitational potential energy, $U$, of the pendulum-Earth system are changing as the pendulum moves away from the equilibrium position?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Both $K$ and $U$ are decreasing."
+        },
+        {
+          "label": "B",
+          "text": "$K$ is decreasing and $U$ is increasing."
+        },
+        {
+          "label": "C",
+          "text": "$K$ is increasing and $U$ is decreasing."
+        },
+        {
+          "label": "D",
+          "text": "Both $K$ and $U$ are increasing."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The equilibrium position corresponds to the maximum speed, so the speed and therefore the kinetic energy will start to decrease. The equilibrium position also corresponds to the lowest point of the pendulum, so the height of the pendulum and therefore the gravitational potential energy of the system will begin to increase."
+    }
+  ]
+}

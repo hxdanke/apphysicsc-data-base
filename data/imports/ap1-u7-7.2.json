@@ -1,0 +1,245 @@
+{
+  "course": "ap1",
+  "topic": "7.2",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ7.2",
+    "title": "AP Physics 1 — Topic Questions 7.2 (Scoring Guide)",
+    "file": "SG_TQ7.2-20261209-082919-8fb585b6-6963-40ee-ba53-e980d044a02e.pdf",
+    "pages": 6
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.60\\linewidth]{media/ap1_u7_72_q1.png}\n\nA sled of mass $m$ is attached to one end of a horizontal spring with spring constant $k$, as shown. The other end of the spring is attached to a wall. The sled is free to move along a horizontal surface with negligible friction. A block of mass $2m$ is placed in and secured to the sled. The sled-block system is displaced a distance $x_{0}$ and then released. Which of the following expressions is equal to the time the sled-block system takes to travel a distance $8x_{0}$?",
+      "images": [
+        {
+          "file": "ap1_u7_72_q1.png",
+          "rel": "media/ap1_u7_72_q1.png",
+          "width": 0.6
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$4\\pi\\sqrt{\\frac{m}{k}}$"
+        },
+        {
+          "label": "B",
+          "text": "$16\\pi\\sqrt{\\frac{m}{k}}$"
+        },
+        {
+          "label": "C",
+          "text": "$4\\pi\\sqrt{\\frac{3m}{k}}$"
+        },
+        {
+          "label": "D",
+          "text": "$16\\pi\\sqrt{\\frac{3m}{k}}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The amplitude of oscillation is $x_{0}$, which corresponds to one quarter of a full oscillation, and therefore the time to travel a distance $x_{0}$ is one quarter of one period. Therefore, the time to travel eight amplitudes is twice the period. The total mass of the sled-block system is $3m$, so the period is $T_{s} = 2\\pi\\sqrt{\\frac{3m}{k}}$. Therefore,\n\n$t_{8x_{0}} = 2T_{s} = 4\\pi\\sqrt{\\frac{3m}{k}}$."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "A small sphere of mass $m_{0}$ is attached to a string of length $\\ell$ to form a simple pendulum that moves with a frequency $f_{0}$ when it is displaced by a small angle and released from rest. The sphere is removed and replaced with a sphere with mass $2m_{0}$ and the length of the string is reduced to $\\frac{\\ell}{2}$. Is the frequency of the pendulum the same in both situations? Why or why not?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the effect of increasing the mass of the sphere counteracts the effect of decreasing the string length."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the frequency of the pendulum is independent of the mass of the sphere and the length of string."
+        },
+        {
+          "label": "C",
+          "text": "No, because the greater sphere mass will cause the pendulum to have a smaller frequency."
+        },
+        {
+          "label": "D",
+          "text": "No, because the shorter string will cause the pendulum to have a greater frequency."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The frequency of the pendulum is independent of the mass of the sphere. The period of a pendulum is defined as $T_{\\mathrm{pend}} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$, which indicates decreasing the length of the string will decrease the period and therefore increase the frequency."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "A pendulum undergoes simple harmonic motion with period $T$ after being displaced by a small angle $\\Delta\\theta$ and then released from rest. A student claims that if the pendulum is displaced by an angle $\\frac{\\Delta\\theta}{2}$, it will oscillate with period $\\frac{T}{2}$. Is the student's claim correct? Why or why not?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the amplitude of the pendulum's oscillation will be smaller."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the period is proportional to the angular displacement."
+        },
+        {
+          "label": "C",
+          "text": "No, because for small angles the period of an object undergoing simple harmonic motion does not depend on the amplitude of oscillation."
+        },
+        {
+          "label": "D",
+          "text": "No, because the pendulum will have a smaller average speed, so will take longer to complete a full oscillation."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The period does not depend on the amplitude, only the length of the string and the acceleration due to gravity."
+    },
+    {
+      "number": 4,
+      "page": 3,
+      "stem": "A cart of mass $m$ is attached to a horizontal spring with spring constant $k$ and undergoes simple harmonic motion on a horizontal surface with period $T$. A student claims that quadrupling both the mass and the spring constant will cause the cart to undergo simple harmonic motion with a period of $2T$. Is the claim correct? Why or why not?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the period is proportional to the square root of the mass."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the period is proportional to the square root of the ratio $\\frac{m}{k}$."
+        },
+        {
+          "label": "C",
+          "text": "No, because quadrupling the mass and the spring constant will cause the period to quadruple."
+        },
+        {
+          "label": "D",
+          "text": "No, because the ratio $\\frac{m}{k}$ will not change if both quantities are quadrupled."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The period is proportional to the square root of the ratio $\\frac{m}{k}$ and the ratio will not change if both quantities increase by the same factor."
+    },
+    {
+      "number": 5,
+      "page": 3,
+      "stem": "An object of mass $m$ is attached to a horizontal spring and undergoes simple harmonic motion with frequency $f$ on a horizontal surface. Which of the following expressions is equal to the spring constant of the spring?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$4\\pi^{2}mf^{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{4\\pi^{2}m}{f^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$2\\pi\\sqrt{mf}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{2\\pi\\sqrt{m}}{f}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Combining $f = \\frac{1}{T}$ and $T = 2\\pi\\sqrt{\\frac{m}{k}}$ and solving for the spring constant $k$ yields\n\n$\\frac{1}{f} = 2\\pi\\sqrt{\\frac{m}{k}}$\n\n$\\frac{1}{f^{2}} = 4\\pi^{2}\\left(\\frac{m}{k}\\right)$\n\n$k = 4\\pi^{2}mf^{2}$."
+    },
+    {
+      "number": 6,
+      "page": 4,
+      "stem": "A block of mass $m$ is attached to a horizontal spring and undergoes simple harmonic motion with frequency $f_{1}$. The block is then removed from the spring and replaced with a block of mass $\\frac{m}{4}$, and this new block undergoes simple harmonic motion with frequency $f_{2}$. What is the ratio $f_{2} : f_{1}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$1 : 4$"
+        },
+        {
+          "label": "B",
+          "text": "$1 : 2$"
+        },
+        {
+          "label": "C",
+          "text": "$2 : 1$"
+        },
+        {
+          "label": "D",
+          "text": "$4 : 1$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The period of a block on a spring is given by $T = 2\\pi\\sqrt{\\frac{m}{k}}$. The frequency is the inverse of the period, $f = \\frac{1}{T} = \\frac{1}{2\\pi}\\sqrt{\\frac{k}{m}}$, and therefore the frequency is inversely proportional to the square root of the block's mass. Decreasing the mass by a factor of four will increase the frequency by a factor of two, and therefore $f_{2} = 2f_{1}$."
+    },
+    {
+      "number": 7,
+      "page": 4,
+      "stem": "A sphere of mass $m$ is attached to one end of a string of negligible mass and length $L$. The other end of the string is attached to the ceiling. The sphere is displaced slightly from its equilibrium position and released from rest, undergoing simple harmonic motion. Which of the following expressions correctly represents the number of oscillations the sphere completes in one second, assuming the quantities are in conventional SI units?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$2\\pi\\sqrt{\\frac{L}{g}}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{1}{2\\pi}\\sqrt{\\frac{g}{L}}$"
+        },
+        {
+          "label": "C",
+          "text": "$2\\pi\\sqrt{\\frac{L}{mg}}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{1}{2\\pi}\\sqrt{\\frac{mg}{L}}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The number of oscillations per unit time is the frequency, which is the inverse of the period:\n\n$f = \\frac{1}{T} = \\frac{1}{\\left(2\\pi\\sqrt{\\frac{L}{g}}\\right)} = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{L}}$."
+    },
+    {
+      "number": 8,
+      "page": 5,
+      "stem": "A pendulum consists of a sphere suspended from a string with negligible mass. When the sphere is displaced by a small angle and released, the sphere undergoes simple harmonic motion with a frequency $f_{0}$. The pendulum is then taken into an elevator that is accelerating upward with an acceleration of magnitude $a = 0.21g$. If the pendulum is displaced by the same small angle while in the elevator and released, the frequency of its oscillation will be most nearly",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0.46f_{0}$"
+        },
+        {
+          "label": "B",
+          "text": "$f_{0}$"
+        },
+        {
+          "label": "C",
+          "text": "$1.10f_{0}$"
+        },
+        {
+          "label": "D",
+          "text": "$1.21f_{0}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The period of a pendulum undergoing simple harmonic motion is given by $T_{\\mathrm{pend}} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$, where $\\ell$ is the length of the string and $g$ is the acceleration due to gravity. The frequency of the pendulum in the original scenario is therefore $f_{0} = \\frac{1}{T} = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{\\ell}}$. When the pendulum is in the accelerating elevator, the effective acceleration due to gravity is the sum of $g$ and the acceleration of the elevator (analogous to an object's apparent weight changing when it is in an accelerating reference frame). Therefore, the frequency of the pendulum in the elevator is $f_{\\mathrm{elev}} = \\frac{1}{2\\pi}\\sqrt{\\frac{g+a}{\\ell}} = \\frac{1}{2\\pi}\\sqrt{\\frac{g+0.21g}{\\ell}} = \\frac{1}{2\\pi}\\sqrt{\\frac{1.21g}{\\ell}}$. Comparing this to $f_{0}$ yields\n\n$f_{\\mathrm{elev}} = \\left(\\sqrt{1.21}\\right)\\frac{1}{2\\pi}\\sqrt{\\frac{g}{\\ell}} = 1.10f_{0}$."
+    },
+    {
+      "number": 9,
+      "page": 6,
+      "stem": "A block of mass $m$ is attached to a horizontal spring with spring constant $k$. The block is displaced by a distance $\\Delta x$ from equilibrium and released. The block takes time $t_{0}$ to return to its equilibrium position. The spring is then replaced with a different spring, and the block is displaced by a distance $2\\Delta x$ from equilibrium. The block returns to equilibrium in time $\\frac{t_{0}}{4}$. What is the spring constant of the new spring?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$k$"
+        },
+        {
+          "label": "B",
+          "text": "$2k$"
+        },
+        {
+          "label": "C",
+          "text": "$4k$"
+        },
+        {
+          "label": "D",
+          "text": "$16k$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The time it takes to return to equilibrium represents one quarter of a full period. The period is defined as $T_{\\mathrm{sp}} = 2\\pi\\sqrt{\\frac{m}{k}}$, which indicates that the period is inversely proportional to the square root of the spring constant and that the period does not depend on the initial displacement (which is the amplitude). The period of the block's oscillation when attached to the second spring is one quarter that for the original spring. Therefore, the spring constant of the second spring must be a factor of 16 greater than the original spring."
+    }
+  ]
+}
