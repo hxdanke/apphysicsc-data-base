@@ -1,0 +1,310 @@
+{
+  "course": "ap1",
+  "topic": "6.1",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ6.1",
+    "title": "AP Physics 1 — Topic Questions 6.1 (Scoring Guide)",
+    "file": "SG_TQ6.1-20261209-082558-aa9cc793-b3cc-4bae-a291-abc058fc9db2.pdf",
+    "pages": 9
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u6_61_q1.png}\n\nThe graph shows the angular speed as a function of time for a disk with rotational inertia $2.5 \\times 10^{-3}\\ \\mathrm{kg\\cdot m^{2}}$. At time 5 s, the kinetic energy of the disk is most nearly",
+      "images": [
+        {
+          "file": "ap1_u6_61_q1.png",
+          "rel": "media/ap1_u6_61_q1.png",
+          "width": 0.51
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$7.5 \\times 10^{-2}\\ \\mathrm{J}$"
+        },
+        {
+          "label": "B",
+          "text": "$1.1\\ \\mathrm{J}$"
+        },
+        {
+          "label": "C",
+          "text": "$6.0\\ \\mathrm{J}$"
+        },
+        {
+          "label": "D",
+          "text": "$75\\ \\mathrm{J}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Rotational kinetic energy is defined as $K_{\\mathrm{rot}} = \\frac{1}{2}I\\omega^{2}$. At time 5 s, the angular velocity has magnitude 30 rad/s. Substituting this value and the rotational inertia yields\n\n$K_{\\mathrm{rot}} = \\frac{1}{2}(2.5 \\times 10^{-3}\\ \\mathrm{kg\\cdot m^{2}})(30\\ \\mathrm{rad/s})^{2} = 1.1\\ \\mathrm{J}$."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "An asteroid is moving through deep space far from any other objects. The linear velocity of the center of mass of the asteroid is constant and the asteroid is rotating about its center of mass with constant angular velocity. Which of the following statements correctly describe the rotational and translational kinetic energy of the asteroid?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The rotational kinetic energy must be less than the translational kinetic energy."
+        },
+        {
+          "label": "B",
+          "text": "The rotational kinetic energy must be equal to the translational kinetic energy."
+        },
+        {
+          "label": "C",
+          "text": "The rotational kinetic energy must be greater than the translational kinetic energy."
+        },
+        {
+          "label": "D",
+          "text": "The rotational kinetic energy can be less than, equal to, or greater than the translational kinetic energy."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Depending on the linear velocity, angular velocity, mass, and rotational inertia of the asteroid, the rotational and translational kinetic energies could have any value."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.52\\linewidth]{media/ap1_u6_61_q3.png}\n\nAt time $t = 0$, Hoop 1 is dropped from rest and identical Hoop 2, which is rotating about its center of mass with constant angular speed, is simultaneously launched vertically upward from the ground, as shown. At time $t = 0$, the translational kinetic energy of Hoop 2 is equal to its rotational kinetic energy. A short time later, at time $t = t_{1}$, Hoop 1 has traveled downward a distance $\\Delta h$ and Hoop 2 has traveled upward a distance $\\Delta h$ (as indicated by the dotted circles) and the center of mass velocity of Hoop 2 is momentarily zero. Which of the following correctly compares $K_{\\mathrm{tot},1}$ and $K_{\\mathrm{tot},2}$, the total kinetic energy of Hoop 1 and Hoop 2, respectively, at time $t = t_{1}$?",
+      "images": [
+        {
+          "file": "ap1_u6_61_q3.png",
+          "rel": "media/ap1_u6_61_q3.png",
+          "width": 0.52
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$K_{\\mathrm{tot},1} < K_{\\mathrm{tot},2}$"
+        },
+        {
+          "label": "B",
+          "text": "$K_{\\mathrm{tot},1} = K_{\\mathrm{tot},2}$"
+        },
+        {
+          "label": "C",
+          "text": "$K_{\\mathrm{tot},1} > (K_{\\mathrm{tot},2} = 0)$"
+        },
+        {
+          "label": "D",
+          "text": "$K_{\\mathrm{tot},1} > K_{\\mathrm{tot},2} > 0$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. At time $t = 0$, Hoop 1 has zero kinetic energy because it is at rest, and after falling a distance $\\Delta h$ it has kinetic energy $mg\\Delta h$ because its vertical distance decreases by a distance $\\Delta h$. Because the center of mass of Hoop 2 is at rest at $t_{1}$, its translational kinetic energy is zero, so the initial translational kinetic energy of Hoop 2 must have been $mg\\Delta h$. Initially, the rotational kinetic energy of Hoop 2 is equal to its translational kinetic energy, so its rotational kinetic energy must also be $mg\\Delta h$. There is no torque exerted on Hoop 2, so its rotational kinetic energy does not change as it ascends, and therefore at time $t_{1}$, its total kinetic energy is equal to its rotational kinetic energy, $mg\\Delta h$."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "Satellites 1 and 2 are moving through space far from each other and any other objects. The center of mass of both satellites moves with constant speed $v$ and both satellites rotate about their center of mass with constant angular speed $\\omega$. Satellite 1 has mass $m$ and rotational inertia $I$ while Satellite 2 has mass $m$ and rotational inertia $2I$. Which of the following correctly compares $K_{\\mathrm{tot},2}$ and $K_{\\mathrm{tot},1}$, the total kinetic energy of Satellites 2 and 1, respectively?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$K_{\\mathrm{tot},2} = K_{\\mathrm{tot},1}$"
+        },
+        {
+          "label": "B",
+          "text": "$K_{\\mathrm{tot},1} < K_{\\mathrm{tot},2} < 2K_{\\mathrm{tot},1}$"
+        },
+        {
+          "label": "C",
+          "text": "$K_{\\mathrm{tot},2} = 2K_{\\mathrm{tot},1}$"
+        },
+        {
+          "label": "D",
+          "text": "$K_{\\mathrm{tot},2} > 2K_{\\mathrm{tot},1}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The total kinetic energy is the sum of the translational and rotational kinetic energies, $K_{\\mathrm{tot}} = K_{\\mathrm{trans}} + K_{\\mathrm{rot}}$. Both satellites have the same mass and translational speed, so have the same translational kinetic energy. Both satellites have the same angular speed, but Satellite 2 has twice the rotational inertia as Satellite 1, so therefore has twice the rotational kinetic energy. $K_{\\mathrm{tot},1} = K_{\\mathrm{trans}} + K_{\\mathrm{rot}}$; $K_{\\mathrm{tot},2} = K_{\\mathrm{trans}} + 2K_{\\mathrm{rot}}$;\n\n$\\frac{K_{\\mathrm{tot},2}}{K_{\\mathrm{tot},1}} = \\frac{K_{\\mathrm{trans}} + 2K_{\\mathrm{rot}}}{K_{\\mathrm{trans}} + K_{\\mathrm{rot}}}$.\n\nTherefore, $K_{\\mathrm{tot},2}$ will be greater than $K_{\\mathrm{tot},1}$ but less than $2K_{\\mathrm{tot},1}$."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u6_61_q5.png}\n\nA device consists of two rods of negligible mass with a sphere of mass $m$ connected to one end of each rod. Each rod is free to rotate independently about a shared axis. At the instant shown in the figure, the left rod is rotating clockwise and the right rod is rotating counterclockwise, and each sphere has speed $v$ and is moving toward the top of the page. The sum of the translational kinetic energy of the two spheres is $K_{\\mathrm{trans}}$. The total rotational kinetic energy of the spheres-and-rods system is $K_{\\mathrm{sys}}$. Which of the following correctly compares $K_{\\mathrm{trans}}$ to $K_{\\mathrm{sys}}$?",
+      "images": [
+        {
+          "file": "ap1_u6_61_q5.png",
+          "rel": "media/ap1_u6_61_q5.png",
+          "width": 0.42
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$K_{\\mathrm{trans}} < K_{\\mathrm{sys}}$"
+        },
+        {
+          "label": "B",
+          "text": "$(K_{\\mathrm{trans}} = K_{\\mathrm{sys}}) > 0$"
+        },
+        {
+          "label": "C",
+          "text": "$K_{\\mathrm{trans}} > (K_{\\mathrm{sys}} = 0)$"
+        },
+        {
+          "label": "D",
+          "text": "$K_{\\mathrm{trans}} > K_{\\mathrm{sys}} > 0$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The translational kinetic energy of the spheres is equivalent to the rotational kinetic energy of the spheres-rods system. This is because the masses of the rods are negligible, so the only contribution to the rotational kinetic energy is the motion of the spheres."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u6_61_q6.png}\n\nA small sphere of mass 0.50 kg is attached to the right end of a uniform rod of length 0.60 m and rotational inertia $0.20\\ \\mathrm{kg\\cdot m^{2}}$, as shown in the top-view figure. The rod-sphere system can rotate around a pivot at the left end of the rod. The rod-sphere system rotates so that the sphere maintains a constant linear speed of 2.0 m/s. The kinetic energy of the rod-sphere system is most nearly",
+      "images": [
+        {
+          "file": "ap1_u6_61_q6.png",
+          "rel": "media/ap1_u6_61_q6.png",
+          "width": 0.45
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$1.0\\ \\mathrm{J}$"
+        },
+        {
+          "label": "B",
+          "text": "$1.1\\ \\mathrm{J}$"
+        },
+        {
+          "label": "C",
+          "text": "$1.4\\ \\mathrm{J}$"
+        },
+        {
+          "label": "D",
+          "text": "$2.1\\ \\mathrm{J}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The kinetic energy of the rod-sphere system is the sum of the kinetic energies of the sphere and the rod. The kinetic energy of the sphere is $K_{s} = \\frac{1}{2}mv^{2}$ and the kinetic energy of the rotating rod is $K_{r} = \\frac{1}{2}I\\omega^{2}$. The angular speed can be written in terms of the linear speed $v$ of the sphere and the length $L$ of the rod as $\\omega = \\frac{v}{L}$. Therefore,\n\n$K_{\\mathrm{sys}} = K_{s} + K_{r} = \\frac{1}{2}mv^{2} + \\frac{1}{2}I\\left(\\frac{v}{L}\\right)^{2}$.\n\nSubstituting values yields\n\n$K_{\\mathrm{tot}} = \\frac{1}{2}(0.50\\ \\mathrm{kg})(2.0\\ \\mathrm{m/s})^{2} + \\frac{1}{2}(0.20\\ \\mathrm{kg\\cdot m^{2}})\\left(\\frac{2.0\\ \\mathrm{m/s}}{0.60\\ \\mathrm{m}}\\right)^{2} = 2.1\\ \\mathrm{J}$."
+    },
+    {
+      "number": 7,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.74\\linewidth]{media/ap1_u6_61_q7.png}\n\nIn Figure 1, a solid disk is attached to a rod of negligible mass that is rotating with constant angular speed $\\omega_{0}$ about a pivot at its center. In Figure 2, the disk is attached to the rod so that it is centered on the pivot, and the rod again rotates with constant speed $\\omega_{0}$. Which of the following correctly compares the kinetic energies $K_{1}$ and $K_{2}$ of the disk in Figure 1 and Figure 2, respectively?",
+      "images": [
+        {
+          "file": "ap1_u6_61_q7.png",
+          "rel": "media/ap1_u6_61_q7.png",
+          "width": 0.74
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$K_{1} < K_{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$K_{1} = K_{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$K_{1} > (K_{2} = 0)$"
+        },
+        {
+          "label": "D",
+          "text": "$K_{1} > K_{2} > 0$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The rotational kinetic energy of the disk is defined as $K_{\\mathrm{rot}} = \\frac{1}{2}I\\omega^{2}$. In Figure 1, the rotational inertia of the disk about the pivot is given by the parallel axis theorem: $I_{1} = I_{\\mathrm{cm}} + md^{2}$, where $I_{\\mathrm{cm}}$ is the rotational inertia of the disk about its center of mass, $m$ is the mass of the disk, and $d$ is the displacement of the disk's center of mass from the rotation axis. In Figure 2, the disk is rotating about its center of mass, so its rotational inertia is $I_{2} = I_{\\mathrm{cm}}$. Therefore, $I_{1} > I_{2}$ and because the angular speed is the same in both figures, $K_{1} > K_{2} > 0$."
+    },
+    {
+      "number": 8,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u6_61_q8.png}\n\nA miniature, solid globe with mass 0.25 kg and radius 0.10 m is spinning in place about a vertical axis with the equator horizontal, as shown. A point on the globe's equator, represented by the dot in the figure, has a linear speed of 4.0 m/s. The rotational inertia of a solid sphere of mass $m$ and radius $r$ is $\\frac{2}{5}mr^{2}$. The rotational kinetic energy of the globe is most nearly",
+      "images": [
+        {
+          "file": "ap1_u6_61_q8.png",
+          "rel": "media/ap1_u6_61_q8.png",
+          "width": 0.25
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0.8\\ \\mathrm{J}$"
+        },
+        {
+          "label": "B",
+          "text": "$2.0\\ \\mathrm{J}$"
+        },
+        {
+          "label": "C",
+          "text": "$4.0\\ \\mathrm{J}$"
+        },
+        {
+          "label": "D",
+          "text": "$200\\ \\mathrm{J}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Rotational kinetic energy is defined as $K_{\\mathrm{rot}} = \\frac{1}{2}I\\omega^{2}$. The angular speed is related to the linear speed by $\\omega = \\frac{v}{r}$. Substituting this relationship and the expression for the rotational inertia yields\n\n$K_{\\mathrm{rot}} = \\frac{1}{2}I\\omega^{2} = \\frac{1}{2}\\left(\\frac{2}{5}mr^{2}\\right)\\left(\\frac{v}{r}\\right)^{2} = \\frac{1}{5}mv^{2} = \\left(\\frac{1}{5}\\right)(0.25\\ \\mathrm{kg})(4.0\\ \\mathrm{m/s})^{2} = 0.8\\ \\mathrm{J}$."
+    },
+    {
+      "number": 9,
+      "page": 9,
+      "stem": "In a demonstration, a teacher holds the axle of a wheel that is spinning with constant angular speed. The teacher then releases the axle and the wheel begins to fall toward the ground. As the wheel falls, its angular speed remains constant. Which of the following correctly describes how the rotational kinetic energy $K_{\\mathrm{rot}}$ of the wheel and the total kinetic energy $K_{\\mathrm{tot}}$ of the wheel change, if at all, after the wheel is released but before it reaches the ground?",
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "",
+          "$K_{\\mathrm{rot}}$",
+          "$K_{\\mathrm{tot}}$"
+        ],
+        "rows": [
+          [
+            "A",
+            "Constant",
+            "Constant"
+          ],
+          [
+            "B",
+            "Constant",
+            "Increasing"
+          ],
+          [
+            "C",
+            "Increasing",
+            "Constant"
+          ],
+          [
+            "D",
+            "Increasing",
+            "Increasing"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The total kinetic energy is the sum of the rotational and translational kinetic energy. The wheel will continue spinning with constant angular speed, so the rotational kinetic energy will remain constant., The translational kinetic energy will increase because the speed of the center of mass of the wheel will be increasing as it falls."
+    }
+  ]
+}

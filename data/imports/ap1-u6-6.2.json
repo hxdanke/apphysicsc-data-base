@@ -1,0 +1,309 @@
+{
+  "course": "ap1",
+  "topic": "6.2",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ6.2",
+    "title": "AP Physics 1 — Topic Questions 6.2 (Scoring Guide)",
+    "file": "SG_TQ6.2-20261209-082621-6e1204c5-4fd2-46c5-a938-e5c5125e9b16.pdf",
+    "pages": 9
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u6_62_q1.png}\n\nA wheel with rotational inertia $I$ and radius $R$ initially spins with angular speed $\\omega_{0}$. A wooden block is pressed against the rim of the wheel, as shown. The block exerts a normal force of magnitude $F_{N}$ on the rim of the wheel, causing the wheel to slow down to rest. The coefficient of kinetic friction between the wheel and the block is $\\mu_{k}$. Which of the following is equal to the angular displacement of the wheel as it slows down to rest?",
+      "images": [
+        {
+          "file": "ap1_u6_62_q1.png",
+          "rel": "media/ap1_u6_62_q1.png",
+          "width": 0.51
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{I\\omega_{0}}{\\mu_{k}F_{N}}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{I\\omega_{0}^{2}}{2\\mu_{k}F_{N}}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{I\\omega_{0}}{R\\mu_{k}F_{N}}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{I\\omega_{0}^{2}}{2R\\mu_{k}F_{N}}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The block exerts a normal force $F_{N}$ on the wheel, so the frictional force that the block exerts on the wheel is $\\mu_{k}F_{N}$. Therefore, magnitude of the torque exerted by the block on the wheel is $\\tau = RF\\sin\\theta = R\\mu_{k}F_{N}$. The magnitude of the energy dissipated by the torque is defined as $W = \\tau\\Delta\\theta$, which can be solved for the angular displacement: $\\Delta\\theta = \\frac{W}{\\tau}$. The magnitude of the energy dissipated by the torque is equal to the magnitude of the change in rotational kinetic energy of the wheel. The wheel comes to rest, so the magnitude of the change in the kinetic energy is equal to the initial kinetic energy, $\\frac{1}{2}I\\omega_{0}^{2}$. Substituting this into the equation for the angular displacement yields\n\n$\\Delta\\theta = \\frac{\\left(\\frac{1}{2}I\\omega_{0}^{2}\\right)}{R\\mu_{k}F_{N}} = \\frac{I\\omega_{0}^{2}}{2R\\mu_{k}F_{N}}$."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.57\\linewidth]{media/ap1_u6_62_q2.png}\n\nThe graph shows the net torque exerted on a rigid system that is free to rotate around a fixed axis as a function of the angular displacement $\\theta$. Two trials are performed. In Trial A, a constant net torque is applied to the system and in Trial B a varying net torque is applied to the system, as indicated in the graph. Which of the following correctly compares the work $W_{A}$ done on the system in Trial A to the work $W_{B}$ done on the system in Trial B?",
+      "images": [
+        {
+          "file": "ap1_u6_62_q2.png",
+          "rel": "media/ap1_u6_62_q2.png",
+          "width": 0.57
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$W_{B} < W_{A}$"
+        },
+        {
+          "label": "B",
+          "text": "$W_{B} = W_{A}$"
+        },
+        {
+          "label": "C",
+          "text": "$W_{B} > (W_{A} = 0)$"
+        },
+        {
+          "label": "D",
+          "text": "$W_{B} > W_{A} > 0$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The work done on the system equal to the area under a graph of torque as a function of angular position. The areas under the graphs for both trials are equal."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u6_62_q3.png}\n\nIn Figures 1 and 2, a rod is initially rotating counterclockwise with angular speed $\\omega_{0}$ about an axis at the center of the rod when two tangential forces of magnitude $F$ are exerted on the ends of the rod in the directions indicated in the figures. Friction forces are negligible. The forces are exerted over the same angular displacement $\\Delta\\theta$ of the rod. Which of the following correctly compares $W_{1}$ and $W_{2}$, the total work done on the rod in Figure 1 and Figure 2, respectively?",
+      "images": [
+        {
+          "file": "ap1_u6_62_q3.png",
+          "rel": "media/ap1_u6_62_q3.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$W_{1} < W_{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$W_{1} = W_{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$W_{1} > (W_{2} = 0)$"
+        },
+        {
+          "label": "D",
+          "text": "$W_{1} > W_{2} > 0$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. In Figure 1, both forces exert a counterclockwise torque so there is a nonzero net torque, and therefore nonzero net work is done. In Figure 2, one force exerts a clockwise torque and the other force exerts a counterclockwise torque with the same magnitude, so the net torque is zero, and therefore zero work is done."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "In Trial 1, a net torque with constant magnitude $\\tau_{0}$ is exerted on a disk over a time $\\Delta t$, bringing it from rest to an angular velocity $\\omega_{1}$. In Trial 2, a torque with constant magnitude $2\\tau_{0}$ is exerted on the same disk, which is again initially at rest, for the same amount of time, $\\Delta t$. What is the ratio $W_{2} : W_{1}$, where $W_{2}$ and $W_{1}$ are the work done in Trial 2 and Trial 1, respectively?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$4 : 1$"
+        },
+        {
+          "label": "B",
+          "text": "$2 : 1$"
+        },
+        {
+          "label": "C",
+          "text": "$1 : 2$"
+        },
+        {
+          "label": "D",
+          "text": "$1 : 4$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The work done on the disk is related to the torque exerted on the disk and the angular displacement of the disk, $W = \\tau\\Delta\\theta$. The angular displacement of the disk can be found by using kinematics: $\\theta_{f} = \\theta_{i} + \\omega t + \\frac{1}{2}\\alpha t^{2}$, so $\\theta_{f} = \\frac{1}{2}\\alpha t^{2}$. And the angular acceleration of the disk can be related to torque $\\tau = I\\alpha$. Combining these two equations, the angular displacement of the disk is equal to: $\\theta_{f} = \\frac{1}{2}\\left(\\frac{\\tau}{I}\\right)t^{2}$. Therefore, the work done on a disk by a torque over a time is equal to: $W = \\tau\\Delta\\theta$, $W = \\tau\\left(\\frac{1}{2}\\right)\\left(\\frac{\\tau}{I}\\right)t^{2}$, $W = \\frac{\\tau^{2}t^{2}}{2I}$. If the work done in trial 1 is $W_{1}$, when the torque exerted on the same disk over the same interval of time, the work $W_{2}$ is 4 times larger."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u6_62_q5.png}\n\nA string is wrapped around a pulley of radius $r$, as shown. Each end of the string is attached to a block, which are initially held at rest, and the blocks are released simultaneously. Block 2, of mass $m_{2}$, begins accelerating downward while Block 1, of mass $m_{1}$ accelerates upward. The string does not slip on the pulley, and the pulley rotates with negligible friction about an axis at the center of the pulley. The string exerts tension forces with magnitudes $T_{1}$ and $T_{2}$ on Block 1 and Block 2, respectively. After a time interval $\\Delta t$, the pulley has angular speed $\\omega$. Which of the following expressions is equal to the pulley's rotational kinetic energy after a time $\\Delta t$?",
+      "images": [
+        {
+          "file": "ap1_u6_62_q5.png",
+          "rel": "media/ap1_u6_62_q5.png",
+          "width": 0.3
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{1}{2}(m_{2} - m_{1})r^{2}\\omega^{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{1}{2}(m_{2} + m_{1})r^{2}\\omega^{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{1}{2}(T_{2} - T_{1})r\\omega\\Delta t$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{1}{2}(T_{2} + T_{1})r\\omega\\Delta t$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The change in the rotational kinetic energy is equal to the work done on the pulley, which is defined as $W = \\tau\\Delta\\theta$. The net torque exerted by the string segments is $\\tau = (T_{2} - T_{1})r$. The angular displacement is given by\n\n$\\Delta\\theta = \\frac{1}{2}\\alpha t^{2} = \\frac{1}{2}\\left(\\frac{\\Delta\\omega}{\\Delta t}\\right)(\\Delta t)^{2} = \\frac{1}{2}\\omega\\Delta t$.\n\nCombining these yields:\n\n$W = \\tau\\Delta\\theta = ((T_{2} - T_{1})r)\\left(\\frac{1}{2}\\omega\\Delta t\\right) = \\frac{1}{2}(T_{2} - T_{1})r\\omega\\Delta t$."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "A net force $F_{1}$ is exerted tangentially to the outside of a uniform disk of rotational inertia $I_{1}$ over an angular displacement of $\\Delta\\theta_{1}$, causing the disk to gain rotational kinetic energy $\\Delta K_{1}$. The same net force is then exerted tangentially to the outside of a second uniform disk over the same angular displacement, causing the second disk to gain rotational kinetic energy $\\Delta K_{2}$. The second disk has the same radius as the first disk, but with rotational inertia $I_{2} = 2I_{1}$. Which of the following is equal to the ratio $\\Delta K_{1} : \\Delta K_{2}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$2 : 1$"
+        },
+        {
+          "label": "B",
+          "text": "$1 : 1$"
+        },
+        {
+          "label": "C",
+          "text": "$1 : 2$"
+        },
+        {
+          "label": "D",
+          "text": "The ratio cannot be determined without knowing the relative masses of the disks."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The rotational kinetic energy gained is equal to the work done on the disk by the torque, which is defined as $W = \\tau\\Delta\\theta$. Since the radius of the disk and net force is the same in both cases, the same torque is exerted over the same angular displacement, so the change in kinetic energy is the same for both disks."
+    },
+    {
+      "number": 7,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.57\\linewidth]{media/ap1_u6_62_q7.png}\n\nDisks A and B are initially at rest. Strings with negligible mass are wrapped around the edge of each disk and the strings are pulled with equal forces of magnitude $F$, as shown. The disks are free to rotate about their centers with negligible friction. Disk A has radius $r_{0}$ and rotational inertia $I_{0}$. Disk B has radius $2r_{0}$ and rotational inertia $4I_{0}$. Which expression correctly relates the change in rotational kinetic energy, $\\Delta K$, of the two disks after each string has been pulled a linear distance $x$?",
+      "images": [
+        {
+          "file": "ap1_u6_62_q7.png",
+          "rel": "media/ap1_u6_62_q7.png",
+          "width": 0.57
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\Delta K_{A} = 2\\Delta K_{B}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\Delta K_{A} = \\Delta K_{B}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\Delta K_{A} = \\frac{\\Delta K_{B}}{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\Delta K_{A} = \\frac{\\Delta K_{B}}{4}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The change in rotational kinetic energy is equal to the work done by the net torque, which is defined as $W = \\tau\\Delta\\theta$. The torque exerted by the string is defined as $\\tau = rF$ and the angular displacement is defined as $\\Delta\\theta = \\frac{x}{r}$. For Disk A, this yields: $W = r_{0}F\\Delta\\theta = r_{0}F\\left(\\frac{x}{r_{0}}\\right) = Fx$. And for Disk B, this yields: $W = 2r_{0}F\\Delta\\theta = 2r_{0}F\\left(\\frac{x}{2r_{0}}\\right) = Fx$."
+    },
+    {
+      "number": 8,
+      "page": 8,
+      "stem": "Wheels A, B, and C have different rotational inertias. In an experiment, each wheel is spinning on its axis with nonzero angular speed when a torque $\\tau$ is exerted on the wheel as the wheel moves through an angular displacement $\\Delta\\theta$, causing the angular speed to change by an amount $\\Delta\\omega$. The table shows the values of $\\tau$, $\\Delta\\theta$, and $\\Delta\\omega$ for each wheel. Which of the following correctly relates the work $W_{A}$, $W_{B}$, and $W_{C}$ done on the wheel in trials A, B, and C, respectively?",
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Wheel",
+          "$\\tau$",
+          "$\\Delta\\theta$",
+          "$\\Delta\\omega$"
+        ],
+        "rows": [
+          [
+            "A",
+            "$1.0\\ \\mathrm{N\\cdot m}$",
+            "$\\frac{3\\pi}{2}$",
+            "0.5 rad/s"
+          ],
+          [
+            "B",
+            "$1.5\\ \\mathrm{N\\cdot m}$",
+            "$2\\pi$",
+            "1.0 rad/s"
+          ],
+          [
+            "C",
+            "$3.0\\ \\mathrm{N\\cdot m}$",
+            "$\\frac{\\pi}{2}$",
+            "2.0 rad/s"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "$W_{A} > W_{B} > W_{C}$"
+        },
+        {
+          "label": "B",
+          "text": "$W_{B} > (W_{A} = W_{C})$"
+        },
+        {
+          "label": "C",
+          "text": "$W_{B} > W_{A} > W_{C}$"
+        },
+        {
+          "label": "D",
+          "text": "$W_{C} > W_{B} > W_{A}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The work done is defined as $W = \\tau\\Delta\\theta$. This correctly relates the product of torque and angular displacement for the three wheels."
+    },
+    {
+      "number": 9,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u6_62_q9.png}\n\nThe net torque exerted on a rigid system as a function of the system's angular position is represented in the graph shown. Which of the following expressions is equal to the work done on the system?",
+      "images": [
+        {
+          "file": "ap1_u6_62_q9.png",
+          "rel": "media/ap1_u6_62_q9.png",
+          "width": 0.56
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$-\\frac{3\\tau_{0}}{\\theta_{f}}$"
+        },
+        {
+          "label": "B",
+          "text": "$2\\tau_{0}\\theta_{f}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{7}{2}\\tau_{0}\\theta_{f}$"
+        },
+        {
+          "label": "D",
+          "text": "$5\\tau_{0}\\theta_{f}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The work is equal to the area under the graph, which is $2\\tau_{0}\\theta_{f} + \\left(\\frac{5\\tau_{0} - 2\\tau_{0}}{2}\\right)\\theta_{f} = \\frac{7}{2}\\tau_{0}\\theta_{f}$."
+    }
+  ]
+}

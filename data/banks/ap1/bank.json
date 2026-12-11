@@ -11652,6 +11652,1238 @@
    "needs_review": false,
    "stem_blocks": [],
    "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.1-Q1",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.1",
+   "topic_title": "Rotational Kinetic Energy",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u6_61_q1.png}\n\nThe graph shows the angular speed as a function of time for a disk with rotational inertia $2.5 \\times 10^{-3}\\ \\mathrm{kg\\cdot m^{2}}$. At time 5 s, the kinetic energy of the disk is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$7.5 \\times 10^{-2}\\ \\mathrm{J}$"
+    },
+    {
+     "label": "B",
+     "text": "1.1 J"
+    },
+    {
+     "label": "C",
+     "text": "6.0 J"
+    },
+    {
+     "label": "D",
+     "text": "75 J"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Rotational kinetic energy is defined as $K_{\\mathrm{rot}} = \\frac{1}{2}I\\omega^{2}$. At time 5 s, the angular velocity has magnitude 30 rad/s. Substituting this value and the rotational inertia yields\n\n$K_{\\mathrm{rot}} = \\frac{1}{2}(2.5 \\times 10^{-3}\\ \\mathrm{kg\\cdot m^{2}})(30\\ \\mathrm{rad/s})^{2} = 1.1\\ \\mathrm{J}$.",
+   "images": [
+    {
+     "file": "ap1_u6_61_q1.png",
+     "rel": "media/ap1_u6_61_q1.png",
+     "width": 0.51
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.1-Q2",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.1",
+   "topic_title": "Rotational Kinetic Energy",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "An asteroid is moving through deep space far from any other objects. The linear velocity of the center of mass of the asteroid is constant and the asteroid is rotating about its center of mass with constant angular velocity. Which of the following statements correctly describe the rotational and translational kinetic energy of the asteroid?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The rotational kinetic energy must be less than the translational kinetic energy."
+    },
+    {
+     "label": "B",
+     "text": "The rotational kinetic energy must be equal to the translational kinetic energy."
+    },
+    {
+     "label": "C",
+     "text": "The rotational kinetic energy must be greater than the translational kinetic energy."
+    },
+    {
+     "label": "D",
+     "text": "The rotational kinetic energy can be less than, equal to, or greater than the translational kinetic energy."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. Depending on the linear velocity, angular velocity, mass, and rotational inertia of the asteroid, the rotational and translational kinetic energies could have any value.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.1-Q3",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.1",
+   "topic_title": "Rotational Kinetic Energy",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.52\\linewidth]{media/ap1_u6_61_q3.png}\n\nAt time $t = 0$, Hoop 1 is dropped from rest and identical Hoop 2, which is rotating about its center of mass with constant angular speed, is simultaneously launched vertically upward from the ground, as shown. At time $t = 0$, the translational kinetic energy of Hoop 2 is equal to its rotational kinetic energy. A short time later, at time $t = t_{1}$, Hoop 1 has traveled downward a distance $\\Delta h$ and Hoop 2 has traveled upward a distance $\\Delta h$ (as indicated by the dotted circles) and the center of mass velocity of Hoop 2 is momentarily zero. Which of the following correctly compares $K_{\\mathrm{tot},1}$ and $K_{\\mathrm{tot},2}$, the total kinetic energy of Hoop 1 and Hoop 2, respectively, at time $t = t_{1}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$K_{\\mathrm{tot},1} < K_{\\mathrm{tot},2}$"
+    },
+    {
+     "label": "B",
+     "text": "$K_{\\mathrm{tot},1} = K_{\\mathrm{tot},2}$"
+    },
+    {
+     "label": "C",
+     "text": "$K_{\\mathrm{tot},1} > (K_{\\mathrm{tot},2} = 0)$"
+    },
+    {
+     "label": "D",
+     "text": "$K_{\\mathrm{tot},1} > K_{\\mathrm{tot},2} > 0$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. At time $t = 0$, Hoop 1 has zero kinetic energy because it is at rest, and after falling a distance $\\Delta h$ it has kinetic energy $mg\\Delta h$ because its vertical distance decreases by a distance $\\Delta h$. Because the center of mass of Hoop 2 is at rest at $t_{1}$, its translational kinetic energy is zero, so the initial translational kinetic energy of Hoop 2 must have been $mg\\Delta h$. Initially, the rotational kinetic energy of Hoop 2 is equal to its translational kinetic energy, so its rotational kinetic energy must also be $mg\\Delta h$. There is no torque exerted on Hoop 2, so its rotational kinetic energy does not change as it ascends, and therefore at time $t_{1}$, its total kinetic energy is equal to its rotational kinetic energy, $mg\\Delta h$.",
+   "images": [
+    {
+     "file": "ap1_u6_61_q3.png",
+     "rel": "media/ap1_u6_61_q3.png",
+     "width": 0.52
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.1-Q4",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.1",
+   "topic_title": "Rotational Kinetic Energy",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "Satellites 1 and 2 are moving through space far from each other and any other objects. The center of mass of both satellites moves with constant speed $v$ and both satellites rotate about their center of mass with constant angular speed $\\omega$. Satellite 1 has mass $m$ and rotational inertia $I$ while Satellite 2 has mass $m$ and rotational inertia $2I$. Which of the following correctly compares $K_{\\mathrm{tot},2}$ and $K_{\\mathrm{tot},1}$, the total kinetic energy of Satellites 2 and 1, respectively?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$K_{\\mathrm{tot},2} = K_{\\mathrm{tot},1}$"
+    },
+    {
+     "label": "B",
+     "text": "$K_{\\mathrm{tot},1} < K_{\\mathrm{tot},2} < 2K_{\\mathrm{tot},1}$"
+    },
+    {
+     "label": "C",
+     "text": "$K_{\\mathrm{tot},2} = 2K_{\\mathrm{tot},1}$"
+    },
+    {
+     "label": "D",
+     "text": "$K_{\\mathrm{tot},2} > 2K_{\\mathrm{tot},1}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The total kinetic energy is the sum of the translational and rotational kinetic energies, $K_{\\mathrm{tot}} = K_{\\mathrm{trans}} + K_{\\mathrm{rot}}$. Both satellites have the same mass and translational speed, so have the same translational kinetic energy. Both satellites have the same angular speed, but Satellite 2 has twice the rotational inertia as Satellite 1, so therefore has twice the rotational kinetic energy. $K_{\\mathrm{tot},1} = K_{\\mathrm{trans}} + K_{\\mathrm{rot}}$; $K_{\\mathrm{tot},2} = K_{\\mathrm{trans}} + 2K_{\\mathrm{rot}}$;\n\n$\\frac{K_{\\mathrm{tot},2}}{K_{\\mathrm{tot},1}} = \\frac{K_{\\mathrm{trans}} + 2K_{\\mathrm{rot}}}{K_{\\mathrm{trans}} + K_{\\mathrm{rot}}}$.\n\nTherefore, $K_{\\mathrm{tot},2}$ will be greater than $K_{\\mathrm{tot},1}$ but less than $2K_{\\mathrm{tot},1}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.1-Q5",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.1",
+   "topic_title": "Rotational Kinetic Energy",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u6_61_q5.png}\n\nA device consists of two rods of negligible mass with a sphere of mass $m$ connected to one end of each rod. Each rod is free to rotate independently about a shared axis. At the instant shown in the figure, the left rod is rotating clockwise and the right rod is rotating counterclockwise, and each sphere has speed $v$ and is moving toward the top of the page. The sum of the translational kinetic energy of the two spheres is $K_{\\mathrm{trans}}$. The total rotational kinetic energy of the spheres-and-rods system is $K_{\\mathrm{sys}}$. Which of the following correctly compares $K_{\\mathrm{trans}}$ to $K_{\\mathrm{sys}}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$K_{\\mathrm{trans}} < K_{\\mathrm{sys}}$"
+    },
+    {
+     "label": "B",
+     "text": "$(K_{\\mathrm{trans}} = K_{\\mathrm{sys}}) > 0$"
+    },
+    {
+     "label": "C",
+     "text": "$K_{\\mathrm{trans}} > (K_{\\mathrm{sys}} = 0)$"
+    },
+    {
+     "label": "D",
+     "text": "$K_{\\mathrm{trans}} > K_{\\mathrm{sys}} > 0$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The translational kinetic energy of the spheres is equivalent to the rotational kinetic energy of the spheres-rods system. This is because the masses of the rods are negligible, so the only contribution to the rotational kinetic energy is the motion of the spheres.",
+   "images": [
+    {
+     "file": "ap1_u6_61_q5.png",
+     "rel": "media/ap1_u6_61_q5.png",
+     "width": 0.42
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.1-Q6",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.1",
+   "topic_title": "Rotational Kinetic Energy",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u6_61_q6.png}\n\nA small sphere of mass 0.50 kg is attached to the right end of a uniform rod of length 0.60 m and rotational inertia $0.20\\ \\mathrm{kg\\cdot m^{2}}$, as shown in the top-view figure. The rod-sphere system can rotate around a pivot at the left end of the rod. The rod-sphere system rotates so that the sphere maintains a constant linear speed of 2.0 m/s. The kinetic energy of the rod-sphere system is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "1.0 J"
+    },
+    {
+     "label": "B",
+     "text": "1.1 J"
+    },
+    {
+     "label": "C",
+     "text": "1.4 J"
+    },
+    {
+     "label": "D",
+     "text": "2.1 J"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The kinetic energy of the rod-sphere system is the sum of the kinetic energies of the sphere and the rod. The kinetic energy of the sphere is $K_{s} = \\frac{1}{2}mv^{2}$ and the kinetic energy of the rotating rod is $K_{r} = \\frac{1}{2}I\\omega^{2}$. The angular speed can be written in terms of the linear speed $v$ of the sphere and the length $L$ of the rod as $\\omega = \\frac{v}{L}$. Therefore,\n\n$K_{\\mathrm{sys}} = K_{s} + K_{r} = \\frac{1}{2}mv^{2} + \\frac{1}{2}I\\left(\\frac{v}{L}\\right)^{2}$.\n\nSubstituting values yields\n\n$K_{\\mathrm{tot}} = \\frac{1}{2}(0.50\\ \\mathrm{kg})(2.0\\ \\mathrm{m/s})^{2} + \\frac{1}{2}(0.20\\ \\mathrm{kg\\cdot m^{2}})\\left(\\frac{2.0\\ \\mathrm{m/s}}{0.60\\ \\mathrm{m}}\\right)^{2} = 2.1\\ \\mathrm{J}$.",
+   "images": [
+    {
+     "file": "ap1_u6_61_q6.png",
+     "rel": "media/ap1_u6_61_q6.png",
+     "width": 0.45
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.1-Q7",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.1",
+   "topic_title": "Rotational Kinetic Energy",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.74\\linewidth]{media/ap1_u6_61_q7.png}\n\nIn Figure 1, a solid disk is attached to a rod of negligible mass that is rotating with constant angular speed $\\omega_{0}$ about a pivot at its center. In Figure 2, the disk is attached to the rod so that it is centered on the pivot, and the rod again rotates with constant speed $\\omega_{0}$. Which of the following correctly compares the kinetic energies $K_{1}$ and $K_{2}$ of the disk in Figure 1 and Figure 2, respectively?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$K_{1} < K_{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$K_{1} = K_{2}$"
+    },
+    {
+     "label": "C",
+     "text": "$K_{1} > (K_{2} = 0)$"
+    },
+    {
+     "label": "D",
+     "text": "$K_{1} > K_{2} > 0$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The rotational kinetic energy of the disk is defined as $K_{\\mathrm{rot}} = \\frac{1}{2}I\\omega^{2}$. In Figure 1, the rotational inertia of the disk about the pivot is given by the parallel axis theorem: $I_{1} = I_{\\mathrm{cm}} + md^{2}$, where $I_{\\mathrm{cm}}$ is the rotational inertia of the disk about its center of mass, $m$ is the mass of the disk, and $d$ is the displacement of the disk's center of mass from the rotation axis. In Figure 2, the disk is rotating about its center of mass, so its rotational inertia is $I_{2} = I_{\\mathrm{cm}}$. Therefore, $I_{1} > I_{2}$ and because the angular speed is the same in both figures, $K_{1} > K_{2} > 0$.",
+   "images": [
+    {
+     "file": "ap1_u6_61_q7.png",
+     "rel": "media/ap1_u6_61_q7.png",
+     "width": 0.74
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.1-Q8",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.1",
+   "topic_title": "Rotational Kinetic Energy",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u6_61_q8.png}\n\nA miniature, solid globe with mass 0.25 kg and radius 0.10 m is spinning in place about a vertical axis with the equator horizontal, as shown. A point on the globe's equator, represented by the dot in the figure, has a linear speed of 4.0 m/s. The rotational inertia of a solid sphere of mass $m$ and radius $r$ is $\\frac{2}{5}mr^{2}$. The rotational kinetic energy of the globe is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0.8 J"
+    },
+    {
+     "label": "B",
+     "text": "2.0 J"
+    },
+    {
+     "label": "C",
+     "text": "4.0 J"
+    },
+    {
+     "label": "D",
+     "text": "200 J"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. Rotational kinetic energy is defined as $K_{\\mathrm{rot}} = \\frac{1}{2}I\\omega^{2}$. The angular speed is related to the linear speed by $\\omega = \\frac{v}{r}$. Substituting this relationship and the expression for the rotational inertia yields\n\n$K_{\\mathrm{rot}} = \\frac{1}{2}I\\omega^{2} = \\frac{1}{2}\\left(\\frac{2}{5}mr^{2}\\right)\\left(\\frac{v}{r}\\right)^{2} = \\frac{1}{5}mv^{2} = \\left(\\frac{1}{5}\\right)(0.25\\ \\mathrm{kg})(4.0\\ \\mathrm{m/s})^{2} = 0.8\\ \\mathrm{J}$.",
+   "images": [
+    {
+     "file": "ap1_u6_61_q8.png",
+     "rel": "media/ap1_u6_61_q8.png",
+     "width": 0.25
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.1-Q9",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.1",
+   "topic_title": "Rotational Kinetic Energy",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "In a demonstration, a teacher holds the axle of a wheel that is spinning with constant angular speed. The teacher then releases the axle and the wheel begins to fall toward the ground. As the wheel falls, its angular speed remains constant. Which of the following correctly describes how the rotational kinetic energy $K_{\\mathrm{rot}}$ of the wheel and the total kinetic energy $K_{\\mathrm{tot}}$ of the wheel change, if at all, after the wheel is released but before it reaches the ground?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "A"
+    },
+    {
+     "label": "B",
+     "text": "B"
+    },
+    {
+     "label": "C",
+     "text": "C"
+    },
+    {
+     "label": "D",
+     "text": "D"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The total kinetic energy is the sum of the rotational and translational kinetic energy. The wheel will continue spinning with constant angular speed, so the rotational kinetic energy will remain constant., The translational kinetic energy will increase because the speed of the center of mass of the wheel will be increasing as it falls.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "stem_table": {
+    "position": "after",
+    "headers": [
+     "",
+     "$K_{\\mathrm{rot}}$",
+     "$K_{\\mathrm{tot}}$"
+    ],
+    "rows": [
+     [
+      "A",
+      "Constant",
+      "Constant"
+     ],
+     [
+      "B",
+      "Constant",
+      "Increasing"
+     ],
+     [
+      "C",
+      "Increasing",
+      "Constant"
+     ],
+     [
+      "D",
+      "Increasing",
+      "Increasing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "AP1-U6-6.2-Q1",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.2",
+   "topic_title": "Torque and Work",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u6_62_q1.png}\n\nA wheel with rotational inertia $I$ and radius $R$ initially spins with angular speed $\\omega_{0}$. A wooden block is pressed against the rim of the wheel, as shown. The block exerts a normal force of magnitude $F_{N}$ on the rim of the wheel, causing the wheel to slow down to rest. The coefficient of kinetic friction between the wheel and the block is $\\mu_{k}$. Which of the following is equal to the angular displacement of the wheel as it slows down to rest?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{I\\omega_{0}}{\\mu_{k}F_{N}}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{I\\omega_{0}^{2}}{2\\mu_{k}F_{N}}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{I\\omega_{0}}{R\\mu_{k}F_{N}}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{I\\omega_{0}^{2}}{2R\\mu_{k}F_{N}}$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The block exerts a normal force $F_{N}$ on the wheel, so the frictional force that the block exerts on the wheel is $\\mu_{k}F_{N}$. Therefore, magnitude of the torque exerted by the block on the wheel is $\\tau = RF\\sin\\theta = R\\mu_{k}F_{N}$. The magnitude of the energy dissipated by the torque is defined as $W = \\tau\\Delta\\theta$, which can be solved for the angular displacement: $\\Delta\\theta = \\frac{W}{\\tau}$. The magnitude of the energy dissipated by the torque is equal to the magnitude of the change in rotational kinetic energy of the wheel. The wheel comes to rest, so the magnitude of the change in the kinetic energy is equal to the initial kinetic energy, $\\frac{1}{2}I\\omega_{0}^{2}$. Substituting this into the equation for the angular displacement yields\n\n$\\Delta\\theta = \\frac{\\left(\\frac{1}{2}I\\omega_{0}^{2}\\right)}{R\\mu_{k}F_{N}} = \\frac{I\\omega_{0}^{2}}{2R\\mu_{k}F_{N}}$.",
+   "images": [
+    {
+     "file": "ap1_u6_62_q1.png",
+     "rel": "media/ap1_u6_62_q1.png",
+     "width": 0.51
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.2-Q2",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.2",
+   "topic_title": "Torque and Work",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.57\\linewidth]{media/ap1_u6_62_q2.png}\n\nThe graph shows the net torque exerted on a rigid system that is free to rotate around a fixed axis as a function of the angular displacement $\\theta$. Two trials are performed. In Trial A, a constant net torque is applied to the system and in Trial B a varying net torque is applied to the system, as indicated in the graph. Which of the following correctly compares the work $W_{A}$ done on the system in Trial A to the work $W_{B}$ done on the system in Trial B?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$W_{B} < W_{A}$"
+    },
+    {
+     "label": "B",
+     "text": "$W_{B} = W_{A}$"
+    },
+    {
+     "label": "C",
+     "text": "$W_{B} > (W_{A} = 0)$"
+    },
+    {
+     "label": "D",
+     "text": "$W_{B} > W_{A} > 0$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The work done on the system equal to the area under a graph of torque as a function of angular position. The areas under the graphs for both trials are equal.",
+   "images": [
+    {
+     "file": "ap1_u6_62_q2.png",
+     "rel": "media/ap1_u6_62_q2.png",
+     "width": 0.57
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.2-Q3",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.2",
+   "topic_title": "Torque and Work",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u6_62_q3.png}\n\nIn Figures 1 and 2, a rod is initially rotating counterclockwise with angular speed $\\omega_{0}$ about an axis at the center of the rod when two tangential forces of magnitude $F$ are exerted on the ends of the rod in the directions indicated in the figures. Friction forces are negligible. The forces are exerted over the same angular displacement $\\Delta\\theta$ of the rod. Which of the following correctly compares $W_{1}$ and $W_{2}$, the total work done on the rod in Figure 1 and Figure 2, respectively?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$W_{1} < W_{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$W_{1} = W_{2}$"
+    },
+    {
+     "label": "C",
+     "text": "$W_{1} > (W_{2} = 0)$"
+    },
+    {
+     "label": "D",
+     "text": "$W_{1} > W_{2} > 0$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. In Figure 1, both forces exert a counterclockwise torque so there is a nonzero net torque, and therefore nonzero net work is done. In Figure 2, one force exerts a clockwise torque and the other force exerts a counterclockwise torque with the same magnitude, so the net torque is zero, and therefore zero work is done.",
+   "images": [
+    {
+     "file": "ap1_u6_62_q3.png",
+     "rel": "media/ap1_u6_62_q3.png",
+     "width": 0.55
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.2-Q4",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.2",
+   "topic_title": "Torque and Work",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "In Trial 1, a net torque with constant magnitude $\\tau_{0}$ is exerted on a disk over a time $\\Delta t$, bringing it from rest to an angular velocity $\\omega_{1}$. In Trial 2, a torque with constant magnitude $2\\tau_{0}$ is exerted on the same disk, which is again initially at rest, for the same amount of time, $\\Delta t$. What is the ratio $W_{2} : W_{1}$, where $W_{2}$ and $W_{1}$ are the work done in Trial 2 and Trial 1, respectively?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$4 : 1$"
+    },
+    {
+     "label": "B",
+     "text": "$2 : 1$"
+    },
+    {
+     "label": "C",
+     "text": "$1 : 2$"
+    },
+    {
+     "label": "D",
+     "text": "$1 : 4$"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The work done on the disk is related to the torque exerted on the disk and the angular displacement of the disk, $W = \\tau\\Delta\\theta$. The angular displacement of the disk can be found by using kinematics: $\\theta_{f} = \\theta_{i} + \\omega t + \\frac{1}{2}\\alpha t^{2}$, so $\\theta_{f} = \\frac{1}{2}\\alpha t^{2}$. And the angular acceleration of the disk can be related to torque $\\tau = I\\alpha$. Combining these two equations, the angular displacement of the disk is equal to: $\\theta_{f} = \\frac{1}{2}\\left(\\frac{\\tau}{I}\\right)t^{2}$. Therefore, the work done on a disk by a torque over a time is equal to: $W = \\tau\\Delta\\theta$, $W = \\tau\\left(\\frac{1}{2}\\right)\\left(\\frac{\\tau}{I}\\right)t^{2}$, $W = \\frac{\\tau^{2}t^{2}}{2I}$. If the work done in trial 1 is $W_{1}$, when the torque exerted on the same disk over the same interval of time, the work $W_{2}$ is 4 times larger.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.2-Q5",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.2",
+   "topic_title": "Torque and Work",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u6_62_q5.png}\n\nA string is wrapped around a pulley of radius $r$, as shown. Each end of the string is attached to a block, which are initially held at rest, and the blocks are released simultaneously. Block 2, of mass $m_{2}$, begins accelerating downward while Block 1, of mass $m_{1}$ accelerates upward. The string does not slip on the pulley, and the pulley rotates with negligible friction about an axis at the center of the pulley. The string exerts tension forces with magnitudes $T_{1}$ and $T_{2}$ on Block 1 and Block 2, respectively. After a time interval $\\Delta t$, the pulley has angular speed $\\omega$. Which of the following expressions is equal to the pulley's rotational kinetic energy after a time $\\Delta t$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{1}{2}(m_{2} - m_{1})r^{2}\\omega^{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{1}{2}(m_{2} + m_{1})r^{2}\\omega^{2}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{1}{2}(T_{2} - T_{1})r\\omega\\Delta t$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{1}{2}(T_{2} + T_{1})r\\omega\\Delta t$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The change in the rotational kinetic energy is equal to the work done on the pulley, which is defined as $W = \\tau\\Delta\\theta$. The net torque exerted by the string segments is $\\tau = (T_{2} - T_{1})r$. The angular displacement is given by\n\n$\\Delta\\theta = \\frac{1}{2}\\alpha t^{2} = \\frac{1}{2}\\left(\\frac{\\Delta\\omega}{\\Delta t}\\right)(\\Delta t)^{2} = \\frac{1}{2}\\omega\\Delta t$.\n\nCombining these yields:\n\n$W = \\tau\\Delta\\theta = ((T_{2} - T_{1})r)\\left(\\frac{1}{2}\\omega\\Delta t\\right) = \\frac{1}{2}(T_{2} - T_{1})r\\omega\\Delta t$.",
+   "images": [
+    {
+     "file": "ap1_u6_62_q5.png",
+     "rel": "media/ap1_u6_62_q5.png",
+     "width": 0.3
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.2-Q6",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.2",
+   "topic_title": "Torque and Work",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "A net force $F_{1}$ is exerted tangentially to the outside of a uniform disk of rotational inertia $I_{1}$ over an angular displacement of $\\Delta\\theta_{1}$, causing the disk to gain rotational kinetic energy $\\Delta K_{1}$. The same net force is then exerted tangentially to the outside of a second uniform disk over the same angular displacement, causing the second disk to gain rotational kinetic energy $\\Delta K_{2}$. The second disk has the same radius as the first disk, but with rotational inertia $I_{2} = 2I_{1}$. Which of the following is equal to the ratio $\\Delta K_{1} : \\Delta K_{2}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$2 : 1$"
+    },
+    {
+     "label": "B",
+     "text": "$1 : 1$"
+    },
+    {
+     "label": "C",
+     "text": "$1 : 2$"
+    },
+    {
+     "label": "D",
+     "text": "The ratio cannot be determined without knowing the relative masses of the disks."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The rotational kinetic energy gained is equal to the work done on the disk by the torque, which is defined as $W = \\tau\\Delta\\theta$. Since the radius of the disk and net force is the same in both cases, the same torque is exerted over the same angular displacement, so the change in kinetic energy is the same for both disks.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.2-Q7",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.2",
+   "topic_title": "Torque and Work",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.57\\linewidth]{media/ap1_u6_62_q7.png}\n\nDisks A and B are initially at rest. Strings with negligible mass are wrapped around the edge of each disk and the strings are pulled with equal forces of magnitude $F$, as shown. The disks are free to rotate about their centers with negligible friction. Disk A has radius $r_{0}$ and rotational inertia $I_{0}$. Disk B has radius $2r_{0}$ and rotational inertia $4I_{0}$. Which expression correctly relates the change in rotational kinetic energy, $\\Delta K$, of the two disks after each string has been pulled a linear distance $x$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\Delta K_{A} = 2\\Delta K_{B}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\Delta K_{A} = \\Delta K_{B}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\Delta K_{A} = \\frac{\\Delta K_{B}}{2}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\Delta K_{A} = \\frac{\\Delta K_{B}}{4}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The change in rotational kinetic energy is equal to the work done by the net torque, which is defined as $W = \\tau\\Delta\\theta$. The torque exerted by the string is defined as $\\tau = rF$ and the angular displacement is defined as $\\Delta\\theta = \\frac{x}{r}$. For Disk A, this yields: $W = r_{0}F\\Delta\\theta = r_{0}F\\left(\\frac{x}{r_{0}}\\right) = Fx$. And for Disk B, this yields: $W = 2r_{0}F\\Delta\\theta = 2r_{0}F\\left(\\frac{x}{2r_{0}}\\right) = Fx$.",
+   "images": [
+    {
+     "file": "ap1_u6_62_q7.png",
+     "rel": "media/ap1_u6_62_q7.png",
+     "width": 0.57
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.2-Q8",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.2",
+   "topic_title": "Torque and Work",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "Wheels A, B, and C have different rotational inertias. In an experiment, each wheel is spinning on its axis with nonzero angular speed when a torque $\\tau$ is exerted on the wheel as the wheel moves through an angular displacement $\\Delta\\theta$, causing the angular speed to change by an amount $\\Delta\\omega$. The table shows the values of $\\tau$, $\\Delta\\theta$, and $\\Delta\\omega$ for each wheel. Which of the following correctly relates the work $W_{A}$, $W_{B}$, and $W_{C}$ done on the wheel in trials A, B, and C, respectively?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$W_{A} > W_{B} > W_{C}$"
+    },
+    {
+     "label": "B",
+     "text": "$W_{B} > (W_{A} = W_{C})$"
+    },
+    {
+     "label": "C",
+     "text": "$W_{B} > W_{A} > W_{C}$"
+    },
+    {
+     "label": "D",
+     "text": "$W_{C} > W_{B} > W_{A}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The work done is defined as $W = \\tau\\Delta\\theta$. This correctly relates the product of torque and angular displacement for the three wheels.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "stem_table": {
+    "position": "before",
+    "headers": [
+     "Wheel",
+     "$\\tau$",
+     "$\\Delta\\theta$",
+     "$\\Delta\\omega$"
+    ],
+    "rows": [
+     [
+      "A",
+      "1.0 N\\cdot m",
+      "$\\frac{3\\pi}{2}$",
+      "0.5 rad/s"
+     ],
+     [
+      "B",
+      "1.5 N\\cdot m",
+      "$2\\pi$",
+      "1.0 rad/s"
+     ],
+     [
+      "C",
+      "3.0 N\\cdot m",
+      "$\\frac{\\pi}{2}$",
+      "2.0 rad/s"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "AP1-U6-6.2-Q9",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.2",
+   "topic_title": "Torque and Work",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u6_62_q9.png}\n\nThe net torque exerted on a rigid system as a function of the system's angular position is represented in the graph shown. Which of the following expressions is equal to the work done on the system?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$-\\frac{3\\tau_{0}}{\\theta_{f}}$"
+    },
+    {
+     "label": "B",
+     "text": "$2\\tau_{0}\\theta_{f}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{7}{2}\\tau_{0}\\theta_{f}$"
+    },
+    {
+     "label": "D",
+     "text": "$5\\tau_{0}\\theta_{f}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The work is equal to the area under the graph, which is $2\\tau_{0}\\theta_{f} + \\left(\\frac{5\\tau_{0} - 2\\tau_{0}}{2}\\right)\\theta_{f} = \\frac{7}{2}\\tau_{0}\\theta_{f}$.",
+   "images": [
+    {
+     "file": "ap1_u6_62_q9.png",
+     "rel": "media/ap1_u6_62_q9.png",
+     "width": 0.56
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.3-Q1",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.3",
+   "topic_title": "Angular Momentum and Angular Impulse",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u6_63_q1.png}\n\nThe graph shows the net torque exerted on a rigid object as a function of time. Which of the following claims about the angular impulse delivered to the object during the interval shown in the graph is true?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The angular impulse is zero."
+    },
+    {
+     "label": "B",
+     "text": "The angular impulse is less than zero."
+    },
+    {
+     "label": "C",
+     "text": "The angular impulse is greater than zero."
+    },
+    {
+     "label": "D",
+     "text": "The angular impulse could be greater than or less than zero depending on the initial direction of rotation."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The angular impulse is equal to the area between the graph and the horizontal axis. The area is equal to zero because the positive area has the same magnitude as the negative area.",
+   "images": [
+    {
+     "file": "ap1_u6_63_q1.png",
+     "rel": "media/ap1_u6_63_q1.png",
+     "width": 0.26
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.3-Q2",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.3",
+   "topic_title": "Angular Momentum and Angular Impulse",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.74\\linewidth]{media/ap1_u6_63_q2.png}\n\nTwo forces of equal magnitude are exerted at separate times to a board that is initially at rest and free to rotate about an axis at one end of the board, as shown in the figures. In Figure 1, a force of magnitude $F$ is exerted perpendicular to the board at the center of the board for a time $2t$, after which the board has a final angular momentum about the axis of magnitude $L_{1}$. In Figure 2, the board is returned to rest at its initial position and a force of magnitude $F$ is exerted at a constant angle to the board of $60^{\\circ}$ at the end of the board for time $t$, after which the board has a final angular momentum about the axis of magnitude $L_{2}$. Which of the following is equal to the ratio $L_{2} : L_{1}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$1 : 1$"
+    },
+    {
+     "label": "B",
+     "text": "$1 : 2$"
+    },
+    {
+     "label": "C",
+     "text": "$1 : \\frac{2}{\\sqrt{3}}$"
+    },
+    {
+     "label": "D",
+     "text": "$1 : 4$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The change in angular momentum of the board is equal to the rotational impulse: $\\tau\\Delta t = \\Delta L$. The torque is defined as $\\tau = rF_{\\perp}$, where $r$ is the radial distance of the force, and $F_{\\perp} = F\\sin\\theta$, where $\\theta$ is the angle between the radial distance and the force, which for the force in Figure 1 is $90^{\\circ}$ and the force in Figure 2 is $30^{\\circ}$. Treating the length of the board as $\\ell$, $L_{1} = \\left(\\frac{\\ell}{2}\\right)F\\sin(90^{\\circ})(2t) = \\ell Ft$ and $L_{2} = \\ell F\\sin(30^{\\circ})(t) = \\frac{1}{2}\\ell Ft = \\frac{1}{2}L_{1}$. The ratio $L_{2} : L_{1}$ is therefore equal to $1 : 2$.",
+   "images": [
+    {
+     "file": "ap1_u6_63_q2.png",
+     "rel": "media/ap1_u6_63_q2.png",
+     "width": 0.74
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.3-Q3",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.3",
+   "topic_title": "Angular Momentum and Angular Impulse",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.72\\linewidth]{media/ap1_u6_63_q3.png}\n\nThe diagram shows an amusement park ride that consists of a car of mass $m$ connected to a motor by a rigid arm of length $R$. The motor spins the arm and the car moves in a vertical circle. In Figure 1, the car is at the bottom of the circle with a tangential velocity of magnitude $v_{1}$. In Figure 2, the car has moved clockwise along the circle through an angle $\\theta$, and has tangential velocity of magnitude $v_{2}$, where $v_{2} > v_{1}$. Which of the following is equal to the change in angular momentum of the car about the rotation axis between Figure 1 and Figure 2?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$mR(v_{2} - v_{1})$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{1}{2}mR(v_{2}^{2} - v_{1}^{2})$"
+    },
+    {
+     "label": "C",
+     "text": "$mgR(1 - \\cos\\theta)$"
+    },
+    {
+     "label": "D",
+     "text": "$mv_{2}R\\sin\\theta$"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. This response represents the change in angular momentum of the car, which is equal to the difference between its final and initial angular momentum. The angular momentum of an object rotating about an axis is $L = rmv$. Therefore,\n\n$\\Delta L = L_{2} - L_{1} = Rmv_{2} - Rmv_{1} = Rm(v_{2} - v_{1})$.",
+   "images": [
+    {
+     "file": "ap1_u6_63_q3.png",
+     "rel": "media/ap1_u6_63_q3.png",
+     "width": 0.72
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.3-Q4",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.3",
+   "topic_title": "Angular Momentum and Angular Impulse",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u6_63_q4.png}\n\nA disk slides with constant velocity on a horizontal surface, as shown in the top-view figure. Friction forces between the disk and the surface are negligible. Which of the following statements correctly describes the angular momentum of the disk relative to Point P?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The angular momentum is constant and zero."
+    },
+    {
+     "label": "B",
+     "text": "The angular momentum is constant and greater than zero."
+    },
+    {
+     "label": "C",
+     "text": "The angular momentum decreases."
+    },
+    {
+     "label": "D",
+     "text": "The angular momentum increases."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The angular momentum of an object about a point is given by $L = rmv\\sin\\theta$. In this case, the mass and linear speed are constant and nonzero, and the product $r\\sin\\theta$, which is the perpendicular distance between the disk and Point P, is also constant and nonzero.",
+   "images": [
+    {
+     "file": "ap1_u6_63_q4.png",
+     "rel": "media/ap1_u6_63_q4.png",
+     "width": 0.39
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.3-Q5",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.3",
+   "topic_title": "Angular Momentum and Angular Impulse",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u6_63_q5.png}\n\nIn an experiment, a puck slides toward the end of a rod that is free to rotate on a horizontal surface about a pivot at its left end, as shown in the top view figure. In each trial, the puck slides with constant speed $v$ but the angle $\\theta$ between the velocity vector and the rod is varied. The angular momentum $L$ of the puck about the pivot immediately before the puck reaches the rod is calculated. Which of the following graphs could show $L$ as a function of $\\theta$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u6_63_q5a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u6_63_q5b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u6_63_q5c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u6_63_q5d.png}"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The angular momentum of the puck is defined as $L = rmv\\sin\\theta$, where $r$ is the distance between the puck and the axis and $m$ is the mass of the puck. In each trial, the values of $r$, $m$, and $v$ do not change, so the angular momentum only depends on the angle $\\theta$. The angular momentum is directly proportional to $\\sin\\theta$. This graph correctly represents this functional dependence.",
+   "images": [
+    {
+     "file": "ap1_u6_63_q5.png",
+     "rel": "media/ap1_u6_63_q5.png",
+     "width": 0.43
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.3-Q6",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.3",
+   "topic_title": "Angular Momentum and Angular Impulse",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.73\\linewidth]{media/ap1_u6_63_q6.png}\n\nA rod is attached to a pivot at one end and rests on a horizontal surface, as shown. Frictional forces are negligible. In Figure 1, a puck is launched perpendicularly to the rod and makes contact at the far edge of the rod while traveling with a speed $v$. The angular momentum of the puck with respect to the pivot immediately before impact is $L_{1}$. In Figure 2, the same puck is launched again at the rod but at an angle of $30^{\\circ}$ to the rod. The puck makes contact at the center of the rod while traveling with speed $v$. The angular momentum of the puck with respect to the pivot immediately before impact is $L_{2}$. Which of the following correctly represents $L_{2}$ in terms of $L_{1}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$L_{2} = L_{1}$"
+    },
+    {
+     "label": "B",
+     "text": "$L_{2} = \\frac{\\sqrt{3}}{4}L_{1}$"
+    },
+    {
+     "label": "C",
+     "text": "$L_{2} = \\frac{1}{2}L_{1}$"
+    },
+    {
+     "label": "D",
+     "text": "$L_{2} = \\frac{1}{4}L_{1}$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The angular momentum of an object about a point is defined as $L = rmv\\sin\\theta$, which indicates that the angular momentum is proportional to both the distance to the rotation axis and the sine of the angle between the radial distance and the velocity. Therefore, in Figure 1 $L_{1} = \\ell mv\\sin(90^{\\circ}) = \\ell mv$, where $\\ell$ is the length of the rod. In figure 2, $L_{2} = \\left(\\frac{\\ell}{2}\\right)mv\\sin(30^{\\circ}) = \\left(\\frac{1}{4}\\right)\\ell mv = \\frac{1}{4}L_{1}$.",
+   "images": [
+    {
+     "file": "ap1_u6_63_q6.png",
+     "rel": "media/ap1_u6_63_q6.png",
+     "width": 0.73
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.3-Q7",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.3",
+   "topic_title": "Angular Momentum and Angular Impulse",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "A student with mass $m$ runs and jumps onto the outer edge of a stationary horizontal platform that is free to rotate about an axis at the center of the platform. The platform has mass $M$, radius $R$, and rotational inertia $\\frac{1}{2}MR^{2}$. Immediately before landing on the platform the student has horizontal speed $v$ directed tangentially to the outer edge of the platform. Which of the following is equal to the angular momentum of the student about the platform's axis immediately before landing on the platform?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{1}{2}Rmv$"
+    },
+    {
+     "label": "B",
+     "text": "$Rmv$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{1}{2}RMv$"
+    },
+    {
+     "label": "D",
+     "text": "$RMv$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The definition of the angular momentum of an object about an axis is $L = rmv\\sin\\theta$. In this case, the student's velocity is tangential to the edge, so $\\theta = 90^{\\circ}$. Therefore, $L = Rmv$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.3-Q8",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.3",
+   "topic_title": "Angular Momentum and Angular Impulse",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.44\\linewidth]{media/ap1_u6_63_q8.png}\n\nThe graph shows the angular momentum $L$ of a rigid system as a function of time $t$. Which of the following statements about the torque exerted on the system is supported by the graph?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The torque decreases in magnitude and is in the same direction as the angular momentum."
+    },
+    {
+     "label": "B",
+     "text": "The torque decreases in magnitude and is in the opposite direction of the angular momentum."
+    },
+    {
+     "label": "C",
+     "text": "The torque increases in magnitude and is in the same direction as the angular momentum."
+    },
+    {
+     "label": "D",
+     "text": "The torque increases in magnitude and is in the opposite direction of the angular momentum."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The change in angular momentum, or angular impulse, is given by $\\Delta L = \\tau\\Delta t$, therefore the torque is equal to the slope of a graph of angular momentum as a function of time: $\\tau = \\frac{\\Delta L}{\\Delta t}$. At the times shown in this graph, the angular momentum is positive until it goes to zero at the end of the interval shown. The slope is initially zero then becomes increasingly negative, which indicates that the torque's magnitude is increasing and is always in the negative direction, opposite the direction of the angular momentum.",
+   "images": [
+    {
+     "file": "ap1_u6_63_q8.png",
+     "rel": "media/ap1_u6_63_q8.png",
+     "width": 0.44
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U6-6.3-Q9",
+   "unit": 6,
+   "unit_title": "Energy and Momentum of Rotating Systems",
+   "topic": "6.3",
+   "topic_title": "Angular Momentum and Angular Impulse",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.52\\linewidth]{media/ap1_u6_63_q9.png}\n\nCar A of mass $m_{A}$ is moving to the east along a straight road. Car B of mass $m_{B}$ is moving to the north along another straight road. At the instant $t = 0$ shown in the figure, both cars are at their closest point to a flagpole, with Car A a distance $d_{A}$ from the flagpole and Car B a distance $d_{B}$ from the flagpole. The cars continue, each moving with constant speed, and reach the intersection of the two roads at time $t = t_{f}$. Which of the following correctly expresses the magnitude of the total angular momentum of the two-car system about the flagpole at time $t = 0$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{(m_{A} + m_{B})d_{A}d_{B}}{t_{f}}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{(m_{B} - m_{A})d_{A}d_{B}}{t_{f}}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{m_{A}d_{B} + m_{B}d_{A}}{t_{f}}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{m_{B}d_{A} - m_{A}d_{B}}{t_{f}}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The magnitude of the angular momentum of each car is defined as $L = rmv\\sin\\theta$. Each car is moving perpendicularly to the line connecting the car to the flagpole, so $\\theta = 90^{\\circ}$. The speeds can be determined because the distance traveled by each car and the time are known. Therefore, $L_{A} = d_{A}m_{A}\\frac{d_{B}}{t_{f}}$ and $L_{B} = d_{B}m_{B}\\frac{d_{A}}{t_{f}}$. Car A has clockwise angular momentum about the flagpole and Car B has counterclockwise angular momentum about the flagpole. Therefore, the magnitude of the total angular momentum is\n\n$|L_{\\mathrm{tot}}| = |L_{A} - L_{B}| = \\left|\\frac{d_{A}m_{A}d_{B}}{t_{f}} - \\frac{d_{B}m_{B}d_{A}}{t_{f}}\\right| = \\left|\\frac{(m_{A} - m_{B})d_{A}d_{B}}{t_{f}}\\right|$.",
+   "images": [
+    {
+     "file": "ap1_u6_63_q9.png",
+     "rel": "media/ap1_u6_63_q9.png",
+     "width": 0.52
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Topic Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
   }
  ]
 }

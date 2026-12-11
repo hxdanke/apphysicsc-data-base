@@ -1,0 +1,294 @@
+{
+  "course": "ap1",
+  "topic": "6.3",
+  "tag": "Topic Questions",
+  "source": {
+    "doc": "SG_TQ6.3",
+    "title": "AP Physics 1 — Topic Questions 6.3 (Scoring Guide)",
+    "file": "SG_TQ6.3-20261209-082639-b6b53231-ade2-48f5-95c4-69b890e8f507.pdf",
+    "pages": 10
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u6_63_q1.png}\n\nThe graph shows the net torque exerted on a rigid object as a function of time. Which of the following claims about the angular impulse delivered to the object during the interval shown in the graph is true?",
+      "images": [
+        {
+          "file": "ap1_u6_63_q1.png",
+          "rel": "media/ap1_u6_63_q1.png",
+          "width": 0.38
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The angular impulse is zero."
+        },
+        {
+          "label": "B",
+          "text": "The angular impulse is less than zero."
+        },
+        {
+          "label": "C",
+          "text": "The angular impulse is greater than zero."
+        },
+        {
+          "label": "D",
+          "text": "The angular impulse could be greater than or less than zero depending on the initial direction of rotation."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The angular impulse is equal to the area between the graph and the horizontal axis. The area is equal to zero because the positive area has the same magnitude as the negative area."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.74\\linewidth]{media/ap1_u6_63_q2.png}\n\nTwo forces of equal magnitude are exerted at separate times to a board that is initially at rest and free to rotate about an axis at one end of the board, as shown in the figures. In Figure 1, a force of magnitude $F$ is exerted perpendicular to the board at the center of the board for a time $2t$, after which the board has a final angular momentum about the axis of magnitude $L_{1}$. In Figure 2, the board is returned to rest at its initial position and a force of magnitude $F$ is exerted at a constant angle to the board of $60^{\\circ}$ at the end of the board for time $t$, after which the board has a final angular momentum about the axis of magnitude $L_{2}$. Which of the following is equal to the ratio $L_{2} : L_{1}$?",
+      "images": [
+        {
+          "file": "ap1_u6_63_q2.png",
+          "rel": "media/ap1_u6_63_q2.png",
+          "width": 0.74
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$1 : 1$"
+        },
+        {
+          "label": "B",
+          "text": "$1 : 2$"
+        },
+        {
+          "label": "C",
+          "text": "$1 : \\frac{2}{\\sqrt{3}}$"
+        },
+        {
+          "label": "D",
+          "text": "$1 : 4$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The change in angular momentum of the board is equal to the rotational impulse: $\\tau\\Delta t = \\Delta L$. The torque is defined as $\\tau = rF_{\\perp}$, where $r$ is the radial distance of the force, and $F_{\\perp} = F\\sin\\theta$, where $\\theta$ is the angle between the radial distance and the force, which for the force in Figure 1 is $90^{\\circ}$ and the force in Figure 2 is $30^{\\circ}$. Treating the length of the board as $\\ell$, $L_{1} = \\left(\\frac{\\ell}{2}\\right)F\\sin(90^{\\circ})(2t) = \\ell Ft$ and $L_{2} = \\ell F\\sin(30^{\\circ})(t) = \\frac{1}{2}\\ell Ft = \\frac{1}{2}L_{1}$. The ratio $L_{2} : L_{1}$ is therefore equal to $1 : 2$."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.72\\linewidth]{media/ap1_u6_63_q3.png}\n\nThe diagram shows an amusement park ride that consists of a car of mass $m$ connected to a motor by a rigid arm of length $R$. The motor spins the arm and the car moves in a vertical circle. In Figure 1, the car is at the bottom of the circle with a tangential velocity of magnitude $v_{1}$. In Figure 2, the car has moved clockwise along the circle through an angle $\\theta$, and has tangential velocity of magnitude $v_{2}$, where $v_{2} > v_{1}$. Which of the following is equal to the change in angular momentum of the car about the rotation axis between Figure 1 and Figure 2?",
+      "images": [
+        {
+          "file": "ap1_u6_63_q3.png",
+          "rel": "media/ap1_u6_63_q3.png",
+          "width": 0.72
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$mR(v_{2} - v_{1})$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{1}{2}mR(v_{2}^{2} - v_{1}^{2})$"
+        },
+        {
+          "label": "C",
+          "text": "$mgR(1 - \\cos\\theta)$"
+        },
+        {
+          "label": "D",
+          "text": "$mv_{2}R\\sin\\theta$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. This response represents the change in angular momentum of the car, which is equal to the difference between its final and initial angular momentum. The angular momentum of an object rotating about an axis is $L = rmv$. Therefore,\n\n$\\Delta L = L_{2} - L_{1} = Rmv_{2} - Rmv_{1} = Rm(v_{2} - v_{1})$."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u6_63_q4.png}\n\nA disk slides with constant velocity on a horizontal surface, as shown in the top-view figure. Friction forces between the disk and the surface are negligible. Which of the following statements correctly describes the angular momentum of the disk relative to Point P?",
+      "images": [
+        {
+          "file": "ap1_u6_63_q4.png",
+          "rel": "media/ap1_u6_63_q4.png",
+          "width": 0.39
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The angular momentum is constant and zero."
+        },
+        {
+          "label": "B",
+          "text": "The angular momentum is constant and greater than zero."
+        },
+        {
+          "label": "C",
+          "text": "The angular momentum decreases."
+        },
+        {
+          "label": "D",
+          "text": "The angular momentum increases."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The angular momentum of an object about a point is given by $L = rmv\\sin\\theta$. In this case, the mass and linear speed are constant and nonzero, and the product $r\\sin\\theta$, which is the perpendicular distance between the disk and Point P, is also constant and nonzero."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u6_63_q5.png}\n\nIn an experiment, a puck slides toward the end of a rod that is free to rotate on a horizontal surface about a pivot at its left end, as shown in the top view figure. In each trial, the puck slides with constant speed $v$ but the angle $\\theta$ between the velocity vector and the rod is varied. The angular momentum $L$ of the puck about the pivot immediately before the puck reaches the rod is calculated. Which of the following graphs could show $L$ as a function of $\\theta$?",
+      "images": [
+        {
+          "file": "ap1_u6_63_q5.png",
+          "rel": "media/ap1_u6_63_q5.png",
+          "width": 0.43
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u6_63_q5a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u6_63_q5b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u6_63_q5c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u6_63_q5d.png}"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The angular momentum of the puck is defined as $L = rmv\\sin\\theta$, where $r$ is the distance between the puck and the axis and $m$ is the mass of the puck. In each trial, the values of $r$, $m$, and $v$ do not change, so the angular momentum only depends on the angle $\\theta$. The angular momentum is directly proportional to $\\sin\\theta$. This graph correctly represents this functional dependence."
+    },
+    {
+      "number": 6,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.73\\linewidth]{media/ap1_u6_63_q6.png}\n\nA rod is attached to a pivot at one end and rests on a horizontal surface, as shown. Frictional forces are negligible. In Figure 1, a puck is launched perpendicularly to the rod and makes contact at the far edge of the rod while traveling with a speed $v$. The angular momentum of the puck with respect to the pivot immediately before impact is $L_{1}$. In Figure 2, the same puck is launched again at the rod but at an angle of $30^{\\circ}$ to the rod. The puck makes contact at the center of the rod while traveling with speed $v$. The angular momentum of the puck with respect to the pivot immediately before impact is $L_{2}$. Which of the following correctly represents $L_{2}$ in terms of $L_{1}$?",
+      "images": [
+        {
+          "file": "ap1_u6_63_q6.png",
+          "rel": "media/ap1_u6_63_q6.png",
+          "width": 0.73
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$L_{2} = L_{1}$"
+        },
+        {
+          "label": "B",
+          "text": "$L_{2} = \\frac{\\sqrt{3}}{4}L_{1}$"
+        },
+        {
+          "label": "C",
+          "text": "$L_{2} = \\frac{1}{2}L_{1}$"
+        },
+        {
+          "label": "D",
+          "text": "$L_{2} = \\frac{1}{4}L_{1}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The angular momentum of an object about a point is defined as $L = rmv\\sin\\theta$, which indicates that the angular momentum is proportional to both the distance to the rotation axis and the sine of the angle between the radial distance and the velocity. Therefore, in Figure 1 $L_{1} = \\ell mv\\sin(90^{\\circ}) = \\ell mv$, where $\\ell$ is the length of the rod. In figure 2, $L_{2} = \\left(\\frac{\\ell}{2}\\right)mv\\sin(30^{\\circ}) = \\left(\\frac{1}{4}\\right)\\ell mv = \\frac{1}{4}L_{1}$."
+    },
+    {
+      "number": 7,
+      "page": 8,
+      "stem": "A student with mass $m$ runs and jumps onto the outer edge of a stationary horizontal platform that is free to rotate about an axis at the center of the platform. The platform has mass $M$, radius $R$, and rotational inertia $\\frac{1}{2}MR^{2}$. Immediately before landing on the platform the student has horizontal speed $v$ directed tangentially to the outer edge of the platform. Which of the following is equal to the angular momentum of the student about the platform's axis immediately before landing on the platform?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{1}{2}Rmv$"
+        },
+        {
+          "label": "B",
+          "text": "$Rmv$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{1}{2}RMv$"
+        },
+        {
+          "label": "D",
+          "text": "$RMv$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The definition of the angular momentum of an object about an axis is $L = rmv\\sin\\theta$. In this case, the student's velocity is tangential to the edge, so $\\theta = 90^{\\circ}$. Therefore, $L = Rmv$."
+    },
+    {
+      "number": 8,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.44\\linewidth]{media/ap1_u6_63_q8.png}\n\nThe graph shows the angular momentum $L$ of a rigid system as a function of time $t$. Which of the following statements about the torque exerted on the system is supported by the graph?",
+      "images": [
+        {
+          "file": "ap1_u6_63_q8.png",
+          "rel": "media/ap1_u6_63_q8.png",
+          "width": 0.44
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The torque decreases in magnitude and is in the same direction as the angular momentum."
+        },
+        {
+          "label": "B",
+          "text": "The torque decreases in magnitude and is in the opposite direction of the angular momentum."
+        },
+        {
+          "label": "C",
+          "text": "The torque increases in magnitude and is in the same direction as the angular momentum."
+        },
+        {
+          "label": "D",
+          "text": "The torque increases in magnitude and is in the opposite direction of the angular momentum."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The change in angular momentum, or angular impulse, is given by $\\Delta L = \\tau\\Delta t$, therefore the torque is equal to the slope of a graph of angular momentum as a function of time: $\\tau = \\frac{\\Delta L}{\\Delta t}$. At the times shown in this graph, the angular momentum is positive until it goes to zero at the end of the interval shown. The slope is initially zero then becomes increasingly negative, which indicates that the torque's magnitude is increasing and is always in the negative direction, opposite the direction of the angular momentum."
+    },
+    {
+      "number": 9,
+      "page": 10,
+      "stem": "\\includegraphics[width=0.52\\linewidth]{media/ap1_u6_63_q9.png}\n\nCar A of mass $m_{A}$ is moving to the east along a straight road. Car B of mass $m_{B}$ is moving to the north along another straight road. At the instant $t = 0$ shown in the figure, both cars are at their closest point to a flagpole, with Car A a distance $d_{A}$ from the flagpole and Car B a distance $d_{B}$ from the flagpole. The cars continue, each moving with constant speed, and reach the intersection of the two roads at time $t = t_{f}$. Which of the following correctly expresses the magnitude of the total angular momentum of the two-car system about the flagpole at time $t = 0$?",
+      "images": [
+        {
+          "file": "ap1_u6_63_q9.png",
+          "rel": "media/ap1_u6_63_q9.png",
+          "width": 0.52
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{(m_{A} + m_{B})d_{A}d_{B}}{t_{f}}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{(m_{B} - m_{A})d_{A}d_{B}}{t_{f}}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{m_{A}d_{B} + m_{B}d_{A}}{t_{f}}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{m_{B}d_{A} - m_{A}d_{B}}{t_{f}}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The magnitude of the angular momentum of each car is defined as $L = rmv\\sin\\theta$. Each car is moving perpendicularly to the line connecting the car to the flagpole, so $\\theta = 90^{\\circ}$. The speeds can be determined because the distance traveled by each car and the time are known. Therefore, $L_{A} = d_{A}m_{A}\\frac{d_{B}}{t_{f}}$ and $L_{B} = d_{B}m_{B}\\frac{d_{A}}{t_{f}}$. Car A has clockwise angular momentum about the flagpole and Car B has counterclockwise angular momentum about the flagpole. Therefore, the magnitude of the total angular momentum is\n\n$|L_{\\mathrm{tot}}| = |L_{A} - L_{B}| = \\left|\\frac{d_{A}m_{A}d_{B}}{t_{f}} - \\frac{d_{B}m_{B}d_{A}}{t_{f}}\\right| = \\left|\\frac{(m_{A} - m_{B})d_{A}d_{B}}{t_{f}}\\right|$."
+    }
+  ]
+}
