@@ -17271,6 +17271,3204 @@
     "Dart",
     "Target"
    ]
+  },
+  {
+   "id": "AP1-U2-2.1-PQ1",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.1",
+   "topic_title": "Systems and Center of Mass",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u2_21_pq1.png}\n\nBlock X of mass $M$ is attached to block Y of mass $2M$ by a light string that passes over a pulley of negligible friction and mass, as shown above. In which direction will the center of mass (COM) of the two-block system move after it is released from rest, and what is the magnitude of the acceleration $a$ of block X?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Down and to the right",
+     "text2": "$\\frac{2g}{3}$"
+    },
+    {
+     "label": "B",
+     "text": "Remain at rest",
+     "text2": "$\\frac{2g}{3}$"
+    },
+    {
+     "label": "C",
+     "text": "Down and to the right",
+     "text2": "$\\frac{3g}{2}$"
+    },
+    {
+     "label": "D",
+     "text": "Remain at rest",
+     "text2": "$\\frac{3g}{2}$"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. Block X moves to the right and block Y moves down, so the center of mass of the system also moves down and to the right. Applying Newton's second law to the two-block system gives $F_{\\mathrm{net}} = ma$, so $2Mg = (M + 2M)a$ and $a = \\frac{2}{3}g$.",
+   "images": [
+    {
+     "file": "ap1_u2_21_pq1.png",
+     "rel": "media/ap1_u2_21_pq1.png",
+     "width": 0.28
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "choice_layout": "table",
+   "table_headers": [
+    "(COM)",
+    "$a$"
+   ]
+  },
+  {
+   "id": "AP1-U2-2.1-PQ2",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.1",
+   "topic_title": "Systems and Center of Mass",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u2_21_pq2.png}\n\nA student stands at one end of a raft floating in a pool with equally spaced marks along the bottom, as shown above. The student and the raft have the same mass. The student walks to the opposite end of the raft. Which of the following best shows the final locations of the raft and student relative to the marks at the bottom of the pool? Assume that there is no drag force between the raft and the water.",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_21_pq2a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_21_pq2b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_21_pq2c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_21_pq2d.png}"
+    }
+   ],
+   "answer": "C",
+   "solution": "This option is correct. Because the mass of the student and the mass of the raft are the same, the center of mass of the system must be halfway between the object centers, at 2.5 divisions from the left edge of the pool. With no external horizontal forces the position of the center of mass remains unchanged, so when the student reaches the other end of the raft the new point halfway between the student and the center of the raft must once again be at 2.5 divisions from the left edge of the pool.",
+   "images": [
+    {
+     "file": "ap1_u2_21_pq2.png",
+     "rel": "media/ap1_u2_21_pq2.png",
+     "width": 0.47
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.1-PQ3",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.1",
+   "topic_title": "Systems and Center of Mass",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.57\\linewidth]{media/ap1_u2_21_pq3.png}\n\nIdentical objects, object X and object Y, are tied together by a string and placed at rest on an incline, as shown above. The string has a length of 2 m. The system of the two objects is released from rest, and a graph of the velocity of the center of mass of the system as a function of time is shown in the figure. If the string was cut and object Y was released from rest while object X was held at rest, which of the following claims is correct about the new acceleration of the center of mass of system $a_{\\mathrm{new}}$ compared to the original acceleration of the center of mass of the system $a_{\\mathrm{original}}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$a_{\\mathrm{new}}$ will be greater than $a_{\\mathrm{original}}$"
+    },
+    {
+     "label": "B",
+     "text": "$a_{\\mathrm{new}}$ will be less than $a_{\\mathrm{original}}$"
+    },
+    {
+     "label": "C",
+     "text": "$a_{\\mathrm{new}}$ will be equal to $a_{\\mathrm{original}}$"
+    },
+    {
+     "label": "D",
+     "text": "The answer cannot be determined without data provided for the velocity as a function of time for object Y as it travels down the incline."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. In the original scenario the center of mass of the system has the same acceleration as each individual object, because both objects accelerate together down the incline. If object Y accelerates down the incline while object X is held in place, the center of mass of the two-object system stays halfway between the two identical objects. The velocity of the center of mass therefore changes by only half as much per unit time as the velocity of object Y, so $a_{\\mathrm{new}} = \\frac{1}{2}a_{\\mathrm{original}}$ and $a_{\\mathrm{new}}$ is less than $a_{\\mathrm{original}}$.",
+   "images": [
+    {
+     "file": "ap1_u2_21_pq3.png",
+     "rel": "media/ap1_u2_21_pq3.png",
+     "width": 0.57
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.2-PQ1",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.2",
+   "topic_title": "Forces and Free-Body Diagrams",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u2_22_pq1.png}\n\nThree blocks are pushed along a rough surface by a force with magnitude $P$, as shown above. $F_{C}$ is the magnitude of the contact force between blocks 2 and 3, and $F_{f}$, $F_{N}$, and $F_{G}$ are the magnitudes of the friction, normal, and gravitational forces on block 3, respectively. Which of the following is a correct free-body diagram for block 3?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.21\\linewidth]{media/ap1_u2_22_pq1a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.21\\linewidth]{media/ap1_u2_22_pq1b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.21\\linewidth]{media/ap1_u2_22_pq1c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u2_22_pq1d.png}"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. Block 2 pushes on block 3 by exerting the contact force of magnitude $F_{C}$ toward the right. The friction force of magnitude $F_{f}$ is then in the opposite direction, toward the left. The gravitational force $F_{G}$ is exerted by Earth downward on block 3, and the surface pushes upward on block 3 with a normal force of magnitude $F_{N}$ to balance it.",
+   "images": [
+    {
+     "file": "ap1_u2_22_pq1.png",
+     "rel": "media/ap1_u2_22_pq1.png",
+     "width": 0.43
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.2-PQ2",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.2",
+   "topic_title": "Forces and Free-Body Diagrams",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "A box is given a sudden push up a ramp. Friction between the box and the ramp is not negligible. Which of the following diagrams best represents the directions of the actual forces acting on the box as it moves upward after the push?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u2_22_pq2a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u2_22_pq2b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u2_22_pq2c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u2_22_pq2d.png}"
+    },
+    {
+     "label": "E",
+     "text": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u2_22_pq2e.png}"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. After the push only three forces act on the box: the gravitational force downward, the normal force perpendicular to the ramp, and the kinetic friction force down the ramp, opposite to the motion. This diagram shows exactly those three forces, with no push.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.2-PQ3",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.2",
+   "topic_title": "Forces and Free-Body Diagrams",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_22_pq3.png}\n\nA rock attached to a string swings in a vertical circle, as shown above, with negligible air resistance. Which of the following diagrams could correctly show all the forces on the rock when the string is in the position above?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.08\\linewidth]{media/ap1_u2_22_pq3a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.05\\linewidth]{media/ap1_u2_22_pq3b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.11\\linewidth]{media/ap1_u2_22_pq3c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.13\\linewidth]{media/ap1_u2_22_pq3d.png}"
+    },
+    {
+     "label": "E",
+     "text": "\\includegraphics[width=0.08\\linewidth]{media/ap1_u2_22_pq3e.png}"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. At the position shown the string is horizontal, so the tension force points toward the center of the circle, to the left, and the gravitational force points downward. These are the only forces exerted on the rock.",
+   "images": [
+    {
+     "file": "ap1_u2_22_pq3.png",
+     "rel": "media/ap1_u2_22_pq3.png",
+     "width": 0.25
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.2-PQ4",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.2",
+   "topic_title": "Forces and Free-Body Diagrams",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u2_22_pq4.png}\n\nRefer to the following material to answer the questions.\n\nThe stacks of boxes shown in the figure above are inside an elevator that is moving upward. The masses of the boxes are given in terms of the mass $M$ of the lightest box.\n\nAssume the elevator is moving at constant speed, and consider the bottom box in the stack that has two boxes of mass $2M$. Let $F_{\\mathrm{floor}}$ be the force exerted by the floor on the box, $F_{g}$ be the force exerted by gravity on the box, and $F_{\\mathrm{box}}$ be the force exerted by the top box on the bottom box. Which of the following best represents the forces exerted on the bottom box?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.16\\linewidth]{media/ap1_u2_22_pq4a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.16\\linewidth]{media/ap1_u2_22_pq4b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.21\\linewidth]{media/ap1_u2_22_pq4c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_22_pq4d.png}"
+    }
+   ],
+   "answer": "C",
+   "solution": "This option is correct. The gravitational force on the boxes must be the same, because they have the same mass. Both boxes move upward with constant velocity, so the net force on each box must be zero. The only forces on the top box are the upward normal force from the bottom box and the gravitational force, so those two must have the same magnitude. By Newton's third law the top box pushes down on the bottom box with a force of the same magnitude. The two downward forces on the bottom box, its weight and the force from the top box, must therefore balance the upward force exerted by the floor.",
+   "images": [
+    {
+     "file": "ap1_u2_22_pq4.png",
+     "rel": "media/ap1_u2_22_pq4.png",
+     "width": 0.38
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.2-PQ5",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.2",
+   "topic_title": "Forces and Free-Body Diagrams",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "A block is pulled along a surface of negligible friction by a spring scale that exerts a force $F$ on the block. The mass of the block is 4 kg, and the spring scale reads 10 N. Which of the following free-body diagrams can be used to show the magnitude and direction of all the forces exerted on the block as it is pulled along the surface?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u2_22_pq5a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_22_pq5b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u2_22_pq5c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_22_pq5d.png}"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The force of gravity is $F_{g} = mg = (4\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}}) = 40\\ \\mathrm{N}$. Because the block has no vertical acceleration, the normal force is equal in magnitude to the gravitational force, $F_{N} = 40\\ \\mathrm{N}$. The spring exerts 10 N, so the gravitational and normal force arrows must be four times longer than the spring-force arrow.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.2-PQ6",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.2",
+   "topic_title": "Forces and Free-Body Diagrams",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u2_22_pq6.png}\n\nThree identical blocks, X, Y, and Z, hang from identical strings, as shown in the figure. Which of the following free-body diagrams could represent the forces exerted on block Y?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.17\\linewidth]{media/ap1_u2_22_pq6a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_22_pq6b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_22_pq6c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_22_pq6d.png}"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The upward tension force must have a magnitude equal to the sum of the magnitude of the downward tension force and the block's force due to gravity.",
+   "images": [
+    {
+     "file": "ap1_u2_22_pq6.png",
+     "rel": "media/ap1_u2_22_pq6.png",
+     "width": 0.22
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.2-PQ7",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.2",
+   "topic_title": "Forces and Free-Body Diagrams",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.09\\linewidth]{media/ap1_u2_22_pq7.png}\n\nA potato falling vertically downward is struck by a dart that is traveling vertically upward, as shown above. The dart and potato then collide, stick together, and continue moving after the collision.\n\nThe weight of the dart is $W$. Which of the following claims best describes the magnitude of the net force on the dart immediately before, during, and immediately after the collision with the potato?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "It is equal to $W$ just before the collision, and greater than $W$ during and just after the collision."
+    },
+    {
+     "label": "B",
+     "text": "It is equal to $W$ just before the collision, greater than $W$ during the collision, and equal to $W$ again after the collision."
+    },
+    {
+     "label": "C",
+     "text": "It is equal to $W$ just before and during the collision, and greater than $W$ just after the collision."
+    },
+    {
+     "label": "D",
+     "text": "It is equal to $W$ just before, during, and just after the collision."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Gravity acts downward on the dart before, during, and after the collision with magnitude $W$. During the collision the potato exerts an additional downward force on the dart, increasing the magnitude of the net force. After the collision the potato-dart system is in free fall with acceleration of magnitude $g$, so the net force on each object equals that object's weight.",
+   "images": [
+    {
+     "file": "ap1_u2_22_pq7.png",
+     "rel": "media/ap1_u2_22_pq7.png",
+     "width": 0.09
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.2-PQ8",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.2",
+   "topic_title": "Forces and Free-Body Diagrams",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u2_22_pq8.png}\n\nThe figure above shows a truck pulling three crates across a rough road. Which of the following shows the directions of all the horizontal forces acting on crate 2?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u2_22_pq8a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_22_pq8b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_22_pq8c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_22_pq8d.png}"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. Crate 2 is pulled toward the truck by the cable, and it is pulled back by the rope from crate 1 and by the contact force from crate 3, while kinetic friction also opposes its motion along the road. Only this diagram shows all of those horizontal forces, with the correct directions.",
+   "images": [
+    {
+     "file": "ap1_u2_22_pq8.png",
+     "rel": "media/ap1_u2_22_pq8.png",
+     "width": 0.47
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.2-PQ9",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.2",
+   "topic_title": "Forces and Free-Body Diagrams",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_22_pq9.png}\n\nOne end of a string is attached to a vertical pole with the other end of the string attached to a ball that swings in a horizontal circular path, as shown. Which of the following free body diagrams represents the forces exerted on the ball?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u2_22_pq9a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.17\\linewidth]{media/ap1_u2_22_pq9b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u2_22_pq9c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u2_22_pq9d.png}"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The only forces exerted on the ball are the downward force of gravity and the tension from the string, which acts along the string.",
+   "images": [
+    {
+     "file": "ap1_u2_22_pq9.png",
+     "rel": "media/ap1_u2_22_pq9.png",
+     "width": 0.33
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.2-PQ10",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.2",
+   "topic_title": "Forces and Free-Body Diagrams",
+   "number": 10,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.64\\linewidth]{media/ap1_u2_22_pq10.png}\n\nA student is tasked with using a force table to balance a small ring in the center of a pin, as shown in Figure 1. For each of the four strings shown, one end is attached to the small ring, and the other end is attached to a hanger that can hold masses. Each string is wrapped around a pulley so that the hanger and masses are at rest. The location of each pulley may be changed. Figure 2 shows a top-down view of the free-body diagram of the forces exerted on the pin at a particular moment in time. From a top-down perspective, in what direction will the pin accelerate?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Up and to the right"
+    },
+    {
+     "label": "B",
+     "text": "Up and to the left"
+    },
+    {
+     "label": "C",
+     "text": "Down and to the right"
+    },
+    {
+     "label": "D",
+     "text": "Down and to the left"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. From the top-down view the vertical forces give a net force of $3\\ \\mathrm{N} - 1\\ \\mathrm{N} = 2\\ \\mathrm{N}$ upward, and the horizontal forces give $5\\ \\mathrm{N} - 8\\ \\mathrm{N} = -3\\ \\mathrm{N}$, that is 3 N to the left. The pin therefore accelerates upward and to the left.",
+   "images": [
+    {
+     "file": "ap1_u2_22_pq10.png",
+     "rel": "media/ap1_u2_22_pq10.png",
+     "width": 0.64
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.2-PQ11",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.2",
+   "topic_title": "Forces and Free-Body Diagrams",
+   "number": 11,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u2_22_pq11.png}\n\nAn object slides across a horizontal surface such that it slows down due to the force of friction that is exerted on the object. The object and the direction of its displacement are shown in the figure. Which of the following free-body diagrams could represent the forces that are exerted on the object?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_22_pq11a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_22_pq11b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_22_pq11c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u2_22_pq11d.png}"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The object does not accelerate in the vertical direction, so the force due to gravity and the normal force have equal magnitudes. The force of friction points in the opposite direction to the object's motion.",
+   "images": [
+    {
+     "file": "ap1_u2_22_pq11.png",
+     "rel": "media/ap1_u2_22_pq11.png",
+     "width": 0.28
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.2-PQ12",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.2",
+   "topic_title": "Forces and Free-Body Diagrams",
+   "number": 12,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u2_22_pq12.png}\n\nOn the surface of Planet X, a 2 kg object is thrown upward with a speed of 20 m/s. The object's vertical velocity as a function of time is shown in the graph. Which of the following free-body diagrams represents the gravitational force exerted on the object while it is in free fall?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u2_22_pq12a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u2_22_pq12b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u2_22_pq12c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u2_22_pq12d.png}"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The acceleration due to gravity is the slope of the velocity-time graph, $-4\\ \\mathrm{m/s^{2}}$. Then $F_{g} = mg = (2\\ \\mathrm{kg})(-4\\ \\mathrm{m/s^{2}}) = -8\\ \\mathrm{N}$, so the force has magnitude 8 N and points downward.",
+   "images": [
+    {
+     "file": "ap1_u2_22_pq12.png",
+     "rel": "media/ap1_u2_22_pq12.png",
+     "width": 0.41
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.2-PQ13",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.2",
+   "topic_title": "Forces and Free-Body Diagrams",
+   "number": 13,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.70\\linewidth]{media/ap1_u2_22_pq13.png}\n\nAn object is subject to multiple forces that result in the object having horizontal and vertical velocity components $v_{x}$ and $v_{y}$, respectively, as a function of time, as shown. Which of the following free-body diagrams could represent the forces exerted on the object?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u2_22_pq13a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u2_22_pq13b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u2_22_pq13c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u2_22_pq13d.png}"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The horizontal velocity is constant, so the horizontal acceleration is zero and the horizontal component of the net force must be zero. The slope of the vertical velocity is negative, so the acceleration is negative and the vertical component of the net force must be negative. In this free-body diagram the horizontal components cancel and the sum of the vertical components is negative.",
+   "images": [
+    {
+     "file": "ap1_u2_22_pq13.png",
+     "rel": "media/ap1_u2_22_pq13.png",
+     "width": 0.7
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.2-PQ14",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.2",
+   "topic_title": "Forces and Free-Body Diagrams",
+   "number": 14,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_22_pq14.png}\n\nA cart of mass $m$ is moving with speed $v$ on a smooth track when it encounters a vertical loop of radius $R$, as shown above. The cart moves along the inside of the entire loop without leaving the track. All frictional forces are negligible.\n\nWhich of the following free-body diagrams shows the force or forces exerted on the cart at point $Q$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_22_pq14a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_22_pq14b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_22_pq14c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_22_pq14d.png}"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. There are two forces exerted on the cart at point $Q$: a normal force exerted to the right by the loop, and a gravitational force exerted downward by Earth.",
+   "images": [
+    {
+     "file": "ap1_u2_22_pq14.png",
+     "rel": "media/ap1_u2_22_pq14.png",
+     "width": 0.3
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.2-PQ15",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.2",
+   "topic_title": "Forces and Free-Body Diagrams",
+   "number": 15,
+   "qtype": "mcq",
+   "stem": "A book is at rest on the top of a table. A student makes the following claim: \"An attractive electromagnetic force is exerted on the book from the table, and this force can also be classified as the normal force.\" Which of the following statements correctly justifies the student's claim?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The claim is correct because the charged particles of the table exert a downward attractive force on the charged particles of the book."
+    },
+    {
+     "label": "B",
+     "text": "The claim is correct because the charged particles of the table exert a downward repulsive force on the charged particles of the book."
+    },
+    {
+     "label": "C",
+     "text": "The claim is incorrect because the charged particles of the table exert an upward repulsive force on the charged particles of the book."
+    },
+    {
+     "label": "D",
+     "text": "The claim is incorrect because the charged particles of the table exert an upward attractive force on the charged particles of the book."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The table exerts an upward normal force on the book. This force must be upward in order to balance the downward gravitational force on the book. The force exerted by the table is repulsive, not attractive, so the student's claim is incorrect.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.2-PQ16",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.2",
+   "topic_title": "Forces and Free-Body Diagrams",
+   "number": 16,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_22_pq16.png}\n\nFour different constant forces are exerted on a 2.0 kg object. The figure represents the magnitude and direction of each force. If the object is initially at rest, how long will it take the object to reach a speed of 2.0 m/s?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0.20 s"
+    },
+    {
+     "label": "B",
+     "text": "1.0 s"
+    },
+    {
+     "label": "C",
+     "text": "2.0 s"
+    },
+    {
+     "label": "D",
+     "text": "4.0 s"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. Summing the forces in the vertical direction shows that the object does not accelerate vertically: $a_{y} = \\frac{17\\ \\mathrm{N} + (5\\sin 37^{\\circ})\\ \\mathrm{N} - 20\\ \\mathrm{N}}{2.0\\ \\mathrm{kg}} = 0$. Summing the forces in the horizontal direction: $a_{x} = \\frac{(5\\cos 37^{\\circ})\\ \\mathrm{N} - 3\\ \\mathrm{N}}{2.0\\ \\mathrm{kg}} = 0.5\\ \\mathrm{m/s^{2}}$. The object starts from rest, so from $v_{fx} = v_{ix} + a_{x}t$, $2.0\\ \\mathrm{m/s} = (0.5\\ \\mathrm{m/s^{2}})t$ and $t = 4.0\\ \\mathrm{s}$.",
+   "images": [
+    {
+     "file": "ap1_u2_22_pq16.png",
+     "rel": "media/ap1_u2_22_pq16.png",
+     "width": 0.35
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.2-PQ17",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.2",
+   "topic_title": "Forces and Free-Body Diagrams",
+   "number": 17,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.60\\linewidth]{media/ap1_u2_22_pq17.png}\n\nTwo bricks are stacked on a floor. A student draws the force diagram for brick 2, as shown above. The forces are an upward normal force, a downward force exerted by brick 1, and a downward gravitational force. How many of the forces, if any, in the force diagram are contact forces caused by microscopic interactions?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Zero"
+    },
+    {
+     "label": "B",
+     "text": "Only one"
+    },
+    {
+     "label": "C",
+     "text": "Only two"
+    },
+    {
+     "label": "D",
+     "text": "All three"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The normal force exerted by the floor and the force exerted by brick 1 are both caused by microscopic interactions between atoms or molecules.",
+   "images": [
+    {
+     "file": "ap1_u2_22_pq17.png",
+     "rel": "media/ap1_u2_22_pq17.png",
+     "width": 0.6
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.2-PQ18",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.2",
+   "topic_title": "Forces and Free-Body Diagrams",
+   "number": 18,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.10\\linewidth]{media/ap1_u2_22_pq18.png}\n\nA block slides to the right on a rough horizontal surface. The forces exerted on the block are shown above. Which of the following statements about the frictional force $F_{f}$ exerted on the block is true?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "It is the only force acting on the block that is caused by microscopic interactions."
+    },
+    {
+     "label": "B",
+     "text": "It does not depend on the materials that the block and the surface are made of."
+    },
+    {
+     "label": "C",
+     "text": "It is caused by gravitational interactions between the atoms in the block and the atoms in the surface."
+    },
+    {
+     "label": "D",
+     "text": "It is the sum of all the microscopic contact forces between the bottom of the block and the surface."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The frictional force is caused by interactions between atoms in the materials of the objects that are in contact, and it is the sum of all of the microscopic contact forces between the bottom of the block and the surface.",
+   "images": [
+    {
+     "file": "ap1_u2_22_pq18.png",
+     "rel": "media/ap1_u2_22_pq18.png",
+     "width": 0.1
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.2-PQ19",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.2",
+   "topic_title": "Forces and Free-Body Diagrams",
+   "number": 19,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u2_22_pq19.png}\n\nA ball is swung in a vertical circle such that at one point along its circular path the forces exerted on the ball can be represented by the free body diagram. The magnitude of the tension force exerted on the ball, $T$, is twice that of the force due to gravity exerted on the ball from Earth, $F_{g}$. What is the location of the ball, and what is the magnitude of the centripetal acceleration of the ball?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Bottom of the circle",
+     "text2": "$g$"
+    },
+    {
+     "label": "B",
+     "text": "Bottom of the circle",
+     "text2": "$3g$"
+    },
+    {
+     "label": "C",
+     "text": "Top of the circle",
+     "text2": "$g$"
+    },
+    {
+     "label": "D",
+     "text": "Top of the circle",
+     "text2": "$3g$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The ball has to be at the top of the circle for the tension and the force due to gravity to point in the same direction. Applying Newton's second law gives $ma_{c} = T + F_{g} = 2mg + mg$, so $a_{c} = 3g$.",
+   "images": [
+    {
+     "file": "ap1_u2_22_pq19.png",
+     "rel": "media/ap1_u2_22_pq19.png",
+     "width": 0.18
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "choice_layout": "table",
+   "table_headers": [
+    "Location",
+    "Acceleration"
+   ]
+  },
+  {
+   "id": "AP1-U2-2.3-PQ1",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "A person is running on a track. Which of the following forces propels the runner forward?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The normal force exerted by the ground on the person"
+    },
+    {
+     "label": "B",
+     "text": "The normal force exerted by the person on the ground"
+    },
+    {
+     "label": "C",
+     "text": "The force of friction exerted by the ground on the person"
+    },
+    {
+     "label": "D",
+     "text": "The force of friction exerted by the person on the ground"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The runner pushes backward on the ground, and the ground exerts a forward static friction force on the runner's foot. This horizontal friction force is the external force that propels the runner forward. The normal forces are vertical and cannot provide a horizontal acceleration.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ2",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "An astronaut in deep space is at rest relative to a nearby space station. The astronaut needs to return to the space station. A student makes the following claim: \"The astronaut should position her feet pointing away from the space station. Then, she should repeatedly move her feet in the opposite direction to each other. This action will propel the astronaut toward the space station.\" Is the student's claim correct? Justify your selection.",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Yes. The astronaut's feet exert a force away from the space station, creating an equal and opposite force that will accelerate the astronaut toward the space station."
+    },
+    {
+     "label": "B",
+     "text": "Yes. The astronaut's feet will have a velocity that is transferred to her center of mass, accelerating the astronaut toward the space station."
+    },
+    {
+     "label": "C",
+     "text": "No. The astronaut's feet are not exerting a force on another object, so there is no external force to accelerate the astronaut toward the space station."
+    },
+    {
+     "label": "D",
+     "text": "No. The astronaut would move away from the space station, not toward it, since her feet are pointed away from the space station."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The astronaut is not exerting a force on another object. Therefore, nothing is exerting a force on the astronaut, meaning the astronaut will not accelerate.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ3",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "The incomplete data in the table above were recorded during an experiment in which two carts on a frictionless one-dimensional track collided head-on. What are the magnitudes of the average force $F_{2}$ exerted on cart 2 and the average acceleration $a_{2}$ of cart 2 during the collision?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "15 N",
+     "text2": "$15\\ \\mathrm{m/s^{2}}$"
+    },
+    {
+     "label": "B",
+     "text": "30 N",
+     "text2": "$30\\ \\mathrm{m/s^{2}}$"
+    },
+    {
+     "label": "C",
+     "text": "30 N",
+     "text2": "$60\\ \\mathrm{m/s^{2}}$"
+    },
+    {
+     "label": "D",
+     "text": "60 N",
+     "text2": "$60\\ \\mathrm{m/s^{2}}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. By Newton's third law, since cart 2 exerts a 30 N force on cart 1, cart 1 also exerts a 30 N force on cart 2, so $F_{2}=30\\ \\mathrm{N}$. The accelerations are not equal because the masses differ: $a_{2}=F_{2}/m_{2}=30/0.5=60\\ \\mathrm{m/s^{2}}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "stem_table": {
+    "position": "before",
+    "headers": [
+     "",
+     "Cart 1",
+     "Cart 2"
+    ],
+    "rows": [
+     [
+      "Mass",
+      "1 kg",
+      "0.5 kg"
+     ],
+     [
+      "Average force",
+      "30 N",
+      "$F_{2}$"
+     ],
+     [
+      "Average acceleration",
+      "$30\\ \\mathrm{m/s^{2}}$",
+      "$a_{2}$"
+     ]
+    ]
+   },
+   "choice_layout": "table",
+   "table_headers": [
+    "$F_{2}$",
+    "$a_{2}$"
+   ]
+  },
+  {
+   "id": "AP1-U2-2.3-PQ4",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "A tennis ball is thrown against a vertical concrete wall that is fixed to the ground. The ball bounces off the wall. How does the force exerted by the ball on the wall compare with the force exerted by the wall on the ball?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The force exerted by the ball is greater."
+    },
+    {
+     "label": "B",
+     "text": "The forces exerted by the ball and the wall have the same magnitude."
+    },
+    {
+     "label": "C",
+     "text": "The force exerted by the ball is smaller."
+    },
+    {
+     "label": "D",
+     "text": "The relative magnitudes of the forces cannot be determined without knowing how long the ball and the wall are in contact."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Based on Newton's third law of motion, for every action there is an equal and opposite reaction; therefore, the forces exerted by the ball and the wall as they interact with each other have the same magnitude.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ5",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "In one experiment, a student rolls a 2 kg ball such that it collides with a wall with a force of $10{,}000\\ \\mathrm{N}$. In a second experiment, the student rolls a 5 kg ball such that it collides with the wall at a force of 5000 N. In both experiments, the balls bounce back from the wall and eventually come to rest. Which of the following statements is true regarding the force that the wall exerts on each ball?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The wall exerts the same force on both balls since they both bounce back from the same wall in both experiments."
+    },
+    {
+     "label": "B",
+     "text": "The wall exerts a greater force on the 5 kg ball than on the 2 kg ball since a greater force is required to cause the heavier ball to bounce back from the wall."
+    },
+    {
+     "label": "C",
+     "text": "The wall exerts a greater force on the 2 kg ball than on the 5 kg ball since the force from the wall on each ball is equal to the force that each ball exerts on the wall."
+    },
+    {
+     "label": "D",
+     "text": "The answer cannot be determined without knowing the distance each ball rolls before coming to rest."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. According to Newton's third law of motion, whenever object A exerts a force on object B, object B will exert the same magnitude of force on object A. Since the 2 kg ball exerts a greater force ($10{,}000\\ \\mathrm{N}$) on the wall than the 5 kg ball does, the wall exerts a greater force (also $10{,}000\\ \\mathrm{N}$) on the 2 kg ball than on the 5 kg ball.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ6",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "Block A and block B move toward each other on a level frictionless track. Block A has mass $m$ and velocity $+v$. Block B has mass $2m$ and velocity $-v$. The blocks collide, and during the collision the magnitude of the net force exerted on block A is $F$. What is the magnitude of the net force exerted on block B, and why does it have that value?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$2F$, because the mass of block B is twice that of block A and the blocks have the same acceleration during the collision."
+    },
+    {
+     "label": "B",
+     "text": "$F/2$, because the mass of block B is twice that of block A and the blocks have the same acceleration during the collision."
+    },
+    {
+     "label": "C",
+     "text": "$F$, because the blocks have the same speed immediately before the collision."
+    },
+    {
+     "label": "D",
+     "text": "$F$, because the net force is equal to the mutual contact force between the blocks."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. During the collision the only horizontal forces on the two blocks are the mutual contact forces, which form a Newton's third law pair. These forces are equal in magnitude, so the net force on block B has magnitude $F$. The accelerations are not equal because the masses differ, and the equal speeds before the collision are not the reason the forces are equal.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ7",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u2_23_pq7.png}\n\nThe diagram above represents the forces exerted on a box that a child is holding. $F_{N}$ represents the force applied by the child's hand, and $F_{g}$ represents the weight of the box. The child begins to raise the box with increasing speed. Which of the following claims is correct about force $F_{h}$ that is exerted by the box on the child's hand as the box is being raised?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$F_{h}=F_{N}$, where $F_{N}$ does not change as the child raises the box."
+    },
+    {
+     "label": "B",
+     "text": "$F_{h}=F_{N}$, where $F_{N}$ is larger as the box is being raised than when it was being held."
+    },
+    {
+     "label": "C",
+     "text": "$F_{h}=F_{g}$, where $F_{g}$ does not change as the child raises the box."
+    },
+    {
+     "label": "D",
+     "text": "$F_{h}=F_{g}$, where $F_{g}$ is larger as the box is being raised than when it was being held."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. $F_{N}$ and $F_{h}$ are an interacting force pair so are equal in magnitude. Due to Newton's second law of motion, if the speed of the box increases, the acceleration of the box must be nonzero. This means that $F_{N}$ increases when the box is accelerating upward because there must be a nonzero net force.",
+   "images": [
+    {
+     "file": "ap1_u2_23_pq7.png",
+     "rel": "media/ap1_u2_23_pq7.png",
+     "width": 0.24
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ8",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u2_23_pq8.png}\n\nRefer to the following material to answer the questions.\n\nThe stacks of boxes shown in the figure above are inside an elevator that is moving upward. The masses of the boxes are given in terms of the mass $M$ of the lightest box.\n\nHow does the magnitude of the force exerted by the top box on the bottom box compare with the magnitude of the force exerted by the bottom box on the top box for each of the stacks?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The two magnitudes are always equal in each of the stacks."
+    },
+    {
+     "label": "B",
+     "text": "The two magnitudes are always different in each of the stacks."
+    },
+    {
+     "label": "C",
+     "text": "The two magnitudes are equal when the boxes have equal mass and different when the boxes have different masses."
+    },
+    {
+     "label": "D",
+     "text": "The two magnitudes are equal when the elevator is moving at constant speed and different when it is accelerating."
+    }
+   ],
+   "answer": "A",
+   "solution": "This option is correct. For each stack of blocks, the forces being compared form a Newton's third law pair (an action-reaction pair) and are therefore equal in magnitude in each case.",
+   "images": [
+    {
+     "file": "ap1_u2_23_pq8.png",
+     "rel": "media/ap1_u2_23_pq8.png",
+     "width": 0.38
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ9",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u2_23_pq9.png}\n\nA student performs an experiment in which a 4 kg object travels across a horizontal surface with an initial speed velocity of 6 m/s and a 2 kg object travels across a horizontal surface with an initial speed velocity of -3 m/s. The objects travel toward each other and collide. Data collected from the experiment were used to create the velocity versus time graph shown that contains information about both objects before and after the collision. The positive direction is considered to be to the right. Which of the following statements are true regarding the data from the experiment?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Both objects always travel in the positive direction during the experiment."
+    },
+    {
+     "label": "B",
+     "text": "Kinetic energy is conserved during the experiment."
+    },
+    {
+     "label": "C",
+     "text": "The position of the center of mass of the system remains constant during the experiment."
+    },
+    {
+     "label": "D",
+     "text": "The velocity of the center of mass of the two-object system remains constant during the experiment."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The total momentum of the system is 18 kg\\cdot m/s both before and after the collision, as shown by adding the momenta of the two objects. Because the momentum of the system is conserved and its total mass is constant, the velocity of the center of mass of the two-object system also remains constant. The center of mass moves, so its position does not remain constant, and kinetic energy is not conserved in the inelastic collision.",
+   "images": [
+    {
+     "file": "ap1_u2_23_pq9.png",
+     "rel": "media/ap1_u2_23_pq9.png",
+     "width": 0.56
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ10",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 10,
+   "qtype": "mcq",
+   "stem": "Two objects, A and B, move toward one another. Object A has twice the mass and half the speed of object B. Which of the following describes the forces the objects exert on each other when they collide and provides the best explanation?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The force exerted by A on B will be twice as great as the force exerted by B on A, because A has twice the mass of B."
+    },
+    {
+     "label": "B",
+     "text": "The force exerted by A on B will be half as great as the force exerted by B on A, because A has half the speed of B."
+    },
+    {
+     "label": "C",
+     "text": "The forces exerted by each object on the other are the same, because the product of mass and speed is the same for both objects."
+    },
+    {
+     "label": "D",
+     "text": "The forces exerted by each object on the other are the same, because interacting objects cannot exert forces of different magnitude on each other."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The forces the two objects exert on each other during the collision are a Newton's third law pair, so they are always equal in magnitude regardless of the masses or speeds of the objects. The mass and speed determine the resulting accelerations, not the magnitudes of the interaction forces.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ11",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 11,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.97\\linewidth]{media/ap1_u2_23_pq11.png}\n\nA disk of mass $m$ slides with negligible friction to the right with speed $v_{i}$ on a horizontal table. The disk collides elastically with a uniform rod of length $\\ell$ that is at rest and free to pivot about one end, as shown in Figure 1 above. The disk rebounds to the left with speed $v_{f}$, and the rod rotates with friction and stops at a final angle $\\theta_{f}$ from its initial position, as shown in Figure 2.\n\nWhich of the following describes the direction of the forces exerted by the disk and rod on each other during the collision?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Down and to the left",
+     "text2": "To the right"
+    },
+    {
+     "label": "B",
+     "text": "To the left",
+     "text2": "To the right"
+    },
+    {
+     "label": "C",
+     "text": "Down and to the left",
+     "text2": "Up and to the right"
+    },
+    {
+     "label": "D",
+     "text": "To the left",
+     "text2": "Up and to the right"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. According to Newton's third law, when two objects exert forces on one another, the forces are equal in magnitude and opposite in direction. The disk moves horizontally, so the contact force it exerts on the rod is horizontal to the right, and the rod exerts a force on the disk to the left.",
+   "images": [
+    {
+     "file": "ap1_u2_23_pq11.png",
+     "rel": "media/ap1_u2_23_pq11.png",
+     "width": 0.97
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "choice_layout": "table",
+   "table_headers": [
+    "Force exerted on disk by rod",
+    "Force exerted on rod by disk"
+   ]
+  },
+  {
+   "id": "AP1-U2-2.3-PQ12",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 12,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_23_pq12.png}\n\nA space station has a mass $M$ and orbits Earth in a circular orbit at a height above Earth's surface.\n\nAn astronaut in the space station appears weightless because the astronaut seems to float. Which of the following claims is true about the force exerted on the astronaut by Earth?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "There is no force exerted on the astronaut by Earth because the astronaut is 400 km above Earth's surface."
+    },
+    {
+     "label": "B",
+     "text": "The force exerted on the astronaut by Earth is less than the force exerted on Earth by the astronaut because the astronaut is 400 km above Earth's surface."
+    },
+    {
+     "label": "C",
+     "text": "The force exerted on the astronaut by Earth is equal to the force exerted on Earth by the astronaut."
+    },
+    {
+     "label": "D",
+     "text": "The force exerted on the astronaut by Earth is equal to the gravitational force of the space station that is exerted on the astronaut; the two equal forces balance to cause the astronaut to float."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The force of gravity exerted on the astronaut due to Earth is present 400 km above the surface of Earth. This is an action-reaction pair described by Newton's third law, so these two forces must be equal. The astronaut floats because the astronaut and the station are both in free fall with the same acceleration, not because the forces on the astronaut balance.",
+   "images": [
+    {
+     "file": "ap1_u2_23_pq12.png",
+     "rel": "media/ap1_u2_23_pq12.png",
+     "width": 0.35
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ13",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 13,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_23_pq13.png}\n\nThe graph shows the force exerted on a ball by the floor as a function of time as the ball bounces off the floor. If the positive direction is upward, which of the following graphs could represent the force exerted on the floor by the ball?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_23_pq13a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_23_pq13b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_23_pq13c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_23_pq13d.png}"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. Newton's third law states that the force exerted by the floor on the ball is equal in magnitude and opposite in direction to the force exerted by the ball on the floor. The graph of the force exerted on the floor by the ball is therefore the reflection of the given graph across the time axis.",
+   "images": [
+    {
+     "file": "ap1_u2_23_pq13.png",
+     "rel": "media/ap1_u2_23_pq13.png",
+     "width": 0.27
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ14",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 14,
+   "qtype": "mcq",
+   "stem": "A ball is dropped onto the floor and bounces upward. Which of the following claims are correct about the force that the ball exerts on the floor compared to the force that the floor exerts on the ball when the ball and the floor are in contact?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The ball exerts a greater force on the floor because the ball travels with a high speed, whereas the floor is at rest."
+    },
+    {
+     "label": "B",
+     "text": "The ball exerts a greater force on the floor because the ball is accelerating."
+    },
+    {
+     "label": "C",
+     "text": "The magnitude of the forces exerted by both objects is the same because the ball and the floor cannot exert forces of different magnitudes on each other."
+    },
+    {
+     "label": "D",
+     "text": "The magnitude of the forces exerted by both objects is the same because the gravitational force exerted by the ball on the floor and the gravitational force exerted on the floor by the ball must be the same."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. According to Newton's third law, when object A exerts a force on object B, object B exerts a force of equal magnitude back onto object A. The force exerted on the ball by the floor and the force exerted on the floor by the ball are an action-reaction pair, so their magnitudes are the same.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ15",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 15,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u2_23_pq15.png}\n\nA triangular wedge is attached to a vertical wall. A hose directs a horizontal stream of water at the wedge, as shown. The stream of water is deflected vertically up and down after striking the wedge. The wedge and wall do not move. If the net force exerted on the water by the wedge is 1000 N to the left, what is the net force exerted on the wedge by the water?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "1000 N to the right"
+    },
+    {
+     "label": "B",
+     "text": "500 N to the right"
+    },
+    {
+     "label": "C",
+     "text": "250 N to the right"
+    },
+    {
+     "label": "D",
+     "text": "0 N"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The force exerted by the water on the wedge and the force exerted by the wedge on the water are a Newton's third law pair, so they have equal magnitudes and are in opposite directions.",
+   "images": [
+    {
+     "file": "ap1_u2_23_pq15.png",
+     "rel": "media/ap1_u2_23_pq15.png",
+     "width": 0.45
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ16",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 16,
+   "qtype": "mcq",
+   "stem": "A person stands in an elevator. The elevator starts from rest and travels from the first floor to the fifth floor of the building. Which of the following forces has a magnitude equal to the person's weight during the entire elevator ride?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The gravitational force exerted by the elevator on the person"
+    },
+    {
+     "label": "B",
+     "text": "The gravitational force exerted by the person on Earth"
+    },
+    {
+     "label": "C",
+     "text": "The normal force exerted by the elevator on the person"
+    },
+    {
+     "label": "D",
+     "text": "The normal force exerted by the person on the elevator"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. According to Newton's third law, the gravitational force exerted by the person on Earth is equal in magnitude to the gravitational force exerted by Earth on the person. The person's weight does not change as the elevator moves from the first to the fifth floor, whereas the normal force changes while the elevator accelerates.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ17",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 17,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_23_pq17.png}\n\nA planet travels in an elliptical path around a star, as shown in the figure. As the planet gets closer to the star, the gravitational force that the star exerts on the planet increases. Which statement of reasoning best supports and correctly identifies what happens to the magnitude of the force that the planet exerts on the star as the planet gets closer to the star?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The force remains constant because the mass of the planet remains constant."
+    },
+    {
+     "label": "B",
+     "text": "The force increases because it is part of a Newton's third law pair of forces with the force that the star exerts on the planet."
+    },
+    {
+     "label": "C",
+     "text": "The force decreases because the planet increases its speed as it gets closer to the star."
+    },
+    {
+     "label": "D",
+     "text": "The force fluctuates such that it increases and decreases because the planet does not travel in a perfectly circular path."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. As the planet gets closer to the star, the force that the star exerts on the planet increases in accordance with Newton's universal law of gravitation. The force that the planet exerts on the star is an action-reaction pair with the force that the star exerts on the planet, so by Newton's third law it has the same magnitude and therefore also increases.",
+   "images": [
+    {
+     "file": "ap1_u2_23_pq17.png",
+     "rel": "media/ap1_u2_23_pq17.png",
+     "width": 0.35
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ18",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 18,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_23_pq18.png}\n\nObject X and object Y are at rest on a horizontal surface. Object X is in contact with object Y. The force diagrams for both objects are shown above. Which two forces make up an action-reaction pair?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$F_{1}$ and $F_{5}$, because both forces are exerted on different objects, have the same magnitude, and are in opposite directions."
+    },
+    {
+     "label": "B",
+     "text": "$F_{1}$ and $F_{2}$, because both forces are exerted on the same object, have the same magnitude, and are in opposite directions."
+    },
+    {
+     "label": "C",
+     "text": "$F_{2}$ and $F_{5}$, because both forces are exerted on different objects, have the same magnitude, and are in the same direction."
+    },
+    {
+     "label": "D",
+     "text": "$F_{3}$ and $F_{6}$, because both forces are exerted on different objects, have the same magnitude, and are in opposite directions."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. $F_{3}$ is exerted on object X and $F_{6}$ is exerted on object Y by the other object; both forces are equal in magnitude and opposite in direction. According to Newton's third law, if object A exerts a force on object B, then object B exerts a force back on object A that is of the same magnitude but in the opposite direction.",
+   "images": [
+    {
+     "file": "ap1_u2_23_pq18.png",
+     "rel": "media/ap1_u2_23_pq18.png",
+     "width": 0.3
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ19",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 19,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u2_23_pq19.png}\n\nA ladybug is crawling up a wall at constant speed, as shown above. Which of the following are correct justifications for how forces help the ladybug move up the wall? Select two answers.",
+   "choices": [
+    {
+     "label": "A",
+     "text": "A constant nonzero net force acts on the ladybug as it moves up the wall."
+    },
+    {
+     "label": "B",
+     "text": "The ladybug exerts a downward force on the wall to move itself up the wall."
+    },
+    {
+     "label": "C",
+     "text": "The upward force of the wall on the ladybug moves the ladybug up the wall."
+    },
+    {
+     "label": "D",
+     "text": "The ladybug exerts an upward force on itself to move it up the wall."
+    }
+   ],
+   "answer": "B, C",
+   "solution": "Correct. The ladybug exerts a downward force on the wall that is equal and opposite to the upward force exerted by the wall on the ladybug. The upward force exerted by the wall on the ladybug is the external force that moves the ladybug up the wall, so both statements B and C are correct. The ladybug moves at constant speed, so the net force on it is zero.",
+   "images": [
+    {
+     "file": "ap1_u2_23_pq19.png",
+     "rel": "media/ap1_u2_23_pq19.png",
+     "width": 0.41
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ20",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 20,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u2_23_pq20.png}\n\nTwo spheres of mass $M$ and $2M$ float in space in the absence of external gravitational forces, as shown in the figure. Which of the following predictions is correct about the motion of the center of mass of the two-sphere system?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The center of mass remains at rest."
+    },
+    {
+     "label": "B",
+     "text": "The center of mass accelerates toward the sphere of mass $M$."
+    },
+    {
+     "label": "C",
+     "text": "The center of mass accelerates toward the sphere of mass $2M$."
+    },
+    {
+     "label": "D",
+     "text": "The answer cannot be determined without knowing the distance of separation between the center of mass for each sphere."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The two-sphere system is an isolated system. Therefore, the gravitational force that each sphere exerts on the other sphere is internal to the two-sphere system. Unless an external force is exerted on the two-sphere system, the center of mass of the system will remain at rest.",
+   "images": [
+    {
+     "file": "ap1_u2_23_pq20.png",
+     "rel": "media/ap1_u2_23_pq20.png",
+     "width": 0.26
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ21",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 21,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_23_pq21.png}\n\nBlock Y with mass $m_{Y}$ falls onto and sticks to block X, which is attached to a vertical spring, as shown in Figure 1. A short time later, as shown in Figure 2, the blocks are momentarily at rest. At that moment, block Y exerts a force of magnitude $F_{\\mathrm{down}}$ on block X, and block X exerts a force of magnitude $F_{\\mathrm{up}}$ on block Y. Which of the following correctly relates $F_{\\mathrm{up}}$, $F_{\\mathrm{down}}$, and $m_{Y}g$ at the instant shown in Figure 2?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$(F_{\\mathrm{up}}=F_{\\mathrm{down}})>m_{Y}g$"
+    },
+    {
+     "label": "B",
+     "text": "$(F_{\\mathrm{up}}=m_{Y}g)>F_{\\mathrm{down}}$"
+    },
+    {
+     "label": "C",
+     "text": "$m_{Y}g>F_{\\mathrm{up}}>F_{\\mathrm{down}}$"
+    },
+    {
+     "label": "D",
+     "text": "$F_{\\mathrm{up}}=F_{\\mathrm{down}}=m_{Y}g$"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. $F_{\\mathrm{up}}$ and $F_{\\mathrm{down}}$ are a Newton's third law pair, so $F_{\\mathrm{up}}=F_{\\mathrm{down}}$. At the instant shown the blocks are momentarily at rest but the spring is compressed and pushing up on block X; block X therefore pushes up on block Y with a force greater than block Y's weight, so $F_{\\mathrm{up}}>m_{Y}g$.",
+   "images": [
+    {
+     "file": "ap1_u2_23_pq21.png",
+     "rel": "media/ap1_u2_23_pq21.png",
+     "width": 0.33
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ22",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 22,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u2_23_pq22.png}\n\nEach of the figures above shows a tractor attached to an object. The tractor exerts the same constant force $F$ on each object in every case. Which of the following is a true statement about an object and the relative magnitude of the force exerted by the object on the tractor?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The magnitude of the force exerted by the truck on the tractor is greatest, because the resulting motion is in the direction opposite the tractor's pull."
+    },
+    {
+     "label": "B",
+     "text": "The magnitude of the force exerted by the boulder on the tractor is least, because no motion results."
+    },
+    {
+     "label": "C",
+     "text": "The magnitude of the force exerted by the wagon on the tractor is least, because the resulting motion is in the direction of the tractor's pull."
+    },
+    {
+     "label": "D",
+     "text": "The magnitude of the force exerted by each object on the tractor is equal, because the tractor exerts an equal force on each object."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The object and the tractor exert forces on each other that form a Newton's third law pair, so each object exerts a force of the same magnitude $F$ on the tractor regardless of the resulting motion.",
+   "images": [
+    {
+     "file": "ap1_u2_23_pq22.png",
+     "rel": "media/ap1_u2_23_pq22.png",
+     "width": 0.53
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ23",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 23,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u2_23_pq23.png}\n\nWhen a rocket-propelled ship launches from the ground, it expels exhaust gas from the bottom of the ship, as shown above. Which of the following explains why the ship is able to leave the ground?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The ship exerts a force on the ground, and the ground exerts a force of equal magnitude and in the opposite direction on the ship."
+    },
+    {
+     "label": "B",
+     "text": "The gas exerts a force on the ground and a force of equal magnitude in the opposite direction on the ship."
+    },
+    {
+     "label": "C",
+     "text": "The gravitational potential energy of the ship-Earth system decreases as the ship moves up, so the kinetic energy of the ship must increase."
+    },
+    {
+     "label": "D",
+     "text": "The ship exerts a downward force on the gas, and the gas exerts an upward force on the ship."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. Newton's third law states that interaction forces between two objects will be equal in magnitude and opposite in direction. The ship pushes the exhaust gas downward, and the gas pushes the ship upward, allowing the ship to leave the ground.",
+   "images": [
+    {
+     "file": "ap1_u2_23_pq23.png",
+     "rel": "media/ap1_u2_23_pq23.png",
+     "width": 0.34
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ24",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 24,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_23_pq24.png}\n\nA student is riding a Ferris wheel that moves at a constant tangential speed around a vertical circular path of radius $R$, as shown in Figure 1. The student is sitting on a scale. At the instant the moving student is located at point P, the scale exerts a force of magnitude $F_{\\mathrm{Scale}}$ on the student and Earth exerts a force of magnitude $F_{\\mathrm{Gravity}}$ on the student, as shown in the free-body diagram in Figure 2. Which of the following statements provides reasoning that supports and correctly identifies the magnitude of the force that the student exerts on the scale when the student is at point P?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$F_{\\mathrm{Scale}}$, because that is the magnitude of the force exerted by the scale on the student."
+    },
+    {
+     "label": "B",
+     "text": "$F_{\\mathrm{Scale}}$, because that is the magnitude of the only upward force exerted on the student."
+    },
+    {
+     "label": "C",
+     "text": "$F_{\\mathrm{Gravity}}$, because Earth exerts a gravitational force on the scale."
+    },
+    {
+     "label": "D",
+     "text": "$F_{\\mathrm{Gravity}}$, because the magnitude of the force exerted on a scale must equal the weight of the person on the scale."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. According to Newton's third law of motion, if an object exerts a force on a second object, the second object exerts a force of equal magnitude and in the opposite direction on the first object. Since the scale exerts a force of magnitude $F_{\\mathrm{Scale}}$ on the student, the student exerts a force of equal magnitude on the scale.",
+   "images": [
+    {
+     "file": "ap1_u2_23_pq24.png",
+     "rel": "media/ap1_u2_23_pq24.png",
+     "width": 0.25
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ25",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 25,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.58\\linewidth]{media/ap1_u2_23_pq25.png}\n\nA stick is used to hit a ball at an angle above the horizontal, as shown in Figure 1. Figure 2 shows the free body diagram of the ball. Figure 3 shows the free body diagram of the stick. Which of the following pairs of forces represents an action-reaction pair and the object or objects involved in the action-reaction pair?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$F_{\\mathrm{Stick}}$ and $F_{\\mathrm{Ball}}$"
+    },
+    {
+     "label": "B",
+     "text": "$F_{g}$ of Stick and $F_{g}$ of Ball"
+    },
+    {
+     "label": "C",
+     "text": "$F_{\\mathrm{Stick}}$ and $F_{g}$ of Ball"
+    },
+    {
+     "label": "D",
+     "text": "$F_{\\mathrm{Ball}}$ and $F_{g}$ of Stick"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. According to Newton's third law of motion, if object A exerts a force on object B, then object B exerts a force back on object A that is of the same magnitude but in the opposite direction. Since the stick and the ball are in contact, the only forces that can be classified as a Newton's third law action-reaction pair are $F_{\\mathrm{Stick}}$ and $F_{\\mathrm{Ball}}$, which result from contact between the stick and the ball.",
+   "images": [
+    {
+     "file": "ap1_u2_23_pq25.png",
+     "rel": "media/ap1_u2_23_pq25.png",
+     "width": 0.58
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ26",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 26,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u2_23_pq26.png}\n\nA student spins a cup that is in contact with a platform in a horizontal circular path at a constant speed, as shown in Figure 1. The platform is connected to two strings that are held by the student as the platform-cup system experiences uniform circular motion. A free-body diagram of the cup is shown in Figure 2. Which statement of reasoning best supports and correctly identifies the magnitude of the force the cup exerts on the platform?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$F_{1}$, because this force represents the magnitude of the force of friction between the cup and the platform."
+    },
+    {
+     "label": "B",
+     "text": "$F_{2}$, because this force represents the magnitude of the normal force exerted on the cup by the platform."
+    },
+    {
+     "label": "C",
+     "text": "$\\sqrt{F_{1}^{2}+F_{2}^{2}}$, because this force represents the magnitude of the total force exerted on the platform by the cup."
+    },
+    {
+     "label": "D",
+     "text": "$\\sqrt{F_{1}^{2}+F_{2}^{2}+F_{3}^{2}}$, because this represents the magnitude of the net force exerted on the cup."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The force that the platform exerts on the cup is an upward force of friction $F_{1}$ and a horizontal normal force $F_{2}$, so its magnitude is $\\sqrt{F_{1}^{2}+F_{2}^{2}}$. By Newton's third law, the cup exerts a force of equal magnitude on the platform.",
+   "images": [
+    {
+     "file": "ap1_u2_23_pq26.png",
+     "rel": "media/ap1_u2_23_pq26.png",
+     "width": 0.41
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ27",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 27,
+   "qtype": "mcq",
+   "stem": "A student uses both hands to push a door such that it moves and swings open after the force has been applied. The student then makes the following claim: \"I can use both of my hands to apply a constant force on my body so that my body falls backward.\" Which of the following statements correctly justifies the student's claim?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The claim is correct because the situation is the same as if another person's hands applied a force on the student."
+    },
+    {
+     "label": "B",
+     "text": "The claim is correct because the student's hands will exert a net force on the student's body."
+    },
+    {
+     "label": "C",
+     "text": "The claim is not correct because the student's hands cannot exert a force on the student's body."
+    },
+    {
+     "label": "D",
+     "text": "The claim is not correct because the student's body will exert a force of equal magnitude back on the student's hands as a result of Newton's third law of motion."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. By Newton's third law of motion, the student's body will exert a force of equal magnitude back on the student's hands. Each hand then exerts a force on the corresponding arm, and each arm exerts a force on the student's body. The result is a net force of zero on the body, so the student will not fall backward.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.3-PQ28",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.3",
+   "topic_title": "Newton's Third Law",
+   "number": 28,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u2_23_pq28.png}\n\nCarts 1 and 2 are initially moving toward each other, as shown in the top figure. The carts collide and afterward are both moving to the right, as shown in the bottom figure. If the positive direction is to the right, which of the following best represents the force exerted on each cart by the other during the collision as a function of time?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u2_23_pq28a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u2_23_pq28b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u2_23_pq28c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u2_23_pq28d.png}"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The forces that cart 1 exerts on cart 2, and the forces that cart 2 exerts on cart 1, are a Newton's third law pair and are equal in magnitude and opposite in direction. Since cart 1 is initially moving to the right, cart 1 exerts a force in the positive direction on cart 2, and cart 2 exerts a force in the negative direction on cart 1.",
+   "images": [
+    {
+     "file": "ap1_u2_23_pq28.png",
+     "rel": "media/ap1_u2_23_pq28.png",
+     "width": 0.48
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.4-PQ1",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.4",
+   "topic_title": "Newton's First Law",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "A ball is thrown straight up in the air. When the ball reaches its highest point, which of the following is true?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "It is in equilibrium."
+    },
+    {
+     "label": "B",
+     "text": "It has zero acceleration."
+    },
+    {
+     "label": "C",
+     "text": "It has maximum momentum."
+    },
+    {
+     "label": "D",
+     "text": "It has maximum kinetic energy."
+    },
+    {
+     "label": "E",
+     "text": "None of the above"
+    }
+   ],
+   "answer": "E",
+   "solution": "Correct. At the highest point the ball still has a downward acceleration of magnitude $g$, so it is not in equilibrium and its acceleration is not zero. Its velocity is momentarily zero, so its momentum and kinetic energy are both zero, not maximum.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.4-PQ2",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.4",
+   "topic_title": "Newton's First Law",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u2_24_pq2.png}\n\nThe horizontal wire shown on the right in the figure above will break when the tension in it exceeds the value $T_{\\max}$. What is the maximum mass $M$ that the hanging object can have without the horizontal wire breaking? (Assume the wire on the left does not break prior to the horizontal wire breaking.)",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{T_{\\max}}{g}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{T_{\\max}}{g\\sin\\theta}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{T_{\\max}}{g\\cos\\theta}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{T_{\\max}}{g\\tan\\theta}$"
+    },
+    {
+     "label": "E",
+     "text": "$\\frac{T_{\\max}\\tan\\theta}{g}$"
+    }
+   ],
+   "answer": "E",
+   "solution": "Correct. The slanted wire supports the hanging object, so its vertical component balances the weight: $T_{\\mathrm{left}}\\sin\\theta=Mg$. Its horizontal component balances the tension in the horizontal wire: $T_{\\mathrm{left}}\\cos\\theta=T_{\\max}$. Dividing these equations gives $\\tan\\theta=T_{\\max}/(Mg)$, so $M=\\frac{T_{\\max}\\tan\\theta}{g}$.",
+   "images": [
+    {
+     "file": "ap1_u2_24_pq2.png",
+     "rel": "media/ap1_u2_24_pq2.png",
+     "width": 0.26
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.4-PQ3",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.4",
+   "topic_title": "Newton's First Law",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "A ladder at rest is leaning against a wall at an angle. Which of the following forces must have the same magnitude as the frictional force exerted on the ladder by the floor?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The force of gravity on the ladder"
+    },
+    {
+     "label": "B",
+     "text": "The normal force exerted on the ladder by the floor"
+    },
+    {
+     "label": "C",
+     "text": "The frictional force exerted on the ladder by the wall"
+    },
+    {
+     "label": "D",
+     "text": "The normal force exerted on the ladder by the wall"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The ladder is in equilibrium. The only horizontal forces on the ladder are the friction force from the floor and the normal force from the wall, so these two forces must have equal magnitudes and opposite directions.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.4-PQ4",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.4",
+   "topic_title": "Newton's First Law",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "An object is moving to the west at a constant speed. Three forces are exerted on the object. One force is 10 N directed due north, and another is 10 N directed due west. What is the magnitude and direction of the third force if the object is to continue moving to the west at a constant speed?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$10\\sqrt{3}\\ \\mathrm{N}$, directed northwest"
+    },
+    {
+     "label": "B",
+     "text": "$10\\sqrt{3}\\ \\mathrm{N}$, directed southeast"
+    },
+    {
+     "label": "C",
+     "text": "$10\\sqrt{2}\\ \\mathrm{N}$, directed northwest"
+    },
+    {
+     "label": "D",
+     "text": "$10\\sqrt{2}\\ \\mathrm{N}$, directed southeast"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The object moves at constant velocity, so the net force must be zero. The third force must balance the 10 N north and 10 N west forces: it must be 10 N south plus 10 N east, giving $10\\sqrt{2}\\ \\mathrm{N}$ directed southeast.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.4-PQ5",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.4",
+   "topic_title": "Newton's First Law",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u2_24_pq5.png}\n\nA uniform spool is suspended from a vertical wall by a string attached to the spool's thin axle. The axle is horizontal, as shown above. The wall is smooth, so it exerts no frictional force on the spool. The tension in the string is 2.6 N. What is the weight of the spool?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0.5 N"
+    },
+    {
+     "label": "B",
+     "text": "1.0 N"
+    },
+    {
+     "label": "C",
+     "text": "1.2 N"
+    },
+    {
+     "label": "D",
+     "text": "2.4 N"
+    },
+    {
+     "label": "E",
+     "text": "2.6 N"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The spool is in equilibrium. The string makes an angle with the vertical with $\\cos\\alpha=12/13$ (a 5-12-13 triangle). Balancing vertical forces gives $W=T\\cos\\alpha=(2.6\\ \\mathrm{N})(12/13)=2.4\\ \\mathrm{N}$.",
+   "images": [
+    {
+     "file": "ap1_u2_24_pq5.png",
+     "rel": "media/ap1_u2_24_pq5.png",
+     "width": 0.43
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.4-PQ6",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.4",
+   "topic_title": "Newton's First Law",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u2_24_pq6.png}\n\nThe system shown above consists of two identical blocks that are suspended using four cords, each of a different length. Which of the following claims are true about the magnitudes of the tensions in the cords? Select two answers.",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$T_{1}>T_{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$T_{1}\\cos 30^{\\circ}=T_{2}\\cos 60^{\\circ}$"
+    },
+    {
+     "label": "C",
+     "text": "$T_{3}>T_{4}$"
+    },
+    {
+     "label": "D",
+     "text": "$T_{1}+T_{2}=T_{3}$"
+    }
+   ],
+   "answer": "B, C",
+   "solution": "Correct. The horizontal components of the two upper tensions must be equal when the system is in equilibrium, so $T_{1}\\cos 30^{\\circ}=T_{2}\\cos 60^{\\circ}$. Cord 4 supports a total weight of $mg$, while cord 3 supports $2mg$, so $T_{3}>T_{4}$.",
+   "images": [
+    {
+     "file": "ap1_u2_24_pq6.png",
+     "rel": "media/ap1_u2_24_pq6.png",
+     "width": 0.51
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.4-PQ7",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.4",
+   "topic_title": "Newton's First Law",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u2_24_pq7.png}\n\nA comet passes by a planet with a speed $v_{0}$ such that the comet travels in a straight line at the instant shown in the figure. The comet's tangential acceleration, centripetal acceleration, and force due to gravity from the planet at this location are provided in the table. Astronomers observe that the comet continues to travel in a nearly straight line, even though calculations show that the gravitational force exerted by the planet should cause the comet to move in a circular orbit. Why does the comet not travel in a circular path around the planet after the instant shown in the figure?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The comet is too far away to travel in a circular path around the planet."
+    },
+    {
+     "label": "B",
+     "text": "The planet's gravitational force is not strong enough to cause the comet to have a centripetal acceleration."
+    },
+    {
+     "label": "C",
+     "text": "The comet's inertia is so great that the direction of the comet cannot be changed by the gravitational force exerted by the planet."
+    },
+    {
+     "label": "D",
+     "text": "There must be another object such that the gravitational forces exerted on the comet are balanced at this location."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. If the tangential acceleration and centripetal acceleration of the comet are both zero, the force exerted on the comet by the planet must be balanced by an additional force of gravity from another object (for example, a moon or another planet) not shown in the figure.",
+   "images": [
+    {
+     "file": "ap1_u2_24_pq7.png",
+     "rel": "media/ap1_u2_24_pq7.png",
+     "width": 0.22
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "stem_table": {
+    "position": "before",
+    "headers": [
+     "Tangential Acceleration (m/s$^{2}$)",
+     "Centripetal Acceleration (m/s$^{2}$)",
+     "Force Due to Gravity on Comet from Planet (N)"
+    ],
+    "rows": [
+     [
+      "0",
+      "0",
+      "$1.67\\times10^{11}$"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "AP1-U2-2.4-PQ8",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.4",
+   "topic_title": "Newton's First Law",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_24_pq8.png}\n\nThree objects can only move along a straight, level path. The graphs below show the position $d$ of each of the objects plotted as a function of time $t$.\n\nThe sum of the forces on the object is zero in which of the cases?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "II only"
+    },
+    {
+     "label": "B",
+     "text": "III only"
+    },
+    {
+     "label": "C",
+     "text": "I and II only"
+    },
+    {
+     "label": "D",
+     "text": "I and III only"
+    },
+    {
+     "label": "E",
+     "text": "I, II, and III"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. A zero net force means zero acceleration. Graph I is a straight line with a constant slope, so the object moves with constant velocity; graph II is horizontal, so the object is at rest. Both have zero acceleration. Graph III is curved, so its velocity changes and a net force acts on that object.",
+   "images": [
+    {
+     "file": "ap1_u2_24_pq8.png",
+     "rel": "media/ap1_u2_24_pq8.png",
+     "width": 0.49
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.4-PQ9",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.4",
+   "topic_title": "Newton's First Law",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "Two identical books are stacked on a table. A third identical book is then placed on top of the first two, causing an increase in the normal force exerted by the bottom book on the middle book. Which of the following is a correct explanation for the increase in this normal force?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The normal force on an object is equal in magnitude and opposite in direction to the force of gravity on that object."
+    },
+    {
+     "label": "B",
+     "text": "The addition of the top book causes the force of gravity on the table to increase."
+    },
+    {
+     "label": "C",
+     "text": "The forces of gravity on the bottom book and middle book increase because of the additional mass of the top book."
+    },
+    {
+     "label": "D",
+     "text": "The third book produces an additional downward force on the middle book, thus increasing the upward force exerted by the bottom book to maintain equilibrium."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The middle book must stay in equilibrium, so the net force on it must be zero. The third book produces an additional downward force on the middle book, so the normal force exerted by the bottom book must increase to offset that additional force.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.4-PQ10",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.4",
+   "topic_title": "Newton's First Law",
+   "number": 10,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.68\\linewidth]{media/ap1_u2_24_pq10.png}\n\nA launcher with mass $m_{1}$ is suspended from the ceiling by a string, as shown. A block with mass $m_{2}<m_{1}$ is launched horizontally. At the moment of launch, the block has unknown speed $v_{2}$ and the launcher has unknown speed $v_{1}$ in the opposite direction. Which of the following is a true statement about the forces exerted between the launcher and block?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The launcher exerts a greater force on the block than the block exerts on the launcher."
+    },
+    {
+     "label": "B",
+     "text": "The block exerts a greater force on the launcher than the launcher exerts on the block."
+    },
+    {
+     "label": "C",
+     "text": "The block and the launcher exert forces of equal magnitude on each other."
+    },
+    {
+     "label": "D",
+     "text": "The relative magnitude of the force exerted on the spring by the block and launcher cannot be determined without knowing $v_{1}$ and $v_{2}$."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The block and the launcher exert forces of equal magnitude on each other that are opposite in direction per Newton's third law.",
+   "images": [
+    {
+     "file": "ap1_u2_24_pq10.png",
+     "rel": "media/ap1_u2_24_pq10.png",
+     "width": 0.68
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.4-PQ11",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.4",
+   "topic_title": "Newton's First Law",
+   "number": 11,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u2_24_pq11.png}\n\nBlocks A and B, of masses $m_{A}$ and $m_{B}$, respectively, are at rest on a horizontal surface with negligible friction. Block A is attached to the table. Block C of mass $m_{C}$ is suspended by a string that is tied to Block B and passes over a pulley as shown. The blocks all remain at rest. Which of the following gives the magnitude of the force exerted by Block A on Block B?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$m_{B}g$"
+    },
+    {
+     "label": "B",
+     "text": "$m_{C}g$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{m_{A}m_{C}g}{m_{A}+m_{B}}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{m_{B}m_{C}g}{m_{A}+m_{B}}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Block B is at rest, so the sum of forces in the horizontal direction on Block B is zero. Block A must exert a force equal in magnitude to the tension of the string on Block B, which is equal to the magnitude of the weight of Block C, because Block C is also at rest in equilibrium.",
+   "images": [
+    {
+     "file": "ap1_u2_24_pq11.png",
+     "rel": "media/ap1_u2_24_pq11.png",
+     "width": 0.5
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.4-PQ12",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.4",
+   "topic_title": "Newton's First Law",
+   "number": 12,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.68\\linewidth]{media/ap1_u2_24_pq12.png}\n\nAn object is subject to multiple forces that result in the object having horizontal and vertical velocity components $v_{x}$ and $v_{y}$, respectively as a function of time, as shown. Which of the following diagrams could represent the forces exerted on the object?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_24_pq12a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_24_pq12b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_24_pq12c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_24_pq12d.png}"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The sum of forces in the horizontal direction is zero, resulting in a constant horizontal velocity. The sum of forces in the vertical direction is negative, resulting in a change in the vertical velocity that is consistent with the negative slope of the vertical velocity graph.",
+   "images": [
+    {
+     "file": "ap1_u2_24_pq12.png",
+     "rel": "media/ap1_u2_24_pq12.png",
+     "width": 0.68
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.4-PQ13",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.4",
+   "topic_title": "Newton's First Law",
+   "number": 13,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u2_24_pq13.png}\n\nThe inclined plane in the figure above has two sections of equal length and different roughness. The dashed line shows where section 1 ends and section 2 begins. A block of mass $M$ is placed at different locations on the incline. The coefficients of kinetic and static friction between the block and each section are shown in the table below.\n\nIf the block is at rest on section 1 of the incline, what is the magnitude of the force of static friction exerted on the block by the incline?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\mu_{s1}Mg\\cos\\theta$"
+    },
+    {
+     "label": "B",
+     "text": "$\\mu_{s1}Mg\\tan\\theta$"
+    },
+    {
+     "label": "C",
+     "text": "$Mg\\sin\\theta$"
+    },
+    {
+     "label": "D",
+     "text": "$Mg/\\tan\\theta$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The block is at rest on section 1, so the static friction force must balance the component of gravity down the incline: $f_{s}=Mg\\sin\\theta$. The maximum possible static friction, $\\mu_{s1}Mg\\cos\\theta$, is larger than this value because the block does not slip.",
+   "images": [
+    {
+     "file": "ap1_u2_24_pq13.png",
+     "rel": "media/ap1_u2_24_pq13.png",
+     "width": 0.43
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "stem_table": {
+    "position": "after",
+    "headers": [
+     "Coefficient of Friction",
+     "Section 1",
+     "Section 2"
+    ],
+    "rows": [
+     [
+      "Static",
+      "$\\mu_{s1}$",
+      "$\\mu_{s2}\\ (>\\mu_{s1})$"
+     ],
+     [
+      "Kinetic",
+      "$\\mu_{k}$",
+      "$2\\mu_{k}$"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "AP1-U2-2.4-PQ14",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.4",
+   "topic_title": "Newton's First Law",
+   "number": 14,
+   "qtype": "mcq",
+   "stem": "Object A of mass 2 kg is gravitationally attracted to object B of mass 2 kg as the two objects float in space. Frictional forces are negligible. The gravitational forces of attraction between the two objects are shown in the table above. Which of these claims about the motion of the center of mass of the two-object system is true?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The center of mass will not accelerate."
+    },
+    {
+     "label": "B",
+     "text": "The center of mass will accelerate at $0.675\\times10^{-10}\\ \\mathrm{m/s^{2}}$."
+    },
+    {
+     "label": "C",
+     "text": "The center of mass will accelerate at $5.4\\times10^{-10}\\ \\mathrm{m/s^{2}}$."
+    },
+    {
+     "label": "D",
+     "text": "The center of mass will accelerate at $2.7\\times10^{-10}\\ \\mathrm{m/s^{2}}$."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The two objects will move closer to each other, but since the gravitational force is internal to the two-object system, it cannot accelerate the center of mass of the two-object system. Therefore, the acceleration of the center of mass is zero.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "stem_table": {
+    "position": "before",
+    "headers": [
+     "Gravitational Force of Object A on Object B",
+     "Gravitational Force of Object B on Object A"
+    ],
+    "rows": [
+     [
+      "$2.7\\times10^{-10}\\ \\mathrm{N}$",
+      "$2.7\\times10^{-10}\\ \\mathrm{N}$"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "AP1-U2-2.4-PQ15",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.4",
+   "topic_title": "Newton's First Law",
+   "number": 15,
+   "qtype": "mcq",
+   "stem": "Three forces act on an object. If the object is in translational equilibrium, which of the following must be true?\n\nI. The vector sum of the three forces must equal zero\n\nII. The magnitudes of the three forces must be equal\n\nIII. All three forces must be parallel.",
+   "choices": [
+    {
+     "label": "A",
+     "text": "I only"
+    },
+    {
+     "label": "B",
+     "text": "II only"
+    },
+    {
+     "label": "C",
+     "text": "I and III only"
+    },
+    {
+     "label": "D",
+     "text": "II and III only"
+    },
+    {
+     "label": "E",
+     "text": "I, II, and III"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. Translational equilibrium requires the vector sum of the forces to be zero (statement I). The magnitudes need not be equal (II), and the forces need not be parallel (III), so only statement I must be true.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.4-PQ16",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.4",
+   "topic_title": "Newton's First Law",
+   "number": 16,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u2_24_pq16.png}\n\nAn object is released from a large height above the ground and takes a very long time to reach the ground. The only forces exerted on the object are the force of Earth's gravity and the force of friction exerted by Earth's atmosphere as the object falls. A graph of the object's speed $v$ as a function of time $t$ is shown above. Which of the following claims best describes the force of friction exerted on the object?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "It is initially zero and increases until it is equal to the force of gravity."
+    },
+    {
+     "label": "B",
+     "text": "It is initially equal to the force of gravity and decreases until it is zero."
+    },
+    {
+     "label": "C",
+     "text": "It is always equal to the force of gravity."
+    },
+    {
+     "label": "D",
+     "text": "It is always greater than the force of gravity."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The slope of the graph of the object's speed as a function of time is initially steep but then levels off until it is horizontal. This means that the object initially accelerates, then eventually has zero acceleration. This will occur if the frictional force is initially zero, so gravity can cause the object to speed up. Eventually the frictional force equals the force of gravity, so the net force is zero.",
+   "images": [
+    {
+     "file": "ap1_u2_24_pq16.png",
+     "rel": "media/ap1_u2_24_pq16.png",
+     "width": 0.45
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.4-PQ17",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.4",
+   "topic_title": "Newton's First Law",
+   "number": 17,
+   "qtype": "mcq",
+   "stem": "A horizontal, uniform board of weight 125 N and length 4 m is supported by vertical chains at each end. A person weighing 500 N is sitting on the board. The tension in the right chain is 250 N. What is the tension in the left chain?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "250 N"
+    },
+    {
+     "label": "B",
+     "text": "375 N"
+    },
+    {
+     "label": "C",
+     "text": "500 N"
+    },
+    {
+     "label": "D",
+     "text": "625 N"
+    },
+    {
+     "label": "E",
+     "text": "875 N"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The total upward force from the two chains must equal the total weight, $125\\ \\mathrm{N}+500\\ \\mathrm{N}=625\\ \\mathrm{N}$. With 250 N in the right chain, the left chain must exert $625\\ \\mathrm{N}-250\\ \\mathrm{N}=375\\ \\mathrm{N}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.4-PQ18",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.4",
+   "topic_title": "Newton's First Law",
+   "number": 18,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_24_pq18.png}\n\nA ball of mass $m$ is attached to a vertical rod by two massless strings. The rod is rotated about its axis so that both strings are taut, with tensions $T_{1}$ and $T_{2}$, respectively. The strings and rod form the right triangle shown in the figure above. The ball rotates in a horizontal circle of radius $r$ with speed $v$. What is the tension $T_{1}$ in the upper string?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$mg\\cos\\theta$"
+    },
+    {
+     "label": "B",
+     "text": "$mg\\sin\\theta$"
+    },
+    {
+     "label": "C",
+     "text": "$mg\\tan\\theta$"
+    },
+    {
+     "label": "D",
+     "text": "$mg/\\cos\\theta$"
+    },
+    {
+     "label": "E",
+     "text": "$mg/\\sin\\theta$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The lower string is horizontal, so it has no vertical component. The vertical component of the upper tension must support the ball's weight: $T_{1}\\cos\\theta=mg$, so $T_{1}=mg/\\cos\\theta$.",
+   "images": [
+    {
+     "file": "ap1_u2_24_pq18.png",
+     "rel": "media/ap1_u2_24_pq18.png",
+     "width": 0.3
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U2-2.4-PQ19",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.4",
+   "topic_title": "Newton's First Law",
+   "number": 19,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u2_24_pq19.png}\n\nA box of mass $m$ hangs from massless strings, as shown in the figure above. The angle between strings 1 and 2 is $90^{\\circ}$, and the angles that the strings make with the ceiling are $\\theta_{1}$ and $\\theta_{2}$, respectively. If $T_{1}$ is the tension in string 1, which of the following are the magnitudes of the horizontal and vertical components of the tension in string 2?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$T_{1}\\cos\\theta_{1}$",
+     "text2": "$mg-T_{1}\\sin\\theta_{1}$"
+    },
+    {
+     "label": "B",
+     "text": "$T_{1}\\cos\\theta_{1}$",
+     "text2": "$mg-T_{1}\\cos\\theta_{1}$"
+    },
+    {
+     "label": "C",
+     "text": "$T_{1}\\sin\\theta_{1}$",
+     "text2": "$mg-T_{1}\\sin\\theta_{1}$"
+    },
+    {
+     "label": "D",
+     "text": "$T_{1}\\sin\\theta_{1}$",
+     "text2": "$mg-T_{1}\\cos\\theta_{1}$"
+    },
+    {
+     "label": "E",
+     "text": "$T_{1}\\sin\\theta_{1}$",
+     "text2": "$mg+T_{1}\\sin\\theta_{1}$"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The horizontal component of $T_{1}$ must be balanced by the horizontal component of $T_{2}$, so $T_{2x}=T_{1}\\cos\\theta_{1}$. The vertical components of the two tensions must support the weight, so $T_{2y}=mg-T_{1}\\sin\\theta_{1}$.",
+   "images": [
+    {
+     "file": "ap1_u2_24_pq19.png",
+     "rel": "media/ap1_u2_24_pq19.png",
+     "width": 0.37
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "choice_layout": "table",
+   "table_headers": [
+    "Horizontal Component",
+    "Vertical Component"
+   ]
+  },
+  {
+   "id": "AP1-U2-2.4-PQ20",
+   "unit": 2,
+   "unit_title": "Force and Translational Dynamics",
+   "topic": "2.4",
+   "topic_title": "Newton's First Law",
+   "number": 20,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u2_24_pq20.png}\n\nStudents work together during an experiment about Newton's laws. The students use a setup that consists of a cart of known mass connected to one end of a string that is looped over a pulley of negligible friction, with its other end connected to a hanging mass. The cart is initially at rest on a horizontal surface and rolls without slipping when released. The inertia of the cart's wheels is negligible. Students have access to common laboratory equipment to make measurements of components of the system.\n\nStudents take measurements of the force $F_{0}$, directed to the left, needed to hold the cart in place as well as the tension $F_{T}$ in the horizontal section of string. The students take three measurements for each force. Which of the following sets of measurements would provide the most precise determination of the correct relationship between the net force and the vector sum of the individual forces exerted on the cart?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$4, 5, 5$",
+     "text2": "$4, 5, 5$"
+    },
+    {
+     "label": "B",
+     "text": "$4, 5, 5$",
+     "text2": "$4.02, 4.65, 4.77$"
+    },
+    {
+     "label": "C",
+     "text": "$4.0, 4.7, 4.8$",
+     "text2": "$4, 5, 5$"
+    },
+    {
+     "label": "D",
+     "text": "$4.0, 4.7, 4.8$",
+     "text2": "$4.02, 4.65, 4.77$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. This represents the most precise set of measurements for both forces, and the values of $F_{T}$, when rounded to the precision of the $F_{0}$ values, agree with the $F_{0}$ values. The values should agree in order to have a vector sum of zero, which must be equal to the net force. It is known that the net force is zero because the cart is held in place.",
+   "images": [
+    {
+     "file": "ap1_u2_24_pq20.png",
+     "rel": "media/ap1_u2_24_pq20.png",
+     "width": 0.38
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "choice_layout": "table",
+   "table_headers": [
+    "$F_{0}$ (N)",
+    "$F_{T}$ (N)"
+   ]
   }
  ]
 }

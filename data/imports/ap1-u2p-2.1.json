@@ -1,0 +1,118 @@
+{
+  "course": "ap1",
+  "topic": "2.1",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice2.1",
+    "title": "AP Physics 1 — MCQ Practice 2.1 (Scoring Guide)",
+    "file": "eeedd774-95f2-44d6-81c6-0c0c9b9a5af5_5612dbfc-047d-402a-a542-6d580ba58f4f_SG_MCQPractice2.1-20261209-073412-b3f63e01-766f-4c0e-9cb8-bbd3b57f3fc2.pdf",
+    "pages": 3
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u2_21_pq1.png}\n\nBlock X of mass $M$ is attached to block Y of mass $2M$ by a light string that passes over a pulley of negligible friction and mass, as shown above. In which direction will the center of mass (COM) of the two-block system move after it is released from rest, and what is the magnitude of the acceleration $a$ of block X?",
+      "images": [
+        {
+          "file": "ap1_u2_21_pq1.png",
+          "rel": "media/ap1_u2_21_pq1.png",
+          "width": 0.28
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "(COM)",
+        "$a$"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Down and to the right",
+          "text2": "$\\frac{2g}{3}$"
+        },
+        {
+          "label": "B",
+          "text": "Remain at rest",
+          "text2": "$\\frac{2g}{3}$"
+        },
+        {
+          "label": "C",
+          "text": "Down and to the right",
+          "text2": "$\\frac{3g}{2}$"
+        },
+        {
+          "label": "D",
+          "text": "Remain at rest",
+          "text2": "$\\frac{3g}{2}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Block X moves to the right and block Y moves down, so the center of mass of the system also moves down and to the right. Applying Newton's second law to the two-block system gives $F_{\\mathrm{net}} = ma$, so $2Mg = (M + 2M)a$ and $a = \\frac{2}{3}g$."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u2_21_pq2.png}\n\nA student stands at one end of a raft floating in a pool with equally spaced marks along the bottom, as shown above. The student and the raft have the same mass. The student walks to the opposite end of the raft. Which of the following best shows the final locations of the raft and student relative to the marks at the bottom of the pool? Assume that there is no drag force between the raft and the water.",
+      "images": [
+        {
+          "file": "ap1_u2_21_pq2.png",
+          "rel": "media/ap1_u2_21_pq2.png",
+          "width": 0.47
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_21_pq2a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_21_pq2b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_21_pq2c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_21_pq2d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "This option is correct. Because the mass of the student and the mass of the raft are the same, the center of mass of the system must be halfway between the object centers, at 2.5 divisions from the left edge of the pool. With no external horizontal forces the position of the center of mass remains unchanged, so when the student reaches the other end of the raft the new point halfway between the student and the center of the raft must once again be at 2.5 divisions from the left edge of the pool."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.57\\linewidth]{media/ap1_u2_21_pq3.png}\n\nIdentical objects, object X and object Y, are tied together by a string and placed at rest on an incline, as shown above. The string has a length of 2 m. The system of the two objects is released from rest, and a graph of the velocity of the center of mass of the system as a function of time is shown in the figure. If the string was cut and object Y was released from rest while object X was held at rest, which of the following claims is correct about the new acceleration of the center of mass of system $a_{\\mathrm{new}}$ compared to the original acceleration of the center of mass of the system $a_{\\mathrm{original}}$?",
+      "images": [
+        {
+          "file": "ap1_u2_21_pq3.png",
+          "rel": "media/ap1_u2_21_pq3.png",
+          "width": 0.57
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$a_{\\mathrm{new}}$ will be greater than $a_{\\mathrm{original}}$"
+        },
+        {
+          "label": "B",
+          "text": "$a_{\\mathrm{new}}$ will be less than $a_{\\mathrm{original}}$"
+        },
+        {
+          "label": "C",
+          "text": "$a_{\\mathrm{new}}$ will be equal to $a_{\\mathrm{original}}$"
+        },
+        {
+          "label": "D",
+          "text": "The answer cannot be determined without data provided for the velocity as a function of time for object Y as it travels down the incline."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. In the original scenario the center of mass of the system has the same acceleration as each individual object, because both objects accelerate together down the incline. If object Y accelerates down the incline while object X is held in place, the center of mass of the two-object system stays halfway between the two identical objects. The velocity of the center of mass therefore changes by only half as much per unit time as the velocity of object Y, so $a_{\\mathrm{new}} = \\frac{1}{2}a_{\\mathrm{original}}$ and $a_{\\mathrm{new}}$ is less than $a_{\\mathrm{original}}$."
+    }
+  ]
+}

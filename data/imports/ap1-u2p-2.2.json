@@ -1,0 +1,617 @@
+{
+  "course": "ap1",
+  "topic": "2.2",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice2.2",
+    "title": "AP Physics 1 — MCQ Practice 2.2 (Scoring Guide)",
+    "file": "caf83684-0203-4275-9509-df9643113f10_5b2c27ca-580c-4b05-8356-9031a8f75077_SG_MCQPractice2.2-20261209-073451-ae4b6332-73ee-41f1-a925-151103b208c5.pdf",
+    "pages": 37
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u2_22_pq1.png}\n\nThree blocks are pushed along a rough surface by a force with magnitude $P$, as shown above. $F_{C}$ is the magnitude of the contact force between blocks 2 and 3, and $F_{f}$, $F_{N}$, and $F_{G}$ are the magnitudes of the friction, normal, and gravitational forces on block 3, respectively. Which of the following is a correct free-body diagram for block 3?",
+      "images": [
+        {
+          "file": "ap1_u2_22_pq1.png",
+          "rel": "media/ap1_u2_22_pq1.png",
+          "width": 0.43
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.21\\linewidth]{media/ap1_u2_22_pq1a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.21\\linewidth]{media/ap1_u2_22_pq1b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.21\\linewidth]{media/ap1_u2_22_pq1c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u2_22_pq1d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Block 2 pushes on block 3 by exerting the contact force of magnitude $F_{C}$ toward the right. The friction force of magnitude $F_{f}$ is then in the opposite direction, toward the left. The gravitational force $F_{G}$ is exerted by Earth downward on block 3, and the surface pushes upward on block 3 with a normal force of magnitude $F_{N}$ to balance it."
+    },
+    {
+      "number": 2,
+      "page": 4,
+      "stem": "A box is given a sudden push up a ramp. Friction between the box and the ramp is not negligible. Which of the following diagrams best represents the directions of the actual forces acting on the box as it moves upward after the push?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u2_22_pq2a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.65\\linewidth]{media/ap1_u2_22_pq2b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.65\\linewidth]{media/ap1_u2_22_pq2c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.65\\linewidth]{media/ap1_u2_22_pq2d.png}"
+        },
+        {
+          "label": "E",
+          "text": "\\includegraphics[width=0.65\\linewidth]{media/ap1_u2_22_pq2e.png}"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. After the push only three forces act on the box: the gravitational force downward, the normal force perpendicular to the ramp, and the kinetic friction force down the ramp, opposite to the motion. This diagram shows exactly those three forces, with no push."
+    },
+    {
+      "number": 3,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u2_22_pq3.png}\n\nA rock attached to a string swings in a vertical circle, as shown above, with negligible air resistance. Which of the following diagrams could correctly show all the forces on the rock when the string is in the position above?",
+      "images": [
+        {
+          "file": "ap1_u2_22_pq3.png",
+          "rel": "media/ap1_u2_22_pq3.png",
+          "width": 0.18
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.11\\linewidth]{media/ap1_u2_22_pq3a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.05\\linewidth]{media/ap1_u2_22_pq3b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.11\\linewidth]{media/ap1_u2_22_pq3c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u2_22_pq3d.png}"
+        },
+        {
+          "label": "E",
+          "text": "\\includegraphics[width=0.11\\linewidth]{media/ap1_u2_22_pq3e.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. At the position shown the string is horizontal, so the tension force points toward the center of the circle, to the left, and the gravitational force points downward. These are the only forces exerted on the rock."
+    },
+    {
+      "number": 4,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u2_22_pq4.png}\n\nRefer to the following material to answer the questions.\n\nThe stacks of boxes shown in the figure above are inside an elevator that is moving upward. The masses of the boxes are given in terms of the mass $M$ of the lightest box.\n\nAssume the elevator is moving at constant speed, and consider the bottom box in the stack that has two boxes of mass $2M$. Let $F_{\\mathrm{floor}}$ be the force exerted by the floor on the box, $F_{g}$ be the force exerted by gravity on the box, and $F_{\\mathrm{box}}$ be the force exerted by the top box on the bottom box. Which of the following best represents the forces exerted on the bottom box?",
+      "images": [
+        {
+          "file": "ap1_u2_22_pq4.png",
+          "rel": "media/ap1_u2_22_pq4.png",
+          "width": 0.38
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u2_22_pq4a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u2_22_pq4b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u2_22_pq4c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u2_22_pq4d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "This option is correct. The gravitational force on the boxes must be the same, because they have the same mass. Both boxes move upward with constant velocity, so the net force on each box must be zero. The only forces on the top box are the upward normal force from the bottom box and the gravitational force, so those two must have the same magnitude. By Newton's third law the top box pushes down on the bottom box with a force of the same magnitude. The two downward forces on the bottom box, its weight and the force from the top box, must therefore balance the upward force exerted by the floor."
+    },
+    {
+      "number": 5,
+      "page": 11,
+      "stem": "A block is pulled along a surface of negligible friction by a spring scale that exerts a force $F$ on the block. The mass of the block is 4 kg, and the spring scale reads 10 N. Which of the following free-body diagrams can be used to show the magnitude and direction of all the forces exerted on the block as it is pulled along the surface?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u2_22_pq5a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_22_pq5b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u2_22_pq5c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_22_pq5d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The force of gravity is $F_{g} = mg = (4\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}}) = 40\\ \\mathrm{N}$. Because the block has no vertical acceleration, the normal force is equal in magnitude to the gravitational force, $F_{N} = 40\\ \\mathrm{N}$. The spring exerts 10 N, so the gravitational and normal force arrows must be four times longer than the spring-force arrow."
+    },
+    {
+      "number": 6,
+      "page": 13,
+      "stem": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u2_22_pq6.png}\n\nThree identical blocks, X, Y, and Z, hang from identical strings, as shown in the figure. Which of the following free-body diagrams could represent the forces exerted on block Y?",
+      "images": [
+        {
+          "file": "ap1_u2_22_pq6.png",
+          "rel": "media/ap1_u2_22_pq6.png",
+          "width": 0.22
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.17\\linewidth]{media/ap1_u2_22_pq6a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_22_pq6b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_22_pq6c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_22_pq6d.png}"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The upward tension force must have a magnitude equal to the sum of the magnitude of the downward tension force and the block's force due to gravity."
+    },
+    {
+      "number": 7,
+      "page": 16,
+      "stem": "\\includegraphics[width=0.15\\linewidth]{media/ap1_u2_22_pq7.png}\n\nA potato falling vertically downward is struck by a dart that is traveling vertically upward, as shown above. The dart and potato then collide, stick together, and continue moving after the collision.\n\nThe weight of the dart is $W$. Which of the following claims best describes the magnitude of the net force on the dart immediately before, during, and immediately after the collision with the potato?",
+      "images": [
+        {
+          "file": "ap1_u2_22_pq7.png",
+          "rel": "media/ap1_u2_22_pq7.png",
+          "width": 0.15
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "It is equal to $W$ just before the collision, and greater than $W$ during and just after the collision."
+        },
+        {
+          "label": "B",
+          "text": "It is equal to $W$ just before the collision, greater than $W$ during the collision, and equal to $W$ again after the collision."
+        },
+        {
+          "label": "C",
+          "text": "It is equal to $W$ just before and during the collision, and greater than $W$ just after the collision."
+        },
+        {
+          "label": "D",
+          "text": "It is equal to $W$ just before, during, and just after the collision."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Gravity acts downward on the dart before, during, and after the collision with magnitude $W$. During the collision the potato exerts an additional downward force on the dart, increasing the magnitude of the net force. After the collision the potato-dart system is in free fall with acceleration of magnitude $g$, so the net force on each object equals that object's weight."
+    },
+    {
+      "number": 8,
+      "page": 17,
+      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u2_22_pq8.png}\n\nThe figure above shows a truck pulling three crates across a rough road. Which of the following shows the directions of all the horizontal forces acting on crate 2?",
+      "images": [
+        {
+          "file": "ap1_u2_22_pq8.png",
+          "rel": "media/ap1_u2_22_pq8.png",
+          "width": 0.47
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.52\\linewidth]{media/ap1_u2_22_pq8a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u2_22_pq8b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u2_22_pq8c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.57\\linewidth]{media/ap1_u2_22_pq8d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Crate 2 is pulled toward the truck by the cable, and it is pulled back by the rope from crate 1 and by the contact force from crate 3, while kinetic friction also opposes its motion along the road. Only this diagram shows all of those horizontal forces, with the correct directions."
+    },
+    {
+      "number": 9,
+      "page": 18,
+      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u2_22_pq9.png}\n\nOne end of a string is attached to a vertical pole with the other end of the string attached to a ball that swings in a horizontal circular path, as shown. Which of the following free body diagrams represents the forces exerted on the ball?",
+      "images": [
+        {
+          "file": "ap1_u2_22_pq9.png",
+          "rel": "media/ap1_u2_22_pq9.png",
+          "width": 0.47
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u2_22_pq9a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_22_pq9b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u2_22_pq9c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u2_22_pq9d.png}"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The only forces exerted on the ball are the downward force of gravity and the tension from the string, which acts along the string."
+    },
+    {
+      "number": 10,
+      "page": 21,
+      "stem": "\\includegraphics[width=0.64\\linewidth]{media/ap1_u2_22_pq10.png}\n\nA student is tasked with using a force table to balance a small ring in the center of a pin, as shown in Figure 1. For each of the four strings shown, one end is attached to the small ring, and the other end is attached to a hanger that can hold masses. Each string is wrapped around a pulley so that the hanger and masses are at rest. The location of each pulley may be changed. Figure 2 shows a top-down view of the free-body diagram of the forces exerted on the pin at a particular moment in time. From a top-down perspective, in what direction will the pin accelerate?",
+      "images": [
+        {
+          "file": "ap1_u2_22_pq10.png",
+          "rel": "media/ap1_u2_22_pq10.png",
+          "width": 0.64
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Up and to the right"
+        },
+        {
+          "label": "B",
+          "text": "Up and to the left"
+        },
+        {
+          "label": "C",
+          "text": "Down and to the right"
+        },
+        {
+          "label": "D",
+          "text": "Down and to the left"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. From the top-down view the vertical forces give a net force of $3\\ \\mathrm{N} - 1\\ \\mathrm{N} = 2\\ \\mathrm{N}$ upward, and the horizontal forces give $5\\ \\mathrm{N} - 8\\ \\mathrm{N} = -3\\ \\mathrm{N}$, that is 3 N to the left. The pin therefore accelerates upward and to the left."
+    },
+    {
+      "number": 11,
+      "page": 23,
+      "stem": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u2_22_pq11.png}\n\nAn object slides across a horizontal surface such that it slows down due to the force of friction that is exerted on the object. The object and the direction of its displacement are shown in the figure. Which of the following free-body diagrams could represent the forces that are exerted on the object?",
+      "images": [
+        {
+          "file": "ap1_u2_22_pq11.png",
+          "rel": "media/ap1_u2_22_pq11.png",
+          "width": 0.28
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_22_pq11a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_22_pq11b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_22_pq11c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u2_22_pq11d.png}"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The object does not accelerate in the vertical direction, so the force due to gravity and the normal force have equal magnitudes. The force of friction points in the opposite direction to the object's motion."
+    },
+    {
+      "number": 12,
+      "page": 25,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u2_22_pq12.png}\n\nOn the surface of Planet X, a 2 kg object is thrown upward with a speed of $20\\ \\mathrm{m/s}$. The object's vertical velocity as a function of time is shown in the graph. Which of the following free-body diagrams represents the gravitational force exerted on the object while it is in free fall?",
+      "images": [
+        {
+          "file": "ap1_u2_22_pq12.png",
+          "rel": "media/ap1_u2_22_pq12.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u2_22_pq12a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u2_22_pq12b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u2_22_pq12c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u2_22_pq12d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The acceleration due to gravity is the slope of the velocity-time graph, $-4\\ \\mathrm{m/s^{2}}$. Then $F_{g} = mg = (2\\ \\mathrm{kg})(-4\\ \\mathrm{m/s^{2}}) = -8\\ \\mathrm{N}$, so the force has magnitude 8 N and points downward."
+    },
+    {
+      "number": 13,
+      "page": 28,
+      "stem": "\\includegraphics[width=0.70\\linewidth]{media/ap1_u2_22_pq13.png}\n\nAn object is subject to multiple forces that result in the object having horizontal and vertical velocity components $v_{x}$ and $v_{y}$, respectively, as a function of time, as shown. Which of the following free-body diagrams could represent the forces exerted on the object?",
+      "images": [
+        {
+          "file": "ap1_u2_22_pq13.png",
+          "rel": "media/ap1_u2_22_pq13.png",
+          "width": 0.7
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u2_22_pq13a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u2_22_pq13b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u2_22_pq13c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u2_22_pq13d.png}"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The horizontal velocity is constant, so the horizontal acceleration is zero and the horizontal component of the net force must be zero. The slope of the vertical velocity is negative, so the acceleration is negative and the vertical component of the net force must be negative. In this free-body diagram the horizontal components cancel and the sum of the vertical components is negative."
+    },
+    {
+      "number": 14,
+      "page": 30,
+      "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_22_pq14.png}\n\nA cart of mass $m$ is moving with speed $v$ on a smooth track when it encounters a vertical loop of radius $R$, as shown above. The cart moves along the inside of the entire loop without leaving the track. All frictional forces are negligible.\n\nWhich of the following free-body diagrams shows the force or forces exerted on the cart at point $Q$?",
+      "images": [
+        {
+          "file": "ap1_u2_22_pq14.png",
+          "rel": "media/ap1_u2_22_pq14.png",
+          "width": 0.3
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.69\\linewidth]{media/ap1_u2_22_pq14a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.69\\linewidth]{media/ap1_u2_22_pq14b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.69\\linewidth]{media/ap1_u2_22_pq14c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.69\\linewidth]{media/ap1_u2_22_pq14d.png}"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. There are two forces exerted on the cart at point $Q$: a normal force exerted to the right by the loop, and a gravitational force exerted downward by Earth."
+    },
+    {
+      "number": 15,
+      "page": 32,
+      "stem": "A book is at rest on the top of a table. A student makes the following claim: \"An attractive electromagnetic force is exerted on the book from the table, and this force can also be classified as the normal force.\" Which of the following statements correctly justifies the student's claim?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The claim is correct because the charged particles of the table exert a downward attractive force on the charged particles of the book."
+        },
+        {
+          "label": "B",
+          "text": "The claim is correct because the charged particles of the table exert a downward repulsive force on the charged particles of the book."
+        },
+        {
+          "label": "C",
+          "text": "The claim is incorrect because the charged particles of the table exert an upward repulsive force on the charged particles of the book."
+        },
+        {
+          "label": "D",
+          "text": "The claim is incorrect because the charged particles of the table exert an upward attractive force on the charged particles of the book."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The table exerts an upward normal force on the book. This force must be upward in order to balance the downward gravitational force on the book. The force exerted by the table is repulsive, not attractive, so the student's claim is incorrect."
+    },
+    {
+      "number": 16,
+      "page": 33,
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_22_pq16.png}\n\nFour different constant forces are exerted on a 2.0 kg object. The figure represents the magnitude and direction of each force. If the object is initially at rest, how long will it take the object to reach a speed of $2.0\\ \\mathrm{m/s}$?",
+      "images": [
+        {
+          "file": "ap1_u2_22_pq16.png",
+          "rel": "media/ap1_u2_22_pq16.png",
+          "width": 0.35
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.20 s"
+        },
+        {
+          "label": "B",
+          "text": "1.0 s"
+        },
+        {
+          "label": "C",
+          "text": "2.0 s"
+        },
+        {
+          "label": "D",
+          "text": "4.0 s"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Summing the forces in the vertical direction shows that the object does not accelerate vertically: $a_{y} = \\frac{17\\ \\mathrm{N} + (5\\sin 37^{\\circ})\\ \\mathrm{N} - 20\\ \\mathrm{N}}{2.0\\ \\mathrm{kg}} = 0$. Summing the forces in the horizontal direction: $a_{x} = \\frac{(5\\cos 37^{\\circ})\\ \\mathrm{N} - 3\\ \\mathrm{N}}{2.0\\ \\mathrm{kg}} = 0.5\\ \\mathrm{m/s^{2}}$. The object starts from rest, so from $v_{fx} = v_{ix} + a_{x}t$, $2.0\\ \\mathrm{m/s} = (0.5\\ \\mathrm{m/s^{2}})t$ and $t = 4.0\\ \\mathrm{s}$."
+    },
+    {
+      "number": 17,
+      "page": 34,
+      "stem": "\\includegraphics[width=0.60\\linewidth]{media/ap1_u2_22_pq17.png}\n\nTwo bricks are stacked on a floor. A student draws the force diagram for brick 2, as shown above. The forces are an upward normal force, a downward force exerted by brick 1, and a downward gravitational force. How many of the forces, if any, in the force diagram are contact forces caused by microscopic interactions?",
+      "images": [
+        {
+          "file": "ap1_u2_22_pq17.png",
+          "rel": "media/ap1_u2_22_pq17.png",
+          "width": 0.6
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero"
+        },
+        {
+          "label": "B",
+          "text": "Only one"
+        },
+        {
+          "label": "C",
+          "text": "Only two"
+        },
+        {
+          "label": "D",
+          "text": "All three"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The normal force exerted by the floor and the force exerted by brick 1 are both caused by microscopic interactions between atoms or molecules."
+    },
+    {
+      "number": 18,
+      "page": 35,
+      "stem": "\\includegraphics[width=0.15\\linewidth]{media/ap1_u2_22_pq18.png}\n\nA block slides to the right on a rough horizontal surface. The forces exerted on the block are shown above. Which of the following statements about the frictional force $F_{f}$ exerted on the block is true?",
+      "images": [
+        {
+          "file": "ap1_u2_22_pq18.png",
+          "rel": "media/ap1_u2_22_pq18.png",
+          "width": 0.15
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "It is the only force acting on the block that is caused by microscopic interactions."
+        },
+        {
+          "label": "B",
+          "text": "It does not depend on the materials that the block and the surface are made of."
+        },
+        {
+          "label": "C",
+          "text": "It is caused by gravitational interactions between the atoms in the block and the atoms in the surface."
+        },
+        {
+          "label": "D",
+          "text": "It is the sum of all the microscopic contact forces between the bottom of the block and the surface."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The frictional force is caused by interactions between atoms in the materials of the objects that are in contact, and it is the sum of all of the microscopic contact forces between the bottom of the block and the surface."
+    },
+    {
+      "number": 19,
+      "page": 36,
+      "stem": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u2_22_pq19.png}\n\nA ball is swung in a vertical circle such that at one point along its circular path the forces exerted on the ball can be represented by the free body diagram. The magnitude of the tension force exerted on the ball, $T$, is twice that of the force due to gravity exerted on the ball from Earth, $F_{g}$. What is the location of the ball, and what is the magnitude of the centripetal acceleration of the ball?",
+      "images": [
+        {
+          "file": "ap1_u2_22_pq19.png",
+          "rel": "media/ap1_u2_22_pq19.png",
+          "width": 0.26
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Location",
+        "Acceleration"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bottom of the circle",
+          "text2": "$g$"
+        },
+        {
+          "label": "B",
+          "text": "Bottom of the circle",
+          "text2": "$3g$"
+        },
+        {
+          "label": "C",
+          "text": "Top of the circle",
+          "text2": "$g$"
+        },
+        {
+          "label": "D",
+          "text": "Top of the circle",
+          "text2": "$3g$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The ball has to be at the top of the circle for the tension and the force due to gravity to point in the same direction. Applying Newton's second law gives $ma_{c} = T + F_{g} = 2mg + mg$, so $a_{c} = 3g$."
+    }
+  ]
+}

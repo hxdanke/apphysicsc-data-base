@@ -1,0 +1,882 @@
+{
+  "course": "ap1",
+  "topic": "2.3",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice2.3",
+    "title": "AP Physics 1 — MCQ Practice 2.3 (Scoring Guide)",
+    "file": "5b6be904-2455-4fb2-b709-de0ac2a4cb74_d4a2970b-a99a-45bc-9eb6-46b61a2b4afa_SG_MCQPractice2.3-20261209-073523-bab80a74-c58c-4b3b-a318-da7aaece13a7.pdf",
+    "pages": 27
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "A person is running on a track. Which of the following forces propels the runner forward?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The normal force exerted by the ground on the person"
+        },
+        {
+          "label": "B",
+          "text": "The normal force exerted by the person on the ground"
+        },
+        {
+          "label": "C",
+          "text": "The force of friction exerted by the ground on the person"
+        },
+        {
+          "label": "D",
+          "text": "The force of friction exerted by the person on the ground"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The runner pushes backward on the ground, and the ground exerts a forward static friction force on the runner's foot. This horizontal friction force is the external force that propels the runner forward. The normal forces are vertical and cannot provide a horizontal acceleration."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "An astronaut in deep space is at rest relative to a nearby space station. The astronaut needs to return to the space station. A student makes the following claim: \"The astronaut should position her feet pointing away from the space station. Then, she should repeatedly move her feet in the opposite direction to each other. This action will propel the astronaut toward the space station.\" Is the student's claim correct? Justify your selection.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes. The astronaut's feet exert a force away from the space station, creating an equal and opposite force that will accelerate the astronaut toward the space station."
+        },
+        {
+          "label": "B",
+          "text": "Yes. The astronaut's feet will have a velocity that is transferred to her center of mass, accelerating the astronaut toward the space station."
+        },
+        {
+          "label": "C",
+          "text": "No. The astronaut's feet are not exerting a force on another object, so there is no external force to accelerate the astronaut toward the space station."
+        },
+        {
+          "label": "D",
+          "text": "No. The astronaut would move away from the space station, not toward it, since her feet are pointed away from the space station."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The astronaut is not exerting a force on another object. Therefore, nothing is exerting a force on the astronaut, meaning the astronaut will not accelerate."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "The incomplete data in the table above were recorded during an experiment in which two carts on a frictionless one-dimensional track collided head-on. What are the magnitudes of the average force $F_{2}$ exerted on cart 2 and the average acceleration $a_{2}$ of cart 2 during the collision?",
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "",
+          "Cart 1",
+          "Cart 2"
+        ],
+        "rows": [
+          [
+            "Mass",
+            "$1\\ \\mathrm{kg}$",
+            "$0.5\\ \\mathrm{kg}$"
+          ],
+          [
+            "Average force",
+            "$30\\ \\mathrm{N}$",
+            "$F_{2}$"
+          ],
+          [
+            "Average acceleration",
+            "$30\\ \\mathrm{m/s^{2}}$",
+            "$a_{2}$"
+          ]
+        ]
+      },
+      "choice_layout": "table",
+      "table_headers": [
+        "$F_{2}$",
+        "$a_{2}$"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$15\\ \\mathrm{N}$",
+          "text2": "$15\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "$30\\ \\mathrm{N}$",
+          "text2": "$30\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$30\\ \\mathrm{N}$",
+          "text2": "$60\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$60\\ \\mathrm{N}$",
+          "text2": "$60\\ \\mathrm{m/s^{2}}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. By Newton's third law, since cart 2 exerts a $30\\ \\mathrm{N}$ force on cart 1, cart 1 also exerts a $30\\ \\mathrm{N}$ force on cart 2, so $F_{2}=30\\ \\mathrm{N}$. The accelerations are not equal because the masses differ: $a_{2}=F_{2}/m_{2}=30/0.5=60\\ \\mathrm{m/s^{2}}$."
+    },
+    {
+      "number": 4,
+      "page": 3,
+      "stem": "A tennis ball is thrown against a vertical concrete wall that is fixed to the ground. The ball bounces off the wall. How does the force exerted by the ball on the wall compare with the force exerted by the wall on the ball?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The force exerted by the ball is greater."
+        },
+        {
+          "label": "B",
+          "text": "The forces exerted by the ball and the wall have the same magnitude."
+        },
+        {
+          "label": "C",
+          "text": "The force exerted by the ball is smaller."
+        },
+        {
+          "label": "D",
+          "text": "The relative magnitudes of the forces cannot be determined without knowing how long the ball and the wall are in contact."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Based on Newton's third law of motion, for every action there is an equal and opposite reaction; therefore, the forces exerted by the ball and the wall as they interact with each other have the same magnitude."
+    },
+    {
+      "number": 5,
+      "page": 3,
+      "stem": "In one experiment, a student rolls a $2\\ \\mathrm{kg}$ ball such that it collides with a wall with a force of $10{,}000\\ \\mathrm{N}$. In a second experiment, the student rolls a $5\\ \\mathrm{kg}$ ball such that it collides with the wall at a force of $5000\\ \\mathrm{N}$. In both experiments, the balls bounce back from the wall and eventually come to rest. Which of the following statements is true regarding the force that the wall exerts on each ball?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The wall exerts the same force on both balls since they both bounce back from the same wall in both experiments."
+        },
+        {
+          "label": "B",
+          "text": "The wall exerts a greater force on the $5\\ \\mathrm{kg}$ ball than on the $2\\ \\mathrm{kg}$ ball since a greater force is required to cause the heavier ball to bounce back from the wall."
+        },
+        {
+          "label": "C",
+          "text": "The wall exerts a greater force on the $2\\ \\mathrm{kg}$ ball than on the $5\\ \\mathrm{kg}$ ball since the force from the wall on each ball is equal to the force that each ball exerts on the wall."
+        },
+        {
+          "label": "D",
+          "text": "The answer cannot be determined without knowing the distance each ball rolls before coming to rest."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. According to Newton's third law of motion, whenever object A exerts a force on object B, object B will exert the same magnitude of force on object A. Since the $2\\ \\mathrm{kg}$ ball exerts a greater force ($10{,}000\\ \\mathrm{N}$) on the wall than the $5\\ \\mathrm{kg}$ ball does, the wall exerts a greater force (also $10{,}000\\ \\mathrm{N}$) on the $2\\ \\mathrm{kg}$ ball than on the $5\\ \\mathrm{kg}$ ball."
+    },
+    {
+      "number": 6,
+      "page": 4,
+      "stem": "Block A and block B move toward each other on a level frictionless track. Block A has mass $m$ and velocity $+v$. Block B has mass $2m$ and velocity $-v$. The blocks collide, and during the collision the magnitude of the net force exerted on block A is $F$. What is the magnitude of the net force exerted on block B, and why does it have that value?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$2F$, because the mass of block B is twice that of block A and the blocks have the same acceleration during the collision."
+        },
+        {
+          "label": "B",
+          "text": "$F/2$, because the mass of block B is twice that of block A and the blocks have the same acceleration during the collision."
+        },
+        {
+          "label": "C",
+          "text": "$F$, because the blocks have the same speed immediately before the collision."
+        },
+        {
+          "label": "D",
+          "text": "$F$, because the net force is equal to the mutual contact force between the blocks."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. During the collision the only horizontal forces on the two blocks are the mutual contact forces, which form a Newton's third law pair. These forces are equal in magnitude, so the net force on block B has magnitude $F$. The accelerations are not equal because the masses differ, and the equal speeds before the collision are not the reason the forces are equal."
+    },
+    {
+      "number": 7,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_23_pq7.png}\n\nThe diagram above represents the forces exerted on a box that a child is holding. $F_{N}$ represents the force applied by the child's hand, and $F_{g}$ represents the weight of the box. The child begins to raise the box with increasing speed. Which of the following claims is correct about force $F_{h}$ that is exerted by the box on the child's hand as the box is being raised?",
+      "images": [
+        {
+          "file": "ap1_u2_23_pq7.png",
+          "rel": "media/ap1_u2_23_pq7.png",
+          "width": 0.35
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{h}=F_{N}$, where $F_{N}$ does not change as the child raises the box."
+        },
+        {
+          "label": "B",
+          "text": "$F_{h}=F_{N}$, where $F_{N}$ is larger as the box is being raised than when it was being held."
+        },
+        {
+          "label": "C",
+          "text": "$F_{h}=F_{g}$, where $F_{g}$ does not change as the child raises the box."
+        },
+        {
+          "label": "D",
+          "text": "$F_{h}=F_{g}$, where $F_{g}$ is larger as the box is being raised than when it was being held."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. $F_{N}$ and $F_{h}$ are an interacting force pair so are equal in magnitude. Due to Newton's second law of motion, if the speed of the box increases, the acceleration of the box must be nonzero. This means that $F_{N}$ increases when the box is accelerating upward because there must be a nonzero net force."
+    },
+    {
+      "number": 8,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u2_23_pq8.png}\n\nRefer to the following material to answer the questions.\n\nThe stacks of boxes shown in the figure above are inside an elevator that is moving upward. The masses of the boxes are given in terms of the mass $M$ of the lightest box.\n\nHow does the magnitude of the force exerted by the top box on the bottom box compare with the magnitude of the force exerted by the bottom box on the top box for each of the stacks?",
+      "images": [
+        {
+          "file": "ap1_u2_23_pq8.png",
+          "rel": "media/ap1_u2_23_pq8.png",
+          "width": 0.38
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The two magnitudes are always equal in each of the stacks."
+        },
+        {
+          "label": "B",
+          "text": "The two magnitudes are always different in each of the stacks."
+        },
+        {
+          "label": "C",
+          "text": "The two magnitudes are equal when the boxes have equal mass and different when the boxes have different masses."
+        },
+        {
+          "label": "D",
+          "text": "The two magnitudes are equal when the elevator is moving at constant speed and different when it is accelerating."
+        }
+      ],
+      "answer": "A",
+      "solution": "This option is correct. For each stack of blocks, the forces being compared form a Newton's third law pair (an action-reaction pair) and are therefore equal in magnitude in each case."
+    },
+    {
+      "number": 9,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u2_23_pq9.png}\n\nA student performs an experiment in which a $4\\ \\mathrm{kg}$ object travels across a horizontal surface with an initial speed velocity of $6\\ \\mathrm{m/s}$ and a $2\\ \\mathrm{kg}$ object travels across a horizontal surface with an initial speed velocity of $-3\\ \\mathrm{m/s}$. The objects travel toward each other and collide. Data collected from the experiment were used to create the velocity versus time graph shown that contains information about both objects before and after the collision. The positive direction is considered to be to the right. Which of the following statements are true regarding the data from the experiment?",
+      "images": [
+        {
+          "file": "ap1_u2_23_pq9.png",
+          "rel": "media/ap1_u2_23_pq9.png",
+          "width": 0.56
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Both objects always travel in the positive direction during the experiment."
+        },
+        {
+          "label": "B",
+          "text": "Kinetic energy is conserved during the experiment."
+        },
+        {
+          "label": "C",
+          "text": "The position of the center of mass of the system remains constant during the experiment."
+        },
+        {
+          "label": "D",
+          "text": "The velocity of the center of mass of the two-object system remains constant during the experiment."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The total momentum of the system is $18\\ \\mathrm{kg\\cdot m/s}$ both before and after the collision, as shown by adding the momenta of the two objects. Because the momentum of the system is conserved and its total mass is constant, the velocity of the center of mass of the two-object system also remains constant. The center of mass moves, so its position does not remain constant, and kinetic energy is not conserved in the inelastic collision."
+    },
+    {
+      "number": 10,
+      "page": 8,
+      "stem": "Two objects, A and B, move toward one another. Object A has twice the mass and half the speed of object B. Which of the following describes the forces the objects exert on each other when they collide and provides the best explanation?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The force exerted by A on B will be twice as great as the force exerted by B on A, because A has twice the mass of B."
+        },
+        {
+          "label": "B",
+          "text": "The force exerted by A on B will be half as great as the force exerted by B on A, because A has half the speed of B."
+        },
+        {
+          "label": "C",
+          "text": "The forces exerted by each object on the other are the same, because the product of mass and speed is the same for both objects."
+        },
+        {
+          "label": "D",
+          "text": "The forces exerted by each object on the other are the same, because interacting objects cannot exert forces of different magnitude on each other."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The forces the two objects exert on each other during the collision are a Newton's third law pair, so they are always equal in magnitude regardless of the masses or speeds of the objects. The mass and speed determine the resulting accelerations, not the magnitudes of the interaction forces."
+    },
+    {
+      "number": 11,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u2_23_pq11.png}\n\nA disk of mass $m$ slides with negligible friction to the right with speed $v_{i}$ on a horizontal table. The disk collides elastically with a uniform rod of length $\\ell$ that is at rest and free to pivot about one end, as shown in Figure 1 above. The disk rebounds to the left with speed $v_{f}$, and the rod rotates with friction and stops at a final angle $\\theta_{f}$ from its initial position, as shown in Figure 2.\n\nWhich of the following describes the direction of the forces exerted by the disk and rod on each other during the collision?",
+      "images": [
+        {
+          "file": "ap1_u2_23_pq11.png",
+          "rel": "media/ap1_u2_23_pq11.png",
+          "width": 0.85
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Force exerted on disk by rod",
+        "Force exerted on rod by disk"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Down and to the left",
+          "text2": "To the right"
+        },
+        {
+          "label": "B",
+          "text": "To the left",
+          "text2": "To the right"
+        },
+        {
+          "label": "C",
+          "text": "Down and to the left",
+          "text2": "Up and to the right"
+        },
+        {
+          "label": "D",
+          "text": "To the left",
+          "text2": "Up and to the right"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. According to Newton's third law, when two objects exert forces on one another, the forces are equal in magnitude and opposite in direction. The disk moves horizontally, so the contact force it exerts on the rod is horizontal to the right, and the rod exerts a force on the disk to the left."
+    },
+    {
+      "number": 12,
+      "page": 11,
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_23_pq12.png}\n\nA space station has a mass $M$ and orbits Earth in a circular orbit at a height above Earth's surface.\n\nAn astronaut in the space station appears weightless because the astronaut seems to float. Which of the following claims is true about the force exerted on the astronaut by Earth?",
+      "images": [
+        {
+          "file": "ap1_u2_23_pq12.png",
+          "rel": "media/ap1_u2_23_pq12.png",
+          "width": 0.35
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "There is no force exerted on the astronaut by Earth because the astronaut is $400\\ \\mathrm{km}$ above Earth's surface."
+        },
+        {
+          "label": "B",
+          "text": "The force exerted on the astronaut by Earth is less than the force exerted on Earth by the astronaut because the astronaut is $400\\ \\mathrm{km}$ above Earth's surface."
+        },
+        {
+          "label": "C",
+          "text": "The force exerted on the astronaut by Earth is equal to the force exerted on Earth by the astronaut."
+        },
+        {
+          "label": "D",
+          "text": "The force exerted on the astronaut by Earth is equal to the gravitational force of the space station that is exerted on the astronaut; the two equal forces balance to cause the astronaut to float."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The force of gravity exerted on the astronaut due to Earth is present $400\\ \\mathrm{km}$ above the surface of Earth. This is an action-reaction pair described by Newton's third law, so these two forces must be equal. The astronaut floats because the astronaut and the station are both in free fall with the same acceleration, not because the forces on the astronaut balance."
+    },
+    {
+      "number": 13,
+      "page": 12,
+      "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_23_pq13.png}\n\nThe graph shows the force exerted on a ball by the floor as a function of time as the ball bounces off the floor. If the positive direction is upward, which of the following graphs could represent the force exerted on the floor by the ball?",
+      "images": [
+        {
+          "file": "ap1_u2_23_pq13.png",
+          "rel": "media/ap1_u2_23_pq13.png",
+          "width": 0.27
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_23_pq13a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_23_pq13b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_23_pq13c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u2_23_pq13d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Newton's third law states that the force exerted by the floor on the ball is equal in magnitude and opposite in direction to the force exerted by the ball on the floor. The graph of the force exerted on the floor by the ball is therefore the reflection of the given graph across the time axis."
+    },
+    {
+      "number": 14,
+      "page": 13,
+      "stem": "A ball is dropped onto the floor and bounces upward. Which of the following claims are correct about the force that the ball exerts on the floor compared to the force that the floor exerts on the ball when the ball and the floor are in contact?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The ball exerts a greater force on the floor because the ball travels with a high speed, whereas the floor is at rest."
+        },
+        {
+          "label": "B",
+          "text": "The ball exerts a greater force on the floor because the ball is accelerating."
+        },
+        {
+          "label": "C",
+          "text": "The magnitude of the forces exerted by both objects is the same because the ball and the floor cannot exert forces of different magnitudes on each other."
+        },
+        {
+          "label": "D",
+          "text": "The magnitude of the forces exerted by both objects is the same because the gravitational force exerted by the ball on the floor and the gravitational force exerted on the floor by the ball must be the same."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. According to Newton's third law, when object A exerts a force on object B, object B exerts a force of equal magnitude back onto object A. The force exerted on the ball by the floor and the force exerted on the floor by the ball are an action-reaction pair, so their magnitudes are the same."
+    },
+    {
+      "number": 15,
+      "page": 14,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u2_23_pq15.png}\n\nA triangular wedge is attached to a vertical wall. A hose directs a horizontal stream of water at the wedge, as shown. The stream of water is deflected vertically up and down after striking the wedge. The wedge and wall do not move. If the net force exerted on the water by the wedge is $1000\\ \\mathrm{N}$ to the left, what is the net force exerted on the wedge by the water?",
+      "images": [
+        {
+          "file": "ap1_u2_23_pq15.png",
+          "rel": "media/ap1_u2_23_pq15.png",
+          "width": 0.45
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$1000\\ \\mathrm{N}$ to the right"
+        },
+        {
+          "label": "B",
+          "text": "$500\\ \\mathrm{N}$ to the right"
+        },
+        {
+          "label": "C",
+          "text": "$250\\ \\mathrm{N}$ to the right"
+        },
+        {
+          "label": "D",
+          "text": "$0\\ \\mathrm{N}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The force exerted by the water on the wedge and the force exerted by the wedge on the water are a Newton's third law pair, so they have equal magnitudes and are in opposite directions."
+    },
+    {
+      "number": 16,
+      "page": 14,
+      "stem": "A person stands in an elevator. The elevator starts from rest and travels from the first floor to the fifth floor of the building. Which of the following forces has a magnitude equal to the person's weight during the entire elevator ride?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The gravitational force exerted by the elevator on the person"
+        },
+        {
+          "label": "B",
+          "text": "The gravitational force exerted by the person on Earth"
+        },
+        {
+          "label": "C",
+          "text": "The normal force exerted by the elevator on the person"
+        },
+        {
+          "label": "D",
+          "text": "The normal force exerted by the person on the elevator"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. According to Newton's third law, the gravitational force exerted by the person on Earth is equal in magnitude to the gravitational force exerted by Earth on the person. The person's weight does not change as the elevator moves from the first to the fifth floor, whereas the normal force changes while the elevator accelerates."
+    },
+    {
+      "number": 17,
+      "page": 15,
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_23_pq17.png}\n\nA planet travels in an elliptical path around a star, as shown in the figure. As the planet gets closer to the star, the gravitational force that the star exerts on the planet increases. Which statement of reasoning best supports and correctly identifies what happens to the magnitude of the force that the planet exerts on the star as the planet gets closer to the star?",
+      "images": [
+        {
+          "file": "ap1_u2_23_pq17.png",
+          "rel": "media/ap1_u2_23_pq17.png",
+          "width": 0.35
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The force remains constant because the mass of the planet remains constant."
+        },
+        {
+          "label": "B",
+          "text": "The force increases because it is part of a Newton's third law pair of forces with the force that the star exerts on the planet."
+        },
+        {
+          "label": "C",
+          "text": "The force decreases because the planet increases its speed as it gets closer to the star."
+        },
+        {
+          "label": "D",
+          "text": "The force fluctuates such that it increases and decreases because the planet does not travel in a perfectly circular path."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. As the planet gets closer to the star, the force that the star exerts on the planet increases in accordance with Newton's universal law of gravitation. The force that the planet exerts on the star is an action-reaction pair with the force that the star exerts on the planet, so by Newton's third law it has the same magnitude and therefore also increases."
+    },
+    {
+      "number": 18,
+      "page": 16,
+      "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_23_pq18.png}\n\nObject X and object Y are at rest on a horizontal surface. Object X is in contact with object Y. The force diagrams for both objects are shown above. Which two forces make up an action-reaction pair?",
+      "images": [
+        {
+          "file": "ap1_u2_23_pq18.png",
+          "rel": "media/ap1_u2_23_pq18.png",
+          "width": 0.3
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{1}$ and $F_{5}$, because both forces are exerted on different objects, have the same magnitude, and are in opposite directions."
+        },
+        {
+          "label": "B",
+          "text": "$F_{1}$ and $F_{2}$, because both forces are exerted on the same object, have the same magnitude, and are in opposite directions."
+        },
+        {
+          "label": "C",
+          "text": "$F_{2}$ and $F_{5}$, because both forces are exerted on different objects, have the same magnitude, and are in the same direction."
+        },
+        {
+          "label": "D",
+          "text": "$F_{3}$ and $F_{6}$, because both forces are exerted on different objects, have the same magnitude, and are in opposite directions."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. $F_{3}$ is exerted on object X and $F_{6}$ is exerted on object Y by the other object; both forces are equal in magnitude and opposite in direction. According to Newton's third law, if object A exerts a force on object B, then object B exerts a force back on object A that is of the same magnitude but in the opposite direction."
+    },
+    {
+      "number": 19,
+      "page": 17,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u2_23_pq19.png}\n\nA ladybug is crawling up a wall at constant speed, as shown above. Which of the following are correct justifications for how forces help the ladybug move up the wall? Select two answers.",
+      "images": [
+        {
+          "file": "ap1_u2_23_pq19.png",
+          "rel": "media/ap1_u2_23_pq19.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "A constant nonzero net force acts on the ladybug as it moves up the wall."
+        },
+        {
+          "label": "B",
+          "text": "The ladybug exerts a downward force on the wall to move itself up the wall."
+        },
+        {
+          "label": "C",
+          "text": "The upward force of the wall on the ladybug moves the ladybug up the wall."
+        },
+        {
+          "label": "D",
+          "text": "The ladybug exerts an upward force on itself to move it up the wall."
+        }
+      ],
+      "answer": "B, C",
+      "solution": "Correct. The ladybug exerts a downward force on the wall that is equal and opposite to the upward force exerted by the wall on the ladybug. The upward force exerted by the wall on the ladybug is the external force that moves the ladybug up the wall, so both statements B and C are correct. The ladybug moves at constant speed, so the net force on it is zero."
+    },
+    {
+      "number": 20,
+      "page": 18,
+      "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u2_23_pq20.png}\n\nTwo spheres of mass $M$ and $2M$ float in space in the absence of external gravitational forces, as shown in the figure. Which of the following predictions is correct about the motion of the center of mass of the two-sphere system?",
+      "images": [
+        {
+          "file": "ap1_u2_23_pq20.png",
+          "rel": "media/ap1_u2_23_pq20.png",
+          "width": 0.38
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The center of mass remains at rest."
+        },
+        {
+          "label": "B",
+          "text": "The center of mass accelerates toward the sphere of mass $M$."
+        },
+        {
+          "label": "C",
+          "text": "The center of mass accelerates toward the sphere of mass $2M$."
+        },
+        {
+          "label": "D",
+          "text": "The answer cannot be determined without knowing the distance of separation between the center of mass for each sphere."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The two-sphere system is an isolated system. Therefore, the gravitational force that each sphere exerts on the other sphere is internal to the two-sphere system. Unless an external force is exerted on the two-sphere system, the center of mass of the system will remain at rest."
+    },
+    {
+      "number": 21,
+      "page": 19,
+      "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_23_pq21.png}\n\nBlock Y with mass $m_{Y}$ falls onto and sticks to block X, which is attached to a vertical spring, as shown in Figure 1. A short time later, as shown in Figure 2, the blocks are momentarily at rest. At that moment, block Y exerts a force of magnitude $F_{\\mathrm{down}}$ on block X, and block X exerts a force of magnitude $F_{\\mathrm{up}}$ on block Y. Which of the following correctly relates $F_{\\mathrm{up}}$, $F_{\\mathrm{down}}$, and $m_{Y}g$ at the instant shown in Figure 2?",
+      "images": [
+        {
+          "file": "ap1_u2_23_pq21.png",
+          "rel": "media/ap1_u2_23_pq21.png",
+          "width": 0.33
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$(F_{\\mathrm{up}}=F_{\\mathrm{down}})>m_{Y}g$"
+        },
+        {
+          "label": "B",
+          "text": "$(F_{\\mathrm{up}}=m_{Y}g)>F_{\\mathrm{down}}$"
+        },
+        {
+          "label": "C",
+          "text": "$m_{Y}g>F_{\\mathrm{up}}>F_{\\mathrm{down}}$"
+        },
+        {
+          "label": "D",
+          "text": "$F_{\\mathrm{up}}=F_{\\mathrm{down}}=m_{Y}g$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. $F_{\\mathrm{up}}$ and $F_{\\mathrm{down}}$ are a Newton's third law pair, so $F_{\\mathrm{up}}=F_{\\mathrm{down}}$. At the instant shown the blocks are momentarily at rest but the spring is compressed and pushing up on block X; block X therefore pushes up on block Y with a force greater than block Y's weight, so $F_{\\mathrm{up}}>m_{Y}g$."
+    },
+    {
+      "number": 22,
+      "page": 20,
+      "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u2_23_pq22.png}\n\nEach of the figures above shows a tractor attached to an object. The tractor exerts the same constant force $F$ on each object in every case. Which of the following is a true statement about an object and the relative magnitude of the force exerted by the object on the tractor?",
+      "images": [
+        {
+          "file": "ap1_u2_23_pq22.png",
+          "rel": "media/ap1_u2_23_pq22.png",
+          "width": 0.53
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The magnitude of the force exerted by the truck on the tractor is greatest, because the resulting motion is in the direction opposite the tractor's pull."
+        },
+        {
+          "label": "B",
+          "text": "The magnitude of the force exerted by the boulder on the tractor is least, because no motion results."
+        },
+        {
+          "label": "C",
+          "text": "The magnitude of the force exerted by the wagon on the tractor is least, because the resulting motion is in the direction of the tractor's pull."
+        },
+        {
+          "label": "D",
+          "text": "The magnitude of the force exerted by each object on the tractor is equal, because the tractor exerts an equal force on each object."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The object and the tractor exert forces on each other that form a Newton's third law pair, so each object exerts a force of the same magnitude $F$ on the tractor regardless of the resulting motion."
+    },
+    {
+      "number": 23,
+      "page": 21,
+      "stem": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u2_23_pq23.png}\n\nWhen a rocket-propelled ship launches from the ground, it expels exhaust gas from the bottom of the ship, as shown above. Which of the following explains why the ship is able to leave the ground?",
+      "images": [
+        {
+          "file": "ap1_u2_23_pq23.png",
+          "rel": "media/ap1_u2_23_pq23.png",
+          "width": 0.34
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The ship exerts a force on the ground, and the ground exerts a force of equal magnitude and in the opposite direction on the ship."
+        },
+        {
+          "label": "B",
+          "text": "The gas exerts a force on the ground and a force of equal magnitude in the opposite direction on the ship."
+        },
+        {
+          "label": "C",
+          "text": "The gravitational potential energy of the ship-Earth system decreases as the ship moves up, so the kinetic energy of the ship must increase."
+        },
+        {
+          "label": "D",
+          "text": "The ship exerts a downward force on the gas, and the gas exerts an upward force on the ship."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Newton's third law states that interaction forces between two objects will be equal in magnitude and opposite in direction. The ship pushes the exhaust gas downward, and the gas pushes the ship upward, allowing the ship to leave the ground."
+    },
+    {
+      "number": 24,
+      "page": 22,
+      "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_23_pq24.png}\n\nA student is riding a Ferris wheel that moves at a constant tangential speed around a vertical circular path of radius $R$, as shown in Figure 1. The student is sitting on a scale. At the instant the moving student is located at point P, the scale exerts a force of magnitude $F_{\\mathrm{Scale}}$ on the student and Earth exerts a force of magnitude $F_{\\mathrm{Gravity}}$ on the student, as shown in the free-body diagram in Figure 2. Which of the following statements provides reasoning that supports and correctly identifies the magnitude of the force that the student exerts on the scale when the student is at point P?",
+      "images": [
+        {
+          "file": "ap1_u2_23_pq24.png",
+          "rel": "media/ap1_u2_23_pq24.png",
+          "width": 0.25
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{\\mathrm{Scale}}$, because that is the magnitude of the force exerted by the scale on the student."
+        },
+        {
+          "label": "B",
+          "text": "$F_{\\mathrm{Scale}}$, because that is the magnitude of the only upward force exerted on the student."
+        },
+        {
+          "label": "C",
+          "text": "$F_{\\mathrm{Gravity}}$, because Earth exerts a gravitational force on the scale."
+        },
+        {
+          "label": "D",
+          "text": "$F_{\\mathrm{Gravity}}$, because the magnitude of the force exerted on a scale must equal the weight of the person on the scale."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. According to Newton's third law of motion, if an object exerts a force on a second object, the second object exerts a force of equal magnitude and in the opposite direction on the first object. Since the scale exerts a force of magnitude $F_{\\mathrm{Scale}}$ on the student, the student exerts a force of equal magnitude on the scale."
+    },
+    {
+      "number": 25,
+      "page": 23,
+      "stem": "\\includegraphics[width=0.58\\linewidth]{media/ap1_u2_23_pq25.png}\n\nA stick is used to hit a ball at an angle above the horizontal, as shown in Figure 1. Figure 2 shows the free body diagram of the ball. Figure 3 shows the free body diagram of the stick. Which of the following pairs of forces represents an action-reaction pair and the object or objects involved in the action-reaction pair?",
+      "images": [
+        {
+          "file": "ap1_u2_23_pq25.png",
+          "rel": "media/ap1_u2_23_pq25.png",
+          "width": 0.58
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{\\mathrm{Stick}}$ and $F_{\\mathrm{Ball}}$"
+        },
+        {
+          "label": "B",
+          "text": "$F_{g}$ of Stick and $F_{g}$ of Ball"
+        },
+        {
+          "label": "C",
+          "text": "$F_{\\mathrm{Stick}}$ and $F_{g}$ of Ball"
+        },
+        {
+          "label": "D",
+          "text": "$F_{\\mathrm{Ball}}$ and $F_{g}$ of Stick"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. According to Newton's third law of motion, if object A exerts a force on object B, then object B exerts a force back on object A that is of the same magnitude but in the opposite direction. Since the stick and the ball are in contact, the only forces that can be classified as a Newton's third law action-reaction pair are $F_{\\mathrm{Stick}}$ and $F_{\\mathrm{Ball}}$, which result from contact between the stick and the ball."
+    },
+    {
+      "number": 26,
+      "page": 24,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u2_23_pq26.png}\n\nA student spins a cup that is in contact with a platform in a horizontal circular path at a constant speed, as shown in Figure 1. The platform is connected to two strings that are held by the student as the platform-cup system experiences uniform circular motion. A free-body diagram of the cup is shown in Figure 2. Which statement of reasoning best supports and correctly identifies the magnitude of the force the cup exerts on the platform?",
+      "images": [
+        {
+          "file": "ap1_u2_23_pq26.png",
+          "rel": "media/ap1_u2_23_pq26.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{1}$, because this force represents the magnitude of the force of friction between the cup and the platform."
+        },
+        {
+          "label": "B",
+          "text": "$F_{2}$, because this force represents the magnitude of the normal force exerted on the cup by the platform."
+        },
+        {
+          "label": "C",
+          "text": "$\\sqrt{F_{1}^{2}+F_{2}^{2}}$, because this force represents the magnitude of the total force exerted on the platform by the cup."
+        },
+        {
+          "label": "D",
+          "text": "$\\sqrt{F_{1}^{2}+F_{2}^{2}+F_{3}^{2}}$, because this represents the magnitude of the net force exerted on the cup."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The force that the platform exerts on the cup is an upward force of friction $F_{1}$ and a horizontal normal force $F_{2}$, so its magnitude is $\\sqrt{F_{1}^{2}+F_{2}^{2}}$. By Newton's third law, the cup exerts a force of equal magnitude on the platform."
+    },
+    {
+      "number": 27,
+      "page": 25,
+      "stem": "A student uses both hands to push a door such that it moves and swings open after the force has been applied. The student then makes the following claim: \"I can use both of my hands to apply a constant force on my body so that my body falls backward.\" Which of the following statements correctly justifies the student's claim?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The claim is correct because the situation is the same as if another person's hands applied a force on the student."
+        },
+        {
+          "label": "B",
+          "text": "The claim is correct because the student's hands will exert a net force on the student's body."
+        },
+        {
+          "label": "C",
+          "text": "The claim is not correct because the student's hands cannot exert a force on the student's body."
+        },
+        {
+          "label": "D",
+          "text": "The claim is not correct because the student's body will exert a force of equal magnitude back on the student's hands as a result of Newton's third law of motion."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. By Newton's third law of motion, the student's body will exert a force of equal magnitude back on the student's hands. Each hand then exerts a force on the corresponding arm, and each arm exerts a force on the student's body. The result is a net force of zero on the body, so the student will not fall backward."
+    },
+    {
+      "number": 28,
+      "page": 26,
+      "stem": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u2_23_pq28.png}\n\nCarts 1 and 2 are initially moving toward each other, as shown in the top figure. The carts collide and afterward are both moving to the right, as shown in the bottom figure. If the positive direction is to the right, which of the following best represents the force exerted on each cart by the other during the collision as a function of time?",
+      "images": [
+        {
+          "file": "ap1_u2_23_pq28.png",
+          "rel": "media/ap1_u2_23_pq28.png",
+          "width": 0.48
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u2_23_pq28a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u2_23_pq28b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u2_23_pq28c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u2_23_pq28d.png}"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The forces that cart 1 exerts on cart 2, and the forces that cart 2 exerts on cart 1, are a Newton's third law pair and are equal in magnitude and opposite in direction. Since cart 1 is initially moving to the right, cart 1 exerts a force in the positive direction on cart 2, and cart 2 exerts a force in the negative direction on cart 1."
+    }
+  ]
+}

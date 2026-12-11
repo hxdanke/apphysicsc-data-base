@@ -1,0 +1,703 @@
+{
+  "course": "ap1",
+  "topic": "2.4",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice2.4",
+    "title": "AP Physics 1 — MCQ Practice 2.4 (Scoring Guide)",
+    "file": "db21da34-6234-4dd0-9eae-0e4e3114f97d_e6790a32-d958-4adb-8377-e49f822b43ea_SG_MCQPractice2.4-20261209-073544-93730bae-3759-4e8a-9e5c-553fa743ace5.pdf",
+    "pages": 16
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "A ball is thrown straight up in the air. When the ball reaches its highest point, which of the following is true?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It is in equilibrium."
+        },
+        {
+          "label": "B",
+          "text": "It has zero acceleration."
+        },
+        {
+          "label": "C",
+          "text": "It has maximum momentum."
+        },
+        {
+          "label": "D",
+          "text": "It has maximum kinetic energy."
+        },
+        {
+          "label": "E",
+          "text": "None of the above"
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. At the highest point the ball still has a downward acceleration of magnitude $g$, so it is not in equilibrium and its acceleration is not zero. Its velocity is momentarily zero, so its momentum and kinetic energy are both zero, not maximum."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u2_24_pq2.png}\n\nThe horizontal wire shown on the right in the figure above will break when the tension in it exceeds the value $T_{\\max}$. What is the maximum mass $M$ that the hanging object can have without the horizontal wire breaking? (Assume the wire on the left does not break prior to the horizontal wire breaking.)",
+      "images": [
+        {
+          "file": "ap1_u2_24_pq2.png",
+          "rel": "media/ap1_u2_24_pq2.png",
+          "width": 0.26
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{T_{\\max}}{g}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{T_{\\max}}{g\\sin\\theta}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{T_{\\max}}{g\\cos\\theta}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{T_{\\max}}{g\\tan\\theta}$"
+        },
+        {
+          "label": "E",
+          "text": "$\\frac{T_{\\max}\\tan\\theta}{g}$"
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. The slanted wire supports the hanging object, so its vertical component balances the weight: $T_{\\mathrm{left}}\\sin\\theta=Mg$. Its horizontal component balances the tension in the horizontal wire: $T_{\\mathrm{left}}\\cos\\theta=T_{\\max}$. Dividing these equations gives $\\tan\\theta=T_{\\max}/(Mg)$, so $M=\\frac{T_{\\max}\\tan\\theta}{g}$."
+    },
+    {
+      "number": 3,
+      "page": 1,
+      "stem": "A ladder at rest is leaning against a wall at an angle. Which of the following forces must have the same magnitude as the frictional force exerted on the ladder by the floor?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The force of gravity on the ladder"
+        },
+        {
+          "label": "B",
+          "text": "The normal force exerted on the ladder by the floor"
+        },
+        {
+          "label": "C",
+          "text": "The frictional force exerted on the ladder by the wall"
+        },
+        {
+          "label": "D",
+          "text": "The normal force exerted on the ladder by the wall"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The ladder is in equilibrium. The only horizontal forces on the ladder are the friction force from the floor and the normal force from the wall, so these two forces must have equal magnitudes and opposite directions."
+    },
+    {
+      "number": 4,
+      "page": 1,
+      "stem": "An object is moving to the west at a constant speed. Three forces are exerted on the object. One force is $10\\ \\mathrm{N}$ directed due north, and another is $10\\ \\mathrm{N}$ directed due west. What is the magnitude and direction of the third force if the object is to continue moving to the west at a constant speed?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$10\\sqrt{3}\\ \\mathrm{N}$, directed northwest"
+        },
+        {
+          "label": "B",
+          "text": "$10\\sqrt{3}\\ \\mathrm{N}$, directed southeast"
+        },
+        {
+          "label": "C",
+          "text": "$10\\sqrt{2}\\ \\mathrm{N}$, directed northwest"
+        },
+        {
+          "label": "D",
+          "text": "$10\\sqrt{2}\\ \\mathrm{N}$, directed southeast"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The object moves at constant velocity, so the net force must be zero. The third force must balance the $10\\ \\mathrm{N}$ north and $10\\ \\mathrm{N}$ west forces: it must be $10\\ \\mathrm{N}$ south plus $10\\ \\mathrm{N}$ east, giving $10\\sqrt{2}\\ \\mathrm{N}$ directed southeast."
+    },
+    {
+      "number": 5,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u2_24_pq5.png}\n\nA uniform spool is suspended from a vertical wall by a string attached to the spool's thin axle. The axle is horizontal, as shown above. The wall is smooth, so it exerts no frictional force on the spool. The tension in the string is $2.6\\ \\mathrm{N}$. What is the weight of the spool?",
+      "images": [
+        {
+          "file": "ap1_u2_24_pq5.png",
+          "rel": "media/ap1_u2_24_pq5.png",
+          "width": 0.43
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0.5\\ \\mathrm{N}$"
+        },
+        {
+          "label": "B",
+          "text": "$1.0\\ \\mathrm{N}$"
+        },
+        {
+          "label": "C",
+          "text": "$1.2\\ \\mathrm{N}$"
+        },
+        {
+          "label": "D",
+          "text": "$2.4\\ \\mathrm{N}$"
+        },
+        {
+          "label": "E",
+          "text": "$2.6\\ \\mathrm{N}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The spool is in equilibrium. The string makes an angle with the vertical with $\\cos\\alpha=12/13$ (a $5$-$12$-$13$ triangle). Balancing vertical forces gives $W=T\\cos\\alpha=(2.6\\ \\mathrm{N})(12/13)=2.4\\ \\mathrm{N}$."
+    },
+    {
+      "number": 6,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u2_24_pq6.png}\n\nThe system shown above consists of two identical blocks that are suspended using four cords, each of a different length. Which of the following claims are true about the magnitudes of the tensions in the cords? Select two answers.",
+      "images": [
+        {
+          "file": "ap1_u2_24_pq6.png",
+          "rel": "media/ap1_u2_24_pq6.png",
+          "width": 0.51
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$T_{1}>T_{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$T_{1}\\cos 30^{\\circ}=T_{2}\\cos 60^{\\circ}$"
+        },
+        {
+          "label": "C",
+          "text": "$T_{3}>T_{4}$"
+        },
+        {
+          "label": "D",
+          "text": "$T_{1}+T_{2}=T_{3}$"
+        }
+      ],
+      "answer": "B, C",
+      "solution": "Correct. The horizontal components of the two upper tensions must be equal when the system is in equilibrium, so $T_{1}\\cos 30^{\\circ}=T_{2}\\cos 60^{\\circ}$. Cord 4 supports a total weight of $mg$, while cord 3 supports $2mg$, so $T_{3}>T_{4}$."
+    },
+    {
+      "number": 7,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u2_24_pq7.png}\n\nA comet passes by a planet with a speed $v_{0}$ such that the comet travels in a straight line at the instant shown in the figure. The comet's tangential acceleration, centripetal acceleration, and force due to gravity from the planet at this location are provided in the table. Astronomers observe that the comet continues to travel in a nearly straight line, even though calculations show that the gravitational force exerted by the planet should cause the comet to move in a circular orbit. Why does the comet not travel in a circular path around the planet after the instant shown in the figure?",
+      "images": [
+        {
+          "file": "ap1_u2_24_pq7.png",
+          "rel": "media/ap1_u2_24_pq7.png",
+          "width": 0.22
+        }
+      ],
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Tangential Acceleration (m/s$^{2}$)",
+          "Centripetal Acceleration (m/s$^{2}$)",
+          "Force Due to Gravity on Comet from Planet (N)"
+        ],
+        "rows": [
+          [
+            "0",
+            "0",
+            "$1.67\\times10^{11}$"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "The comet is too far away to travel in a circular path around the planet."
+        },
+        {
+          "label": "B",
+          "text": "The planet's gravitational force is not strong enough to cause the comet to have a centripetal acceleration."
+        },
+        {
+          "label": "C",
+          "text": "The comet's inertia is so great that the direction of the comet cannot be changed by the gravitational force exerted by the planet."
+        },
+        {
+          "label": "D",
+          "text": "There must be another object such that the gravitational forces exerted on the comet are balanced at this location."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. If the tangential acceleration and centripetal acceleration of the comet are both zero, the force exerted on the comet by the planet must be balanced by an additional force of gravity from another object (for example, a moon or another planet) not shown in the figure."
+    },
+    {
+      "number": 8,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_24_pq8.png}\n\nThree objects can only move along a straight, level path. The graphs below show the position $d$ of each of the objects plotted as a function of time $t$.\n\nThe sum of the forces on the object is zero in which of the cases?",
+      "images": [
+        {
+          "file": "ap1_u2_24_pq8.png",
+          "rel": "media/ap1_u2_24_pq8.png",
+          "width": 0.49
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "II only"
+        },
+        {
+          "label": "B",
+          "text": "III only"
+        },
+        {
+          "label": "C",
+          "text": "I and II only"
+        },
+        {
+          "label": "D",
+          "text": "I and III only"
+        },
+        {
+          "label": "E",
+          "text": "I, II, and III"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. A zero net force means zero acceleration. Graph I is a straight line with a constant slope, so the object moves with constant velocity; graph II is horizontal, so the object is at rest. Both have zero acceleration. Graph III is curved, so its velocity changes and a net force acts on that object."
+    },
+    {
+      "number": 9,
+      "page": 6,
+      "stem": "Two identical books are stacked on a table. A third identical book is then placed on top of the first two, causing an increase in the normal force exerted by the bottom book on the middle book. Which of the following is a correct explanation for the increase in this normal force?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The normal force on an object is equal in magnitude and opposite in direction to the force of gravity on that object."
+        },
+        {
+          "label": "B",
+          "text": "The addition of the top book causes the force of gravity on the table to increase."
+        },
+        {
+          "label": "C",
+          "text": "The forces of gravity on the bottom book and middle book increase because of the additional mass of the top book."
+        },
+        {
+          "label": "D",
+          "text": "The third book produces an additional downward force on the middle book, thus increasing the upward force exerted by the bottom book to maintain equilibrium."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The middle book must stay in equilibrium, so the net force on it must be zero. The third book produces an additional downward force on the middle book, so the normal force exerted by the bottom book must increase to offset that additional force."
+    },
+    {
+      "number": 10,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.68\\linewidth]{media/ap1_u2_24_pq10.png}\n\nA launcher with mass $m_{1}$ is suspended from the ceiling by a string, as shown. A block with mass $m_{2}<m_{1}$ is launched horizontally. At the moment of launch, the block has unknown speed $v_{2}$ and the launcher has unknown speed $v_{1}$ in the opposite direction. Which of the following is a true statement about the forces exerted between the launcher and block?",
+      "images": [
+        {
+          "file": "ap1_u2_24_pq10.png",
+          "rel": "media/ap1_u2_24_pq10.png",
+          "width": 0.68
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The launcher exerts a greater force on the block than the block exerts on the launcher."
+        },
+        {
+          "label": "B",
+          "text": "The block exerts a greater force on the launcher than the launcher exerts on the block."
+        },
+        {
+          "label": "C",
+          "text": "The block and the launcher exert forces of equal magnitude on each other."
+        },
+        {
+          "label": "D",
+          "text": "The relative magnitude of the force exerted on the spring by the block and launcher cannot be determined without knowing $v_{1}$ and $v_{2}$."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The block and the launcher exert forces of equal magnitude on each other that are opposite in direction per Newton's third law."
+    },
+    {
+      "number": 11,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_24_pq11.png}\n\nBlocks A and B, of masses $m_{A}$ and $m_{B}$, respectively, are at rest on a horizontal surface with negligible friction. Block A is attached to the table. Block C of mass $m_{C}$ is suspended by a string that is tied to Block B and passes over a pulley as shown. The blocks all remain at rest. Which of the following gives the magnitude of the force exerted by Block A on Block B?",
+      "images": [
+        {
+          "file": "ap1_u2_24_pq11.png",
+          "rel": "media/ap1_u2_24_pq11.png",
+          "width": 0.49
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$m_{B}g$"
+        },
+        {
+          "label": "B",
+          "text": "$m_{C}g$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{m_{A}m_{C}g}{m_{A}+m_{B}}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{m_{B}m_{C}g}{m_{A}+m_{B}}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Block B is at rest, so the sum of forces in the horizontal direction on Block B is zero. Block A must exert a force equal in magnitude to the tension of the string on Block B, which is equal to the magnitude of the weight of Block C, because Block C is also at rest in equilibrium."
+    },
+    {
+      "number": 12,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.68\\linewidth]{media/ap1_u2_24_pq12.png}\n\nAn object is subject to multiple forces that result in the object having horizontal and vertical velocity components $v_{x}$ and $v_{y}$, respectively as a function of time, as shown. Which of the following diagrams could represent the forces exerted on the object?",
+      "images": [
+        {
+          "file": "ap1_u2_24_pq12.png",
+          "rel": "media/ap1_u2_24_pq12.png",
+          "width": 0.68
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_24_pq12a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_24_pq12b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_24_pq12c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_24_pq12d.png}"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The sum of forces in the horizontal direction is zero, resulting in a constant horizontal velocity. The sum of forces in the vertical direction is negative, resulting in a change in the vertical velocity that is consistent with the negative slope of the vertical velocity graph."
+    },
+    {
+      "number": 13,
+      "page": 10,
+      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u2_24_pq13.png}\n\nThe inclined plane in the figure above has two sections of equal length and different roughness. The dashed line shows where section 1 ends and section 2 begins. A block of mass $M$ is placed at different locations on the incline. The coefficients of kinetic and static friction between the block and each section are shown in the table below.\n\nIf the block is at rest on section 1 of the incline, what is the magnitude of the force of static friction exerted on the block by the incline?",
+      "images": [
+        {
+          "file": "ap1_u2_24_pq13.png",
+          "rel": "media/ap1_u2_24_pq13.png",
+          "width": 0.43
+        }
+      ],
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "Coefficient of Friction",
+          "Section 1",
+          "Section 2"
+        ],
+        "rows": [
+          [
+            "Static",
+            "$\\mu_{s1}$",
+            "$\\mu_{s2}\\ (>\\mu_{s1})$"
+          ],
+          [
+            "Kinetic",
+            "$\\mu_{k}$",
+            "$2\\mu_{k}$"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\mu_{s1}Mg\\cos\\theta$"
+        },
+        {
+          "label": "B",
+          "text": "$\\mu_{s1}Mg\\tan\\theta$"
+        },
+        {
+          "label": "C",
+          "text": "$Mg\\sin\\theta$"
+        },
+        {
+          "label": "D",
+          "text": "$Mg/\\tan\\theta$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The block is at rest on section 1, so the static friction force must balance the component of gravity down the incline: $f_{s}=Mg\\sin\\theta$. The maximum possible static friction, $\\mu_{s1}Mg\\cos\\theta$, is larger than this value because the block does not slip."
+    },
+    {
+      "number": 14,
+      "page": 11,
+      "stem": "Object A of mass $2\\ \\mathrm{kg}$ is gravitationally attracted to object B of mass $2\\ \\mathrm{kg}$ as the two objects float in space. Frictional forces are negligible. The gravitational forces of attraction between the two objects are shown in the table above. Which of these claims about the motion of the center of mass of the two-object system is true?",
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Gravitational Force of Object A on Object B",
+          "Gravitational Force of Object B on Object A"
+        ],
+        "rows": [
+          [
+            "$2.7\\times10^{-10}\\ \\mathrm{N}$",
+            "$2.7\\times10^{-10}\\ \\mathrm{N}$"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "The center of mass will not accelerate."
+        },
+        {
+          "label": "B",
+          "text": "The center of mass will accelerate at $0.675\\times10^{-10}\\ \\mathrm{m/s^{2}}$."
+        },
+        {
+          "label": "C",
+          "text": "The center of mass will accelerate at $5.4\\times10^{-10}\\ \\mathrm{m/s^{2}}$."
+        },
+        {
+          "label": "D",
+          "text": "The center of mass will accelerate at $2.7\\times10^{-10}\\ \\mathrm{m/s^{2}}$."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The two objects will move closer to each other, but since the gravitational force is internal to the two-object system, it cannot accelerate the center of mass of the two-object system. Therefore, the acceleration of the center of mass is zero."
+    },
+    {
+      "number": 15,
+      "page": 11,
+      "stem": "Three forces act on an object. If the object is in translational equilibrium, which of the following must be true?\n\nI. The vector sum of the three forces must equal zero\n\nII. The magnitudes of the three forces must be equal\n\nIII. All three forces must be parallel.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "I only"
+        },
+        {
+          "label": "B",
+          "text": "II only"
+        },
+        {
+          "label": "C",
+          "text": "I and III only"
+        },
+        {
+          "label": "D",
+          "text": "II and III only"
+        },
+        {
+          "label": "E",
+          "text": "I, II, and III"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Translational equilibrium requires the vector sum of the forces to be zero (statement I). The magnitudes need not be equal (II), and the forces need not be parallel (III), so only statement I must be true."
+    },
+    {
+      "number": 16,
+      "page": 12,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u2_24_pq16.png}\n\nAn object is released from a large height above the ground and takes a very long time to reach the ground. The only forces exerted on the object are the force of Earth's gravity and the force of friction exerted by Earth's atmosphere as the object falls. A graph of the object's speed $v$ as a function of time $t$ is shown above. Which of the following claims best describes the force of friction exerted on the object?",
+      "images": [
+        {
+          "file": "ap1_u2_24_pq16.png",
+          "rel": "media/ap1_u2_24_pq16.png",
+          "width": 0.45
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "It is initially zero and increases until it is equal to the force of gravity."
+        },
+        {
+          "label": "B",
+          "text": "It is initially equal to the force of gravity and decreases until it is zero."
+        },
+        {
+          "label": "C",
+          "text": "It is always equal to the force of gravity."
+        },
+        {
+          "label": "D",
+          "text": "It is always greater than the force of gravity."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The slope of the graph of the object's speed as a function of time is initially steep but then levels off until it is horizontal. This means that the object initially accelerates, then eventually has zero acceleration. This will occur if the frictional force is initially zero, so gravity can cause the object to speed up. Eventually the frictional force equals the force of gravity, so the net force is zero."
+    },
+    {
+      "number": 17,
+      "page": 12,
+      "stem": "A horizontal, uniform board of weight $125\\ \\mathrm{N}$ and length $4\\ \\mathrm{m}$ is supported by vertical chains at each end. A person weighing $500\\ \\mathrm{N}$ is sitting on the board. The tension in the right chain is $250\\ \\mathrm{N}$. What is the tension in the left chain?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$250\\ \\mathrm{N}$"
+        },
+        {
+          "label": "B",
+          "text": "$375\\ \\mathrm{N}$"
+        },
+        {
+          "label": "C",
+          "text": "$500\\ \\mathrm{N}$"
+        },
+        {
+          "label": "D",
+          "text": "$625\\ \\mathrm{N}$"
+        },
+        {
+          "label": "E",
+          "text": "$875\\ \\mathrm{N}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The total upward force from the two chains must equal the total weight, $125\\ \\mathrm{N}+500\\ \\mathrm{N}=625\\ \\mathrm{N}$. With $250\\ \\mathrm{N}$ in the right chain, the left chain must exert $625\\ \\mathrm{N}-250\\ \\mathrm{N}=375\\ \\mathrm{N}$."
+    },
+    {
+      "number": 18,
+      "page": 13,
+      "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_24_pq18.png}\n\nA ball of mass $m$ is attached to a vertical rod by two massless strings. The rod is rotated about its axis so that both strings are taut, with tensions $T_{1}$ and $T_{2}$, respectively. The strings and rod form the right triangle shown in the figure above. The ball rotates in a horizontal circle of radius $r$ with speed $v$. What is the tension $T_{1}$ in the upper string?",
+      "images": [
+        {
+          "file": "ap1_u2_24_pq18.png",
+          "rel": "media/ap1_u2_24_pq18.png",
+          "width": 0.3
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$mg\\cos\\theta$"
+        },
+        {
+          "label": "B",
+          "text": "$mg\\sin\\theta$"
+        },
+        {
+          "label": "C",
+          "text": "$mg\\tan\\theta$"
+        },
+        {
+          "label": "D",
+          "text": "$mg/\\cos\\theta$"
+        },
+        {
+          "label": "E",
+          "text": "$mg/\\sin\\theta$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The lower string is horizontal, so it has no vertical component. The vertical component of the upper tension must support the ball's weight: $T_{1}\\cos\\theta=mg$, so $T_{1}=mg/\\cos\\theta$."
+    },
+    {
+      "number": 19,
+      "page": 14,
+      "stem": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u2_24_pq19.png}\n\nA box of mass $m$ hangs from massless strings, as shown in the figure above. The angle between strings 1 and 2 is $90^{\\circ}$, and the angles that the strings make with the ceiling are $\\theta_{1}$ and $\\theta_{2}$, respectively. If $T_{1}$ is the tension in string 1, which of the following are the magnitudes of the horizontal and vertical components of the tension in string 2?",
+      "images": [
+        {
+          "file": "ap1_u2_24_pq19.png",
+          "rel": "media/ap1_u2_24_pq19.png",
+          "width": 0.37
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Horizontal Component",
+        "Vertical Component"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$T_{1}\\cos\\theta_{1}$",
+          "text2": "$mg-T_{1}\\sin\\theta_{1}$"
+        },
+        {
+          "label": "B",
+          "text": "$T_{1}\\cos\\theta_{1}$",
+          "text2": "$mg-T_{1}\\cos\\theta_{1}$"
+        },
+        {
+          "label": "C",
+          "text": "$T_{1}\\sin\\theta_{1}$",
+          "text2": "$mg-T_{1}\\sin\\theta_{1}$"
+        },
+        {
+          "label": "D",
+          "text": "$T_{1}\\sin\\theta_{1}$",
+          "text2": "$mg-T_{1}\\cos\\theta_{1}$"
+        },
+        {
+          "label": "E",
+          "text": "$T_{1}\\sin\\theta_{1}$",
+          "text2": "$mg+T_{1}\\sin\\theta_{1}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The horizontal component of $T_{1}$ must be balanced by the horizontal component of $T_{2}$, so $T_{2x}=T_{1}\\cos\\theta_{1}$. The vertical components of the two tensions must support the weight, so $T_{2y}=mg-T_{1}\\sin\\theta_{1}$."
+    },
+    {
+      "number": 20,
+      "page": 15,
+      "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u2_24_pq20.png}\n\nStudents work together during an experiment about Newton's laws. The students use a setup that consists of a cart of known mass connected to one end of a string that is looped over a pulley of negligible friction, with its other end connected to a hanging mass. The cart is initially at rest on a horizontal surface and rolls without slipping when released. The inertia of the cart's wheels is negligible. Students have access to common laboratory equipment to make measurements of components of the system.\n\nStudents take measurements of the force $F_{0}$, directed to the left, needed to hold the cart in place as well as the tension $F_{T}$ in the horizontal section of string. The students take three measurements for each force. Which of the following sets of measurements would provide the most precise determination of the correct relationship between the net force and the vector sum of the individual forces exerted on the cart?",
+      "images": [
+        {
+          "file": "ap1_u2_24_pq20.png",
+          "rel": "media/ap1_u2_24_pq20.png",
+          "width": 0.38
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "$F_{0}$ (N)",
+        "$F_{T}$ (N)"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$4, 5, 5$",
+          "text2": "$4, 5, 5$"
+        },
+        {
+          "label": "B",
+          "text": "$4, 5, 5$",
+          "text2": "$4.02, 4.65, 4.77$"
+        },
+        {
+          "label": "C",
+          "text": "$4.0, 4.7, 4.8$",
+          "text2": "$4, 5, 5$"
+        },
+        {
+          "label": "D",
+          "text": "$4.0, 4.7, 4.8$",
+          "text2": "$4.02, 4.65, 4.77$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. This represents the most precise set of measurements for both forces, and the values of $F_{T}$, when rounded to the precision of the $F_{0}$ values, agree with the $F_{0}$ values. The values should agree in order to have a vector sum of zero, which must be equal to the net force. It is known that the net force is zero because the cart is held in place."
+    }
+  ]
+}
