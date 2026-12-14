@@ -36,7 +36,8 @@ UNIT = re.compile(r"^(?:\\mathrm|\\text)\{([^{}]*)\}$")
 def fix_run(body: str) -> str:
     m = PURE.match(body)
     if m:
-        return f"{m.group(1)} {m.group(2)}"
+        unit = m.group(2).replace("\\cdot", "·").replace("\\ ", " ")
+        return f"{m.group(1)} {unit}"
     m = BARE.match(body)
     if m:
         return m.group(1)

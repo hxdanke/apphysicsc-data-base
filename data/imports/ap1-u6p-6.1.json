@@ -1,0 +1,86 @@
+{
+  "course": "ap1",
+  "topic": "6.1",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice6.1",
+    "title": "AP Physics 1 — MCQ Practice 6.1 (Scoring Guide)",
+    "file": "b8341903-6417-40bc-ab1d-34af4a6ef5c2_a6ac6db7-4569-482b-9998-040cf8f99b8b_SG_MCQPractice6.1-20261209-074628-e6e884b8-39ea-461f-bc2e-ed22c8a47022.pdf",
+    "pages": 2
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u6_61_pq1.png}\n\nA satellite in a circular orbit around Earth is initially not rotating with respect to its center of mass. Two identical thrusters on opposite sides of the satellite fire in opposite directions over the same 10-minute time interval, as shown above, and then turn off. How does the firing of the thrusters affect the mechanical energy of the satellite-Earth system and the shape of the satellite’s orbit, if at all?",
+      "images": [
+        {
+          "file": "ap1_u6_61_pq1.png",
+          "rel": "media/ap1_u6_61_pq1.png",
+          "width": 0.31
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Mechanical Energy of Satellite-Earth System",
+        "Shape of Orbit"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "No effect",
+          "text2": "No effect"
+        },
+        {
+          "label": "B",
+          "text": "No effect",
+          "text2": "Would change"
+        },
+        {
+          "label": "C",
+          "text": "Increases",
+          "text2": "No effect"
+        },
+        {
+          "label": "D",
+          "text": "Increases",
+          "text2": "Would change"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Each thruster exerts a clockwise torque on the satellite, causing the satellite to rotate. The rotational kinetic energy of the satellite changes from being initially zero to a positive value. Since the other contributions to the mechanical energy of the satellite-Earth system (translational kinetic energy, gravitational potential energy) do not change, the increase in rotational kinetic energy means that the overall mechanical energy increases. Note also that the forces (not the torques) exerted by the identical thrusters are in opposite directions, and so do not change the net force exerted on the satellite. The satellite therefore continues in the same orbital path it would have if the thrusters did not fire."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u6_61_pq2.png}\n\nTwo objects are released from rest at the top of ramps with the same dimensions, as shown in the figure above. The sphere rolls down one ramp without slipping. The small block slides down the other ramp without friction. Which object reaches the bottom of its ramp first, and why?",
+      "images": [
+        {
+          "file": "ap1_u6_61_pq2.png",
+          "rel": "media/ap1_u6_61_pq2.png",
+          "width": 0.25
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The sphere, because it gains rotational kinetic energy, but the block does not"
+        },
+        {
+          "label": "B",
+          "text": "The sphere, because it gains mechanical energy due to the torque exerted on it, but the block does not"
+        },
+        {
+          "label": "C",
+          "text": "The block, because it does not lose mechanical energy due to friction, but the sphere does"
+        },
+        {
+          "label": "D",
+          "text": "The block, because it does not gain rotational kinetic energy, but the sphere does"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Both objects are released from rest and descend the same vertical distance on identical ramps, so gravity does the same amount of work $mgh$ on each of them. For the block there is no friction, so all of that work becomes translational kinetic energy, $mgh=\\frac{1}{2}mv^{2}$, and its acceleration along the ramp is $a_{\\mathrm{block}}=g\\sin\\theta$. For the rolling sphere the same gravitational potential energy is shared between translational and rotational kinetic energy, $mgh=\\frac{1}{2}mv^{2}+\\frac{1}{2}I\\omega^{2}$, and with $I=\\frac{2}{5}mR^{2}$ and $\\omega=\\frac{v}{R}$ for rolling without slipping this gives $a_{\\mathrm{sphere}}=\\frac{g\\sin\\theta}{1+\\frac{2}{5}}=\\frac{5}{7}g\\sin\\theta$. The acceleration of the sphere is smaller, so the block gains speed faster and reaches the bottom of its ramp first. The rotational kinetic energy of the sphere is not energy lost to friction: the static friction that turns the sphere does no work, because the contact point does not slip, so both objects conserve mechanical energy and choice C is incorrect. Choice A is incorrect because the block also gains kinetic energy, just no rotational kinetic energy, and choice B is incorrect because the mechanical energy of the sphere is conserved rather than increased."
+    }
+  ]
+}

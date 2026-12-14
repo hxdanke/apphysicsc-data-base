@@ -1,0 +1,42 @@
+{
+  "course": "ap1",
+  "topic": "6.6",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice6.6",
+    "title": "AP Physics 1 — MCQ Practice 6.6 (Scoring Guide)",
+    "file": "35c59f2a-1733-43b2-8c6b-fd49ed311a4c_9bbe6ea1-01c9-41c2-97ca-f79701c0ebfb_SG_MCQPractice6.6-20261209-074814-334d3005-6132-4631-9533-25bba886c4ed.pdf",
+    "pages": 1
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "What is the kinetic energy of a satellite of mass $m$ in that orbits the Earth, of mass $M$, in a circular orbit of radius $R$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{GMm}{2R}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{GMm}{4R}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{GMm}{2R^{2}}$"
+        },
+        {
+          "label": "E",
+          "text": "$\\frac{GMm}{R^{2}}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. For a satellite in a circular orbit the gravitational force exerted by Earth provides the centripetal force, so $\\frac{GMm}{R^{2}}=\\frac{mv^{2}}{R}$ and therefore $v^{2}=\\frac{GM}{R}$. The kinetic energy of the satellite is then $K=\\frac{1}{2}mv^{2}=\\frac{1}{2}m\\left(\\frac{GM}{R}\\right)=\\frac{GMm}{2R}$, which is the expression in choice B. Choice A is incorrect because the satellite moves with a nonzero speed. Choice C is incorrect because the factor from $K=\\frac{1}{2}mv^{2}$ is $\\frac{1}{2}$, not $\\frac{1}{4}$. Choices D and E are incorrect because they use the form of the gravitational force law, with $R^{2}$ in the denominator, instead of the square of the orbital speed $v^{2}=\\frac{GM}{R}$; the quantity $\\frac{GMm}{R^{2}}$ is a force, not an energy."
+    }
+  ]
+}

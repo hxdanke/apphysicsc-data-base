@@ -1,0 +1,1073 @@
+{
+  "course": "ap1",
+  "topic": "6.3",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice6.3",
+    "title": "AP Physics 1 — MCQ Practice 6.3 (Scoring Guide)",
+    "file": "8e130e8d-fdd6-408e-8f91-a9d423879330_d4e7527d-bb4d-49b1-9795-61252c427355_SG_MCQPractice6.3-20261209-074732-cc44ad4f-1a54-4d24-86cf-fff39fe8a2af.pdf",
+    "pages": 35
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u6_63_pq1.png}\n\nA disk-shaped platform has a known rotational inertia $I_{D}$. The platform is mounted on a fixed axle and rotates in a horizontal plane with an initial angular velocity of $\\omega_{D}$ in the counterclockwise direction, as shown. After an unknown time interval, the disk comes to rest. A single point on the disk revolves around the center axle hundreds of times before the disk comes to rest. Frictional forces are considered to be constant.\n\nA student must determine the angular impulse that frictional forces exert on the disk from the moment it rotates with angular velocity in the counterclockwise direction until it stops. What additional data, if any, should a student collect to determine the angular impulse on the disk? Justify your selection.",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq1.png",
+          "rel": "media/ap1_u6_63_pq1.png",
+          "width": 0.24
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The time interval in which the net torque is applied, because a net torque is not exerted on the disk at a single instant in time."
+        },
+        {
+          "label": "B",
+          "text": "The net torque exerted on the disk, because a net torque is responsible for an angular impulse."
+        },
+        {
+          "label": "C",
+          "text": "The force of friction exerted on the disk, because a force component perpendicular to the line connecting the axis of rotation and the point of application of the force results in a torque about that axis."
+        },
+        {
+          "label": "D",
+          "text": "No additional data are necessary, because the rotational inertia of the disk and its initial angular velocity are known."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. An angular impulse can be mathematically defined by using the appropriate equation. $\\Delta L = \\tau\\Delta t$, where $L = I\\omega$.\n\n$\\Delta L = I_{f}\\omega_{f} - I_{0}\\omega_{0}$\n\n$\\Delta L = I_{D}(0) - I_{D}\\omega_{D}$\n\n$\\Delta L = -I_{D}\\omega_{D}$\n\nThe angular impulse under consideration is $-I_{D}\\omega_{D}$."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u6_63_pq2.png}\n\nThe figure above represents a stick of uniform density that is attached to a pivot at the right end and has equally spaced marks along its length. Any one or a combination of the four forces shown can be exerted on the stick as indicated.\n\nAll four forces are exerted on the stick that is initially at rest. What is the angular momentum of the stick after 2.0 s?",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq2.png",
+          "rel": "media/ap1_u6_63_pq2.png",
+          "width": 0.56
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$150\\ \\mathrm{kg\\cdot m^{2}/s}$"
+        },
+        {
+          "label": "B",
+          "text": "$450\\ \\mathrm{kg\\cdot m^{2}/s}$"
+        },
+        {
+          "label": "C",
+          "text": "$650\\ \\mathrm{kg\\cdot m^{2}/s}$"
+        },
+        {
+          "label": "D",
+          "text": "$750\\ \\mathrm{kg\\cdot m^{2}/s}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The angular momentum of the stick after 2.0 s can be determined by applying the angular impulse-angular momentum theorem.\n\n$\\Delta L = \\tau\\Delta t$\n\n$L_{f} - L_{0} = \\tau\\Delta t$\n\n$L_{f} - (0) = \\Sigma\\tau\\Delta t$\n\n$L_{f} = \\Sigma\\tau\\Delta t$\n\nThe net torque must be determined. For $F_{1}$,\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = rF$\n\n$\\tau = (0.5\\ \\mathrm{m})(200\\ \\mathrm{N})$\n\n$\\tau = 100\\ \\mathrm{N\\cdot m}$\n\nThis torque is in the counterclockwise direction. For $F_{2}$,\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = rF$\n\n$\\tau = (1.0\\ \\mathrm{m})(100\\ \\mathrm{N})$\n\n$\\tau = 100\\ \\mathrm{N\\cdot m}$\n\nThis torque is in the counterclockwise direction. For $F_{3}$,\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = rF$\n\n$\\tau = (1.5\\ \\mathrm{m})(50\\ \\mathrm{N})$\n\n$\\tau = 75\\ \\mathrm{N\\cdot m}$\n\nThis torque is in the clockwise direction. For $F_{4}$,\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = rF$\n\n$\\tau = (2.0\\ \\mathrm{m})(25\\ \\mathrm{N})$\n\n$\\tau = 50\\ \\mathrm{N\\cdot m}$\n\nThis torque is in the clockwise direction. Consider the counterclockwise direction to be the positive direction. The net torque can now be determined.\n\n$\\Sigma\\tau = \\tau_{1} + \\tau_{2} + \\tau_{3} + \\tau_{4}$\n\n$\\Sigma\\tau = 100\\ \\mathrm{N\\cdot m} + 100\\ \\mathrm{N\\cdot m} - 75\\ \\mathrm{N\\cdot m} - 50\\ \\mathrm{N\\cdot m}$\n\n$\\Sigma\\tau = 75\\ \\mathrm{N\\cdot m}$\n\nThe angular momentum of the stick after 2.0 s can now be determined.\n\n$L_{f} = \\Sigma\\tau\\Delta t$\n\n$L_{f} = (75\\ \\mathrm{N\\cdot m})(2.0\\ \\mathrm{s})$\n\n$L_{f} = 150\\ \\mathrm{kg\\cdot m^{2}/s}$"
+    },
+    {
+      "number": 3,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.72\\linewidth]{media/ap1_u6_63_pq3.png}\n\nTwo objects, A and B, each experience a net external torque that varies over an interval of 5 seconds. Object B has a rotational inertia that is twice that of Object A. The graph shown represents the angular momentum of the two objects as functions of time between time $t = 0\\ \\mathrm{s}$ and $t = 5\\ \\mathrm{s}$. The average magnitudes of the net torques exerted on objects A and B from $t = 0$ to $t = 5\\ \\mathrm{s}$ are $\\tau_{A}$ and $\\tau_{B}$, respectively. Which of the following expressions correctly relates the magnitudes of the average torques?",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq3.png",
+          "rel": "media/ap1_u6_63_pq3.png",
+          "width": 0.72
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\tau_{B} = 4\\tau_{A}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\tau_{B} = 2\\tau_{A}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\tau_{B} = \\frac{1}{2}\\tau_{A}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\tau_{B} = \\frac{1}{4}\\tau_{A}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The magnitude of the average torque is equal to the change in angular momentum over the time interval divided by the length of the interval.\n\n$\\tau_{\\mathrm{avg}} = \\frac{\\Delta L}{\\Delta t}$\n\nBoth objects start with zero angular momentum, and the final angular momentum of Object B is twice as large as the final angular momentum of Object A."
+    },
+    {
+      "number": 4,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.58\\linewidth]{media/ap1_u6_63_pq4.png}\n\nA platform is initially rotating on smooth ice with negligible friction, as shown at left in the figure. A stationary disk is dropped directly onto the center of the platform. A short time later, the disk and platform rotate together at the same angular velocity, as shown at right in the figure. How does the angular momentum of only the platform change, if at all, after the disk drops? What is a justification for your answer?",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq4.png",
+          "rel": "media/ap1_u6_63_pq4.png",
+          "width": 0.58
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "It decreases. The top disk exerts a torque on the platform."
+        },
+        {
+          "label": "B",
+          "text": "It decreases. The potential energy of the platform-disk-Earth system decreases when the disk drops."
+        },
+        {
+          "label": "C",
+          "text": "It stays the same. Angular momentum is a conserved quantity."
+        },
+        {
+          "label": "D",
+          "text": "It stays the same. The torques that the disk and platform exert on each other are equal in magnitude but in opposite directions."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Although the angular momentum of the disk-platform system remains constant during the collision, there is an external torque exerted on the platform from the disk when the system being analyzed only consists of the platform."
+    },
+    {
+      "number": 5,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u6_63_pq5.png}\n\n\\includegraphics[width=0.51\\linewidth]{media/ap1_u6_63_pq5b.png}\n\nA horizontal disk is at rest on top of an axle, and the friction between the disk and axle is not negligible. In experiment 1, an applied torque is exerted to the edge of the disk for 2 s. At that moment, the applied torque is removed, and the disk eventually comes to rest as a result of a frictional torque. Graphs of the disk’s angular momentum as a function of time are shown in Figures 1 and 2 for the two experiments. Which of the following statements is correct about the applied torque $\\tau_{\\mathrm{applied}}$ and frictional torque $\\tau_{\\mathrm{friction}}$ exerted on the disk in experiment 1 and experiment 2?",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq5.png",
+          "rel": "media/ap1_u6_63_pq5.png",
+          "width": 0.51
+        },
+        {
+          "file": "ap1_u6_63_pq5b.png",
+          "rel": "media/ap1_u6_63_pq5b.png",
+          "width": 0.51
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Applied Torque",
+        "Frictional Torque"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\tau_{\\mathrm{applied}1} > \\tau_{\\mathrm{applied}2}$",
+          "text2": "$\\tau_{\\mathrm{friction}1} > \\tau_{\\mathrm{friction}2}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\tau_{\\mathrm{applied}1} < \\tau_{\\mathrm{applied}2}$",
+          "text2": "$\\tau_{\\mathrm{friction}1} > \\tau_{\\mathrm{friction}2}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\tau_{\\mathrm{applied}1} > \\tau_{\\mathrm{applied}2}$",
+          "text2": "$\\tau_{\\mathrm{friction}1} = \\tau_{\\mathrm{friction}2}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\tau_{\\mathrm{applied}1} < \\tau_{\\mathrm{applied}2}$",
+          "text2": "$\\tau_{\\mathrm{friction}1} = \\tau_{\\mathrm{friction}2}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The slope of a graph of the angular momentum of an object as a function of time is equal to the net torque exerted on the object. From 0 s to 2 s, the slope of the graph in experiment 2 is greater than the slope of the graph in experiment 1. From 2 s to 10 s, the slope of both graphs is the same."
+    },
+    {
+      "number": 6,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u6_63_pq6.png}\n\nA ball of mass $M$ swings in a horizontal circle at the end of a string of radius $R$ at an initial tangential speed $v_{0}$ as it undergoes uniform centripetal motion. A student gradually pulls the string inward such that the radius of the circle decreases, as shown in the figure. Which of the following predictions is correct regarding the angular momentum and rotational inertia of the ball about the axis of revolution as the ball is pulled inward?",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq6.png",
+          "rel": "media/ap1_u6_63_pq6.png",
+          "width": 0.35
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The angular momentum of the ball increases. The rotational inertia of the ball about the axis of revolution decreases."
+        },
+        {
+          "label": "B",
+          "text": "The angular momentum of the ball increases. The rotational inertia of the ball about the axis of revolution stays the same."
+        },
+        {
+          "label": "C",
+          "text": "The angular momentum of the ball remains constant. The rotational inertia of the ball about the axis of revolution decreases."
+        },
+        {
+          "label": "D",
+          "text": "The angular momentum of the ball remains constant. The rotational inertia of the ball about the axis of revolution stays the same."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The only force applied to the ball is tension. Torque is given by the expression $\\tau = Fr\\sin\\theta$. Since the tension on the ball acts in a direction toward the axis of rotation, $\\theta = 180^{\\circ}$, and the torque is equal to zero. Since there is not a net torque exerted on the ball, the angular momentum of the ball remains constant. Rotational inertia is proportional to $mr^{2}$, where $r$ is the distance from the axis of rotation to the center of mass of the ball. This quantity decreases as $r$ decreases."
+    },
+    {
+      "number": 7,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u6_63_pq7.png}\n\nA uniform cylinder of radius $R$, mass $M$, and rotational inertia $I_{0}$ is initially at rest. The cylinder is mounted so that it is free to rotate with negligible friction about an axle that is oriented through the center of the cylinder and perpendicular to the page. A light string is wrapped around the cylinder. At time $t = 0$, the string is pulled with a constant force $F_{0}$, which causes the cylinder to rotate, as shown in the figure. After time $t = t_{0}$, the string is completely unwound from the cylinder and loses contact with it. If necessary, how can a student determine the change in angular momentum $\\Delta L$ of the cylinder from $t = 0$ to $t = t_{0}$?",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq7.png",
+          "rel": "media/ap1_u6_63_pq7.png",
+          "width": 0.35
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "A determination is not necessary. The cylinder does not have a change in angular momentum, because the cylinder does not change its horizontal or vertical position as it rotates."
+        },
+        {
+          "label": "B",
+          "text": "Multiply $F_{0}$, $R$, and $t_{0}$ to calculate the angular impulse. This quantity is equal to $\\Delta L$."
+        },
+        {
+          "label": "C",
+          "text": "Use Newton’s second law of motion in the rotational form to determine the angular acceleration of the cylinder. Use the angular acceleration to determine the cylinder’s change in angular velocity. Multiply the result by the mass of the cylinder."
+        },
+        {
+          "label": "D",
+          "text": "Calculate the net torque exerted on the cylinder, then divide the net torque by the cylinder’s rotational inertia to find the average angular velocity of cylinder. Multiply the result by the average angular velocity by mass $M$."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. This mathematical procedure is in agreement with a correct application of the angular impulse-momentum theorem.\n\n$\\Delta L = \\tau\\Delta t$\n\n$\\Delta L = (r_{\\perp}F)\\Delta t$\n\n$\\Delta L = (rF\\sin\\theta)\\Delta t$\n\n$\\Delta L = (rF\\sin(90^{\\circ}))\\Delta t$\n\n$\\Delta L = rF\\Delta t$\n\n$\\Delta L = RF_{0}(t_{0} - 0)$\n\n$\\Delta L = RF_{0}t_{0}$"
+    },
+    {
+      "number": 8,
+      "page": 10,
+      "stem": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u6_63_pq8.png}\n\nAn axle passes through a pulley. Each end of the axle has a string that is tied to a support. A third string is looped many times around the edge of the pulley and the free end attached to a block of mass $m_{b}$, which is held at rest. When the block is released, the block falls downward. Consider clockwise to be the positive direction of rotation, frictional effects from the axle are negligible, and the string wrapped around the disk never fully unwinds. The rotational inertia of the pulley is $\\frac{1}{2}MR^{2}$ about its center of mass.\n\nThe block falls for a time $t_{0}$, but the string does not completely unwind. What is the change in angular momentum of the pulley-block system from the instant that the block is released from rest until time $t_{0}$?",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq8.png",
+          "rel": "media/ap1_u6_63_pq8.png",
+          "width": 0.34
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero"
+        },
+        {
+          "label": "B",
+          "text": "$Rm_{b}gt_{0}$"
+        },
+        {
+          "label": "C",
+          "text": "$RMgt_{0}$"
+        },
+        {
+          "label": "D",
+          "text": "$R(m_{b} + M)gt_{0}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The change in angular momentum for the pulley-block system is the product of the net external torque $m_{b}gR$ and the time interval $t_{0}$."
+    },
+    {
+      "number": 9,
+      "page": 10,
+      "stem": "The wheel on a vehicle has a rotational inertia of $2.0\\ \\mathrm{kg\\cdot m^{2}}$. At the instant the wheel has a counterclockwise angular velocity of 6.0 rad/s, an average counterclockwise torque of 5.0 N·m is applied, and continues for 4.0 s. What is the change in angular momentum of the wheel?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$12\\ \\mathrm{kg\\cdot m^{2}/s}$"
+        },
+        {
+          "label": "B",
+          "text": "$16\\ \\mathrm{kg\\cdot m^{2}/s}$"
+        },
+        {
+          "label": "C",
+          "text": "$20\\ \\mathrm{kg\\cdot m^{2}/s}$"
+        },
+        {
+          "label": "D",
+          "text": "$32\\ \\mathrm{kg\\cdot m^{2}/s}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The change in the angular momentum of the wheel is equal to the angular impulse exerted on it, which is the product of the net torque and the time interval over which the torque is exerted. The rotational inertia and the initial angular velocity of the wheel are not needed, because the angular impulse does not depend on them.\n\n$\\Delta L = \\Sigma\\tau\\Delta t$\n\n$\\Delta L = (5.0\\ \\mathrm{N\\cdot m})(4.0\\ \\mathrm{s})$\n\n$\\Delta L = 20\\ \\mathrm{kg\\cdot m^{2}/s}$\n\nBecause the applied torque is counterclockwise, the 20 kg·m²/s change in angular momentum is also counterclockwise, which is the same direction as the wheel’s initial angular velocity."
+    },
+    {
+      "number": 10,
+      "page": 11,
+      "stem": "Two small objects of mass $m_{0}$ and a rotating platform of radius $R$ and rotational inertia $I_{p}$ about its center compose a single system. Students use the system to conduct two experiments. The objects are assumed to be point masses.\n\n\\includegraphics[width=0.22\\linewidth]{media/ap1_u6_63_pq10.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{1}$ away from the center of the platform such that both masses are on opposite sides of the platform. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 1. The system is initially at rest.\n\n\\includegraphics[width=0.22\\linewidth]{media/ap1_u6_63_pq10b.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{2}$ away from the center of the platform such that both masses are on opposite sides of the platform. Distance $r_{2} < r_{1}$. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 2. The system is initially at rest.\n\nConsider both experiments in Figure 1 and Figure 2. How do the angular momentum of each system, $L_{1}$ and $L_{2}$, and the angular speed of each system, $\\omega_{1}$ and $\\omega_{2}$, compare after a time $\\Delta t_{0}$?",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq10.png",
+          "rel": "media/ap1_u6_63_pq10.png",
+          "width": 0.22
+        },
+        {
+          "file": "ap1_u6_63_pq10b.png",
+          "rel": "media/ap1_u6_63_pq10b.png",
+          "width": 0.22
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "$L$",
+        "$\\omega$"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$L_{1} = L_{2}$",
+          "text2": "$\\omega_{1} > \\omega_{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$L_{1} = L_{2}$",
+          "text2": "$\\omega_{1} < \\omega_{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$L_{1} < L_{2}$",
+          "text2": "$\\omega_{1} > \\omega_{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$L_{1} < L_{2}$",
+          "text2": "$\\omega_{1} < \\omega_{2}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. In each experiment, the system is initially at rest. Therefore, an angular impulse is applied to each system. The equation $\\Delta L = \\tau\\Delta t$ describes angular impulse, and the torque can be described as well.\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = rF$\n\nThus, $\\Delta L = rF\\Delta t$. In both experiments, the magnitude of the applied force, the time interval in which the force is applied, and the distance from the center of the platform to the edge of the platform is the same. Therefore, each system will have the same angular momentum after time $\\Delta t_{0}$. In experiment 2, the two objects of mass $m_{0}$ are closer to the axis of rotation of the platform. This means that the rotational inertia for the system in experiment 2 is less than the rotational inertia for experiment 1. If the angular momentum of each system must be the same, the system in experiment 2 must have a greater angular speed than the system in experiment 1, because the rotational inertia of the system in experiment 2 is less than the rotational inertia of the system in experiment 1."
+    },
+    {
+      "number": 11,
+      "page": 13,
+      "stem": "For a given experiment, the students know how much the angular momentum of the system has changed after a specific time interval. The students create a series of graphs for each experiment. The students must determine if the change in angular momentum of a given system is equal to the angular impulse applied to the system. How should the students use data from a particular graph to make the determination by using only the graph?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Calculate the slope of an angular velocity versus time graph and see if it equals the angular acceleration."
+        },
+        {
+          "label": "B",
+          "text": "Calculate the slope of an angular position versus time graph and see if it equals the average angular velocity."
+        },
+        {
+          "label": "C",
+          "text": "Calculate the slope of a graph of the change in angular momentum versus the product of the net torque and the time interval and determine if the slope is equal to one."
+        },
+        {
+          "label": "D",
+          "text": "Calculate the slope of an angular momentum versus time graph and see if it equals the net torque."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The angular analog of the impulse-momentum theorem can be described by the equation $\\Delta L = \\tau\\Delta t$. If $\\Delta L$ is plotted on the vertical axis and $\\tau\\Delta t$ is plotted on the horizontal axis, the slope of the best-fit line will be equal to one if $\\Delta L = \\tau\\Delta t$ for a given change in angular momentum for a corresponding interval of time."
+    },
+    {
+      "number": 12,
+      "page": 14,
+      "stem": "\\includegraphics[width=0.63\\linewidth]{media/ap1_u6_63_pq12.png}\n\nA solid disk whose plane is parallel to the ground spins with an initial angular speed $\\omega_{0}$. Three identical blocks are dropped onto the disk at locations A, B, and C, one at a time, not necessarily in that order. Each block instantaneously sticks to the surface of the disk, slowing the disk’s rotation. A graph of the angular speed of the disk as a function of time is shown.\n\nThe blocks are now dropped in the reverse order and the final angular speed of the disk is $\\omega_{2}$. How does $\\omega_{2}$ compare to $\\omega_{1}$, the final angular speed shown on the graph from the initial experiment?",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq12.png",
+          "rel": "media/ap1_u6_63_pq12.png",
+          "width": 0.63
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\omega_{2} < \\omega_{1}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\omega_{2} = \\omega_{1}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\omega_{2} > \\omega_{1}$"
+        },
+        {
+          "label": "D",
+          "text": "The final angular speed cannot be compared without knowing the distances from the disk’s center to points A, B, and C."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The angular momentum of the three block–disk system is constant from before the collisions start until after all three blocks are on the disk. Because there are no external torques on the system, and the angular momentum is constant, the final speed of the system is the same regardless of the order in which the blocks are dropped onto the disk."
+    },
+    {
+      "number": 13,
+      "page": 15,
+      "stem": "\\includegraphics[width=0.63\\linewidth]{media/ap1_u6_63_pq12.png}\n\nA solid disk whose plane is parallel to the ground spins with an initial angular speed $\\omega_{0}$. Three identical blocks are dropped onto the disk at locations A, B, and C, one at a time, not necessarily in that order. Each block instantaneously sticks to the surface of the disk, slowing the disk’s rotation. A graph of the angular speed of the disk as a function of time is shown.\n\nBased on the data presented in the graph, which of the following lists the points in the order in which the blocks are dropped onto the disk?",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq12.png",
+          "rel": "media/ap1_u6_63_pq12.png",
+          "width": 0.63
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "A, B, C"
+        },
+        {
+          "label": "B",
+          "text": "B, C, A"
+        },
+        {
+          "label": "C",
+          "text": "C, A, B"
+        },
+        {
+          "label": "D",
+          "text": "B, A, C"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. When a block is dropped onto the disk, it sticks to the disk, increasing the rotational inertia of the disk-block system, and decreasing the rotational speed of the disk-block system. The rotational inertia of the block-disk system is equal to $I_{\\mathrm{disk}} + mr^{2}$, where $m$ is the mass of the block and $r$ is the distance from the center of the disk to the location of the block. The larger the rotational inertia, the smaller the final rotational speed after the block is dropped. Block A is furthest from the center of the disk and will increase the rotational inertia of the system the most, and decrease the angular speed the most. Block C by contrast is closest to the center of the disk, will increase the rotational inertia the least and so will decrease the angular speed the least. The correct ordering of blocks corresponds to the relative change in angular speed and position of the blocks on the disk."
+    },
+    {
+      "number": 14,
+      "page": 16,
+      "stem": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u6_63_pq14.png}\n\nA motor rotates an axle that is connected to one end of a rod, as shown in the figure. Students may adjust the speed at which the motor causes the axle and rod to rotate. During an experiment, what essential quantity or quantities should be measured or determined in order for the students to determine the rod’s change in angular momentum after 8 s? Justify your selection.",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq14.png",
+          "rel": "media/ap1_u6_63_pq14.png",
+          "width": 0.31
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The mass of the rod, because the mass is related to the net force that is exerted on the rod."
+        },
+        {
+          "label": "B",
+          "text": "The length of the rod, because the length of the rod is related to the rotational inertia of the rod."
+        },
+        {
+          "label": "C",
+          "text": "The average net torque applied to the rod, because the average net torque is related to the change in angular velocity of the rod."
+        },
+        {
+          "label": "D",
+          "text": "The average net force applied to the rod, because the average net force is related to the impulse of the rod."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The equation that applies the angular impulse-momentum theorem is as follows, because the rod is initially at rest.\n\n$\\Delta L = \\tau\\Delta t$\n\nSince the time interval under consideration is 8 s, the average net torque exerted on the rod must be known to determine the change in angular momentum of the rod."
+    },
+    {
+      "number": 15,
+      "page": 17,
+      "stem": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u6_63_pq15.png}\n\nA horizontal disk of radius 0.2 m and mass 0.3 kg is mounted on a central vertical axle so that a student can study the relationship between net torque and change in angular momentum of the disk. In the experiment, the student uses a force probe to collect data pertaining to the net torque exerted on the edge of the disk as a function of time, as shown in the graph. The disk is initially at rest. At what instant in time does the disk have the greatest angular momentum?",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq15.png",
+          "rel": "media/ap1_u6_63_pq15.png",
+          "width": 0.5
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.00 s"
+        },
+        {
+          "label": "B",
+          "text": "1.00 s"
+        },
+        {
+          "label": "C",
+          "text": "1.75 s"
+        },
+        {
+          "label": "D",
+          "text": "2.50 s"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The area bound by the curve and the horizontal axis for a particular time interval for the graph of the net torque exerted on the disk as it rotates as a function of time represent the angular impulse exerted on the disk. Although the net torque exerted on the disk is zero at this time, a net torque has been exerted on the disk from 0 s until 2.125 s. The angular momentum of the disk increased during this entire interval of time. From 2.125 s until 2.5 s, the angular momentum of the disk remains unchanged."
+    },
+    {
+      "number": 16,
+      "page": 18,
+      "stem": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u6_63_pq16.png}\n\nA string of negligible mass is wrapped around the rim of a solid disk that can rotate without friction about its center, as shown above. The string is pulled down with a force of constant magnitude $F$ for an interval of time $\\Delta t$. If the disk starts from rest, which combination of $F$ and $\\Delta t$ will result in the greatest angular speed of the disk?",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq16.png",
+          "rel": "media/ap1_u6_63_pq16.png",
+          "width": 0.18
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "$F$",
+        "$\\Delta t$"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.10 N",
+          "text2": "10 s"
+        },
+        {
+          "label": "B",
+          "text": "0.50 N",
+          "text2": "2.0 s"
+        },
+        {
+          "label": "C",
+          "text": "1.0 N",
+          "text2": "1.5 s"
+        },
+        {
+          "label": "D",
+          "text": "5.0 N",
+          "text2": "0.10 s"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The force exerts a torque about the disk’s center with magnitude $\\tau = Fr$, where $r$ is the disk’s radius. The torque will increase the angular speed of the disk as described by $\\tau = \\frac{\\Delta L}{\\Delta t} = \\frac{I\\Delta\\omega}{\\Delta t}$. It follows that $\\Delta\\omega = \\frac{\\tau\\Delta t}{I} = \\frac{Fr\\Delta t}{I} = \\left(\\frac{r}{I}\\right)F\\Delta t$. Therefore, the change in the angular speed is proportional to the product of $F$ and $\\Delta t$. These values yield $F\\Delta t = (1.0\\ \\mathrm{N})(1.5\\ \\mathrm{s}) = 1.5\\ \\mathrm{N\\cdot s}$, which is the largest of the four options."
+    },
+    {
+      "number": 17,
+      "page": 19,
+      "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u6_63_pq17.png}\n\nThe figure above represents a stick of uniform density that is attached to a pivot at the right end and has equally spaced marks along its length. Any one of the four forces shown can be exerted on the stick as indicated. Which force will create the largest rate of change in the stick’s angular momentum?",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq17.png",
+          "rel": "media/ap1_u6_63_pq17.png",
+          "width": 0.39
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The 30 N force"
+        },
+        {
+          "label": "B",
+          "text": "The 40 N force"
+        },
+        {
+          "label": "C",
+          "text": "The 60 N force"
+        },
+        {
+          "label": "D",
+          "text": "The 150 N force"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The rate at which the angular momentum of the stick changes is equal to the net torque exerted on the stick, so the force that produces the greatest torque about the pivot produces the greatest rate of change of angular momentum. Each of the four forces is perpendicular to the stick, so the torque it exerts about the pivot is $\\tau = rF$, where $r$ is the distance from the pivot to the point at which the force is applied. If $d$ is the distance between adjacent marks, the distances from the pivot are $4d$ for the 40 N force, $3d$ for the 60 N force, $2d$ for the 30 N force, and $1d$ for the 150 N force.\n\n$\\tau = (4d)(40\\ \\mathrm{N}) = 160\\ \\mathrm{N}d$\n\n$\\tau = (3d)(60\\ \\mathrm{N}) = 180\\ \\mathrm{N}d$\n\n$\\tau = (2d)(30\\ \\mathrm{N}) = 60\\ \\mathrm{N}d$\n\n$\\tau = (1d)(150\\ \\mathrm{N}) = 150\\ \\mathrm{N}d$\n\nThe 60 N force produces the torque with the largest magnitude, $180\\ \\mathrm{N}d$, so it produces the largest rate of change in the stick’s angular momentum."
+    },
+    {
+      "number": 18,
+      "page": 20,
+      "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u6_63_pq18.png}\n\n\\includegraphics[width=0.47\\linewidth]{media/ap1_u6_63_pq18b.png}\n\nA rod is at rest on a flat, horizontal surface. One end of the rod is attached to a pivot, and the rod may freely rotate around the pivot if acted upon by a net external torque, as shown in Figure 1. In an experiment, the rod is initially at rest and student exerts a net torque on the rod. Data are collected to create a graph of the rod’s angular acceleration as a function of time, as shown in Figure 2. Frictional forces are considered to be negligible. How can the student use the graph to determine the angular momentum of the rod at 5 s?",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq18.png",
+          "rel": "media/ap1_u6_63_pq18.png",
+          "width": 0.51
+        },
+        {
+          "file": "ap1_u6_63_pq18b.png",
+          "rel": "media/ap1_u6_63_pq18b.png",
+          "width": 0.47
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Determine the average angular acceleration from 0 s to 5 s and multiply the result by the rotational inertia of the rod."
+        },
+        {
+          "label": "B",
+          "text": "Determine the area bound by the curve and the horizontal axis from 0 s to 5 s and multiply the result by the rotational inertia of the rod."
+        },
+        {
+          "label": "C",
+          "text": "Determine the average slope of the curve from 0 s to 5 s and multiply the result by the rotational inertia of the rod."
+        },
+        {
+          "label": "D",
+          "text": "Multiply the angular acceleration at 5 s by the rotational inertia of the rod."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Analysis of this graph can be used in conjunction with the angular impulse-momentum theorem. The area bound by the curve and the horizontal axis for a particular time interval of an object’s or point’s angular acceleration as a function of time is equal to the change in the angular velocity of the object. If the change in the angular velocity is determined, then the change in the angular momentum of the rod is also determined of the change in angular velocity is multiplied by the rotational inertia of the rod. $\\Delta L = I\\Delta\\omega$"
+    },
+    {
+      "number": 19,
+      "page": 21,
+      "stem": "A 3 kg horizontal disk of radius 0.2 m rotates about its center with an angular velocity of 50 rad/s. The edge of the horizontal disk is placed in contact with a wall, and the disk comes to rest after 10 s. Which of the following situations associated with linear impulse is analogous to the angular impulse that is described?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A 3 kg block is initially at rest. An applied force of 3 N is applied to the block, but the block does not move."
+        },
+        {
+          "label": "B",
+          "text": "A 3 kg block is initially at rest. A net force of 3 N is applied to the block until it has a speed of 10 m/s."
+        },
+        {
+          "label": "C",
+          "text": "A 3 kg block is initially traveling at 10 m/s. An applied force of 3 N is applied to the block in the direction of its velocity vector for 10 s."
+        },
+        {
+          "label": "D",
+          "text": "A 3 kg block is initially traveling at 10 m/s. The block encounters a 3 N frictional force until the block eventually stops."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The disk has a rotational inertia, and it is initially rotating at a constant angular velocity. The edge of the disk encounters a force that opposes the initial angular velocity of the disk. The disk decreases its speed until the disk no longer has an angular velocity. The wall is exerting frictional force on the edge of the disk."
+    },
+    {
+      "number": 20,
+      "page": 22,
+      "stem": "\\includegraphics[width=0.62\\linewidth]{media/ap1_u6_63_pq20.png}\n\nA lump of clay of mass $m_{\\mathrm{clay}}$ with speed $v_{\\mathrm{clay}} = 8\\ \\mathrm{m/s}$ travels toward various spheres that are suspended from the ceiling by lightweight strings of different lengths, as shown in the figure. For the three scenarios, the clay collides with the suspended sphere and sticks to it. Which of the following correctly relates the angular momentum $L$ of the clay-bob system immediately after the collision for each scenario, where the angular momentum is taken about the point where the string is attached to the ceiling?",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq20.png",
+          "rel": "media/ap1_u6_63_pq20.png",
+          "width": 0.62
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$L_{2} > L_{1} = L_{3}$"
+        },
+        {
+          "label": "B",
+          "text": "$L_{1} = L_{2} = L_{3}$"
+        },
+        {
+          "label": "C",
+          "text": "$L_{1} > L_{2} = L_{3}$"
+        },
+        {
+          "label": "D",
+          "text": "$L_{1} > L_{2} > L_{3}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The conservation of angular momentum should be applied to this scenario.\n\n$\\Sigma\\vec{L}_{0} = \\Sigma\\vec{L}_{f}$\n\n$L_{0\\ \\mathrm{clay}} + L_{0\\ \\mathrm{sphere}} = L_{f\\ \\mathrm{clay}} + L_{f\\ \\mathrm{sphere}}$\n\n$I_{0\\ \\mathrm{clay}}\\omega_{0\\ \\mathrm{clay}} + I_{0\\ \\mathrm{sphere}}\\omega_{0\\ \\mathrm{sphere}} = I_{f\\ \\mathrm{clay}}\\omega_{f\\ \\mathrm{clay}} + I_{f\\ \\mathrm{sphere}}\\omega_{f\\ \\mathrm{sphere}}$\n\n$m_{\\mathrm{clay}}v_{0\\ \\mathrm{clay}}r_{0\\ \\mathrm{clay}} + m_{\\mathrm{sphere}}v_{0\\ \\mathrm{sphere}}r_{0\\ \\mathrm{sphere}} = m_{\\mathrm{clay}}v_{f\\ \\mathrm{clay}}r_{f\\ \\mathrm{clay}} + m_{\\mathrm{sphere}}v_{f\\ \\mathrm{sphere}}r_{f\\ \\mathrm{sphere}}$\n\n$m_{\\mathrm{clay}}v_{0\\ \\mathrm{clay}}r_{0\\ \\mathrm{clay}} = (m_{\\mathrm{clay}} + m_{f\\ \\mathrm{sphere}})v_{f}r_{f}$\n\nTherefore, the angular momentum of the clay immediately before the collision or the angular momentum of the clay-bob system immediately after the collision may be calculated to make the determination.\n\nThe angular momentum of the clay immediately before the collision for scenario 1 can be determined.\n\n$L_{0} = m_{\\mathrm{clay}}v_{0\\ \\mathrm{clay}}r_{0\\ \\mathrm{clay}}$\n\n$L_{0} = (0.04\\ \\mathrm{kg})(8\\ \\mathrm{m/s})(0.10\\ \\mathrm{m})$\n\n$L_{0} = 0.032\\ \\mathrm{kg\\cdot m^{2}/s}$\n\nThe angular momentum of the clay immediately before the collision for scenario 2 can be determined.\n\n$L_{0} = m_{\\mathrm{clay}}v_{0\\ \\mathrm{clay}}r_{0\\ \\mathrm{clay}}$\n\n$L_{0} = (0.06\\ \\mathrm{kg})(8\\ \\mathrm{m/s})(0.05\\ \\mathrm{m})$\n\n$L_{0} = 0.024\\ \\mathrm{kg\\cdot m^{2}/s}$\n\nThe angular momentum of the clay immediately before the collision for scenario 3 can be determined.\n\n$L_{0} = m_{\\mathrm{clay}}v_{0\\ \\mathrm{clay}}r_{0\\ \\mathrm{clay}}$\n\n$L_{0} = (0.04\\ \\mathrm{kg})(8\\ \\mathrm{m/s})(0.05\\ \\mathrm{m})$\n\n$L_{0} = 0.016\\ \\mathrm{kg\\cdot m^{2}/s}$\n\nThis option provides the correct relationship between the angular momenta under consideration."
+    },
+    {
+      "number": 21,
+      "page": 23,
+      "stem": "\\includegraphics[width=0.61\\linewidth]{media/ap1_u6_63_pq21.png}\n\nA thin rod of length $d$ on a frictionless surface is pivoted about one end, as shown above, and can rotate freely. The rod is at rest when it is struck by a sphere with linear momentum of magnitude $p_{i}$ perpendicular to the rod. The sphere rebounds along its original line of motion with momentum of magnitude $p_{f}$. What is the magnitude of the angular momentum of the rod immediately after the collision?",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq21.png",
+          "rel": "media/ap1_u6_63_pq21.png",
+          "width": 0.61
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$p_{f} - p_{i}$"
+        },
+        {
+          "label": "B",
+          "text": "$p_{f} + p_{i}$"
+        },
+        {
+          "label": "C",
+          "text": "$(p_{f} - p_{i})d$"
+        },
+        {
+          "label": "D",
+          "text": "$(p_{f} + p_{i})d$"
+        }
+      ],
+      "answer": "D",
+      "solution": "This option is correct. Because $p = mv$, $pd$ is just another way of expressing $mvr$, the sphere’s angular momentum with respect to the rod’s pivot. Therefore, $(p_{f} + p_{i})d$ is the sphere’s change in angular momentum. The terms are added because the sphere’s overall change in angular momentum is the lost counterclockwise angular momentum $(p_{i}d)$ plus the gained clockwise momentum $(p_{f}d)$. Because angular momentum stays constant during the collision, the rod’s angular momentum changes by the same amount."
+    },
+    {
+      "number": 22,
+      "page": 24,
+      "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u6_63_pq22.png}\n\nSteel sphere A of mass $M$ is moving along a horizontal surface with constant speed $v$. Identical steel sphere B is at rest and hangs on a string of length $R$ attached to a support at point P, as shown in the figure above. The spheres collide, and as a result sphere A stops and sphere B swings a vertical height $h$ before coming momentarily to rest. Knowing values for which of the following will allow determination of the angular impulse on sphere B with respect to point P due to the collision?",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq22.png",
+          "rel": "media/ap1_u6_63_pq22.png",
+          "width": 0.3
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$M$ and $v$ only"
+        },
+        {
+          "label": "B",
+          "text": "$M$, $v$, and $h$"
+        },
+        {
+          "label": "C",
+          "text": "$R$ and $h$"
+        },
+        {
+          "label": "D",
+          "text": "$R$, $M$, and $v$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The angular impulse exerted on sphere B about point P is equal to the change in the angular momentum of sphere B about point P, so the values that determine the angular momentum of sphere B immediately after the collision are the ones that are needed. Immediately after the collision the velocity of sphere B is horizontal and therefore perpendicular to the string, so the lever arm is the length of the string and $L = MvR$.\n\n$L = MvR$\n\nBecause sphere A has the same mass as sphere B and stops, sphere B leaves the collision with the speed $v$ that sphere A had. The angular momentum of sphere B about point P is therefore $MvR$, and its initial angular momentum was zero, so the angular impulse is $MvR$. The height $h$ to which sphere B swings is not needed, because it describes the motion after the collision and depends on the same quantities. Determining the angular impulse therefore requires $R$, $M$, and $v$."
+    },
+    {
+      "number": 23,
+      "page": 25,
+      "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u6_63_pq23.png}\n\nA system consists of a horizontal rod and two small objects, as shown. The horizontal rod has a total length $2\\ell_{0}$ and mass $M$, with rotational inertia $I_{R} = \\frac{M\\ell_{0}^{2}}{3}$. Each object has a mass $m_{0}$ and a rotational inertia $I_{O} = m_{0}r^{2}$ where $r$ is the distance from the object to the axle. The objects are fixed to the rod at the positions shown in the figure. The system is initially at rest, and a net torque is exerted on the system until it rotates with an angular speed, $\\omega_{0}$ about the vertical axis shown, which is through the center of the rod. What is the change in the angular momentum of the system from when the system was at rest to the instant when the net torque is no longer applied to the system?",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq23.png",
+          "rel": "media/ap1_u6_63_pq23.png",
+          "width": 0.42
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\left(\\frac{M\\ell_{0}^{2}}{3} + m_{0}\\ell_{0}^{2}\\right)\\omega_{0}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\left(\\frac{M\\ell_{0}^{2}}{3} + 2m_{0}\\ell_{0}^{2}\\right)\\omega_{0}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\left(\\frac{M\\ell_{0}^{2}}{3} - m_{0}\\left(\\frac{16\\ell_{0}^{2}}{25}\\right)\\right)\\omega_{0}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\left(\\frac{M\\ell_{0}^{2}}{3} + m_{0}\\left(\\frac{34\\ell_{0}^{2}}{25}\\right)\\right)\\omega_{0}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Since the system starts from rest, the change in angular momentum of the system is equal to the final angular momentum of the system.\n\n$\\Sigma\\vec{L}_{f} = \\vec{L}_{\\mathrm{rod}} + \\vec{L}_{\\mathrm{object}\\ 1} + \\vec{L}_{\\mathrm{object}\\ 2}$\n\n$\\Sigma\\vec{L}_{f} = I_{\\mathrm{rod}}\\omega_{\\mathrm{rod}} + I_{\\mathrm{object}\\ 1}\\omega_{\\mathrm{object}\\ 1} + I_{\\mathrm{object}\\ 2}\\omega_{\\mathrm{object}\\ 2}$\n\n$\\Sigma\\vec{L}_{f} = \\frac{M\\ell_{0}^{2}}{3}\\omega_{0} + m_{0}\\ell_{0}^{2}\\omega_{0} + m_{0}\\left(\\frac{3\\ell_{0}}{5}\\right)^{2}\\omega_{0}$\n\n$\\Sigma\\vec{L}_{f} = \\left(\\frac{M\\ell_{0}^{2}}{3} + m_{0}\\left(\\frac{34\\ell_{0}^{2}}{25}\\right)\\right)\\omega_{0}$"
+    },
+    {
+      "number": 24,
+      "page": 26,
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u6_63_pq24.png}\n\n\\includegraphics[width=0.52\\linewidth]{media/ap1_u6_63_pq24b.png}\n\nA group of students conduct an experiment on the rotational motion of a horizontal, rigid rod that is connected to a motor, as shown in the figure. The students collect the data necessary to create a graph of the angular velocity of the disk as a function of time. One student in the group states that the graph shows that a net external torque is exerted on the rod, because the rod’s angular momentum increased. Do the data support the student’s statement? Justify your selection.",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq24.png",
+          "rel": "media/ap1_u6_63_pq24.png",
+          "width": 0.35
+        },
+        {
+          "file": "ap1_u6_63_pq24b.png",
+          "rel": "media/ap1_u6_63_pq24b.png",
+          "width": 0.52
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the angular velocity increases with time. Therefore, the angular momentum of the rod increases with time. This can only occur as the result of a net torque."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the area bound between the best-fit line of the data and the horizontal axis from 0 s to 10 s is a positive value. Therefore, the angular displacement of the rod is nonzero. This can only occur as the result of a net torque."
+        },
+        {
+          "label": "C",
+          "text": "No, because the slope of a best-fit line to the data is constant. Therefore, a net torque cannot have been exerted on the rod."
+        },
+        {
+          "label": "D",
+          "text": "No, because the graph does not contain enough information to make statements regarding the angular momentum and/or net torque exerted on the rod."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. By the angular momentum-impulse theorem, appropriate relationships can be made between the quantities under consideration.\n\n$\\Delta L = \\tau\\Delta t$\n\n$\\Delta L = I\\Delta\\omega$\n\n$I\\Delta\\omega = \\tau\\Delta t$\n\nIf the angular velocity of an object changes per unit of time, that must mean that the angular momentum of the object changes per unit of time. This must be because a net torque has been exerted on the object to change its angular momentum."
+    },
+    {
+      "number": 25,
+      "page": 27,
+      "stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u6_63_pq25.png}\n\nTwo identical spheres are attached to opposite ends of a thin rod of negligible mass, as shown in the figure. The spheres-rod system is thrown straight upward and is rotating counterclockwise as it moves through the air. Which of the following is correct about the angular momentum of the spheres-rod system while it is in the air? What is a valid justification?",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq25.png",
+          "rel": "media/ap1_u6_63_pq25.png",
+          "width": 0.32
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The angular momentum remains constant because there is never a net torque acting on the system."
+        },
+        {
+          "label": "B",
+          "text": "The angular momentum remains constant because there is a changing net torque acting on the system that averages to zero over time."
+        },
+        {
+          "label": "C",
+          "text": "The angular momentum constantly decreases because there is a constant net torque acting on the system."
+        },
+        {
+          "label": "D",
+          "text": "The angular momentum constantly increases because there is a constant net torque acting on the system."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The only force acting on the spheres-rod system while it is in the air is the force of gravity which exerts no torque on the system because it acts at the center of mass. There is no net torque on the system, therefore the angular momentum remains constant."
+    },
+    {
+      "number": 26,
+      "page": 28,
+      "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u6_63_pq26.png}\n\n\\includegraphics[width=0.47\\linewidth]{media/ap1_u6_63_pq26b.png}\n\nA solid disk rests on a central axle. A string is wound around the disk, which causes the disk to rotate about its axle when pulled with a constant force $F_{P}$, as shown in Figure 1. The force is exerted on the string until the string completely unwinds and detaches from the disk at time $t = 2\\ \\mathrm{s}$. A graph of the net torque as a function of time is shown in Figure 2. How can a student determine what the change in angular momentum of the disk would be between 0 s and 2 s if friction were negligible? Justify your selection.",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq26.png",
+          "rel": "media/ap1_u6_63_pq26.png",
+          "width": 0.36
+        },
+        {
+          "file": "ap1_u6_63_pq26b.png",
+          "rel": "media/ap1_u6_63_pq26b.png",
+          "width": 0.47
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The net torque exerted on the disk during the time interval $0\\ \\mathrm{s} < t < 2\\ \\mathrm{s}$ is 6 N·m. After $t = 2\\ \\mathrm{s}$ the net torque, which is the frictional torque $\\tau_{\\mathrm{Friction}}$, is -6 N·m. Using this information, it can be inferred that the torque $\\tau_{P}$ due to $F_{P}$ is 0 N·m. Therefore, the change in angular momentum from $\\tau_{P}$, if friction were negligible, would be zero."
+        },
+        {
+          "label": "B",
+          "text": "The net torque exerted on the disk during the time interval $0\\ \\mathrm{s} < t < 2\\ \\mathrm{s}$ is 3 N·m. After $t = 2\\ \\mathrm{s}$ the net torque, which is the frictional torque $\\tau_{\\mathrm{Friction}}$, is -1 N·m. Using this information, it can be inferred that the torque $\\tau_{P}$ due to $F_{P}$ is 2 N·m. Therefore, the change in angular momentum from $\\tau_{P}$, if friction were negligible, would be 2 N·m multiplied by 2 s."
+        },
+        {
+          "label": "C",
+          "text": "The net torque exerted on the disk during the time interval $0\\ \\mathrm{s} < t < 2\\ \\mathrm{s}$ is 3 N·m. After $t = 2\\ \\mathrm{s}$ the net torque, which is the frictional torque $\\tau_{\\mathrm{Friction}}$, is -1 N·m. Using this information, it can be inferred that the torque $\\tau_{P}$ due to $F_{P}$ is 4 N·m. Therefore, the change in angular momentum from $\\tau_{P}$, if friction were negligible, would be 4 N·m multiplied by 2 s."
+        },
+        {
+          "label": "D",
+          "text": "The net torque exerted on the disk during the time interval $0\\ \\mathrm{s} < t < 2\\ \\mathrm{s}$ is 6 N·m. After $t = 2\\ \\mathrm{s}$ the net torque, which is the frictional torque $\\tau_{\\mathrm{Friction}}$, is -6 N·m. Using this information, it can be inferred that the torque $\\tau_{P}$ due to $F_{P}$ is 12 N·m. Therefore, the change in angular momentum from $\\tau_{P}$, if friction were negligible, would be 12 N·m multiplied by 2 s."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. After $t = 2\\ \\mathrm{s}$, the string is no longer attached to the disk. Therefore, the disk then spins while only one torque is exerted on it; the frictional torque $\\tau_{\\mathrm{Friction}}$, is -1 N·m. Before $t = 2\\ \\mathrm{s}$, $\\tau_{\\mathrm{Friction}}$ was exerted on the disk while $\\tau_{P}$ was also exerted on the disk. The net torque exerted on the disk from $0\\ \\mathrm{s} < t < 2\\ \\mathrm{s}$ is $\\Sigma\\tau = 3\\ \\mathrm{N\\cdot m}$.\n\n$\\Sigma\\tau = \\tau_{1} + \\tau_{2}$\n\nTherefore, the torque $\\tau_{P}$ can be determined.\n\n$3\\ \\mathrm{N\\cdot m} = \\tau_{P} - 1\\ \\mathrm{N\\cdot m}$\n\n$\\tau_{P} = 4\\ \\mathrm{N\\cdot m}$\n\nNow that $\\tau_{P}$ is known, the change in the angular momentum of the disk may be determined by multiplying $\\tau_{P} = 4\\ \\mathrm{N\\cdot m}$ by $t = 2\\ \\mathrm{s}$."
+    },
+    {
+      "number": 27,
+      "page": 30,
+      "stem": "\\includegraphics[width=0.15\\linewidth]{media/ap1_u6_63_pq27.png}\n\n\\includegraphics[width=0.50\\linewidth]{media/ap1_u6_63_pq27b.png}\n\nA vertically oriented rod may freely rotate around a horizontal axle through its center. A student applies a force on one end of the rod so that the rod rotates around the axis. The student collects the necessary data to generate the graph that is shown. After observing the data, the student makes the following statement.\n\n“For the time interval shown, the magnitude of the net torque exerted on the rod decreases over time.”\n\nDo the data support the student’s statement? Justify your selection.",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq27.png",
+          "rel": "media/ap1_u6_63_pq27.png",
+          "width": 0.15
+        },
+        {
+          "file": "ap1_u6_63_pq27b.png",
+          "rel": "media/ap1_u6_63_pq27b.png",
+          "width": 0.5
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the angular momentum decreases to zero."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the slope of the best-fit line remains constant."
+        },
+        {
+          "label": "C",
+          "text": "No, because the angular momentum decreases to zero."
+        },
+        {
+          "label": "D",
+          "text": "No, because the slope of the best-fit line remains constant."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The slope of a graph of an object’s or point’s angular momentum as a function of time represents the net torque exerted on the object or point under consideration. Since the slope of the curve remains constant, the net torque exerted on the rod remains constant. This means that the net torque exerted on the rod does not decrease."
+    },
+    {
+      "number": 28,
+      "page": 31,
+      "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u6_63_pq28.png}\n\nIn an experiment, a student applies a net force to the edge of a disk for 10 s. The student may change the magnitude and the direction of the force at any time in the experiment. A graph of the net torque exerted on the edge of the disk as a function of time is shown. After observing the graph, the student concludes that the angular momentum of the disk has not changed. Does the graph support the student’s conclusion? Justify your answer.",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq28.png",
+          "rel": "media/ap1_u6_63_pq28.png",
+          "width": 0.42
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the change in the net torque from 0 s to 10 s is zero."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the slope of the curve of the graph from 0 s to 5 s has the same magnitude but opposite sign as the slope of the curve from 5 s to 10 s."
+        },
+        {
+          "label": "C",
+          "text": "No, because the area bound by the curve and the horizontal axis from 0 s to 10 s is not zero."
+        },
+        {
+          "label": "D",
+          "text": "No, because the graph cannot be used to determine how the angular momentum has changed."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The area bound by the curve and the horizontal axis for a particular time interval for the graph of the net torque exerted on a point that rotates as a function of time represents the angular impulse exerted on the point. This, in turn, is equal to the change in angular momentum of the disk. Since the area is a positive nonzero number, the angular momentum increased in the positive direction from 0 s to 10 s."
+    },
+    {
+      "number": 29,
+      "page": 32,
+      "stem": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u6_63_pq29.png}\n\nIn an experiment, students must determine the angular momentum of a vertically rotating nonuniform disk of diameter 1.0 m. A central axle of negligible friction is located at the center of the disk and is oriented perpendicular to the plane of the page. A string is wound around the disk, and an object of unknown mass is attached to the string, as shown in Figure 1. The object is released from rest, which causes the disk to rotate as the object falls. The disk’s angular position as a function of time is shown in Figure 2. The tension in the string is 5 N and remains constant. Which of the following mathematical routines could a student use to determine the change in angular momentum of the disk during a time interval $\\Delta t$? Justify your selection.",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq29.png",
+          "rel": "media/ap1_u6_63_pq29.png",
+          "width": 0.18
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Use $\\Delta L = \\tau\\Delta t$, where $\\tau = rF\\sin\\theta$ with $r = 0.5\\ \\mathrm{m}$, $F = 5\\ \\mathrm{N}$, and $\\theta = 0^{\\circ}$."
+        },
+        {
+          "label": "B",
+          "text": "Use $\\Delta L = \\tau\\Delta t$, where $\\tau = rF\\sin\\theta$ with $r = 0.5\\ \\mathrm{m}$, $F = 5\\ \\mathrm{N}$, and $\\theta = 90^{\\circ}$."
+        },
+        {
+          "label": "C",
+          "text": "Use $\\Delta L = \\tau\\Delta t$, where $\\tau = rF\\sin\\theta$ with $r = 1.0\\ \\mathrm{m}$, $F = 5\\ \\mathrm{N}$, and $\\theta = 0^{\\circ}$."
+        },
+        {
+          "label": "D",
+          "text": "Use $\\Delta L = \\tau\\Delta t$, where $\\tau = rF\\sin\\theta$ with $r = 1.0\\ \\mathrm{m}$, $F = 5\\ \\mathrm{N}$, and $\\theta = 90^{\\circ}$."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The force of tension from the string that is exerted on the disk is perpendicular to the lever arm of the disk. Therefore, the angle between the force of tension and the lever arm is $\\theta = 90^{\\circ}$. The diameter of the disk is 1.0 m, which means that the radius of the disk must be 0.5 m. The equation used for angular impulse $\\Delta L = \\tau\\Delta t$ can then be used to determine the change in angular momentum of the disk."
+    },
+    {
+      "number": 30,
+      "page": 33,
+      "stem": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u6_63_pq30.png}\n\nA student conducts an experiment in which one end of a rod may freely rotate around a pivot that is attached to its other end. The student collects the necessary data to construct a graph of the rod’s angular momentum as a function of time, as shown. The student makes the following claim.\n\n“This graph shows that the magnitude of the net torque exerted on the rod increases as time increases.”\n\nWhich of the following statements is correct about the student’s evaluation of the data from the graph? Justify your selection.",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq30.png",
+          "rel": "media/ap1_u6_63_pq30.png",
+          "width": 0.5
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The student is correct, because the angular momentum of the rod increases as time increases."
+        },
+        {
+          "label": "B",
+          "text": "The student is correct, because the area bound by the best-fit curve and the horizontal axis from 0 s to 2 s is positive."
+        },
+        {
+          "label": "C",
+          "text": "The student is incorrect, because the graph shows that the net torque exerted on the rod is constant as time increases."
+        },
+        {
+          "label": "D",
+          "text": "The student is incorrect, because this graph does not contain enough information to make a direct connection between the angular momentum of the rod and the net torque exerted on the rod."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The slope of the best-fit curve of a graph of an object’s or point’s angular momentum as a function of time represents the net torque exerted on the object or point under consideration. The slope of the best-fit curve in the graph created by the student is constant. Therefore, the net torque exerted on the rod must also be constant."
+    },
+    {
+      "number": 31,
+      "page": 34,
+      "stem": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u6_63_pq31.png}\n\nTwo objects, X and Y, experience external net torques that vary over a period of 5 seconds. Object X has a moment of inertia $I_{0}$, and Object Y has a moment of inertia $2I_{0}$. The average value of the magnitude of the external net torque exerted on Object X from time $t = 0$ to $t = 5\\ \\mathrm{s}$ is $\\tau_{X}$. Similarly, the average value for Object Y is $\\tau_{Y}$. The magnitudes of the angular momenta $L$ of Objects X and Y versus $t$ are shown in the graph. Which of the following expressions correctly relates $\\tau_{Y}$ to $\\tau_{X}$?",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq31.png",
+          "rel": "media/ap1_u6_63_pq31.png",
+          "width": 0.54
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\tau_{Y} = 4\\tau_{X}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\tau_{Y} = 2\\tau_{X}$"
+        },
+        {
+          "label": "C",
+          "text": "$2\\tau_{Y} = \\tau_{X}$"
+        },
+        {
+          "label": "D",
+          "text": "$4\\tau_{Y} = \\tau_{X}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The average value of the net torque exerted on each object is equal to the magnitude of the change in the angular momentum of each object.\n\n$\\tau_{\\mathrm{ext}_{\\mathrm{avg}.}} = \\Delta L$\n\n$\\Delta L_{y} = \\left(20\\ \\frac{\\mathrm{kg\\cdot m^{2}}}{\\mathrm{s}}\\right) - \\left(0\\ \\frac{\\mathrm{kg\\cdot m^{2}}}{\\mathrm{s}}\\right) = \\left(20\\ \\frac{\\mathrm{kg\\cdot m^{2}}}{\\mathrm{s}}\\right)$\n\n$\\Delta L_{x} = \\left(10\\ \\frac{\\mathrm{kg\\cdot m^{2}}}{\\mathrm{s}}\\right) - \\left(0\\ \\frac{\\mathrm{kg\\cdot m^{2}}}{\\mathrm{s}}\\right) = \\left(10\\ \\frac{\\mathrm{kg\\cdot m^{2}}}{\\mathrm{s}}\\right)$\n\n$\\Delta L_{y} = 2\\Delta L_{x}$\n\n$\\tau_{Y} = 2\\tau_{X}$"
+    },
+    {
+      "number": 32,
+      "page": 35,
+      "stem": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u6_63_pq32.png}\n\nIn experiment 1, a disk of mass $M_{0}$ and radius $R_{0}$ rotates about a center axle, as shown in the figure. An object of mass $m_{0}$ hangs from a string that is wound around the disk. The object is released from rest and falls a vertical distance $H$ before striking the ground. The string does not completely unwind. The disk’s angular momentum is $L_{1}$ when the falling object strikes the ground. The rotational inertia of the disk is $I_{d} = \\frac{MR^{2}}{2}$. In experiment 2, a thin circular hoop with mass $M_{0}$ and radius $R_{0}$ replaces the disk, and the experiment is repeated. The rotational inertia of the hoop is $I_{h} = MR^{2}$. How does the magnitude of the hoop’s final angular momentum compare to the magnitude of the disk’s final angular momentum?",
+      "images": [
+        {
+          "file": "ap1_u6_63_pq32.png",
+          "rel": "media/ap1_u6_63_pq32.png",
+          "width": 0.23
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The hoop’s final angular momentum is less than the disk’s final angular momentum."
+        },
+        {
+          "label": "B",
+          "text": "The hoop’s final angular momentum is equal to the disk’s final angular momentum."
+        },
+        {
+          "label": "C",
+          "text": "The hoop’s final angular momentum is greater than the disk’s final angular momentum."
+        },
+        {
+          "label": "D",
+          "text": "The comparison cannot be made without knowing the net torque exerted on the disk and the hoop."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. In experiment 1 and experiment 2, the mass of the object is the same, and the object is released from rest from the same height of $H$. The initial angular momentum of the disk and the hoop in experiments 1 and 2, respectively, is zero. The law of conservation of energy may be applied for experiment 1 and experiment 2. The net torque exerted on the disk from the tension in the string is also the same as the net torque exerted on the hoop from the tension in the string. Net torque exerted on the disk:\n\n$\\Sigma\\tau = I\\alpha$\n\n$\\Sigma\\tau = \\frac{MR_{0}^{2}\\alpha_{d}}{2}$\n\nNet torque exerted on the hoop:\n\n$\\Sigma\\tau = I\\alpha$\n\n$\\Sigma\\tau = MR_{0}^{2}\\alpha_{h}$\n\nAlthough the net torque exerted on the disk and the hoop are the same, the angular acceleration for the disk is greater than the angular acceleration for the hoop. This means that it will take more time for the object to reach the ground when the hoop is used compared to the disk. The angular impulse-momentum theorem can then be applied: $\\Delta L = \\tau\\Delta t$. The change in angular momentum for the hoop will be greater than the change in angular momentum for the disk. Therefore, the final angular momentum when the hoop is used is greater than in the case when the disk is used."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "course": "ap1",
+  "topic": "6.2",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice6.2",
+    "title": "AP Physics 1 — MCQ Practice 6.2 (Scoring Guide)",
+    "file": "23400e0e-a6e0-4e73-a5cd-2266c3c7ae0e_29b2998a-6993-436e-aad6-94c07c9cfcd7_SG_MCQPractice6.2-20261209-074651-6553fa3a-5a25-4832-8ad1-fcd4ffa5f5d3.pdf",
+    "pages": 1
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u6_62_pq1.png}\n\nTwo identical clay spheres of mass $m_{0}$ traveling with identical velocity $v_{0}$ collide with and stick to two different vertical rods. The shorter rod has length $2R$ and mass $2m_{0}$, while the longer rod has length $3R$ and mass $3m_{0}$, as shown in the figure. One sphere collides with the end of the short rod, which begins to rotate about its pivot with angular momentum $L_{1}$. The other sphere collides with the center of the long rod, which begins to rotate about its pivot with angular momentum $L_{2}$. What is the ratio of $L_{1}$ to $L_{2}$?",
+      "images": [
+        {
+          "file": "ap1_u6_62_pq1.png",
+          "rel": "media/ap1_u6_62_pq1.png",
+          "width": 0.45
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{4}{9}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{2}{3}$"
+        },
+        {
+          "label": "C",
+          "text": "1"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{4}{3}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. For a given collision, the angular momentum of the sphere-rod system immediately after the collision depends only on the linear momentum of the clay sphere immediately before the collision and the distance between where the sphere collides with the rod and the rod’s axis of rotation. This is because angular momentum is conserved for the sphere-rod system. The sphere for each scenario has the same linear momentum. Therefore, the ratio can be determined by calculating the ratio of the distance between where the sphere collides with the rod and the rod’s axis of rotation for each scenario.\n\n$Ratio=\\frac{2R}{1.5R}$\n\n$Ratio=\\frac{4}{3}$"
+    }
+  ]
+}

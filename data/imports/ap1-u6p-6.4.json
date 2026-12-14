@@ -1,0 +1,637 @@
+{
+  "course": "ap1",
+  "topic": "6.4",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice6.4",
+    "title": "AP Physics 1 — MCQ Practice 6.4 (Scoring Guide)",
+    "file": "98914a9b-6eff-4d80-abb0-639ce33d5e0f_d0686501-f2cd-44b8-9d9f-46fc6cdc74ff_SG_MCQPractice6.4-20261209-074753-412f3929-cd7f-4a1f-a5ca-2b1afab9e842.pdf",
+    "pages": 20
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u6_64_pq1.png}\n\nThe diagram above shows a top view of a child of mass $M$ on a circular platform of mass $5M$ that is rotating counterclockwise. Assume the platform rotates without friction. Which of the following describes an action by the child that will result in an increase in the total angular momentum of the child-platform system?",
+      "images": [
+        {
+          "file": "ap1_u6_64_pq1.png",
+          "rel": "media/ap1_u6_64_pq1.png",
+          "width": 0.25
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The child moves toward the center of the platform."
+        },
+        {
+          "label": "B",
+          "text": "The child moves away from the center of the platform."
+        },
+        {
+          "label": "C",
+          "text": "The child moves along a circle concentric with the platform (dashed line shown) opposite the direction of the platform’s rotation."
+        },
+        {
+          "label": "D",
+          "text": "None of the actions described will change the total angular momentum of the child-platform system."
+        }
+      ],
+      "answer": "D",
+      "solution": "This option is correct. All of the actions described result in interaction forces between the child and the platform, but do not result in external torques on the child-platform system. Because there are no external torques on the child-platform system, the angular momentum of the system does not change."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.17\\linewidth]{media/ap1_u6_64_pq2.png}\n\nA rod of length $2D_{0}$ and mass $2M_{0}$ is at rest on a flat, horizontal surface. One end of the rod is connected to a pivot that the rod will rotate around if acted upon by a net torque. A sphere of mass $m_{0}$ is launched horizontally toward the free end of the rod with velocity $v_{0}$, as shown in the figure. After the sphere collides with the rod, the sphere sticks to the rod and both objects rotate around the pivot with a common angular velocity. Which of the following predictions is correct about angular momentum and rotational kinetic energy of the sphere-rod system immediately before the collision and immediately after the collision?",
+      "images": [
+        {
+          "file": "ap1_u6_64_pq2.png",
+          "rel": "media/ap1_u6_64_pq2.png",
+          "width": 0.17
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The angular momentum immediately before the collision is greater than the angular momentum immediately after the collision. The rotational kinetic energy immediately before the collision is greater than the rotational kinetic energy immediately after the collision."
+        },
+        {
+          "label": "B",
+          "text": "The angular momentum immediately before the collision is greater than the angular momentum immediately after the collision. The rotational kinetic energy immediately before the collision is equal to the rotational kinetic energy immediately after the collision."
+        },
+        {
+          "label": "C",
+          "text": "The angular momentum immediately before the collision is equal to the angular momentum immediately after the collision. The rotational kinetic energy immediately before the collision is greater than the rotational kinetic energy immediately after the collision."
+        },
+        {
+          "label": "D",
+          "text": "The angular momentum immediately before the collision is equal to the angular momentum immediately after the collision. The rotational kinetic energy immediately before the collision is equal to the rotational kinetic energy immediately after the collision."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The rotational collision under consideration is an inelastic collision in which no net torque is exerted on the system. Therefore, the angular momentum is the same immediately before the collision and immediately after the collision. However, in an inelastic collision, kinetic energy is converted into nonmechanical energy during the collision. Therefore, the rotational kinetic energy of the system immediately before the collision is greater than the rotational kinetic energy of the system immediately after the collision."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "A satellite that is a spinning cylinder has initial rotational inertia $I_{0}$ and angular velocity $\\omega_{0}$. Solar panels unfold from the satellite and are extended outward. The satellite then has rotational inertia $I_{f} = aI_{0}$ and angular velocity $\\omega_{f} = b\\omega_{0}$, where $a$ and $b$ are constants. Which of the following is true about the constants $a$ and $b$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$a = 1$ and $b = 1$"
+        },
+        {
+          "label": "B",
+          "text": "$a > 1$ and $b < 1$"
+        },
+        {
+          "label": "C",
+          "text": "$a > 1$ and $b = 1$"
+        },
+        {
+          "label": "D",
+          "text": "$a < 1$ and $b < 1$"
+        }
+      ],
+      "answer": "B",
+      "solution": "This option is correct. When the panels unfold, some of the mass of the satellite is moving away from the axis of rotation, causing the moment of inertia of the satellite to increase, so $a > 1$. Because there is no external torque acting on the satellite, angular momentum of the satellite must stay the same at $I_{0}\\omega_{0} = I_{f}\\omega_{f}$. When the moment of inertia increases the angular velocity must decrease, so $b < 1$."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u6_64_pq4.png}\n\nA cart with a toy projectile launcher attached to its top travels forward at a constant speed $v_{0}$. The launcher fires a solid sphere forward at a speed much greater than that of the cart-launcher system. The cart’s speed after firing the dart is $v_{f} < v_{0}$. Frictional forces are considered to be negligible. Which of the following scenarios best represents the rotational analog to this situation?",
+      "images": [
+        {
+          "file": "ap1_u6_64_pq4.png",
+          "rel": "media/ap1_u6_64_pq4.png",
+          "width": 0.37
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "A gaseous planet rotates with a large rotational velocity, causing the middle of the planet's equator to bulge outward."
+        },
+        {
+          "label": "B",
+          "text": "A spinning platform falls onto a stationary platform. Both platforms rotate together, but at a smaller common rotational speed than that of the spinning platform immediately before the collision."
+        },
+        {
+          "label": "C",
+          "text": "A child on the edge of a large rotating disk throws a ball in the same direction as the child’s tangential velocity."
+        },
+        {
+          "label": "D",
+          "text": "A figure skater spins with the skater’s hands at the skater’s waist. When the skater extends the skater’s arms outward, the skater’s rotational velocity decreases."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The child, disk, and the ball originally rotate together with the same angular velocity. After the child throws the ball forward, the angular momentum of the child-disk-ball system will not change, but the angular momentum of the ball will increase as the angular momentum of the child-disk system decreases. This situation is analogous to the sphere that is launched away from the cart. All components of the launcher-cart-sphere system initially travel with the same linear velocity. After the sphere is launched from the cart, the linear momentum of the launcher-cart-sphere system will not change, but the linear momentum of the sphere will increase as the linear momentum of the launcher-cart system decreases."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u6_64_pq5.png}\n\nThe diagram above shows a top view of a child of mass $M$ on a circular platform of mass $2M$ that is rotating counterclockwise. Assume the platform rotates without friction. Which of the following describes an action by the child that will increase the angular speed of the platform-child system and gives the correct reason why?",
+      "images": [
+        {
+          "file": "ap1_u6_64_pq5.png",
+          "rel": "media/ap1_u6_64_pq5.png",
+          "width": 0.24
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The child moves toward the center of the platform, increasing the total angular momentum of the system."
+        },
+        {
+          "label": "B",
+          "text": "The child moves toward the center of the platform, decreasing the rotational inertia of the system."
+        },
+        {
+          "label": "C",
+          "text": "The child moves away from the center of the platform, increasing the total angular momentum of the system."
+        },
+        {
+          "label": "D",
+          "text": "The child moves away from the center of the platform, decreasing the rotational inertia of the system."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The platform rotates without friction, so the pivot exerts no torque on the platform-child system and no external torque is exerted on the system. The angular momentum $L = I\\omega$ of the system is therefore conserved. Walking toward the center carries the child’s mass closer to the axis of rotation, which decreases the rotational inertia $I$ of the system. Because $I\\omega$ is constant, a smaller $I$ requires a larger $\\omega$, so the angular speed of the system increases. Moving away from the center would increase $I$ and decrease $\\omega$, and choices A and C are incorrect because no action taken by the child can change the total angular momentum of the system: the interaction forces between the child and the platform are internal to the system."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u6_64_pq6.png}\n\nPlanet X is in a stable circular orbit around a star, as shown in the figure. Which of the following graphs best predicts the angular momentum of the planet as a function of its horizontal position from point A to point B if the planet is moving counterclockwise as viewed in the figure above?",
+      "images": [
+        {
+          "file": "ap1_u6_64_pq6.png",
+          "rel": "media/ap1_u6_64_pq6.png",
+          "width": 0.39
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u6_64_pq6a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u6_64_pq6b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u6_64_pq6c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u6_64_pq6d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The force of gravity is the only force exerted on the planet. A net torque is not exerted on the planet because the force is exerted along the axis of rotation. Therefore, the angular momentum of the planet remains constant in this situation."
+    },
+    {
+      "number": 7,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u6_64_pq7.png}\n\nA disk-shaped platform has a known rotational inertia $I_{D}$. The platform is mounted on a fixed axle and rotates in a horizontal plane with an initial angular velocity of $\\omega_{D}$ in the counterclockwise direction, as shown. After an unknown time interval, the disk comes to rest. A single point on the disk revolves around the center axle hundreds of times before the disk comes to rest. Frictional forces are considered to be constant.\n\nIn a different experiment, the original disk is replaced with a disk for which frictional forces are considered to be negligible. The disk is set into motion such that it rotates with a constant angular speed. As the disk spins, a small sphere of clay is dropped onto the disk, and the sphere sticks to the disk. Which of the following claims is correct about the angular momentum and the total kinetic energy of the disk-sphere system immediately before and immediately after the collision?",
+      "images": [
+        {
+          "file": "ap1_u6_64_pq7.png",
+          "rel": "media/ap1_u6_64_pq7.png",
+          "width": 0.23
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Angular Momentum",
+        "Kinetic Energy"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Greater before the collision",
+          "text2": "Greater before the collision"
+        },
+        {
+          "label": "B",
+          "text": "Greater before the collision",
+          "text2": "The same before and after the collision"
+        },
+        {
+          "label": "C",
+          "text": "The same before and after the collision",
+          "text2": "Greater before the collision"
+        },
+        {
+          "label": "D",
+          "text": "The same before and after the collision",
+          "text2": "The same before and after the collision"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Immediately before the collision and immediately after the collision, the disk-sphere system may be treated as a closed system in which no external forces are exerted on the system. Since no external forces are exerted on the system immediately before the collision, during the collision, and immediately after the collision, the angular momentum of the system does not change. However, the rotational collision under consideration is an inelastic collision. This conclusion can be made because the sphere sticks to the disk and travels with the disk at a common angular speed. In an inelastic collision, the kinetic energy of the system immediately before the collision is greater than the kinetic energy of the system immediately after the collision. Mechanical energy of the system is converted into nonmechanical energy during the collision."
+    },
+    {
+      "number": 8,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u6_64_pq8.png}\n\nA system consists of a disk rotating on a frictionless axle and a piece of clay moving toward it, as shown in the figure above. The outside edge of the disk is moving at a linear speed $v$, and the clay is moving at speed $v/2$. The clay sticks to the outside edge of the disk. How does the angular momentum of the system after the clay sticks compare to the angular momentum of the system before the clay sticks, and what is an explanation for the comparison?",
+      "images": [
+        {
+          "file": "ap1_u6_64_pq8.png",
+          "rel": "media/ap1_u6_64_pq8.png",
+          "width": 0.29
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "It is the same because there is no external torque acting on the system."
+        },
+        {
+          "label": "B",
+          "text": "It is greater because the rotating mass increases, which increases the rotational inertia."
+        },
+        {
+          "label": "C",
+          "text": "It is less because the speed of the disk decreases when the clay sticks to it."
+        },
+        {
+          "label": "D",
+          "text": "It is less because the angular momentum of the clay opposes that of the disk."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The axle is frictionless, so the force the axle exerts on the disk produces no torque about the axis of rotation, and the gravitational force on each object acts parallel to that axis. With no external torque exerted on the disk-clay system about the axle, the angular momentum of the system is conserved: $L_{f} = L_{i}$. After the clay sticks to the rim the clay rotates with the disk, so the rotational inertia of the system increases and the angular speed decreases, but the product $I\\omega$ is unchanged. Choice B confuses the rotational inertia of the system with its angular momentum, and choices C and D are incorrect because the angular momentum of the system cannot change when no external torque acts on it."
+    },
+    {
+      "number": 9,
+      "page": 10,
+      "stem": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u6_64_pq9.png}\n\n\\includegraphics[width=0.37\\linewidth]{media/ap1_u6_64_pq9b.png}\n\nA rod of length $\\ell$ and rotational inertia $I_{r}$ about one end may freely rotate about a pivot that is attached to the ceiling and upper end of the rod. A sphere of mass $M$ and radius $R$ is launched horizontally with velocity $v_{0}$ toward the rod. It collides with the bottom of the rod, as shown in Figure 1. After colliding with the rod, the sphere momentarily comes to rest before it falls vertically to the ground. The rod swings upward with an angular speed $\\omega_{2}$, as shown in Figure 2. The rotational inertia of the sphere is $I_{s}$. Which of the following mathematical procedures, if any, can a student use to determine $\\omega_{2}$ immediately after the sphere collides with the rod? Justify your selection.",
+      "images": [
+        {
+          "file": "ap1_u6_64_pq9.png",
+          "rel": "media/ap1_u6_64_pq9.png",
+          "width": 0.37
+        },
+        {
+          "file": "ap1_u6_64_pq9b.png",
+          "rel": "media/ap1_u6_64_pq9b.png",
+          "width": 0.37
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Angular momentum is conserved, so calculate the initial angular momentum of the sphere as measured from the end of the rod, and set that equal to the angular momentum of the rod immediately after the collision."
+        },
+        {
+          "label": "B",
+          "text": "Angular momentum is conserved, so calculate the initial angular momentum of the sphere as measured from the pivot, and set that equal to the angular momentum of the rod immediately after the collision."
+        },
+        {
+          "label": "C",
+          "text": "Energy is conserved, so calculate the initial kinetic energy of the sphere immediately before the collision, and set that equal to the kinetic energy of the rod immediately after the collision."
+        },
+        {
+          "label": "D",
+          "text": "None of the procedures can be used to determine $\\omega_{2}$ immediately after the collision."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Since the sphere comes to rest immediately after the collision, the initial angular momentum of the sphere is transferred to the rod as it rotates around the pivot. Therefore, a student must first determine the angular momentum of the sphere immediately before the collision. The angular momentum of the sphere can be expressed by using the correct equation.\n\n$L_{s} = I_{s}\\omega_{s}$\n\n$L_{s} = Mr^{2}\\omega_{s}$\n\n$L_{s} = (Mr)(r\\omega_{s})$\n\n$L_{s} = M\\ell v_{0}$\n\nThis quantity is equal to the momentum of the rod immediately after the collision.\n\n$\\Sigma L_{0} = \\Sigma L_{f}$\n\n$L_{s} = L_{r}$\n\n$M\\ell v_{0} = I_{r}\\omega_{r}$\n\n$\\omega_{r} = \\frac{M\\ell v_{0}}{I_{r}}$"
+    },
+    {
+      "number": 10,
+      "page": 11,
+      "stem": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u6_64_pq10.png}\n\nA disk of mass $m$ slides with negligible friction to the right with speed $v_{i}$ on a horizontal table. The disk collides elastically with a uniform rod of length $\\ell$ that is at rest and free to pivot about one end, as shown in Figure 1 above. The disk rebounds to the left with speed $v_{f}$, and the rod rotates with friction and stops at a final angle $\\theta_{f}$ from its initial position, as shown in Figure 2.\n\nWhat happens to the magnitude of the angular momentum of the disk-rod system with respect to the pivot during the time interval between Figure 1 and Figure 2, and why?",
+      "images": [
+        {
+          "file": "ap1_u6_64_pq10.png",
+          "rel": "media/ap1_u6_64_pq10.png",
+          "width": 0.85
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "It decreases because the disk reverses its direction of motion."
+        },
+        {
+          "label": "B",
+          "text": "It decreases because an external torque is exerted by friction."
+        },
+        {
+          "label": "C",
+          "text": "It does not change because there was no angular momentum before the collision."
+        },
+        {
+          "label": "D",
+          "text": "It does not change because angular momentum was conserved during the collision."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The frictional force exerts a torque on the rod, and torque is equal to the time rate of change of angular momentum, $\\tau = \\frac{\\Delta L}{\\Delta t}$. Therefore, a nonzero torque indicates a change in angular momentum."
+    },
+    {
+      "number": 11,
+      "page": 12,
+      "stem": "\\includegraphics[width=0.44\\linewidth]{media/ap1_u6_64_pq11.png}\n\nMars moves in an elliptical orbit around the Sun, and the mass of Mars is much less than the mass of the Sun. At the instant shown above, Mars is getting farther away from the Sun. How does this affect the potential energy of the Mars-Sun system and the magnitude of Mars’s angular momentum with respect to the Sun?",
+      "images": [
+        {
+          "file": "ap1_u6_64_pq11.png",
+          "rel": "media/ap1_u6_64_pq11.png",
+          "width": 0.44
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "System Potential Energy",
+        "Mars's Angular Momentum"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Increases",
+          "text2": "Increases"
+        },
+        {
+          "label": "B",
+          "text": "Increases",
+          "text2": "Remains the same"
+        },
+        {
+          "label": "C",
+          "text": "Decreases",
+          "text2": "Decreases"
+        },
+        {
+          "label": "D",
+          "text": "Decreases",
+          "text2": "Remains the same"
+        }
+      ],
+      "answer": "B",
+      "solution": "This option is correct. The gravitational potential energy of the Mars-Sun system is $U = -\\frac{GMm}{r}$, where $r$ is the center-to-center distance, so as Mars moves farther from the Sun $U$ becomes less negative: the potential energy of the system increases. The only force exerted on Mars is the gravitational force exerted by the Sun, which always points toward the Sun. That force is parallel to the line joining Mars and the Sun, so it has no lever arm about the Sun and exerts no torque on Mars, $\\tau = 0$. With no torque, the angular momentum of Mars with respect to the Sun does not change, so its magnitude remains the same; Mars speeds up as it moves toward the Sun and slows down as it moves away, keeping $mvr\\sin\\theta$ constant."
+    },
+    {
+      "number": 12,
+      "page": 13,
+      "stem": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u6_64_pq12.png}\n\nA moon is in an elliptical orbit about a planet as shown above. At point A the moon has speed $\\mu_{A}$ and is at distance $R_{A}$ from the planet. At point B the moon has speed $\\mu_{B}$. Which of the following explains a correct method for determining the distance of the moon from the planet at point B in terms of the given quantities?",
+      "images": [
+        {
+          "file": "ap1_u6_64_pq12.png",
+          "rel": "media/ap1_u6_64_pq12.png",
+          "width": 0.31
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Conservation of angular momentum, because the gravitational force exerted by the moon on the planet is the same as that exerted by the planet on the moon"
+        },
+        {
+          "label": "B",
+          "text": "Conservation of angular momentum, because the gravitational force exerted on the moon is always directed toward the planet"
+        },
+        {
+          "label": "C",
+          "text": "Conservation of energy, because the gravitational force exerted on the moon is always directed toward the planet"
+        },
+        {
+          "label": "D",
+          "text": "Conservation of energy, because the gravitational force exerted by the moon on the planet is the same as that exerted by the planet on the moon"
+        }
+      ],
+      "answer": "B",
+      "solution": "This option is correct. The gravitational force exerted by the planet on the moon is always directed toward the planet, so the line of action of the force passes through the planet and the force exerts no torque on the moon about the planet. The angular momentum of the moon with respect to the planet is therefore conserved, $L = m\\mu r\\sin\\theta$, where $\\theta$ is the angle between the velocity and the radius. At points A and B the velocity of the moon is perpendicular to the radius, so\n\n$m\\mu_{A}R_{A} = m\\mu_{B}R_{B}$\n\nand the distance at point B follows from the conserved angular momentum:\n\n$R_{B} = \\frac{\\mu_{A}}{\\mu_{B}}R_{A}$\n\nChoice C is not correct because the potential energy of the moon changes during the orbit, so energy conservation alone relates $\\mu_{B}$ to the distance but only through the unknown total energy, and choices A and D are not correct because the third-law pair of forces is not the reason the angular momentum is constant."
+    },
+    {
+      "number": 13,
+      "page": 14,
+      "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u6_64_pq13.png}\n\nDisk X is held at rest above disk Y, which rotates with angular velocity $+\\omega_{0}$ about its center, as shown in the figure. Disk Y is slowly lowered onto disk X until the disks remain in contact and travel together at angular velocity $+\\omega_{1}$. Which of the following linear collisions is analogous to the rotational collision that is described?",
+      "images": [
+        {
+          "file": "ap1_u6_64_pq13.png",
+          "rel": "media/ap1_u6_64_pq13.png",
+          "width": 0.24
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Block X travels toward block Y with velocity $+v_{1}$. Block Y is initially at rest. After the collision, block Y travels with velocity $+v_{1}$, and block X remains at rest."
+        },
+        {
+          "label": "B",
+          "text": "Block X travels toward block Y with velocity $+v_{1}$. Block Y is initially at rest. After the collision, block X and block Y travel together with velocity $+v_{2}$."
+        },
+        {
+          "label": "C",
+          "text": "Block X travels toward block Y with velocity $+v_{1}$. Block Y is initially traveling toward block X with velocity $-v_{1}$. After the collision, block X and block Y travel together with velocity $+v_{2}$."
+        },
+        {
+          "label": "D",
+          "text": "Block X travels toward block Y with velocity $+v_{1}$. Block Y is initially traveling toward block X with velocity $-v_{1}$. After the collision, block X travels with velocity $-v_{2}$ and block Y travels with velocity $+v_{3}$."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The collision is considered inelastic. Disk X, initially at rest, is slowly lowered onto disk Y, which is initially traveling with a nonzero angular speed. When disk X is placed in contact with disk Y, the two disks then travel together with a common angular speed that is not the same angular speed as disk Y had before the rotational collision.\n\nThe analogous linear collision therefore has one object initially at rest, the second object moving before the collision, and the two objects moving together with a single common velocity afterward, which is choice B. Choice A describes an elastic collision in which the moving object stops, and choices C and D have both objects moving before the collision."
+    },
+    {
+      "number": 14,
+      "page": 15,
+      "stem": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u6_64_pq14.png}\n\nA rod of length $2D_{0}$ and mass $2M_{0}$ is at rest on a flat, horizontal surface. One end of the rod is connected to a pivot that the rod will rotate around if acted upon by a net torque. A lump of clay of mass $m_{0}$ is launched horizontally toward the center of the rod with velocity $v_{0}$, as shown in the figure. After the clay collides with the rod, the clay sticks to the rod and both objects rotate around the pivot with the common angular velocity $\\omega_{f}$. The rotational inertia of the clay-rod system is $I_{s}$. Which of the following equations could a student use to solve for the common angular velocity $\\omega_{f}$ immediately after the collision? Justify your selection.",
+      "images": [
+        {
+          "file": "ap1_u6_64_pq14.png",
+          "rel": "media/ap1_u6_64_pq14.png",
+          "width": 0.26
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$m_{0}v_{0}D_{0} = I_{s}\\omega_{f}$, because the clay hits the rod a distance $D_{0}$ from the pivot."
+        },
+        {
+          "label": "B",
+          "text": "$2m_{0}v_{0}D_{0} = I_{s}\\omega_{f}$, because the length of the rod is $2D_{0}$."
+        },
+        {
+          "label": "C",
+          "text": "$2M_{0}v_{0}D_{0} = I_{s}\\omega_{f}$, because the rod’s mass is $2M_{0}$ and the clay hits the rod a distance $D_{0}$ from the pivot."
+        },
+        {
+          "label": "D",
+          "text": "$4M_{0}v_{0}D_{0} = I_{s}\\omega_{f}$, because the rod’s mass is $2M_{0}$ and its length is $2D_{0}$."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The only object that has initial momentum is the lump of clay. The angular momentum of the clay immediately before the collision can be reexpressed in terms of linear quantities.\n\n$L = I\\omega$\n\n$L = mr^{2}\\omega$\n\n$L = mr(r\\omega)$\n\n$L = mrv$\n\n$L = mvr$\n\n$L = m_{0}v_{0}D_{0}$\n\nThe clay travels toward the center of the rod and strikes it a distance $D_{0}$ from the pivot, so the lever arm about the pivot is $D_{0}$. Because no external torque is exerted on the clay-rod system about the pivot, the initial angular momentum of the clay equals the angular momentum of the clay-rod system immediately after the collision, $m_{0}v_{0}D_{0} = I_{s}\\omega_{f}$. Choices B and D incorrectly use the length of the rod and choice C incorrectly uses the mass of the rod."
+    },
+    {
+      "number": 15,
+      "page": 16,
+      "stem": "Disk Y of rotational inertia $I_{Y} = \\frac{1}{2}M_{Y}R_{Y}^{2}$ is held at rest above disk X of rotational inertia $I_{X} = \\frac{1}{2}M_{X}R_{X}^{2}$ that rotates about its center with an angular velocity of $+\\omega_{0}$. Disk Y is slowly lowered onto disk X until both disks are in contact and travel together with a common angular velocity $\\omega_{f}$. Which of the following equations could a student use to correctly solve for the final angular velocity of the two-disk system immediately after the collision? Justify your selection.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{1}{2}M_{X}R_{X}^{2}\\omega_{0} = \\left(\\frac{1}{2}M_{X}R_{X}^{2} + \\frac{1}{2}M_{Y}R_{Y}^{2}\\right)\\omega_{f}$, because the initial momentum of disk X is equal to the sum of the final momentum of disk X and the final momentum of disk Y."
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{1}{2}M_{Y}R_{Y}^{2}\\omega_{0} = \\left(\\frac{1}{2}M_{X}R_{X}^{2} + \\frac{1}{2}M_{Y}R_{Y}^{2}\\right)\\omega_{f}$, because the initial momentum of disk Y is equal to the sum of the final momentum of disk X and the final momentum of disk Y."
+        },
+        {
+          "label": "C",
+          "text": "$\\left(\\frac{1}{2}M_{X}R_{X}^{2} + \\frac{1}{2}M_{Y}R_{Y}^{2}\\right)\\omega_{0} = \\left(\\frac{1}{2}M_{X}R_{X}^{2} + \\frac{1}{2}M_{Y}R_{Y}^{2}\\right)\\omega_{f}$, because the initial momentum of the sum of disk X and disk Y is equal to the sum of the final momentum of disk X and the final momentum of disk Y."
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{1}{2}M_{X}R_{X}^{2}\\omega_{0} = \\frac{1}{2}M_{Y}R_{Y}^{2}\\omega_{f}$, because the initial momentum of disk X is equal to the final momentum of disk Y."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The only disk that has an angular momentum before the rotational collision is disk X. After the rotational collision, both disks stick together and travel with the same angular velocity $\\omega_{f}$. Therefore, this mathematical equation could be used to determine the final common angular velocity.\n\nNo external torque is exerted on the two-disk system about the axle, so the total angular momentum of the system is conserved:\n\n$\\Sigma L_{0} = \\Sigma L_{f}$\n\n$I_{X}\\omega_{0} = \\left(I_{X} + I_{Y}\\right)\\omega_{f}$\n\n$\\frac{1}{2}M_{X}R_{X}^{2}\\omega_{0} = \\left(\\frac{1}{2}M_{X}R_{X}^{2} + \\frac{1}{2}M_{Y}R_{Y}^{2}\\right)\\omega_{f}$\n\nChoice B gives disk Y an initial angular momentum even though it is held at rest, choice C gives both disks an initial angular momentum, and choice D does not add the rotational inertia of the two disks."
+    },
+    {
+      "number": 16,
+      "page": 17,
+      "stem": "A student is at rest on a stool that may freely spin about its central axis of rotation. As the stool spins, the student holds onto two dumbbells as the stool spins at an angular speed of 1.2 rad/s with the student’s arms completely stretched out from the student’s body. At this instant, the student-dumbbell system has rotational inertia of $6\\ \\mathrm{kg\\cdot m^{2}}$. The student then brings their arms close to their body, and rotational inertia of the student-dumbbell system is changed to $2\\ \\mathrm{kg\\cdot m^{2}}$. What is the new angular speed of the student?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.4 rad/s"
+        },
+        {
+          "label": "B",
+          "text": "1.2 rad/s"
+        },
+        {
+          "label": "C",
+          "text": "3.6 rad/s"
+        },
+        {
+          "label": "D",
+          "text": "7.2 rad/s"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The conservation of angular momentum should be applied in this situation. No external torque is exerted on the student-dumbbell system about the axis of the stool, so the angular momentum of the system does not change when the student pulls the dumbbells inward.\n\n$\\Sigma\\vec{L}_{0} = \\Sigma\\vec{L}_{f}$\n\n$L_{0} = L_{f}$\n\n$I_{0}\\omega_{0} = I_{f}\\omega_{f}$\n\n$\\omega_{f} = \\frac{I_{0}\\omega_{0}}{I_{f}}$\n\n$\\omega_{f} = \\frac{\\left(6\\ \\mathrm{kg\\cdot m^{2}}\\right)\\left(1.2\\ \\mathrm{rad/s}\\right)}{2\\ \\mathrm{kg\\cdot m^{2}}}$\n\n$\\omega_{f} = 3.6\\ \\mathrm{rad/s}$"
+    },
+    {
+      "number": 17,
+      "page": 18,
+      "stem": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u6_64_pq17.png}\n\n\\includegraphics[width=0.55\\linewidth]{media/ap1_u6_64_pq17b.png}\n\nTwo boxes are tied together with a string. They are thrown onto a layer of ice such that they spin around their center of mass C as they slide horizontally across the icy surface, as shown in the figure. The system has an angular momentum $\\vec{L}_{0}$ and an angular velocity $\\vec{\\omega}_{0}$ at a time $t = 0$ s. A graph of the two-block system’s center of mass velocity as a function of time is shown. Which of the following predictions are correct about the angular momentum $\\vec{L}_{4}$ and angular velocity $\\vec{\\omega}_{4}$ at $t = 4$ s?",
+      "images": [
+        {
+          "file": "ap1_u6_64_pq17.png",
+          "rel": "media/ap1_u6_64_pq17.png",
+          "width": 0.37
+        },
+        {
+          "file": "ap1_u6_64_pq17b.png",
+          "rel": "media/ap1_u6_64_pq17b.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$L_{0} = L_{4}$ and $\\omega_{0} = \\omega_{4}$"
+        },
+        {
+          "label": "B",
+          "text": "$L_{0} > L_{4}$ and $\\omega_{0} > \\omega_{4}$"
+        },
+        {
+          "label": "C",
+          "text": "$L_{0} < L_{4}$ and $\\omega_{0} < \\omega_{4}$"
+        },
+        {
+          "label": "D",
+          "text": "$L_{0} > L_{4}$ and $\\omega_{0} < \\omega_{4}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The center of mass velocity remains constant during the time interval under consideration, as shown on the graph. Therefore, the center of mass does not accelerate. By applying Newton’s second law of motion on the system, $\\Sigma F = ma_{\\mathrm{cm}} = 0$, it can be determined that a net force is not exerted on the system. This means that there is negligible friction between the boxes and the ice, so there is no net torque exerted on the system. Therefore, the angular momentum of the system must remain constant. The rotational inertia of the system about its axis of rotation does not change. Therefore, the angular velocity of the system must remain constant during the time interval under consideration."
+    },
+    {
+      "number": 18,
+      "page": 19,
+      "stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u6_64_pq18.png}\n\nCylindrical disk A is rotating freely about an axis when an identical disk B that is not rotating is dropped directly on top of disk A. If the two disks stick together, how does the total angular momentum and total kinetic energy of the two-disk system after the disks are stuck together compare to that of the system before disk B was dropped?",
+      "images": [
+        {
+          "file": "ap1_u6_64_pq18.png",
+          "rel": "media/ap1_u6_64_pq18.png",
+          "width": 0.32
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Total Angular Momentum",
+        "Total Kinetic Energy"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Remains the same",
+          "text2": "Is one-half its original value"
+        },
+        {
+          "label": "B",
+          "text": "Remains the same",
+          "text2": "Is one-fourth its original value"
+        },
+        {
+          "label": "C",
+          "text": "Is one-half its original value",
+          "text2": "Is one-half its original value"
+        },
+        {
+          "label": "D",
+          "text": "Is one-half its original value",
+          "text2": "Is one-fourth its original value"
+        }
+      ],
+      "answer": "A",
+      "solution": "This option is correct. Disk B is dropped onto disk A without any initial angular velocity, and the axle exerts no torque on the two-disk system about the axis of rotation, so the total angular momentum of the system remains the same. Because disk B is identical to disk A, the rotational inertia of the combined system is twice that of disk A alone, $I_{f} = 2I_{0}$, and conservation of angular momentum gives\n\n$I_{0}\\omega_{0} = 2I_{0}\\omega_{f}$\n\n$\\omega_{f} = \\frac{\\omega_{0}}{2}$\n\nThe total rotational kinetic energy of the system is $K = \\frac{L^{2}}{2I}$, so with $L$ unchanged and $I$ doubled the total kinetic energy after the disks stick together is one-half its original value. A nonzero external torque would be required to change the angular momentum of the system, which is why the rows of choices C and D are incorrect."
+    },
+    {
+      "number": 19,
+      "page": 20,
+      "stem": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u6_64_pq19.png}\n\nTwo identical disks rotate about their centers in opposite directions with the same magnitude of angular speed $\\omega_{0}$. The top disk is dropped onto the bottom disk, as shown in the figure, so they collide and stick together. Which of the following predictions is correct about the motion of each individual disk after the collision?",
+      "images": [
+        {
+          "file": "ap1_u6_64_pq19.png",
+          "rel": "media/ap1_u6_64_pq19.png",
+          "width": 0.29
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Each disk will spin with the same final angular velocity $\\omega_{f}$ where $\\omega_{f} = 0$."
+        },
+        {
+          "label": "B",
+          "text": "Each disk will spin with the same final angular velocity $\\omega_{f}$ where $\\omega_{f} > \\omega_{0}$."
+        },
+        {
+          "label": "C",
+          "text": "Each disk will spin with the same final angular velocity $\\omega_{f}$ where $0 < \\omega_{f} < \\omega_{0}$."
+        },
+        {
+          "label": "D",
+          "text": "Each disk will spin with the same final angular velocity $\\omega_{f}$ where $\\omega_{f} = \\omega_{0}$."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The angular impulse-momentum theorem can be used to analyze this situation. For a given disk\n\n$\\Delta L = \\tau\\Delta t$\n\n$\\Delta L = I\\Delta\\omega$\n\n$I\\Delta\\omega = \\tau\\Delta t$\n\nFor the two-disk system, because each disk has the same rotational inertia and each disk has the same but opposite initial angular velocity, the total angular momentum of the system is zero. Therefore, after the collision takes place, the final angular momentum of the system must be zero. If, after the rotational collision, the two disks remain in contact, the common angular velocity of the system must be zero, because the rotational inertia of the system is nonzero. Therefore, the angular velocity of each disk in the system must also be zero a small amount of time $\\Delta t$ immediately after the collision. Due to Newton’s second law of motion, each disk exerts an equal and opposite torque on the other disk."
+    }
+  ]
+}
