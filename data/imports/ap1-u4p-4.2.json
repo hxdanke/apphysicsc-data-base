@@ -1,0 +1,1471 @@
+{
+  "course": "ap1",
+  "topic": "4.2",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice4.2",
+    "title": "AP Physics 1 — MCQ Practice 4.2 (Scoring Guide)",
+    "file": "808af925-7420-4c8f-9fe9-942b9bb7b3da_23c19c69-e66c-411b-a4a8-2287aaa0d3c0_SG_MCQPractice4.2-20261209-074116-20c63ac4-6854-4102-9e06-079139c537d4.pdf",
+    "pages": 45
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u4_42_pq1.png}\n\nOn a straight horizontal track along which blocks can slide with negligible friction, block 1 slides toward block 2, which is initially at rest. Block 1 collides with an electronic force probe attached to block 2, generating a force vs. time graph and causing block 2 to start sliding. What additional measurements must be made to determine the momentum of block 2 after the collision?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq1.png",
+          "rel": "media/ap1_u4_42_pq1.png",
+          "width": 0.48
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "None"
+        },
+        {
+          "label": "B",
+          "text": "The mass of block 2 only"
+        },
+        {
+          "label": "C",
+          "text": "The post-collision speed of block 2 only"
+        },
+        {
+          "label": "D",
+          "text": "Both the mass and the post-collision speed of block 1"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The force sensor records the force that block 1 exerts on block 2 as a function of time, and the area under that force-versus-time graph is the impulse exerted on block 2. By the impulse-momentum theorem the impulse equals block 2's change in momentum, $\\Delta p=\\int F\\,dt$. Because block 2 is initially at rest, its momentum after the collision is simply equal to that impulse, so no additional measurements of mass or speed are needed."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "A 12 kg box sliding on a horizontal floor has an initial speed of 4.0 m/s. The coefficient of friction between the box and the floor is 0.20. The box moves a distance of 4.0 m in 2.0 s. The magnitude of the change in momentum of the box during this time is most nearly",
+      "choices": [
+        {
+          "label": "A",
+          "text": "12 kg·m/s"
+        },
+        {
+          "label": "B",
+          "text": "48 kg·m/s"
+        },
+        {
+          "label": "C",
+          "text": "60 kg·m/s"
+        },
+        {
+          "label": "D",
+          "text": "96 kg·m/s"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The box covers 4.0 m in 2.0 s, so its average speed is 2.0 m/s. With constant acceleration the final speed is $v_{f}=2v_{\\mathrm{avg}}-v_{0}=2(2.0\\ \\mathrm{m/s})-4.0\\ \\mathrm{m/s}=0$, so the box comes to rest, and the magnitude of the change in momentum is $|\\Delta p|=m|v_{f}-v_{0}|=(12\\ \\mathrm{kg})(4.0\\ \\mathrm{m/s})=48\\ \\mathrm{kg\\cdot m/s}$. The same result follows from the impulse: the friction force is $f=\\mu_{k}mg=(0.20)(12\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}})=24\\ \\mathrm{N}$, and $f\\Delta t=(24\\ \\mathrm{N})(2.0\\ \\mathrm{s})=48\\ \\mathrm{N\\cdot s}$."
+    },
+    {
+      "number": 3,
+      "page": 1,
+      "stem": "A ball of mass 0.4 kg is initially at rest on the ground. It is kicked and leaves the kicker's foot with a speed of 5.0 m/s in a direction $60^{\\circ}$ above the horizontal. The magnitude of the impulse imparted by the ball to the foot is most nearly",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1 N·s"
+        },
+        {
+          "label": "B",
+          "text": "$\\sqrt{3}\\ \\mathrm{N\\cdot s}$"
+        },
+        {
+          "label": "C",
+          "text": "2 N·s"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{2}{\\sqrt{3}}\\ \\mathrm{N\\cdot s}$"
+        },
+        {
+          "label": "E",
+          "text": "4 N·s"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The ball starts from rest, so the impulse the foot exerts on the ball equals the ball's change in momentum: $\\Delta p=mv=(0.4\\ \\mathrm{kg})(5.0\\ \\mathrm{m/s})=2.0\\ \\mathrm{N\\cdot s}$. By Newton's third law the ball exerts an impulse of the same magnitude on the foot, so the impulse imparted by the ball to the foot is also 2 N·s. The $60^{\\circ}$ angle gives the direction of the ball's velocity, but the magnitude of the impulse depends only on the ball's mass and speed, not on the angle."
+    },
+    {
+      "number": 4,
+      "page": 2,
+      "stem": "A force of constant magnitude $F$ and fixed direction acts on an object of mass $m$ that is initially at rest. If the force acts for a time interval $\\Delta t$ over a displacement $\\Delta x$, what is the magnitude of the resultant change in the linear momentum of the object?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F\\Delta t$"
+        },
+        {
+          "label": "B",
+          "text": "$F\\Delta x$"
+        },
+        {
+          "label": "C",
+          "text": "$F\\Delta t/m$"
+        },
+        {
+          "label": "D",
+          "text": "$F\\Delta x/m$"
+        },
+        {
+          "label": "E",
+          "text": "$mF\\Delta t$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The impulse exerted on the object equals its change in momentum, and for a force of constant magnitude and fixed direction the impulse is the force multiplied by the time interval over which it acts: $\\Delta p=F\\Delta t$. The mass of the object and the displacement do not appear in this relation, because the impulse-momentum theorem relates momentum change to the force and the time, not to the distance traveled."
+    },
+    {
+      "number": 5,
+      "page": 2,
+      "stem": "A person applies an impulse of 5.0 kg·m/s to a box in order to set it in motion. If the person is in contact with the box for 0.25 s, what is the average force exerted by the person on the box?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.25 N"
+        },
+        {
+          "label": "B",
+          "text": "2.00 N"
+        },
+        {
+          "label": "C",
+          "text": "12.5 N"
+        },
+        {
+          "label": "D",
+          "text": "20.0 N"
+        },
+        {
+          "label": "E",
+          "text": "200 N"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The impulse delivered to the box equals the average force multiplied by the contact time, $J=F_{\\mathrm{avg}}\\Delta t$, so $F_{\\mathrm{avg}}=J/\\Delta t=(5.0\\ \\mathrm{kg\\cdot m/s})/(0.25\\ \\mathrm{s})=20\\ \\mathrm{N}$."
+    },
+    {
+      "number": 6,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u4_42_pq6.png}\n\nDuring an experiment a student records the net horizontal force exerted on an object moving in a straight line along a horizontal frictionless track. The graph above shows the force as a function of time. Of the following, which is the best approximation of the magnitude of the change in momentum of the object between 0 s and 4 s?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq6.png",
+          "rel": "media/ap1_u4_42_pq6.png",
+          "width": 0.39
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "20 kg·m/s"
+        },
+        {
+          "label": "B",
+          "text": "30 kg·m/s"
+        },
+        {
+          "label": "C",
+          "text": "40 kg·m/s"
+        },
+        {
+          "label": "D",
+          "text": "The magnitude of the change in momentum cannot be determined without knowing the mass of the object."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The change in momentum equals the impulse, which is the area under the force-versus-time graph, so the mass of the object is not needed. From 0 s to about 2 s the force rises roughly linearly from 0 N to about 10 N, giving an area of about $\\frac{1}{2}(10\\ \\mathrm{N})(2\\ \\mathrm{s})=10\\ \\mathrm{N\\cdot s}$. From about 2 s to 4 s the force stays near 10 N, giving an area of about $(10\\ \\mathrm{N})(2\\ \\mathrm{s})=20\\ \\mathrm{N\\cdot s}$. The total area is about 30 N·s, so the magnitude of the change in momentum is about 30 kg·m/s."
+    },
+    {
+      "number": 7,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u4_42_pq7.png}\n\nA student obtains data on the magnitude of force applied to an object as a function of time and displays the data on the graph above.\n\nAnswer the following question for the information and diagram above.\n\nThe increase in the momentum of the object between $t=0\\ \\mathrm{s}$ and $t=4\\ \\mathrm{s}$ is most nearly",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq7.png",
+          "rel": "media/ap1_u4_42_pq7.png",
+          "width": 0.32
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "40 N·s"
+        },
+        {
+          "label": "B",
+          "text": "50 N·s"
+        },
+        {
+          "label": "C",
+          "text": "60 N·s"
+        },
+        {
+          "label": "D",
+          "text": "80 N·s"
+        },
+        {
+          "label": "E",
+          "text": "100 N·s"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The increase in momentum is the impulse, which is the area under the force-versus-time graph. The plotted forces are about 5 N, 9.5 N, 16 N, 21 N and 24.5 N at $t=0\\ \\mathrm{s}$, 1 s, 2 s, 3 s and 4 s. Adding the four trapezoids between the plotted points gives about $\\frac{1}{2}(5+9.5)+\\frac{1}{2}(9.5+16)+\\frac{1}{2}(16+21)+\\frac{1}{2}(21+24.5)\\approx 61\\ \\mathrm{N\\cdot s}$, which is closest to 60 N·s."
+    },
+    {
+      "number": 8,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u4_42_pq8.png}\n\nObjects X and Y are constrained to move along a straight line. The graphs above show the net force exerted along that line on each of the objects as functions of time. Which of the following correctly ranks the change in momentum $\\Delta p$ of the objects?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq8.png",
+          "rel": "media/ap1_u4_42_pq8.png",
+          "width": 0.56
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\Delta p_{X}<\\Delta p_{Y}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\Delta p_{X}=\\Delta p_{Y}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\Delta p_{X}>\\Delta p_{Y}$"
+        },
+        {
+          "label": "D",
+          "text": "The ranking cannot be determined without knowing the masses of the objects."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The change in momentum of each object is the impulse on it, which is the area under its force-versus-time graph. Object X's graph is a triangle with base $t_{0}$ and height $F_{0}$, so its area is $\\frac{1}{2}F_{0}t_{0}$. Object Y's graph is a triangle with height $2F_{0}$ but a base of only $t_{0}/2$, so its area is $\\frac{1}{2}(2F_{0})(t_{0}/2)=\\frac{1}{2}F_{0}t_{0}$. The two areas are equal, so the two impulses are equal and $\\Delta p_{X}=\\Delta p_{Y}$ regardless of the masses of the objects."
+    },
+    {
+      "number": 9,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u4_42_pq9.png}\n\n\\includegraphics[width=0.85\\linewidth]{media/ap1_u4_42_pq9b.png}\n\n\\includegraphics[width=0.85\\linewidth]{media/ap1_u4_42_pq9c.png}\n\nA student performs an experiment in which two blocks, block X of mass 2 kg and block Y of mass 3 kg, are tied together by a rope. The system containing Block X and Block Y is dropped above Earth's surface in the orientation shown in Figure 1. A motion detector below each block collected data that were graphed to show the velocity as a function of time for Blocks X and Y as they fell toward the ground.\n\nThe graphs are shown in Figure 2 and Figure 3, respectively. The positive direction is considered to be down. The change in momentum for the system containing block X and block Y is most nearly",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq9.png",
+          "rel": "media/ap1_u4_42_pq9.png",
+          "width": 0.85
+        },
+        {
+          "file": "ap1_u4_42_pq9b.png",
+          "rel": "media/ap1_u4_42_pq9b.png",
+          "width": 0.85
+        },
+        {
+          "file": "ap1_u4_42_pq9c.png",
+          "rel": "media/ap1_u4_42_pq9c.png",
+          "width": 0.85
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "100 kg·m/s"
+        },
+        {
+          "label": "B",
+          "text": "125 kg·m/s"
+        },
+        {
+          "label": "C",
+          "text": "150 kg·m/s"
+        },
+        {
+          "label": "D",
+          "text": "250 kg·m/s"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Block X and Block Y fall with the same acceleration, so both blocks have the same initial velocity, 0 m/s, and the same final velocity, about 50 m/s, within experimental uncertainty. The center of mass of the system therefore moves with the same velocity as either block, and the change in momentum of the system can be found from the total mass of 5 kg:\n\n$\\Delta\\vec{p}_{\\mathrm{system}}=m_{\\mathrm{system}}\\Delta\\vec{v}=(5\\ \\mathrm{kg})(50\\ \\mathrm{m/s}-0\\ \\mathrm{m/s})=250\\ \\mathrm{kg\\cdot m/s}$\n\nThe change in momentum is 250 kg·m/s in the downward direction."
+    },
+    {
+      "number": 10,
+      "page": 7,
+      "stem": "A 2 kg object travels in the positive direction across a horizontal surface with a constant speed of 10 m/s. A force is exerted on the object for 4 s, and the force increases linearly with respect to time. The table shows data about the magnitude of the applied force exerted on the object at different times. The force is exerted on the object in the opposite direction of the object's displacement. What is the change in momentum of the object?",
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Time (s)",
+          "Magnitude of the Applied Force (N)"
+        ],
+        "rows": [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "2",
+            "2"
+          ],
+          [
+            "4",
+            "4"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "8 N·s in the positive direction"
+        },
+        {
+          "label": "B",
+          "text": "8 N·s in the negative direction"
+        },
+        {
+          "label": "C",
+          "text": "16 N·s in the positive direction"
+        },
+        {
+          "label": "D",
+          "text": "16 N·s in the negative direction"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Although the force increases linearly with time, the change in momentum is given by the right-hand side of $\\Delta\\vec{p}=\\vec{F}\\Delta t$, where $\\vec{F}$ is the average force during the interval. Because the force increases linearly, the average of the values at equal time intervals is $\\frac{0\\ \\mathrm{N}+2\\ \\mathrm{N}+4\\ \\mathrm{N}}{3}=2\\ \\mathrm{N}$.\n\n$\\Delta p=F_{\\mathrm{avg}}\\Delta t=(2\\ \\mathrm{N})(4\\ \\mathrm{s})=8\\ \\mathrm{N\\cdot s}$\n\nThe applied force is exerted in the direction opposite to the object's displacement, so the change in momentum is also in the negative direction: 8 N·s in the negative direction."
+    },
+    {
+      "number": 11,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u4_42_pq11.png}\n\n\\includegraphics[width=0.23\\linewidth]{media/ap1_u4_42_pq11b.png}\n\nA dart of mass $m_{d}$ is launched straight upward toward a block of mass $m_{b}$ that hangs at rest from a string, as shown in Figure 1. Immediately before the dart collides with the block, the dart has a speed $v_{0}$. The dart then collides with and sticks to the block, and the dart-block system travels upward to a height $H$ before the system comes to rest, as shown in Figure 2. What is the change in momentum of the dart-block system immediately before the collision to the instant when the system comes to rest?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq11.png",
+          "rel": "media/ap1_u4_42_pq11.png",
+          "width": 0.22
+        },
+        {
+          "file": "ap1_u4_42_pq11b.png",
+          "rel": "media/ap1_u4_42_pq11b.png",
+          "width": 0.23
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero"
+        },
+        {
+          "label": "B",
+          "text": "$-m_{d}v_{0}$"
+        },
+        {
+          "label": "C",
+          "text": "$-(m_{d}+m_{b})v_{0}$"
+        },
+        {
+          "label": "D",
+          "text": "$-\\frac{1}{2}(m_{d}+m_{b})v_{0}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Immediately before the collision the block is at rest, so the initial momentum of the dart-block system is that of the dart alone, $\\vec{p}_{0}=m_{d}v_{0}$ upward. At the instant the system comes to rest at height $H$ its velocity is zero, so $\\vec{p}_{f}=0$. The change in momentum of the system is therefore\n\n$\\Delta\\vec{p}=\\vec{p}_{f}-\\vec{p}_{0}=0-m_{d}v_{0}=-m_{d}v_{0}$\n\nwhich is option B. The block's mass $m_{b}$ does not enter the result, because the block contributes no momentum before the collision."
+    },
+    {
+      "number": 12,
+      "page": 10,
+      "stem": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u4_42_pq12.png}\n\nTwo identical spaceships are traveling in deep space, far from any planets or stars. The ships travel in the same direction, with the slower one directly behind the faster one. The ships are connected by a cable attached to a spool, so that the part of the cable outside the ships can be made longer or shorter as needed. The cable is used to bring the ships to the same speed for a transfer of cargo. The graph above shows the speed of the two ships during a 10 s interval.\n\nDoes at least one of the ships have its engine turned on during the time interval shown, and what evidence indicates so?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq12.png",
+          "rel": "media/ap1_u4_42_pq12.png",
+          "width": 0.48
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because Ship 2 is speeding up."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the momentum of the two-rocket system increases."
+        },
+        {
+          "label": "C",
+          "text": "Yes, because an engine is needed to keep the system moving."
+        },
+        {
+          "label": "D",
+          "text": "No, because the cable alone could be responsible for making Ship 1 slow down and Ship 2 speed up."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Over the 10 s interval Ship 1 slows from about 8010 m/s to about 8005 m/s while Ship 2 speeds up from about 7990 m/s to about 8005 m/s. Because the ships are identical, the gain in Ship 2's momentum is larger than the loss in Ship 1's momentum, so the total momentum of the two-ship system is not constant but increases. A cable between the two ships is an internal force and cannot change the system's total momentum, so an engine on at least one of the ships must be exerting an external force."
+    },
+    {
+      "number": 13,
+      "page": 11,
+      "stem": "Which of the following graphs best represents the net force $F_{\\mathrm{net}}$ exerted on the two-ship system?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.65\\linewidth]{media/ap1_u4_42_pq13a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.65\\linewidth]{media/ap1_u4_42_pq13b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.65\\linewidth]{media/ap1_u4_42_pq13c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.65\\linewidth]{media/ap1_u4_42_pq13d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The speeds of the two ships change at a steady rate throughout the 10 s interval, so the total momentum of the two-ship system increases at a constant rate. The net force on the system is the rate of change of its momentum, $F_{\\mathrm{net}}=\\Delta p/\\Delta t$, which is therefore constant and positive (pointing in the direction of motion) for the whole interval. The graph in choice C shows a constant positive net force from 0 s to 10 s."
+    },
+    {
+      "number": 14,
+      "page": 12,
+      "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u4_42_pq14.png}\n\nA student conducts an experiment in which an object travels across a horizontal surface while for 2 s a net force is applied to a 2 kg object that initially travels with a speed of 0.5 m/s. Data collected from the experiment are used to create the graph of the magnitude of the applied force exerted on the object as a function of time is shown. All frictional forces are considered to be negligible. Can the student use the graph and the known data to determine the momentum of the object after the force has been applied?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq14.png",
+          "rel": "media/ap1_u4_42_pq14.png",
+          "width": 0.56
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the average force exerted on the object can be used with the time interval of 2 s to determine the change in momentum of the object by using $\\Delta\\vec{p}=\\vec{F}\\Delta t$."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the area bound by the best-fit line and the horizontal axis from 0 s to 2 s can be used to determine the change in momentum of the object."
+        },
+        {
+          "label": "C",
+          "text": "No, because the data is too scattered to determine the average force that is exerted on the object."
+        },
+        {
+          "label": "D",
+          "text": "No, because the student needs to know the direction that the force is applied to the object because the applied force will be in the same direction as the change in momentum of the object."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The change in momentum has a direction because it is a vector quantity, and the graph shows only the magnitude of the applied force. Because the direction of the force is not known, the direction of the change in momentum is not known, and the student cannot use the data to determine the final momentum of the object, even though the magnitude of the impulse could be found from the area under the graph."
+    },
+    {
+      "number": 15,
+      "page": 13,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u4_42_pq15.png}\n\nA 0.050 kg tennis ball is moving to the left at 10 m/s when it is hit by a tennis racket that is moving to the right. The magnitude of the force exerted on the ball by the racket as a function of time is shown in the figure above. What is the speed of the ball after the collision with the racket?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq15.png",
+          "rel": "media/ap1_u4_42_pq15.png",
+          "width": 0.45
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "30 m/s"
+        },
+        {
+          "label": "B",
+          "text": "50 m/s"
+        },
+        {
+          "label": "C",
+          "text": "70 m/s"
+        },
+        {
+          "label": "D",
+          "text": "90 m/s"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Taking the direction to the right as positive, the ball's initial momentum is $p_{0}=(0.050\\ \\mathrm{kg})(-10\\ \\mathrm{m/s})=-0.50\\ \\mathrm{kg\\cdot m/s}$. The impulse exerted by the racket is the area under the force-versus-time graph, a triangle with base 8 ms and height 500 N:\n\n$J=\\frac{1}{2}(500\\ \\mathrm{N})(0.008\\ \\mathrm{s})=2.0\\ \\mathrm{N\\cdot s}$\n\nwhich points to the right, so $p_{f}=p_{0}+J=-0.50\\ \\mathrm{kg\\cdot m/s}+2.0\\ \\mathrm{kg\\cdot m/s}=+1.5\\ \\mathrm{kg\\cdot m/s}$. The speed after the collision is then $v_{f}=(1.5\\ \\mathrm{kg\\cdot m/s})/(0.050\\ \\mathrm{kg})=30\\ \\mathrm{m/s}$."
+    },
+    {
+      "number": 16,
+      "page": 14,
+      "stem": "\\includegraphics[width=0.66\\linewidth]{media/ap1_u4_42_pq16.png}\n\nAn object of mass 2 kg collides with an object of mass 1 kg that is at rest, as shown in the figure. A graph of the force as a function of time that the 1 kg object exerts on the 2 kg object is shown.\n\n\\includegraphics[width=0.52\\linewidth]{media/ap1_u4_42_pq16b.png}\n\nAfter the collision, the 2 kg object has a speed of 2 m/s, and the 1 kg object has a speed of 8 m/s. A student must determine the initial speed $v_{0}$ of the 2 kg object. Which of the following options shows the correct substitutions into the equation $\\Delta\\vec{p}=\\vec{F}\\Delta t$ so that the initial speed of the unknown object can be determined?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq16.png",
+          "rel": "media/ap1_u4_42_pq16.png",
+          "width": 0.66
+        },
+        {
+          "file": "ap1_u4_42_pq16b.png",
+          "rel": "media/ap1_u4_42_pq16b.png",
+          "width": 0.52
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$(2\\ \\mathrm{kg})(2\\ \\mathrm{m/s}-v_{0})=(8000\\ \\mathrm{N})(0.00125\\ \\mathrm{s})$, because the maximum force exerted on the 2 kg object must be considered."
+        },
+        {
+          "label": "B",
+          "text": "$(2\\ \\mathrm{kg})(2\\ \\mathrm{m/s}-v_{0})=\\frac{1}{2}(8000\\ \\mathrm{N})(0.00125\\ \\mathrm{s})$, because the average force exerted on the 2 kg object must be considered."
+        },
+        {
+          "label": "C",
+          "text": "$(2\\ \\mathrm{kg}-1\\ \\mathrm{kg})(2\\ \\mathrm{m/s}-v_{0})=(8000\\ \\mathrm{N})(0.00125\\ \\mathrm{s})$, because the difference in mass and the maximum force exerted on the 2 kg object must be considered."
+        },
+        {
+          "label": "D",
+          "text": "$(2\\ \\mathrm{kg}-1\\ \\mathrm{kg})(2\\ \\mathrm{m/s}-v_{0})=\\frac{1}{2}(8000\\ \\mathrm{N})(0.00125\\ \\mathrm{s})$, because the difference in mass and the average force exerted on the 2 kg object must be considered."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. On the left-hand side of $\\Delta\\vec{p}=\\vec{F}\\Delta t$ only the 2 kg object is considered, and its change in momentum is $m(v_{f}-v_{0})$ with $v_{f}=2\\ \\mathrm{m/s}$. On the right-hand side the force changes linearly with time, so the impulse is the average force multiplied by the time interval; the triangular force-versus-time graph has a maximum of 8000 N, giving an average of 4000 N, and the base is 0.00125 s. The correct substitution is therefore $(2\\ \\mathrm{kg})(2\\ \\mathrm{m/s}-v_{0})=\\frac{1}{2}(8000\\ \\mathrm{N})(0.00125\\ \\mathrm{s})$, which is choice B."
+    },
+    {
+      "number": 17,
+      "page": 15,
+      "stem": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u4_42_pq17.png}\n\n\\includegraphics[width=0.55\\linewidth]{media/ap1_u4_42_pq17b.png}\n\nA force probe is used to push a box across a smooth surface, as shown in the figure. Frictional forces are considered to be negligible. The force probe collects data about the force exerted on the box as a function of time. The data are used to create the graph that is shown. During which time interval does the box experience the greatest change in its momentum?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq17.png",
+          "rel": "media/ap1_u4_42_pq17.png",
+          "width": 0.48
+        },
+        {
+          "file": "ap1_u4_42_pq17b.png",
+          "rel": "media/ap1_u4_42_pq17b.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0 s to 2 s"
+        },
+        {
+          "label": "B",
+          "text": "2 s to 4 s"
+        },
+        {
+          "label": "C",
+          "text": "4 s to 6 s"
+        },
+        {
+          "label": "D",
+          "text": "The change in momentum is the same for each interval of time."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The change in momentum during a time interval is the impulse, which is the area bounded by the force curve and the horizontal axis for that interval. From 0 s to 2 s the force rises from 5 N to 20 N, giving an area of about 25 N·s; from 2 s to 4 s the force is a constant 20 N, giving an area of about 40 N·s; and from 4 s to 6 s the force rises from 20 N to 25 N, giving an area of about 45 N·s. The area under the curve, and therefore the change in momentum, is greatest between 4 s and 6 s."
+    },
+    {
+      "number": 18,
+      "page": 16,
+      "stem": "\\includegraphics[width=0.61\\linewidth]{media/ap1_u4_42_pq18.png}\n\nA 2 kg object travels across a horizontal surface with a constant speed of 6 m/s. An applied force that increases with time is then exerted on the object. A graph of the force exerted on the object as a function of time is shown. The applied force is in the direction of the object's displacement. All frictional forces are considered to be negligible. What is the object's speed after the force has been applied for 4 s?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq18.png",
+          "rel": "media/ap1_u4_42_pq18.png",
+          "width": 0.61
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "16 m/s"
+        },
+        {
+          "label": "B",
+          "text": "22 m/s"
+        },
+        {
+          "label": "C",
+          "text": "32 m/s"
+        },
+        {
+          "label": "D",
+          "text": "44 m/s"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The area bound by the curve and the horizontal axis from 0 s to 4 s is the change in momentum of the object. The area is a triangle with base 4 s and height 16 N:\n\n$\\Delta p=\\frac{1}{2}bh=\\frac{1}{2}(4\\ \\mathrm{s})(16\\ \\mathrm{N})=32\\ \\mathrm{N\\cdot s}$\n\nThe final momentum is $p_{f}=\\Delta p+p_{0}=\\Delta p+mv_{0}=32\\ \\mathrm{N\\cdot s}+(2\\ \\mathrm{kg})(6\\ \\mathrm{m/s})=44\\ \\mathrm{kg\\cdot m/s}$, so $v_{f}=p_{f}/m=(44\\ \\mathrm{kg\\cdot m/s})/(2\\ \\mathrm{kg})=22\\ \\mathrm{m/s}$."
+    },
+    {
+      "number": 19,
+      "page": 18,
+      "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u4_42_pq19.png}\n\n\\includegraphics[width=0.50\\linewidth]{media/ap1_u4_42_pq19b.png}\n\nTwo identical spheres of known mass $M$ are attached to opposite ends of a rod of negligible mass. The mass-rod-mass system is spun in the vertical plane and then released so the system falls downward as it rotates, as shown in the figure. Data are collected and shown in the graph of the vertical velocity, $v$, of the two spheres as a function of time $t$. The positive direction is considered to be downward. A student uses the graph to make three claims.\n\nClaim 1: Change in linear momentum of the center of mass of the system from 0.0 s to 0.5 s can be determined.\n\nClaim 2: The average applied force exerted on the center of mass of the system from 0.0 s to 0.5 s can be determined.\n\nClaim 3: The change in the kinetic energy of the system from 0.0 s to 0.5 s can be determined.\n\nWhich of the student's claims are correct?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq19.png",
+          "rel": "media/ap1_u4_42_pq19.png",
+          "width": 0.24
+        },
+        {
+          "file": "ap1_u4_42_pq19b.png",
+          "rel": "media/ap1_u4_42_pq19b.png",
+          "width": 0.5
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Claim 1 and claim 2 only"
+        },
+        {
+          "label": "B",
+          "text": "Claim 1 and claim 3 only"
+        },
+        {
+          "label": "C",
+          "text": "Claim 2 and claim 3 only"
+        },
+        {
+          "label": "D",
+          "text": "Claim 1, claim 2, and claim 3"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The mass of each sphere is known, so the mass of the system is known. A best-fit line drawn through the data gives the velocity of the center of mass of the system as a function of time, and its slope is $\\Delta v/\\Delta t$. For claim 1, $\\Delta\\vec{p}=m\\Delta\\vec{v}$, so the change in momentum follows from the known mass and the change in velocity read from the graph. For claim 2, $\\vec{F}_{\\mathrm{avg}}=\\Delta\\vec{p}/\\Delta t$, so the average force follows as well. For claim 3, $\\Delta K=\\frac{1}{2}m\\Delta(v^{2})$, and both the initial and the final speeds can be read from the graph, so the change in kinetic energy follows too. All three claims are therefore correct."
+    },
+    {
+      "number": 20,
+      "page": 19,
+      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u4_42_pq20.png}\n\n\\includegraphics[width=0.46\\linewidth]{media/ap1_u4_42_pq20b.png}\n\nA cart of known mass moves with known speed along a level, frictionless track, as shown in the figure above. The cart hits a force sensor and rebounds. The force sensor measures the force exerted on the cart as a function of time and as a function of the position of the cart. The results will be graphed on the axes shown. Which of the two graphs can be used to determine the cart's speed after it rebounds?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq20.png",
+          "rel": "media/ap1_u4_42_pq20.png",
+          "width": 0.47
+        },
+        {
+          "file": "ap1_u4_42_pq20b.png",
+          "rel": "media/ap1_u4_42_pq20b.png",
+          "width": 0.46
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Only graph 1; graph 2 will have no information useful for finding the speed."
+        },
+        {
+          "label": "B",
+          "text": "Only graph 2; graph 1 will have no information useful for finding the speed."
+        },
+        {
+          "label": "C",
+          "text": "Either graph 1 or graph 2 can be used."
+        },
+        {
+          "label": "D",
+          "text": "Neither graph alone is sufficient; both graph 1 and graph 2 are needed."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Either graph can be used. The area under the force-versus-time graph (graph 1) is the impulse exerted on the cart, and because the cart's mass is known the impulse gives the change in momentum, $\\Delta p=m\\Delta v$; combined with the known initial speed this gives the speed after the rebound, including its direction. The area under the force-versus-position graph (graph 2) is the work done on the cart, which equals its change in kinetic energy, and the known mass and initial speed again give the final speed. Neither graph needs the other, so either one can be used."
+    },
+    {
+      "number": 21,
+      "page": 20,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u4_42_pq21.png}\n\nA stationary cart attached to a force gauge is on a straight, horizontal, frictionless track. A student uses the force gauge to move the cart, and the gauge produces the graph of force as a function of time shown above. How does the momentum of the cart change during the time interval 0 s to 20 s?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq21.png",
+          "rel": "media/ap1_u4_42_pq21.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The momentum increases in magnitude during the entire time interval."
+        },
+        {
+          "label": "B",
+          "text": "The momentum decreases in magnitude during the entire time interval."
+        },
+        {
+          "label": "C",
+          "text": "The momentum increases in magnitude at first, then decreases and reverses direction."
+        },
+        {
+          "label": "D",
+          "text": "The momentum increases in magnitude at first, then decreases without reversing direction."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The area bounded by the force curve and the horizontal axis over an interval is the impulse on the cart and therefore its change in momentum. From 0 s to approximately 15 s the area is positive, so, because the cart starts from rest, its momentum increases from zero: $4\\ \\mathrm{N}\\times 15\\ \\mathrm{s}=60\\ \\mathrm{N\\cdot s}$. From 15 s to 20 s the area is negative, which reduces the momentum and makes it decrease in magnitude: $-8\\ \\mathrm{N}\\times 5\\ \\mathrm{s}=-40\\ \\mathrm{N\\cdot s}$. At 20 s the momentum is $60\\ \\mathrm{N\\cdot s}-40\\ \\mathrm{N\\cdot s}=+20\\ \\mathrm{N\\cdot s}$, still in the original positive direction, so the momentum increases in magnitude at first and then decreases without ever reversing direction."
+    },
+    {
+      "number": 22,
+      "page": 21,
+      "stem": "Ball X of mass 1.0 kg and ball Y of mass 0.5 kg travel toward each other on a horizontal surface. Both balls travel with a constant speed of 5 m/s until they collide. During the collision, ball Y exerts an average force with a magnitude of 40 N for $\\frac{1}{6}$ s on ball X. Which of the following best predicts ball Y's momentum after the collision?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Ball Y will travel at a speed less than 5 m/s in the same direction of travel as before the collision."
+        },
+        {
+          "label": "B",
+          "text": "Ball Y will travel at a speed less than 5 m/s in the opposite direction of travel as before the collision."
+        },
+        {
+          "label": "C",
+          "text": "Ball Y will travel at a speed greater than 5 m/s in the opposite direction of travel as before the collision."
+        },
+        {
+          "label": "D",
+          "text": "Ball Y's motion cannot be predicted because the impulse on it is not known."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The impulse on ball Y can be determined because ball X exerts the same force on ball Y for a time of $\\frac{1}{6}$ s. The impulse on ball Y is as follows.\n\n$\\Delta\\vec{p} = \\vec{F}\\Delta t$\n\n$\\Delta p = F_{\\mathrm{avg}}\\Delta t$\n\n$\\Delta p = (40\\ \\mathrm{N})\\left(\\frac{1}{6}\\ \\mathrm{s}\\right)$\n\n$\\Delta p \\approx 6.7\\ \\mathrm{N\\cdot s}$\n\nThis impulse will be in the opposite direction as the original direction of ball Y's initial momentum immediately before the collision.\n\n$\\vec{p} = m\\vec{v}$\n\n$p = (0.5\\ \\mathrm{kg})(5\\ \\mathrm{m/s})$\n\n$p = 2.5\\ \\mathrm{kg\\cdot m/s}$\n\nWhen considering the change in momentum for ball Y, the final momentum of the ball can be determined as follows.\n\n$\\Delta\\vec{p} = \\vec{p}_{f} - \\vec{p}_{0}$\n\n$\\vec{p}_{f} = \\Delta\\vec{p} + \\vec{p}_{0}$\n\n$\\vec{p}_{f} = -6.7\\ \\mathrm{kg\\cdot m/s} + 2.5\\ \\mathrm{kg\\cdot m/s}$\n\n$\\vec{p}_{f} = -4.2\\ \\mathrm{kg\\cdot m/s}$\n\nThe final momentum of ball Y is in the opposite direction as the initial momentum. Furthermore, the magnitude of the final momentum of ball Y after the collision is larger than the initial momentum of ball Y before the collision. Since the mass of ball Y remained constant during the collision, ball Y will have a larger speed after the collision than before the collision."
+    },
+    {
+      "number": 23,
+      "page": 22,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u4_42_pq23.png}\n\nAn object is initially at rest. A varying force is applied to the object as shown in the graph. Which of the following correctly explains the momentum of the object at time $t = 7$ s?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq23.png",
+          "rel": "media/ap1_u4_42_pq23.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The final momentum of the object is negative because the slope of the graph is negative the entire time from $t = 0$ s to $t = 7$ s."
+        },
+        {
+          "label": "B",
+          "text": "The final momentum of the object is positive because the maximum magnitude of the force in the positive direction is twice the maximum magnitude of the force in the negative direction."
+        },
+        {
+          "label": "C",
+          "text": "The final momentum of the object is negative because the magnitude of the area bounded by the graph and the horizontal axis is less from $t = 0$ s to $t = 2$ s than from $t = 2$ s to $t = 7$ s."
+        },
+        {
+          "label": "D",
+          "text": "The final momentum of the object is positive because the average magnitude of the force is higher from $t = 0$ s to $t = 2$ s than the average magnitude of the force from $t = 2$ s to $t = 7$ s."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The area between the graph of force as a function of time and the horizontal axis is equal to the change in momentum of the object. The area under the curve between 2 and 5 seconds is greater than the area between zero and 2 seconds, so the net change in momentum is negative."
+    },
+    {
+      "number": 24,
+      "page": 23,
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Scenario Number",
+          "Final Velocity of Cart X",
+          "Final Velocity of Cart Y"
+        ],
+        "rows": [
+          [
+            "1",
+            "0",
+            "$v_{Y1}$"
+          ],
+          [
+            "2",
+            "$v_{X2}$",
+            "$v_{Y2}$"
+          ],
+          [
+            "3",
+            "$-v_{X3}$",
+            "$v_{Y3}$"
+          ]
+        ]
+      },
+      "stem": "Cart X of mass $m_{0}$ travels along a horizontal surface with a constant speed in the positive horizontal direction. Cart X then collides with cart Y of mass $M_{0}$, which was initially at rest. After the collision, cart Y has a positive velocity. Immediately after the collision, cart X and cart Y could have one of three final velocities that are indicated in the table. In all scenarios, the total momentum of the two-cart system is the same before and after the collision.\n\n\\includegraphics[width=0.50\\linewidth]{media/ap1_u4_42_pq24.png}\n\nAssume that the collision in each scenario is elastic. A graph of the magnitude of the force exerted on Cart Y as a function of time for scenario 1 is shown. During which interval of time does the magnitude of the momentum of Cart Y change the most?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq24.png",
+          "rel": "media/ap1_u4_42_pq24.png",
+          "width": 0.5
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0. s to 0.002 s"
+        },
+        {
+          "label": "B",
+          "text": "0.004 s to 0.006 s"
+        },
+        {
+          "label": "C",
+          "text": "0.008 s to 0.010 s"
+        },
+        {
+          "label": "D",
+          "text": "The change in momentum is the same for each time interval listed."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. When provided a graph of the force exerted on an object as a function of time, the change in the momentum of the object can be calculated by determining the area bound by the curve and the horizontal axis for the time interval under consideration. From 0.004 s to 0.006 s, one can determine that the greatest area is bound by the curve and the horizontal axis for this interval of time. Therefore, the momentum of the cart changes the most in this time interval."
+    },
+    {
+      "number": 25,
+      "page": 24,
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Scenario Number",
+          "Final Velocity of Cart X",
+          "Final Velocity of Cart Y"
+        ],
+        "rows": [
+          [
+            "1",
+            "0",
+            "$v_{Y1}$"
+          ],
+          [
+            "2",
+            "$v_{X2}$",
+            "$v_{Y2}$"
+          ],
+          [
+            "3",
+            "$-v_{X3}$",
+            "$v_{Y3}$"
+          ]
+        ]
+      },
+      "stem": "Cart X of mass $m_{0}$ travels along a horizontal surface with a constant speed in the positive horizontal direction. Cart X then collides with cart Y of mass $M_{0}$, which was initially at rest. After the collision, cart Y has a positive velocity. Immediately after the collision, cart X and cart Y could have one of three final velocities that are indicated in the table. In all scenarios, the total momentum of the two-cart system is the same before and after the collision.\n\nAssume that the collision in each scenario is elastic. How does the magnitude of the change in the momentum $\\Delta p$ of Object Y compare for each scenario?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\Delta p_{1} > \\Delta p_{2} > \\Delta p_{3}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\Delta p_{1} > \\Delta p_{3} > \\Delta p_{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\Delta p_{3} > \\Delta p_{2} > \\Delta p_{1}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\Delta p_{3} > \\Delta p_{1} > \\Delta p_{2}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. In scenario 3, Cart X travels in the positive direction before the collision and rebounds in the negative direction. There are no external horizontal forces exerted on the system, so the momentum of the system must be the same immediately before and after the collision. In this scenario, Cart X has a negative momentum immediately after the collision, which is not the case in the other scenarios. In order for the conservation of momentum to be conserved, Cart Y must have a greater positive momentum than in any of the other scenarios to offset the negative momentum gained by Cart X. In scenario 1, Cart X comes to rest immediately after the collision, which means that this cart does not have a momentum. Therefore, Cart Y must have all of the original momentum of the system. This will be the second largest change in momentum for Cart Y. In scenario 2, both carts travel in the positive direction immediately after the collision. That means that Cart X lost some of its original momentum and transferred it to Cart Y. However, Cart Y does not gain the full momentum of the system as is the case for scenario 2."
+    },
+    {
+      "number": 26,
+      "page": 25,
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Velocity of X before (m/s)",
+          "Velocity of Y before (m/s)",
+          "Velocity of X after (m/s)",
+          "Velocity of Y after (m/s)"
+        ],
+        "rows": [
+          [
+            "$4v_{0}$",
+            "$-v_{0}$",
+            "$\\frac{2v_{0}}{3}$",
+            "$\\frac{2v_{0}}{3}$"
+          ]
+        ]
+      },
+      "stem": "Object X of mass $M$ travels toward object Y of mass $2M$ in such a way that they collide. The table contains data about the velocities of object X and object Y immediately before the collision and immediately after the collision. What are the change in momentum of the two-object system and the change in momentum of each object from immediately before the collision to immediately after the collision?",
+      "choice_layout": "table",
+      "table_headers": [
+        "Change in Momentum of the System",
+        "Change in Momentum of Object X",
+        "Change in Momentum of Object Y"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero",
+          "text2": "$-\\frac{10Mv_{0}}{3}$",
+          "text3": "$\\frac{10Mv_{0}}{3}$"
+        },
+        {
+          "label": "B",
+          "text": "Zero",
+          "text2": "$\\frac{10Mv_{0}}{3}$",
+          "text3": "$-\\frac{10Mv_{0}}{3}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{20Mv_{0}}{3}$",
+          "text2": "$-\\frac{10Mv_{0}}{3}$",
+          "text3": "$\\frac{10Mv_{0}}{3}$"
+        },
+        {
+          "label": "D",
+          "text": "Zero",
+          "text2": "Zero",
+          "text3": "Zero"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The momentum of object X before the collision can be determined as follows.\n\n$\\vec{p} = m\\vec{v}$\n\n$\\vec{p} = M(4v_{0})$\n\n$\\vec{p} = 4Mv_{0}$\n\nThe momentum of object X after the collision can be determined as follows.\n\n$\\vec{p} = m\\vec{v}$\n\n$\\vec{p} = M\\left(\\frac{2v_{0}}{3}\\right)$\n\n$\\vec{p} = \\frac{2Mv_{0}}{3}$\n\nThe change in the momentum of object X from immediately before the collision to immediately after the collision can be determined as follows.\n\n$\\Delta\\vec{p} = \\vec{p}_{f} - \\vec{p}_{0}$\n\n$\\Delta\\vec{p} = \\frac{2Mv_{0}}{3} - 4Mv_{0}$\n\n$\\Delta\\vec{p} = \\frac{2Mv_{0}}{3} - \\frac{12Mv_{0}}{3}$\n\n$\\Delta\\vec{p} = -\\frac{10Mv_{0}}{3}$\n\nThe momentum of object Y before the collision can be determined as follows.\n\n$\\vec{p} = m\\vec{v}$\n\n$\\vec{p} = 2M(-v_{0})$\n\n$\\vec{p} = -2Mv_{0}$\n\nThe momentum of object Y after the collision can be determined as follows.\n\n$\\vec{p} = m\\vec{v}$\n\n$\\vec{p} = 2M\\left(\\frac{2v_{0}}{3}\\right)$\n\n$\\vec{p} = \\frac{4Mv_{0}}{3}$\n\nThe change in the momentum of object Y from immediately before the collision to immediately after the collision can be determined as follows.\n\n$\\Delta\\vec{p} = \\vec{p}_{f} - \\vec{p}_{0}$\n\n$\\Delta\\vec{p} = \\frac{4Mv_{0}}{3} + 2Mv_{0}$\n\n$\\Delta\\vec{p} = \\frac{2Mv_{0}}{3} + \\frac{6Mv_{0}}{3}$\n\n$\\Delta\\vec{p} = \\frac{10Mv_{0}}{3}$\n\nThe change in the momentum of object X is the negative of the change in momentum of object Y. Therefore, the momentum of the system did not change during the collision."
+    },
+    {
+      "number": 27,
+      "page": 28,
+      "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u4_42_pq27.png}\n\nA system consists of two spheres, of mass $m$ and $2m$, connected by a rod of negligible mass, as shown above. The system is held at its center of mass with the rod horizontal and released from rest near Earth's surface at time $t = 0$.\n\n\\includegraphics[width=0.58\\linewidth]{media/ap1_u4_42_pq27b.png}\n\nThe graph above shows the rate of change of linear momentum of the sphere of mass $m$ as a function of time. What is the linear momentum of the two-sphere system at time $t = 3.0$ s?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq27.png",
+          "rel": "media/ap1_u4_42_pq27.png",
+          "width": 0.27
+        },
+        {
+          "file": "ap1_u4_42_pq27b.png",
+          "rel": "media/ap1_u4_42_pq27b.png",
+          "width": 0.58
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "5 kg⋅m/s"
+        },
+        {
+          "label": "B",
+          "text": "15 kg⋅m/s"
+        },
+        {
+          "label": "C",
+          "text": "45 kg⋅m/s"
+        },
+        {
+          "label": "D",
+          "text": "60 kg⋅m/s"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The rate of change of the linear momentum of a sphere equals the net force exerted on it, so the graph shows that the net force on the sphere of mass $m$ is a constant 5 N. Because the system is held at its center of mass and released from rest with the rod horizontal, the two weights produce zero net torque about the center of mass, so the rod does not rotate and both spheres fall freely with acceleration $g$. The sphere of mass $2m$ therefore experiences twice the net force of the sphere of mass $m$, and the rate of change of the momentum of the whole system is constant:\n\n$\\frac{\\Delta p_{\\mathrm{sys}}}{\\Delta t} = 5\\ \\mathrm{N} + 2(5\\ \\mathrm{N}) = 15\\ \\mathrm{N}$\n\nThe system starts from rest, so its momentum at $t = 3.0$ s is the impulse exerted on it:\n\n$p_{\\mathrm{sys}} = (15\\ \\mathrm{N})(3.0\\ \\mathrm{s}) = 45\\ \\mathrm{kg\\cdot m/s}$"
+    },
+    {
+      "number": 28,
+      "page": 28,
+      "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u4_42_pq28.png}\n\nA block of mass 3 kg slides along a horizontal surface that has negligible friction except for one section, as shown above. The block arrives at the rough section with a speed of 5 m/s and leaves it 0.5 s later with a speed of 3 m/s.\n\nWhat is the magnitude of the average frictional force exerted on the block by the rough section of the surface?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq28.png",
+          "rel": "media/ap1_u4_42_pq28.png",
+          "width": 0.53
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "30 N"
+        },
+        {
+          "label": "B",
+          "text": "12 N"
+        },
+        {
+          "label": "C",
+          "text": "4.5 N"
+        },
+        {
+          "label": "D",
+          "text": "4 N"
+        },
+        {
+          "label": "E",
+          "text": "3 N"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Friction is the only horizontal force exerted on the block while it crosses the rough section, so the impulse of that force equals the change in the momentum of the block:\n\n$\\Delta p = m\\Delta v = (3\\ \\mathrm{kg})(3\\ \\mathrm{m/s} - 5\\ \\mathrm{m/s}) = -6\\ \\mathrm{kg\\cdot m/s}$\n\n$\\Delta p = F_{\\mathrm{avg}}\\Delta t$\n\n$F_{\\mathrm{avg}} = \\frac{\\Delta p}{\\Delta t} = \\frac{-6\\ \\mathrm{kg\\cdot m/s}}{0.5\\ \\mathrm{s}} = -12\\ \\mathrm{N}$\n\nThe negative sign only means that the force points opposite to the motion of the block, so the magnitude of the average frictional force is 12 N."
+    },
+    {
+      "number": 29,
+      "page": 29,
+      "stem": "A student drops an object from rest above a force plate that records information about the force exerted on the object as a function of time during the time interval in which the object is in contact with the force plate. Which of the following measurements should the student take, in addition to the measurements from the force plate, to determine the change in momentum of the object from immediately before the collision to immediately after the collision?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The mass of the object"
+        },
+        {
+          "label": "B",
+          "text": "The final speed of the object"
+        },
+        {
+          "label": "C",
+          "text": "The distance fallen by the object"
+        },
+        {
+          "label": "D",
+          "text": "The student has enough information to make the determination."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. To determine the change in momentum of an object, the equation $\\Delta\\vec{p} = \\vec{F}\\Delta t$ should be used. This can be expressed as $m(v - v_{0}) = \\vec{F}\\Delta t$. The force plate collects information about the force exerted on the object as a function of time during the time interval in which the object is in contact with the force plate. The student can take the data and create a force versus time graph to make the determination."
+    },
+    {
+      "number": 30,
+      "page": 30,
+      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u4_42_pq30.png}\n\nA student plans to conduct an experiment in which the momentum of a two-object system can be determined immediately before and after a collision takes place. The student slides block X at an unknown constant speed toward an identical block, block Y, that is initially at rest, as shown in the figure. There is negligible friction between the blocks and the surface.\n\n\\includegraphics[width=0.49\\linewidth]{media/ap1_u4_42_pq30b.png}\n\nThe student conducts a second experiment in which the magnitude of the force exerted on block X from block Y is measured over the time in which the collision takes place. A graph of the force as a function of time is shown. In a third experiment, the student creates a collision such that the force exerted on block X from block Y is constant for 0.020 s. Which of the following constant forces, if exerted on block X from block Y, would produce the same change in momentum as is shown by the graph?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq30.png",
+          "rel": "media/ap1_u4_42_pq30.png",
+          "width": 0.4
+        },
+        {
+          "file": "ap1_u4_42_pq30b.png",
+          "rel": "media/ap1_u4_42_pq30b.png",
+          "width": 0.49
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "100 N"
+        },
+        {
+          "label": "B",
+          "text": "200 N"
+        },
+        {
+          "label": "C",
+          "text": "400 N"
+        },
+        {
+          "label": "D",
+          "text": "800 N"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The student must first use the graph to determine the magnitude of the change in momentum of block X during the collision. This can be determined by calculating the area bounded by the curve and the horizontal axis for the entire interval of time:\n\n$A = \\frac{1}{2}bh$\n\n$A = \\frac{1}{2}(0.01\\ \\mathrm{s})(800\\ \\mathrm{N})$\n\n$A = 4\\ \\mathrm{N\\cdot s}$\n\nTherefore, the change in momentum for block X in the second experiment is 4 kg⋅m/s. In the third experiment, the time in which the constant force is exerted is 0.02 s. Therefore, the student can use the relationship between impulse and the change in momentum to determine the average force exerted on block X from block Y in the third experiment:\n\n$\\Delta\\vec{p} = \\vec{F}\\Delta t$\n\n$\\frac{\\Delta\\vec{p}}{\\Delta t} = \\vec{F}$\n\n$\\frac{4\\ \\mathrm{N\\cdot s}}{0.02\\ \\mathrm{s}} = \\vec{F}$\n\n$|\\vec{F}| = 200\\ \\mathrm{N}$"
+    },
+    {
+      "number": 31,
+      "page": 32,
+      "stem": "\\includegraphics[width=0.57\\linewidth]{media/ap1_u4_42_pq31.png}\n\nUsing a force probe, a student generates the graph above of the force exerted on a small wagon as a function of time. The wagon starts from rest and rolls with negligible friction in the axles. Which of the following graphs best represents the wagon's momentum as a function of time?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq31.png",
+          "rel": "media/ap1_u4_42_pq31.png",
+          "width": 0.57
+        },
+        {
+          "file": "ap1_u4_42_pq31a.png",
+          "rel": "media/ap1_u4_42_pq31a.png",
+          "width": 0.35
+        },
+        {
+          "file": "ap1_u4_42_pq31b.png",
+          "rel": "media/ap1_u4_42_pq31b.png",
+          "width": 0.34
+        },
+        {
+          "file": "ap1_u4_42_pq31c.png",
+          "rel": "media/ap1_u4_42_pq31c.png",
+          "width": 0.35
+        },
+        {
+          "file": "ap1_u4_42_pq31d.png",
+          "rel": "media/ap1_u4_42_pq31d.png",
+          "width": 0.35
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u4_42_pq31a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u4_42_pq31b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u4_42_pq31c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u4_42_pq31d.png}"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The momentum of the wagon at any time is the impulse accumulated since it started from rest, that is, the area bounded by the force graph and the horizontal axis from $0$ to $t$:\n\n$p(t) = \\int_{0}^{t} F\\,dt'$\n\nThe force is positive for the whole interval, so the momentum can only increase, which rules out any graph in which the momentum is constant or drops back to zero. The force is small at first and becomes large near $t = 6$ s, so the momentum must grow slowly at first and faster later: the area built up by $t = 2$ s is only about one-sixth of the total area, by $t = 4$ s about half of it. Only graph D shows a momentum that rises monotonically with a steadily increasing slope, so it is the best representation of the wagon's momentum."
+    },
+    {
+      "number": 32,
+      "page": 34,
+      "stem": "A student must conduct an experiment in which a block is pulled across a horizontal surface by a spring scale so that a nonzero change in momentum of the block can be determined for a specific time interval. The student also has access to measuring tools that are found in a typical physics laboratory. Which of the following experiments could the student conduct to determine the change in momentum of the cart? Select two answers.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Attach the spring scale to the block, and pull the block at a constant speed as it travels across the horizontal surface. Record the force that the spring scale exerts on the block. Use a stopwatch to determine the time that the block is in motion."
+        },
+        {
+          "label": "B",
+          "text": "Attach the spring scale to the block, and pull the block so that its speed increases as it travels across the horizontal surface. Record the force that the spring scale exerts on the block. Use a stopwatch to determine the time that the block is in motion."
+        },
+        {
+          "label": "C",
+          "text": "Attach the spring scale to the block, and pull the block so that its speed increases as it travels across the horizontal surface. Use the motion detector to record the speed of the block at the beginning of the time interval and at the end of the time interval. Use a mass balance to measure the mass of the block."
+        },
+        {
+          "label": "D",
+          "text": "Attach the spring scale to the block, and pull the block so that its speed increases as it travels across the horizontal surface. Use the motion detector to record the speed of the block at the beginning of the time interval and at the end of the time interval. Use a meterstick to measure the distance traveled by the block in the given time interval."
+        }
+      ],
+      "answer": "B, C",
+      "solution": "Correct. To determine the change in momentum of the block, one must use the equation $\\Delta\\vec{p} = \\vec{F}\\Delta t$. This can be expressed as $m(v - v_{0}) = \\vec{F}\\Delta t$. The spring scale provides information about the net force exerted on the block, and the stopwatch provides information about the time interval under consideration. (Option B)\n\nThe change in momentum can also be found from $\\Delta\\vec{p} = m\\Delta\\vec{v}$, which can be expressed as $m(v - v_{0}) = \\vec{F}\\Delta t$. The motion sensor provides information about the block's initial speed and final speed at both instants in time, and the balance provides information about the mass of the object. (Option C)\n\nOption A fails because the net force on a block pulled at constant speed is zero, so the momentum does not change, and option D measures a distance but never the mass or the force, so the change in momentum cannot be calculated from those data."
+    },
+    {
+      "number": 33,
+      "page": 35,
+      "stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u4_42_pq33.png}\n\nAn object of mass $m$ is moving in the positive x-direction with an initial speed $v$. Starting at time $t = 0$, a time-varying force $F$ with initial magnitude $F_{0}$ is exerted on the object in the positive x-direction. Measurements of the force as a function of time are represented in the graph above. Which of the following statements is true about the motion of the object between $t = 0$ and $t = t_{1}$?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq33.png",
+          "rel": "media/ap1_u4_42_pq33.png",
+          "width": 0.32
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The momentum of the object has decreased to zero at time $t_{1}$."
+        },
+        {
+          "label": "B",
+          "text": "The momentum of the object has increased by approximately $\\frac{1}{2}F_{0}t_{1}$."
+        },
+        {
+          "label": "C",
+          "text": "The momentum of the object has decreased by approximately $\\frac{1}{2}F_{0}t_{1}$."
+        },
+        {
+          "label": "D",
+          "text": "The momentum of the object at time $t_{1}$ is $mv + F_{0}t_{1}$."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The area under the curve is equal to the change in momentum of the object. The area is positive; therefore, the momentum of the object has increased by this area, which is approximately $\\frac{1}{2}F_{0}t_{1}$."
+    },
+    {
+      "number": 34,
+      "page": 36,
+      "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u4_42_pq34.png}\n\nA soft foam block of mass $m$ slides without friction in the positive x-direction with speed $v$. At time $t = 0$, a student briefly pushes the block with a force probe in the positive x-direction. The graph above shows the force probe's measurements as a function of time during the push. Which of the following statements is true about the block's momentum between $t = 0$ and $t = t_{1}$?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq34.png",
+          "rel": "media/ap1_u4_42_pq34.png",
+          "width": 0.33
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The momentum of the block has decreased to zero at time $t_{1}$."
+        },
+        {
+          "label": "B",
+          "text": "The momentum of the block has increased by approximately $\\frac{1}{2}F_{0}t_{1}$."
+        },
+        {
+          "label": "C",
+          "text": "The momentum of the block has decreased by approximately $\\frac{1}{2}F_{0}t_{1}$."
+        },
+        {
+          "label": "D",
+          "text": "The change in momentum cannot be determined without knowing the distance by which the force probe compressed the block."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The impulse exerted by the force probe is the area bounded by the force graph and the horizontal axis, and that impulse equals the change in momentum of the block. The force is always in the positive direction, so the momentum of the block increases and can never reach zero. The area under the graph from $0$ to $t_{1}$ is approximately that of a triangle of base $t_{1}$ and height $F_{0}$:\n\n$\\Delta p \\approx \\frac{1}{2}F_{0}t_{1}$\n\nThe value $F_{0}t_{1}$ would be the change in momentum only if the force stayed at its maximum value for the whole interval, and the distance the probe compressed the block is not needed, because the force-time data already give the impulse."
+    },
+    {
+      "number": 35,
+      "page": 37,
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Experiment",
+          "Mass (kg)",
+          "Net force (N)",
+          "Time (s)",
+          "Initial $v$ (m/s)",
+          "Final $v$ (m/s)"
+        ],
+        "rows": [
+          [
+            "1",
+            "2",
+            "4.0",
+            "3",
+            "0",
+            "6"
+          ],
+          [
+            "2",
+            "2",
+            "4.0",
+            "3",
+            "3",
+            "$-3$"
+          ],
+          [
+            "3",
+            "2",
+            "4.0",
+            "3",
+            "$-3$",
+            "$-9$"
+          ]
+        ]
+      },
+      "stem": "An object is used in three different experiments so that a student can analyze the motion of the object when a net force is exerted on it. The data obtained from the three experiments are shown in the table. How can the student use the data to determine the relationship between the object's change in momentum and the direction of the net force exerted on the object?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Observe that the magnitude of the net force and the amount of time that the force is applied remain the same in each experiment. Therefore, the net force changes the momentum of the object in the same direction for all experiments."
+        },
+        {
+          "label": "B",
+          "text": "Observe that the magnitude of the net force, the amount of time that the force is applied, and the mass of the object remain the same in each experiment. Therefore, the net force changes the momentum of the object in the same direction for all experiments."
+        },
+        {
+          "label": "C",
+          "text": "Observe the direction of the velocity vectors for the initial and final velocity measurements for each experiment. If the final velocity is negative, the net force changes the momentum in the opposite direction of motion. If the final velocity is positive, the net force changes the momentum in the same direction of motion."
+        },
+        {
+          "label": "D",
+          "text": "The student can calculate the change in the velocity of the object for each experiment. If the object decreases its speed or changes direction, the net force changes the momentum in the opposite direction of motion. If the object increases its speed and travels in the same direction, the net force changes the momentum in the same direction of motion."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The difference in the change in velocity of the object in each experiment will be in the same direction as the change in momentum of the object, because the change in momentum is the product of the scalar quantity of mass and the vector quantity of the change in velocity. Since the change in velocity is also related to the acceleration of the object, the change in velocity will also represent the direction of the acceleration of the object. By Newton's second law of motion, the direction of the acceleration of the object is in the same direction as the net force exerted on the object. Furthermore, by use of the equation $\\Delta\\vec{p} = \\vec{F}\\Delta t$, the direction of the change in momentum will always be in the direction of the net force."
+    },
+    {
+      "number": 36,
+      "page": 38,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u4_42_pq36.png}\n\nA spacecraft of mass 4000 kg is traveling in a straight line in the positive direction. Engines can be fired so that the force exerted on the spacecraft is in the positive or negative direction. The graph above shows data for the force during one interval. Which of the following is the best estimate of the net change in the speed of the spacecraft from time $t = 0$ to time $t = 4$ s?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq36.png",
+          "rel": "media/ap1_u4_42_pq36.png",
+          "width": 0.45
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "+0.4 m/s"
+        },
+        {
+          "label": "B",
+          "text": "+0.1 m/s"
+        },
+        {
+          "label": "C",
+          "text": "-0.1 m/s"
+        },
+        {
+          "label": "D",
+          "text": "-0.4 m/s"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The change in speed is given by the impulse divided by the mass. The impulse can be found by calculating the area under the force-time graph in two sections. The first is a positive area of the triangle between zero and 2 s, and the second is the negative area of a rectangle between 3 and 4 s.\n\n$J = \\frac{1}{2}(2\\ \\mathrm{s})(1000\\ \\mathrm{N}) - (1\\ \\mathrm{s})(500\\ \\mathrm{N})$\n\n$J = 1000\\ \\mathrm{N\\cdot s} - 500\\ \\mathrm{N\\cdot s} = 500\\ \\mathrm{N\\cdot s}$\n\n$\\Delta v = \\frac{J}{m} = \\frac{500\\ \\mathrm{N\\cdot s}}{4000\\ \\mathrm{kg}} \\approx +0.1\\ \\mathrm{m/s}$"
+    },
+    {
+      "number": 37,
+      "page": 38,
+      "stem": "An object of mass 5 kg travels in the positive direction with a speed of 1 m/s. The object collides with a second object that exerts an average net force over an interval of time such that the 5 kg object comes to rest. Which of the following best predicts the change in momentum for the 5 kg object?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The change in momentum is in the negative direction."
+        },
+        {
+          "label": "B",
+          "text": "The change in momentum is in the positive direction."
+        },
+        {
+          "label": "C",
+          "text": "The change in momentum is zero."
+        },
+        {
+          "label": "D",
+          "text": "The direction of the change in momentum cannot be determined without knowing the value of the average force and time in which the force is exerted."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The equation $\\Delta\\vec{p} = \\vec{F}\\Delta t$ shows that the change in momentum of an object is in the direction of the net force exerted on the object under consideration. Since the average net force exerted on the 5 kg object is in the negative direction, the change in momentum is in the negative direction."
+    },
+    {
+      "number": 38,
+      "page": 39,
+      "stem": "\\includegraphics[width=0.68\\linewidth]{media/ap1_u4_42_pq38.png}\n\nA student conducts three experiments in which a cart of mass $M$ is pushed along a horizontal surface of negligible friction for 20 s by an applied force. The graph shows the force as a function of time for each experiment. Which of the following correctly ranks the greatest change in the cart's momentum from 0 s to 20 s?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq38.png",
+          "rel": "media/ap1_u4_42_pq38.png",
+          "width": 0.68
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Experiment 3 > Experiment 2 > Experiment 1"
+        },
+        {
+          "label": "B",
+          "text": "Experiment 1 = Experiment 3 > Experiment 2"
+        },
+        {
+          "label": "C",
+          "text": "Experiment 1 > Experiment 3 > Experiment 2"
+        },
+        {
+          "label": "D",
+          "text": "Experiment 3 = Experiment 2 = Experiment 1"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. To determine the change in momentum of the cart, the student can calculate the area bounded by the curve and the horizontal axis on a graph of the net force (applied force) exerted on the cart as a function of time from 0 s to 20 s. The change in momentum for Experiment 1 is given by\n\n$A = \\frac{1}{2}bh$\n\n$A = \\frac{1}{2}(20\\ \\mathrm{s})(20\\ \\mathrm{N})$\n\n$A = 200\\ \\mathrm{N\\cdot s}$\n\nThe change in momentum for Experiment 2 is given by\n\n$A = bh$\n\n$A = (20\\ \\mathrm{s})(10\\ \\mathrm{N})$\n\n$A = 200\\ \\mathrm{N\\cdot s}$\n\nThe change in momentum for Experiment 3 is given by\n\n$A = \\frac{1}{2}bh$\n\n$A = \\frac{1}{2}(20\\ \\mathrm{s})(20\\ \\mathrm{N})$\n\n$A = 200\\ \\mathrm{N\\cdot s}$\n\nTherefore, the change in momentum is the same for all three experiments."
+    },
+    {
+      "number": 39,
+      "page": 40,
+      "stem": "A ball, of mass 1.0 kg, is released from rest above a horizontal surface. The ball falls downward and collides with the surface with a speed of 2.0 m/s. The average force exerted during the collision is 20 N over a time interval of 0.1 s. Which of the following best predicts what will happen to the ball immediately after the collision?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The ball will come to rest on the surface."
+        },
+        {
+          "label": "B",
+          "text": "The ball will bounce up from the surface with a speed lower than what it had before the collision."
+        },
+        {
+          "label": "C",
+          "text": "The ball will bounce up from the surface with the same speed as it had before the collision."
+        },
+        {
+          "label": "D",
+          "text": "The ball will bounce up from the surface with a speed greater than what it had before the collision."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The initial momentum of the ball before the collision can be determined by using the appropriate equation.\n\n$\\vec{p} = m\\vec{v}$\n\n$\\vec{p} = (1.0\\ \\mathrm{kg})(-2\\ \\mathrm{m/s})$\n\n$\\vec{p} = -2\\ \\mathrm{kg\\cdot m/s}$\n\nThe horizontal surface exerts an average upward force of 20 N on the ball during the collision for 0.1 s. Therefore, the impulse of the ball can be determined by using the appropriate equation.\n\n$\\Delta\\vec{p} = \\vec{F}\\Delta t$\n\n$\\Delta\\vec{p} = F_{\\mathrm{avg}}\\Delta t$\n\n$\\Delta\\vec{p} = (20\\ \\mathrm{N})(0.1\\ \\mathrm{s})$\n\n$\\Delta\\vec{p} = 2\\ \\mathrm{N\\cdot s} = 2\\ \\mathrm{kg\\cdot m/s}$\n\nThe change in the momentum of the ball will be 2 kg⋅m/s in the positive direction. This change in momentum of the ball will cause the ball to come to rest on the horizontal surface."
+    },
+    {
+      "number": 40,
+      "page": 41,
+      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u4_42_pq40.png}\n\nA cart of known mass $M$ is initially at rest on a straight horizontal track, and a force sensor attached to a string is used to pull on the cart. The wheels of the cart have negligible mass and negligible internal friction. Which of the following indicates how a graph of the force sensor reading as a function of time can be used to estimate the final speed of the cart?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq40.png",
+          "rel": "media/ap1_u4_42_pq40.png",
+          "width": 0.4
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "By multiplying the area under the graph by $M$"
+        },
+        {
+          "label": "B",
+          "text": "By dividing the area under the graph by $M$"
+        },
+        {
+          "label": "C",
+          "text": "By multiplying the slope of the graph by $M$"
+        },
+        {
+          "label": "D",
+          "text": "By dividing the slope of the graph by $M$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The area under the graph is the impulse exerted on the cart, which equals the change in the cart's momentum. This is also the cart's final momentum, since the cart is initially at rest. Dividing the final momentum by $M$ gives the final speed."
+    },
+    {
+      "number": 41,
+      "page": 42,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u4_42_pq41.png}\n\nThe figure above represents two carts, with magnets attached, that make up a system. The mass of one cart and magnet is 1 kg and the mass of the other is 5 kg. The carts are initially at rest on a frictionless track. They are released from rest and exert a repulsive force on each other. The track is not quite horizontal, with the right side slightly lower than the left side.\n\nThe speeds of the carts are measured over a 10 s interval. The graph below shows the momentum of the two carts as a function of time for this interval as they move along the x-axis.\n\n\\includegraphics[width=0.57\\linewidth]{media/ap1_u4_42_pq41b.png}\n\na. Based on the graph, were the measurements started at the instant the carts were released? Justify your answer.\n\nb. Calculate the magnitude of the external force exerted on the system.\n\nc. Suppose the experiment is repeated with different carts, so that the masses of cart plus magnet are 2 kg and 4 kg. Would your answer to part (b) be different with the new masses? Justify your answer.",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq41.png",
+          "rel": "media/ap1_u4_42_pq41.png",
+          "width": 0.47
+        },
+        {
+          "file": "ap1_u4_42_pq41b.png",
+          "rel": "media/ap1_u4_42_pq41b.png",
+          "width": 0.57
+        }
+      ],
+      "answer": "FRQ: (a) No; (b) 0.06 N; (c) No",
+      "solution": "Part A (1 point). No. The carts have a non-zero momentum at $t = 0$, so this cannot be the instant they were released.\n\nPart B (4 points). Use the relationship between force and momentum, or Newton's second law and the definitions of acceleration and momentum:\n\n$F = \\frac{\\Delta p}{\\Delta t}$, or $F = ma$, $a = \\frac{\\Delta v}{\\Delta t}$ and $p = mv$\n\nThe force causes a change in momentum (or a change in velocity) of each cart. Using reasonable values of momenta read from the graph,\n\n$F_{5} = \\frac{\\Delta p}{\\Delta t} = \\frac{1.25\\ \\mathrm{kg\\cdot m/s} - 0.25\\ \\mathrm{kg\\cdot m/s}}{10\\ \\mathrm{s}} = 0.10\\ \\mathrm{N}$\n\n$F_{1} = \\frac{\\Delta p}{\\Delta t} = \\frac{-0.6\\ \\mathrm{kg\\cdot m/s} - (-0.2\\ \\mathrm{kg\\cdot m/s})}{10\\ \\mathrm{s}} = -0.04\\ \\mathrm{N}$\n\nThe external force on the system is the sum of the two forces on the carts:\n\n$F_{\\mathrm{ext}} = F_{5} + F_{1} = 0.10\\ \\mathrm{N} - 0.04\\ \\mathrm{N} = 0.06\\ \\mathrm{N}$\n\nCalculating only the force on one of the carts earns a maximum of 1 point.\n\nPart C (2 points). No. The calculations in part (b) account for the effect of the external force on the motion of the entire system. The changes in individual masses do not change the total mass of the system, so the net effect on the system remains the same. In the absence of other correct reasoning, recognizing that the mass is the same for both situations earns 1 point."
+    },
+    {
+      "number": 42,
+      "page": 45,
+      "stem": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u4_42_pq42.png}\n\nIn an experiment, a variable net force is applied to an object. A graph of the net force exerted on the object as a function of time is shown. Which of the following experiments could have been conducted to represent the variable net force shown in the graph?",
+      "images": [
+        {
+          "file": "ap1_u4_42_pq42.png",
+          "rel": "media/ap1_u4_42_pq42.png",
+          "width": 0.46
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "A 0.2 kg object increases its speed from 2 m/s to 8 m/s."
+        },
+        {
+          "label": "B",
+          "text": "A 1 kg object increases its speed from 2 m/s to 4 m/s."
+        },
+        {
+          "label": "C",
+          "text": "A 2 kg object increases its speed from 1 m/s to 3 m/s."
+        },
+        {
+          "label": "D",
+          "text": "A 3 kg object increases its speed from 0 m/s to 1 m/s."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The graph shows the force exerted on the object as a function of time. The area bounded by the curve and the horizontal axis from 1 s to 3 s represents the change in momentum of the object from 1 s to 3 s. The area can be determined by using\n\n$A = \\frac{1}{2}bh$\n\n$A = \\frac{1}{2}(2\\ \\mathrm{s})(3\\ \\mathrm{N})$\n\n$A = 3\\ \\mathrm{N\\cdot s}$\n\n$A = 3\\ \\mathrm{kg\\cdot m/s}$\n\nTherefore, since the change in momentum of the object is equal to this area, it must be compared to the calculated change in momentum that would result from this experiment.\n\n$\\Delta\\vec{p} = m\\Delta\\vec{v}$\n\n$\\Delta\\vec{p} = m(\\vec{v} - \\vec{v}_{0})$\n\n$\\Delta\\vec{p} = (3\\ \\mathrm{kg})(1\\ \\mathrm{m/s} - 0\\ \\mathrm{m/s})$\n\n$\\Delta\\vec{p} = 3\\ \\mathrm{kg\\cdot m/s}$\n\nThis change in momentum is in agreement with the graph. Therefore, this experiment could have been conducted."
+    }
+  ]
+}

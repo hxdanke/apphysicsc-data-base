@@ -1,0 +1,1364 @@
+{
+  "course": "ap1",
+  "topic": "4.3",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice4.3",
+    "title": "AP Physics 1 — MCQ Practice 4.3 (Scoring Guide)",
+    "file": "745197e0-92db-4a20-9964-91475d009a9f_eebb8f9f-39be-4c70-8a3f-4b9b2b29296e_SG_MCQPractice4.3-20261209-074148-0ea19e29-b17a-4fd8-8d76-5166499bd877.pdf",
+    "pages": 24
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u4_43_pq1.png}\n\nTwo identical cars, car 1 and car 2, are moving in opposite directions on a straight road. The position of each car as a function of time is represented in the graph. What is the speed of the center of mass of the two-car system?",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq1.png",
+          "rel": "media/ap1_u4_43_pq1.png",
+          "width": 0.42
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero"
+        },
+        {
+          "label": "B",
+          "text": "10 m/s"
+        },
+        {
+          "label": "C",
+          "text": "20 m/s"
+        },
+        {
+          "label": "D",
+          "text": "40 m/s"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The cars are identical, and so have identical masses. The velocity of each car can be determined from the slope of the position vs. time graph. The velocity of car 1 is equal to $\\frac{30\\ \\mathrm{m}-10\\ \\mathrm{m}}{1.0\\ \\mathrm{s}}=+20\\ \\mathrm{m/s}$. The velocity of car 2 is $\\frac{-10\\ \\mathrm{m}-10\\ \\mathrm{m}}{1.0\\ \\mathrm{s}}=-20\\ \\mathrm{m/s}$. The cars are identical and are moving at the same speeds and in opposite directions, so the speed of the center of mass is equal to zero."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "A 4 kg object moving to the left collides with and sticks to a 3 kg object moving to the right. Which of the following is true of the motion of the combined objects immediately after the collision?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "They must be moving to the left."
+        },
+        {
+          "label": "B",
+          "text": "They must be moving to the right."
+        },
+        {
+          "label": "C",
+          "text": "They must be at rest."
+        },
+        {
+          "label": "D",
+          "text": "The motion cannot be determined without knowing the speeds of the objects before the collision."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The total momentum of the two-object system is the same immediately before and immediately after the collision. However, the initial speeds of the objects and therefore their initial momenta are not known. Therefore, the total momentum of the two-object system cannot be determined. After the collision, the objects move together in the direction of the unknown momentum of the system, or could remain at rest if the momentum is zero."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "A dog of mass 10 kg sits on a skateboard of mass 2 kg that is initially traveling south at 2 m/s. The dog jumps off with a velocity of 1 m/s north relative to the ground. Which of the following is the best estimate of the velocity of the skateboard immediately after the dog has jumped?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1 m/s north"
+        },
+        {
+          "label": "B",
+          "text": "1 m/s south"
+        },
+        {
+          "label": "C",
+          "text": "3 m/s south"
+        },
+        {
+          "label": "D",
+          "text": "7 m/s south"
+        },
+        {
+          "label": "E",
+          "text": "17 m/s south"
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. Taking south as the positive direction, the initial momentum of the dog-skateboard system is $p_{0}=(m_{\\mathrm{dog}}+m_{\\mathrm{skateboard}})v_{0}=(10\\ \\mathrm{kg}+2\\ \\mathrm{kg})(2\\ \\mathrm{m/s})=24\\ \\mathrm{kg\\cdot m/s}$. After the dog jumps, its velocity relative to the ground is 1 m/s north, so $p_{f}=m_{\\mathrm{dog}}v_{\\mathrm{dog}}+m_{\\mathrm{skateboard}}v_{\\mathrm{skateboard}}=(10\\ \\mathrm{kg})(-1\\ \\mathrm{m/s})+(2\\ \\mathrm{kg})v_{s}$. Because the jump involves no external horizontal force, momentum is conserved: $24\\ \\mathrm{kg\\cdot m/s}=-10\\ \\mathrm{kg\\cdot m/s}+(2\\ \\mathrm{kg})v_{s}$, which gives $v_{s}=+17\\ \\mathrm{m/s}$, that is 17 m/s south."
+    },
+    {
+      "number": 4,
+      "page": 2,
+      "stem": "How does an air mattress protect a stunt person landing on the ground after a stunt?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It reduces the kinetic energy loss of the stunt person."
+        },
+        {
+          "label": "B",
+          "text": "It reduces the momentum change of the stunt person."
+        },
+        {
+          "label": "C",
+          "text": "It increases the momentum change of the stunt person."
+        },
+        {
+          "label": "D",
+          "text": "It shortens the stopping time of the stunt person and increases the force applied during the landing."
+        },
+        {
+          "label": "E",
+          "text": "It lengthens the stopping time of the stunt person and reduces the force applied during the landing."
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. The impulse exerted on the stunt person while stopping equals the change in momentum, $F_{\\mathrm{avg}}\\Delta t=\\Delta p$. The momentum change is fixed by the person's mass and landing speed, so the average force can only be reduced by lengthening the stopping time. The air mattress gives way as the person lands, so the person stops over a longer time and the force exerted on the person during the landing is reduced."
+    },
+    {
+      "number": 5,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u4_43_pq5.png}\n\nA student plans to conduct an experiment in which the momentum of a two-object system can be determined immediately before and after a collision takes place. The student slides block X at an unknown constant speed toward an identical block, block Y, that is initially at rest, as shown in the figure. There is negligible friction between the blocks and the surface.\n\nThe student uses the data collected from the experiment to create the data table. Which of the following statements is true regarding the data?",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq5.png",
+          "rel": "media/ap1_u4_43_pq5.png",
+          "width": 0.35
+        }
+      ],
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "Trial",
+          "$p_{Xi}$ (kg·m/s)",
+          "$p_{Yi}$ (kg·m/s)",
+          "$p_{Xf}$ (kg·m/s)",
+          "$p_{Yf}$ (kg·m/s)"
+        ],
+        "rows": [
+          [
+            "1",
+            "6.1",
+            "0.0",
+            "0.1",
+            "5.2"
+          ],
+          [
+            "2",
+            "5.9",
+            "0.1",
+            "-0.1",
+            "5.3"
+          ],
+          [
+            "3",
+            "6.0",
+            "0.1",
+            "0.0",
+            "5.2"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "The momentum of the two-block system is conserved because the initial momentum of block X is experimentally consistent for all trials."
+        },
+        {
+          "label": "B",
+          "text": "The momentum of the two-block system is conserved because the final momentum of block Y is experimentally consistent for all trials."
+        },
+        {
+          "label": "C",
+          "text": "The momentum of the two-block system is not conserved because the initial momentum of the system is not equal to the final momentum of the system."
+        },
+        {
+          "label": "D",
+          "text": "The level of error associated with the data is too high to make a conclusion regarding the momentum of the individual blocks and the system."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The initial momentum of the system is approximately $6\\ \\mathrm{kg\\cdot m/s}$. However, after the collision, the final momentum of the system is approximately $5.3\\ \\mathrm{kg\\cdot m/s}$. Therefore, an external force must have been exerted on the blocks during the collision, resulting in a decrease in momentum of the system."
+    },
+    {
+      "number": 6,
+      "page": 3,
+      "stem": "An empty sled of mass $M$ moves without friction across a frozen pond at speed $v_{0}$. Two objects are dropped vertically into the sled one at a time: first an object of mass $m$ and then an object of mass $2m$. Afterward the sled moves with speed $v_{f}$. What would be the final speed of the sled if the objects were dropped into it in reverse order?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$v_{f}/3$"
+        },
+        {
+          "label": "B",
+          "text": "$v_{f}/2$"
+        },
+        {
+          "label": "C",
+          "text": "$v_{f}$"
+        },
+        {
+          "label": "D",
+          "text": "$2v_{f}$"
+        },
+        {
+          "label": "E",
+          "text": "$3v_{f}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The objects are dropped vertically, so they add no horizontal momentum to the sled, and no external horizontal force acts on the sled-object system. Whichever object is dropped first, the contents of the sled end up with the same total mass $M+3m$, so the single conservation statement $Mv_{0}=(M+3m)v_{f}$ applies to both orders. The final speed is therefore the same, $v_{f}$."
+    },
+    {
+      "number": 7,
+      "page": 4,
+      "stem": "An ice-skater is moving at a constant velocity across an icy pond. The skater throws a snowball directly ahead. Which of the following correctly describes the velocity of the center of mass of the skater-snowball system immediately after the snowball is thrown? Assume friction and air resistance are negligible.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It is equal to the velocity of the snowball."
+        },
+        {
+          "label": "B",
+          "text": "It is equal to the new velocity of the skater."
+        },
+        {
+          "label": "C",
+          "text": "It is equal to half the original velocity of the skater."
+        },
+        {
+          "label": "D",
+          "text": "It is equal to the original velocity of the skater."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. While the snowball is thrown, no external horizontal force acts on the skater-snowball system, so the total momentum of the system does not change. The velocity of the center of mass is the total momentum divided by the total mass, and neither changes, so the center of mass keeps the velocity it had before the throw. The skater slows down and the snowball speeds up, but their center of mass continues at the original velocity of the skater."
+    },
+    {
+      "number": 8,
+      "page": 4,
+      "stem": "A person of mass 60 kg sliding along level ice at a speed of 3.0 m/s collides with a second person who is initially at rest. Assume that friction is negligible. If the two people hold onto each other and their common final speed after colliding is 2.0 m/s, the mass of the second person is",
+      "choices": [
+        {
+          "label": "A",
+          "text": "10 kg"
+        },
+        {
+          "label": "B",
+          "text": "30 kg"
+        },
+        {
+          "label": "C",
+          "text": "40 kg"
+        },
+        {
+          "label": "D",
+          "text": "80 kg"
+        },
+        {
+          "label": "E",
+          "text": "90 kg"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Friction is negligible, so the momentum of the two-person system is conserved: $(60\\ \\mathrm{kg})(3.0\\ \\mathrm{m/s})=(60\\ \\mathrm{kg}+m)(2.0\\ \\mathrm{m/s})$, that is $180\\ \\mathrm{kg\\cdot m/s}=120\\ \\mathrm{kg\\cdot m/s}+(2.0\\ \\mathrm{m/s})m$. Solving for the mass of the second person gives $m=30\\ \\mathrm{kg}$."
+    },
+    {
+      "number": 9,
+      "page": 4,
+      "stem": "A toy cannon of mass 1.0 kg is initially at rest on a horizontal surface when it launches a 0.05 kg projectile with a velocity of 10 m/s at an angle of $60^{\\circ}$ above the horizontal. What is the speed of the 1.0 kg cannon immediately after the projectile is released, assuming that friction is negligible?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.25 m/s"
+        },
+        {
+          "label": "B",
+          "text": "0.35 m/s"
+        },
+        {
+          "label": "C",
+          "text": "0.43 m/s"
+        },
+        {
+          "label": "D",
+          "text": "0.50 m/s"
+        },
+        {
+          "label": "E",
+          "text": "0.87 m/s"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The surface and the ground exert only vertical external forces on the cannon-projectile system, so the horizontal momentum of the system is conserved. Before the launch the horizontal momentum is zero, so after the launch the cannon and the projectile have equal and opposite horizontal momenta. The horizontal momentum of the projectile is $p_{x}=(0.05\\ \\mathrm{kg})(10\\ \\mathrm{m/s})\\cos 60^{\\circ}=0.25\\ \\mathrm{kg\\cdot m/s}$, so the cannon moves in the opposite direction with speed $v=\\frac{0.25\\ \\mathrm{kg\\cdot m/s}}{1.0\\ \\mathrm{kg}}=0.25\\ \\mathrm{m/s}$."
+    },
+    {
+      "number": 10,
+      "page": 4,
+      "stem": "A brother and sister are standing next to each other at rest on a surface of frictionless ice. The brother’s mass is exactly twice that of his sister’s. The sister suddenly pushes her brother. As a result, the sister moves with kinetic energy $K$. What is the resulting kinetic energy of the brother?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$4K$"
+        },
+        {
+          "label": "B",
+          "text": "$2K$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{K}{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{K}{4}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Since the brother and sister are initially at rest, the total momentum of the brother-sister system is zero. After they push away from each other, the brother and sister will have momenta of equal magnitude but in opposite directions so that the vector sum of their momenta remains zero. In order for the momentum $p=mv$ to have the same magnitude, the brother's speed must be half of the sister's speed since he has twice the mass. Therefore the brother's kinetic energy $K=\\frac{1}{2}mv^{2}$ will be $\\frac{1}{2}(2m_{\\mathrm{sister}})\\left(\\frac{v_{\\mathrm{sister}}}{2}\\right)^{2}=\\frac{1}{2}(m_{\\mathrm{sister}})(v_{\\mathrm{sister}})^{2}\\left(2\\times\\frac{1}{4}\\right)$, which is half of the sister's kinetic energy, $\\frac{K}{2}$."
+    },
+    {
+      "number": 11,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u4_43_pq11.png}\n\nTwo objects of the same mass travel in the same direction along a horizontal surface. Object X has a speed of 5 m/s and object Y has a speed of 2 m/s, as shown in the figure. After a period of time, object X collides with object Y.\n\nConsider the situation in which the objects collide but do not stick together. Which of the following predictions is true about the center of mass of the two-object system immediately after the collision?",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq11.png",
+          "rel": "media/ap1_u4_43_pq11.png",
+          "width": 0.37
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The center of mass does not move."
+        },
+        {
+          "label": "B",
+          "text": "The velocity of the center of mass does not change."
+        },
+        {
+          "label": "C",
+          "text": "The velocity of the center of mass decreases in speed."
+        },
+        {
+          "label": "D",
+          "text": "The velocity of the center of mass increases in speed."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The center of mass is moving prior to the collision. Since there are no external forces exerted on the system, the momentum of the system does not change. Since the total momentum of the system is the same as the momentum of the center of mass, the center of mass must continue moving in the same direction with the same velocity as it did prior to the collision."
+    },
+    {
+      "number": 12,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u4_43_pq11.png}\n\nTwo objects of the same mass travel in the same direction along a horizontal surface. Object X has a speed of 5 m/s and object Y has a speed of 2 m/s, as shown in the figure. After a period of time, object X collides with object Y.\n\nConsider the situation in which the objects collide and stick together. Which of the following predictions is true about the center of mass of the two-object system immediately after the collision?",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq11.png",
+          "rel": "media/ap1_u4_43_pq11.png",
+          "width": 0.37
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The center of mass does not move."
+        },
+        {
+          "label": "B",
+          "text": "The velocity of the center of mass does not change."
+        },
+        {
+          "label": "C",
+          "text": "The velocity of the center of mass decreases in speed."
+        },
+        {
+          "label": "D",
+          "text": "The velocity of the center of mass increases in speed."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The center of mass is moving prior to the collision. Since there are no external forces exerted on the system, the momentum of the system does not change. Since the total momentum of the system is the same as the momentum of the center of mass, the center of mass must continue moving in the same direction with the same velocity as it did prior to the collision."
+    },
+    {
+      "number": 13,
+      "page": 6,
+      "stem": "Consider the situation in which object X has a speed of 2 m/s and object Y has a speed of 5 m/s after the collision takes place. After the collision, both objects travel in the same direction. Which of the following predictions must be true about how the momentum $\\vec{p}$ of the two-object system and the kinetic energy $K$ of the two-object system change from before the collision to after the collision?",
+      "choice_layout": "table",
+      "table_headers": [
+        "$\\vec{p}$",
+        "$K$"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Remains constant",
+          "text2": "Remains constant"
+        },
+        {
+          "label": "B",
+          "text": "Remains constant",
+          "text2": "Decreases"
+        },
+        {
+          "label": "C",
+          "text": "Decreases",
+          "text2": "Remains constant"
+        },
+        {
+          "label": "D",
+          "text": "Decreases",
+          "text2": "Decreases"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. To determine whether the momentum of the system is conserved, one must first determine the momentum of the two object system before the collision and after the collision. The momentum of the system before the collision is calculated as follows.\n\n$\\Sigma\\vec{p}_{0}=p_{X0}+p_{Y0}$\n\n$\\Sigma\\vec{p}_{0}=Mv_{X0}+Mv_{Y0}$\n\n$\\Sigma\\vec{p}_{0}=5M+2M$\n\n$\\Sigma\\vec{p}_{0}=7M$\n\nThe momentum of the system after the collision is calculated as follows.\n\n$\\Sigma\\vec{p}_{f}=p_{Xf}+p_{Yf}$\n\n$\\Sigma\\vec{p}_{f}=Mv_{Xf}+Mv_{Yf}$\n\n$\\Sigma\\vec{p}_{f}=2M+5M$\n\n$\\Sigma\\vec{p}_{f}=7M$\n\nTherefore, the total momentum of the system is conserved. One must then determine how the kinetic energy of the two object system changes from before the collision to after the collision. The kinetic energy of the system before the collision is calculated as follows.\n\n$\\Sigma K_{0}=K_{X0}+K_{Y0}$\n\n$\\Sigma K_{0}=\\frac{1}{2}Mv_{X0}^{2}+\\frac{1}{2}Mv_{Y0}^{2}$\n\n$\\Sigma K_{0}=\\frac{1}{2}M(2)^{2}+\\frac{1}{2}M(5)^{2}$\n\n$\\Sigma K_{0}=2M+12.5M=14.5M$\n\nThe kinetic energy of the system after the collision is calculated as follows.\n\n$\\Sigma K_{f}=K_{Xf}+K_{Yf}$\n\n$\\Sigma K_{f}=\\frac{1}{2}Mv_{Xf}^{2}+\\frac{1}{2}Mv_{Yf}^{2}$\n\n$\\Sigma K_{f}=\\frac{1}{2}M(5)^{2}+\\frac{1}{2}M(2)^{2}$\n\n$\\Sigma K_{f}=12.5M+2M=14.5M$\n\nTherefore, the total kinetic energy of the system is conserved."
+    },
+    {
+      "number": 14,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.58\\linewidth]{media/ap1_u4_43_pq14.png}\n\nA block of known mass $M$ is at rest at the base of a ramp. A second identical block of mass $M$ travels at a known, constant velocity $v_{0}$, as shown in Figure 1. The block that travels at a constant speed collides with and sticks to the first block. Both blocks slide up the ramp and travel with an unknown velocity $v_{R}$ at the top of the ramp, as shown in Figure 2. All frictional forces are considered to be negligible. Which quantity should the student measure, if any, to determine whether the conservation of momentum applies to the two-block system from immediately before the collision to immediately after the blocks have reached the top of the ramp while stuck together? Justify your selection.",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq14.png",
+          "rel": "media/ap1_u4_43_pq14.png",
+          "width": 0.58
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The force due to gravity exerted on both blocks as they travel up the ramp, because the force due to gravity does work on the system as it travels up the ramp."
+        },
+        {
+          "label": "B",
+          "text": "The time in which the blocks travel up the ramp, because this can be used to determine the change in momentum of the system from before the collision to after the collision."
+        },
+        {
+          "label": "C",
+          "text": "The acceleration of both blocks as they travel up the ramp, because this can be used to determine the average net force exerted on the blocks."
+        },
+        {
+          "label": "D",
+          "text": "The velocity $v_{R}$ of the two-block system at the top of the ramp, because this can be used to determine the final momentum of the system."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. To determine whether momentum is conserved for the system, the initial momentum of the system should be compared to the final momentum of the system. The initial velocities of both blocks are known, and the masses of both blocks are known. Therefore, if students measure velocity $v_{R}$, they will be able to compare the initial momentum of the system to the final momentum of the system. This comparison can be used to determine if the momentum of the system was conserved from immediately before the collision to the moment that the system is at top of the ramp."
+    },
+    {
+      "number": 15,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u4_43_pq15.png}\n\nTwo blocks are on a horizontal, frictionless surface. Block A is moving with an initial velocity of $v_{0}$ toward block B, which is stationary, as shown above. The two blocks collide, stick together, and move off with a velocity of $v_{0}/3$. Which block, if either, has the greater mass?",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq15.png",
+          "rel": "media/ap1_u4_43_pq15.png",
+          "width": 0.34
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Block A"
+        },
+        {
+          "label": "B",
+          "text": "Block B"
+        },
+        {
+          "label": "C",
+          "text": "Neither; their masses are the same."
+        },
+        {
+          "label": "D",
+          "text": "The answer cannot be determined without knowing the mass of one of the blocks."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The blocks collide on a frictionless surface, so the momentum of the two-block system is conserved: $m_{A}v_{0}=(m_{A}+m_{B})\\frac{v_{0}}{3}$. Dividing both sides by $v_{0}$ and multiplying by 3 gives $3m_{A}=m_{A}+m_{B}$, so $m_{B}=2m_{A}$ and $m_{B}>m_{A}$. Block B therefore has the greater mass."
+    },
+    {
+      "number": 16,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u4_43_pq16.png}\n\nA ball of mass $M$ and speed $v$ collides head-on with a ball of mass $2M$ and speed $\\frac{v}{2}$, as shown above. If the two balls stick together, their speed after the collision is",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq16.png",
+          "rel": "media/ap1_u4_43_pq16.png",
+          "width": 0.28
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{v}{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{\\sqrt{2}v}{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{\\sqrt{3}v}{2}$"
+        },
+        {
+          "label": "E",
+          "text": "$\\frac{3v}{2}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Taking the direction of the ball of mass $M$ as positive, the total momentum of the two-ball system before the collision is $p_{0}=Mv-(2M)\\left(\\frac{v}{2}\\right)=Mv-Mv=0$. The balls stick together, so after the collision they share a single velocity, and the momentum of the combined object must also be zero. The total mass $3M$ is not zero, so the common speed after the collision is zero."
+    },
+    {
+      "number": 17,
+      "page": 10,
+      "stem": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u4_43_pq17.png}\n\nBlock X of mass 2 kg and block Y of unknown mass travel toward each other. An elastic collision occurs in which momentum is conserved. The graph shows the velocity of block X and of velocity of block Y as a function of time before, during, and after the collision. What is the mass of block Y?",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq17.png",
+          "rel": "media/ap1_u4_43_pq17.png",
+          "width": 0.48
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.4 kg"
+        },
+        {
+          "label": "B",
+          "text": "2 kg"
+        },
+        {
+          "label": "C",
+          "text": "6 kg"
+        },
+        {
+          "label": "D",
+          "text": "30 kg"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The conservation of momentum can be applied from immediately before the collision to immediately after the collision to determine the mass of block Y by correctly using the information from the graph.\n\n$\\Sigma\\vec{p}_{0}=\\Sigma\\vec{p}_{f}$\n\n$p_{X0}+p_{Y0}=p_{Xf}+p_{Yf}$\n\n$m_{X}v_{X0}+m_{Y}v_{Y0}=m_{X}v_{Xf}+m_{Y}v_{Yf}$\n\n$m_{X}v_{X0}-m_{X}v_{Xf}=m_{Y}v_{Yf}-m_{Y}v_{Y0}$\n\n$m_{X}v_{X0}-m_{X}v_{Xf}=m_{Y}(v_{Yf}-v_{Y0})$\n\n$m_{Y}=\\frac{m_{X}v_{X0}-m_{X}v_{Xf}}{v_{Yf}-v_{Y0}}$\n\nFrom the graph, block X moves at $+8\\ \\mathrm{m/s}$ before the collision and at $-7\\ \\mathrm{m/s}$ after it, while block Y moves at $-2\\ \\mathrm{m/s}$ before the collision and at $+3\\ \\mathrm{m/s}$ after it. Substituting gives $m_{Y}=\\frac{(2\\ \\mathrm{kg})(8\\ \\mathrm{m/s})-(2\\ \\mathrm{kg})(-7\\ \\mathrm{m/s})}{3\\ \\mathrm{m/s}-(-2\\ \\mathrm{m/s})}=\\frac{16+14}{5}\\ \\mathrm{kg}$, so $m_{Y}=6\\ \\mathrm{kg}$."
+    },
+    {
+      "number": 18,
+      "page": 11,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u4_43_pq18.png}\n\nTwo identical blocks slide along a ramp with negligible friction, as shown. The first block has an initial speed $v_{0}$ up the ramp while the second has the same initial speed $v_{0}$ down the ramp. The coordinate system shown defines down the ramp to be the positive $x$ direction. While both blocks are sliding on the ramp, the center of mass velocity of the two-block system is",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq18.png",
+          "rel": "media/ap1_u4_43_pq18.png",
+          "width": 0.45
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "constant and zero"
+        },
+        {
+          "label": "B",
+          "text": "constant but not zero"
+        },
+        {
+          "label": "C",
+          "text": "increasing in the $-x$ direction"
+        },
+        {
+          "label": "D",
+          "text": "increasing in the $+x$ direction"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The center of mass velocity of any system will accelerate in the direction of the net force on the system. In this case, the initial center of mass velocity is zero since the blocks are identical and are given equal and opposite velocities. The net force on the system is directed down the ramp (the $+x$-direction) and so the acceleration of the center of mass of the system will be in the $+x$-direction. Since the initial velocity of the center of mass is zero, the center of mass velocity will begin to increase down the ramp in the $+x$ direction."
+    },
+    {
+      "number": 19,
+      "page": 12,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u4_43_pq19.png}\n\nA student must conduct an experiment to verify the conservation of momentum for a closed two-cart system. Cart X and cart Y travel toward each other and eventually collide, as shown in the figure. Data collected from the experiment are shown in the table. What additional measuring tool should the student have used in order to verify the conservation of momentum?",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq19.png",
+          "rel": "media/ap1_u4_43_pq19.png",
+          "width": 0.45
+        }
+      ],
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Trial",
+          "$v_{Xi}$ (m/s)",
+          "$v_{Yi}$ (m/s)",
+          "$v_{Xf}$ (m/s)",
+          "$v_{Yf}$ (m/s)"
+        ],
+        "rows": [
+          [
+            "1",
+            "3",
+            "-1",
+            "0.7",
+            "4.7"
+          ],
+          [
+            "2",
+            "2",
+            "-2",
+            "-2",
+            "2"
+          ],
+          [
+            "3",
+            "3",
+            "2",
+            "1.8",
+            "2.8"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "Force sensor"
+        },
+        {
+          "label": "B",
+          "text": "Meterstick"
+        },
+        {
+          "label": "C",
+          "text": "Stopwatch"
+        },
+        {
+          "label": "D",
+          "text": "Balance"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. To verify the conservation of momentum, the following mathematical steps should be done: $\\Sigma\\vec{p}_{0}=\\Sigma\\vec{p}_{f}$; $p_{X0}+p_{Y0}=p_{Xf}+p_{Yf}$; $m_{X}v_{X0}+m_{Y}v_{Y0}=m_{X}v_{Xf}+m_{Y}v_{Yf}$. The initial and final velocities of each cart is known, however, the mass of each cart is not known. Therefore, a balance is required to collect the necessary data to verify the conservation of momentum."
+    },
+    {
+      "number": 20,
+      "page": 12,
+      "stem": "Two skaters are initially at rest next to each other on frictionless ice. Skater A pushes on skater B. If skater A has greater mass than skater B, which of the following correctly relates the magnitudes of their momentums $p$ and their kinetic energies $K$ after the push?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$p_{A}=p_{B}$ and $K_{A}<K_{B}$"
+        },
+        {
+          "label": "B",
+          "text": "$p_{A}=p_{B}$ and $K_{A}=K_{B}$"
+        },
+        {
+          "label": "C",
+          "text": "$p_{A}=p_{B}$ and $K_{A}>K_{B}$"
+        },
+        {
+          "label": "D",
+          "text": "$p_{A}<p_{B}$ and $K_{A}<K_{B}$"
+        },
+        {
+          "label": "E",
+          "text": "$p_{A}<p_{B}$ and $K_{A}=K_{B}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The skaters start from rest and the only horizontal forces are the equal and opposite forces they exert on each other, so the total momentum of the two-skater system remains zero. The magnitudes of their momenta are therefore equal, $p_{A}=p_{B}$. Kinetic energy can be written $K=\\frac{p^{2}}{2m}$, so with equal momenta the skater with the greater mass has the smaller kinetic energy. Skater A is more massive, so $K_{A}<K_{B}$."
+    },
+    {
+      "number": 21,
+      "page": 13,
+      "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u4_43_pq21.png}\n\nTwo blocks move on a straight, level track, where friction between the blocks and the track is negligible. Block B of mass 4.0 kg is initially at rest. Block A of mass 2.0 kg slides to the right and collides with Block B at time $t = 3$ s. The figure shows the position $x$ of Block A as a function of time $t$. Which of the following is most nearly the momentum of Block B after the collision?",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq21.png",
+          "rel": "media/ap1_u4_43_pq21.png",
+          "width": 0.39
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "2.0 kg⋅m/s"
+        },
+        {
+          "label": "B",
+          "text": "3.0 kg⋅m/s"
+        },
+        {
+          "label": "C",
+          "text": "4.0 kg⋅m/s"
+        },
+        {
+          "label": "D",
+          "text": "6.0 kg⋅m/s"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Since negligible external horizontal force is exerted on the carts, the horizontal momentum of the two-block system is constant. This implies that the magnitude of the change in momentum of Block B equals the magnitude of the change in momentum of Block A. On the graph, the slope indicates velocity. So, the change in velocity of Block A is from 2.0 m/s before the collision to $-1.0\\ \\mathrm{m/s}$ after the collision, a change of $-3.0\\ \\mathrm{m/s}$, corresponding to a change in momentum of\n\n$\\Delta p = m\\Delta v = (2.0\\ \\mathrm{kg})(-3.0\\ \\mathrm{m/s}) = -6.0\\ \\mathrm{kg\\cdot m/s}$.\n\nThe momentum gained by Block B is thus 6.0 kg⋅m/s."
+    },
+    {
+      "number": 22,
+      "page": 14,
+      "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u4_43_pq22.png}\n\nA stationary object explodes, breaking into three pieces of masses $m$, $m$, and $3m$. The two pieces of mass $m$ move off at right angles to each other with the same magnitude of momentum $mV$, as shown in the diagram above. What are the magnitude and direction of the velocity of the piece having mass $3m$?",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq22.png",
+          "rel": "media/ap1_u4_43_pq22.png",
+          "width": 0.24
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Magnitude",
+        "Direction"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{V}{\\sqrt{3}}$",
+          "text2": "$\\nearrow$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{V}{\\sqrt{3}}$",
+          "text2": "$\\swarrow$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{\\sqrt{2}V}{3}$",
+          "text2": "$\\nearrow$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{\\sqrt{2}V}{3}$",
+          "text2": "$\\swarrow$"
+        },
+        {
+          "label": "E",
+          "text": "$\\sqrt{2}V$",
+          "text2": "$\\swarrow$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The object is initially at rest and the explosion exerts no net external force on it, so the total momentum of the three pieces must remain zero. The two pieces of mass $m$ carry momenta of magnitude $mV$ along the two perpendicular axes, so together they carry a momentum of magnitude\n\n$\\sqrt{(mV)^{2} + (mV)^{2}} = \\sqrt{2}mV$\n\ndirected between their two directions, that is, halfway between the two arrows. The piece of mass $3m$ must carry the momentum that is equal and opposite to this resultant, which points into the third quadrant, so the piece moves in the direction shown by $\\swarrow$. Its speed follows from $3mv = \\sqrt{2}mV$, giving\n\n$v = \\frac{\\sqrt{2}V}{3}$."
+    },
+    {
+      "number": 23,
+      "page": 15,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u4_43_pq23.png}\n\nRefer to the following material for answering the questions.\n\nBlock 1 of mass $m_{1}$ and block 2 of mass $m_{2}$ are sliding along the same line on a horizontal frictionless surface when they collide at time $t_{c}$. The graph above shows the velocities of the blocks as a function of time.\n\nWhich of the following is true of the motion of the center of mass of the two-block system during the time shown?",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq23.png",
+          "rel": "media/ap1_u4_43_pq23.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The center of mass does not move because the blocks are moving in opposite directions before the collision."
+        },
+        {
+          "label": "B",
+          "text": "The center of mass moves at a constant velocity of +1.0 m/s because there is no friction acting on the system."
+        },
+        {
+          "label": "C",
+          "text": "The center-of-mass velocity starts out greater than +1.0 m/s but decreases to +1.0 m/s during the collision because the collision is inelastic."
+        },
+        {
+          "label": "D",
+          "text": "The center-of-mass velocity increases as the blocks get closer together, and then becomes constant after the collision."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Before the collision block 1 moves at +4.0 m/s and block 2 moves at $-1.0\\ \\mathrm{m/s}$; after the collision the graph shows both blocks moving at +1.0 m/s. The track is frictionless, so no external horizontal force acts on the two-block system and its total momentum does not change during the collision. The velocity of the center of mass is\n\n$v_{\\mathrm{com}} = \\frac{m_{1}v_{1} + m_{2}v_{2}}{m_{1} + m_{2}}$\n\nand since the numerator (the total momentum) and the denominator (the total mass) are both constant, $v_{\\mathrm{com}}$ is constant throughout the motion. After the collision the two blocks share the same velocity, so the center of mass moves at exactly that velocity, +1.0 m/s. Evaluating the expression before the collision gives the same value, because the graph implies $m_{1}(4.0) + m_{2}(-1.0) = (m_{1} + m_{2})(1.0)$, that is $3m_{1} = 2m_{2}$. The blocks moving in opposite directions before the collision therefore does not mean that the center of mass is at rest."
+    },
+    {
+      "number": 24,
+      "page": 15,
+      "stem": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u4_43_pq24.png}\n\nA person of mass 60 kg is initially standing at one end of a small raft that has a mass of 40 kg. The raft is in the middle of a lake, and the drag force between the raft and the water is negligible. The person begins to walk to the right, as shown above, at a speed $v$ relative to the water. As a result, the raft will",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq24.png",
+          "rel": "media/ap1_u4_43_pq24.png",
+          "width": 0.5
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "remain at rest"
+        },
+        {
+          "label": "B",
+          "text": "move to the left at a speed less than $v$"
+        },
+        {
+          "label": "C",
+          "text": "move to the left at a speed equal to $v$"
+        },
+        {
+          "label": "D",
+          "text": "move to the left at a speed greater than $v$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. There is no net external force on the system, so the total momentum of the system with respect to the water must be zero.\n\n$m_{p}v_{p} - m_{r}v_{r} = 0$\n\nSolving for the speed of the raft yields\n\n$v_{r} = \\frac{m_{p}}{m_{r}}v_{p}$.\n\nThis indicates that the speed of the raft will be greater than the speed of the person, because the mass of the person is greater than the mass of the raft."
+    },
+    {
+      "number": 25,
+      "page": 16,
+      "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u4_43_pq25.png}\n\nBlock X of mass $m_{0}$ is at rest at the top of a ramp, and the block's center of mass is at a height $H_{1}$ above the ground. Block X is then released from rest, and it slides down the ramp and collides with block Y of mass $m_{0}$, which is initially at rest and has its center of mass at a height $h$ above the ground. At the moment before the collision, block X has a speed of $v_{0}$. After the collision, block Y travels such that it lands at point P.\n\nConsider the scenario in which block X is released from rest at a height $H_{2}$, which is lower than $H_{1}$ but higher than $h$. Which of the following statements is true about the horizontal distance traveled by block Y as a projectile in the two scenarios? Assume the collision in both scenarios is elastic.",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq25.png",
+          "rel": "media/ap1_u4_43_pq25.png",
+          "width": 0.39
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The horizontal distance will be greater for block Y when block X is released from height $H_{2}$."
+        },
+        {
+          "label": "B",
+          "text": "The horizontal distance will be greater for block Y when block X is released from height $H_{1}$."
+        },
+        {
+          "label": "C",
+          "text": "The horizontal distance will be the same for block Y in both scenarios."
+        },
+        {
+          "label": "D",
+          "text": "The answer cannot be determined without knowing the exact height of $H_{1}$ and $H_{2}$."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. If the center of mass of block X at $H_{2}$ is not as far above the ground as at $H_{1}$, then the force of Earth's gravity exerted on block X will not do as much work on block X as it would if the block were released from a height $H_{1}$. Therefore, by the work-energy theorem, block X will have less kinetic energy immediately before it collides with block Y. Therefore, block Y will leave the horizontal section of the ramp with less horizontal speed than in the original scenario. The time it takes block Y to reach the ground is independent of the horizontal speed of block Y. Therefore, in the scenario in which block X is released from a height $H_{2}$, block Y will not have as much horizontal speed as it does in the original scenario. Therefore, the horizontal distance traveled by block Y will be less in the scenario in which block X was released from a height $H_{2}$."
+    },
+    {
+      "number": 26,
+      "page": 16,
+      "stem": "Two objects, A and B, initially at rest, are “exploded” apart by the release of a coiled spring that was compressed between them. As they move apart, the velocity of object A is 5 m/s and the velocity of object B is $-2\\ \\mathrm{m/s}$. The ratio of the mass of object A to the mass of object B, $m_{A}/m_{B}$, is",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{4}{25}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{2}{5}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{1}{1}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{5}{2}$"
+        },
+        {
+          "label": "E",
+          "text": "$\\frac{25}{4}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The two objects start at rest and the compressed spring is internal to the two-object system, so the total momentum of the system stays zero when the spring is released.\n\n$m_{A}(5\\ \\mathrm{m/s}) + m_{B}(-2\\ \\mathrm{m/s}) = 0$\n\n$5m_{A} = 2m_{B}$\n\n$\\frac{m_{A}}{m_{B}} = \\frac{2}{5}$."
+    },
+    {
+      "number": 27,
+      "page": 17,
+      "stem": "Block X of mass $4M$ travels at a speed $5v_{0}$ toward block Y of mass $M$, which is initially at rest. After block X elastically collides with block Y, block X has a speed of $3v_{0}$ in the same direction as before the collision. What is the speed of block Y immediately after the collision?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$1.2v_{0}$"
+        },
+        {
+          "label": "B",
+          "text": "$3v_{0}$"
+        },
+        {
+          "label": "C",
+          "text": "$8v_{0}$"
+        },
+        {
+          "label": "D",
+          "text": "$20v_{0}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The conservation of momentum may be applied to this situation to determine the final speed of block Y.\n\n$\\Sigma\\vec{p}_{0} = \\Sigma\\vec{p}_{f}$\n\n$p_{X0} + p_{Y0} = p_{Xf} + p_{Yf}$\n\n$m_{X}v_{X0} + m_{Y}v_{Y0} = m_{X}v_{Xf} + m_{Y}v_{Yf}$\n\n$v_{Yf} = \\frac{m_{X}v_{X0} + m_{Y}v_{Y0} - m_{X}v_{Xf}}{m_{Y}}$\n\n$v_{Yf} = \\frac{4M(5v_{0}) + (M)(0) - (4M)(3v_{0})}{M}$\n\n$v_{Yf} = 8v_{0}$."
+    },
+    {
+      "number": 28,
+      "page": 17,
+      "stem": "Two identical blocks with mass 5.0 kg each are connected to the opposite ends of a compressed spring. The blocks initially slide together on a frictionless surface with velocity 2 m/s to the right. The spring is then released by remote control. At some later instant, the left block is moving at 1 m/s to the left, and the other block is moving to the right. What is the speed of the center of mass of the system at that instant?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "4 m/s"
+        },
+        {
+          "label": "B",
+          "text": "3 m/s"
+        },
+        {
+          "label": "C",
+          "text": "2 m/s"
+        },
+        {
+          "label": "D",
+          "text": "0 m/s"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The spring is internal to the two-block system and the surface is frictionless, so no net external horizontal force acts on the system and its total momentum is constant. The velocity of the center of mass is\n\n$v_{\\mathrm{com}} = \\frac{p_{\\mathrm{total}}}{m_{\\mathrm{total}}}$\n\nBoth the total momentum and the total mass stay the same when the spring is released, so the center of mass keeps the velocity it had before the release, 2 m/s to the right. (The right block itself must move at\n\n$m(1\\ \\mathrm{m/s}) + m v_{\\mathrm{right}} = 2m(2\\ \\mathrm{m/s})$\n\nso $v_{\\mathrm{right}} = 5\\ \\mathrm{m/s}$ to the right, but the center of mass still moves at 2 m/s.)"
+    },
+    {
+      "number": 29,
+      "page": 17,
+      "stem": "Two identical blocks are connected to the opposite ends of a compressed spring. The blocks initially slide together on a frictionless surface with velocity $v$ to the right. The spring is then released by remote control. At some later instant, the left block is moving at $v/2$ to the left, and the other block is moving to the right. What is the speed of the center of mass of the system at that instant?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{5v}{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{3v}{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$v$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{v}{2}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The spring is internal to the two-block system and the surface is frictionless, so no net external horizontal force acts on the system and its total momentum does not change when the spring is released. The velocity of the center of mass is\n\n$v_{\\mathrm{com}} = \\frac{p_{\\mathrm{total}}}{m_{\\mathrm{total}}}$\n\nand both the total momentum and the total mass are unchanged, so the center of mass still moves at the original velocity $v$ to the right. (The right block must move at\n\n$m\\left(-\\frac{v}{2}\\right) + m v_{\\mathrm{right}} = 2mv$\n\nso $v_{\\mathrm{right}} = \\frac{5v}{2}$, but the center of mass is unaffected by the internal spring force.)"
+    },
+    {
+      "number": 30,
+      "page": 18,
+      "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u4_43_pq30.png}\n\nA spaceship and its shuttle pod are traveling to the right in a straight line with speed $v$, as shown in the top figure above. The mass of the pod is $m$, and the mass of the spaceship is $6m$. The pod is launched, and afterward the pod is moving to the right with speed $v_{p}$ and the spaceship is moving to the right with speed $v_{f}$, where $v_{f} > v$, as shown in the bottom figure. Which of the following is true of the speed $v_{c}$ of the center of mass of the system after the pod is launched?",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq30.png",
+          "rel": "media/ap1_u4_43_pq30.png",
+          "width": 0.27
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$v_{c} = v_{f}$"
+        },
+        {
+          "label": "B",
+          "text": "$v < v_{c} < v_{f}$"
+        },
+        {
+          "label": "C",
+          "text": "$v_{c} < v$"
+        },
+        {
+          "label": "D",
+          "text": "$v_{c} = v$"
+        }
+      ],
+      "answer": "D",
+      "solution": "This option is correct. Because there are no external forces acting on the system consisting of both the pod and the spaceship, there is no impulse on this system and therefore no change in the velocity of its center of mass. Because the center of mass was moving with speed $v$ before the separation, it will continue to move at speed $v$."
+    },
+    {
+      "number": 31,
+      "page": 18,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u4_43_pq31.png}\n\nAn open cart on a level surface is rolling without frictional loss through a vertical downpour of rain, as shown above. As the cart rolls, an appreciable amount of rainwater accumulates in the cart. The speed of the cart will",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq31.png",
+          "rel": "media/ap1_u4_43_pq31.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "increase because of conservation of momentum"
+        },
+        {
+          "label": "B",
+          "text": "increase because of conservation of mechanical energy"
+        },
+        {
+          "label": "C",
+          "text": "decrease because of conservation of momentum"
+        },
+        {
+          "label": "D",
+          "text": "decrease because of conservation of mechanical energy"
+        },
+        {
+          "label": "E",
+          "text": "remain the same because the raindrops are falling perpendicular to the direction of the cart's motion"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The rain falls vertically, so a raindrop brings no horizontal momentum into the system. When the drop lands in the cart, the horizontal momentum of the cart-plus-water system is unchanged while its mass increases, so the speed must decrease:\n\n$m_{\\mathrm{cart}}v = (m_{\\mathrm{cart}} + m_{\\mathrm{water}})v'$\n\nwith $v' < v$. The rain arriving perpendicular to the motion does not mean the speed is unaffected, because the cart must still drag the collected water along with it. Mechanical energy is not conserved here either, since the raindrops come to rest relative to the cart in the horizontal direction, so kinetic energy decreases while horizontal momentum is conserved."
+    },
+    {
+      "number": 32,
+      "page": 19,
+      "stem": "\\includegraphics[width=0.20\\linewidth]{media/ap1_u4_43_pq32.png}\n\nTwo objects of mass 0.2 kg and 0.1 kg, respectively, move parallel to the $x$-axis, as shown above. The 0.2 kg object overtakes and collides with the 0.1 kg object. Immediately after the collision, the $y$-component of the velocity of the 0.2 kg object is 1 m/s upward. What is the $y$-component of the velocity of the 0.1 kg object immediately after the collision?",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq32.png",
+          "rel": "media/ap1_u4_43_pq32.png",
+          "width": 0.2
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "2 m/s downward"
+        },
+        {
+          "label": "B",
+          "text": "0.5 m/s downward"
+        },
+        {
+          "label": "C",
+          "text": "0 m/s"
+        },
+        {
+          "label": "D",
+          "text": "0.5 m/s upward"
+        },
+        {
+          "label": "E",
+          "text": "2 m/s upward"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. During the collision no external force acts on the two-object system in the $y$-direction, so the $y$-component of the total momentum is conserved. Before the collision both objects move parallel to the $x$-axis, so the initial $y$-momentum is zero.\n\n$0 = (0.2\\ \\mathrm{kg})(+1\\ \\mathrm{m/s}) + (0.1\\ \\mathrm{kg})v_{y}$\n\n$v_{y} = -2\\ \\mathrm{m/s}$\n\nThe negative sign means the 0.1 kg object moves downward with a speed of 2 m/s."
+    },
+    {
+      "number": 33,
+      "page": 20,
+      "stem": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u4_43_pq33.png}\n\nThe figure above shows the relative velocities of boxes X and Y before and after they collide on a surface with negligible friction. Which of the following correctly compares the masses of the two boxes and indicates whether the kinetic energy of the two-box system changes during the collision?",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq33.png",
+          "rel": "media/ap1_u4_43_pq33.png",
+          "width": 0.37
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Box Masses",
+        "Kinetic Energy"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Equal",
+          "text2": "Changes"
+        },
+        {
+          "label": "B",
+          "text": "Equal",
+          "text2": "Does not change"
+        },
+        {
+          "label": "C",
+          "text": "Unequal",
+          "text2": "Changes"
+        },
+        {
+          "label": "D",
+          "text": "Unequal",
+          "text2": "Does not change"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Conservation of linear momentum can be applied to compare the masses of the two boxes.\n\n$M_{X}(4v) + M_{Y}v = M_{X}(2v) + M_{Y}(3v)$\n\n$4M_{X} + M_{Y} = 2M_{X} + 3M_{Y}$\n\n$M_{X} = M_{Y}$\n\nTherefore, the box masses are equal. Next, the kinetic energy of the two-box system before and after the collision can be compared.\n\n$\\frac{1}{2}M(4v)^{2} + \\frac{1}{2}Mv^{2} = \\frac{1}{2}M(2v)^{2} + \\frac{1}{2}M(3v)^{2}$\n\n$\\frac{1}{2}M\\left[(4v)^{2} + v^{2}\\right] = \\frac{1}{2}M\\left[(2v)^{2} + (3v)^{2}\\right]$\n\n$16v^{2} + v^{2} = 4v^{2} + 9v^{2}$\n\n$17v^{2} \\neq 13v^{2}$\n\nTherefore, the kinetic energy is not constant, so the kinetic energy changed during the collision."
+    },
+    {
+      "number": 34,
+      "page": 21,
+      "stem": "\\includegraphics[width=0.63\\linewidth]{media/ap1_u4_43_pq34.png}\n\nCart A of mass $m_{A}$ travels toward cart B of mass $m_{B}$, which is initially at rest. The two carts stick together after the collision. The position $x$ of the center of mass of cart A is recorded at equal time intervals before and after the collision, as shown above. Based on the data, what can be concluded about the relative masses of carts A and B?",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq34.png",
+          "rel": "media/ap1_u4_43_pq34.png",
+          "width": 0.63
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$m_{A} > m_{B}$"
+        },
+        {
+          "label": "B",
+          "text": "$m_{A} < m_{B}$"
+        },
+        {
+          "label": "C",
+          "text": "$m_{A} = m_{B}$"
+        },
+        {
+          "label": "D",
+          "text": "The answer cannot be determined without knowing the initial speed of cart A."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Since the total momentum of the two-cart system does not change as a result of the collision, equating the initial and final momenta results in the equation\n\n$m_{A}v_{\\mathrm{before}} = (m_{A} + m_{B})v_{\\mathrm{after}}$\n\nwhich can be rearranged as follows:\n\n$v_{\\mathrm{after}} = \\frac{m_{A}}{m_{A} + m_{B}}v_{\\mathrm{before}}$ or $\\frac{v_{\\mathrm{after}}}{v_{\\mathrm{before}}} = \\frac{m_{A}}{m_{A} + m_{B}}$.\n\nComparing the two speeds of cart A in the figure, we see that cart A moves a distance of 2 tick marks in each time interval before the collision and 1.5 tick marks per time interval after the collision. So the ratio of the two speeds $\\frac{v_{\\mathrm{after}}}{v_{\\mathrm{before}}}$ is $\\frac{1.5}{2} = \\frac{3}{4}$. From the equation derived above, this must be equivalent to the ratio $\\frac{m_{A}}{m_{A} + m_{B}}$ of cart A's mass to the total mass of the two carts. Since the ratio 3/4 is greater than 1/2, cart A has greater than half of the total mass and is therefore greater in mass than cart B."
+    },
+    {
+      "number": 35,
+      "page": 21,
+      "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u4_43_pq35.png}\n\nTwo lumps of clay with masses $m$ and $2m$ are traveling in opposite directions with speed $3v$, as shown above. The lumps of clay collide and stick together. What is the speed of the combined lump of clay after the collision?",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq35.png",
+          "rel": "media/ap1_u4_43_pq35.png",
+          "width": 0.33
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero"
+        },
+        {
+          "label": "B",
+          "text": "$v$"
+        },
+        {
+          "label": "C",
+          "text": "$2v$"
+        },
+        {
+          "label": "D",
+          "text": "$3v$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Conservation of momentum dictates that the initial momentum must equal the final momentum. Defining positive to be to the right, the initial momentum of the lump of clay with mass $m$ is $3mv$ and the initial momentum of the lump of clay with mass $2m$ is $-6mv$. So, the total initial momentum is $-3mv$. The final momentum of the lumps of clay when stuck together must also equal $-3mv$, but when stuck together the clay has a total mass of $3m$ and moves with a common velocity. The final velocity of the combined lumps of clay must be $-v$ in order to satisfy conservation of momentum. The question asks about speed, so taking the absolute value of this velocity tells us that the final speed is $v$."
+    },
+    {
+      "number": 36,
+      "page": 22,
+      "stem": "Two people of unequal mass are initially standing still on ice with negligible friction. They then simultaneously push each other horizontally. Afterward, which of the following is true?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The kinetic energies of the two people are equal."
+        },
+        {
+          "label": "B",
+          "text": "The speeds of the two people are equal."
+        },
+        {
+          "label": "C",
+          "text": "The momenta of the two people are of equal magnitude."
+        },
+        {
+          "label": "D",
+          "text": "The center of mass of the two-person system moves in the direction of the less massive person."
+        },
+        {
+          "label": "E",
+          "text": "The less massive person has a smaller initial acceleration than the more massive person."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The two people push on each other with forces of equal magnitude and opposite direction for the same time interval, so each person receives an impulse of the same magnitude and the momenta of the two people have equal magnitudes. The speeds are not equal, because momentum is $mv$ and the masses differ, and the kinetic energies are not equal either, because\n\n$K = \\frac{p^{2}}{2m}$\n\nis larger for the less massive person. The total momentum of the two-person system remains zero, so its center of mass stays at rest and does not move in either direction. The less massive person has the larger acceleration, since $a = F/m$ with the same force magnitude."
+    },
+    {
+      "number": 37,
+      "page": 22,
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Trial",
+          "$m_{X}$ (kg)",
+          "$m_{Y}$ (kg)",
+          "$v_{Xi}$ (m/s)",
+          "$v_{Yi}$ (m/s)",
+          "$v_{Xf}$ (m/s)",
+          "$v_{Yf}$ (m/s)"
+        ],
+        "rows": [
+          [
+            "1",
+            "5",
+            "2",
+            "3",
+            "-1",
+            "0.7",
+            "4.7"
+          ],
+          [
+            "2",
+            "3",
+            "2",
+            "2",
+            "-2",
+            "0.4",
+            "0.4"
+          ],
+          [
+            "3",
+            "2",
+            "2",
+            "4",
+            "0",
+            "0",
+            "4"
+          ]
+        ]
+      },
+      "stem": "An experiment is performed in which a collision occurs between cart X and cart Y. Data are collected about each cart before and after a collision takes place. Which data from the table should the student use to verify the conservation of momentum for each trial, and what is a justification for using those data?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The initial and final velocity of cart X and the initial and final velocity of cart Y, because the speeds should be compared before and after the collision."
+        },
+        {
+          "label": "B",
+          "text": "The mass of cart X, the initial velocity of cart X, and the final velocity of cart X, because the momentum of cart X should be determined before and after the collision."
+        },
+        {
+          "label": "C",
+          "text": "The mass of cart Y, the initial velocity of cart Y, and the final velocity of cart Y, because the momentum of cart Y should be determined before and after the collision."
+        },
+        {
+          "label": "D",
+          "text": "All data are necessary to verify the conservation of momentum, because all information for each cart should be known."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. All columns of data are necessary to verify the conservation of momentum. To verify the conservation of momentum for each trial, multiply the mass of each cart by the respective cart's initial velocity and final velocity. Compare the total momentum of the two-cart system before the collision to the total momentum of the system after the collision."
+    },
+    {
+      "number": 38,
+      "page": 23,
+      "stem": "\\includegraphics[width=0.44\\linewidth]{media/ap1_u4_43_pq38.png}\n\nIn an experiment, a spring is placed between object X and object Y. Object X has twice the mass of object Y, which has mass $M$. The two objects are pushed together until the spring is at its maximum compression, as shown in the figure. The objects are released from rest, and data are collected for the speed of each object immediately after the spring is no longer compressed. However, the graph does not indicate which object corresponds to a given velocity, and the positive direction is not indicated. Which of the following correctly describes the velocities of object X and object Y after the collision?",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq38.png",
+          "rel": "media/ap1_u4_43_pq38.png",
+          "width": 0.44
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Object X travels at $4\\ \\frac{\\mathrm{m}}{\\mathrm{s}}$ and object Y travels at $-2\\ \\frac{\\mathrm{m}}{\\mathrm{s}}$ after the spring is no longer compressed."
+        },
+        {
+          "label": "B",
+          "text": "Object X travels at $-2\\ \\frac{\\mathrm{m}}{\\mathrm{s}}$ and object Y travels at $4\\ \\frac{\\mathrm{m}}{\\mathrm{s}}$ after the spring is no longer compressed."
+        },
+        {
+          "label": "C",
+          "text": "Either object can have either speed because the conservation of momentum will still be maintained."
+        },
+        {
+          "label": "D",
+          "text": "Not enough information is given to match the objects to a specific speed after the spring is no longer compressed."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. For momentum to be conserved, the momentum of the system of both masses should be zero before the objects are released from rest and after the spring is no longer compressed. If object X's mass is twice as large as object Y's mass, then object Y must have a speed that is twice as large as that for object X."
+    },
+    {
+      "number": 39,
+      "page": 24,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u4_43_pq39.png}\n\nA student must conduct an experiment to verify the conservation of momentum for a closed two-cart system. Cart X and cart Y travel toward each other and eventually collide, as shown in the figure. The student has determined the following procedure.\n\nStep 1: Measure the mass of cart X and cart Y with a balance.\n\nStep 2: Use a motion sensor to record data of the velocity of each cart before, during, and after the collision.\n\nStep 3: Use the data and $\\Sigma\\vec{p}_{0} = \\Sigma\\vec{p}_{f}$ to determine if the right-hand side of the equation is equal to the left-hand side of the equation.\n\nWhich of the following steps should the student add to the procedure so that the conservation of momentum can be experimentally verified?",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq39.png",
+          "rel": "media/ap1_u4_43_pq39.png",
+          "width": 0.45
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Conduct the experiment on a smooth, level surface."
+        },
+        {
+          "label": "B",
+          "text": "Attach adhesive strips to each cart so that they stick together after they collide."
+        },
+        {
+          "label": "C",
+          "text": "Ensure that the mass of each cart is the same."
+        },
+        {
+          "label": "D",
+          "text": "Ensure that the initial speed of each cart is the same."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. If the surface is not relatively smooth and horizontal, the force due to gravity from Earth will exert a net force on the two-cart system that will change the momentum of the system throughout the experiment. In this case, the system is open, and momentum changes within an open system."
+    },
+    {
+      "number": 40,
+      "page": 24,
+      "stem": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u4_43_pq40.png}\n\nA system consists of two spheres, of mass $m$ and $2m$, connected by a rod of negligible mass, as shown above. The system is held at its center of mass with the rod horizontal and released from rest near Earth's surface at time $t = 0$. Which of the following best explains why the system does not rotate around its center of mass as it falls?",
+      "images": [
+        {
+          "file": "ap1_u4_43_pq40.png",
+          "rel": "media/ap1_u4_43_pq40.png",
+          "width": 0.23
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The Earth exerts the same gravitational force on both spheres, causing them to accelerate at the same rate."
+        },
+        {
+          "label": "B",
+          "text": "The Earth exerts the same gravitational force on both spheres, generating torques that cancel out."
+        },
+        {
+          "label": "C",
+          "text": "The Earth exerts a larger gravitational force on the sphere of mass $2m$, but that sphere is closer to the center of mass and the torques cancel out."
+        },
+        {
+          "label": "D",
+          "text": "The Earth exerts a larger gravitational force on the sphere of mass $2m$, but that sphere has more inertia and the torques cancel out."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The gravitational force on the sphere of mass $2m$ is twice as large as the force on the sphere of mass $m$, but that sphere is also closer to the center of mass of the system. Taking the center of each sphere to be a distance $L$ apart, the center of mass lies a distance $L/3$ from the $2m$ sphere and $2L/3$ from the $m$ sphere. About the center of mass the torques are\n\n$\\tau_{2m} = (2mg)\\left(\\frac{L}{3}\\right)$ and $\\tau_{m} = (mg)\\left(\\frac{2L}{3}\\right)$\n\nso the two torques have equal magnitudes and opposite directions and cancel. With zero net torque about the center of mass, the system does not rotate while it falls."
+    }
+  ]
+}

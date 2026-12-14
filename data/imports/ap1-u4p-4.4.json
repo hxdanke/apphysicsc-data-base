@@ -1,0 +1,887 @@
+{
+  "course": "ap1",
+  "topic": "4.4",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice4.4",
+    "title": "AP Physics 1 — MCQ Practice 4.4 (Scoring Guide)",
+    "file": "8e38de4b-e12c-4b4e-94ea-2aaaf975a38e_7bf9ba27-9780-4421-88c1-39c00b57caca_SG_MCQPractice4.4-20261209-074301-0838ae7a-4907-4706-8d79-4a45b31e6547.pdf",
+    "pages": 27
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "A 1.0 kg lump of clay is sliding to the right on a frictionless surface with speed 2 m/s. It collides head-on and sticks to a 0.5 kg metal sphere that is sliding to the left with speed 4 m/s. What is the kinetic energy of the combined objects after the collision?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "6 J"
+        },
+        {
+          "label": "B",
+          "text": "4 J"
+        },
+        {
+          "label": "C",
+          "text": "2 J"
+        },
+        {
+          "label": "D",
+          "text": "0 J"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Take the direction of the clay's motion as positive. The total momentum of the two-object system before the collision is $p=(1.0\\ \\mathrm{kg})(2\\ \\mathrm{m/s})+(0.5\\ \\mathrm{kg})(-4\\ \\mathrm{m/s})=2\\ \\mathrm{kg\\cdot m/s}-2\\ \\mathrm{kg\\cdot m/s}=0$. No external horizontal force acts on the system, so the total momentum is the same after the collision. Because the two objects stick together, they form a single object of mass $1.5\\ \\mathrm{kg}$ whose momentum is zero, so its velocity is zero as well. The kinetic energy of the combined objects is therefore $K=\\frac{1}{2}(1.5\\ \\mathrm{kg})(0)^{2}=0\\ \\mathrm{J}$: all of the kinetic energy of the system is dissipated as the clay deforms and the objects come to rest together."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "A 2 kg object traveling at 5 m/s on a frictionless horizontal surface collides head-on with and sticks to a 3 kg object initially at rest. Which of the following correctly identifies the change in total kinetic energy and the resulting speed of the objects after the collision?",
+      "choice_layout": "table",
+      "table_headers": [
+        "Kinetic Energy",
+        "Speed"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Increases",
+          "text2": "2 m/s"
+        },
+        {
+          "label": "B",
+          "text": "Increases",
+          "text2": "3.2 m/s"
+        },
+        {
+          "label": "C",
+          "text": "Decreases",
+          "text2": "2 m/s"
+        },
+        {
+          "label": "D",
+          "text": "Decreases",
+          "text2": "3.2 m/s"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The collision is perfectly inelastic, so momentum is conserved while kinetic energy is not. Taking the direction of the $2\\ \\mathrm{kg}$ object as positive, the momentum of the system before the collision is $p=(2\\ \\mathrm{kg})(5\\ \\mathrm{m/s})=10\\ \\mathrm{kg\\cdot m/s}$. After the collision the joined object of mass $5\\ \\mathrm{kg}$ moves with speed $v_{f}=\\frac{10\\ \\mathrm{kg\\cdot m/s}}{5\\ \\mathrm{kg}}=2\\ \\mathrm{m/s}$. The kinetic energy before the collision is $K_{0}=\\frac{1}{2}(2\\ \\mathrm{kg})(5\\ \\mathrm{m/s})^{2}=25\\ \\mathrm{J}$ and after the collision it is $K_{f}=\\frac{1}{2}(5\\ \\mathrm{kg})(2\\ \\mathrm{m/s})^{2}=10\\ \\mathrm{J}$. The kinetic energy decreases by $15\\ \\mathrm{J}$, so the correct row is choice C."
+    },
+    {
+      "number": 3,
+      "page": 1,
+      "stem": "A cart of mass $m$ is moving with negligible friction along a track with known speed $v_{1}$ to the right. It collides with and sticks to a cart of mass $4m$ moving with known speed $v_{2}$ to the right. Which of the two principles, conservation of momentum and conservation of mechanical energy, must be applied to determine the final speed of the carts, and why?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Only conservation of momentum, because the momentum lost by one cart is gained by the other and there is only one unknown quantity."
+        },
+        {
+          "label": "B",
+          "text": "Both conservation of mechanical energy and conservation of momentum, because both principles apply in any collision."
+        },
+        {
+          "label": "C",
+          "text": "Both conservation of mechanical energy and conservation of momentum, because neither cart changes direction."
+        },
+        {
+          "label": "D",
+          "text": "Either conservation of momentum or conservation of mechanical energy, because only one equation is required to solve for the one unknown variable."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The two carts stick together, so the collision is perfectly inelastic and mechanical energy is not conserved: some kinetic energy is converted into internal energy as the carts deform and lock together. Conservation of mechanical energy therefore cannot be used. Momentum, however, is conserved because no net external horizontal force acts on the two-cart system, and the single equation $mv_{1}+(4m)v_{2}=(5m)v_{f}$ contains only one unknown, $v_{f}$. Notice that both carts move to the right, so both momenta have the same sign."
+    },
+    {
+      "number": 4,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u4_44_pq4.png}\n\nObject X travels across a horizontal surface and collides with object Y. The velocity as a function of time for object X and object Y before, during, and after the collision is shown in the graph. Both objects have a mass of 2 kg. Which of the following correctly describes the momentum $\\vec{p}$ of the system and the kinetic energy $K$ of the system?",
+      "images": [
+        {
+          "file": "ap1_u4_44_pq4.png",
+          "rel": "media/ap1_u4_44_pq4.png",
+          "width": 0.55
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "$\\vec{p}$",
+        "$K$"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Conserved",
+          "text2": "Conserved"
+        },
+        {
+          "label": "B",
+          "text": "Conserved",
+          "text2": "Not conserved"
+        },
+        {
+          "label": "C",
+          "text": "Not conserved",
+          "text2": "Conserved"
+        },
+        {
+          "label": "D",
+          "text": "Not conserved",
+          "text2": "Not conserved"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The momentum of the system is conserved. To approximate the momentum of the system before the collision and after the collision, the following procedure can be used:\n\n$\\Sigma\\vec{p}_{0}=\\Sigma\\vec{p}_{f}$\n\n$p_{X0}+p_{Y0}=p_{Xf}+p_{Yf}$\n\n$m_{X}v_{X0}+m_{Y}v_{Y0}=m_{X}v_{Xf}+m_{Y}v_{Yf}$\n\n$(2\\ \\mathrm{kg})(4\\ \\mathrm{m/s})+(2\\ \\mathrm{kg})(-2\\ \\mathrm{m/s})=(2\\ \\mathrm{kg}+2\\ \\mathrm{kg})(1\\ \\mathrm{m/s})$\n\n$4\\ \\mathrm{kg\\cdot m/s}=4\\ \\mathrm{kg\\cdot m/s}$\n\nTherefore momentum is conserved. To approximate the kinetic energy of the system before the collision and after the collision, the following procedure can be used:\n\n$\\Sigma K_{0}=K_{X0}+K_{Y0}$\n\n$\\Sigma K_{0}=\\frac{1}{2}m_{X}v_{X0}^{2}+\\frac{1}{2}m_{Y}v_{Y0}^{2}$\n\n$\\Sigma K_{0}=\\frac{1}{2}(2\\ \\mathrm{kg})(4\\ \\mathrm{m/s})^{2}+\\frac{1}{2}(2\\ \\mathrm{kg})(2\\ \\mathrm{m/s})^{2}$\n\n$\\Sigma K_{0}=20\\ \\mathrm{J}$\n\n$\\Sigma K_{f}=K_{Xf}+K_{Yf}$\n\n$\\Sigma K_{f}=\\frac{1}{2}m_{X}v_{Xf}^{2}+\\frac{1}{2}m_{Y}v_{Yf}^{2}$\n\n$\\Sigma K_{f}=\\frac{1}{2}(2\\ \\mathrm{kg})(1\\ \\mathrm{m/s})^{2}+\\frac{1}{2}(2\\ \\mathrm{kg})(1\\ \\mathrm{m/s})^{2}$\n\n$\\Sigma K_{f}=2\\ \\mathrm{J}$\n\nTherefore kinetic energy is not conserved."
+    },
+    {
+      "number": 5,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u4_44_pq5.png}\n\nA railroad car of mass $m$ is moving with speed $u$ when it collides with and connects to a second railroad car of mass $3m$, initially at rest, as shown above. How do the speed and kinetic energy of the connected cars compare to those of the single car of mass $m$ before the collision?",
+      "images": [
+        {
+          "file": "ap1_u4_44_pq5.png",
+          "rel": "media/ap1_u4_44_pq5.png",
+          "width": 0.33
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Speed",
+        "Kinetic Energy"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Less",
+          "text2": "Less"
+        },
+        {
+          "label": "B",
+          "text": "Less",
+          "text2": "The same"
+        },
+        {
+          "label": "C",
+          "text": "The same",
+          "text2": "Less"
+        },
+        {
+          "label": "D",
+          "text": "The same",
+          "text2": "The same"
+        },
+        {
+          "label": "E",
+          "text": "Greater",
+          "text2": "The same"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Momentum is conserved in the collision, so $mu=(m+3m)v_{f}=(4m)v_{f}$, which gives $v_{f}=\\frac{u}{4}$. The speed of the connected cars is therefore less than the speed of the single car. The kinetic energy before the collision is $K_{0}=\\frac{1}{2}mu^{2}$ and the kinetic energy after the collision is $K_{f}=\\frac{1}{2}(4m)\\left(\\frac{u}{4}\\right)^{2}=\\frac{1}{8}mu^{2}=\\frac{1}{4}K_{0}$, so the kinetic energy is also less. Only one quarter of the original kinetic energy remains; the rest was converted into internal energy as the cars coupled."
+    },
+    {
+      "number": 6,
+      "page": 5,
+      "stem": "In a classroom at time $t=0$, a sphere is thrown upward at a $45^{\\circ}$ angle to the horizontal. At time $t_{1}$, while the sphere is still rising, it bounces off the ceiling elastically and with no friction. Which of the following pairs of graphs could represent the sphere's horizontal velocity and vertical velocity as functions of time $t$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.75\\linewidth]{media/ap1_u4_44_pq6a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.73\\linewidth]{media/ap1_u4_44_pq6b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.75\\linewidth]{media/ap1_u4_44_pq6c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.74\\linewidth]{media/ap1_u4_44_pq6d.png}"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. No horizontal force acts on the sphere, either before or during the elastic bounce, so its horizontal velocity stays constant and its graph is a horizontal line at a positive value of $v_{x}$. Vertically the sphere is in free fall, so $v_{y}$ starts positive and decreases linearly at the constant rate $g$; the elastic and frictionless bounce off the ceiling reverses the vertical velocity without changing its magnitude, so at $t_{1}$ the graph drops abruptly to the opposite (negative) value and then continues to decrease linearly with the same slope. Only the pair in choice B shows a constant horizontal velocity together with a vertical velocity that is continuous in slope through the bounce, so B is correct. Choice A has no jump in $v_{y}$ at all, and choices C and D show a horizontal velocity that changes at $t_{1}$, which would require a horizontal force."
+    },
+    {
+      "number": 7,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u4_44_pq7.png}\n\nSphere 1 of mass $m$ and sphere 2 of mass $2m$ hang from light strings. Sphere 1 is pulled back, as shown above, and released from rest. Sphere 1 has kinetic energy $K_{i}$ immediately before colliding with sphere 2. The two spheres stick together and move horizontally for an instant after the collision. During the collision, what is the change in the kinetic energy $\\Delta K$ of the two-sphere system?",
+      "images": [
+        {
+          "file": "ap1_u4_44_pq7.png",
+          "rel": "media/ap1_u4_44_pq7.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0$"
+        },
+        {
+          "label": "B",
+          "text": "$-\\frac{K_{i}}{3}$"
+        },
+        {
+          "label": "C",
+          "text": "$-\\frac{K_{i}}{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$-\\frac{2K_{i}}{3}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. This question can be solved by applying conservation of momentum to the collision between the spheres. Let the speed of sphere 1 immediately before the collision be $v_{i}$. In terms of $v_{i}$, the kinetic energy and momentum of the two-sphere system immediately before the collision are then $K_{i}=\\frac{1}{2}mv_{i}^{2}$ and $p=mv_{i}$, respectively. Since the momentum of the system does not change during the collision, the common speed $v_{f}$ of the two spheres immediately after the collision can be found by equating expressions for the momentum of the system immediately before and after the collision: $p=mv_{i}=(3m)v_{f}$. Solving for $v_{f}$ gives $v_{f}=\\frac{1}{3}v_{i}$.\n\nAs a result, the kinetic energy of the system immediately after the collision is $K_{f}=\\frac{1}{2}(3m)v_{f}^{2}=\\frac{1}{2}(3m)\\left(\\frac{1}{3}v_{i}\\right)^{2}=\\frac{3}{9}\\times\\frac{1}{2}mv_{i}^{2}$, which is $\\frac{1}{3}K_{i}$. During the collision, then, the kinetic energy changes by an amount $\\Delta K=K_{f}-K_{i}=\\frac{1}{3}K_{i}-K_{i}=-\\frac{2}{3}K_{i}$."
+    },
+    {
+      "number": 8,
+      "page": 7,
+      "stem": "Two particles collide and stick together. If no external forces act on the two particles, which of the following is correct for the change in total momentum $\\Delta p$ and the change in total kinetic energy $\\Delta K$ of the two particles?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\Delta p<0$; $\\Delta K<0$"
+        },
+        {
+          "label": "B",
+          "text": "$\\Delta p<0$; $\\Delta K=0$"
+        },
+        {
+          "label": "C",
+          "text": "$\\Delta p=0$; $\\Delta K<0$"
+        },
+        {
+          "label": "D",
+          "text": "$\\Delta p=0$; $\\Delta K=0$"
+        },
+        {
+          "label": "E",
+          "text": "$\\Delta p=0$; $\\Delta K>0$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. With no external forces acting on the two particles, the total momentum of the system cannot change, so $\\Delta p=0$; this is true for every collision, elastic or not. A collision in which the particles stick together is perfectly inelastic, so the kinetic energy of the system is not conserved: some of it is transformed into internal energy as the particles deform, which means $\\Delta K<0$. Choices A and B are wrong because momentum is conserved, and choices D and E are wrong because a perfectly inelastic collision always loses kinetic energy."
+    },
+    {
+      "number": 9,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u4_44_pq9.png}\n\nBlock X of mass $M$ travels in the positive direction with a speed $v_{\\mathrm{X}}$ toward block Y of mass $M$ that is at rest, as shown in Figure 1. After the collision, block Y travels with a speed of $v_{\\mathrm{Y}}$ in the positive direction while block X remains at rest. The horizontal surface that the blocks slide across is considered to be smooth. How can a student determine whether the collision is elastic or inelastic?",
+      "images": [
+        {
+          "file": "ap1_u4_44_pq9.png",
+          "rel": "media/ap1_u4_44_pq9.png",
+          "width": 0.48
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The student only needs to observe that the blocks do not stick together after the collision, which means that the collision is elastic."
+        },
+        {
+          "label": "B",
+          "text": "The masses of both blocks are known, and the initial and final velocities are both blocks are known. Therefore, the student must compare the initial momentum of the two-block system before the collision and after the collision using $\\Sigma\\vec{p}_{0}=\\Sigma\\vec{p}_{f}$."
+        },
+        {
+          "label": "C",
+          "text": "The masses of both blocks are known, and the initial and final velocities are both blocks are known. The student should use $\\Delta\\vec{p}=m\\Delta\\vec{v}$ for either block X or block Y to determine how much the block's momentum has changed."
+        },
+        {
+          "label": "D",
+          "text": "The masses of both blocks are known, and the initial and final velocities are both blocks are known. Therefore, the student must compare the initial kinetic energy of the two-block system before the collision and after the collision using $\\Delta K=\\frac{1}{2}m\\Delta v^{2}$."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The kinetic energy of the two-block system immediately before the collision should be compared with the kinetic energy immediately after the collision to determine if kinetic energy is conserved. If kinetic energy is conserved, the collision is elastic. Otherwise, the collision is a type of inelastic collision, even if the two objects do not stick together."
+    },
+    {
+      "number": 10,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u4_44_pq10.png}\n\nTwo identical objects, X and Y, move toward each other at different speeds on a horizontal surface with negligible friction, as shown in the top figure. The objects then collide elastically and move away from each other. The kinetic energy of object X as a function of time is shown in the graph. Which of the following is true of the speed $v_{\\mathrm{Y}}$ of object Y?",
+      "images": [
+        {
+          "file": "ap1_u4_44_pq10.png",
+          "rel": "media/ap1_u4_44_pq10.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$v_{\\mathrm{Y}}$ after the collision is greater than it was before the collision."
+        },
+        {
+          "label": "B",
+          "text": "$v_{\\mathrm{Y}}$ after the collision is equal to what it was before the collision."
+        },
+        {
+          "label": "C",
+          "text": "$v_{\\mathrm{Y}}$ after the collision is less than it was before the collision."
+        },
+        {
+          "label": "D",
+          "text": "$v_{\\mathrm{Y}}$ after the collision cannot be compared to what it was before the collision without knowing the mass of the objects."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Since the objects collide elastically, the kinetic energy of the two-object system before the collision is equal to the kinetic energy of the two-object system after the collision. Since the kinetic energy of object X decreases, the kinetic energy of object Y must increase. Since the mass of object Y remains constant, if the kinetic energy of object Y increases, the speed of object Y must also increase."
+    },
+    {
+      "number": 11,
+      "page": 9,
+      "stem": "Which of the following is true of the conservation of momentum and kinetic energy?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Momentum is conserved only in elastic collisions."
+        },
+        {
+          "label": "B",
+          "text": "Momentum is conserved only in inelastic collisions."
+        },
+        {
+          "label": "C",
+          "text": "Kinetic energy is conserved only in elastic collisions."
+        },
+        {
+          "label": "D",
+          "text": "Kinetic energy is conserved only in inelastic collisions."
+        },
+        {
+          "label": "E",
+          "text": "Both require the same conditions in order to be conserved."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Whenever the net external force on a system is negligible during a collision, the total momentum of the system is the same before and after the collision, whether the collision is elastic or inelastic; that is why choices A and B are wrong. Kinetic energy is different: it is conserved only when the collision is elastic, because in an inelastic collision some of the kinetic energy is transformed into internal energy (deformation, thermal energy, sound). Choice C is therefore the only correct statement."
+    },
+    {
+      "number": 12,
+      "page": 10,
+      "stem": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u4_44_pq12.png}\n\nA dart and a rubber sphere are suspended from the same point by light strings. When the dart is released from the position shown above, it swings downward until its tip strikes the sphere. The dart can have different tips attached. Tip A will stick into the rubber sphere upon impact. Tip B will bounce inelastically off the sphere. Tip C will bounce elastically off the sphere. For which tip, if any, will the sphere swing to the greatest maximum angle $\\theta$?",
+      "images": [
+        {
+          "file": "ap1_u4_44_pq12.png",
+          "rel": "media/ap1_u4_44_pq12.png",
+          "width": 0.28
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Tip A"
+        },
+        {
+          "label": "B",
+          "text": "Tip B"
+        },
+        {
+          "label": "C",
+          "text": "Tip C"
+        },
+        {
+          "label": "D",
+          "text": "None of the tips; the angle will be the same for each."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The angle that the sphere moves from its initial position is proportional to the initial speed of the sphere, and hence the kinetic energy transferred to the sphere. Tip C will bounce off elastically, so no mechanical energy will be lost. Therefore, the initial kinetic energy of the sphere will be the greatest."
+    },
+    {
+      "number": 13,
+      "page": 11,
+      "stem": "A student must analyze data collected from an experiment in which a block of mass $2M$ traveling with a speed $v_{0}$ collides with a block of mass $M$ that is initially at rest. After the collision, the two blocks stick together. Which of the following applications of the equation for the conservation of momentum represent the initial and final momentum of the system for a completely inelastic collision between the blocks? Justify your selection. Select two answers.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$2Mv_{0}=3Mv_{f}$, because the blocks stick together after the collision."
+        },
+        {
+          "label": "B",
+          "text": "$3Mv_{0}=3Mv_{f}$, because the blocks stick together after the collision."
+        },
+        {
+          "label": "C",
+          "text": "$2Mv_{0}=2Mv_{f}+Mv_{f}$, because the blocks stick together after the collision."
+        },
+        {
+          "label": "D",
+          "text": "$2Mv_{0}=Mv_{0}+3Mv_{f}$, because the blocks do not stick together after the collision."
+        }
+      ],
+      "answer": "A, C",
+      "solution": "Choice A is correct. The left-hand side of the equation shows that only the block of mass $2M$ travels with a speed of $v_{0}$. Therefore, the block of mass $2M$ is the only block that has initial momentum. The right-hand side of the equation is correct because both blocks stick together and move with the same final common speed of $v_{f}$. Therefore, the two blocks can be treated as single objects after an inelastic collision that moves with speed $v_{f}$.\n\nChoice C is also correct. The left-hand side of the equation shows that only the block of mass $2M$ travels with a speed of $v_{0}$. Therefore, the block of mass $2M$ is the only block that has initial momentum. The right-hand side of the equation is correct because both blocks, even though they stick together, move with the same final common speed of $v_{f}$. Therefore, the two blocks that move together can be treated as isolated blocks that each travel with speed $v_{f}$."
+    },
+    {
+      "number": 14,
+      "page": 12,
+      "stem": "Two identical carts are free to move along a straight frictionless track. At time $t_{1}$, cart X is moving at 2.0 m/s when it collides with and sticks to cart Y, which is initially at rest. Which of the following graphs best shows the velocity of cart X before and after the collision?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.70\\linewidth]{media/ap1_u4_44_pq14a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.70\\linewidth]{media/ap1_u4_44_pq14b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.70\\linewidth]{media/ap1_u4_44_pq14c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.70\\linewidth]{media/ap1_u4_44_pq14d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "This option is correct. Using conservation of momentum, the final velocity of cart X is found to be 1 m/s: $m(2.0\\ \\mathrm{m/s})=(2m)v_{f}$ gives $v_{f}=1.0\\ \\mathrm{m/s}$. Cart Y will gain half of the original momentum and cart X will lose half of its original momentum, resulting in half the original velocity for cart X. The graph in this option therefore shows the velocity of cart X constant at 2 m/s until time $t_{1}$ and then stepping down to 1 m/s, where it stays constant because the joined carts keep moving at that speed."
+    },
+    {
+      "number": 15,
+      "page": 15,
+      "stem": "A ball is dropped and bounces off the floor. Its speed is the same immediately before and immediately after the collision.\n\nHow does the height to which the ball bounces compare to the height from which it was dropped?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It is less."
+        },
+        {
+          "label": "B",
+          "text": "It is the same."
+        },
+        {
+          "label": "C",
+          "text": "It is greater."
+        },
+        {
+          "label": "D",
+          "text": "It cannot be determined without knowing the value of the height from which the ball was dropped."
+        },
+        {
+          "label": "E",
+          "text": "It cannot be determined without knowing the value of the ball's speed as it hits the floor."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The ball leaves the floor with the same speed that it had just before the collision, so it starts its upward trip with the same kinetic energy that it had at the floor after falling. Since the floor does no work on the ball during the bounce, the mechanical energy after the collision equals the mechanical energy before it, and the ball rises back to the height from which it was dropped. For any other height, either mechanical energy would have been lost or created."
+    },
+    {
+      "number": 16,
+      "page": 15,
+      "stem": "Refer to the following material for answering the questions.\n\n\\includegraphics[width=0.46\\linewidth]{media/ap1_u4_44_pq16.png}\n\nBlock 1 of mass $m_{1}$ and block 2 of mass $m_{2}$ are sliding along the same line on a horizontal frictionless surface when they collide at time $t_{c}$. The graph above shows the velocities of the blocks as a function of time.\n\nHow does the kinetic energy of the two-block system after the collision compare with its kinetic energy before the collision, and why?",
+      "images": [
+        {
+          "file": "ap1_u4_44_pq16.png",
+          "rel": "media/ap1_u4_44_pq16.png",
+          "width": 0.46
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "It is less, because the blocks have the same velocity after the collision, so some of their kinetic energy was transformed into internal energy."
+        },
+        {
+          "label": "B",
+          "text": "It is less, because the blocks have velocities in opposite directions before the collision, so some of their kinetic energy cancels."
+        },
+        {
+          "label": "C",
+          "text": "It is the same, because the collision was instantaneous, so the effect of external forces during the collision is negligible."
+        },
+        {
+          "label": "D",
+          "text": "It is the same, because the blocks have the same velocity after the collision, and there is no friction acting on them."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Before the collision block 1 moves at $+4.0\\ \\mathrm{m/s}$ and block 2 at $-1.0\\ \\mathrm{m/s}$, and after the collision the two blocks move together at $+1.0\\ \\mathrm{m/s}$. The total momentum of the system is unchanged, but kinetic energy is not a vector, so it cannot \"cancel.\" Adding the kinetic energies before the collision and comparing with the kinetic energy of the combined blocks afterward shows that the total kinetic energy decreased. The missing energy was transformed into internal energy (deformation, sound, and thermal energy), which is what happens in a perfectly inelastic collision."
+    },
+    {
+      "number": 17,
+      "page": 16,
+      "stem": "Refer to the following material for answering the questions.\n\n\\includegraphics[width=0.46\\linewidth]{media/ap1_u4_44_pq16.png}\n\nBlock 1 of mass $m_{1}$ and block 2 of mass $m_{2}$ are sliding along the same line on a horizontal frictionless surface when they collide at time $t_{c}$. The graph above shows the velocities of the blocks as a function of time.\n\nWhich block has the greater mass, and what information indicates this?",
+      "images": [
+        {
+          "file": "ap1_u4_44_pq16.png",
+          "rel": "media/ap1_u4_44_pq16.png",
+          "width": 0.46
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Block 1, because it had a greater speed before the collision."
+        },
+        {
+          "label": "B",
+          "text": "Block 1, because the velocity after the collision is in the same direction as its velocity before the collision."
+        },
+        {
+          "label": "C",
+          "text": "Block 2, because it had a smaller speed before the collision."
+        },
+        {
+          "label": "D",
+          "text": "Block 2, because the final velocity is closer to the initial velocity of block 2 than it is to the initial velocity of block 1."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The momentum is unchanged, so $m_{1}(+4.0)+m_{2}(-1.0)=(m_{1}+m_{2})(+1.0)$, which gives $3m_{1}=2m_{2}$ and therefore $m_{2}=1.5m_{1}$: block 2 is more massive. The velocity change of a block is inversely proportional to its mass, so the more massive block changes velocity less. Block 2 goes from $-1.0\\ \\mathrm{m/s}$ to $+1.0\\ \\mathrm{m/s}$, a change of $2.0\\ \\mathrm{m/s}$, while block 1 goes from $+4.0\\ \\mathrm{m/s}$ to $+1.0\\ \\mathrm{m/s}$, a change of $3.0\\ \\mathrm{m/s}$; the shared final velocity sits closer to the initial velocity of block 2."
+    },
+    {
+      "number": 18,
+      "page": 17,
+      "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u4_44_pq18.png}\n\nA block of mass 1 kg slides on a frictionless, horizontal surface with a velocity of 3.0 m/s to the right, as shown above, and collides with a block of mass 2 kg that is at rest. As a result of the collision, the 1 kg block comes to rest. Which of the following correctly states whether the collision is elastic or inelastic and provides a valid justification?",
+      "images": [
+        {
+          "file": "ap1_u4_44_pq18.png",
+          "rel": "media/ap1_u4_44_pq18.png",
+          "width": 0.42
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Elastic, because the total momentum before the collision equals the total momentum after."
+        },
+        {
+          "label": "B",
+          "text": "Elastic, because some of the initial kinetic energy is converted to other forms of energy but the total energy is conserved."
+        },
+        {
+          "label": "C",
+          "text": "Inelastic, because the total momentum before the collision does not equal the total momentum after."
+        },
+        {
+          "label": "D",
+          "text": "Inelastic, because some of the initial kinetic energy is converted into nonmechanical energy."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Since no external horizontal force acts on the two-block system, its momentum stays the same. Setting the pre-collision momentum equal to the post-collision momentum, we get $(1\\ \\mathrm{kg})(3.0\\ \\mathrm{m/s})=(2\\ \\mathrm{kg})v_{2}$, which yields $v_{2}=1.5\\ \\mathrm{m/s}$. To now check if kinetic energy was lost during the collision, we can calculate the initial kinetic energy, $K_{i}=\\frac{1}{2}m_{1}v_{1}^{2}=4.5\\ \\mathrm{J}$, and the final kinetic energy, $K_{f}=\\frac{1}{2}m_{2}v_{2}^{2}=\\frac{1}{2}(2\\ \\mathrm{kg})(1.5\\ \\mathrm{m/s})^{2}=2.25\\ \\mathrm{J}$. The system lost kinetic energy and therefore the collision was inelastic."
+    },
+    {
+      "number": 19,
+      "page": 18,
+      "stem": "In a one-dimensional perfectly elastic collision, an object of mass $m$ is traveling with speed $v_{0}$ in the $+x$-direction when it strikes an object with mass $3m$ that is at rest. What are the objects' velocities following the collision?",
+      "choice_layout": "table",
+      "table_headers": [
+        "Object of Mass m",
+        "Object of Mass 3m"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero",
+          "text2": "$v_{0}/3$, $+x$-direction"
+        },
+        {
+          "label": "B",
+          "text": "$v_{0}/4$, $+x$-direction",
+          "text2": "$v_{0}/2$, $+x$-direction"
+        },
+        {
+          "label": "C",
+          "text": "$v_{0}/2$, $+x$-direction",
+          "text2": "$v_{0}/2$, $+x$-direction"
+        },
+        {
+          "label": "D",
+          "text": "$v_{0}/2$, $-x$-direction",
+          "text2": "$v_{0}/2$, $+x$-direction"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. In a perfectly elastic collision the momentum and the kinetic energy of the two-object system are both conserved, which gives $m v_{0}=m v_{1}^{\\prime}+3m v_{2}^{\\prime}$ and $\\frac{1}{2}mv_{0}^{2}=\\frac{1}{2}mv_{1}^{\\prime 2}+\\frac{1}{2}(3m)v_{2}^{\\prime 2}$. The standard result for a projectile of mass $m$ striking a stationary target of mass $3m$ head-on is $v_{1}^{\\prime}=\\frac{m-3m}{m+3m}v_{0}=-\\frac{v_{0}}{2}$ and $v_{2}^{\\prime}=\\frac{2m}{m+3m}v_{0}=+\\frac{v_{0}}{2}$. The struck object moves in the $+x$-direction and the projectile rebounds with half its original speed."
+    },
+    {
+      "number": 20,
+      "page": 19,
+      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u4_44_pq20.png}\n\nObject X of mass $m_{0}$ travels to the right with a velocity $v_{0}$. Object Y of mass $2m_{0}$ moves to the left at $2v_{0}$, as shown in the figure. The objects collide and then stick together. What is the change in kinetic energy of the two-object system from immediately before the collision to immediately after the collision?",
+      "images": [
+        {
+          "file": "ap1_u4_44_pq20.png",
+          "rel": "media/ap1_u4_44_pq20.png",
+          "width": 0.47
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The kinetic energy increases by $6m_{0}v_{0}^{2}$."
+        },
+        {
+          "label": "B",
+          "text": "The kinetic energy increases by $3m_{0}v_{0}^{2}$."
+        },
+        {
+          "label": "C",
+          "text": "The kinetic energy decreases by $6m_{0}v_{0}^{2}$."
+        },
+        {
+          "label": "D",
+          "text": "The kinetic energy decreases by $3m_{0}v_{0}^{2}$."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The law of conservation of momentum must be applied to determine the final speed of the system after the collision: $\\Sigma\\vec{p}_{0}=\\Sigma\\vec{p}_{f}$, so $m_{0}v_{0}+2m_{0}(-2v_{0})=(m_{0}+2m_{0})v_{f}$, which gives $v_{f}=\\frac{m_{0}v_{0}-4m_{0}v_{0}}{3m_{0}}=-v_{0}$. The change in the kinetic energy of the system can now be determined: $\\Delta K=K_{f}-K_{0}=\\frac{1}{2}(3m_{0})(-v_{0})^{2}-\\frac{1}{2}m_{0}v_{0}^{2}-\\frac{1}{2}(2m_{0})(2v_{0})^{2}=\\frac{3}{2}m_{0}v_{0}^{2}-\\frac{1}{2}m_{0}v_{0}^{2}-4m_{0}v_{0}^{2}=-3m_{0}v_{0}^{2}$. The kinetic energy of the system decreases by $3m_{0}v_{0}^{2}$."
+    },
+    {
+      "number": 21,
+      "page": 20,
+      "stem": "A block of mass $m$ slides along a frictionless surface with kinetic energy $K_{i}$. It collides with a block of mass $3m$ that is initially at rest, and the two blocks stick together and slide with total kinetic energy $K_{f}$. What is the ratio $K_{f}:K_{i}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1 : 1"
+        },
+        {
+          "label": "B",
+          "text": "1 : 2"
+        },
+        {
+          "label": "C",
+          "text": "1 : 3"
+        },
+        {
+          "label": "D",
+          "text": "1 : 4"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The final kinetic energy of the two-block system must be divided by the initial kinetic energy of the two-block system. This ratio can be determined by applying the law of conservation of momentum. A net external force is not exerted on the two-block system, which means that the total momentum of the system remains the same from immediately before the collision to immediately after the collision. The block of mass $m$ is treated as block X and the block of mass $3m$ as block Y, so $mv_{X0}=(m+3m)v_{f}$ and $v_{f}=\\frac{v_{X0}}{4}$. The initial kinetic energy is $K_{i}=\\frac{1}{2}mv_{X}^{2}$ and the final kinetic energy is $K_{f}=\\frac{1}{2}(4m)\\left(\\frac{v_{X}}{4}\\right)^{2}=\\frac{1}{16}\\left(\\frac{1}{2}mv_{X}^{2}\\right)=\\frac{K_{i}}{4}$, so $K_{f}:K_{i}=1:4$."
+    },
+    {
+      "number": 22,
+      "page": 21,
+      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u4_44_pq22.png}\n\nTwo carts, of mass $2m$ and $m$, approach each other head-on with the same speed $v$, as shown in the figure above. When the carts collide, they hook together. Assuming positive momentum is to the right, which of the following best represents the momentum of the cart of mass $m$ as a function of time before and after the collision?",
+      "images": [
+        {
+          "file": "ap1_u4_44_pq22.png",
+          "rel": "media/ap1_u4_44_pq22.png",
+          "width": 0.47
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u4_44_pq22a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u4_44_pq22b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u4_44_pq22c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u4_44_pq22d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "This option is correct. By momentum conservation, $2mv-mv=mv=(3m)(v/3)$, so the carts after the collision move with speed $v/3$ to the right. Thus the momentum of the cart of mass $m$ before the collision is $-mv$ and after the collision is $+mv/3$, as shown in the graph for this option."
+    },
+    {
+      "number": 23,
+      "page": 22,
+      "stem": "\\includegraphics[width=0.70\\linewidth]{media/ap1_u4_44_pq23.png}\n\nIn the setup shown above, a student uses motion detector 1 to measure the speed $v_{i}$ of a cart with mass $m$ before it collides with and sticks to a stationary cart with mass $M$. Motion detector 2 measures the speed $v_{f}$ of the carts after the collision. The student repeats the experiment several times using different values of $v_{i}$ and creates a graph of $v_{f}$ as a function of $v_{i}$. The slope of this graph is most nearly equal to",
+      "images": [
+        {
+          "file": "ap1_u4_44_pq23.png",
+          "rel": "media/ap1_u4_44_pq23.png",
+          "width": 0.7
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{m}{M}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{m}{M+m}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{M-m}{M+m}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\sqrt{\\frac{m}{M+m}}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Because the track is level and friction is negligible, the total momentum of the two-cart system is conserved: $mv_{i}=(m+M)v_{f}$, so $v_{f}=\\frac{m}{M+m}v_{i}$. The graph of $v_{f}$ versus $v_{i}$ is therefore a straight line through the origin whose slope is $\\frac{m}{M+m}$."
+    },
+    {
+      "number": 24,
+      "page": 23,
+      "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u4_44_pq24.png}\n\nA block of mass $m$ travels with speed $v_{0}$ to the right on a horizontal surface with negligible friction toward a sphere of mass $2m$ hanging at rest from a light cord, as shown above. The block collides elastically with the sphere. Which of the following correctly describes the speed and direction of the block and the speed of the sphere a short time after the collision?",
+      "images": [
+        {
+          "file": "ap1_u4_44_pq24.png",
+          "rel": "media/ap1_u4_44_pq24.png",
+          "width": 0.36
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Speed and Direction of Block",
+        "Speed of Sphere"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{v_{0}}{3}$ to the left",
+          "text2": "Slightly less than $\\frac{2v_{0}}{3}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{v_{0}}{3}$ to the right",
+          "text2": "Slightly less than $\\frac{2v_{0}}{3}$"
+        },
+        {
+          "label": "C",
+          "text": "Zero",
+          "text2": "Slightly less than $v_{0}$"
+        },
+        {
+          "label": "D",
+          "text": "$v_{0}$ to the left",
+          "text2": "Zero"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. This is the only choice in which both the total momentum and the total kinetic energy of the block-sphere system do not change as a result of the collision. This is the only physically plausible outcome for an elastic collision. Assume that the speed of the sphere immediately after the collision is $\\frac{2v_{0}}{3}$; a short time later it will be slightly less due to its upward swing on the cord. The initial momentum of the system is due to the block and is $mv_{0}$ toward the right, which can be taken as the positive direction. The sphere is initially at rest and has a rightward force exerted on it by the block, so the sphere must be moving toward the right after the collision. If the velocities of the block and sphere immediately after the collision are $-\\frac{v_{0}}{3}$ and $+\\frac{2v_{0}}{3}$, respectively, then the total momentum immediately after the collision is $p=-m\\frac{v_{0}}{3}+2m\\frac{2v_{0}}{3}=\\left(-\\frac{1}{3}+\\frac{4}{3}\\right)mv_{0}=mv_{0}$, which equals the initial momentum. The initial kinetic energy of the system is due to the block and is $\\frac{1}{2}mv_{0}^{2}$. For the speeds given in this choice, the total kinetic energy immediately after the collision is $K=\\frac{1}{2}m\\left(\\frac{v_{0}}{3}\\right)^{2}+\\frac{1}{2}(2m)\\left(\\frac{2v_{0}}{3}\\right)^{2}=\\frac{1}{2}mv_{0}^{2}\\left(\\frac{1}{9}+\\frac{8}{9}\\right)=\\frac{1}{2}mv_{0}^{2}$, which equals the initial kinetic energy."
+    },
+    {
+      "number": 25,
+      "page": 24,
+      "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u4_44_pq25.png}\n\nBlock A of mass 2.0 kg is released from rest at the top of a 3.6 m long plane inclined at an angle of 30°, as shown in the figure above. After sliding on the horizontal surface, block A hits and sticks to block B, which is at rest and has mass 3.0 kg. Assume friction is negligible. The speed of the blocks after the collision is most nearly",
+      "images": [
+        {
+          "file": "ap1_u4_44_pq25.png",
+          "rel": "media/ap1_u4_44_pq25.png",
+          "width": 0.53
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "2.4 m/s"
+        },
+        {
+          "label": "B",
+          "text": "3.2 m/s"
+        },
+        {
+          "label": "C",
+          "text": "3.8 m/s"
+        },
+        {
+          "label": "D",
+          "text": "6.0 m/s"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Dropping through a vertical height $h=(3.6\\ \\mathrm{m})\\sin 30^{\\circ}=1.8\\ \\mathrm{m}$, block A reaches the bottom of the ramp with $v=\\sqrt{2gh}=\\sqrt{2(10)(1.8)}=6.0\\ \\mathrm{m/s}$. During the collision with block B the horizontal momentum of the two-block system is conserved, so $(2.0\\ \\mathrm{kg})(6.0\\ \\mathrm{m/s})=(2.0\\ \\mathrm{kg}+3.0\\ \\mathrm{kg})v^{\\prime}$ and $v^{\\prime}=\\frac{12}{5}=2.4\\ \\mathrm{m/s}$."
+    },
+    {
+      "number": 26,
+      "page": 25,
+      "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u4_44_pq26.png}\n\nA sphere of mass 3 kg attached to a thin string is released from the position shown above. At its lowest point the sphere strikes a block of mass 1 kg that is initially at rest. Using measurements of the objects' speeds taken by two motion detectors immediately before and after the collision, a student calculates that the total kinetic energy of the sphere-block system after the collision is significantly less than it was before the collision. Which of the following most plausibly explains this result?",
+      "images": [
+        {
+          "file": "ap1_u4_44_pq26.png",
+          "rel": "media/ap1_u4_44_pq26.png",
+          "width": 0.36
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The student made a mistake in obtaining data, because in a collision the kinetic energy must be conserved."
+        },
+        {
+          "label": "B",
+          "text": "In calculating kinetic energy after the collision, the student did not account for the energy lost when the block slid on the table."
+        },
+        {
+          "label": "C",
+          "text": "In calculating kinetic energy, the student did not consider the potential energy of the sphere-Earth system as the sphere was released."
+        },
+        {
+          "label": "D",
+          "text": "The sphere or the block was deformed during the collision and dissipated part of the sphere-block system's mechanical energy."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. In an inelastic collision, which is a common occurrence, kinetic energy can be dissipated when one or both objects in the collision are deformed."
+    },
+    {
+      "number": 27,
+      "page": 26,
+      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u4_44_pq27.png}\n\nA student conducts an experiment to verify that a collision is elastic. The two objects, object X and object Y, travel toward each other, as shown in the figure. The mass and the initial speed of both objects are known. Which of the following equations should the student consider using to verify that the collision is elastic, and why?\n\nEquation I: $\\Delta\\vec{p}=\\vec{F}\\Delta t$\n\nEquation II: $\\Sigma\\vec{p}_{0}=\\Sigma\\vec{p}_{f}$\n\nEquation III: $\\Delta K=K_{f}-K_{0}$",
+      "images": [
+        {
+          "file": "ap1_u4_44_pq27.png",
+          "rel": "media/ap1_u4_44_pq27.png",
+          "width": 0.47
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Equation I only, because the change in momentum of object X will be equal to the negative change of momentum for object Y."
+        },
+        {
+          "label": "B",
+          "text": "Equation II only, because the conservation of momentum must be verified for the system of object X and object Y."
+        },
+        {
+          "label": "C",
+          "text": "Equation I and equation III, because the change in momentum of object X will be equal to the negative change of momentum for object Y, and the difference in the kinetic energy of the system before and after the collision should be determined."
+        },
+        {
+          "label": "D",
+          "text": "Equation II and equation III, because the conservation of momentum must be verified for the system of object X and object Y, and the difference in the kinetic energy of the system before and after the collision should be determined."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The conservation of momentum should be used to determine the final speed of the system. With the speed of the system known after the collision has taken place, a change in the kinetic energy of the system should be calculated for the verification. If the change in kinetic energy is zero within the threshold of experimental uncertainty, the student can classify the collision as elastic."
+    },
+    {
+      "number": 28,
+      "page": 27,
+      "stem": "Object X of mass 4 kg travels with a speed of 3 m/s toward object Y of mass 2 kg that is initially at rest. Object X then collides with and sticks to object Y. After the collision, object X and object Y remain stuck together. How much mechanical energy is converted into nonmechanical energy during the collision?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0 J"
+        },
+        {
+          "label": "B",
+          "text": "6 J"
+        },
+        {
+          "label": "C",
+          "text": "9 J"
+        },
+        {
+          "label": "D",
+          "text": "10 J"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. One must first apply the conservation of momentum in the case of an inelastic collision: $\\Sigma\\vec{P}_{0}=\\Sigma\\vec{P}_{f}$, so $m_{X}V_{X0}=(m_{X}+m_{Y})v_{f}$ and $v_{f}=\\frac{(4\\ \\mathrm{kg})(3\\ \\mathrm{m/s})}{4\\ \\mathrm{kg}+2\\ \\mathrm{kg}}=2\\ \\mathrm{m/s}$. The work done on the system is equal to the change in kinetic energy of the system from immediately before the collision to immediately after the collision, $\\Delta E=W$ where $W=\\Delta K$. The initial kinetic energy is $K_{0}=\\frac{1}{2}(4\\ \\mathrm{kg})(3\\ \\mathrm{m/s})^{2}=18\\ \\mathrm{J}$ and the final kinetic energy is $K_{f}=\\frac{1}{2}(6\\ \\mathrm{kg})(2\\ \\mathrm{m/s})^{2}=12\\ \\mathrm{J}$. Therefore the change in kinetic energy is 6 J, and the amount of mechanical energy converted into nonmechanical energy during the collision is 6 J."
+    }
+  ]
+}

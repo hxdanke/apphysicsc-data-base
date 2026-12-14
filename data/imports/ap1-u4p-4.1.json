@@ -1,0 +1,276 @@
+{
+  "course": "ap1",
+  "topic": "4.1",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice4.1",
+    "title": "AP Physics 1 — MCQ Practice 4.1 (Scoring Guide)",
+    "file": "cdfb5f9d-8264-456d-9a9d-e79baf5f0223_9051d857-696c-4912-ba89-e96f4e537755_SG_MCQPractice4.1-20261209-074040-aeea5512-3f73-43ee-9a72-038105955203.pdf",
+    "pages": 6
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u4_41_pq1.png}\n\nTwo carts of masses 1 kg and 2 kg travel together, as shown in Figure 1. At time $t=2$ s, a compressed spring inside the 2 kg cart expands, and the carts separate. Figure 2 shows a graph of the carts' velocities as a function of time. What is the magnitude of the change in linear momentum, if any, of the two-cart system between $t=0$ s and $t=4$ s?",
+      "images": [
+        {
+          "file": "ap1_u4_41_pq1.png",
+          "rel": "media/ap1_u4_41_pq1.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0\\ \\mathrm{kg\\cdot m/s}$"
+        },
+        {
+          "label": "B",
+          "text": "$0.5\\ \\mathrm{kg\\cdot m/s}$"
+        },
+        {
+          "label": "C",
+          "text": "$1.0\\ \\mathrm{kg\\cdot m/s}$"
+        },
+        {
+          "label": "D",
+          "text": "$2.0\\ \\mathrm{kg\\cdot m/s}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The initial momentum of the system is equal to $(3\\ \\mathrm{kg})\\left(2\\ \\frac{\\mathrm{m}}{\\mathrm{s}}\\right)=6\\ \\frac{\\mathrm{kg\\cdot m}}{\\mathrm{s}}$. After the compressed spring expands, the momentum of the system is equal to $(2\\ \\mathrm{kg})\\left(2.5\\ \\frac{\\mathrm{m}}{\\mathrm{s}}\\right)+(1\\ \\mathrm{kg})\\left(1\\ \\frac{\\mathrm{m}}{\\mathrm{s}}\\right)=6\\ \\frac{\\mathrm{kg\\cdot m}}{\\mathrm{s}}$. There is no change in linear momentum of the system because of the spring expanding. This matches our expectation since the spring exerts equal and opposite forces on each cart and so it exerts no net force on the two-cart system."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "A pendulum has a length $l$ and a bob of mass $m$. Which of the following is true of the linear momentum of the bob as it swings from its highest to lowest point?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It remains constant because momentum is always conserved."
+        },
+        {
+          "label": "B",
+          "text": "It increases in magnitude and changes direction."
+        },
+        {
+          "label": "C",
+          "text": "It decreases in magnitude and does not change direction."
+        },
+        {
+          "label": "D",
+          "text": "It is converted to angular momentum."
+        },
+        {
+          "label": "E",
+          "text": "It is converted to kinetic energy."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The bob starts from rest at its highest point and speeds up as it swings down, so the magnitude of its momentum increases. The velocity of the bob is always tangent to the circular arc, so the direction of the momentum changes continuously as the bob moves from the highest point to the lowest point. Momentum is a vector, so it is not constant even though no net external force acts on the bob-Earth system."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u4_41_pq3.png}\n\nThe graph above shows the position $x$ as a function of time for the center of mass of a system of particles of total mass 6.0 kg. For a very short time interval around 2.0 s, an external force is exerted on an object in the system. What is the resulting change in momentum of the system?",
+      "images": [
+        {
+          "file": "ap1_u4_41_pq3.png",
+          "rel": "media/ap1_u4_41_pq3.png",
+          "width": 0.42
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$52\\ \\mathrm{kg\\cdot m/s}$"
+        },
+        {
+          "label": "B",
+          "text": "$6\\ \\mathrm{kg\\cdot m/s}$"
+        },
+        {
+          "label": "C",
+          "text": "$-6\\ \\mathrm{kg\\cdot m/s}$"
+        },
+        {
+          "label": "D",
+          "text": "$-18\\ \\mathrm{kg\\cdot m/s}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The slope of the position-versus-time graph is the velocity of the center of mass. From $t=0$ s to $t=2$ s the slope is $\\frac{12-8}{2}=+2\\ \\mathrm{m/s}$, and from $t=2$ s to $t=5$ s the slope is $\\frac{9-12}{3}=-1\\ \\mathrm{m/s}$. The change in velocity is $-1-2=-3\\ \\mathrm{m/s}$, so the change in momentum of the system is $\\Delta p=m\\Delta v=(6.0)(-3)=-18\\ \\mathrm{kg\\cdot m/s}$."
+    },
+    {
+      "number": 4,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u4_41_pq4.png}\n\nThe graph above shows the potential energy $U$ of a system as one object in the system moves along the $x$-axis and the rest of the system does not move. Six evenly-spaced points along the $x$-axis are labeled. At point H, the object is moving in the positive $x$-direction and the mechanical energy of the system is 5.0 J. As the object moves, no energy enters or leaves the system.\n\nWhich of the following describes the magnitude of the momentum of the object in the first two straight-line segments shown in the graph as the object moves from point H to point J?",
+      "images": [
+        {
+          "file": "ap1_u4_41_pq4.png",
+          "rel": "media/ap1_u4_41_pq4.png",
+          "width": 0.29
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "HI",
+        "IJ"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero",
+          "text2": "Increasing"
+        },
+        {
+          "label": "B",
+          "text": "Zero",
+          "text2": "Decreasing"
+        },
+        {
+          "label": "C",
+          "text": "Constant but nonzero",
+          "text2": "Increasing"
+        },
+        {
+          "label": "D",
+          "text": "Constant but nonzero",
+          "text2": "Decreasing"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The total mechanical energy of the system is 5 J for all locations, and equals the sum of the system's potential energy and the object's kinetic energy. (Everything else in the system is not moving and does not contribute to the total kinetic energy.) On segment HI, the system's potential energy is a constant 4 J, so the object's kinetic energy is a constant 1 J in order for the total mechanical energy to remain at 5 J. Since the object's kinetic energy is a positive constant, its speed and also the magnitude of its momentum must be positive constants as well. On segment IJ, the system's potential energy is decreasing, so the object's kinetic energy must be increasing for the total mechanical energy to remain at 5 J. Since the object's kinetic energy is increasing, its speed and also the magnitude of its momentum must be increasing as well."
+    },
+    {
+      "number": 5,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u4_41_pq5.png}\n\nThree objects can only move along a straight, level path. The graphs below show the position $d$ of each of the objects plotted as a function of time $t$.\n\nThe magnitude of the momentum of the object is increasing in which of the cases?",
+      "images": [
+        {
+          "file": "ap1_u4_41_pq5.png",
+          "rel": "media/ap1_u4_41_pq5.png",
+          "width": 0.48
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "II only"
+        },
+        {
+          "label": "B",
+          "text": "III only"
+        },
+        {
+          "label": "C",
+          "text": "I and II only"
+        },
+        {
+          "label": "D",
+          "text": "I and III only"
+        },
+        {
+          "label": "E",
+          "text": "I, II, and III"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The magnitude of the momentum is $mv$, so it increases only when the speed of the object increases, which means the slope of the position-versus-time graph must be getting steeper. In case I the graph is a straight line, so the slope is constant and the object moves at a constant speed. In case II the graph is horizontal, so the object is at rest. In case III the curve gets steeper with time, so the speed and the magnitude of the momentum are increasing."
+    },
+    {
+      "number": 6,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u4_41_pq6.png}\n\nBlock 1 slides across a horizontal surface where friction between Block 1 and the surface is negligible. Block 2 is then carefully dropped from a small height above Block 1, as shown in the figure. Block 2 sticks to Block 1 and the two-block system continues to slide horizontally together. Which of the following correctly describes the change in speed of Block 1 immediately after Block 2 sticks to Block 1?",
+      "images": [
+        {
+          "file": "ap1_u4_41_pq6.png",
+          "rel": "media/ap1_u4_41_pq6.png",
+          "width": 0.54
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The speed of Block 1 is less because of conservation of mechanical energy."
+        },
+        {
+          "label": "B",
+          "text": "The speed of Block 1 is less because of conservation of linear momentum."
+        },
+        {
+          "label": "C",
+          "text": "The speed of Block 1 is greater because of the conservation of mechanical energy."
+        },
+        {
+          "label": "D",
+          "text": "The speed of Block 1 is greater because of the conservation of linear momentum."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The momentum of the two-block system is constant because there are no net forces exerted on the system. Initially Block 1 has an initial momentum to the right. After the addition of Block 2, the mass of the system has increased, so the speed of the two-block system must have decreased for momentum to be constant."
+    },
+    {
+      "number": 7,
+      "page": 5,
+      "stem": "A ball is dropped and bounces off the floor. Its speed is the same immediately before and immediately after the collision.\n\nWhich of the following is true about the collision between the ball and the floor?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The ball's momentum is conserved."
+        },
+        {
+          "label": "B",
+          "text": "The ball's momentum changes direction but not magnitude."
+        },
+        {
+          "label": "C",
+          "text": "The ball's momentum changes magnitude but not direction."
+        },
+        {
+          "label": "D",
+          "text": "The impulse delivered to the ball by the floor is zero."
+        },
+        {
+          "label": "E",
+          "text": "The impulse delivered to the floor by the ball is zero."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The ball has the same speed just before and just after the collision, but its velocity reverses direction, pointing downward before the collision and upward afterward. Momentum is a vector, so the ball's momentum keeps the same magnitude but reverses direction. The ball's momentum is not conserved because the floor exerts an upward impulse on it."
+    },
+    {
+      "number": 8,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u4_41_pq8.png}\n\nA student plans to conduct an experiment in which the momentum of a two-object system can be determined immediately before and after a collision takes place. The student slides block X at an unknown constant speed toward an identical block, block Y, that is initially at rest, as shown in the figure. There is negligible friction between the blocks and the surface.\n\nWhich of the following choices lists the measuring tools necessary to determine the initial momentum of the system before the collision takes place?",
+      "images": [
+        {
+          "file": "ap1_u4_41_pq8.png",
+          "rel": "media/ap1_u4_41_pq8.png",
+          "width": 0.39
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Mass balance"
+        },
+        {
+          "label": "B",
+          "text": "Mass balance and meterstick"
+        },
+        {
+          "label": "C",
+          "text": "Mass balance, meterstick, and stopwatch"
+        },
+        {
+          "label": "D",
+          "text": "Mass balance, meterstick, stopwatch, and force probe"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. To determine the initial momentum of the system before the collision takes place, one must understand that the momentum of the system is the same as the momentum associated with block X. The mass of the block and the speed of the block must be measured. The mass can be found by using the mass balance. The speed of the block can be found by using a meterstick to determine the distance traveled by the block in an interval of time that is measured by the stopwatch."
+    }
+  ]
+}
