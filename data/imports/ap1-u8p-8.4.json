@@ -1,0 +1,1514 @@
+{
+  "course": "ap1",
+  "topic": "8.4",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice8.4",
+    "title": "AP Physics 1 — MCQ Practice 8.4 (Scoring Guide)",
+    "file": "b4c56c44-8fac-42e4-a0d3-0b1c4387f30e_12aaa859-dc4e-43c3-848d-2f53372e5a27_SG_MCQPractice8.4-20261209-075147-9e8cd5b8-8dff-4f57-87dd-87173d6d2e71.pdf",
+    "pages": 33
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u8_84_pq1.png}\n\nA fluid flows steadily from left to right in the pipe shown above. The diameter of the pipe is less at point 2 then at point 1, and the fluid density is constant throughout the pipe. How do the velocity of flow and the pressure at points 1 and 2 compare?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq1.png",
+          "rel": "media/ap1_u8_84_pq1.png",
+          "width": 0.35
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Velocity",
+        "Pressure"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$v_{1} < v_{2}$",
+          "text2": "$p_{1} = p_{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$v_{1} < v_{2}$",
+          "text2": "$p_{1} > p_{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$v_{1} = v_{2}$",
+          "text2": "$p_{1} < p_{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$v_{1} > v_{2}$",
+          "text2": "$p_{1} = p_{2}$"
+        },
+        {
+          "label": "E",
+          "text": "$v_{1} > v_{2}$",
+          "text2": "$p_{1} > p_{2}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "The fluid is incompressible, so the same volume passes every cross section each second and the equation of continuity applies: $A_{1}v_{1} = A_{2}v_{2}$. The pipe is narrower at point 2, so $A_{2} < A_{1}$ and the water there must move faster, giving $v_{1} < v_{2}$. Bernoulli's equation for a horizontal pipe relates the speed to the pressure, $P_{1} + \\frac{1}{2}\\rho v_{1}^{2} = P_{2} + \\frac{1}{2}\\rho v_{2}^{2}$, so the fluid that is moving faster at point 2 must be at the lower pressure and $p_{1} > p_{2}$. Only choice B has both comparisons."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "A fluid flows through a pipe of radius $r$ at a speed $v$ for a time $t$. The volume of fluid that flows past a point in the pipe during this time is equal to",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$2\\pi rvt$"
+        },
+        {
+          "label": "B",
+          "text": "$\\pi r^{2}vt$"
+        },
+        {
+          "label": "C",
+          "text": "$2\\pi rv/t$"
+        },
+        {
+          "label": "D",
+          "text": "$2\\pi r^{2}v/t$"
+        },
+        {
+          "label": "E",
+          "text": "$\\pi r^{2}/vt$"
+        }
+      ],
+      "answer": "B",
+      "solution": "The fluid that passes a point in a time $t$ fills a cylinder of length $vt$ and cross-sectional area $A = \\pi r^{2}$, so its volume is $V = Avt = \\pi r^{2}vt$. The speed times the time gives the length of the fluid column, and multiplying by the area gives the volume, which is choice B."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "An underground tunnel has two openings, with one opening a few meters higher than the other. If air moves past the higher opening at a greater speed than it moves past the lower opening, what happens inside the tunnel?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The air does not move."
+        },
+        {
+          "label": "B",
+          "text": "Air moves from the lower opening toward the higher opening."
+        },
+        {
+          "label": "C",
+          "text": "Air moves from the higher opening toward the lower opening."
+        },
+        {
+          "label": "D",
+          "text": "Air enters both openings."
+        },
+        {
+          "label": "E",
+          "text": "Air leaves both openings."
+        }
+      ],
+      "answer": "B",
+      "solution": "The two openings are at almost the same height, so the $\\rho g h$ terms of Bernoulli's equation differ by very little: $P_{\\mathrm{high}} + \\frac{1}{2}\\rho v_{\\mathrm{high}}^{2} = P_{\\mathrm{low}} + \\frac{1}{2}\\rho v_{\\mathrm{low}}^{2}$. Because the air moves faster past the higher opening, $v_{\\mathrm{high}} > v_{\\mathrm{low}}$, the pressure there must be lower: $P_{\\mathrm{high}} < P_{\\mathrm{low}}$. The air inside the tunnel is therefore pushed from the higher pressure at the lower opening toward the lower pressure at the higher opening, which is choice B."
+    },
+    {
+      "number": 4,
+      "page": 2,
+      "stem": "An ideal fluid is flowing with a speed of 12 cm/s through a pipe of diameter 5 cm. The pipe splits into three smaller pipes, each with a diameter of 2 cm. What is the speed of the fluid in the smaller pipes?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "4 cm/s"
+        },
+        {
+          "label": "B",
+          "text": "12 cm/s"
+        },
+        {
+          "label": "C",
+          "text": "25 cm/s"
+        },
+        {
+          "label": "D",
+          "text": "75 cm/s"
+        }
+      ],
+      "answer": "C",
+      "solution": "The same volume of fluid that enters the wide pipe each second leaves through the three small pipes, so $A_{1}v_{1} = 3A_{2}v_{2}$. With $A = \\pi\\frac{d^{2}}{4}$ this gives $v_{2} = \\frac{d_{1}^{2}v_{1}}{3d_{2}^{2}} = \\frac{(5\\ \\mathrm{cm})^{2}(12\\ \\mathrm{cm/s})}{3(2\\ \\mathrm{cm})^{2}} = \\frac{300}{12}\\ \\mathrm{cm/s} = 25\\ \\mathrm{cm/s}$. Spreading the flow over three narrow pipes more than doubles the speed, which is choice C."
+    },
+    {
+      "number": 5,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u8_84_pq5.png}\n\nThe diagram above shows a pipe with an ideal fluid in motion to the right. As the fluid enters region II, which of the following quantities related to the fluid will increase?\n\nI. Pressure\n\nII. Linear speed\n\nIII. Volume rate of flow",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq5.png",
+          "rel": "media/ap1_u8_84_pq5.png",
+          "width": 0.4
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "I only"
+        },
+        {
+          "label": "B",
+          "text": "II only"
+        },
+        {
+          "label": "C",
+          "text": "III only"
+        },
+        {
+          "label": "D",
+          "text": "I and II"
+        },
+        {
+          "label": "E",
+          "text": "II and III"
+        }
+      ],
+      "answer": "B",
+      "solution": "Region II has the smaller cross-sectional area, so the fluid must move faster there: the equation of continuity $A_{\\mathrm{I}}v_{\\mathrm{I}} = A_{\\mathrm{II}}v_{\\mathrm{II}}$ with $A_{\\mathrm{II}} < A_{\\mathrm{I}}$ gives $v_{\\mathrm{II}} > v_{\\mathrm{I}}$, so the linear speed increases (II is correct). The same volume passes every cross section each second, so the volume rate of flow is unchanged and III is wrong. By Bernoulli's equation $P_{\\mathrm{I}} + \\frac{1}{2}\\rho v_{\\mathrm{I}}^{2} = P_{\\mathrm{II}} + \\frac{1}{2}\\rho v_{\\mathrm{II}}^{2}$ the pressure is lower where the speed is higher, so the pressure decreases and I is wrong. Only II increases, which is choice B."
+    },
+    {
+      "number": 6,
+      "page": 2,
+      "stem": "The equation of continuity for an incompressible fluid, $A_{1}v_{1} = A_{2}v_{2}$, is essentially an expression of the conservation of which of the following quantities?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Energy"
+        },
+        {
+          "label": "B",
+          "text": "Time"
+        },
+        {
+          "label": "C",
+          "text": "Linear momentum"
+        },
+        {
+          "label": "D",
+          "text": "Angular momentum"
+        },
+        {
+          "label": "E",
+          "text": "Mass"
+        }
+      ],
+      "answer": "E",
+      "solution": "The mass that flows through a cross section in a time $\\Delta t$ is $\\rho A v\\Delta t$. If no fluid is stored between the two sections, the mass entering equals the mass leaving, $\\rho A_{1}v_{1}\\Delta t = \\rho A_{2}v_{2}\\Delta t$. For an incompressible fluid the density is the same at both sections and cancels, leaving $A_{1}v_{1} = A_{2}v_{2}$, so the equation of continuity expresses the conservation of mass, choice E."
+    },
+    {
+      "number": 7,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u8_84_pq7.png}\n\nA downward-directed faucet has a diameter of 2.0 cm, as shown in the figure. A stream of water leaves the faucet with the same diameter and a speed of 2.0 m/s. Which of the following describes a correct method to determine the diameter of the stream at a distance of 3.0 m below the faucet?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq7.png",
+          "rel": "media/ap1_u8_84_pq7.png",
+          "width": 0.4
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bernoulli's equation, $P_{1} + \\rho gy_{1} + \\frac{1}{2}\\rho v_{1}^{2} = P_{2} + \\rho gy_{2} + \\frac{1}{2}\\rho v_{2}^{2}$, can be used to find the new speed of the water. Then the equation of continuity $d_{1}v_{1} = d_{2}v_{2}$ can be applied to find the new diameter of the stream."
+        },
+        {
+          "label": "B",
+          "text": "The water falls freely, so the equation $y = vt + \\frac{1}{2}at^{2}$ can be used to find the new speed of the water. Then the equation of continuity $A_{1}v_{1} = A_{2}v_{2}$ can be applied to find the new diameter of the stream."
+        },
+        {
+          "label": "C",
+          "text": "The water falls freely, so the equation $v^{2} = v_{0}^{2} - 2a\\Delta x$ can be used to find the new speed of the water. Then the equation of continuity $A_{1}v_{1} = A_{2}v_{2}$ can be applied to find the new diameter of the stream."
+        },
+        {
+          "label": "D",
+          "text": "There is no calculation that needs to be done, because there will be no change in the freely falling water."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Free fall means that kinematics can be applied to the motion of the water. Then continuity can be applied to determine the new diameter."
+    },
+    {
+      "number": 8,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u8_84_pq8.png}\n\nThree identical reservoirs, A, B, and C, are represented above, each with a small pipe where water exits horizontally. The pipes are set at the same height above a pool of water. The water in the reservoirs is kept at the levels shown. The horizontal distances traveled by the streams from each reservoir, A, B and C is $d_{A}$, $d_{B}$ and $d_{C}$, respectively. Which of the following correctly ranks the horizontal distances $d$ that the streams of water travel before hitting the surface of the pool?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq8.png",
+          "rel": "media/ap1_u8_84_pq8.png",
+          "width": 0.47
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$d_{A} > d_{B} > d_{C}$"
+        },
+        {
+          "label": "B",
+          "text": "$d_{A} = d_{B} = d_{C}$"
+        },
+        {
+          "label": "C",
+          "text": "$(d_{A} = d_{B}) > d_{C}$"
+        },
+        {
+          "label": "D",
+          "text": "$d_{C} > d_{B} > d_{A}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "The water leaves each small pipe horizontally with the speed given by Torricelli's theorem, $v = \\sqrt{2gh}$, where $h$ is the depth of the water surface above the pipe. Reservoirs A and B hold the water at the same level, so $v_{A} = v_{B}$, while the level in reservoir C is lower, so $v_{C}$ is smaller. All three pipes sit at the same height above the pool, so each stream falls the same vertical distance in the same time $t = \\sqrt{\\frac{2H}{g}}$, and the horizontal distance is $d = vt$. Therefore $d_{A} = d_{B} > d_{C}$, which is choice C."
+    },
+    {
+      "number": 9,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u8_84_pq9.png}\n\nThe figure shows a container filled with water to a depth $d$. The container has a hole a distance $y$ above its bottom, allowing water to exit with an initially horizontal velocity. Which of the following correctly predicts and explains how the speed of the water as it exits the hole would change if the distance $y$ above the bottom of the container increased?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq9.png",
+          "rel": "media/ap1_u8_84_pq9.png",
+          "width": 0.27
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The speed would decrease because the water pressure at the depth of the hole would decrease."
+        },
+        {
+          "label": "B",
+          "text": "The speed would decrease because the air pressure just outside of the hole would decrease."
+        },
+        {
+          "label": "C",
+          "text": "The speed would increase because more gravitational potential energy is being converted to kinetic energy"
+        },
+        {
+          "label": "D",
+          "text": "The speed would increase because there is more water below the hole pushing up on the water near the hole."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The pressure increase in the container with depth is given by $\\rho g\\Delta h$, where $\\Delta h$ is the distance below the surface of the water. According to Bernoulli's equation, the square of the speed of the water is proportional to the water pressure $\\rho g\\Delta h$, which is decreasing because $\\Delta h$ decreases as $y$ increases."
+    },
+    {
+      "number": 10,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u8_84_pq10.png}\n\nThe dashed line in the figure shows a stream of water from the end of a horizontal hose with an opening of diameter 2 cm. The water lands a horizontal distance $d$ from the end of the hose. With the water pressure remaining the same, the diameter of the opening is decreased from 2 cm to 1 cm. At what horizontal distance from the end of the hose will the stream of water now land?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq10.png",
+          "rel": "media/ap1_u8_84_pq10.png",
+          "width": 0.33
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{d}{4}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{d}{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$2d$"
+        },
+        {
+          "label": "D",
+          "text": "$4d$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Applying the equation of continuity, $A_{1}v_{1} = A_{2}v_{2}$, yields $\\frac{v_{1\\,\\mathrm{cm}}}{v_{2\\,\\mathrm{cm}}} = \\frac{d_{2\\,\\mathrm{cm}}^{2}}{d_{1\\,\\mathrm{cm}}^{2}} = \\frac{4}{1}$. So the speed from the smaller opening will be 4 times the speed from the larger opening. Since the height of the hose has not changed, the time it takes the stream to reach the ground is the same, so the water will travel four times the distance as before."
+    },
+    {
+      "number": 11,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.65\\linewidth]{media/ap1_u8_84_pq11.png}\n\nA volume $\\Delta V$ of an ideal fluid enters the left side of a cylindrical pipe with speed $v_{1}$ during a time interval $\\Delta t$, and an equal volume $\\Delta V$ of ideal fluid exits the right side of the pipe with speed $v_{2}$ during the same time interval $\\Delta t$. The cross-sectional areas of the left end and right end of the pipe are $A_{1}$ and $A_{2}$, respectively; the pressures at the left end and right end of the pipe are $P_{1}$ and $P_{2}$, respectively; and the distance between the centers of the two sections is $\\Delta h$, as shown in the figure. Which equation and description best expresses the motion of the ideal fluid in the cylindrical pipe in terms of conservation of energy?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq11.png",
+          "rel": "media/ap1_u8_84_pq11.png",
+          "width": 0.65
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$A_{1}v_{1}\\Delta t = A_{2}v_{2}\\Delta t$. The volume flow rate of the fluid in the pipe must be the same for both sections of pipe. To conserve the volume flow rate of the fluid in the pipe, the fluid velocity must be slower in the left side and faster in the right side."
+        },
+        {
+          "label": "B",
+          "text": "$P_{1} + \\frac{1}{2}\\rho v_{1}^{2} = P_{2} + \\rho g\\Delta h + \\frac{1}{2}\\rho v_{2}^{2}$. The speed of a fluid at two different locations in a pipe depends on the pressure of the fluid at each location and the work done by gravity on the fluid as it moves from one location to the other."
+        },
+        {
+          "label": "C",
+          "text": "$W_{\\mathrm{net}} = P_{1}A_{1}v_{1}\\Delta t - P_{2}A_{2}v_{2}\\Delta t$. The net work done on the fluid in the pipe is the sum of the work done by the pressure $P_{1}$ on the volume of fluid $A_{1}v_{1}\\Delta t$ at the left end of the pipe plus the negative work done by the pressure $P_{2}$ on an equal volume of fluid $A_{2}v_{2}\\Delta t$ at the right end of the pipe."
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{1}{2}\\rho\\Delta V(v_{2}^{2} - v_{1}^{2}) = \\rho g\\Delta h$. An ideal fluid will experience no energy loss to nonconservative forces; therefore, any change in the kinetic energy of the fluid between point 1 and point 2 is equal to the change in the gravitational potential energy of the fluid between point 1 and point 2 because mechanical energy is conserved within the fluid in the pipe."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The $\\frac{1}{2}\\rho v^{2}$ terms represent the kinetic energy per unit volume of the fluid, the $\\rho gy$ terms represent the gravitational potential energy per unit volume of the fluid, and the $P$ terms represent the energy associated with the work performed on the fluid by the difference in pressure between the two ends. The equation can be manipulated to show that work $(P_{1} - P_{2})$ is equal to the change in kinetic energy of the fluid $(\\frac{1}{2}\\rho v_{1}^{2} - \\frac{1}{2}\\rho v_{2}^{2})$ plus the change in gravitational potential energy of the fluid $(\\rho g\\Delta h)$."
+    },
+    {
+      "number": 12,
+      "page": 8,
+      "stem": "Water flowing in a horizontal pipe speeds up as it goes from a section with a large diameter to a section with a small diameter. Which of the following can explain why the speed of the water increases?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The gravitational potential energy of the water-Earth system increases."
+        },
+        {
+          "label": "B",
+          "text": "The gravitational potential energy of the water-Earth system decreases."
+        },
+        {
+          "label": "C",
+          "text": "Work is done because the water in the larger pipe has a higher pressure."
+        },
+        {
+          "label": "D",
+          "text": "Work is done because the water in the larger pipe has a lower pressure."
+        }
+      ],
+      "answer": "C",
+      "solution": "The pipe is horizontal, so the water stays at the same height and the gravitational potential energy of the water-Earth system does not change; choices A and B are wrong. By Bernoulli's equation, $P_{1} + \\frac{1}{2}\\rho v_{1}^{2} = P_{2} + \\frac{1}{2}\\rho v_{2}^{2}$, the slower water in the large-diameter section is at the higher pressure. That pressure difference does net work on the water, $W_{\\mathrm{net}} = (P_{1} - P_{2})\\Delta V$, and the work appears as the increase in the kinetic energy of the water, so the water speeds up as it enters the narrow section. Choice C is correct."
+    },
+    {
+      "number": 13,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.75\\linewidth]{media/ap1_u8_84_pq13.png}\n\nAn ideal fluid flows through the two sections of cylindrical pipe shown in the figure. The narrow section of the pipe has radius $R$ and the wide section has radius $2R$. What is the ratio of the fluid's speed in the wide section of pipe to its speed in the narrow section of pipe, $\\frac{v_{\\mathrm{wide}}}{v_{\\mathrm{narrow}}}$?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq13.png",
+          "rel": "media/ap1_u8_84_pq13.png",
+          "width": 0.75
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{1}{4}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{1}{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$2$"
+        },
+        {
+          "label": "D",
+          "text": "$4$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The areas and water speeds are related by the equation $A_{\\mathrm{narrow}}v_{\\mathrm{narrow}} = A_{\\mathrm{wide}}v_{\\mathrm{wide}}$. The cross-sectional area of a cylinder is $\\pi r^{2}$. So $\\pi R^{2}v_{\\mathrm{narrow}} = \\pi 4R^{2}v_{\\mathrm{wide}}$ and $\\frac{v_{\\mathrm{wide}}}{v_{\\mathrm{narrow}}} = \\frac{1}{4}$."
+    },
+    {
+      "number": 14,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u8_84_pq14.png}\n\nOne end of a hose is connected to an elevated water tank and the other end is capped, as shown in the figure. The normal force exerted on the hose by the ground has magnitude $F_{N}$. Then, a small hole is cut into the hose, causing water to spray upward. Which of the following correctly describes the magnitude of the normal force exerted by the ground on the hose after the hose has been cut?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq14.png",
+          "rel": "media/ap1_u8_84_pq14.png",
+          "width": 0.48
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "It is less than $F_{N}$ because water is escaping the hose, decreasing the total weight of the water in the hose."
+        },
+        {
+          "label": "B",
+          "text": "It is equal to $F_{N}$ because there is the same amount of water in the hose."
+        },
+        {
+          "label": "C",
+          "text": "It is greater than $F_{N}$ because the water exiting the hole exerts a downward force on the hose."
+        },
+        {
+          "label": "D",
+          "text": "It cannot be determined without knowing the mass flow rate of the water."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The hose exerts an upward force on the water column exiting the hole (alternatively, it can be explained as a larger pressure at the bottom of the hose under the exiting water column), and by Newton's third law, the water exerts a downward force on the hose. Therefore, the hose exerts a larger force on the ground, and again by Newton's third law, the ground exerts a larger upward normal force on the hose."
+    },
+    {
+      "number": 15,
+      "page": 10,
+      "stem": "\\includegraphics[width=0.71\\linewidth]{media/ap1_u8_84_pq15.png}\n\nA fountain in a park shoots a stream of water at an angle. Initially the stream reaches a height $H$ and travels a horizontal distance $D$ before hitting the ground. Over time, minerals in the water are deposited around the edges of the fountain opening, making it smaller. Which of the following describes the height and horizontal distance of the stream of water from the fountain at some later time?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq15.png",
+          "rel": "media/ap1_u8_84_pq15.png",
+          "width": 0.71
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Height",
+        "Horizontal Distance"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Less than $H$",
+          "text2": "Less than $D$"
+        },
+        {
+          "label": "B",
+          "text": "$H$",
+          "text2": "Less than $D$"
+        },
+        {
+          "label": "C",
+          "text": "Greater than $H$",
+          "text2": "$D$"
+        },
+        {
+          "label": "D",
+          "text": "Greater than $H$",
+          "text2": "Greater than $D$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. According to the equation of continuity, a smaller opening means a greater exit speed. Both the vertical and horizontal components of the speed increase, so both the height and horizontal distance increase."
+    },
+    {
+      "number": 16,
+      "page": 11,
+      "stem": "Water flows with speed $v$ through a horizontal, cylindrical pipe. Which of the following changes in the geometry of the pipe will double the speed of the water in the pipe?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Doubling the area of the pipe"
+        },
+        {
+          "label": "B",
+          "text": "Doubling the radius of the pipe"
+        },
+        {
+          "label": "C",
+          "text": "Halving the area of the pipe"
+        },
+        {
+          "label": "D",
+          "text": "Halving the radius of the pipe"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. By continuity of volume (valid for an incompressible fluid, such as water), halving the area of the pipe will double the velocity of the water. $A_{1}v_{1} = A_{2}v_{2}$ is the criterion for the flowing fluid's continuity of volume. $A_{2} = \\frac{1}{2}A_{1}$, so $A_{1}v_{1} = \\frac{1}{2}A_{1}v_{2}$. This yields $v_{2} = 2v_{1}$."
+    },
+    {
+      "number": 17,
+      "page": 12,
+      "stem": "\\includegraphics[width=0.63\\linewidth]{media/ap1_u8_84_pq17.png}\n\nThe water coming out of a water fountain initially makes a $45^{\\circ}$ angle to the horizontal. Which of the following changes, if any, could result in the water reaching the ground farther from the fountain without changing the water pressure in the fountain pipe, and why?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq17.png",
+          "rel": "media/ap1_u8_84_pq17.png",
+          "width": 0.63
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Increasing the angle of the fountain to be greater than $45^{\\circ}$, because the time of flight of the water will increase."
+        },
+        {
+          "label": "B",
+          "text": "Using warmer water, because it will make the kinetic energy of the water greater."
+        },
+        {
+          "label": "C",
+          "text": "Using a smaller nozzle on the end of the fountain, because the smaller area of the opening will lead to a higher speed for the water."
+        },
+        {
+          "label": "D",
+          "text": "Raising the fountain higher above the ground, because the water will travel farther horizontally when it has a greater vertical distance to fall."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The equation of continuity indicates that $A_{1}v_{1} = A_{2}v_{2}$, where $A$ is the area of the nozzle opening and $v$ is the speed of the water. There are a fixed number of cubic meters of water per second exiting the nozzle. By decreasing the area of the nozzle, the velocity of the water will increase."
+    },
+    {
+      "number": 18,
+      "page": 13,
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u8_84_pq18.png}\n\nA tank is open at the top and has water flowing out through a hole in the bottom, as shown above. The bottom of the tank is a height $H$ above the ground, and the depth of the water is $h$. Which of the following would increase the rate of water flow through the hole?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq18.png",
+          "rel": "media/ap1_u8_84_pq18.png",
+          "width": 0.35
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Increasing $H$ and keeping $H + h$ constant"
+        },
+        {
+          "label": "B",
+          "text": "Increasing $h$ and keeping $H$ constant"
+        },
+        {
+          "label": "C",
+          "text": "Decreasing $H$ and keeping $h$ constant"
+        },
+        {
+          "label": "D",
+          "text": "Decreasing $h$ and keeping $H$ constant"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The pressure at the bottom of the tank is described by the equation $P = P_{0} + \\rho gh$, where $h$ is the height of the surface of the water as measured from the bottom of the tank. To increase the pressure at the bottom of the tank, $h$ must increase. A higher pressure at the bottom of the tank will result in an increased rate of water flow through the hole."
+    },
+    {
+      "number": 19,
+      "page": 14,
+      "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u8_84_pq19.png}\n\nA large water tank with area $A_{t}$ has an open spigot of area $A_{s}$, as shown in the figure. Water exits the spigot with speed $v_{s}$, and the speed of the water at the top of the tank is $v_{t}$. The pressure of the water exiting the spigot is $P_{s}$, and the pressure of the water at the top of the tank is $P_{t}$. If $A_{t} \\gg A_{s}$, which of the following is true?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq19.png",
+          "rel": "media/ap1_u8_84_pq19.png",
+          "width": 0.53
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$v_{t} \\ll v_{s}$"
+        },
+        {
+          "label": "B",
+          "text": "$v_{t} \\gg v_{s}$"
+        },
+        {
+          "label": "C",
+          "text": "$P_{t} \\ll P_{s}$"
+        },
+        {
+          "label": "D",
+          "text": "$P_{t} \\gg P_{s}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The continuity equation indicates that $A_{t}v_{t} = A_{s}v_{s}$, which can be rearranged as $\\frac{A_{t}}{A_{s}} = \\frac{v_{s}}{v_{t}}$. If $A_{t} \\gg A_{s}$, then it follows that $v_{t} \\ll v_{s}$."
+    },
+    {
+      "number": 20,
+      "page": 15,
+      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u8_84_pq20.png}\n\nWater exits a water fountain at $45^{\\circ}$ to the horizontal, as shown. To get the water to reach the ground farther from the fountain, an adapter is added to the fountain that decreases the size of the hole that the water exits. Which of the following explains why this approach will work?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq20.png",
+          "rel": "media/ap1_u8_84_pq20.png",
+          "width": 0.4
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Because the smaller opening will increase the angle at which the water exits the fountain, the time that the water is in the air will increase. This means the water can go farther before it hits the ground."
+        },
+        {
+          "label": "B",
+          "text": "Because the smaller opening blocks the water’s exit, the pressure in the pipe will increase, resulting in the water exiting the fountain with a greater speed. A greater vertical speed means the water will spend more time in the air, and a greater horizontal speed adds to the increase in distance that the water can travel."
+        },
+        {
+          "label": "C",
+          "text": "Because the mass flow rate must be constant, the smaller opening will result in the water exiting the fountain with a greater speed. A greater vertical speed means the water will spend more time in the air, and a greater horizontal speed adds to the increase in distance that the water can travel."
+        },
+        {
+          "label": "D",
+          "text": "Because the smaller opening will create a narrower stream of water, the stream will have less mass, which means the gravitational force exerted on it will be less. The stream will have a smaller downward acceleration and will spend more time in the air."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The equation of continuity indicates $A_{1}v_{1} = A_{2}v_{2}$. Decreasing the area of the opening will result in an increase in the velocity of the water. This increases the time the water spends in the air and the distance the water can travel horizontally in any given time."
+    },
+    {
+      "number": 21,
+      "page": 16,
+      "stem": "Water with density $1000\\ \\mathrm{kg/m^{3}}$ is moving at 0.50 m/s through a cylindrical tube with a diameter of 0.10 m. The tube then narrows to a diameter of 0.05 m. The mass flow rate in the narrow section of pipe is most nearly",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.25 kg/s"
+        },
+        {
+          "label": "B",
+          "text": "3.9 kg/s"
+        },
+        {
+          "label": "C",
+          "text": "15.7 kg/s"
+        },
+        {
+          "label": "D",
+          "text": "50.0 kg/s"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The mass flow rate is the same throughout the pipe, so it can be calculated at the point where all the necessary data are given: fluid velocity ($v$) and diameter ($d$). Thus, mass flow rate $= \\rho vA = (10^{3}\\ \\mathrm{kg/m^{3}})(0.5\\ \\mathrm{m/s})(\\pi(0.05\\ \\mathrm{m})^{2}) = 3.9\\ \\mathrm{kg/s}$."
+    },
+    {
+      "number": 22,
+      "page": 16,
+      "stem": "Water with density $1000\\ \\mathrm{kg/m^{3}}$ moves with speed 6.0 m/s in a horizontal pipe with a diameter of 4.0 cm. The pipe then narrows to a diameter of 1.0 cm. What is the rate of mass of flow through the narrower section of the pipe in kg/s?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.0075 kg/s"
+        },
+        {
+          "label": "B",
+          "text": "0.030 kg/s"
+        },
+        {
+          "label": "C",
+          "text": "7.5 kg/s"
+        },
+        {
+          "label": "D",
+          "text": "30 kg/s"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The volume flow rate in both sections of the pipe will be the same and is given by\n\n$Av = \\pi(\\frac{d}{2})^{2}v = \\pi(0.02\\ \\mathrm{m})^{2}(6\\ \\mathrm{m/s}) = 0.0075\\ \\mathrm{m^{3}/s}$\n\nThe mass flow rate is the volume flow rate times the density, $= (0.0075\\ \\mathrm{m^{3}/s})(1000\\ \\mathrm{kg/m^{3}}) = 7.5\\ \\mathrm{kg/s}$."
+    },
+    {
+      "number": 23,
+      "page": 17,
+      "stem": "\\includegraphics[width=0.63\\linewidth]{media/ap1_u8_84_pq23.png}\n\nThe figure shows a horizontal pipe with sections with different cross-sectional areas. The cross-sectional area of the pipe at location C is half that at A, and the cross-sectional areas at A and D are the same. Water flows in the pipe from left to right. Which of the following correctly ranks the mass flow rate $f$ in the four sections of pipe?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq23.png",
+          "rel": "media/ap1_u8_84_pq23.png",
+          "width": 0.63
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$f_{A} = f_{B} = f_{C} = f_{D}$"
+        },
+        {
+          "label": "B",
+          "text": "$(f_{A} = f_{D}) > f_{B} > f_{C}$"
+        },
+        {
+          "label": "C",
+          "text": "$f_{C} > f_{B} > (f_{A} = f_{D})$"
+        },
+        {
+          "label": "D",
+          "text": "$f_{A} > f_{B} > f_{C} > f_{D}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The mass flow rate is the mass of a substance that passes per unit of time. Although speed varies with cross-sectional area, the mass flow rate does not. No water is added or removed from the pipe between points A and B, so the mass flow rate must be equal at each point."
+    },
+    {
+      "number": 24,
+      "page": 18,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u8_84_pq24.png}\n\nWater flows through a hose of constant diameter, passing through points A and B, as shown. Which of the following correctly compares the speed of the water inside the hose at Point A and the speed of the water inside the hose at Point B?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq24.png",
+          "rel": "media/ap1_u8_84_pq24.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The speed of the water is greater at Point A."
+        },
+        {
+          "label": "B",
+          "text": "The speed of the water is greater at Point B."
+        },
+        {
+          "label": "C",
+          "text": "The speed of the water is the same at both points."
+        },
+        {
+          "label": "D",
+          "text": "The speeds cannot be compared without knowing the pressure difference between the points."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The cross-sectional areas of the hose and the flow rates of the water at points A and B are equal. Therefore, the speed is the same at both points, as seen from the continuity equation:\n\n$Q_{A} = Q_{B}$\n\n$A_{A}v_{A} = A_{B}v_{B}$\n\n$v_{A} = v_{B}$"
+    },
+    {
+      "number": 25,
+      "page": 19,
+      "stem": "A pump pushes water of density $1000\\ \\mathrm{kg/m^{3}}$ through a horizontal pipe to an opening. The diameter of the pipe is 10 cm at the pump and 5 cm at the opening. If the water exits the opening at 3 m/s, the pressure difference between the pump and the opening is most nearly",
+      "choices": [
+        {
+          "label": "A",
+          "text": "3375 Pa"
+        },
+        {
+          "label": "B",
+          "text": "4220 Pa"
+        },
+        {
+          "label": "C",
+          "text": "4500 Pa"
+        },
+        {
+          "label": "D",
+          "text": "100,000 Pa"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The volume flow rate of water at two points in the pipe is described by the equation $A_{1}v_{1} = A_{2}v_{2}$. The speed of the water at the pump can be determined.\n\n$A_{1}v_{1} = A_{2}v_{2}$\n\n$v_{1} = \\frac{A_{2}v_{2}}{A_{1}} = \\frac{\\pi(\\frac{d_{2}}{2})^{2}}{\\pi(\\frac{d_{1}}{2})^{2}}v_{2}$\n\n$v_{1} = \\frac{(0.05\\ \\mathrm{m})^{2}(3\\ \\mathrm{m/s})}{(\\frac{0.10\\ \\mathrm{m}}{2})^{2}}$\n\n$v_{1} = 0.75\\ \\mathrm{m/s}$\n\nBernoulli’s equation can be applied to determine the pressure difference between the water at the pump and the water at the opening of the pipe.\n\n$P_{1} + \\rho gy_{1} + \\frac{1}{2}\\rho v_{1}^{2} = P_{2} + \\rho gy_{2} + \\frac{1}{2}\\rho v_{2}^{2}$\n\n$P_{1} + \\frac{1}{2}\\rho v_{1}^{2} = P_{2} + \\frac{1}{2}\\rho v_{2}^{2}$\n\n$P_{2} - P_{1} = \\frac{1}{2}\\rho(v_{2}^{2} - v_{1}^{2})$\n\n$P_{2} - P_{1} = \\frac{1}{2}(1000\\ \\mathrm{kg/m^{3}})((3\\ \\mathrm{m/s})^{2} - (0.75\\ \\mathrm{m/s})^{2})$\n\n$P_{2} - P_{1} \\approx 4220\\ \\mathrm{Pa}$"
+    },
+    {
+      "number": 26,
+      "page": 20,
+      "stem": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u8_84_pq26.png}\n\nA pipe of radius $R_{A}$ carries water moving at a speed $v_{A}$ at point A. The pipe then narrows to a smaller radius $R_{B}$ and travels upward a distance $H$ to point B, where the water is moving at speed $v_{B}$.\n\nWhich of the following is a correct expression for the pressure difference $P_{A} - P_{B}$ between points A and B?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq26.png",
+          "rel": "media/ap1_u8_84_pq26.png",
+          "width": 0.48
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\rho gH$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{1}{2}\\rho(v_{B}^{2} - v_{A}^{2})$"
+        },
+        {
+          "label": "C",
+          "text": "$\\rho gH + \\frac{1}{2}\\rho(v_{B}^{2} - v_{A}^{2})$"
+        },
+        {
+          "label": "D",
+          "text": "$\\rho gH + \\frac{1}{2}\\rho(v_{B}^{2} + v_{A}^{2})$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. According to Bernoulli’s equation, $P_{A} + \\frac{1}{2}\\rho v_{A}^{2} = P_{B} + \\frac{1}{2}\\rho v_{B}^{2} + \\rho gy_{B}$. So $P_{A} - P_{B} = \\rho g(y_{B} - y_{A}) + \\frac{1}{2}\\rho(v_{B}^{2} - v_{A}^{2})$. The difference in heights is $H$, so the final expression is $P_{A} - P_{B} = \\rho gH + \\frac{1}{2}\\rho(v_{B}^{2} - v_{A}^{2})$."
+    },
+    {
+      "number": 27,
+      "page": 21,
+      "stem": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u8_84_pq26.png}\n\nA pipe of radius $R_{A}$ carries water moving at a speed $v_{A}$ at point A. The pipe then narrows to a smaller radius $R_{B}$ and travels upward a distance $H$ to point B, where the water is moving at speed $v_{B}$.\n\nWhich of the following gives correct reasoning about the water’s properties as it moves from point A to point B?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq26.png",
+          "rel": "media/ap1_u8_84_pq26.png",
+          "width": 0.48
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Since the water’s linear momentum remains constant and the density of the water increases at point B, the velocity of the water decreases."
+        },
+        {
+          "label": "B",
+          "text": "The increase in gravitational potential energy of the water-Earth system is equal to the decrease in the water’s kinetic energy."
+        },
+        {
+          "label": "C",
+          "text": "The increase in gravitational potential energy of the water-Earth system and in the kinetic energy of the water causes a decrease in water pressure."
+        },
+        {
+          "label": "D",
+          "text": "The kinetic energy of the water must remain constant, so the increased density of the water in the narrow part of the pipe results in a slower speed of the water."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Bernoulli’s equation is a statement of conservation of energy involving pressure, potential energy, and kinetic energy. The potential energy increases because the water moves higher. By the continuity equation, the speed increases, so the kinetic energy increases. Because the sum of water pressure, kinetic energy density, and potential energy density must remain constant, any increase in kinetic energy density and potential energy density must be offset by a decrease in water pressure."
+    },
+    {
+      "number": 28,
+      "page": 21,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u8_84_pq28.png}\n\nAn ideal fluid with density $960\\ \\mathrm{kg/m^{3}}$ fills the pipe shown in the side view above and flows through it. The pipe has a circular cross section, and the speed of the fluid at point A is 0.6 m/s. The difference in the pressure of the fluid at points A and B is most nearly",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq28.png",
+          "rel": "media/ap1_u8_84_pq28.png",
+          "width": 0.45
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$1.2 \\times 10^{3}\\ \\mathrm{Pa}$"
+        },
+        {
+          "label": "B",
+          "text": "$2.6 \\times 10^{3}\\ \\mathrm{Pa}$"
+        },
+        {
+          "label": "C",
+          "text": "$3.8 \\times 10^{3}\\ \\mathrm{Pa}$"
+        },
+        {
+          "label": "D",
+          "text": "$6.4 \\times 10^{3}\\ \\mathrm{Pa}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Bernoulli’s equation applied to points A and B gives $P_{A} + \\rho gy_{A} + \\frac{1}{2}\\rho v_{A}^{2} = P_{B} + \\rho gy_{B} + \\frac{1}{2}\\rho v_{B}^{2}$, so $P_{A} - P_{B} = \\rho g(y_{B} - y_{A}) + \\frac{1}{2}\\rho(v_{B}^{2} - v_{A}^{2})$. Point B is 0.4 m below point A, so the potential energy term is $(960\\ \\mathrm{kg/m^{3}})(10\\ \\mathrm{m/s^{2}})(-0.4\\ \\mathrm{m}) = -3840\\ \\mathrm{Pa}$. The wide section has a diameter of 0.5 m and the narrow section a diameter of 0.25 m, so the cross-sectional area decreases by a factor of 4 and, by continuity $A_{A}v_{A} = A_{B}v_{B}$, the speed increases by the same factor: $v_{B} = 4(0.6\\ \\mathrm{m/s}) = 2.4\\ \\mathrm{m/s}$. The kinetic energy term is then $\\frac{1}{2}(960\\ \\mathrm{kg/m^{3}})((2.4\\ \\mathrm{m/s})^{2} - (0.6\\ \\mathrm{m/s})^{2}) = 2590\\ \\mathrm{Pa}$. Adding the two terms gives $P_{A} - P_{B} = -3840\\ \\mathrm{Pa} + 2590\\ \\mathrm{Pa} \\approx -1.2 \\times 10^{3}\\ \\mathrm{Pa}$, so the magnitude of the pressure difference is most nearly $1.2 \\times 10^{3}\\ \\mathrm{Pa}$."
+    },
+    {
+      "number": 29,
+      "page": 22,
+      "stem": "Water is flowing through a horizontal pipe. In a section of the pipe with diameter $d$ the water has a speed $v$ and a pressure $P$. The water enters a section where the diameter of the pipe increases to $2d$. What is the pressure of the water in the larger section of pipe in terms of $P$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$2P$"
+        },
+        {
+          "label": "B",
+          "text": "$4P$"
+        },
+        {
+          "label": "C",
+          "text": "$16P$"
+        },
+        {
+          "label": "D",
+          "text": "The pressure in the larger section is greater, but the exact value cannot be expressed in terms of only $P$ without additional information about the water-pipe system."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The Bernoulli and continuity equations can be used to show that the pressure in the larger section of pipe is given by $P_{\\mathrm{larger}} = P_{\\mathrm{smaller}} + \\frac{1}{2}\\rho v^{2} - \\frac{1}{16}(\\frac{1}{2}\\rho v^{2})$, so it is larger. However, the new pressure cannot be expressed in terms of only $P$ without additional information about the relationship between $P$, $\\rho$, and $v$."
+    },
+    {
+      "number": 30,
+      "page": 22,
+      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u8_84_pq30.png}\n\nAn ideal fluid flows from left to right in the horizontal pipe shown in the figure. The fluid enters the left side of the pipe with speed $v$, where the diameter of the pipe is $d$. The pipe then narrows to a diameter of $d/2$.\n\nDoes the pressure of the fluid change as the pipe becomes narrower, and why or why not?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq30.png",
+          "rel": "media/ap1_u8_84_pq30.png",
+          "width": 0.4
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the kinetic energy of the fluid changes but the total gravitational potential energy of the fluid-Earth system is constant."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because there must be a compensation for the smaller surface area of the narrower pipe."
+        },
+        {
+          "label": "C",
+          "text": "No, because the atmospheric pressure at both ends of the pipe is constant."
+        },
+        {
+          "label": "D",
+          "text": "No, because both sections of the pipe are at the same height."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Applying Bernoulli’s equation, $P_{1} + \\rho gy_{1} + \\frac{1}{2}\\rho v_{1}^{2} = P_{2} + \\rho gy_{2} + \\frac{1}{2}\\rho v_{2}^{2}$, the potential energy terms cancel because the height of the fluid does not change. So $P_{1} + \\frac{1}{2}\\rho v_{1}^{2} = P_{2} + \\frac{1}{2}\\rho v_{2}^{2}$. If the speed changes as the pipe becomes narrower, then the pressure does also."
+    },
+    {
+      "number": 31,
+      "page": 23,
+      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u8_84_pq30.png}\n\nAn ideal fluid flows from left to right in the horizontal pipe shown in the figure. The fluid enters the left side of the pipe with speed $v$, where the diameter of the pipe is $d$. The pipe then narrows to a diameter of $d/2$.\n\nWhat is the speed of the fluid in the narrow section of the pipe with diameter $d/2$?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq30.png",
+          "rel": "media/ap1_u8_84_pq30.png",
+          "width": 0.4
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$v/4$"
+        },
+        {
+          "label": "B",
+          "text": "$v/2$"
+        },
+        {
+          "label": "C",
+          "text": "$2v$"
+        },
+        {
+          "label": "D",
+          "text": "$4v$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The mass flow rate must be the same in both sections of pipe, given by $A_{1}v_{1} = A_{2}v_{2}$. Therefore $\\pi(\\frac{d}{2})^{2}v = \\pi(\\frac{d}{4})^{2}V$, and $(d^{2}/4)v = (d^{2}/16)V$, resulting in a final answer $V = 4v$."
+    },
+    {
+      "number": 32,
+      "page": 23,
+      "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u8_84_pq32.png}\n\nThe figure shows a horizontal pipe with a circular cross section whose diameter varies. The cross-sectional area at X is $3.0 \\times 10^{-4}\\ \\mathrm{m^{2}}$ and at Y is $0.60 \\times 10^{-4}\\ \\mathrm{m^{2}}$. Water of density $1000\\ \\mathrm{kg/m^{3}}$ fills the pipe and flows through it at a constant rate of $2.4 \\times 10^{-4}\\ \\mathrm{m^{3}/s}$. The difference in pressure between X and Y is most nearly",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq32.png",
+          "rel": "media/ap1_u8_84_pq32.png",
+          "width": 0.25
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "750 Pa"
+        },
+        {
+          "label": "B",
+          "text": "1600 Pa"
+        },
+        {
+          "label": "C",
+          "text": "7700 Pa"
+        },
+        {
+          "label": "D",
+          "text": "8320 Pa"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Using Bernoulli’s equation, $P_{1} + \\rho gy_{1} + \\frac{1}{2}\\rho v_{1}^{2} = P_{2} + \\rho gy_{2} + \\frac{1}{2}\\rho v_{2}^{2}$, and setting the heights equal yields $P_{X} - P_{Y} = \\frac{1}{2}\\rho v_{Y}^{2} - \\frac{1}{2}\\rho v_{X}^{2}$. The speed at each point is the volume flow rate $Q$ divided by the cross-sectional area. So $v_{X} = (2.4 \\times 10^{-4}\\ \\mathrm{m^{3}/s})/(3.0 \\times 10^{-4}\\ \\mathrm{m^{2}}) = 0.8\\ \\mathrm{m/s}$ and $v_{Y} = 4\\ \\mathrm{m/s}$. Substituting values into the Bernoulli equation gives $P_{X} - P_{Y} = \\frac{1}{2}(1000\\ \\mathrm{kg/m^{3}})[(4\\ \\mathrm{m/s})^{2} - (0.8\\ \\mathrm{m/s})^{2}] = 7680\\ \\mathrm{Pa}$. This rounds to 7700 Pa."
+    },
+    {
+      "number": 33,
+      "page": 24,
+      "stem": "Water initially moving through a small horizontal cylindrical pipe enters a new section of pipe with twice the radius of the initial pipe. What is the ratio of the speed of the water in the new section of pipe to the initial speed of the water?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "2/1"
+        },
+        {
+          "label": "B",
+          "text": "1/1"
+        },
+        {
+          "label": "C",
+          "text": "1/2"
+        },
+        {
+          "label": "D",
+          "text": "1/4"
+        }
+      ],
+      "answer": "D",
+      "solution": "The pipe is circular, so its cross-sectional area is proportional to the square of its radius, $A=\\pi r^{2}$. Doubling the radius makes the area four times larger:\n\n$A_{\\mathrm{new}}=\\pi(2r)^{2}=4\\pi r^{2}=4A_{\\mathrm{old}}$\n\nThe equation of continuity for an incompressible fluid requires that the volume flow rate be the same in both sections, $A_{\\mathrm{old}}v_{\\mathrm{old}}=A_{\\mathrm{new}}v_{\\mathrm{new}}$, so the speed in the new section is smaller by the ratio of the areas:\n\n$\\frac{v_{\\mathrm{new}}}{v_{\\mathrm{old}}}=\\frac{A_{\\mathrm{old}}}{A_{\\mathrm{new}}}=\\frac{\\pi r^{2}}{4\\pi r^{2}}=\\frac{1}{4}$"
+    },
+    {
+      "number": 34,
+      "page": 24,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u8_84_pq34.png}\n\nAn incompressible fluid is flowing in a pipe from point A to point B, as shown in the figure. The pipe is circular with a radius of 2 cm at point A and a radius of 1 cm at point B. The speed of the fluid at point A is $v_{A}$. Which of the following best describes the speed $v_{B}$ of the fluid at point B?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq34.png",
+          "rel": "media/ap1_u8_84_pq34.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$v_{B}$ is greater than $v_{A}$ by a factor of 4, which is the ratio of the cross-sectional area at point A to the cross-sectional area at point B."
+        },
+        {
+          "label": "B",
+          "text": "$v_{B}$ is less than $v_{A}$ by a factor of 4, which is the ratio of the cross-sectional area at point B to the cross-sectional area at point A."
+        },
+        {
+          "label": "C",
+          "text": "$v_{B}$ is equal to $v_{A}$ because the fluid along the centerline of the pipe does not come into contact with the walls of the pipe."
+        },
+        {
+          "label": "D",
+          "text": "$v_{B}$ is equal to $v_{A}$ because although the pipe becomes narrower, the density of the fluid remains constant, because the fluid is incompressible."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. According to the continuity equation, $v_{A}$ should be multiplied by the ratio of the cross-sectional area at point A to the cross-sectional area at point B:\n\n$v_{B}=v_{A}\\frac{A_{A}}{A_{B}}=v_{A}\\frac{\\pi(2\\ \\mathrm{cm})^{2}}{\\pi(1\\ \\mathrm{cm})^{2}}=4v_{A}$"
+    },
+    {
+      "number": 35,
+      "page": 25,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u8_84_pq35.png}\n\nA cube of mass $m$ with sides of length $s$ is completely submerged in a tank of fluid of density $\\rho$ and held in place by a string attached to the bottom of the tank, as shown above. The height of the fluid is $h$, and the string has a nonzero tension $F_{T}$. There is a stopper in the side of the tank at a distance $y$ above the bottom of the tank.\n\nThe stopper is now removed. Which of the following equations will give a correct expression for the initial speed $v$ of the fluid as it leaves the tank?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq35.png",
+          "rel": "media/ap1_u8_84_pq35.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{1}{2}\\rho v^{2}=\\rho gh$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{1}{2}\\rho v^{2}=\\rho gy$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{1}{2}\\rho v^{2}=\\rho g(h-y)$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{1}{2}\\rho v^{2}=\\rho g(h-y-s)$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The change in gravitational potential energy of the fluid-Earth system between fluid at a point at the surface and fluid at a point at the stopper is equal to the change in kinetic energy of the fluid between these two points. The points differ in height by the amount $h-y$, so\n\n$\\rho g(h-y)=\\frac{1}{2}\\rho v^{2}$"
+    },
+    {
+      "number": 36,
+      "page": 26,
+      "stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u8_84_pq36.png}\n\nHelium gas is flowing steadily through the pipe shown above. The diameter of the pipe at the left end is $2.00\\times10^{-2}$ m and at the right is $1.00\\times10^{-2}$ m. The flow is slow enough that the density of the gas remains essentially constant. The volume flow rate is $2.00\\times10^{-3}\\ \\mathrm{m^{3}/s}$.\n\nThe speed of the gas in the right end of the pipe is how many times the speed in the left end?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq36.png",
+          "rel": "media/ap1_u8_84_pq36.png",
+          "width": 0.32
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "1/4"
+        },
+        {
+          "label": "B",
+          "text": "1/2"
+        },
+        {
+          "label": "C",
+          "text": "1"
+        },
+        {
+          "label": "D",
+          "text": "2"
+        },
+        {
+          "label": "E",
+          "text": "4"
+        }
+      ],
+      "answer": "E",
+      "solution": "The volume flow rate is the same at both ends of the pipe, so the equation of continuity applies: $A_{\\mathrm{left}}v_{\\mathrm{left}}=A_{\\mathrm{right}}v_{\\mathrm{right}}$. For a circular pipe $A=\\pi r^{2}=\\frac{\\pi d^{2}}{4}$, so the areas are in the ratio of the squares of the diameters:\n\n$\\frac{v_{\\mathrm{right}}}{v_{\\mathrm{left}}}=\\frac{A_{\\mathrm{left}}}{A_{\\mathrm{right}}}=\\frac{(2.00\\times10^{-2}\\ \\mathrm{m})^{2}}{(1.00\\times10^{-2}\\ \\mathrm{m})^{2}}=4$"
+    },
+    {
+      "number": 37,
+      "page": 26,
+      "stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u8_84_pq37.png}\n\nHelium gas is flowing steadily through the pipe shown above. The diameter of the pipe at the left end is $2.00\\times10^{-2}$ m and at the right is $1.00\\times10^{-2}$ m. The flow is slow enough that the density of the gas remains essentially constant. The volume flow rate is $2.00\\times10^{-3}\\ \\mathrm{m^{3}/s}$.\n\nWhat is the speed of the gas in the left end of the pipe?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq37.png",
+          "rel": "media/ap1_u8_84_pq37.png",
+          "width": 0.32
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$4\\times10^{-5}\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "B",
+          "text": "0.10 m/s"
+        },
+        {
+          "label": "C",
+          "text": "0.20 m/s"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{5}{\\pi}\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "E",
+          "text": "$\\frac{20}{\\pi}\\ \\mathrm{m/s}$"
+        }
+      ],
+      "answer": "E",
+      "solution": "The volume flow rate of the gas is the product of the cross-sectional area and the speed, $Q=Av$, so the speed at the left end is $v_{\\mathrm{left}}=\\frac{Q}{A_{\\mathrm{left}}}$. The area there is $A=\\pi r^{2}=\\frac{\\pi d^{2}}{4}$, with $d=2.00\\times10^{-2}$ m:\n\n$v_{\\mathrm{left}}=\\frac{2.00\\times10^{-3}\\ \\mathrm{m^{3}/s}}{\\pi(1.00\\times10^{-2}\\ \\mathrm{m})^{2}}=\\frac{2.00\\times10^{-3}}{3.14\\times10^{-4}}\\ \\mathrm{m/s}\\approx6.4\\ \\mathrm{m/s}=\\frac{20}{\\pi}\\ \\mathrm{m/s}$"
+    },
+    {
+      "number": 38,
+      "page": 27,
+      "stem": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u8_84_pq38.png}\n\nA tank with a diameter of 10 m is open at the top and contains water that is 12 m deep. There is a hole 1.0 m from the bottom of the tank with a diameter of 0.02 m. The speed of the water as it exits the hole is most nearly",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq38.png",
+          "rel": "media/ap1_u8_84_pq38.png",
+          "width": 0.46
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.6 m/s"
+        },
+        {
+          "label": "B",
+          "text": "4.5 m/s"
+        },
+        {
+          "label": "C",
+          "text": "14.8 m/s"
+        },
+        {
+          "label": "D",
+          "text": "15.5 m/s"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. In applying Bernoulli's equation, the pressure $P$ is atmospheric pressure both at the top of the tank and just outside the hole, so the pressure terms cancel. The speed at the top of the tank is negligible, so it can be set to zero. Therefore, the equation simplifies to $\\rho g\\Delta h=\\frac{1}{2}\\rho v^{2}$. The density terms cancel and the difference in height is 11 m, so\n\n$v=\\sqrt{2g\\Delta h}=\\sqrt{2(10\\ \\mathrm{m/s^{2}})(11\\ \\mathrm{m})}=14.8\\ \\mathrm{m/s}$"
+    },
+    {
+      "number": 39,
+      "page": 28,
+      "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u8_84_pq39.png}\n\nThe cylindrical tank shown above has a radius of $R=20$ cm and an open pipe of radius $r=2.0$ cm near its bottom. Water flows into the tank at a rate of $1000\\ \\mathrm{cm^{3}/s}$, which keeps the water in the tank at a constant height $h$ above the pipe. The speed of water leaving the pipe is most nearly",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq39.png",
+          "rel": "media/ap1_u8_84_pq39.png",
+          "width": 0.25
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "10 cm/s"
+        },
+        {
+          "label": "B",
+          "text": "80 cm/s"
+        },
+        {
+          "label": "C",
+          "text": "10,000 cm/s"
+        },
+        {
+          "label": "D",
+          "text": "12,500 cm/s"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The volume flow rate $\\frac{\\Delta V}{\\Delta t}$ of water at two points in the pipe is described by the equation $A_{1}v_{1}=A_{2}v_{2}$, where $\\frac{\\Delta V}{\\Delta t}=Av$. The height of the water in the tank remains the same. Therefore, the volume flow rate of water must be the same at all points in the tank. The speed of the water leaving the pipe can be determined.\n\n$\\frac{\\Delta V}{\\Delta t}=Av$\n\n$v=\\frac{\\Delta V}{\\Delta t}\\frac{1}{A}=\\frac{\\Delta V}{\\Delta t}\\frac{1}{\\pi r^{2}}$\n\n$v=\\frac{1000\\ \\mathrm{cm^{3}/s}}{\\pi(2.0\\ \\mathrm{cm})^{2}}=80\\ \\mathrm{cm/s}$"
+    },
+    {
+      "number": 40,
+      "page": 29,
+      "stem": "\\includegraphics[width=0.60\\linewidth]{media/ap1_u8_84_pq40.png}\n\nWater of density $1000\\ \\mathrm{kg/m^{3}}$ flows through a horizontal pipe. The narrow side of the pipe has cross-sectional area $7.0\\times10^{-4}\\ \\mathrm{m^{2}}$ and the wide side of the pipe has cross-sectional area $1.4\\times10^{-3}\\ \\mathrm{m^{2}}$, as shown. The water enters the pipe on the narrow side and exits on the wide side that is open to the atmosphere. The water exits the pipe with volume flow rate $0.042\\ \\mathrm{m^{3}/s}$. Consider the water as it flows through the pipe. Which of the following compares the static pressures $P_{A}$ and $P_{B}$ at points A and B, respectively, and represents the absolute value of the change in static pressure $\\Delta P$ from Point A to Point B?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq40.png",
+          "rel": "media/ap1_u8_84_pq40.png",
+          "width": 0.6
+        }
+      ],
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "",
+          "Static Pressure Comparison",
+          "$\\Delta P$ (kPa)"
+        ],
+        "rows": [
+          [
+            "A",
+            "$P_{A}>P_{B}$",
+            "1350"
+          ],
+          [
+            "B",
+            "$P_{A}>P_{B}$",
+            "1450"
+          ],
+          [
+            "C",
+            "$P_{A}<P_{B}$",
+            "1350"
+          ],
+          [
+            "D",
+            "$P_{A}<P_{B}$",
+            "1450"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The speed at which the water flows through Point B is $v_{B}=\\frac{Q_{B}}{A_{B}}=\\frac{0.042\\ \\mathrm{m^{3}/s}}{1.4\\times10^{-3}\\ \\mathrm{m^{2}}}=30\\ \\mathrm{m/s}$. This is related to the speed at which water flows through Point A by $A_{A}v_{A}=A_{B}v_{B}$, so\n\n$v_{A}=\\frac{A_{B}}{A_{A}}v_{B}=\\frac{1.4\\times10^{-3}\\ \\mathrm{m^{2}}}{7.0\\times10^{-4}\\ \\mathrm{m^{2}}}(30\\ \\mathrm{m/s})=60\\ \\mathrm{m/s}$\n\nWith numerical values for the speeds at points A and B, the pressure difference between points A and B is found to be\n\n$P_{A}+\\frac{1}{2}\\rho v_{A}^{2}=P_{B}+\\frac{1}{2}\\rho v_{B}^{2}$\n\n$\\Delta P=\\frac{1}{2}\\rho(v_{A}^{2}-v_{B}^{2})=\\frac{1}{2}(1000\\ \\mathrm{kg/m^{3}})((60\\ \\mathrm{m/s})^{2}-(30\\ \\mathrm{m/s})^{2})=1350\\ \\mathrm{kPa}$\n\nSince the water flows faster through Point A than through Point B, $P_{A}<P_{B}$."
+    },
+    {
+      "number": 41,
+      "page": 30,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u8_84_pq41.png}\n\nWater is flowing with a speed of 9.0 m/s through a pipe of diameter 10 cm. The pipe widens to 30 cm as it goes up an 8.0 m step, as shown in the figure above. If the pressure at point A is $2.0\\times10^{5}$ Pa, what is the pressure at point B? (The density of water is $1.0\\times10^{3}\\ \\mathrm{kg/m^{3}}$.)",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq41.png",
+          "rel": "media/ap1_u8_84_pq41.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$1.2\\times10^{5}$ Pa"
+        },
+        {
+          "label": "B",
+          "text": "$1.6\\times10^{5}$ Pa"
+        },
+        {
+          "label": "C",
+          "text": "$2.4\\times10^{5}$ Pa"
+        },
+        {
+          "label": "D",
+          "text": "$3.2\\times10^{5}$ Pa"
+        }
+      ],
+      "answer": "B",
+      "solution": "This option is correct. From the continuity equation $(A_{1}v_{1}=A_{2}v_{2})$, because the diameter of the pipe triples between A and B, its cross-sectional area increases by a factor of 9, and hence the water's speed at B is one ninth its speed at A, namely $1.0\\ \\mathrm{m/s}$. From Bernoulli's equation, setting $y=0$ in the lower pipe, we then get\n\n$2.0\\times10^{5}\\ \\mathrm{Pa}+0+\\frac{1}{2}(1.0\\times10^{3}\\ \\mathrm{kg/m^{3}})(9.0\\ \\mathrm{m/s})^{2}=P_{B}+(1.0\\times10^{3}\\ \\mathrm{kg/m^{3}})(10\\ \\mathrm{m/s^{2}})(8.0\\ \\mathrm{m})+\\frac{1}{2}(1.0\\times10^{3}\\ \\mathrm{kg/m^{3}})(1.0\\ \\mathrm{m/s})^{2}$\n\nIn solving for $P_{B}$, it saves time to neglect the last term on the right-hand side, which is smaller than the other terms, and divide everything through by the density of water, $(1.0\\times10^{3}\\ \\mathrm{kg/m^{3}})$. This gives $P_{B}\\approx1.6\\times10^{5}$ Pa."
+    },
+    {
+      "number": 42,
+      "page": 31,
+      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u8_84_pq42.png}\n\nThe figure above represents a portion of a blood vessel with circular cross sections. The segment on the left has diameter 1.6 mm, and each of the segments on the right has diameter 0.4 mm. Assume the blood can be treated as an ideal fluid. If blood enters the segment on the left with speed $v$, at what speed does the blood leave the segments on the right?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq42.png",
+          "rel": "media/ap1_u8_84_pq42.png",
+          "width": 0.47
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$2v$"
+        },
+        {
+          "label": "B",
+          "text": "$4v$"
+        },
+        {
+          "label": "C",
+          "text": "$8v$"
+        },
+        {
+          "label": "D",
+          "text": "$16v$"
+        }
+      ],
+      "answer": "C",
+      "solution": "This option is correct. The area through which fluid enters is 8 times the area through which fluid leaves. The volume entering each second must equal the volume leaving each second so the fluid must leave at eight times the rate it enters.\n\nThe left segment has area $A_{\\mathrm{left}}=\\pi(0.8\\ \\mathrm{mm})^{2}=0.64\\pi\\ \\mathrm{mm^{2}}$, and the two right segments together have area $A_{\\mathrm{right}}=2\\pi(0.2\\ \\mathrm{mm})^{2}=0.08\\pi\\ \\mathrm{mm^{2}}$. So $A_{\\mathrm{left}}=8A_{\\mathrm{right}}$, and $A_{\\mathrm{left}}v=A_{\\mathrm{right}}v_{\\mathrm{right}}$ gives $v_{\\mathrm{right}}=8v$."
+    },
+    {
+      "number": 43,
+      "page": 31,
+      "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u8_84_pq43.png}\n\nA T-shaped tube with a constriction is inserted in a vessel containing a liquid, as shown above. What happens if air is blown through the tube from the left, as shown by the arrow in the diagram?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq43.png",
+          "rel": "media/ap1_u8_84_pq43.png",
+          "width": 0.25
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The liquid level in the tube rises to a level above the surface of the liquid surrounding the tube."
+        },
+        {
+          "label": "B",
+          "text": "The liquid level in the tube falls below the level of the surrounding liquid."
+        },
+        {
+          "label": "C",
+          "text": "The liquid level in the tube remains where it is."
+        },
+        {
+          "label": "D",
+          "text": "The air bubbles out at the bottom of the tube."
+        },
+        {
+          "label": "E",
+          "text": "Any of the above depending on how hard the air flows."
+        }
+      ],
+      "answer": "A",
+      "solution": "Blowing air through the horizontal part of the tube makes the air move faster at the constriction, where the vertical tube opens. By the equation of continuity the air speeds up as the passage narrows, and by Bernoulli's equation the pressure there falls below atmospheric pressure:\n\n$P_{\\mathrm{atm}}=P_{\\mathrm{constriction}}+\\frac{1}{2}\\rho_{\\mathrm{air}}v^{2}$\n\nThe free surface of the liquid in the vessel is at atmospheric pressure, so the liquid is pushed up the vertical tube until the extra height $h$ of liquid balances the pressure difference, $\\rho_{\\mathrm{liquid}}gh=P_{\\mathrm{atm}}-P_{\\mathrm{constriction}}$. The liquid level in the tube is therefore above the surface of the surrounding liquid."
+    },
+    {
+      "number": 44,
+      "page": 32,
+      "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u8_84_pq44.png}\n\nWater of density $1000\\ \\mathrm{kg/m^{3}}$ flows at a speed of 3.0 m/s through a section of pipe of radius 0.040 m. The pipe bends upward to 0.25 m above its original height and tapers to a radius of 0.020 m, as shown in the figure above.\n\nIf the water pressure is $1.50\\times10^{5}$ Pa in the lower part of the pipe, the water pressure in the upper part of the pipe is most nearly",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq44.png",
+          "rel": "media/ap1_u8_84_pq44.png",
+          "width": 0.36
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0.80\\times10^{5}$ Pa"
+        },
+        {
+          "label": "B",
+          "text": "$1.48\\times10^{5}$ Pa"
+        },
+        {
+          "label": "C",
+          "text": "$1.53\\times10^{5}$ Pa"
+        },
+        {
+          "label": "D",
+          "text": "$2.29\\times10^{5}$ Pa"
+        }
+      ],
+      "answer": "A",
+      "solution": "The radius of the upper section is half the radius of the lower section, so its cross-sectional area is one quarter as large and the water must move four times as fast there. From the continuity equation:\n\n$v_{2}=\\frac{A_{1}}{A_{2}}v_{1}=\\frac{\\pi(0.040\\ \\mathrm{m})^{2}}{\\pi(0.020\\ \\mathrm{m})^{2}}(3.0\\ \\mathrm{m/s})=12\\ \\mathrm{m/s}$\n\nThen Bernoulli's equation, with the upper section 0.25 m higher:\n\n$P_{2}=P_{1}+\\frac{1}{2}\\rho(v_{1}^{2}-v_{2}^{2})-\\rho g\\Delta y$\n\n$P_{2}=1.50\\times10^{5}\\ \\mathrm{Pa}+\\frac{1}{2}(1000\\ \\mathrm{kg/m^{3}})((3.0\\ \\mathrm{m/s})^{2}-(12\\ \\mathrm{m/s})^{2})-(1000\\ \\mathrm{kg/m^{3}})(10\\ \\mathrm{m/s^{2}})(0.25\\ \\mathrm{m})$\n\n$P_{2}=1.50\\times10^{5}-6.75\\times10^{4}-2.5\\times10^{3}\\ \\mathrm{Pa}=8.0\\times10^{4}\\ \\mathrm{Pa}=0.80\\times10^{5}\\ \\mathrm{Pa}$"
+    },
+    {
+      "number": 45,
+      "page": 32,
+      "stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u8_84_pq45.png}\n\nWater flows from left to right through the horizontal section of pipe shown above. At point X the speed of the water is 4 m/s, and at Y it is 2 m/s. The density of water is $1000\\ \\mathrm{kg/m^{3}}$. What is the difference in water pressure between points X and Y?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq45.png",
+          "rel": "media/ap1_u8_84_pq45.png",
+          "width": 0.32
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero"
+        },
+        {
+          "label": "B",
+          "text": "1000 Pa"
+        },
+        {
+          "label": "C",
+          "text": "2000 Pa"
+        },
+        {
+          "label": "D",
+          "text": "6000 Pa"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Applying Bernoulli's equation with no change in height yields\n\n$P_{X}+\\frac{1}{2}\\rho v_{X}^{2}=P_{Y}+\\frac{1}{2}\\rho v_{Y}^{2}$\n\n$P_{X}-P_{Y}=\\frac{1}{2}\\rho v_{Y}^{2}-\\frac{1}{2}\\rho v_{X}^{2}=\\frac{1}{2}\\rho(v_{Y}^{2}-v_{X}^{2})$\n\nPlugging in values gives $P_{X}-P_{Y}=\\frac{1}{2}(1000\\ \\mathrm{kg/m^{3}})((2\\ \\mathrm{m/s})^{2}-(4\\ \\mathrm{m/s})^{2})=-6000\\ \\mathrm{Pa}$. The magnitude of the difference is 6000 Pa, and the pressure is greater where the water moves more slowly, at point Y."
+    },
+    {
+      "number": 46,
+      "page": 33,
+      "stem": "Water of density $1000\\ \\mathrm{kg/m^{3}}$ is pumped through a straight, horizontal hose and out a nozzle that has an opening with a cross-sectional area 10 times smaller than that of the hose. The water exits the nozzle at a speed of 10.0 m/s. The difference between the pressure of the fluid when it is in the hose near the pump and as it exits the nozzle is",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$4.5\\times10^{3}$ Pa"
+        },
+        {
+          "label": "B",
+          "text": "$4.95\\times10^{4}$ Pa"
+        },
+        {
+          "label": "C",
+          "text": "$9.9\\times10^{4}$ Pa"
+        },
+        {
+          "label": "D",
+          "text": "$4.95\\times10^{6}$ Pa"
+        }
+      ],
+      "answer": "B",
+      "solution": "The nozzle has one tenth the cross-sectional area of the hose, so by the continuity equation $A_{\\mathrm{hose}}v_{\\mathrm{hose}}=A_{\\mathrm{nozzle}}v_{\\mathrm{nozzle}}$ the water moves ten times more slowly in the hose:\n\n$v_{\\mathrm{hose}}=\\frac{A_{\\mathrm{nozzle}}}{A_{\\mathrm{hose}}}v_{\\mathrm{nozzle}}=\\frac{1}{10}(10.0\\ \\mathrm{m/s})=1.0\\ \\mathrm{m/s}$\n\nBoth points are at the same height, so Bernoulli's equation gives\n\n$P_{\\mathrm{hose}}+\\frac{1}{2}\\rho v_{\\mathrm{hose}}^{2}=P_{\\mathrm{nozzle}}+\\frac{1}{2}\\rho v_{\\mathrm{nozzle}}^{2}$\n\n$P_{\\mathrm{hose}}-P_{\\mathrm{nozzle}}=\\frac{1}{2}\\rho(v_{\\mathrm{nozzle}}^{2}-v_{\\mathrm{hose}}^{2})=\\frac{1}{2}(1000\\ \\mathrm{kg/m^{3}})((10.0\\ \\mathrm{m/s})^{2}-(1.0\\ \\mathrm{m/s})^{2})=4.95\\times10^{4}\\ \\mathrm{Pa}$"
+    },
+    {
+      "number": 47,
+      "page": 33,
+      "stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u8_84_pq47.png}\n\nThe liquid-filled tank shown above has a small pipe at the bottom where liquid flows out of the tank. If the level of liquid in the tank is kept constant, which of the following best explains why the liquid is essentially at rest at point A but has kinetic energy at point B?",
+      "images": [
+        {
+          "file": "ap1_u8_84_pq47.png",
+          "rel": "media/ap1_u8_84_pq47.png",
+          "width": 0.32
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Work is done on the liquid by the gravitational force only."
+        },
+        {
+          "label": "B",
+          "text": "Work is done on the liquid because of the atmospheric pressure at point A only."
+        },
+        {
+          "label": "C",
+          "text": "Work is done on the liquid because of the difference in atmospheric pressure between points A and B."
+        },
+        {
+          "label": "D",
+          "text": "Work is done on the liquid because the liquid's pressure at point A is less than its pressure at point B."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Points A and B are at atmospheric pressure, and the water at point A is at rest. Let $h$ be the difference in height between the two points. Applying Bernoulli's equation gives\n\n$\\rho gh=\\frac{1}{2}\\rho v_{B}^{2}$\n\nThe term on the left is the work done on a unit volume of the liquid by gravity as it moves from A to B. There is a difference in gravitational potential energy that is converted to kinetic energy due to the work done by the gravitational force as the liquid moves from point A to point B."
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "course": "ap1",
+  "topic": "8.2",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice8.2",
+    "title": "AP Physics 1 — MCQ Practice 8.2 (Scoring Guide)",
+    "file": "b9e4b4b6-5ee3-4486-840a-88fa96ba5d0f_81561fed-c323-49b5-a9b1-1e2fd64394b8_SG_MCQPractice8.2-20261209-075049-9c7a23b5-3f0f-4b6b-ad06-86601c6327b7.pdf",
+    "pages": 6
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u8_82_pq1.png}\n\nTwo fluids of densities $\\rho$ and $2\\rho$ are layered in a cylindrical container of diameter $d$, as shown above. The height of each fluid is $h$, and the pressure at the top of the column is $P_{0}$. What is the absolute pressure at the inside surface of the bottom of the container?",
+      "images": [
+        {
+          "file": "ap1_u8_82_pq1.png",
+          "rel": "media/ap1_u8_82_pq1.png",
+          "width": 0.31
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$3\\rho gh$"
+        },
+        {
+          "label": "B",
+          "text": "$4\\rho gh$"
+        },
+        {
+          "label": "C",
+          "text": "$4\\rho g/\\pi d^{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$P_{0}+3\\rho gh$"
+        },
+        {
+          "label": "E",
+          "text": "$P_{0}+\\frac{12\\rho gh}{\\pi d^{2}}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "The gauge pressure at the bottom of a layer of liquid is $\\rho gh$, and the pressures of the two layers add to the pressure at the top of the column. The pressure at the interface between the two fluids is therefore $P_{0}+\\rho gh$, and below the interface the layer of density $2\\rho$ and height $h$ adds another $(2\\rho)gh$, so the absolute pressure at the inside surface of the bottom of the container is\n\n$P=P_{0}+\\rho gh+2\\rho gh=P_{0}+3\\rho gh$\n\nwhich is choice D. Choice A gives only the gauge pressure and omits the atmospheric pressure $P_{0}$, choice B adds the two densities to $4\\rho$ instead of summing $\\rho gh$ and $2\\rho gh$, and choices C and E divide by the cross-sectional area of the container, which does not enter the pressure at a given depth."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u8_82_pq2.png}\n\nThe containers pictured above are each filled to a height $h$ with the same fluid of uniform density. Which of the following is true of the pressure, $p_{\\mathrm{I}}$, $p_{\\mathrm{II}}$, $p_{\\mathrm{III}}$, and $p_{\\mathrm{IV}}$, at the bottom of each respective container?",
+      "images": [
+        {
+          "file": "ap1_u8_82_pq2.png",
+          "rel": "media/ap1_u8_82_pq2.png",
+          "width": 0.36
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$p_{\\mathrm{III}}>p_{\\mathrm{I}}>p_{\\mathrm{II}}>p_{\\mathrm{IV}}$"
+        },
+        {
+          "label": "B",
+          "text": "$p_{\\mathrm{I}}>p_{\\mathrm{II}}>p_{\\mathrm{III}}>p_{\\mathrm{IV}}$"
+        },
+        {
+          "label": "C",
+          "text": "$p_{\\mathrm{I}}=p_{\\mathrm{II}};\\ p_{\\mathrm{III}}>p_{\\mathrm{IV}}$"
+        },
+        {
+          "label": "D",
+          "text": "$p_{\\mathrm{I}}>p_{\\mathrm{II}};\\ p_{\\mathrm{III}}=p_{\\mathrm{IV}}$"
+        },
+        {
+          "label": "E",
+          "text": "They are all the same."
+        }
+      ],
+      "answer": "E",
+      "solution": "The pressure at a depth $h$ in a liquid that is open to the atmosphere depends only on the depth and on the density of the liquid,\n\n$p=p_{0}+\\rho gh$\n\nThe shape of the container and the total amount of liquid it holds do not appear in this expression. All four containers are filled to the same depth $h$ with the same fluid, so the same $\\rho$ and the same $h$ give the same pressure at the bottom of each one, $p_{\\mathrm{I}}=p_{\\mathrm{II}}=p_{\\mathrm{III}}=p_{\\mathrm{IV}}$. The correct choice is therefore E."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u8_82_pq3.png}\n\nEach of the beakers shown above is filled to the same depth $h$ with liquid of density $\\rho$. The area $A$ of the flat bottom is the same for each beaker. Which of the following ranks the beakers according to the net downward force exerted by the liquid on the flat bottom, from greatest to least force?",
+      "images": [
+        {
+          "file": "ap1_u8_82_pq3.png",
+          "rel": "media/ap1_u8_82_pq3.png",
+          "width": 0.33
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "I, III, II, IV"
+        },
+        {
+          "label": "B",
+          "text": "I, IV, III, II"
+        },
+        {
+          "label": "C",
+          "text": "II, III, IV, I"
+        },
+        {
+          "label": "D",
+          "text": "IV, III, I, II"
+        },
+        {
+          "label": "E",
+          "text": "None of the above; the force on each is the same."
+        }
+      ],
+      "answer": "E",
+      "solution": "The force that the liquid exerts on the flat bottom is the pressure at the bottom multiplied by the area of the bottom,\n\n$F=pA=(p_{0}+\\rho gh)A$\n\nThe liquid is the same, the depth $h$ is the same, and the area $A$ of the flat bottom is the same for all four beakers, so $F$ is the same for each beaker even though the beakers hold different amounts of liquid. None of the rankings A through D is correct, so the answer is choice E."
+    },
+    {
+      "number": 4,
+      "page": 2,
+      "stem": "The pressure that a liquid exerts on the bottom surface of a container is the net result of individual molecules in the liquid that collide with the surface. Which of the following correctly indicates and justifies the relationship between the force exerted on the surface by a molecule and the force exerted on a molecule by the surface during a single one of these collisions?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{\\mathrm{molecule\\ on\\ surface}}<F_{\\mathrm{surface\\ on\\ molecule}}$, because force is proportional to mass and the greater mass of the surface exerts a greater force on the less massive molecule than the molecule exerts on the surface."
+        },
+        {
+          "label": "B",
+          "text": "$F_{\\mathrm{molecule\\ on\\ surface}}=F_{\\mathrm{surface\\ on\\ molecule}}$, because the force the molecule exerts on the surface is equal and opposite to the force the surface exerts on the molecule."
+        },
+        {
+          "label": "C",
+          "text": "$F_{\\mathrm{molecule\\ on\\ surface}}>F_{\\mathrm{surface\\ on\\ molecule}}$, because the high speed of the molecule exerts a greater force on the surface and the stationary surface exerts a smaller force on the gas molecule."
+        },
+        {
+          "label": "D",
+          "text": "The relationship between $F_{\\mathrm{molecule\\ on\\ surface}}$ and $F_{\\mathrm{surface\\ on\\ molecule}}$ cannot be determined without knowing the speed and mass of the molecule."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The molecule and the surface are a Newton's third law pair, so the forces are equal in magnitude and opposite in direction."
+    },
+    {
+      "number": 5,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u8_82_pq5.png}\n\nA hollow rectangular box is filled with a liquid and can be placed in any of the three orientations shown above. In which orientation will the fluid pressure at the bottom of the box be greatest, and why?",
+      "images": [
+        {
+          "file": "ap1_u8_82_pq5.png",
+          "rel": "media/ap1_u8_82_pq5.png",
+          "width": 0.42
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Orientation X, because pressure at the bottom of a fluid is greater when the vertical height of the fluid is greater"
+        },
+        {
+          "label": "B",
+          "text": "Orientation Y, because pressure at the bottom of a fluid is greater when the width times the height of the fluid is greater"
+        },
+        {
+          "label": "C",
+          "text": "Orientation Z, because pressure at the bottom of a fluid is greater when the area of the bottom surface is greater"
+        },
+        {
+          "label": "D",
+          "text": "All three orientations have the same pressure, because the weight of the fluid is the same in each case."
+        }
+      ],
+      "answer": "A",
+      "solution": "The pressure at the bottom of a column of liquid depends only on the vertical depth of the liquid,\n\n$p=p_{0}+\\rho gh$\n\nThe box is filled with the same liquid in all three orientations, so $\\rho$ is the same, and the pressure depends only on the vertical height $h$ of the liquid. In orientation X the box stands on its smallest face, so the liquid stands tallest and $h$ is greatest; the pressure at the bottom is therefore greatest in orientation X, which is choice A. In orientation Z the box lies on its largest face and $h$ is smallest, so the pressure there is the least. The width and the area of the bottom surface do not appear in the expression for the pressure, so choices B and C are incorrect, and the pressure does differ between the orientations, so choice D is incorrect."
+    },
+    {
+      "number": 6,
+      "page": 4,
+      "stem": "Liquids 1 and 2 have different densities. A U-shaped tube of constant diameter with both ends open contains mostly liquid 2. In addition, the left side of the tube also contains a small amount of liquid 1. The density of liquid 1 is $750\\ \\mathrm{kg/m^{3}}$, and the density of liquid 2 is $1000\\ \\mathrm{kg/m^{3}}$. Which of the following figures most accurately represents the heights of the liquids in each side of the tube at equilibrium?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u8_82_pq6a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u8_82_pq6b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u8_82_pq6c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u8_82_pq6d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The liquids are at equilibrium when the net forces on the contents of each half of the tube are equal. If a line is drawn from the bottom of liquid 1 to the other tube, the force exerted by liquid 1 is equal to the force exerted by the amount of liquid 2 in the other tube that is above the line. Setting these forces equal gives\n\n$\\rho_{1}gAh_{1}=\\rho_{2}gAh_{2}$\n\nwhere $A$ is the cross-sectional area of the tube. Simplifying and substituting gives\n\n$h_{2}=\\frac{\\rho_{1}h_{1}}{\\rho_{2}}=\\frac{750h_{1}}{1000}=\\frac{3h_{1}}{4}$\n\nSo about $1/4$ of liquid 1 is above the level of liquid 2, which is the figure in choice C."
+    },
+    {
+      "number": 7,
+      "page": 5,
+      "stem": "The pressure exerted on the bottom of a dam by the water in the reservoir created by the dam depends on the",
+      "choices": [
+        {
+          "label": "A",
+          "text": "shape of the dam"
+        },
+        {
+          "label": "B",
+          "text": "area of the dam"
+        },
+        {
+          "label": "C",
+          "text": "depth of the water at the dam"
+        },
+        {
+          "label": "D",
+          "text": "surface area of the reservoir"
+        },
+        {
+          "label": "E",
+          "text": "shape of the bottom of the reservoir"
+        }
+      ],
+      "answer": "C",
+      "solution": "The pressure at the bottom of the reservoir depends only on the density of the water and on the depth of the water above that point,\n\n$P=P_{0}+\\rho gh$\n\nso the only one of the listed quantities that determines the pressure is the depth $h$ of the water at the dam, which is choice C. Neither the shape nor the area of the dam appears in the expression, and neither does the surface area of the reservoir nor the shape of its bottom, so choices A, B, D, and E are incorrect."
+    },
+    {
+      "number": 8,
+      "page": 6,
+      "stem": "Which of the following graphs best represents the absolute pressure $P_{\\mathrm{abs}}$ at a point in a liquid near Earth's surface as a function of the depth $h$ of the point below the surface of the liquid?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u8_82_pq8a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u8_82_pq8b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u8_82_pq8c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u8_82_pq8d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The relationship between $P_{\\mathrm{abs}}$ and atmospheric pressure $P_{\\mathrm{atm}}$ is\n\n$P_{\\mathrm{abs}}=P_{\\mathrm{atm}}+\\rho gh$\n\nThis is a linear relationship because $\\rho$ and $g$ are constants, with a y-intercept equal to $P_{\\mathrm{atm}}$. The graph must therefore be a straight line of positive slope that starts at $P_{\\mathrm{atm}}$ when $h=0$ rather than at the origin, which is the graph in choice C. Choice A shows a line that starts at the origin and only becomes nonzero at a finite depth, choice B shows a line through the origin, and choice D shows a nonlinear curve."
+    }
+  ]
+}

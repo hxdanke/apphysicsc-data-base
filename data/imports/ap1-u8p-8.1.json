@@ -1,0 +1,92 @@
+{
+  "course": "ap1",
+  "topic": "8.1",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice8.1",
+    "title": "AP Physics 1 — MCQ Practice 8.1 (Scoring Guide)",
+    "file": "4a37af00-a799-4848-93a5-120c2d408a7c_f2654167-64b7-430a-8331-6a4d3bf268bd_SG_MCQPractice8.1-20261209-075025-07761c49-bbcd-4910-8f76-11e33dec5ddb.pdf",
+    "pages": 1
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "The following data are obtained from various sources and investigations. Based on these data, which of the following represents the order of the substance densities ranked from greatest density to least density?",
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "Substance",
+          "Gold",
+          "Silver",
+          "Copper",
+          "Iron"
+        ],
+        "rows": [
+          [
+            "Temperature of a particular sample (K)",
+            "300",
+            "350",
+            "400",
+            "375"
+          ],
+          [
+            "Atmospheric pressure melting point (K)",
+            "1336",
+            "1234",
+            "1356",
+            "1810"
+          ],
+          [
+            "Weight of the sample (N)",
+            "20",
+            "50",
+            "40",
+            "30"
+          ],
+          [
+            "Specific heat capacity ($\\mathrm{J/(kg\\cdot K)}$)",
+            "129",
+            "234",
+            "383",
+            "452"
+          ],
+          [
+            "Volume of the sample ($\\mathrm{m^{3}}$)",
+            "0.000106",
+            "0.000486",
+            "0.000457",
+            "0.000389"
+          ],
+          [
+            "Pressure of the sample (Atm)",
+            "4",
+            "4",
+            "6",
+            "6"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "Iron, copper, silver, gold"
+        },
+        {
+          "label": "B",
+          "text": "Iron, copper, gold, silver"
+        },
+        {
+          "label": "C",
+          "text": "Gold, silver, iron, copper"
+        },
+        {
+          "label": "D",
+          "text": "Gold, silver, copper, iron"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Density is mass divided by volume, and mass is weight divided by the acceleration due to gravity, so the density of each sample is its weight divided by $g$ and by its volume. The following calculations give the densities of the materials.\n\nGold is\n\n$\\rho_{\\mathrm{gold}}=\\frac{20\\ \\mathrm{N}}{(9.8\\ \\mathrm{m/s^{2}})(0.000106\\ \\mathrm{m^{3}})}=19{,}300\\ \\mathrm{kg/m^{3}}$\n\nsilver is\n\n$\\rho_{\\mathrm{silver}}=\\frac{50\\ \\mathrm{N}}{(9.8\\ \\mathrm{m/s^{2}})(0.000486\\ \\mathrm{m^{3}})}=10{,}500\\ \\mathrm{kg/m^{3}}$\n\ncopper is\n\n$\\rho_{\\mathrm{copper}}=\\frac{40\\ \\mathrm{N}}{(9.8\\ \\mathrm{m/s^{2}})(0.000457\\ \\mathrm{m^{3}})}=8930\\ \\mathrm{kg/m^{3}}$\n\nand iron is\n\n$\\rho_{\\mathrm{iron}}=\\frac{30\\ \\mathrm{N}}{(9.8\\ \\mathrm{m/s^{2}})(0.000389\\ \\mathrm{m^{3}})}=7870\\ \\mathrm{kg/m^{3}}$\n\nRanking these densities from greatest to least gives gold, silver, copper, then iron, which is choice D."
+    }
+  ]
+}

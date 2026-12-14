@@ -249,7 +249,7 @@
         }
       ],
       "answer": "D",
-      "solution": "Correct. The gauge pressure exerted by the water at the top surface is $\\rho gh = (1025\\ \\mathrm{kg/m^{3}})(10\\ \\mathrm{m/s^{2}})(4000\\ \\mathrm{m}) = 4.1 \\times 10^{7}\\ \\mathrm{Pa}$. The force on the top surface is $F = PA = (4.1 \\times 10^{7}\\ \\mathrm{Pa})(7500\\ \\mathrm{m^{2}}) = 3.08 \\times 10^{11}\\ \\mathrm{N}$."
+      "solution": "Correct. The gauge pressure exerted by the water at the top surface is\n\n$\\rho gh=(1025\\ \\mathrm{kg/m^{3}})(10\\ \\mathrm{m/s^{2}})(4000\\ \\mathrm{m})=4.1\\times 10^{7}\\ \\mathrm{Pa}$.\n\nThe force on the top surface is\n\n$F=PA=(4.1\\times 10^{7}\\ \\mathrm{Pa})(7500\\ \\mathrm{m^{2}})=3.08\\times 10^{11}\\ \\mathrm{N}$."
     },
     {
       "number": 9,

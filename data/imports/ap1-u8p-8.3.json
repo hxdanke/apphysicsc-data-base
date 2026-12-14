@@ -1,0 +1,1731 @@
+{
+  "course": "ap1",
+  "topic": "8.3",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice8.3",
+    "title": "AP Physics 1 — MCQ Practice 8.3 (Scoring Guide)",
+    "file": "84827d0d-5430-436d-ab1d-1f676f629db8_62cca24b-6cdc-4ab6-b28d-49459602ba92_SG_MCQPractice8.3-20261209-075118-083cc9f0-e5d6-4284-9141-bc4013da31e3.pdf",
+    "pages": 51
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "A 3.0 kg block hanging from a spring scale is submerged in a beaker of water until the spring scale reads 20 N. What is the buoyant force on the block?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "10 N"
+        },
+        {
+          "label": "B",
+          "text": "17 N"
+        },
+        {
+          "label": "C",
+          "text": "37 N"
+        },
+        {
+          "label": "D",
+          "text": "50 N"
+        },
+        {
+          "label": "E",
+          "text": "It cannot be determined without knowing the dimensions of the block."
+        }
+      ],
+      "answer": "A",
+      "solution": "The spring scale reads the tension $T=20\\ \\mathrm{N}$ that holds the block up, and the weight of the block is $mg=(3.0\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}})=30\\ \\mathrm{N}$. The block is in equilibrium under the upward tension and buoyant force and the downward weight, so $F_{B}+T=mg$, which gives $F_{B}=30\\ \\mathrm{N}-20\\ \\mathrm{N}=10\\ \\mathrm{N}$. The buoyant force that the water exerts follows directly from the two readings, so the dimensions of the block are not needed and choice A is correct."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u8_83_pq2.png}\n\nA child is holding a string of negligible mass attached to a spherical balloon that is floating above her. The balloon has mass $m$ when empty. The balloon is filled with helium gas of density $\\rho_{\\mathrm{He}}$ and has radius $R$. The child releases the string holding the balloon and the helium-filled balloon begins to move away through the air, which has density $\\rho_{\\mathrm{air}}$. A free-body diagram for the released helium-filled balloon is shown in the figure. Which of the following gives the acceleration of the balloon immediately after it is released?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq2.png",
+          "rel": "media/ap1_u8_83_pq2.png",
+          "width": 0.22
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{\\rho_{\\mathrm{air}}(\\frac{4}{3}\\pi R^{3})g-mg-\\rho_{\\mathrm{He}}(\\frac{4}{3}\\pi R^{3})g}{m+\\rho_{\\mathrm{He}}(\\frac{4}{3}\\pi R^{3})}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{\\rho_{\\mathrm{air}}(\\frac{4}{3}\\pi R^{3})g-mg}{m}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{\\rho_{\\mathrm{air}}(\\frac{4}{3}\\pi R^{3})g+\\rho_{\\mathrm{He}}(\\frac{4}{3}\\pi R^{3})g-mg}{m+\\rho_{\\mathrm{He}}(\\frac{4}{3}\\pi R^{3})}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{\\rho_{\\mathrm{He}}(\\frac{4}{3}\\pi R^{3})g-mg}{m}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The upward force is the buoyant force $F_{B}=\\rho_{\\mathrm{air}}Vg=\\rho_{\\mathrm{air}}(\\frac{4}{3}\\pi R^{3})g$. The downward force is the gravitational force acting on the balloon and its contents $F_{G}=mg+\\rho_{\\mathrm{He}}(\\frac{4}{3}\\pi R^{3})g$. The net force is the vector sum $\\Sigma F=F_{B}-F_{G}$, and the acceleration is the net force divided by the balloon and its contents $m+\\rho_{\\mathrm{He}}(\\frac{4}{3}\\pi R^{3})$."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "In the lab, a student is given a glass beaker filled with water with an ice cube of mass $m$ and volume $V_{c}$ floating in it.\n\nThe downward force of gravity on the ice cube has magnitude $F_{g}$. The student pushes down on the ice cube with a force of magnitude $F_{P}$ so that the cube is totally submerged. The water then exerts an upward buoyant force on the ice cube of magnitude $F_{B}$. Which of the following is an expression for the magnitude of the acceleration of the ice cube when it is released?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{F_{B}-F_{g}-F_{P}}{m}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{F_{B}-F_{g}}{m}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{F_{P}+F_{g}-F_{B}}{m}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{F_{P}-F_{g}}{m}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Once the cube is released, the only forces are the upward buoyant force and gravity downward. Since the object floated, the buoyant force is greater than gravity, so the latter should be subtracted from the former.\n\n$a=\\frac{F_{B}-F_{g}}{m}$"
+    },
+    {
+      "number": 4,
+      "page": 2,
+      "stem": "In the lab, a student is given a glass beaker filled with water with an ice cube of mass $m$ and volume $V_{c}$ floating in it.\n\nThe ice cube displaces a volume $V_{d}$ of water as it floats. The density of the water is $\\rho_{w}$, and the density of the ice is $\\rho_{i}$. The water exerts an upward buoyant force of magnitude $\\rho_{w}V_{d}g$ on the ice cube. Which of the following is equal to the magnitude of the force that the ice cube exerts on the water?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\rho_{w}V_{d}g$"
+        },
+        {
+          "label": "B",
+          "text": "$\\rho_{i}V_{d}g$"
+        },
+        {
+          "label": "C",
+          "text": "$\\rho_{w}V_{c}g$"
+        },
+        {
+          "label": "D",
+          "text": "$p_{w}(V_{c}-V_{d})g$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The force the ice cube exerts on the water has the same magnitude and is in the opposite direction to the buoyant force the water exerts on the ice cube. By Newton's third law the two forces form an action-reaction pair, so the magnitude of the force on the water is $F=\\rho_{w}V_{d}g$, which is choice A."
+    },
+    {
+      "number": 5,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u8_83_pq5.png}\n\nA sphere is moving vertically in a liquid. The free-body diagram shows the magnitudes and directions of the forces exerted on the sphere at a particular instant. What is the magnitude of the sphere's acceleration and the direction of the sphere's motion?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq5.png",
+          "rel": "media/ap1_u8_83_pq5.png",
+          "width": 0.26
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Acceleration",
+        "Direction of motion"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0.6\\ \\mathrm{m/s^{2}}$",
+          "text2": "Downward"
+        },
+        {
+          "label": "B",
+          "text": "$0.6\\ \\mathrm{m/s^{2}}$",
+          "text2": "Upward"
+        },
+        {
+          "label": "C",
+          "text": "$0.7\\ \\mathrm{m/s^{2}}$",
+          "text2": "Downward"
+        },
+        {
+          "label": "D",
+          "text": "$0.7\\ \\mathrm{m/s^{2}}$",
+          "text2": "Upward"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The net force on the sphere is the sum of the drag and buoyant forces minus the weight, or $4.0\\ \\mathrm{N}+5.2\\ \\mathrm{N}-8.6\\ \\mathrm{N}=0.6\\ \\mathrm{N}$. The acceleration is the net force divided by the mass, which can be determined from the weight.\n\n$W=mg$\n\n$m=\\frac{W}{g}=\\frac{8.6\\ \\mathrm{N}}{10\\ \\mathrm{m/s^{2}}}=0.86\\ \\mathrm{kg}$\n\nTherefore, the acceleration is $\\frac{F_{\\mathrm{net}}}{m}=\\frac{0.6\\ \\mathrm{N}}{0.86\\ \\mathrm{kg}}=0.7\\ \\mathrm{m/s^{2}}$. The direction of motion is downward because the drag force is upward and opposes the sphere's motion."
+    },
+    {
+      "number": 6,
+      "page": 4,
+      "stem": "A large rock thrown into a pool of water of uniform density becomes completely submerged and then sinks to the bottom. When is the buoyant force on the rock the greatest?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "When it just hits the water"
+        },
+        {
+          "label": "B",
+          "text": "When it is partially underwater"
+        },
+        {
+          "label": "C",
+          "text": "When it is completely underwater"
+        },
+        {
+          "label": "D",
+          "text": "It cannot be determined without knowing the depth of the pool."
+        },
+        {
+          "label": "E",
+          "text": "It cannot be determined without knowing the mass of the rock."
+        }
+      ],
+      "answer": "C",
+      "solution": "The buoyant force is the weight of the fluid the rock displaces, $F_{B}=\\rho_{f}V_{\\mathrm{disp}}g$. While the rock is only partly in the water the displaced volume grows as it enters, so the buoyant force grows with it. The displaced volume stops growing as soon as the rock is completely underwater, so the buoyant force is then at its greatest value and stays there as the rock continues to sink, because the water has a uniform density and $V_{\\mathrm{disp}}$ is now the fixed volume of the rock. The depth of the pool and the mass of the rock do not enter the buoyant force, so choices D and E are wrong and choice C is correct."
+    },
+    {
+      "number": 7,
+      "page": 4,
+      "stem": "A solid object of mass $m$ is suspended vertically from a spring balance. The spring balance reads $W$ when the object is in air. When the object is submerged in water while still attached to the balance, the reading on the balance is",
+      "choices": [
+        {
+          "label": "A",
+          "text": "always exactly $W$"
+        },
+        {
+          "label": "B",
+          "text": "always greater than $W$"
+        },
+        {
+          "label": "C",
+          "text": "greater than $W$ only if the density of the object is greater than the density of water"
+        },
+        {
+          "label": "D",
+          "text": "always less than $W$"
+        },
+        {
+          "label": "E",
+          "text": "less than $W$ only if the density of the object is greater than the density of water"
+        }
+      ],
+      "answer": "D",
+      "solution": "In air the balance reads the weight of the object, $W=mg$. Submerged, the water exerts an upward buoyant force on the object of magnitude $F_{B}=\\rho_{w}Vg$, where $V$ is the volume of the object, and the balance reads the tension that is left, $T=W-F_{B}$. Because a real object has a nonzero volume, $F_{B}>0$ and the reading is always less than $W$; a floating object still displaces water and so also shows a reduced reading. The comparison does not depend on whether the object is denser than water, so choice D is correct and choices C and E are wrong."
+    },
+    {
+      "number": 8,
+      "page": 4,
+      "stem": "A spring scale calibrated in kilograms is used to determine the density of a rock specimen. The reading on the spring scale is 0.45 kg when the specimen is suspended in air and 0.36 kg when the specimen is fully submerged in water. If the density of water is $1000\\ \\mathrm{kg/m^{3}}$, the density of the rock specimen is",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$2.0\\times 10^{2}\\ \\mathrm{kg/m^{3}}$"
+        },
+        {
+          "label": "B",
+          "text": "$8.0\\times 10^{2}\\ \\mathrm{kg/m^{3}}$"
+        },
+        {
+          "label": "C",
+          "text": "$1.25\\times 10^{3}\\ \\mathrm{kg/m^{3}}$"
+        },
+        {
+          "label": "D",
+          "text": "$4.0\\times 10^{3}\\ \\mathrm{kg/m^{3}}$"
+        },
+        {
+          "label": "E",
+          "text": "$5.0\\times 10^{3}\\ \\mathrm{kg/m^{3}}$"
+        }
+      ],
+      "answer": "E",
+      "solution": "The scale reads 0.45 kg with the specimen in air and 0.36 kg with it fully submerged, so submerging it removes an apparent 0.09 kg. That difference is the mass of the water the specimen displaces, because the buoyant force equals the weight of the displaced water. The volume of the specimen is therefore\n\n$V=\\frac{0.09\\ \\mathrm{kg}}{1000\\ \\mathrm{kg/m^{3}}}=9.0\\times 10^{-5}\\ \\mathrm{m^{3}}$\n\nand its density is\n\n$\\rho=\\frac{m}{V}=\\frac{0.45\\ \\mathrm{kg}}{9.0\\times 10^{-5}\\ \\mathrm{m^{3}}}=5.0\\times 10^{3}\\ \\mathrm{kg/m^{3}}$\n\nwhich is choice E."
+    },
+    {
+      "number": 9,
+      "page": 5,
+      "stem": "A gas-filled balloon has a total average density of $0.2\\rho$. The air surrounding the balloon has a density of $\\rho$. The balloon is released from rest in a constant horizontal breeze directed north. If air resistance is negligible, what is the shape of the path followed by the balloon?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A parabolic path toward the north and curving upward"
+        },
+        {
+          "label": "B",
+          "text": "A parabolic path toward the north and curving downward"
+        },
+        {
+          "label": "C",
+          "text": "A straight path toward the north and angled upward"
+        },
+        {
+          "label": "D",
+          "text": "A straight path toward the north and angled downward"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The gas-filled balloon is less dense than the air, so there is an upward force exerted on it. The breeze exerts a northward force. So there is a net force exerted on the balloon that is upward and to the north, which causes the balloon to move straight in that direction."
+    },
+    {
+      "number": 10,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.21\\linewidth]{media/ap1_u8_83_pq10.png}\n\nA block is submerged in a container of liquid and held under the surface of the liquid by a string connected to the bottom of the container, as shown in the figure above. The tension in the string is not zero. How does the buoyant force $F_{B}$ exerted by the liquid on the block compare to the block's weight $w$?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq10.png",
+          "rel": "media/ap1_u8_83_pq10.png",
+          "width": 0.21
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{B}<w$"
+        },
+        {
+          "label": "B",
+          "text": "$F_{B}=w$"
+        },
+        {
+          "label": "C",
+          "text": "$F_{B}>w$"
+        },
+        {
+          "label": "D",
+          "text": "Either $F_{B}<w$ or $F_{B}>w$, depending on the density of the liquid."
+        }
+      ],
+      "answer": "C",
+      "solution": "This option is correct. Because the block is in static equilibrium, the net force on the block is zero. Net force is the vector sum of buoyant force upward and both tension and weight downward. Therefore, the buoyant force has to be greater than either of the individual downward forces."
+    },
+    {
+      "number": 11,
+      "page": 6,
+      "stem": "A 1.0 m by 2.0 m by 3.0 m rectangular block has a uniform density of $600\\ \\mathrm{kg/m^{3}}$ and is completely submerged and held stationary in a deep pool of water. The water exerts an upward buoyant force on the block of $6\\times 10^{4}\\ \\mathrm{N}$. The block is released and, after rising a short distance toward the surface, experiences a drag force of $2\\times 10^{4}\\ \\mathrm{N}$. The magnitude of the acceleration of the block at this instant is most nearly",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$32.2\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "$16.7\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$6.7\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$1.11\\ \\mathrm{m/s^{2}}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The mass of the block can be determined using the relation\n\n$m=\\rho V=(600\\ \\mathrm{kg/m^{3}})(6\\ \\mathrm{m^{3}})=3.6\\times 10^{3}\\ \\mathrm{kg}$\n\nThus the force of gravity on the block is $F_{G\\mathrm{block}}=ma=(3.6\\times 10^{3}\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}})=3.6\\times 10^{4}\\ \\mathrm{N}$. From a free-body diagram we find that the net force on the block is $\\Sigma F=F_{\\mathrm{buoyant}}-F_{G\\mathrm{block}}-F_{\\mathrm{drag}}$. Substituting values gives $\\Sigma F=6\\times 10^{4}-3.6\\times 10^{4}-2\\times 10^{4}\\ \\mathrm{N}=0.4\\times 10^{4}\\ \\mathrm{N}$. Thus, the acceleration of the block can be found using Newton's second law:\n\n$a=\\frac{\\Sigma F}{m}=\\frac{0.4\\times 10^{4}\\ \\mathrm{N}}{3.6\\times 10^{3}\\ \\mathrm{kg}}=1.11\\ \\mathrm{m/s^{2}}$"
+    },
+    {
+      "number": 12,
+      "page": 7,
+      "stem": "A boat floats in freshwater. The buoyant force exerted on the boat is $F_{b,1}$, and the volume of the boat that is submerged is $V_{1}$. The same boat floats in ocean water, which is slightly denser than freshwater. The buoyant force exerted on the boat in ocean water is $F_{b,2}$, and the volume that is submerged is $V_{2}$. Which of the following correctly compares the buoyant forces and submerged volumes for each scenario?",
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "",
+          "Buoyant Forces",
+          "Submerged Volumes"
+        ],
+        "rows": [
+          [
+            "A",
+            "$F_{b,1}<F_{b,2}$",
+            "$V_{1}>V_{2}$"
+          ],
+          [
+            "B",
+            "$F_{b,1}<F_{b,2}$",
+            "$V_{1}=V_{2}$"
+          ],
+          [
+            "C",
+            "$F_{b,1}=F_{b,2}$",
+            "$V_{1}>V_{2}$"
+          ],
+          [
+            "D",
+            "$F_{b,1}=F_{b,2}$",
+            "$V_{1}=V_{2}$"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Because the boat is in equilibrium, the buoyant force on the boat in both scenarios must be equal to the weight of the boat. The buoyant force $F_{b}=\\rho_{f}V_{S}g$ depends on the density of the fluid and the volume of the object submerged. Since the buoyant force is the same in both scenarios and the density of the fluid is greater for the second scenario, the volume of the boat that is submerged is smaller in the second scenario."
+    },
+    {
+      "number": 13,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u8_83_pq13.png}\n\nThe figure above shows an object of mass 0.4 kg that is suspended from a scale and submerged in a liquid. If the reading on the scale is 3 N, then the buoyant force that the fluid exerts on the object is most nearly",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq13.png",
+          "rel": "media/ap1_u8_83_pq13.png",
+          "width": 0.18
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.3 N"
+        },
+        {
+          "label": "B",
+          "text": "1.0 N"
+        },
+        {
+          "label": "C",
+          "text": "0.75 N"
+        },
+        {
+          "label": "D",
+          "text": "0.33 N"
+        },
+        {
+          "label": "E",
+          "text": "0.25 N"
+        }
+      ],
+      "answer": "B",
+      "solution": "The weight of the object is $mg=(0.4\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}})=4\\ \\mathrm{N}$. Three forces act on the submerged object: the weight downward, the buoyant force upward, and the tension from the scale, which is equal to the reading of 3 N, upward. The object is at rest, so the forces balance:\n\n$F_{B}+T=mg$\n\n$F_{B}=mg-T=4\\ \\mathrm{N}-3\\ \\mathrm{N}=1.0\\ \\mathrm{N}$\n\nwhich is choice B."
+    },
+    {
+      "number": 14,
+      "page": 8,
+      "stem": "A student predicts that the density of salt water is higher than the density of drinking water. The student has a beaker filled with salt water, a beaker filled with drinking water, and a cube that is hung from a spring scale. The cube will sink in both liquids. What measurements are needed to verify the student's prediction?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The mass and dimensions of the cube"
+        },
+        {
+          "label": "B",
+          "text": "The spring scale reading with the cube in air only"
+        },
+        {
+          "label": "C",
+          "text": "The spring scale reading with the cube submerged in each liquid only"
+        },
+        {
+          "label": "D",
+          "text": "The spring scale reading with the cube in air and submerged in each liquid"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The denser liquid will exert a greater buoyant force. Therefore, the spring scale reading will be less in the denser liquid. If one wants to find out only which liquid is denser, that is the only comparison that needs to be made."
+    },
+    {
+      "number": 15,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u8_83_pq15.png}\n\nTwo blocks attached to strings are at rest in a liquid, as shown.\n\nLet $W$ be the magnitude of the weight of a block and $T$ be the magnitude of the tension in a string. Since the net force on each block is zero, Newton’s second law can be written in the form “the force exerted upward by the liquid equals some combination of $W$ and $T$.” Which of the following indicates the correct combination for each block?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq15.png",
+          "rel": "media/ap1_u8_83_pq15.png",
+          "width": 0.24
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Block A",
+        "Block B"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$W+T$",
+          "text2": "$W-T$"
+        },
+        {
+          "label": "B",
+          "text": "$W+T$",
+          "text2": "$W+T$"
+        },
+        {
+          "label": "C",
+          "text": "$W-T$",
+          "text2": "$W+T$"
+        },
+        {
+          "label": "D",
+          "text": "$W-T$",
+          "text2": "$W-T$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. For block A the string runs from the block down to the bottom of the container, so the tension pulls block A downward along with its weight, and both of those forces oppose the upward buoyant force:\n\n$F_{\\mathrm{buoy}}=W+T$\n\nFor block B the string pulls upward, so the tension helps the buoyant force support the block and must be subtracted from the weight instead:\n\n$F_{\\mathrm{buoy}}=W-T$\n\nFor block A, both $W$ and $T$ act downward, opposite the buoyant force, so they are added. For block B, downward $W$ and upward $T$ balance the buoyant force, so they are subtracted."
+    },
+    {
+      "number": 16,
+      "page": 10,
+      "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u8_83_pq15.png}\n\nTwo blocks attached to strings are at rest in a liquid, as shown.\n\nA third block of the same size as A and B but with a density between that of A and B is released from rest in the liquid. What can be concluded about the motion of the block?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq15.png",
+          "rel": "media/ap1_u8_83_pq15.png",
+          "width": 0.24
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The block sinks to the bottom of the container."
+        },
+        {
+          "label": "B",
+          "text": "The block floats to the top of the liquid."
+        },
+        {
+          "label": "C",
+          "text": "The block does not move."
+        },
+        {
+          "label": "D",
+          "text": "The motion of the block cannot be determined without knowing how its density compares to that of the liquid."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The important relationship is that of the densities of the new block and the liquid. Whether the block rises, sinks, or stays put is decided by the comparison between its density and the density of the liquid, not by how its density compares with the densities of blocks A and B. Knowing the relationship of the new block’s density to the densities of blocks A and B does not give enough information about how the densities of the new block and the liquid compare."
+    },
+    {
+      "number": 17,
+      "page": 11,
+      "stem": "A solid cube is submerged in a container of water of density $\\rho_{w}$. The cube has mass $M$, volume $V_{c}$, and density $\\frac{\\rho_{w}}{2}$. The water exerts an upward buoyant force on the cube of magnitude $\\rho_{w}V_{c}g$.\n\nThe cube is released and allowed to rise. What is the magnitude of the acceleration of the cube immediately after release?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{1}{2}g$"
+        },
+        {
+          "label": "B",
+          "text": "$g$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{3}{2}g$"
+        },
+        {
+          "label": "D",
+          "text": "$3g$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The forces exerted on the cube are the downward force of gravity and the upward buoyant force, and the tension is gone once the cube is released. Applying Newton’s second law with the buoyant force $\\rho_{w}V_{c}g$ gives $Ma=\\rho_{w}V_{c}g-Mg$. The mass of the cube is $M=\\frac{\\rho_{w}V_{c}}{2}$. Substituting for the mass and solving gives\n\n$a=\\frac{\\rho_{w}V_{c}g}{M}-g=2g-g=g$"
+    },
+    {
+      "number": 18,
+      "page": 12,
+      "stem": "A solid cube is submerged in a container of water of density $\\rho_{w}$. The cube has mass $M$, volume $V_{c}$, and density $\\frac{\\rho_{w}}{2}$. The water exerts an upward buoyant force on the cube of magnitude $\\rho_{w}V_{c}g$.\n\nWhich of the diagrams is the best representation of the forces exerted by the water on the cube?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u8_83_pq18a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u8_83_pq18b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u8_83_pq18c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u8_83_pq18d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The pressure of the water increases with depth; thus, the force on the cube also increases with depth. The magnitude of the force exerted on the top face of the cube is less than that exerted on the bottom face. The average force exerted on each side of the cube has a magnitude between the forces exerted on the top and bottom."
+    },
+    {
+      "number": 19,
+      "page": 13,
+      "stem": "A solid cube is submerged in a container of water of density $\\rho_{w}$. The cube has mass $M$, volume $V_{c}$, and density $\\frac{\\rho_{w}}{2}$. The water exerts an upward buoyant force on the cube of magnitude $\\rho_{w}V_{c}g$.\n\nA solid sphere with unknown mass and twice the volume of the cube is submerged and then released. The sphere is observed to have the same acceleration immediately after release as the original cube. Which of the following claims can be made about the density of the sphere?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The density of the sphere must be twice that of the cube because the sphere’s volume is twice as large as the cube."
+        },
+        {
+          "label": "B",
+          "text": "The density of the sphere must be half that of the cube because in order to have the same acceleration, the sphere and cube must have the same mass."
+        },
+        {
+          "label": "C",
+          "text": "The density of the sphere must be the same as that of the cube because in order to have the same acceleration, the sphere’s mass must be twice the mass of the cube."
+        },
+        {
+          "label": "D",
+          "text": "The density of the sphere cannot be determined without knowing the mass of the sphere."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. For any submerged object released from rest the buoyant force is $\\rho_{w}Vg$ and the net upward force is $\\rho_{w}Vg-mg$, so the acceleration is\n\n$a=\\frac{\\rho_{w}Vg-mg}{m}=(\\frac{\\rho_{w}}{\\rho}-1)g$\n\nwhere $\\rho$ is the density of the object. The volume cancels, so the acceleration depends only on the density of the object. To have the same acceleration as the cube, the sphere’s mass-to-volume ratio must be the same as that of the cube, so the mass of the sphere must also be twice the mass of the cube. Hence, the density is the same."
+    },
+    {
+      "number": 20,
+      "page": 13,
+      "stem": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u8_83_pq20.png}\n\nA cube of mass $m$ with sides of length $s$ is completely submerged in a tank of fluid of density $\\rho$ and held in place by a string attached to the bottom of the tank, as shown above. The height of the fluid is $h$, and the string has a nonzero tension $F_{T}$.\n\nWhich of the following indicates how the density of the cube compares with the density of the fluid and provides correct evidence for the comparison?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq20.png",
+          "rel": "media/ap1_u8_83_pq20.png",
+          "width": 0.54
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The fact that the cube is completely submerged is evidence that the density of the cube is greater than the density of the fluid."
+        },
+        {
+          "label": "B",
+          "text": "The fact that the cube is completely submerged is evidence that the density of the cube is less than the density of the fluid."
+        },
+        {
+          "label": "C",
+          "text": "The fact that there is tension in the string is evidence that the density of the cube is greater than the density of the fluid."
+        },
+        {
+          "label": "D",
+          "text": "The fact that there is tension in the string is evidence that the density of the cube is less than the density of the fluid."
+        }
+      ],
+      "answer": "D",
+      "solution": "The cube is at rest, so the forces on it balance. The upward buoyant force is $\\rho s^{3}g$; the downward forces are the weight $mg$ and the tension $F_{T}$, which the string exerts downward because the string holds the cube to the bottom of the tank:\n\n$\\rho s^{3}g=mg+F_{T}$\n\nThe tension is nonzero, so $\\rho s^{3}g>mg$ and the average density of the cube, $\\frac{m}{s^{3}}$, is smaller than the density of the fluid. That is exactly why the string is needed: a cube less dense than the fluid would rise and float on its own. Being completely submerged is not evidence either way, because a block can be pushed or tied under the surface, so choices A and B are not supported, and choice C states the opposite of what the tension shows. Choice D is therefore correct."
+    },
+    {
+      "number": 21,
+      "page": 14,
+      "stem": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u8_83_pq20.png}\n\nA cube of mass $m$ with sides of length $s$ is completely submerged in a tank of fluid of density $\\rho$ and held in place by a string attached to the bottom of the tank, as shown above. The height of the fluid is $h$, and the string has a nonzero tension $F_{T}$.\n\nWhich of the following is a correct expression for the density of the cube?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq20.png",
+          "rel": "media/ap1_u8_83_pq20.png",
+          "width": 0.54
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{\\rho s^{3}g+F_{T}}{s^{3}g}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{\\rho s^{3}g-F_{T}}{s^{3}g}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{F_{T}+mg}{s^{3}g}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{F_{T}-mg}{s^{3}g}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "With the cube in equilibrium, the upward buoyant force equals the downward weight plus the downward tension:\n\n$\\rho s^{3}g=mg+F_{T}$\n\nSolving for $mg$ gives $mg=\\rho s^{3}g-F_{T}$, and the density of the cube is its mass divided by its volume $s^{3}$:\n\n$\\rho_{\\mathrm{cube}}=\\frac{m}{s^{3}}=\\frac{\\rho s^{3}g-F_{T}}{s^{3}g}$"
+    },
+    {
+      "number": 22,
+      "page": 14,
+      "stem": "Students have a sample of an unusual fluid. The density $\\rho_{f}$ of the fluid varies with temperature to a much larger degree than most fluids. To investigate the relationship between the fluid’s density and its temperature, a wooden cube is allowed to float in the fluid. The temperature of the fluid is varied and the unsubmerged volume $V_{U}$ of the cube is measured. The upward force exerted on an object by a fluid is equal to the product of the density of the fluid, the volume of the object that is submerged, and the acceleration due to gravity ($F=\\rho Vg$). Which of the following must also be known to determine the density of the fluid at the various temperatures?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The mass $m$ of the cube only, because the equation $mg=\\rho_{f}V_{U}g$ can then be used"
+        },
+        {
+          "label": "B",
+          "text": "The total volume $V$ of the cube only, because the equation $mg=\\rho_{f}Vg$ can then be used"
+        },
+        {
+          "label": "C",
+          "text": "Both the mass $m$ of the cube and the total volume $V$ of the cube, because the equation $mg=\\rho_{f}(V-V_{U})g$ can then be used"
+        },
+        {
+          "label": "D",
+          "text": "Both the mass $m$ of the cube and the total volume $V$ of the cube, because the equation $mg=\\rho_{f}(V+V_{U})g$ can then be used"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. When the wooden cube is floating in the water, the upward buoyant force exerted by the fluid on the cube is equal and opposite to the weight of the cube. The buoyant force on the cube is $F_{b}=\\rho_{f}V_{\\mathrm{submerged}}g$. $V_{\\mathrm{submerged}}=V-V_{U}$, so $mg=\\rho_{f}(V-V_{U})g$. The density of the fluid can be calculated using $\\rho_{f}=\\frac{m}{V-V_{U}}$, which needs both the mass $m$ and the total volume $V$ of the cube."
+    },
+    {
+      "number": 23,
+      "page": 15,
+      "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u8_83_pq23.png}\n\nA sphere of volume $V_{s}$ and mass $m_{s}$ is placed in an unknown liquid contained in a beaker. The sphere rests on a spring of spring constant $k_{0}$ that is attached to the bottom of the beaker. The sphere is distance $L$ from the bottom of the beaker with the spring compressed a distance $x_{0}$ from its equilibrium length, as shown. Which of the following expressions best describes the density of the liquid?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq23.png",
+          "rel": "media/ap1_u8_83_pq23.png",
+          "width": 0.36
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{m_{s}gL-\\frac{1}{2}k_{0}x_{0}^{2}}{V_{s}g}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{\\frac{1}{2}k_{0}x_{0}^{2}-m_{s}gL}{V_{s}g}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{m_{s}g+k_{0}x_{0}}{V_{s}g}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{m_{s}g-k_{0}x_{0}}{V_{s}g}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The force of gravity $F_{g}$ pulls the sphere down, while the spring force $F_{s}$ and the buoyancy force $F_{b}$ push it upward. Because the spring is compressed a distance $x_{0}$, it pushes the sphere up with a force $F_{s}=k_{0}x_{0}$, and the buoyant force is $F_{b}=\\rho V_{s}g$, where $\\rho$ is the density of the liquid. Because the sphere is in equilibrium, Newton’s second law gives $\\Sigma F=0$:\n\n$F_{b}+F_{s}=F_{g}$\n\n$\\rho V_{s}g+k_{0}x_{0}=m_{s}g$\n\n$\\rho=\\frac{m_{s}g-k_{0}x_{0}}{V_{s}g}$"
+    },
+    {
+      "number": 24,
+      "page": 16,
+      "stem": "\\includegraphics[width=0.62\\linewidth]{media/ap1_u8_83_pq24.png}\n\nA submarine of mass $3.6\\times 10^{6}$ kg is submerged in water and at equilibrium. Inside of the submarine are ballast tanks filled with water. Some of the water in the ballast tanks is then ejected, decreasing the density of the submarine. The free-body diagram in the figure shows the magnitude and direction of the forces acting on the submarine after the water is ejected. The acceleration of the submarine is most nearly",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq24.png",
+          "rel": "media/ap1_u8_83_pq24.png",
+          "width": 0.62
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0.10\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "$0.11\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$0.40\\ \\mathrm{m/s^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$1.1\\ \\mathrm{m/s^{2}}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The acceleration is the net force divided by the object’s mass. The net force is the buoyancy force ($4.0\\times 10^{7}$) minus the weight of the object ($3.6\\times 10^{7}$). This gives $4\\times 10^{6}$ N and, when divided by the mass of the object ($3.6\\times 10^{6}$), yields $1.1\\ \\mathrm{m/s^{2}}$:\n\n$a=\\frac{F_{\\mathrm{buoy}}-F_{g}}{m}=\\frac{4.0\\times 10^{7}\\ \\mathrm{N}-3.6\\times 10^{7}\\ \\mathrm{N}}{3.6\\times 10^{6}\\ \\mathrm{kg}}=1.1\\ \\mathrm{m/s^{2}}$"
+    },
+    {
+      "number": 25,
+      "page": 17,
+      "stem": "A block of mass $M$ is floating in a container of liquid and is partially submerged. The block is then replaced by a block of mass $2M$. Which of the following describes two forces that are a Newton’s-third-law force pair whose magnitudes are the same for the two situations?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The gravitational force Earth exerts on a block and the gravitational force a block exerts on Earth"
+        },
+        {
+          "label": "B",
+          "text": "The gravitational force Earth exerts on the liquid and the gravitational force the liquid exerts on Earth"
+        },
+        {
+          "label": "C",
+          "text": "The force the liquid exerts on the bottom of the container and the force the bottom of the container exerts on the liquid"
+        },
+        {
+          "label": "D",
+          "text": "The force the liquid exerts on a block and the force a block exerts on the liquid"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The mass of the liquid does not change, so the gravitational force on it remains the same. The forces in choices A and D involve the block, whose mass doubles, and the force in choice C changes as well because the extra block presses harder on the liquid, so their magnitudes are not the same in the two situations."
+    },
+    {
+      "number": 26,
+      "page": 17,
+      "stem": "A wooden cube is floating at rest on the surface of a liquid. Which of the following is an action-reaction pair of forces that can explain why the force exerted by the liquid on the bottom of the container is greater with the floating cube than without it?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Earth exerts a gravitational force on the cube, and the liquid exerts a net upward force on the cube."
+        },
+        {
+          "label": "B",
+          "text": "The liquid exerts a net upward force on the cube, and the cube exerts a contact force on the liquid."
+        },
+        {
+          "label": "C",
+          "text": "Earth exerts a gravitational force on the cube, and the cube exerts a gravitational force on Earth."
+        },
+        {
+          "label": "D",
+          "text": "Earth exerts a gravitational force on the liquid, and the liquid exerts a net upward force on the cube."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The force the cube exerts on the liquid is equivalent to increasing the force the air exerts on the liquid. The result is an increase in the force exerted by the liquid on the bottom of the container, which by Newton’s third law is the reaction to the increase in the force the liquid exerts on the bottom."
+    },
+    {
+      "number": 27,
+      "page": 18,
+      "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u8_83_pq27.png}\n\nA small rock sits at the bottom of a cup filled with water. The upward force exerted by the water on the rock is $F_{0}$. The water is then poured out and replaced by an oil that is $\\frac{3}{4}$ as dense as water, and the rock again sits at the bottom of the cup, completely under the oil. Which of the following expressions correctly represents the magnitude of the upward force exerted by the oil on the rock?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq27.png",
+          "rel": "media/ap1_u8_83_pq27.png",
+          "width": 0.25
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{3}{4}F_{0}$"
+        },
+        {
+          "label": "B",
+          "text": "$F_{0}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{4}{3}F_{0}$"
+        },
+        {
+          "label": "D",
+          "text": "The answer cannot be determined without knowing the rock’s volume."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The magnitude of the upward buoyant force on an object equals the magnitude of the weight of fluid displaced by the object. We don’t know the rock’s volume, but it will displace the same amount of water or oil. Since the oil is $\\frac{3}{4}$ as dense as water, the displaced oil has $\\frac{3}{4}$ the weight of the displaced water:\n\n$F_{\\mathrm{oil}}=\\rho_{\\mathrm{oil}}Vg=\\frac{3}{4}\\rho_{w}Vg=\\frac{3}{4}F_{0}$"
+    },
+    {
+      "number": 28,
+      "page": 19,
+      "stem": "\\includegraphics[width=0.69\\linewidth]{media/ap1_u8_83_pq28.png}\n\nThe figure shows a block of wood floating in a beaker of water. Which of the following is true of the force exerted by the wood on the water?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq28.png",
+          "rel": "media/ap1_u8_83_pq28.png",
+          "width": 0.69
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The wood exerts a downward force on the water that is equal in magnitude to the upward force exerted by the beaker on the water."
+        },
+        {
+          "label": "B",
+          "text": "The wood exerts a downward force on the water that is equal in magnitude to the weight of the wood."
+        },
+        {
+          "label": "C",
+          "text": "The wood exerts an upward force on the water that is equal in magnitude to the weight of the displaced water."
+        },
+        {
+          "label": "D",
+          "text": "The wood does not exert a force on the water."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Since the block is not moving, the water must be exerting an upward force on it that equals its weight. By Newton’s third law, the block must be exerting a force of equal magnitude on the water in the opposite direction."
+    },
+    {
+      "number": 29,
+      "page": 20,
+      "stem": "A block of weight $W$ is floating in water, and one-third of the block is above the surface of the water. Which of the following correctly describes the magnitude $F$ of the force that the block exerts on the water and explains why $F$ has that value?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F=\\frac{2}{3}W$. Only two-thirds of the block is in contact with the water, so it will exert a force on the water equal to two-thirds of the block's weight."
+        },
+        {
+          "label": "B",
+          "text": "$F=\\frac{2}{3}W$. The water exerts a force on the block equal to the weight of the part of the block that is underwater. The block then exerts a force of equal magnitude on the water."
+        },
+        {
+          "label": "C",
+          "text": "$F=W$. The block is at rest, so the net force on it must be zero. The water must exert an upward force of magnitude $F$ on the block to make this so. The block then exerts a force of equal magnitude on the water."
+        },
+        {
+          "label": "D",
+          "text": "$F=W$. Any object will always exert a force on the surface beneath it that is equal to the weight of the object."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. By Newton's second law, the net force on the stationary block must be zero. So the water must be exerting a force equal to the block's weight on the block. By Newton's third law, the block must be exerting a force of magnitude $W$ on the water."
+    },
+    {
+      "number": 30,
+      "page": 20,
+      "stem": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u8_83_pq30.png}\n\nA jar contains vinegar and oil that have separated into layers, as shown in the figure. Which of the following correctly identifies a Newton's third law force pair?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq30.png",
+          "rel": "media/ap1_u8_83_pq30.png",
+          "width": 0.18
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The weight of the oil and the weight of the vinegar"
+        },
+        {
+          "label": "B",
+          "text": "The weight of the oil and the normal force of the vinegar on the oil"
+        },
+        {
+          "label": "C",
+          "text": "The weight of the vinegar and the gravitational force of the vinegar on Earth"
+        },
+        {
+          "label": "D",
+          "text": "The weight of the vinegar and the normal force of the jar on the vinegar"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Third law pairs are equal in magnitude, opposite in direction, and exerted between a pair of objects (that do not necessarily need to be in contact). The Earth pulls on the vinegar (down), and the vinegar pulls on the Earth (up)."
+    },
+    {
+      "number": 31,
+      "page": 21,
+      "stem": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u8_83_pq31.png}\n\nThe blimp shown in the figure has volume $120\\ \\mathrm{m^{3}}$ and is filled with a gas of density $0.19\\ \\mathrm{kg/m^{3}}$. The materials that the blimp is made of (not including the gas) have a total mass of 50 kg. The air surrounding the blimp has density $1.2\\ \\mathrm{kg/m^{3}}$. The blimp is held at rest by a rope with tension $T$. Which of the following free-body diagrams correctly indicates the forces acting on the blimp and the magnitude of $T$?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq31.png",
+          "rel": "media/ap1_u8_83_pq31.png",
+          "width": 0.46
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u8_83_pq31a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u8_83_pq31b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u8_83_pq31c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u8_83_pq31d.png}"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The downward forces are the weight $W_{\\mathrm{gas}}$ of the gas, the weight $W_{\\mathrm{blimp}}$ of the blimp materials, and the tension. The upward force is the buoyant force $F_{\\mathrm{buoyant}}$. To determine the magnitude of the tension, use Newton's second law with the upward and downward forces set equal because the blimp is at rest:\n\n$F_{\\mathrm{buoy}}=W_{\\mathrm{gas}}+W_{\\mathrm{blimp}}+T$\n\nRearranging,\n\n$T=F_{\\mathrm{buoy}}-W_{\\mathrm{gas}}-W_{\\mathrm{blimp}}=\\rho_{\\mathrm{air}}V_{\\mathrm{blimp}}g-\\rho_{\\mathrm{gas}}V_{\\mathrm{blimp}}g-m_{\\mathrm{blimp}}g$\n\n$T=(1.2\\ \\mathrm{kg/m^{3}})(120\\ \\mathrm{m^{3}})(10\\ \\mathrm{m/s^{2}})-(0.19\\ \\mathrm{kg/m^{3}})(120\\ \\mathrm{m^{3}})(10\\ \\mathrm{m/s^{2}})-(50\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}})=712\\ \\mathrm{N}$"
+    },
+    {
+      "number": 32,
+      "page": 24,
+      "stem": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u8_83_pq32.png}\n\nA hollow sphere with mass 100.0 kg and volume $0.50\\ \\mathrm{m^{3}}$ is submerged in water with density $1000\\ \\mathrm{kg/m^{3}}$ and is being held at rest by a rope of negligible mass, as shown in the figure. The buoyant force on the sphere is the product of its volume, the water density, and the acceleration due to gravity. Which of the following shows a correct free-body diagram for the sphere?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq32.png",
+          "rel": "media/ap1_u8_83_pq32.png",
+          "width": 0.85
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u8_83_pq32a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u8_83_pq32b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u8_83_pq32c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u8_83_pq32d.png}"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The sphere is in equilibrium, so the net force on the sphere must be zero. The net force is the sum of the three forces acting on the sphere: the upward buoyant force $F_{\\mathrm{buoyant}}$, the downward gravitational force $F_{g}$, and the downward tension force $F_{T}$. The magnitudes are calculated as follows.\n\n$F_{\\mathrm{buoyant}}=\\rho_{\\mathrm{water}}Vg=(1000\\ \\mathrm{kg/m^{3}})(0.5\\ \\mathrm{m^{3}})(10\\ \\mathrm{m/s^{2}})=5000\\ \\mathrm{N}$\n\n$F_{g}=mg=(100\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}})=1000\\ \\mathrm{N}$\n\n$F_{T}=F_{\\mathrm{buoyant}}-F_{g}=4000\\ \\mathrm{N}$"
+    },
+    {
+      "number": 33,
+      "page": 27,
+      "stem": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u8_83_pq33.png}\n\nAn object is held in equilibrium, submerged in a fluid by a piston. Which of the following is a possible free-body diagram for the object?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq33.png",
+          "rel": "media/ap1_u8_83_pq33.png",
+          "width": 0.85
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u8_83_pq33a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u8_83_pq33b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u8_83_pq33c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u8_83_pq33d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. This choice shows the forces in the correct directions and has the lengths of the arrows drawn so that the net force on the object is zero."
+    },
+    {
+      "number": 34,
+      "page": 30,
+      "stem": "A sphere of metal is placed in a liquid. The sphere sinks with an acceleration less than $g$ due to the vertical buoyant force $F_{B}$ exerted by the liquid and the gravitational force $F_{g}$ on the sphere. Which of the following best represents these two forces?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.16\\linewidth]{media/ap1_u8_83_pq34a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.16\\linewidth]{media/ap1_u8_83_pq34b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.16\\linewidth]{media/ap1_u8_83_pq34c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.16\\linewidth]{media/ap1_u8_83_pq34d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Since the sphere has a downward acceleration less than $g$, the buoyant force must be opposite the gravitational force, and downward force of gravity must be greater than the upward buoyant force."
+    },
+    {
+      "number": 35,
+      "page": 31,
+      "stem": "\\includegraphics[width=0.21\\linewidth]{media/ap1_u8_83_pq35.png}\n\nA small toy is submerged in a plastic bottle filled with water. The toy is initially at rest in the middle of the bottle. There is a small hole in the bottom of the toy, and the toy is partially filled with water. When the bottle is squeezed, more water is forced into the toy, compressing the air inside and increasing the overall density of the toy. The buoyant force exerted on the toy by the water is equal to the product of the volume of the toy, the density of the water, and the acceleration due to gravity. Which of the following free-body diagrams could represent the relative magnitudes of the forces exerted on the toy after the bottle is squeezed?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq35.png",
+          "rel": "media/ap1_u8_83_pq35.png",
+          "width": 0.21
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u8_83_pq35a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u8_83_pq35b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u8_83_pq35c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u8_83_pq35d.png}"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The downward force of weight increases because the toy's density increases, while its volume remains the same. Because the toy's volume remains the same, the weight of the water that the toy displaces (i.e., the upward buoyant force) also remains the same. So the net force, and hence the acceleration, is downward. Analyzing this mathematically:\n\nWhen the submerged toy is motionless before the bottle is squeezed,\n\n$F_{\\mathrm{buoyancy}}=F_{\\mathrm{gravity}}$. Thus,\n\n$\\rho_{\\mathrm{water}}V_{\\mathrm{diver}}g=\\rho_{\\mathrm{NotYetCompressedDiver}}V_{\\mathrm{diver}}g$. Thus,\n\n$\\rho_{\\mathrm{water}}=\\rho_{\\mathrm{NotYetCompressedDiver}}$. But when the bottle is squeezed,\n\n$\\rho_{\\mathrm{NotYetCompressedDiver}}<\\rho_{\\mathrm{CompressedDiver}}$. Thus, $F_{\\mathrm{buoyancy}}<F_{\\mathrm{gravity}}$, and the toy accelerates downward."
+    },
+    {
+      "number": 36,
+      "page": 34,
+      "stem": "A triangular block is underwater and slowly rising to the surface. Which of the following best represents the forces exerted by the water on the surfaces of the block?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u8_83_pq36a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u8_83_pq36b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u8_83_pq36c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u8_83_pq36d.png}"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. This choice shows forces on all sides of the block. The water pressure increases with depth, so the forces on points deeper in the water are larger, and this choice shows forces getting larger along the slanted sides of the block and largest at the bottom."
+    },
+    {
+      "number": 37,
+      "page": 38,
+      "stem": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u8_83_pq37.png}\n\nA cube of mass $m$ with sides of length $s$ is completely submerged in a tank of fluid of density $\\rho$ and held in place by a string attached to the bottom of the tank, as shown above. The height of the fluid is $h$, and the string has a nonzero tension $F_{T}$. There is a stopper in the side of the tank at a distance $y$ above the bottom of the tank.\n\n$F_{B}$ is the buoyant force exerted by the fluid on the cube and $F_{g}$ is the force of gravity on the cube. Which of the following is a correct free-body diagram for the cube that includes correct relative sizes of the forces?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq37.png",
+          "rel": "media/ap1_u8_83_pq37.png",
+          "width": 0.54
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.14\\linewidth]{media/ap1_u8_83_pq37a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.16\\linewidth]{media/ap1_u8_83_pq37b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.15\\linewidth]{media/ap1_u8_83_pq37c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.16\\linewidth]{media/ap1_u8_83_pq37d.png}"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The tension and gravity are exerted downward. The buoyant force must be exerted upward to balance the other forces and have a magnitude equal to the sum of the magnitudes of the other two forces."
+    },
+    {
+      "number": 38,
+      "page": 40,
+      "stem": "An engineer is designing a device to measure how the density of seawater changes with depth. The device consists of a hollow spherical metal container of known mass and volume that can hold weights of known mass. The weights can be added or removed without changing the volume of the device. The seawater exerts an upward buoyant force on the device given by $F_{b}=\\rho Vg$, where $\\rho$ is the seawater's density, $V$ is the volume of the device and $g$ is the acceleration due to gravity. Drag forces exerted on the device from the water are nonnegligible. Which of the following correctly explains how the device could be used to measure the density of seawater at a particular depth?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Add or remove weights until the device remains at rest in equilibrium, and use the known mass and volume of the device to calculate the density of the seawater."
+        },
+        {
+          "label": "B",
+          "text": "Add or remove weights until the device descends with constant speed, and use the known mass and volume of the device to calculate the density of the seawater."
+        },
+        {
+          "label": "C",
+          "text": "Fill the device with a known volume of seawater and weights until the device remains at rest in equilibrium, and use the ratio of the volume of the seawater in the device to the volume of the device to calculate the density of the seawater."
+        },
+        {
+          "label": "D",
+          "text": "Fill the device with a known volume of seawater and weights until the device descends with constant speed, and use the ratio of the volume of the seawater in the device to the volume of the device to calculate the density of the seawater."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. If the device is in equilibrium, the buoyant force will be equal to the device's total weight, which is known. The volume of the device is also known, so setting the device's weight equal to the buoyant force allows calculation of the seawater density."
+    },
+    {
+      "number": 39,
+      "page": 41,
+      "stem": "A sphere with density $\\rho_{s}$ and volume $V$ is submerged in a fluid with density $\\rho_{f}$, which exerts a buoyant force of magnitude $\\rho_{f}Vg$ on the sphere. Immediately after being released from rest, the sphere moves upward with an acceleration of magnitude $a$. Which of the following changes would result in an acceleration with greater magnitude immediately after release?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Releasing the sphere closer to the surface of the fluid"
+        },
+        {
+          "label": "B",
+          "text": "Increasing the density of the fluid"
+        },
+        {
+          "label": "C",
+          "text": "Increasing the volume of the sphere but keeping its density constant"
+        },
+        {
+          "label": "D",
+          "text": "Increasing the air pressure at the surface of the fluid"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The acceleration increases with increasing fluid density. This can be shown by applying Newton's second law to the sphere, expressing the sphere mass in terms of density and volume, and solving for the acceleration:\n\n$ma=F_{\\mathrm{net}}=F_{\\mathrm{buoyant}}-mg$\n\n$\\rho_{s}Va=\\rho_{f}Vg-\\rho_{s}Vg$\n\n$a=(\\frac{\\rho_{f}}{\\rho_{s}}-1)g$"
+    },
+    {
+      "number": 40,
+      "page": 42,
+      "stem": "In an experiment, a student puts each of three objects, A, B, and C, in four different liquids and observes whether the objects float. The results are listed in the table. Which columns contain information that is most useful for estimating the density of object C?",
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "",
+          "Distilled Water",
+          "Gasoline",
+          "Oil",
+          "Salt Water"
+        ],
+        "rows": [
+          [
+            "Density ($\\mathrm{kg/m^{3}}$)",
+            "1000",
+            "737",
+            "850",
+            "1025"
+          ],
+          [
+            "Object A",
+            "Floats",
+            "Sinks",
+            "Sinks",
+            "Floats"
+          ],
+          [
+            "Object B",
+            "Sinks",
+            "Sinks",
+            "Sinks",
+            "Floats"
+          ],
+          [
+            "Object C",
+            "Floats",
+            "Sinks",
+            "Floats",
+            "Floats"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "Gasoline and Salt Water"
+        },
+        {
+          "label": "B",
+          "text": "Gasoline and Oil"
+        },
+        {
+          "label": "C",
+          "text": "Distilled Water and Oil"
+        },
+        {
+          "label": "D",
+          "text": "Distilled Water and Salt Water"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Upper and lower bounds on the density of object C are set by the least dense liquid that the object floats in and the most dense liquid that the object sinks in. Object C sinks only in the gasoline, so that is the only fluid that is less dense than the object. That sets the lower bound on the object's density. The object floats in the other three liquids, so it is less dense than all of them. The upper bound is set by the least dense of the liquids, which is oil."
+    },
+    {
+      "number": 41,
+      "page": 42,
+      "stem": "A sphere of mass 0.5 kg is dropped into a column of oil. At the instant the sphere becomes completely submerged in the oil, the sphere is moving downward at 8 m/s, the buoyancy force on the sphere is 4.0 N, and the fluid frictional force is 4.0 N. Which of the following describes the motion of the sphere at this instant?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The sphere's speed is decreasing while the sphere continues to move downward."
+        },
+        {
+          "label": "B",
+          "text": "The sphere is moving downward at a constant speed."
+        },
+        {
+          "label": "C",
+          "text": "The sphere's speed is increasing while the sphere continues to move downward."
+        },
+        {
+          "label": "D",
+          "text": "The sphere's speed is increasing as the sphere begins moving upward."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The net force acting on the sphere is 4.9 N down from gravity, 4 N up from the buoyant force, and 4 N up from the frictional force. This results in a net force of 3.1 N up and therefore a net acceleration upward. Since the sphere is moving downward, its speed will be decreasing."
+    },
+    {
+      "number": 42,
+      "page": 43,
+      "stem": "A block of mass $M$ is at rest at the bottom of a container full of liquid. Let $W$ be the magnitude of the weight of the block, let $F_{B}$ be the magnitude of the buoyant force on the block, and let $N$ be the magnitude of the normal force exerted on the block by the bottom of the container. Which of the following is a correct expression of Newton's second law for the block?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$Ma=N-F_{B}$"
+        },
+        {
+          "label": "B",
+          "text": "$Ma=W-F_{B}$"
+        },
+        {
+          "label": "C",
+          "text": "$Ma=W-N$"
+        },
+        {
+          "label": "D",
+          "text": "$Ma=W-N-F_{B}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The weight acts downward and the other forces act upward, so the buoyant and normal forces must have signs opposite that of the weight."
+    },
+    {
+      "number": 43,
+      "page": 43,
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u8_83_pq43.png}\n\nA block with twice the density of water is at rest on the bottom of a container partially filled with water, as shown in the figure. The normal force exerted by the bottom of the container on the block is $F_{N}$. Which of the following correctly indicates the magnitude of the normal force exerted by the block on the container and provides a valid explanation?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq43.png",
+          "rel": "media/ap1_u8_83_pq43.png",
+          "width": 0.35
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Equal to $F_{N}$, because the forces between the block and the container are an interacting force pair described by Newton's third law."
+        },
+        {
+          "label": "B",
+          "text": "Equal to $F_{N}$, because the block is not floating and therefore experiences no buoyant force."
+        },
+        {
+          "label": "C",
+          "text": "Less than $F_{N}$, because there is a buoyant force pushing up on the block, reducing the amount it is pushing down on the container."
+        },
+        {
+          "label": "D",
+          "text": "Less than $F_{N}$, because the block shields the container from some of the downward water pressure."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. By Newton's third law, the forces between two interacting objects are equal in magnitude and opposite in direction. The normal force that the container exerts on the block and the normal force that the block exerts on the container are exactly such a pair, so the magnitude of the force the block exerts on the container equals $F_{N}$."
+    },
+    {
+      "number": 44,
+      "page": 44,
+      "stem": "In an experiment, a student releases an object from rest in four different liquids and observes whether it floats. The results are listed in the table. Which of the following is true about the density of the object?",
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Liquid",
+          "Density ($\\mathrm{kg/m^{3}}$)",
+          "Sinks or Floats?"
+        ],
+        "rows": [
+          [
+            "Distilled water",
+            "1000",
+            "Sinks"
+          ],
+          [
+            "Isopropanol",
+            "786",
+            "Sinks"
+          ],
+          [
+            "Mineral oil",
+            "850",
+            "Sinks"
+          ],
+          [
+            "Salt water",
+            "1025",
+            "Floats"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "It is greater than the density of each of the liquids."
+        },
+        {
+          "label": "B",
+          "text": "It is the same as the density of distilled water."
+        },
+        {
+          "label": "C",
+          "text": "It is between the density of distilled water and the density of salt water."
+        },
+        {
+          "label": "D",
+          "text": "It is less than the density of each of the liquids."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The object floats in salt water, so its density is less than that of the salt water. The object sinks in distilled water, which has the next greatest density, so its density is greater than that of distilled water. The density of the object therefore lies between $1000\\ \\mathrm{kg/m^{3}}$ and $1025\\ \\mathrm{kg/m^{3}}$."
+    },
+    {
+      "number": 45,
+      "page": 44,
+      "stem": "A student has four pieces of a substance in different shapes and sizes. The student wants to determine the density of the substance. Which of the following procedures would yield the most accurate data?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Place a beaker on a mass balance and tare the balance. Place the pieces in the beaker and record the mass, then add just enough water to the beaker to cover the pieces and record the volume of added water."
+        },
+        {
+          "label": "B",
+          "text": "Place the pieces on a mass balance, one at a time and record the mass of each. Submerge the pieces one at a time in a graduated cylinder filled with a volume of water and record the volume change."
+        },
+        {
+          "label": "C",
+          "text": "Fill four beakers with fluids that have different densities. Place a different piece in each beaker and record whether it sinks or floats."
+        },
+        {
+          "label": "D",
+          "text": "Fill four beakers with fluids that have different densities. Place one of the pieces into each beaker and record whether it sinks or floats. Repeat with the remaining three pieces."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. This procedure will give the mass and volume of the individual pieces. If the mass is plotted as a function of the volume, the slope of the best-fit line will yield an accurate estimate of density. From $\\rho = \\frac{m}{V}$, the slope of a graph of $m$ versus $V$ is the density, and averaging over several pieces reduces the uncertainty of the measurement."
+    },
+    {
+      "number": 46,
+      "page": 45,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u8_83_pq46.png}\n\nA hollow prism in the shape of a right triangle is shown in the figure above. The prism is filled with a liquid and can be placed in any of the three orientations shown.\n\nThe liquid-filled prism is placed in a large tank containing a different liquid and sinks to the bottom of the tank. $F_{X}$ is the magnitude of the buoyant force exerted on the prism by the liquid in the tank when the prism is in orientation X. $F_{Y}$ and $F_{Z}$ are the buoyant forces for orientations Y and Z. Which of the following correctly ranks the three buoyant forces?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq46.png",
+          "rel": "media/ap1_u8_83_pq46.png",
+          "width": 0.45
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{Y} < F_{X} < F_{Z}$"
+        },
+        {
+          "label": "B",
+          "text": "$F_{Z} < F_{X} < F_{Y}$"
+        },
+        {
+          "label": "C",
+          "text": "$(F_{X} = F_{Y}) < F_{Z}$"
+        },
+        {
+          "label": "D",
+          "text": "$F_{X} = F_{Y} = F_{Z}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Since all the orientations use the same prism, the volume stays the same in each orientation. The buoyant force is proportional to the volume, so it is the same for all three orientations. The buoyant force is $F_{b} = \\rho_{\\mathrm{liquid}}Vg$, and neither the density of the liquid in the tank nor the displaced volume $V$ of the prism changes when the prism is turned over."
+    },
+    {
+      "number": 47,
+      "page": 45,
+      "stem": "A cube submerged in a rectangular tank of liquid is at rest. Which of the following is a Newton's third law pair of forces in this situation?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The force that the liquid exerts on a side of the tank and the force the liquid exerts on a side of the cube"
+        },
+        {
+          "label": "B",
+          "text": "The force that the liquid exerts on a side of the tank and the force the side of the tank exerts on the liquid"
+        },
+        {
+          "label": "C",
+          "text": "The force that the liquid exerts on the top of the cube and the force the liquid exerts on the bottom of the cube"
+        },
+        {
+          "label": "D",
+          "text": "The force that the bottom of the cube exerts on the liquid and the force the liquid exerts on the bottom of the tank"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. An interacting force pair involves the forces that two objects exert on each other. In choice B the two objects are the liquid and the side of the tank, and each exerts one of the two forces on the other, so they are equal in magnitude and opposite in direction. Choices A, C, and D each pair two forces that are not the two mutual forces between one pair of objects."
+    },
+    {
+      "number": 48,
+      "page": 46,
+      "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u8_83_pq48.png}\n\nAn object is submerged in water and pulled by a cable attached to a boat. The object accelerates horizontally. The forces exerted on the object are shown in the figure. $F_{D}$ is the drag force, $F_{B}$ is the buoyant force, $F_{W}$ is the object's weight, and $F_{T}$ is the tension force exerted by the cable. Which of the following is a correct expression that can be used to determine the acceleration of the object?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq48.png",
+          "rel": "media/ap1_u8_83_pq48.png",
+          "width": 0.24
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$ma = F_{T} + F_{B} - F_{D} - F_{W}$"
+        },
+        {
+          "label": "B",
+          "text": "$ma = F_{T}\\cos\\theta + F_{B} - F_{D} - F_{W}$"
+        },
+        {
+          "label": "C",
+          "text": "$ma = F_{T}\\cos\\theta - F_{D}$"
+        },
+        {
+          "label": "D",
+          "text": "$ma = F_{T}\\cos\\theta + F_{B}\\cos\\theta - F_{D}\\cos\\theta - F_{W}\\cos\\theta$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The object moves horizontally, so the acceleration must also be horizontal. Therefore, only the horizontal forces should be included. This choice is the correct summation of the horizontal components of all the forces, with signs indicating direction. The tension has horizontal component $F_{T}\\cos\\theta$ in the direction of motion and the drag force $F_{D}$ points opposite the motion, while the buoyant force and the weight are both vertical, so only the horizontal components of the forces determine the horizontal acceleration."
+    },
+    {
+      "number": 49,
+      "page": 47,
+      "stem": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u8_83_pq49.png}\n\nThe three objects shown are made from the same material. The density of the material is greater than the density of water. The objects are released from rest in water. Which object will have the greatest initial acceleration?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq49.png",
+          "rel": "media/ap1_u8_83_pq49.png",
+          "width": 0.29
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Object X"
+        },
+        {
+          "label": "B",
+          "text": "Object Y"
+        },
+        {
+          "label": "C",
+          "text": "Object Z"
+        },
+        {
+          "label": "D",
+          "text": "None; all three objects will have the same acceleration."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Apply Newton's second law of motion to determine the acceleration of an object when the object is released from rest in water.\n\n$\\vec{a} = \\frac{\\Sigma \\vec{F}}{m} = \\frac{\\vec{F}_{\\mathrm{net}}}{m}$\n\n$a_{y} = \\frac{F_{b} - F_{g}}{m}$\n\n$a_{y} = \\frac{\\rho_{\\mathrm{water}}Vg - mg}{m} = \\frac{\\rho_{\\mathrm{water}}V_{\\mathrm{object}}g - \\rho_{\\mathrm{object}}V_{\\mathrm{object}}g}{\\rho_{\\mathrm{object}}V_{\\mathrm{object}}}$\n\n$a_{y} = (\\frac{\\rho_{\\mathrm{water}} - \\rho_{\\mathrm{object}}}{\\rho_{\\mathrm{object}}})g$\n\nTherefore, the initial acceleration only depends on the density of water and the density of the object. Each object will have the same initial acceleration because each object has the same density."
+    },
+    {
+      "number": 50,
+      "page": 48,
+      "stem": "A sphere made of gold is moving downward through liquid mercury at an increasing speed. The mercury exerts a net buoyant force in the upward direction on the gold sphere. Which of the following describes a Newton's-third-law pair for this force?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The gold sphere exerts a force on the mercury with magnitude equal to the weight of the gold sphere."
+        },
+        {
+          "label": "B",
+          "text": "The gold sphere exerts a force on the mercury with magnitude equal to the buoyant force."
+        },
+        {
+          "label": "C",
+          "text": "Earth exerts a gravitational force on the gold sphere with magnitude equal to the weight of the gold sphere."
+        },
+        {
+          "label": "D",
+          "text": "The mercury exerts a frictional force on the gold sphere with magnitude equal to the weight of the gold sphere."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The third-law counterpart to the buoyant force exerted by the mercury on the gold sphere will be the force exerted by the gold sphere on the mercury. In addition it will have magnitude equal to that of the buoyant force."
+    },
+    {
+      "number": 51,
+      "page": 48,
+      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u8_83_pq51.png}\n\nA student has three objects of different shapes, as shown, and wants to compare their densities using liquids of known density. Which of the following experimental methods will allow the comparison to be made?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq51.png",
+          "rel": "media/ap1_u8_83_pq51.png",
+          "width": 0.47
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Let each object float in the same liquid, and compare the heights of the parts of each object that are below the liquid surface."
+        },
+        {
+          "label": "B",
+          "text": "Let each object float in the same liquid, and compare the fractions of the objects' volumes that are below the liquid surface."
+        },
+        {
+          "label": "C",
+          "text": "Hang each object from a scale, submerge each object in the same liquid, and compare the readings on the scales."
+        },
+        {
+          "label": "D",
+          "text": "Hang each object from a scale, submerge each object in the same liquid, and compare the change in readings on the scales."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The weight of each object equals the weight of displaced liquid. $\\rho_{O}gV_{O} = \\rho_{L}gV_{d}$, so $\\rho_{O} = \\rho_{L}V_{d}/V_{O}$, and the densities can be compared by comparing the fraction of submerged volume for each object."
+    },
+    {
+      "number": 52,
+      "page": 49,
+      "stem": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u8_83_pq52.png}\n\nA student has three objects of the same material and shape but of different sizes, as shown, and wants to determine the density of the material. The student hangs each object on a scale and submerges each completely in a liquid so that three data points may be obtained. Which of the following steps is required to be sure that all three data points are valid?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq52.png",
+          "rel": "media/ap1_u8_83_pq52.png",
+          "width": 0.54
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Hanging each object with the long edges vertical."
+        },
+        {
+          "label": "B",
+          "text": "Removing and submerge each object multiple times, taking measurements each time."
+        },
+        {
+          "label": "C",
+          "text": "Ensuring that none of the objects touch the bottom of the container that holds the liquid."
+        },
+        {
+          "label": "D",
+          "text": "Submerging each object in the same amount of liquid."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. If a submerged object touches the bottom, the scale reading will equal the weight of the object minus the sum of the buoyant force and a normal force. Using the scale reading as the buoyant force will give an incorrect value for the object's density. An object that rests on the bottom is no longer supported by the buoyant force alone, so $F_{\\mathrm{scale}} = mg - F_{b} - F_{N}$ instead of $F_{\\mathrm{scale}} = mg - F_{b}$."
+    },
+    {
+      "number": 53,
+      "page": 50,
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u8_83_pq53.png}\n\nTwo cubes have identical volumes but different masses. Both cubes sink in water. The less-massive cube is attached to a spring scale and is slowly lowered into a beaker of water. The spring force $F_{S}$ is recorded at different depths $h$, as measured from the water level to the bottom of the cube, to create the graph shown that represents $F_{S}$ as a function of $h$ with depths $h_{1}$ and $h_{2}$ indicated. The less-massive cube is replaced with the more-massive cube, and a new graph is plotted for $F_{S}$ as a function of $h$ (not shown). Which of the following best describes the $y$-intercepts and slopes of the graphs from $h_{1}$ to $h_{2}$ plotted for the two cubes?",
+      "images": [
+        {
+          "file": "ap1_u8_83_pq53.png",
+          "rel": "media/ap1_u8_83_pq53.png",
+          "width": 0.35
+        }
+      ],
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "",
+          "$y$-intercept",
+          "Slope"
+        ],
+        "rows": [
+          [
+            "A",
+            "The $y$-intercept is greater for the more-massive cube.",
+            "The slope is greater for the more-massive cube."
+          ],
+          [
+            "B",
+            "The $y$-intercept is greater for the more-massive cube.",
+            "The slope is the same for the two cubes."
+          ],
+          [
+            "C",
+            "The $y$-intercept is the same for the two cubes.",
+            "The slope is greater for the more-massive cube."
+          ],
+          [
+            "D",
+            "The $y$-intercept is the same for the two cubes.",
+            "The slope is the same for the two cubes."
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The forces acting on the cubes are gravity $F_{g}$, the spring force $F_{S}$, and the buoyant force $F_{b} = \\rho V g = \\rho A h g$, where $A$ is the area of the base of the cube and $h$ is the depth of the cube submerged. Because the cubes are in equilibrium, $\\Sigma F = 0$:\n\n$F_{S} - F_{g} + F_{b} = 0$\n\n$F_{S} = -F_{b} + F_{g} = (-\\rho A g)h + mg$\n\nThe slope of the $F_{S}$ versus $h$ curve is $-\\rho A g$, which does not depend on the mass of the cube. The $y$-intercept of the $F_{S}$ versus $h$ curve is $mg$, which is greater for the more-massive cube."
+    },
+    {
+      "number": 54,
+      "page": 51,
+      "stem": "A cube of ice of density $0.917\\ \\mathrm{g/cm^{3}}$ floats in a container of water of density $0.999\\ \\mathrm{g/cm^{3}}$. If the cube has a volume of $1000\\ \\mathrm{cm^{3}}$, the volume of the cube that will be below the surface of the water is most nearly",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$82.1\\ \\mathrm{cm^{3}}$"
+        },
+        {
+          "label": "B",
+          "text": "$918\\ \\mathrm{cm^{3}}$"
+        },
+        {
+          "label": "C",
+          "text": "$1000\\ \\mathrm{cm^{3}}$"
+        },
+        {
+          "label": "D",
+          "text": "$1089\\ \\mathrm{cm^{3}}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. To have a zero net force on the cube, the buoyant force must equal the weight of the cube. This occurs when the weight of the displaced water equals the weight of the cube, $\\rho_{w}gV_{w} = \\rho_{c}gV_{c}$. The volume of the cube below the water equals the volume of the displaced water, so solving for $V_{w}$ gives the correct answer.\n\n$V_{w} = \\frac{\\rho_{c}V_{c}}{\\rho_{w}} = \\frac{(0.917)(1000\\ \\mathrm{cm^{3}})}{0.999} = 918\\ \\mathrm{cm^{3}}$."
+    },
+    {
+      "number": 55,
+      "page": 51,
+      "stem": "Which of the following helps explain why the buoyant force exerted on an object submerged in a fluid on Earth is always directed upward?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The buoyant force forms a Newton's third law pair with the force of gravity on the object."
+        },
+        {
+          "label": "B",
+          "text": "The fluid pressure exerts a force that balances the weight of the object, which means pressure is only exerted upward on the object."
+        },
+        {
+          "label": "C",
+          "text": "Fluid pressure is exerted on all surfaces of an object and increases with depth. The horizontal forces due to the pressure cancel, but the vertical forces do not."
+        },
+        {
+          "label": "D",
+          "text": "The surface tension between fluid molecules tends to resist the object moving downward through the surface of the fluid. This resistive force causes a net force upward."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The force points upward because the pressure of the fluid increases as the depth of the fluid increases, and therefore the upward pressure on the bottom of the object is greater than the downward pressure on the top of the object. The horizontal pressures on the sides are equal and opposite at any given depth, so they cancel, leaving a net upward force $F_{b} = \\rho g V$."
+    }
+  ]
+}
