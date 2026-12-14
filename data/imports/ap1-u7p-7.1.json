@@ -1,0 +1,170 @@
+{
+  "course": "ap1",
+  "topic": "7.1",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice7.1",
+    "title": "AP Physics 1 — MCQ Practice 7.1 (Scoring Guide)",
+    "file": "afd54a89-e0db-469e-9f33-08d0b7e9f13e_90621d21-060c-4728-a747-8f8473cc273f_SG_MCQPractice7.1-20261209-074841-ad984c58-c968-440e-9563-64ff9439d0ef.pdf",
+    "pages": 7
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u7_71_pq1.png}\n\nTwo blocks are connected to identical ideal springs and are oscillating on a horizontal frictionless surface. Block A has mass $m$, and its motion is represented by the graph of position as a function of time shown above on the left. Block B's motion is represented above on the right. Which of the following statements comparing block B to block A is correct?",
+      "images": [
+        {
+          "file": "ap1_u7_71_pq1.png",
+          "rel": "media/ap1_u7_71_pq1.png",
+          "width": 0.85
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Because block B covers more distance per cycle than block A, block B takes more time to complete each cycle."
+        },
+        {
+          "label": "B",
+          "text": "Because the spring attached to block B is initially stretched a greater distance, the spring constant is smaller and therefore block B has a slower average speed than block A does."
+        },
+        {
+          "label": "C",
+          "text": "Because block B has more mass, it has a slower average speed than block A does."
+        },
+        {
+          "label": "D",
+          "text": "Because block B has more mass, its acceleration is smaller than that of block A at any given displacement from the equilibrium position."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The two springs are identical, so the spring constant $k$ is the same for both blocks, and the period of a mass-spring oscillator is $T = 2\\pi\\sqrt{\\frac{m}{k}}$, which depends only on the mass. The graphs show that block A completes one cycle in 2 s while block B needs 4 s for one cycle, so $T_{B} = 2T_{A}$ and therefore $m_{B} = 4m_{A}$: block B is the more massive block. The restoring force on either block is $F = -kx$, so Newton's second law gives $a = -\\frac{k}{m}x$, and at any given displacement $x$ the magnitude of the acceleration is inversely proportional to the mass. Because $k$ and $x$ are the same for the two blocks while $m_{B} > m_{A}$, the acceleration of block B is smaller than that of block A at any displacement from the equilibrium position, which is choice D.\n\nChoice A is not correct: block B does travel farther in a cycle and does take longer per cycle, but the longer period is caused by the larger mass, not by the distance covered. Choice B is not correct: the spring constant belongs to the spring and is not changed by how far the spring is stretched, and the greater initial stretch only gives block B a larger amplitude. Choice C is not correct: block B has twice the amplitude and twice the period of block A, so its average speed $v_{\\mathrm{avg}} = \\frac{4A}{T} = \\frac{4(10\\ \\mathrm{cm})}{2\\ \\mathrm{s}} = \\frac{4(20\\ \\mathrm{cm})}{4\\ \\mathrm{s}} = 20\\ \\mathrm{cm/s}$ is the same as that of block A, not slower."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u7_71_pq2.png}\n\nA marble is placed at the bottom of a semi-spherical bowl, as shown in the figure. The marble is then displaced from the bottom of the bowl to a position about halfway from the top of the bowl. The marble is then released from rest such that the marble always remains in contact with the bowl. Students observe that the marble rolls back and forth as it oscillates about the bottom of the bowl. Which of the following statements best explains why the marble undergoes oscillatory motion?",
+      "images": [
+        {
+          "file": "ap1_u7_71_pq2.png",
+          "rel": "media/ap1_u7_71_pq2.png",
+          "width": 0.39
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The sides of the bowl become steeper at positions farther from the bottom of the bowl."
+        },
+        {
+          "label": "B",
+          "text": "The net force exerted on the marble always has a component directed toward the bottom of the bowl."
+        },
+        {
+          "label": "C",
+          "text": "The normal force exerted on the marble decreases with increasing distance from the bottom of the bowl."
+        },
+        {
+          "label": "D",
+          "text": "The gravitational force exerted on the marble is constant in magnitude and direction."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Claim: The net force exerted on the marble always has a component directed toward the bottom of the bowl. Evidence: The net force exerted on the marble is exerted in such a way that the marble's equilibrium position is the bottom of the bowl. Reasoning Statements: Restoring forces can result in oscillatory motion. The net force exerted on the marble is a restoring force that always has a component directed toward the center of the bowl."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u7_71_pq3.png}\n\nStudents attach a thin strip of metal to a table so that the strip is horizontal in relation to the ground. A section of the strip hangs off the edge of the table. A mass is secured to the end of the hanging section of the strip and is then displaced so that the mass-strip system oscillates, as shown in the figure. Students make various measurements of the net force $F$ exerted on the mass as a result of the force due to gravity and the normal force from the strip, the vertical position $y$ of the mass above and below its equilibrium position $y$, and the period of oscillation $T$ when the mass is displaced by different amplitudes $A$. Which of the following explanations is correct about the evidence required to conclude that the mass undergoes simple harmonic motion?",
+      "images": [
+        {
+          "file": "ap1_u7_71_pq3.png",
+          "rel": "media/ap1_u7_71_pq3.png",
+          "width": 0.4
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The period $T$ of oscillation depends on the amplitude $A$ of the mass, because the students can directly change this value during the experiment."
+        },
+        {
+          "label": "B",
+          "text": "The net force $F$ exerted on the mass must be directly proportional to the vertical position $y$, because the net force exerted on the mass is the restoring force."
+        },
+        {
+          "label": "C",
+          "text": "The mass's acceleration is proportional to the square of the vertical position $y$, because the elastic potential energy of the mass-strip system can be modeled by the equation for spring potential energy."
+        },
+        {
+          "label": "D",
+          "text": "The motion of the mass repeats after a specific time interval, because total mechanical energy is considered to be conserved in simple harmonic motion."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Claim: The net force $F$ exerted on the mass must be directly proportional to the vertical position $y$. Evidence: The net force exerted on the mass is the restoring force. Reasoning Statements: Restoring forces can result in oscillatory motion. When a linear restoring force is exerted on an object displaced from an equilibrium position, the object will undergo a special type of motion called simple harmonic motion. Therefore, the restoring force is directly proportional to the displacement of the system from its equilibrium position."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u7_71_pq4.png}\n\nA block of mass 3.0 kg is hung from a spring, causing it to stretch 12 cm at equilibrium, as shown above. The 3.0 kg block is then replaced by a 4.0 kg block, and the new block is released from the position shown above, at which the spring is unstretched. How far will the 4.0 kg block fall before its direction is reversed?",
+      "images": [
+        {
+          "file": "ap1_u7_71_pq4.png",
+          "rel": "media/ap1_u7_71_pq4.png",
+          "width": 0.27
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "9 cm"
+        },
+        {
+          "label": "B",
+          "text": "18 cm"
+        },
+        {
+          "label": "C",
+          "text": "24 cm"
+        },
+        {
+          "label": "D",
+          "text": "32 cm"
+        },
+        {
+          "label": "E",
+          "text": "48 cm"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. With the 3.0 kg block hanging at equilibrium the spring force balances the weight, so the spring constant is $k = \\frac{m_{1}g}{\\Delta x_{1}} = \\frac{(3.0\\ \\mathrm{kg})(9.8\\ \\mathrm{m/s^{2}})}{0.12\\ \\mathrm{m}} = 245\\ \\mathrm{N/m}$. The spring constant is a property of the spring, so it is the same for the 4.0 kg block.\n\nThe 4.0 kg block is released from rest at the unstretched position, so its speed is zero both at the release point and at the lowest point the block reaches. Mechanical energy is conserved between those two points: the block loses gravitational potential energy $m_{2}gd$ while the spring gains elastic potential energy $\\frac{1}{2}kd^{2}$.\n\n$m_{2}gd = \\frac{1}{2}kd^{2}$\n\n$d = \\frac{2m_{2}g}{k} = \\frac{2(4.0\\ \\mathrm{kg})(9.8\\ \\mathrm{m/s^{2}})}{245\\ \\mathrm{N/m}} = 0.32\\ \\mathrm{m} = 32\\ \\mathrm{cm}$\n\nThe same result follows from the equilibrium position. The extension is proportional to the hanging mass, so the 4.0 kg block has an equilibrium extension $\\Delta x_{2} = \\frac{4.0}{3.0}(12\\ \\mathrm{cm}) = 16\\ \\mathrm{cm}$. Released from the unstretched position, the block oscillates about that equilibrium position with an amplitude of 16 cm, so it falls $2(16\\ \\mathrm{cm}) = 32\\ \\mathrm{cm}$ before its direction is reversed."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "A block of mass $M$ on a horizontal surface is attached to a horizontal spring of negligible mass. The other end of the spring is attached to a wall, and there is negligible friction between the block and the horizontal surface. The object is displaced from the object-spring's equilibrium position and released from rest so that the system oscillates. A student collects data about the object's horizontal displacement $x$, velocity $v_{x}$, acceleration $a_{x}$, and the net force $F_{x}$ exerted on the object as the object oscillates. Which of the following graphs, with appropriate evidence, could the student be able to create from the data to explain that the object undergoes simple harmonic motion?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The kinetic energy and the velocity of the object are directly proportional to the displacement of the object.\n\n\\includegraphics[width=0.28\\linewidth]{media/ap1_u7_71_pq5a.png}"
+        },
+        {
+          "label": "B",
+          "text": "The restoring force and the acceleration of the object are directly proportional to the displacement of the object.\n\n\\includegraphics[width=0.28\\linewidth]{media/ap1_u7_71_pq5b.png}"
+        },
+        {
+          "label": "C",
+          "text": "The restoring force and the acceleration of the object are directly proportional to the velocity of the object.\n\n\\includegraphics[width=0.28\\linewidth]{media/ap1_u7_71_pq5c.png}"
+        },
+        {
+          "label": "D",
+          "text": "The restoring force is directly proportional to the acceleration of the object.\n\n\\includegraphics[width=0.28\\linewidth]{media/ap1_u7_71_pq5d.png}"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The graph to plot is the one in choice B, the acceleration $a_{x}$ versus the displacement $x$: the data give a straight line through the origin with a negative slope. Claim: This graph should be created from the data. Evidence: The restoring force and the acceleration of the object are directly proportional to the displacement of the object. Reasoning Statements: Restoring forces can result in oscillatory motion. When a linear restoring force is exerted on an object displaced from an equilibrium position, the object will undergo a special type of motion called simple harmonic motion. According to Newton's second law of motion, the net force exerted on an object will cause the object to accelerate in the same direction as the net force. Therefore, this graph shows that the object's acceleration is directly proportional to the displacement of the object.\n\nThe other graphs do not show a linear restoring force. The velocity is not proportional to the displacement, so choices A and C are wrong, and choice D plots the force against the acceleration, which is a restatement of $F_{\\mathrm{net}} = ma$ and is a straight line for any object whether or not the motion is simple harmonic."
+    }
+  ]
+}

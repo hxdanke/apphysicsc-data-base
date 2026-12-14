@@ -1,0 +1,103 @@
+{
+  "course": "ap1",
+  "topic": "7.3",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice7.3",
+    "title": "AP Physics 1 — MCQ Practice 7.3 (Scoring Guide)",
+    "file": "1d1b0513-1c09-43e8-96f7-4f9bacb7b129_6b9ff6b3-08a7-4ffe-915d-6914876765cd_SG_MCQPractice7.3-20261209-074932-16bf92a6-1604-4346-befc-712195092edc.pdf",
+    "pages": 2
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "An object moves up and down the $y$-axis with an acceleration given as a function of time $t$ by the expression $a = A\\sin\\omega t$, where $A$ and $\\omega$ are constants. What is the period of this motion?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\omega$"
+        },
+        {
+          "label": "B",
+          "text": "$2\\pi\\omega$"
+        },
+        {
+          "label": "C",
+          "text": "$\\omega^{2}A$"
+        },
+        {
+          "label": "D",
+          "text": "$2\\pi/\\omega$"
+        },
+        {
+          "label": "E",
+          "text": "$\\omega/2\\pi$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. In simple harmonic motion the acceleration is a sinusoidal function of time, $a = -\\omega^{2}x = A\\sin\\omega t$, so the constant $\\omega$ in the given expression is the angular frequency of the motion: it fixes how fast the phase $\\omega t$ of the sine advances. One complete cycle of the motion corresponds to a phase change of $2\\pi$, so $\\omega T = 2\\pi$ and therefore $T = \\frac{2\\pi}{\\omega}$. Choice D.\n\nThe amplitude $A$ only sets how large the acceleration is at a given instant and does not affect the period, which rules out choice C. Choices A, B and E have the units of an angular frequency (radians per second) rather than the units of a time, so none of them can be the period."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "The displacement $x$ with respect to time $t$ of a particle moving in simple harmonic motion is given by $x = 5\\cos(16\\pi t)$, where $x$ is in millimeters and $t$ is in seconds. If the particle starts at $x = 5$ mm and $t = 0$ s, at what time $t$ does it first pass through its equilibrium position?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{1}{32}\\ \\mathrm{s}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{1}{16}\\ \\mathrm{s}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{1}{5}\\ \\mathrm{s}$"
+        },
+        {
+          "label": "D",
+          "text": "4 s"
+        },
+        {
+          "label": "E",
+          "text": "8 s"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The particle passes through its equilibrium position when $x = 0$, so the equation to solve is $5\\cos(16\\pi t) = 0$, that is $\\cos(16\\pi t) = 0$. Starting from the maximum displacement at $t = 0$, the cosine first reaches zero when its phase is $\\frac{\\pi}{2}$:\n\n$16\\pi t = \\frac{\\pi}{2}$\n\n$t = \\frac{\\pi/2}{16\\pi} = \\frac{1}{32}\\ \\mathrm{s}$\n\nThe same answer follows from the period. The angular frequency is $\\omega = 16\\pi$ rad/s, so $T = \\frac{2\\pi}{\\omega} = \\frac{2\\pi}{16\\pi} = \\frac{1}{8}\\ \\mathrm{s}$, and the particle needs one quarter of a period to travel from maximum displacement to equilibrium, $\\frac{T}{4} = \\frac{1}{32}\\ \\mathrm{s}$."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u7_73_pq3.png}\n\nA block that is connected to a horizontal spring is allowed to oscillate, and a graph of its velocity as a function of time is shown in the figure. At $t = 7$ s, the block detaches from the spring. All frictional forces are considered to be negligible. What distance will the block travel from $t = 7$ s to $t = 10$ s?",
+      "images": [
+        {
+          "file": "ap1_u7_73_pq3.png",
+          "rel": "media/ap1_u7_73_pq3.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.0 m"
+        },
+        {
+          "label": "B",
+          "text": "1.5 m"
+        },
+        {
+          "label": "C",
+          "text": "3.0 m"
+        },
+        {
+          "label": "D",
+          "text": "10.0 m"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The time it takes for one complete oscillation is 4 s, as can be determined from the graph. At $t = 7$ s, the block will have the same velocity that it does at $t = 3$ s, because the motion repeats every 4 s. Therefore this velocity can then be used with the appropriate kinematic equation to determine the distance traveled for a time interval of 3 s. With the spring detached and no friction, the acceleration is zero and the block moves at the constant velocity it had at $t = 7$ s, which the graph shows to be $1\\ \\mathrm{m/s}$.\n\n$x = x_{0} + v_{0x}t + \\frac{1}{2}a_{x}t^{2}$\n\n$x = v_{0x}t$\n\n$x = (1\\ \\mathrm{m/s})(3\\ \\mathrm{s})$\n\n$x = 3\\ \\mathrm{m}$"
+    }
+  ]
+}

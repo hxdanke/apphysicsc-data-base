@@ -1,0 +1,578 @@
+{
+  "course": "ap1",
+  "topic": "7.4",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice7.4",
+    "title": "AP Physics 1 — MCQ Practice 7.4 (Scoring Guide)",
+    "file": "ea3cbcd1-d51e-4f1a-b39c-35a7d3c5f88b_8849f154-3624-4122-bd2e-1a4ce56fa48d_SG_MCQPractice7.4-20261209-075003-62c1b5b9-ee5f-4e78-a493-63966ba3de8d.pdf",
+    "pages": 20
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "An object is in simple harmonic motion. Of the following quantities related to the object, which set of three can have maximum magnitudes at the same instant of time?\n\nI. Displacement\n\nII. Velocity\n\nIII. Acceleration\n\nIV. Kinetic energy\n\nV. Potential energy",
+      "choices": [
+        {
+          "label": "A",
+          "text": "I, II, and III"
+        },
+        {
+          "label": "B",
+          "text": "I, II, and IV"
+        },
+        {
+          "label": "C",
+          "text": "I, III, and V"
+        },
+        {
+          "label": "D",
+          "text": "II, III, and IV"
+        },
+        {
+          "label": "E",
+          "text": "II, III, and V"
+        }
+      ],
+      "answer": "C",
+      "solution": "At the turning points of simple harmonic motion the object is momentarily at rest at its maximum displacement from equilibrium, so the magnitude of the displacement (I) is a maximum while the speed, and therefore the velocity (II) and the kinetic energy (IV), are zero. The restoring force is proportional to the displacement, $F=-kx$ for a spring or $F=-\\frac{mg}{L}x$ for a pendulum, so the magnitude of the acceleration (III) is also a maximum at that instant. The potential energy of the system is greatest at the turning points as well, $U_{s}=\\frac{1}{2}kx^{2}$ for a spring and $U_{g}=mgh$ at the top of a pendulum's swing, so the magnitude of the potential energy (V) is a maximum. Displacement, acceleration, and potential energy therefore reach their maximum magnitudes at the same instant, which is choice C."
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.61\\linewidth]{media/ap1_u7_74_pq2.png}\n\nA student attaches a block of mass $M$ to a vertical spring so that the block-spring system will oscillate if the block-spring system is released from rest at a vertical position that is not the system's equilibrium position. The figure shows three positions of the spring as it travels from point X to point Y and then from point Y to point Z. Point X is the lowest point of the center of mass of the block as it oscillates. Point Y is the equilibrium position of the block-spring system. Point Z is the highest point of the center of mass of the block as it oscillates. The gravitational potential energy of the block-spring-Earth system is considered to be zero at point X.\n\nWhich of the following claims is correct about the block-spring-Earth system?",
+      "images": [
+        {
+          "file": "ap1_u7_74_pq2.png",
+          "rel": "media/ap1_u7_74_pq2.png",
+          "width": 0.61
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The gravitational potential energy of the block-spring-Earth system is the same at point X as it is at point Z."
+        },
+        {
+          "label": "B",
+          "text": "The spring potential energy of the block-spring-Earth system is the same at point X as it is at point Z."
+        },
+        {
+          "label": "C",
+          "text": "The block-spring-Earth system does not have spring potential energy at point Y."
+        },
+        {
+          "label": "D",
+          "text": "The block-spring-Earth system has minimum potential energy at point Y."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Point Y is the location where the block has the greatest kinetic energy. Since the total mechanical energy of the block-spring-Earth system remains constant, this must be the location where the potential energy of the block-spring-Earth system is the lowest."
+    },
+    {
+      "number": 3,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.84\\linewidth]{media/ap1_u7_74_pq3.png}\n\nA cart of mass 2.0 kg on a horizontal surface is attached to a horizontal spring of negligible mass. A 1.0 kg block is secured on top of the 2.0 kg cart. The other end of the spring is attached to a wall, and there is negligible friction between the cart-block-spring system and the horizontal surface. The cart-block-spring system then experiences simple harmonic motion as described by the graph that shows the velocity of the cart-block system as a function of time. The maximum spring potential energy of the cart-block-spring system is most nearly",
+      "images": [
+        {
+          "file": "ap1_u7_74_pq3.png",
+          "rel": "media/ap1_u7_74_pq3.png",
+          "width": 0.84
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.32 J"
+        },
+        {
+          "label": "B",
+          "text": "0.64 J"
+        },
+        {
+          "label": "C",
+          "text": "0.96 J"
+        },
+        {
+          "label": "D",
+          "text": "1.92 J"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The maximum kinetic energy of the block will be equal to the maximum spring potential energy of the cart-block-spring system by the conservation of energy. Therefore, the maximum kinetic energy of the system should be determined as follows.\n\n$K=\\frac{1}{2}mv^{2}$\n\n$K=\\frac{1}{2}(3.0\\ \\mathrm{kg})(0.8\\ \\mathrm{m/s})^{2}$\n\n$K=0.96\\ \\mathrm{J}$\n\nTherefore, the cart-block-spring system's maximum spring potential energy is 0.96 J."
+    },
+    {
+      "number": 4,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u7_74_pq4.png}\n\nThree different experiments are conducted that pertain to the oscillatory motion of a pendulum. For each experiment, the length of the pendulum and the mass of the pendulum are indicated. In all experiments, the pendulum is released from the same angle with respect to the vertical.\n\nThe pendulum in Experiment 2 is released from rest at an angle of $\\theta_{0}$ with respect to the vertical. What is the magnitude of the change in kinetic energy of the pendulum from its lowest point to the highest point along its arc?",
+      "images": [
+        {
+          "file": "ap1_u7_74_pq4.png",
+          "rel": "media/ap1_u7_74_pq4.png",
+          "width": 0.22
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero"
+        },
+        {
+          "label": "B",
+          "text": "$2MgL$"
+        },
+        {
+          "label": "C",
+          "text": "$2MgL\\cos\\theta_{0}$"
+        },
+        {
+          "label": "D",
+          "text": "$2Mg(L-L\\cos\\theta_{0})$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The conservation of energy should be applied to this situation with the pendulum's initial position at its release point and the final position at its lowest point.\n\n$E_{0}=E_{f}$\n\n$U_{g0}+U_{s0}+K_{0}+W_{\\mathrm{External}}=U_{gf}+U_{sf}+K_{f}$\n\n$K_{f}-K_{0}=U_{g0}-U_{gf}$\n\n$\\Delta K=U_{g0}-U_{gf}$\n\n$\\Delta K=mgy_{0}-mgy_{f}$\n\n$\\Delta K=mg(y_{0}-y_{f})$\n\n$\\Delta K=2Mg(L-L\\cos\\theta_{0})$\n\nThis value represents the magnitude of the change in kinetic energy of the pendulum as it travels from its lowest point to the highest point along its arc."
+    },
+    {
+      "number": 5,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.69\\linewidth]{media/ap1_u7_74_pq5.png}\n\nA 2 kg block on a horizontal surface is attached to a horizontal spring of negligible mass. The other end of the spring is attached to a wall, and there is negligible friction between the block and the horizontal surface. The block is released from rest after the spring is stretched such that the block-spring system experiences simple harmonic motion, as shown in the graph that represents the block's velocity as a function of time.\n\nHow could a student use the known information and the graph to determine the magnitude of the change in spring potential energy of the system from the release point of the block to the moment when the system's spring potential energy is zero?",
+      "images": [
+        {
+          "file": "ap1_u7_74_pq5.png",
+          "rel": "media/ap1_u7_74_pq5.png",
+          "width": 0.69
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "By determining the kinetic energy of the block at 8 s by using $K=\\frac{1}{2}mv^{2}$."
+        },
+        {
+          "label": "B",
+          "text": "By determining the kinetic energy of the block at 2 s by using $K=\\frac{1}{2}mv^{2}$."
+        },
+        {
+          "label": "C",
+          "text": "By determining the kinetic energy of the block at 2 s and 6 s by using $K=\\frac{1}{2}mv^{2}$ and adding the two values of kinetic energy together."
+        },
+        {
+          "label": "D",
+          "text": "By determining the kinetic energy of the block at 2 s and 6 s by using $K=\\frac{1}{2}mv^{2}$, subtracting the two values of kinetic energy, and determining the magnitude of the result."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The kinetic energy at 2 s represents the maximum kinetic energy of the block because this is the location at which the block has the greatest speed. This is also the same location where the system is at its equilibrium position, which means that the system does not have any stored spring potential energy. The block's kinetic energy at this location is a result of the change in spring potential energy from the release point of the block to the moment when the system's spring potential energy is zero."
+    },
+    {
+      "number": 6,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u7_74_pq6.png}\n\nA sphere of mass $m_{1}$, which is attached to a spring, is displaced downward from its equilibrium position as shown above left and released from rest. A sphere of mass $m_{2}$, which is suspended from a string of length $l$ is displaced to the right as shown above right and released from rest so that it swings as a simple pendulum with small amplitude. Assume that both spheres undergo simple harmonic motion.\n\nWhich of the following is true for both spheres?",
+      "images": [
+        {
+          "file": "ap1_u7_74_pq6.png",
+          "rel": "media/ap1_u7_74_pq6.png",
+          "width": 0.85
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The maximum kinetic energy is attained as the sphere passes through its equilibrium position."
+        },
+        {
+          "label": "B",
+          "text": "The maximum kinetic energy is attained as the sphere reaches its point of release."
+        },
+        {
+          "label": "C",
+          "text": "The minimum gravitational potential energy is attained as the sphere passes through its equilibrium position."
+        },
+        {
+          "label": "D",
+          "text": "The maximum gravitational potential energy is attained when the sphere reaches its point of release."
+        },
+        {
+          "label": "E",
+          "text": "The maximum total energy is attained only as the sphere passes through its equilibrium position."
+        }
+      ],
+      "answer": "A",
+      "solution": "At the equilibrium position of either system the restoring force on the sphere is zero, so the net force along the direction of motion vanishes there and the sphere has its greatest speed. Since the kinetic energy depends only on the speed, $K=\\frac{1}{2}mv^{2}$, the maximum kinetic energy of each sphere is attained as it passes through its equilibrium position, which is choice A. At the point of release the sphere is momentarily at rest, so the kinetic energy is zero there and choice B is incorrect. The minimum gravitational potential energy occurs at the highest point of the motion; for the sphere on the spring that point is above the equilibrium position, so choice C is not true for both spheres. The sphere on the spring is released from its lowest point, where its gravitational potential energy is a minimum rather than a maximum, so choice D is incorrect. The total mechanical energy of each system is constant throughout the motion and is not attained only at the equilibrium position, so choice E is incorrect."
+    },
+    {
+      "number": 7,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u7_74_pq7.png}\n\nA student attaches a block to a horizontal spring so that the block-spring system will oscillate if the block-spring system released from rest at a horizontal position that is not the system's equilibrium position. The student creates a graph of the block-spring system's kinetic energy as a function of time, as shown. The spring potential energy of the block-spring system at 5.0 s is most nearly",
+      "images": [
+        {
+          "file": "ap1_u7_74_pq7.png",
+          "rel": "media/ap1_u7_74_pq7.png",
+          "width": 0.49
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.0 J"
+        },
+        {
+          "label": "B",
+          "text": "0.27 J"
+        },
+        {
+          "label": "C",
+          "text": "0.73 J"
+        },
+        {
+          "label": "D",
+          "text": "1.0 J"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The total mechanical energy of the block-spring system is 1.0 J, because the maximum kinetic energy of the block as it undergoes simple harmonic motion is 1.0 J. At 5.00 s, the kinetic energy of the block is most nearly 0.27 J. Therefore, the law of conservation of energy may be applied in this situation.\n\n$E_{0}=E_{f}$\n\n$E_{T}=U_{s}+K$\n\n$U_{s}=E_{T}-K$\n\n$U_{s}=1.0\\ \\mathrm{J}-0.27\\ \\mathrm{J}$\n\n$U_{s}=0.73\\ \\mathrm{J}$"
+    },
+    {
+      "number": 8,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u7_74_pq8.png}\n\nIn Trial 1 of an experiment, Block 1 of mass $M$ is oscillating at the end of a spring. The other end of the spring is attached to a wall. Friction between the block and the floor is negligible. Block 1 oscillates with amplitude $d_{0}$.\n\nIn Trial 2 of the experiment, a second identical block is attached to Block 1, and the two-block system oscillates with amplitude $d_{0}$.\n\nHow do the maximum speeds and maximum kinetic energies in the two trials compare?",
+      "images": [
+        {
+          "file": "ap1_u7_74_pq8.png",
+          "rel": "media/ap1_u7_74_pq8.png",
+          "width": 0.85
+        }
+      ],
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "",
+          "Maximum Speed",
+          "Maximum Kinetic Energy"
+        ],
+        "rows": [
+          [
+            "A",
+            "Greater in Trial 1",
+            "Greater in Trial 1"
+          ],
+          [
+            "B",
+            "Greater in Trial 1",
+            "Equal in both trials"
+          ],
+          [
+            "C",
+            "Equal in both trials",
+            "Equal in both trials"
+          ],
+          [
+            "D",
+            "Equal in both trials",
+            "Greater in Trial 2"
+          ]
+        ]
+      },
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Since the amplitude is the same in each trial, the maximum potential energy $U$ of the block-spring system is the same in each trial $U_{i}=\\frac{1}{2}kd^{2}$. The maximum kinetic energy occurs when the spring reaches its equilibrium length. All the potential energy has converted to kinetic energy. Therefore, the block reaches the same maximum kinetic energy in each trial. However, since the block is more massive in Trial 2, and since $K=\\frac{1}{2}mv^{2}$ the maximum speed must be less in Trial 2."
+    },
+    {
+      "number": 9,
+      "page": 10,
+      "stem": "\\includegraphics[width=0.19\\linewidth]{media/ap1_u7_74_pq9.png}\n\nThe pendulum illustrated above has a length of 2 m and a bob of mass 0.04 kg. It is held at an angle $\\theta$, as shown, where $\\cos\\theta = 0.9$.\n\nIf the pendulum is released from rest, the maximum speed the bob attains is most nearly",
+      "images": [
+        {
+          "file": "ap1_u7_74_pq9.png",
+          "rel": "media/ap1_u7_74_pq9.png",
+          "width": 0.19
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "1 m/s"
+        },
+        {
+          "label": "B",
+          "text": "$\\sqrt{2}$ m/s"
+        },
+        {
+          "label": "C",
+          "text": "2 m/s"
+        },
+        {
+          "label": "D",
+          "text": "4 m/s"
+        },
+        {
+          "label": "E",
+          "text": "6 m/s"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Gravity is the only force that does work on the bob, so the mechanical energy of the pendulum-Earth system is conserved. Released from rest at the angle $\\theta$ shown in the figure, the bob falls a vertical distance $h$ as it swings down to the lowest point of its arc, where its speed is greatest:\n\n$h = L - L\\cos\\theta = L(1-\\cos\\theta) = (2\\ \\mathrm{m})(1-0.9) = 0.20\\ \\mathrm{m}$\n\nEquating the loss of gravitational potential energy to the gain in kinetic energy,\n\n$mgh = \\frac{1}{2}mv^{2}$\n\n$v = \\sqrt{2gh} = \\sqrt{2(10\\ \\mathrm{N/kg})(0.20\\ \\mathrm{m})} = 2\\ \\mathrm{m/s}$\n\nThe mass of the bob cancels out of the equation, so the 0.04 kg value does not affect the result. The maximum speed is most nearly 2 m/s, which is choice C."
+    },
+    {
+      "number": 10,
+      "page": 11,
+      "stem": "\\includegraphics[width=0.70\\linewidth]{media/ap1_u7_74_pq10.png}\n\n\\includegraphics[width=0.49\\linewidth]{media/ap1_u7_74_pq10b.png}\n\nA rope hangs from a tree that is on Earth's surface. Student X holds on to the end of a rope and hangs from rest. Student Y exerts a force onto student X so that student X undergoes simple harmonic motion while hanging onto the rope. Air resistance is considered to be negligible. Graph 1 shows the vertical position of student X as a function of time. Graph 2 shows the speed of student X as a function of the student's vertical position.\n\nWhat is the approximate length of the rope and the mass of the student if the maximum gravitational potential energy of the student-Earth system is 2000 J?",
+      "images": [
+        {
+          "file": "ap1_u7_74_pq10.png",
+          "rel": "media/ap1_u7_74_pq10.png",
+          "width": 0.7
+        },
+        {
+          "file": "ap1_u7_74_pq10b.png",
+          "rel": "media/ap1_u7_74_pq10b.png",
+          "width": 0.49
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Length of Rope (m)",
+        "Mass of Student (kg)"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "2.5",
+          "text2": "41"
+        },
+        {
+          "label": "B",
+          "text": "2.5",
+          "text2": "82"
+        },
+        {
+          "label": "C",
+          "text": "3.1",
+          "text2": "41"
+        },
+        {
+          "label": "D",
+          "text": "3.1",
+          "text2": "82"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. To determine the approximate length of the rope, Graph 1 can be used because the period of the oscillation can be determined from this graph.\n\n$T_{p} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$\n\n$\\frac{T_{p}}{2\\pi} = \\sqrt{\\frac{\\ell}{g}}$\n\n$\\frac{T_{p}^{2}}{4\\pi^{2}} = \\frac{\\ell}{g}$\n\n$\\ell = \\frac{gT_{p}^{2}}{4\\pi^{2}} = \\frac{(10\\ \\mathrm{N/kg})(3.5\\ \\mathrm{s})^{2}}{4\\pi^{2}} \\approx 3.1\\ \\mathrm{m}$\n\nThe mass of the student can be determined from using either the maximum gravitational potential energy of the student-Earth system or the maximum kinetic energy of the student. The maximum gravitational potential energy of the student-Earth system is the same value as the total mechanical energy of the system and the maximum kinetic energy of the student at the student's lowest vertical position. When considering the maximum kinetic energy of the system, the mass can be determined as follows.\n\n$K = \\frac{1}{2}mv^{2}$\n\n$2K = mv^{2}$\n\n$m = \\frac{2K}{v^{2}} = \\frac{2(2000\\ \\mathrm{J})}{(7\\ \\mathrm{m/s})^{2}} \\approx 82\\ \\mathrm{kg}$\n\nWhen considering the maximum gravitational potential energy of the system, the mass can be determined as follows.\n\n$\\Delta U_{g} = mg\\Delta y$\n\n$m = \\frac{\\Delta U_{g}}{g\\Delta y} = \\frac{2000\\ \\mathrm{J}}{(9.8\\ \\mathrm{N/kg})(2.5\\ \\mathrm{m})} \\approx 82\\ \\mathrm{kg}$\n\nA rope of length 3.1 m and a student of mass 82 kg is choice D."
+    },
+    {
+      "number": 11,
+      "page": 13,
+      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u7_74_pq11.png}\n\nA block on a horizontal surface is attached to a horizontal spring of negligible mass. The other end of the spring is attached to a wall, and there is negligible friction between the block and the horizontal surface. The block-spring system is then placed into simple harmonic motion. The figure shows a graph of the velocity of the block as a function of time.\n\nAt which of the following times does the block-spring system have maximum spring potential energy?",
+      "images": [
+        {
+          "file": "ap1_u7_74_pq11.png",
+          "rel": "media/ap1_u7_74_pq11.png",
+          "width": 0.43
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.5 s"
+        },
+        {
+          "label": "B",
+          "text": "2.0 s"
+        },
+        {
+          "label": "C",
+          "text": "3.5 s"
+        },
+        {
+          "label": "D",
+          "text": "4.5 s"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The block-spring system will have maximum spring potential energy when the block has minimal kinetic energy. The block has minimal kinetic energy when the block has a speed of zero. This is the only option given that corresponds to the block having a speed of zero."
+    },
+    {
+      "number": 12,
+      "page": 14,
+      "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u7_74_pq12.png}\n\nA block of mass 0.3 kg on a horizontal surface is attached to a horizontal spring of negligible mass. The other end of the spring is attached to a wall, and there is negligible friction between the block and the horizontal surface. The block-spring system is released from rest and undergoes simple harmonic motion. The graph shows the horizontal position of the block as a function of time.\n\nHow could the student estimate the total mechanical energy of the system by using the graph and the known information about the system?",
+      "images": [
+        {
+          "file": "ap1_u7_74_pq12.png",
+          "rel": "media/ap1_u7_74_pq12.png",
+          "width": 0.49
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Determine the slope of the curve between 0.0 s and 1.0 s. This value represents the average speed of the block between these instants in time. Then use $K = \\frac{1}{2}mv^{2}$."
+        },
+        {
+          "label": "B",
+          "text": "Determine the slope of the curve between 0.2 s and 0.8 s. This value represents the average speed of the block between these instants in time. Then use $K = \\frac{1}{2}mv^{2}$."
+        },
+        {
+          "label": "C",
+          "text": "Determine the slope of the curve between 0.4 s and 0.6 s. This value represents the average speed of the block between these instants in time. Then use $K = \\frac{1}{2}mv^{2}$."
+        },
+        {
+          "label": "D",
+          "text": "Determine the slope of the curve between 0.45 s and 0.55 s. This value represents the average speed of the block between these instants in time. Then use $K = \\frac{1}{2}mv^{2}$."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The slope of a position versus time graph represents the average velocity of an object between the two instants in time. This answer is the best answer because it uses the smallest time interval to determine the average velocity of the block near 0.5 s when the block is at its greatest speed."
+    },
+    {
+      "number": 13,
+      "page": 15,
+      "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u7_74_pq13.png}\n\nOne end of a string is attached to an object of mass 0.5 kg, and the other end of the string is secured so that the object is at rest as it hangs from the string 1.5 m above the ground, as shown in the figure. The object is then pulled to an unknown height above the ground. The object is then released from rest. The speed of the pendulum at the position shown in the figure is 2.0 m/s when it undergoes simple harmonic motion.\n\nWhat is the approximate change in the gravitational potential energy of the pendulum-Earth system from the pendulum's maximum height to the position where its speed is 2.0 m/s?",
+      "images": [
+        {
+          "file": "ap1_u7_74_pq13.png",
+          "rel": "media/ap1_u7_74_pq13.png",
+          "width": 0.36
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.0 J"
+        },
+        {
+          "label": "B",
+          "text": "2.0 J"
+        },
+        {
+          "label": "C",
+          "text": "7.5 J"
+        },
+        {
+          "label": "D",
+          "text": "8.5 J"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The change in the gravitational potential energy of the pendulum-Earth system is equal to the maximum kinetic energy of the pendulum when it undergoes simple harmonic motion.\n\n$K = \\frac{1}{2}mv^{2}$\n\n$K = \\frac{1}{2}(0.5\\ \\mathrm{kg})(2.0\\ \\mathrm{m/s})^{2}$\n\n$K = 1.0\\ \\mathrm{J}$"
+    },
+    {
+      "number": 14,
+      "page": 16,
+      "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u7_74_pq14.png}\n\nOne end of a string is attached to an object of mass $M$, and the other end of the string is secured so that the object is at rest as it hangs from the string. When the object is raised to a height above its lowest point and released from rest, the object undergoes simple harmonic motion. Three possible positions of the pendulum, X, Y, and Z, are shown in the figure. Which of the following claims is correct regarding the mechanical energy of the pendulum?",
+      "images": [
+        {
+          "file": "ap1_u7_74_pq14.png",
+          "rel": "media/ap1_u7_74_pq14.png",
+          "width": 0.33
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The magnitude of the change in gravitational potential energy from point X to point Y is the same as from point Y to point Z."
+        },
+        {
+          "label": "B",
+          "text": "The pendulum has half of its maximum speed whenever it is at a vertical position that is halfway between point X and point Y."
+        },
+        {
+          "label": "C",
+          "text": "A pendulum with twice the mass will have twice the speed at the lowest point along the pendulum's arc when compared to the pendulum that is shown in the figure."
+        },
+        {
+          "label": "D",
+          "text": "A pendulum that is released at an angular amplitude that is twice what is shown in the figure will have the same total mechanical energy as the pendulum shown in the figure."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The change in gravitational potential energy of the pendulum can be calculated by using the appropriate equation, $\\Delta U_{g} = mg\\Delta y$. The change in vertical position from point X to point Y is the same change in vertical position from point Y to point Z. Therefore the magnitude of the change in gravitational potential energy is the same from point X to point Y and from point Y to point Z."
+    },
+    {
+      "number": 15,
+      "page": 17,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u7_74_pq15.png}\n\nA block of mass 0.4 kg on a horizontal surface is attached to a horizontal spring of negligible mass and unknown spring constant. The other end of the spring is attached to a wall, and there is negligible friction between the block and the horizontal surface. When the spring is unstretched, the block is located at $x = 0\\ \\mathrm{m}$. The block is then pulled to $x = 0.2\\ \\mathrm{m}$ and released from rest so that the block-spring system oscillates between $x = -0.2\\ \\mathrm{m}$ and $x = 0.2\\ \\mathrm{m}$. The block-spring system undergoes 5 oscillations in 8 s.\n\nHow could a student determine the change in spring potential energy of the system from $x = 0.2\\ \\mathrm{m}$ to $x = 0.1\\ \\mathrm{m}$ by using the diagram and the known information?",
+      "images": [
+        {
+          "file": "ap1_u7_74_pq15.png",
+          "rel": "media/ap1_u7_74_pq15.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "By dividing 5 oscillations by 8 s to determine the period of the system, using $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$ to determine the spring constant of the spring, using $U_{s} = \\frac{1}{2}kx^{2}$ to determine the spring potential energy at $x = 0.2\\ \\mathrm{m}$ and $x = 0.1\\ \\mathrm{m}$, and determining the magnitude of the difference of these two values."
+        },
+        {
+          "label": "B",
+          "text": "By dividing 5 oscillations by 8 s to determine the period of the system, using $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$ to determine the spring constant of the spring, using $U_{s} = \\frac{1}{2}kx^{2}$ to determine the spring potential energy at $x = 0.2\\ \\mathrm{m}$ and $x = 0.1\\ \\mathrm{m}$, and determining the sum of these two values."
+        },
+        {
+          "label": "C",
+          "text": "By dividing 8 s by 5 oscillations to determine the period of the system, using $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$ to determine the spring constant of the spring, using $U_{s} = \\frac{1}{2}kx^{2}$ to determine the spring potential energy at $x = 0.2\\ \\mathrm{m}$ and $x = 0.1\\ \\mathrm{m}$, and determining the magnitude of the difference of these two values."
+        },
+        {
+          "label": "D",
+          "text": "By dividing 8 s by 5 oscillations to determine the period of the system, using $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$ to determine the spring constant of the spring, using $U_{s} = \\frac{1}{2}kx^{2}$ to determine the spring potential energy at $x = 0.2\\ \\mathrm{m}$ and $x = 0.1\\ \\mathrm{m}$, and determining the sum of these two values."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. This procedure correctly determines the period of oscillation for the block-spring system, and it uses the correct procedure to determine the spring potential energy at both locations. The difference in the spring potential energy at both locations is equal to the change in the spring potential energy of the system between the two locations."
+    },
+    {
+      "number": 16,
+      "page": 18,
+      "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u7_74_pq16.png}\n\nThe graph above represents the potential energy $U$ as a function of displacement $x$ for an object on the end of a spring oscillating in simple harmonic motion with amplitude $x_{0}$. Which of the following graphs represents the kinetic energy $K$ of the object as a function of displacement $x$?",
+      "images": [
+        {
+          "file": "ap1_u7_74_pq16.png",
+          "rel": "media/ap1_u7_74_pq16.png",
+          "width": 0.27
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u7_74_pq16a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u7_74_pq16b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u7_74_pq16c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u7_74_pq16d.png}"
+        },
+        {
+          "label": "E",
+          "text": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u7_74_pq16e.png}"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. For a block on a spring the total mechanical energy is constant, and the potential energy of the system is $U = \\frac{1}{2}kx^{2}$. With amplitude $x_{0}$ the total mechanical energy is therefore $E = \\frac{1}{2}kx_{0}^{2} = U_{0}$, so the kinetic energy is\n\n$K = E - U = \\frac{1}{2}kx_{0}^{2} - \\frac{1}{2}kx^{2} = \\frac{1}{2}k(x_{0}^{2} - x^{2})$\n\nAt $x = 0$ the kinetic energy is a maximum, $K = U_{0}$, because the block moves fastest as it passes the equilibrium position. At $x = \\pm x_{0}$ the kinetic energy is zero, because the block is momentarily at rest at the turning points. The graph of $K$ as a function of $x$ is therefore an inverted parabola, symmetric about $x = 0$, whose maximum value $U_{0}$ occurs at the origin. Choice D shows exactly this shape; choice A repeats the potential energy curve, choices B and E rise linearly (V-shaped) away from the origin, and choice C is a constant."
+    }
+  ]
+}

@@ -43616,6 +43616,2166 @@
    "needs_review": false,
    "stem_blocks": [],
    "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.1-PQ1",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.1",
+   "topic_title": "Defining Simple Harmonic Motion (SHM)",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.96\\linewidth]{media/ap1_u7_71_pq1.png}\n\nTwo blocks are connected to identical ideal springs and are oscillating on a horizontal frictionless surface. Block A has mass $m$, and its motion is represented by the graph of position as a function of time shown above on the left. Block B's motion is represented above on the right. Which of the following statements comparing block B to block A is correct?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Because block B covers more distance per cycle than block A, block B takes more time to complete each cycle."
+    },
+    {
+     "label": "B",
+     "text": "Because the spring attached to block B is initially stretched a greater distance, the spring constant is smaller and therefore block B has a slower average speed than block A does."
+    },
+    {
+     "label": "C",
+     "text": "Because block B has more mass, it has a slower average speed than block A does."
+    },
+    {
+     "label": "D",
+     "text": "Because block B has more mass, its acceleration is smaller than that of block A at any given displacement from the equilibrium position."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The two springs are identical, so the spring constant $k$ is the same for both blocks, and the period of a mass-spring oscillator is $T = 2\\pi\\sqrt{\\frac{m}{k}}$, which depends only on the mass. The graphs show that block A completes one cycle in 2 s while block B needs 4 s for one cycle, so $T_{B} = 2T_{A}$ and therefore $m_{B} = 4m_{A}$: block B is the more massive block. The restoring force on either block is $F = -kx$, so Newton's second law gives $a = -\\frac{k}{m}x$, and at any given displacement $x$ the magnitude of the acceleration is inversely proportional to the mass. Because $k$ and $x$ are the same for the two blocks while $m_{B} > m_{A}$, the acceleration of block B is smaller than that of block A at any displacement from the equilibrium position, which is choice D.\n\nChoice A is not correct: block B does travel farther in a cycle and does take longer per cycle, but the longer period is caused by the larger mass, not by the distance covered. Choice B is not correct: the spring constant belongs to the spring and is not changed by how far the spring is stretched, and the greater initial stretch only gives block B a larger amplitude. Choice C is not correct: block B has twice the amplitude and twice the period of block A, so its average speed $v_{\\mathrm{avg}} = \\frac{4A}{T} = \\frac{4(10\\ \\mathrm{cm})}{2\\ \\mathrm{s}} = \\frac{4(20\\ \\mathrm{cm})}{4\\ \\mathrm{s}} = 20\\ \\mathrm{cm/s}$ is the same as that of block A, not slower.",
+   "images": [
+    {
+     "file": "ap1_u7_71_pq1.png",
+     "rel": "media/ap1_u7_71_pq1.png",
+     "width": 0.96
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.1-PQ2",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.1",
+   "topic_title": "Defining Simple Harmonic Motion (SHM)",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u7_71_pq2.png}\n\nA marble is placed at the bottom of a semi-spherical bowl, as shown in the figure. The marble is then displaced from the bottom of the bowl to a position about halfway from the top of the bowl. The marble is then released from rest such that the marble always remains in contact with the bowl. Students observe that the marble rolls back and forth as it oscillates about the bottom of the bowl. Which of the following statements best explains why the marble undergoes oscillatory motion?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The sides of the bowl become steeper at positions farther from the bottom of the bowl."
+    },
+    {
+     "label": "B",
+     "text": "The net force exerted on the marble always has a component directed toward the bottom of the bowl."
+    },
+    {
+     "label": "C",
+     "text": "The normal force exerted on the marble decreases with increasing distance from the bottom of the bowl."
+    },
+    {
+     "label": "D",
+     "text": "The gravitational force exerted on the marble is constant in magnitude and direction."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Claim: The net force exerted on the marble always has a component directed toward the bottom of the bowl. Evidence: The net force exerted on the marble is exerted in such a way that the marble's equilibrium position is the bottom of the bowl. Reasoning Statements: Restoring forces can result in oscillatory motion. The net force exerted on the marble is a restoring force that always has a component directed toward the center of the bowl.",
+   "images": [
+    {
+     "file": "ap1_u7_71_pq2.png",
+     "rel": "media/ap1_u7_71_pq2.png",
+     "width": 0.27
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.1-PQ3",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.1",
+   "topic_title": "Defining Simple Harmonic Motion (SHM)",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u7_71_pq3.png}\n\nStudents attach a thin strip of metal to a table so that the strip is horizontal in relation to the ground. A section of the strip hangs off the edge of the table. A mass is secured to the end of the hanging section of the strip and is then displaced so that the mass-strip system oscillates, as shown in the figure. Students make various measurements of the net force $F$ exerted on the mass as a result of the force due to gravity and the normal force from the strip, the vertical position $y$ of the mass above and below its equilibrium position $y$, and the period of oscillation $T$ when the mass is displaced by different amplitudes $A$. Which of the following explanations is correct about the evidence required to conclude that the mass undergoes simple harmonic motion?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The period $T$ of oscillation depends on the amplitude $A$ of the mass, because the students can directly change this value during the experiment."
+    },
+    {
+     "label": "B",
+     "text": "The net force $F$ exerted on the mass must be directly proportional to the vertical position $y$, because the net force exerted on the mass is the restoring force."
+    },
+    {
+     "label": "C",
+     "text": "The mass's acceleration is proportional to the square of the vertical position $y$, because the elastic potential energy of the mass-strip system can be modeled by the equation for spring potential energy."
+    },
+    {
+     "label": "D",
+     "text": "The motion of the mass repeats after a specific time interval, because total mechanical energy is considered to be conserved in simple harmonic motion."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Claim: The net force $F$ exerted on the mass must be directly proportional to the vertical position $y$. Evidence: The net force exerted on the mass is the restoring force. Reasoning Statements: Restoring forces can result in oscillatory motion. When a linear restoring force is exerted on an object displaced from an equilibrium position, the object will undergo a special type of motion called simple harmonic motion. Therefore, the restoring force is directly proportional to the displacement of the system from its equilibrium position.",
+   "images": [
+    {
+     "file": "ap1_u7_71_pq3.png",
+     "rel": "media/ap1_u7_71_pq3.png",
+     "width": 0.4
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.1-PQ4",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.1",
+   "topic_title": "Defining Simple Harmonic Motion (SHM)",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u7_71_pq4.png}\n\nA block of mass 3.0 kg is hung from a spring, causing it to stretch 12 cm at equilibrium, as shown above. The 3.0 kg block is then replaced by a 4.0 kg block, and the new block is released from the position shown above, at which the spring is unstretched. How far will the 4.0 kg block fall before its direction is reversed?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "9 cm"
+    },
+    {
+     "label": "B",
+     "text": "18 cm"
+    },
+    {
+     "label": "C",
+     "text": "24 cm"
+    },
+    {
+     "label": "D",
+     "text": "32 cm"
+    },
+    {
+     "label": "E",
+     "text": "48 cm"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. With the 3.0 kg block hanging at equilibrium the spring force balances the weight, so the spring constant is $k = \\frac{m_{1}g}{\\Delta x_{1}} = \\frac{(3.0\\ \\mathrm{kg})(9.8\\ \\mathrm{m/s^{2}})}{0.12\\ \\mathrm{m}} = 245\\ \\mathrm{N/m}$. The spring constant is a property of the spring, so it is the same for the 4.0 kg block.\n\nThe 4.0 kg block is released from rest at the unstretched position, so its speed is zero both at the release point and at the lowest point the block reaches. Mechanical energy is conserved between those two points: the block loses gravitational potential energy $m_{2}gd$ while the spring gains elastic potential energy $\\frac{1}{2}kd^{2}$.\n\n$m_{2}gd = \\frac{1}{2}kd^{2}$\n\n$d = \\frac{2m_{2}g}{k} = \\frac{2(4.0\\ \\mathrm{kg})(9.8\\ \\mathrm{m/s^{2}})}{245\\ \\mathrm{N/m}} = 0.32\\ \\mathrm{m} = 32\\ \\mathrm{cm}$\n\nThe same result follows from the equilibrium position. The extension is proportional to the hanging mass, so the 4.0 kg block has an equilibrium extension $\\Delta x_{2} = \\frac{4.0}{3.0}(12\\ \\mathrm{cm}) = 16\\ \\mathrm{cm}$. Released from the unstretched position, the block oscillates about that equilibrium position with an amplitude of 16 cm, so it falls $2(16\\ \\mathrm{cm}) = 32\\ \\mathrm{cm}$ before its direction is reversed.",
+   "images": [
+    {
+     "file": "ap1_u7_71_pq4.png",
+     "rel": "media/ap1_u7_71_pq4.png",
+     "width": 0.27
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.1-PQ5",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.1",
+   "topic_title": "Defining Simple Harmonic Motion (SHM)",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "A block of mass $M$ on a horizontal surface is attached to a horizontal spring of negligible mass. The other end of the spring is attached to a wall, and there is negligible friction between the block and the horizontal surface. The object is displaced from the object-spring's equilibrium position and released from rest so that the system oscillates. A student collects data about the object's horizontal displacement $x$, velocity $v_{x}$, acceleration $a_{x}$, and the net force $F_{x}$ exerted on the object as the object oscillates. Which of the following graphs, with appropriate evidence, could the student be able to create from the data to explain that the object undergoes simple harmonic motion?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The kinetic energy and the velocity of the object are directly proportional to the displacement of the object.\n\n\\includegraphics[width=0.28\\linewidth]{media/ap1_u7_71_pq5a.png}"
+    },
+    {
+     "label": "B",
+     "text": "The restoring force and the acceleration of the object are directly proportional to the displacement of the object.\n\n\\includegraphics[width=0.28\\linewidth]{media/ap1_u7_71_pq5b.png}"
+    },
+    {
+     "label": "C",
+     "text": "The restoring force and the acceleration of the object are directly proportional to the velocity of the object.\n\n\\includegraphics[width=0.28\\linewidth]{media/ap1_u7_71_pq5c.png}"
+    },
+    {
+     "label": "D",
+     "text": "The restoring force is directly proportional to the acceleration of the object.\n\n\\includegraphics[width=0.28\\linewidth]{media/ap1_u7_71_pq5d.png}"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The graph to plot is the one in choice B, the acceleration $a_{x}$ versus the displacement $x$: the data give a straight line through the origin with a negative slope. Claim: This graph should be created from the data. Evidence: The restoring force and the acceleration of the object are directly proportional to the displacement of the object. Reasoning Statements: Restoring forces can result in oscillatory motion. When a linear restoring force is exerted on an object displaced from an equilibrium position, the object will undergo a special type of motion called simple harmonic motion. According to Newton's second law of motion, the net force exerted on an object will cause the object to accelerate in the same direction as the net force. Therefore, this graph shows that the object's acceleration is directly proportional to the displacement of the object.\n\nThe other graphs do not show a linear restoring force. The velocity is not proportional to the displacement, so choices A and C are wrong, and choice D plots the force against the acceleration, which is a restatement of $F_{\\mathrm{net}} = ma$ and is a straight line for any object whether or not the motion is simple harmonic.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-PQ1",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "A block attached to the lower end of a vertical spring oscillates up and down. If the spring obeys Hooke’s law, the period of oscillation depends on which of the following?\n\nI. Mass of the block\n\nII. Amplitude of the oscillation\n\nIII. Force constant of the spring",
+   "choices": [
+    {
+     "label": "A",
+     "text": "I only"
+    },
+    {
+     "label": "B",
+     "text": "II only"
+    },
+    {
+     "label": "C",
+     "text": "III only"
+    },
+    {
+     "label": "D",
+     "text": "I and II"
+    },
+    {
+     "label": "E",
+     "text": "I and III"
+    }
+   ],
+   "answer": "E",
+   "solution": "Correct. For a block on a vertical spring that obeys Hooke’s law, the period of oscillation is $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$, where $m$ is the mass of the block and $k$ is the force constant of the spring. The mass appears in the numerator and the force constant in the denominator, so the period depends on both of them (statements I and III). The amplitude is not in this expression at all: a larger amplitude means a larger maximum displacement and a proportionally larger maximum speed, so the time for one oscillation is unchanged (statement II is wrong).",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-PQ2",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "An object of mass $m$ attached to a spring with constant $k$ oscillates with amplitude $A$. Assuming air resistance and the mass of the spring to be negligible, which of the following changes alone would cause the period of this oscillation to increase?\n\nI. Increasing $m$\n\nII. Increasing $A$\n\nIII. Using a spring with greater $k$",
+   "choices": [
+    {
+     "label": "A",
+     "text": "I only"
+    },
+    {
+     "label": "B",
+     "text": "II only"
+    },
+    {
+     "label": "C",
+     "text": "I or III only"
+    },
+    {
+     "label": "D",
+     "text": "II or III only"
+    },
+    {
+     "label": "E",
+     "text": "I, II or III"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The period of an object on a spring is $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$. Increasing $m$ (statement I) increases the period, because the mass sits in the numerator of the square root. Increasing the amplitude $A$ (statement II) leaves the period unchanged, because the amplitude does not appear in the equation. Using a spring with a greater $k$ (statement III) decreases the period, because the spring constant sits in the denominator. Therefore only statement I makes the period increase.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-PQ3",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "A pendulum consisting of a sphere suspended from a light string is oscillating with a small angle with respect to the vertical. The sphere is then replaced with a new sphere of the same size but greater density and is set into oscillation with the same angle. How do the period, maximum kinetic energy, and maximum acceleration of the new pendulum compare to those of the original pendulum?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Larger",
+     "text2": "Larger",
+     "text3": "Smaller"
+    },
+    {
+     "label": "B",
+     "text": "Smaller",
+     "text2": "Larger",
+     "text3": "Smaller"
+    },
+    {
+     "label": "C",
+     "text": "The same",
+     "text2": "The same",
+     "text3": "The same"
+    },
+    {
+     "label": "D",
+     "text": "The same",
+     "text2": "Larger",
+     "text3": "The same"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. For a pendulum swinging through a small angle, $T_{p} = 2\\pi\\sqrt{\\frac{l}{g}}$, so the period depends only on the length of the string and on the gravitational field strength. The new sphere has the same size, so the length of the pendulum is unchanged, and the period is the same.\n\nThe new sphere of the same size but greater density has a greater mass. Released from the same angle $\\theta$, it falls through the same vertical distance $h = l(1-\\cos\\theta)$ and reaches the same maximum speed $v_{\\mathrm{max}} = \\sqrt{2gh}$ at the lowest point. Its maximum kinetic energy is $K_{\\mathrm{max}} = \\frac{1}{2}mv_{\\mathrm{max}}^{2}$, which grows with $m$, so the maximum kinetic energy is larger.\n\nThe maximum acceleration occurs at the maximum angular displacement, where the tangential component of the gravitational force is $mg\\sin\\theta$ and $a_{\\mathrm{max}} = g\\sin\\theta$. The mass cancels, so the maximum acceleration is the same.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "choice_layout": "table",
+   "table_headers": [
+    "Period",
+    "Maximum Kinetic Energy",
+    "Maximum Acceleration"
+   ]
+  },
+  {
+   "id": "AP1-U7-7.2-PQ4",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "A simple pendulum and a mass hanging on a spring both have a period of 1 s when set into small oscillatory motion on Earth. They are taken to Planet X, which has the same diameter as Earth but twice the mass. Which of the following statements is true about the periods of the two objects on Planet X compared to their periods on Earth?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Both are shorter."
+    },
+    {
+     "label": "B",
+     "text": "Both are the same."
+    },
+    {
+     "label": "C",
+     "text": "Both are longer."
+    },
+    {
+     "label": "D",
+     "text": "The period of the mass on the spring is shorter; that of the pendulum is the same."
+    },
+    {
+     "label": "E",
+     "text": "The period of the pendulum is shorter; that of the mass on the spring is the same."
+    }
+   ],
+   "answer": "E",
+   "solution": "Correct. The gravitational field strength at the surface of a planet is $g = \\frac{GM}{R^{2}}$. Planet X has the same diameter as Earth, so $R$ is unchanged, but its mass is twice as large, so $g_{X} = \\frac{G(2M)}{R^{2}} = 2g$.\n\nThe period of a simple pendulum is $T_{p} = 2\\pi\\sqrt{\\frac{l}{g}}$. The gravitational field strength is in the denominator, so the larger value of $g$ on Planet X gives a shorter period.\n\nThe period of a mass on a spring is $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$. This expression contains no gravitational field strength, so the period of the mass on the spring is the same on Planet X as it is on Earth.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-PQ5",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "A simple pendulum consisting of a small object of mass $m$ attached to a string of length $l$ has a period $T$. A pendulum with which of the following combinations of object mass and string length will also have period $T$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$m/2$",
+     "text2": "$l$"
+    },
+    {
+     "label": "B",
+     "text": "$m$",
+     "text2": "$l/4$"
+    },
+    {
+     "label": "C",
+     "text": "$\\sqrt{2}m$",
+     "text2": "$l/\\sqrt{2}$"
+    },
+    {
+     "label": "D",
+     "text": "$2m$",
+     "text2": "$4l$"
+    },
+    {
+     "label": "E",
+     "text": "$4m$",
+     "text2": "$2l$"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The period of a simple pendulum is $T_{p} = 2\\pi\\sqrt{\\frac{l}{g}}$. The mass of the object does not appear in this expression, so the period depends on the length of the string only: two pendulums with the same length have the same period whatever their masses are.\n\nOnly choice A keeps the string length at $l$, so its period is $T$ even though the mass is $m/2$. Every other choice changes the length, and therefore the period: choice B gives $T_{p} = 2\\pi\\sqrt{\\frac{l/4}{g}} = \\frac{1}{2}\\left(2\\pi\\sqrt{\\frac{l}{g}}\\right)$, choice C gives $2\\pi\\sqrt{\\frac{l/\\sqrt{2}}{g}}$, choice D gives $2\\pi\\sqrt{\\frac{4l}{g}} = 2\\left(2\\pi\\sqrt{\\frac{l}{g}}\\right)$ and choice E gives $2\\pi\\sqrt{\\frac{2l}{g}} = \\sqrt{2}\\left(2\\pi\\sqrt{\\frac{l}{g}}\\right)$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "choice_layout": "table",
+   "table_headers": [
+    "Object Mass",
+    "String Length"
+   ]
+  },
+  {
+   "id": "AP1-U7-7.2-PQ6",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "A simple pendulum is used to determine the acceleration due to gravity at the surface of a planet. The pendulum has a length of 2 m and its period is measured to be 2 s. The value of $g$ obtained in this investigation is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$1\\ \\mathrm{m/s}^{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$2\\ \\mathrm{m/s}^{2}$"
+    },
+    {
+     "label": "C",
+     "text": "$5\\ \\mathrm{m/s}^{2}$"
+    },
+    {
+     "label": "D",
+     "text": "$10\\ \\mathrm{m/s}^{2}$"
+    },
+    {
+     "label": "E",
+     "text": "$20\\ \\mathrm{m/s}^{2}$"
+    }
+   ],
+   "answer": "E",
+   "solution": "Correct. The period of a simple pendulum is $T_{p} = 2\\pi\\sqrt{\\frac{l}{g}}$. Squaring both sides gives $T_{p}^{2} = \\frac{4\\pi^{2}l}{g}$, so $g = \\frac{4\\pi^{2}l}{T_{p}^{2}}$. Substituting $l = 2\\ \\mathrm{m}$ and $T_{p} = 2\\ \\mathrm{s}$,\n\n$g = \\frac{4\\pi^{2}(2\\ \\mathrm{m})}{(2\\ \\mathrm{s})^{2}} = \\frac{8\\pi^{2}}{4}\\ \\mathrm{m/s^{2}} \\approx 19.7\\ \\mathrm{m/s^{2}}$\n\nwhich is most nearly $20\\ \\mathrm{m/s^{2}}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-PQ7",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.87\\linewidth]{media/ap1_u7_72_pq7.png}\n\nA sphere of mass $m_{1}$, which is attached to a spring, is displaced downward from its equilibrium position as shown above left and released from rest. A sphere of mass $m_{2}$, which is suspended from a string of length $l$ is displaced to the right as shown above right and released from rest so that it swings as a simple pendulum with small amplitude. Assume that both spheres undergo simple harmonic motion.\n\nIf both spheres have the same period of oscillation, which of the following is an expression for the spring constant?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$l/(m_{1}g)$"
+    },
+    {
+     "label": "B",
+     "text": "$g/(m_{2}l)$"
+    },
+    {
+     "label": "C",
+     "text": "$m_{1}l/g$"
+    },
+    {
+     "label": "D",
+     "text": "$m_{2}g/l$"
+    },
+    {
+     "label": "E",
+     "text": "$m_{1}g/l$"
+    }
+   ],
+   "answer": "E",
+   "solution": "Correct. The period of the sphere hanging on the spring is $T_{s} = 2\\pi\\sqrt{\\frac{m_{1}}{k}}$, and the period of the sphere swinging as a pendulum is $T_{p} = 2\\pi\\sqrt{\\frac{l}{g}}$. Setting the two periods equal,\n\n$2\\pi\\sqrt{\\frac{m_{1}}{k}} = 2\\pi\\sqrt{\\frac{l}{g}}$\n\nSquaring both sides and cancelling $4\\pi^{2}$,\n\n$\\frac{m_{1}}{k} = \\frac{l}{g}$\n\nand solving for the spring constant gives\n\n$k = \\frac{m_{1}g}{l}$",
+   "images": [
+    {
+     "file": "ap1_u7_72_pq7.png",
+     "rel": "media/ap1_u7_72_pq7.png",
+     "width": 0.87
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-PQ8",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.57\\linewidth]{media/ap1_u7_72_pq8.png}\n\nIn an experiment, one end of a string is attached to an object of mass $M$, and the other end of the string is secured so that the object is at rest as it hangs from the string. When the object is raised to a height above its lowest point, the object undergoes simple harmonic motion. Data collected from the experiment is graphed and linearized, as shown. What information from the graph can be used to determine the acceleration due to gravity for an object that is released from rest near Earth’s surface and allowed to fall to the ground?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The slope of the graph represents $\\frac{1}{\\sqrt{g}}$."
+    },
+    {
+     "label": "B",
+     "text": "The slope of the graph represents the quantity $\\frac{2\\pi}{\\sqrt{g}}$."
+    },
+    {
+     "label": "C",
+     "text": "The slope of the graph represents the quantity $\\frac{4\\pi^{2}}{g}$."
+    },
+    {
+     "label": "D",
+     "text": "The graph cannot be used to determine the acceleration due to gravity for an object that is released from rest and allowed to fall to the ground."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The equation that is related to the graph is the equation for the period of an oscillating pendulum, $T_{p} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$. However, the data collected from the experiment is linearized, so the equation should have the form of $y = mx + b$. Therefore, the equation for the period of a pendulum must be linearized as follows:\n\n$T_{p} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$\n\n$T_{p}^{2} = 4\\pi^{2}\\frac{\\ell}{g}$\n\n$T_{p}^{2} = \\frac{4\\pi^{2}}{g}\\ell + 0$\n\nTherefore, the slope of the graph must be equal to the quantity $\\frac{4\\pi^{2}}{g}$.",
+   "images": [
+    {
+     "file": "ap1_u7_72_pq8.png",
+     "rel": "media/ap1_u7_72_pq8.png",
+     "width": 0.57
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-PQ9",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.62\\linewidth]{media/ap1_u7_72_pq9.png}\n\nA student sets an object attached to a spring into oscillatory motion and uses a position sensor to record the displacement of the object from equilibrium as a function of time. A portion of the recorded data is shown in the figure above.\n\nThe frequency of oscillation is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0.5 Hz"
+    },
+    {
+     "label": "B",
+     "text": "0.7 Hz"
+    },
+    {
+     "label": "C",
+     "text": "1.4 Hz"
+    },
+    {
+     "label": "D",
+     "text": "2.0 Hz"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. One complete oscillation takes the object from one maximum displacement back to the next maximum displacement in the same direction. On the graph the displacement is a maximum (about 4 cm) at $t \\approx 0.2$ s and again at $t \\approx 0.7$ s, so the period is $T \\approx 0.7\\ \\mathrm{s} - 0.2\\ \\mathrm{s} = 0.5\\ \\mathrm{s}$.\n\nThe frequency is\n\n$f = \\frac{1}{T} = \\frac{1}{0.5\\ \\mathrm{s}} = 2.0\\ \\mathrm{Hz}$",
+   "images": [
+    {
+     "file": "ap1_u7_72_pq9.png",
+     "rel": "media/ap1_u7_72_pq9.png",
+     "width": 0.62
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-PQ10",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 10,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.66\\linewidth]{media/ap1_u7_72_pq10.png}\n\nA student sets an object attached to a spring into oscillatory motion and uses a motion detector to record the velocity of the object as a function of time. A portion of the recorded data is shown in the figure above.\n\nThe frequency of oscillation is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0.63 Hz"
+    },
+    {
+     "label": "B",
+     "text": "0.80 Hz"
+    },
+    {
+     "label": "C",
+     "text": "1.25 Hz"
+    },
+    {
+     "label": "D",
+     "text": "1.60 Hz"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The velocity completes one full cycle in the time between two successive maxima (about 10 cm/s). On the graph the velocity is a maximum at $t \\approx 0.17$ s and again at $t \\approx 0.80$ s, so the period is $T \\approx 0.80\\ \\mathrm{s} - 0.17\\ \\mathrm{s} \\approx 0.63\\ \\mathrm{s}$.\n\nThe frequency is\n\n$f = \\frac{1}{T} = \\frac{1}{0.63\\ \\mathrm{s}} \\approx 1.6\\ \\mathrm{Hz}$",
+   "images": [
+    {
+     "file": "ap1_u7_72_pq10.png",
+     "rel": "media/ap1_u7_72_pq10.png",
+     "width": 0.66
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-PQ11",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 11,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u7_72_pq11.png}\n\nA group of students must study the oscillatory motion of a pendulum. One end of a light string is attached to the ceiling, and the other end of the string is attached to a mass hanger so that small disks of various masses may be stacked on the hanger, as shown in the figure.\n\nStudents are provided with data in which an experiment was conducted to determine the relationship between the length of the pendulum and the period of oscillation. The data include a pendulum of length 0.5 m, for which it took 81 s for the pendulum bob to oscillate 10 times. However, the experiment was conducted at a location that is not near Earth’s surface. The gravitational field strength where the experiment was conducted is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0.003 N/kg"
+    },
+    {
+     "label": "B",
+     "text": "0.024 N/kg"
+    },
+    {
+     "label": "C",
+     "text": "0.30 N/kg"
+    },
+    {
+     "label": "D",
+     "text": "2.40 N/kg"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The equation for the period of a pendulum can be used to make the determination.\n\n$T_{p} = 2\\pi\\sqrt{\\frac{l}{g}}$\n\n$\\frac{T_{p}}{2\\pi} = \\sqrt{\\frac{l}{g}}$\n\n$\\frac{T_{p}^{2}}{4\\pi^{2}} = \\frac{l}{g}$\n\n$\\frac{4\\pi^{2}}{T_{p}^{2}} = \\frac{g}{l}$\n\n$g = \\frac{4\\pi^{2}l}{T_{p}^{2}}$\n\nThe total time of 81 s must be divided by 10 in order to get the time it takes for the pendulum to make one oscillation.\n\n$g = \\frac{4\\pi^{2}l}{T_{p}^{2}}$\n\n$g = \\frac{4(0.5)\\pi^{2}}{(8.1)^{2}}$\n\n$g \\approx 0.30\\ \\mathrm{N/kg}$",
+   "images": [
+    {
+     "file": "ap1_u7_72_pq11.png",
+     "rel": "media/ap1_u7_72_pq11.png",
+     "width": 0.38
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-PQ12",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 12,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u7_72_pq11.png}\n\nA group of students must study the oscillatory motion of a pendulum. One end of a light string is attached to the ceiling, and the other end of the string is attached to a mass hanger so that small disks of various masses may be stacked on the hanger, as shown in the figure.\n\n\\includegraphics[width=0.35\\linewidth]{media/ap1_u7_72_pq12.png}\n\nThe students perform four experiments, as described.\n\nExperiment 1: Determine the relationship between the mass of the pendulum and the period of oscillation.\n\nExperiment 2: Determine the relationship between the displacement of the pendulum and the period of oscillation.\n\nExperiment 3: Determine the relationship between the period of oscillation and the length of the pendulum.\n\nExperiment 4: Determine the relationship between the vertical release height of the hanger-disk system and its speed at the lowest point of its arc.\n\nThe students collect data to create the graph that is shown, but the horizontal and vertical axes are not labeled. Which experiments could be represented by the graph?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Experiment 1 and Experiment 2"
+    },
+    {
+     "label": "B",
+     "text": "Experiment 1 and Experiment 3"
+    },
+    {
+     "label": "C",
+     "text": "Experiment 2 and Experiment 3"
+    },
+    {
+     "label": "D",
+     "text": "Experiment 3 and Experiment 4"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. For Experiment 3, the following equation for the period of a pendulum should be considered.\n\n$T_{p} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$\n\nThe relationship between the period of oscillation and the length of the pendulum would produce the square root relationship that is shown in the graph.\n\nFor Experiment 4, the conservation of energy should be considered.\n\n$E_{0} = E_{f}$\n\n$U_{g0} + U_{s0} + K_{0} + W_{\\mathrm{External}} = U_{gf} + U_{sf} + K_{f}$\n\n$U_{s0} = K_{f}$\n\n$mgy_{0} = \\frac{1}{2}mv_{f}^{2}$\n\n$gy_{0} = \\frac{1}{2}v_{f}^{2}$\n\n$v_{f} = \\sqrt{2gy_{0}}$\n\nThe relationship between the vertical release height of the hanger-disk system and its speed at the lowest point of its arc would produce the square root relationship that is shown in the graph.",
+   "images": [
+    {
+     "file": "ap1_u7_72_pq11.png",
+     "rel": "media/ap1_u7_72_pq11.png",
+     "width": 0.38
+    },
+    {
+     "file": "ap1_u7_72_pq12.png",
+     "rel": "media/ap1_u7_72_pq12.png",
+     "width": 0.35
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-PQ13",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 13,
+   "qtype": "mcq",
+   "stem": "A group of students must study the oscillatory motion of a pendulum. One end of a light string is attached to the ceiling, and the other end of the string is attached to a mass hanger so that small disks of various masses may be stacked on the hanger, as shown in the figure.\n\nThe students want to determine how the length of the pendulum affects the period of the pendulum. Which of the following procedures should the students use to conduct the experiment?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Measure the length of the string with a meterstick. Place two disks on the hanger. Raise the hanger-disk system to a vertical position above its lowest point. Release the system from rest. Use a stopwatch to determine how long it takes the system to make ten oscillations. Repeat the experiment for different vertical heights."
+    },
+    {
+     "label": "B",
+     "text": "Measure the length of the string with a meterstick. Place two disks on the hanger. Raise the hanger-disk system to a vertical position above its lowest point. Release the system from rest. Use a stopwatch to determine how long it takes the system to make ten oscillations. Repeat the experiment for different string lengths."
+    },
+    {
+     "label": "C",
+     "text": "Measure the length of the string with a meterstick. Place two disks on the hanger. Raise the hanger-disk system to a vertical position above its lowest point. Release the system from rest. Use a stopwatch to determine how long it takes the system to make ten oscillations. Repeat the experiment for different vertical heights and string lengths."
+    },
+    {
+     "label": "D",
+     "text": "Measure the length of the string with a meterstick. Place two disks on the hanger. Raise the hanger-disk system to a vertical position above its lowest point. Release the system from rest. Use a stopwatch to determine how long it takes the system to make ten oscillations. Repeat the experiment for different string lengths and number of disks attached to the hanger."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. By changing the length of the string and keeping all other quantities constant within this experiment, the procedure tests the relationship between the length of the string and the period of oscillation. The period of a simple pendulum is $T_{p} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$, so the length $\\ell$ is the independent variable that has to be varied; varying the release height changes the amplitude and varying the number of disks changes the bob mass, and neither of those appears in the expression for the period.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-PQ14",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 14,
+   "qtype": "mcq",
+   "stem": "One end of a string is attached to an object of mass $M$, and the other end of the string is secured so that the object is at rest as it hangs from the string. When the object is raised to a height above its lowest point and released from rest, the object undergoes simple harmonic motion with a frequency $f_{0}$. In a second scenario, the length of the string is cut in half before the object undergoes simple harmonic motion again. What is the new frequency of oscillation of the object in terms of $f_{0}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{1}{2}f_{0}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{1}{\\sqrt{2}}f_{0}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\sqrt{2}f_{0}$"
+    },
+    {
+     "label": "D",
+     "text": "$2f_{0}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The new frequency of oscillation can be expressed in terms of the original frequency of oscillation.\n\n$T_{p} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$\n\n$f_{p} = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{\\ell}}$\n\nOriginal scenario: $f_{0} = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{\\ell}}$. New scenario, with the string shortened to $\\frac{\\ell}{2}$:\n\n$f_{\\mathrm{new}} = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{\\ell/2}} = \\frac{1}{2\\pi}\\sqrt{\\frac{2g}{\\ell}}$\n\n$f_{\\mathrm{new}} = \\sqrt{2}\\,\\frac{1}{2\\pi}\\sqrt{\\frac{g}{\\ell}}$\n\n$f_{\\mathrm{new}} = \\sqrt{2}f_{0}$",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-PQ15",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 15,
+   "qtype": "mcq",
+   "stem": "Two systems are in oscillation: a simple pendulum swinging back and forth through a very small angle and a block oscillating on a spring. The block-spring system takes twice as much time as the pendulum to complete one oscillation. Which of the following changes could make the two systems oscillate with the same period?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Increasing the mass of the pendulum bob"
+    },
+    {
+     "label": "B",
+     "text": "Increasing the angle through which the pendulum swings by a small amount"
+    },
+    {
+     "label": "C",
+     "text": "Decreasing the mass of both the block and the pendulum bob"
+    },
+    {
+     "label": "D",
+     "text": "Shortening the pendulum"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The period of a simple pendulum is $T_{p} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$, which does not contain the mass of the bob, and the period of a block on a spring is $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$. Because the block-spring system takes twice as long per oscillation, $T_{s} = 2T_{p}$, so the spring period has to be reduced while the pendulum period is left alone.\n\nIncreasing the mass of the bob (A) leaves $T_{p}$ unchanged, and at small angles the size of the swing (B) does not change the period either, so neither of those brings the two periods together. Shortening the pendulum (D) makes $T_{p}$ smaller, which moves the two periods further apart. Decreasing the mass of the block lowers $T_{s}$, and decreasing the mass of the pendulum bob leaves $T_{p}$ unchanged, so the two systems can be made to oscillate with the same period.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-PQ16",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 16,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.52\\linewidth]{media/ap1_u7_72_pq16.png}\n\nA student attaches a block to a vertical spring of unknown spring constant $k_{0}$ so that the block-spring system will oscillate if the block-spring system is released from rest at a vertical position that is not the system’s equilibrium position. The student varies the object’s mass and uses a stopwatch to determine the time it takes the object to make one oscillation. The student creates the graph that is shown. The slope of the line of best fit is equal to which of the following quantities?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$2\\pi k_{0}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{2\\pi}{k_{0}}$"
+    },
+    {
+     "label": "C",
+     "text": "$2\\pi\\sqrt{k_{0}}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{2\\pi}{\\sqrt{k_{0}}}$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The equation for the period of a mass on a spring is $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$. Since the square root of the mass is graphed on the horizontal axis, the data must be linearized. Thus $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$ must be rewritten in the form of $y = mx + b$ as follows:\n\n$T_{s} = 2\\pi\\sqrt{\\frac{m}{k_{0}}}$\n\n$T_{s} = \\frac{2\\pi}{\\sqrt{k_{0}}}\\sqrt{m} + 0$\n\nThe graphed quantity $\\sqrt{m}$ is multiplied by $\\frac{2\\pi}{\\sqrt{k_{0}}}$, so that factor is the slope of the line of best fit.",
+   "images": [
+    {
+     "file": "ap1_u7_72_pq16.png",
+     "rel": "media/ap1_u7_72_pq16.png",
+     "width": 0.52
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-PQ17",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 17,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.14\\linewidth]{media/ap1_u7_72_pq17.png}\n\nThree different experiments are conducted that pertain to the oscillatory motion of a pendulum. For each experiment, the length of the pendulum and the mass of the pendulum are indicated. In all experiments, the pendulum is released from the same angle with respect to the vertical.\n\nThe pendulum from Experiment 1 has been experimentally determined to have a period of $T_{0}$ when released from an angle $\\theta_{0}$. The pendulum is then attached to the ceiling of an elevator that travels upward. The pendulum is released from rest at an angle $\\theta_{0}$ at $t = 0$ s. From $t = 0$ s to $t = 10$ s, the elevator travels with a constant speed. From $t = 10$ s to $t = 20$ s, the elevator decreases its speed with a constant acceleration. From $t = 20$ s to $t = 30$ s, the elevator remains at rest. Which of the following graphs represents the period of the pendulum as a function of time?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u7_72_pq17a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u7_72_pq17b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u7_72_pq17c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u7_72_pq17d.png}"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The period of a simple pendulum can be described by the equation $T_{p} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$. In this equation, $g$ does not represent the gravitational field strength, but it does represent the apparent gravitational field strength. In most cases, the apparent gravitational field strength is the same as the true gravitational field strength. However, there are cases where the pendulum’s frame of reference accelerates, which changes the apparent gravitational field strength.\n\nWhen the elevator travels at a constant speed from $t = 0$ s to $t = 10$ s, $g$ is the same as if the elevator were at rest. Therefore, the period of the pendulum is the same as the experimental value of $T_{0}$. However, as the elevator decreases its speed from $t = 10$ s to $t = 20$ s, the apparent gravitational field strength decreases, which increases the period of the pendulum. When the elevator is at rest from $t = 20$ s to $t = 30$ s, $g$ is the same as the true gravitational field strength, which means that the period of the pendulum is the same as the experimental value of $T_{0}$.",
+   "images": [
+    {
+     "file": "ap1_u7_72_pq17.png",
+     "rel": "media/ap1_u7_72_pq17.png",
+     "width": 0.14
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-PQ18",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 18,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.58\\linewidth]{media/ap1_u7_72_pq18.png}\n\nA block of mass 0.5 kg on a horizontal surface is attached to a horizontal spring of negligible mass and spring constant 50 N/m. The other end of the spring is attached to a wall, and there is negligible friction between the block and the horizontal surface. When the spring is unstretched, the block is located at $x = 0\\ \\mathrm{m}$. The block is then pulled to $x = 0.5\\ \\mathrm{m}$ and released from rest so that the block-spring system oscillates between $x = -0.5\\ \\mathrm{m}$ and $x = 0.5\\ \\mathrm{m}$, as shown in the figure. Which of the following claims is correct about the block’s period of oscillation?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The period would increase if the block were released from rest at $x = 0.8\\ \\mathrm{m}$."
+    },
+    {
+     "label": "B",
+     "text": "The period would increase if the block had a mass of 1.2 kg."
+    },
+    {
+     "label": "C",
+     "text": "The period would increase if the spring had a spring constant of 75 N/m."
+    },
+    {
+     "label": "D",
+     "text": "The period would increase if the block-spring system was oriented vertically so that the block-spring system oscillates between $y = -0.5\\ \\mathrm{m}$ and $y = 0.5\\ \\mathrm{m}$, the mass of the block is 0.5 kg, and the spring constant is 50 N/m."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The period for a mass connected by a spring is described by the equation $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$. If the mass of the block is increased, the period of the block is increased.\n\nThe amplitude does not appear in this expression, so releasing the block from $x = 0.8\\ \\mathrm{m}$ (A) leaves the period unchanged. A larger spring constant in the denominator makes the period smaller, so a spring constant of 75 N/m (C) decreases the period. Orienting the same block and spring vertically (D) does not change either $m$ or $k$, so the period stays the same; only the equilibrium position shifts.",
+   "images": [
+    {
+     "file": "ap1_u7_72_pq18.png",
+     "rel": "media/ap1_u7_72_pq18.png",
+     "width": 0.58
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-PQ19",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 19,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.20\\linewidth]{media/ap1_u7_72_pq19.png}\n\nA clay ball of mass $2m$ is moving horizontally with speed $v_{0}$ just before colliding with a block of mass $m$, as shown above. The block is suspended from a light string with length $L$. The clay sticks to the block, and the block swings up to a maximum height $h_{0}$ above the block’s initial position (where $h_{0} \\ll L$). The block then oscillates about its lowest position with period $T_{0}$.\n\nIf the experiment is repeated, but the initial speed of the clay ball is $2v_{0}$, the period of oscillation of the block would be most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$T_{0}/2$"
+    },
+    {
+     "label": "B",
+     "text": "$T_{0}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\sqrt{2}\\,T_{0}$"
+    },
+    {
+     "label": "D",
+     "text": "$2T_{0}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The period of a pendulum is $T_{p} = 2\\pi\\sqrt{\\frac{L}{g}}$. This means that the only factors that affect the period are the length of the pendulum arm and the acceleration due to gravity. The clay having a velocity of twice as much would change the amplitude but not the period.",
+   "images": [
+    {
+     "file": "ap1_u7_72_pq19.png",
+     "rel": "media/ap1_u7_72_pq19.png",
+     "width": 0.2
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-PQ20",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 20,
+   "qtype": "mcq",
+   "stem": "A student attaches a block to a vertical spring so that the block-spring system will oscillate if the block-spring system is released from rest at a vertical position that is not the system’s equilibrium position. The system oscillates near Earth’s surface. The system is then taken to the Moon’s surface, where the gravitational field strength is nearly $\\frac{1}{6}$ that of the gravitational field strength near Earth’s surface. Which of the following claims is correct about the period of oscillation for the system?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The system has a longer period on Earth than on the Moon."
+    },
+    {
+     "label": "B",
+     "text": "The system has a shorter period on Earth than on the Moon."
+    },
+    {
+     "label": "C",
+     "text": "The system has the same period on Earth as the Moon."
+    },
+    {
+     "label": "D",
+     "text": "The period of oscillation cannot be determined without knowledge of the spring constant, the mass of the block, and the exact gravitational field strength near Earth’s surface and the Moon’s surface."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The period of a mass connected to a spring is described by the equation $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$. The gravitational field strength does not influence the oscillatory motion of a mass connected to a spring. Therefore if the spring constant and the mass of the block remain unchanged, the period of the system is the same in both locations.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-PQ21",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 21,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u7_72_pq21.png}\n\nTwo systems, a simple pendulum and a mass hanging on an ideal spring, both have a period of 1 s when set into small oscillatory motion on Earth. They are then set into small oscillatory motion on Planet X, which has the same diameter as Earth but twice the mass. Which of the following statements is true about the periods of the two objects on Planet X compared to their periods on Earth?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Both periods of oscillation are shorter."
+    },
+    {
+     "label": "B",
+     "text": "Both periods of oscillation are the same."
+    },
+    {
+     "label": "C",
+     "text": "The period of the mass on the spring is shorter; the period of the pendulum is the same."
+    },
+    {
+     "label": "D",
+     "text": "The period of the pendulum is shorter; the period of the mass on the spring is the same."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The period of oscillation for a mass on a spring is equal to $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$ and is independent of the gravitational field strength. The period of oscillation of a simple pendulum is equal to $T_{p} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$ and is inversely proportional to the gravitational field strength. On Planet X, which has the same diameter and twice the mass, the gravitational field strength is equal to $2g$. Since the gravitational field strength is in the denominator, the larger field strength leads to a shorter period.",
+   "images": [
+    {
+     "file": "ap1_u7_72_pq21.png",
+     "rel": "media/ap1_u7_72_pq21.png",
+     "width": 0.56
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-PQ22",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 22,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u7_72_pq22.png}\n\nThe figure above shows a pole with a spring around it and a 0.10 kg block with a hole in the middle on top of the spring. A light horizontal string is attached to the block and a wall. When the block is oscillating at 5.0 Hz, the standing wave shown is formed.\n\nThe spring constant of the spring is approximately which of the following?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "100 N/m"
+    },
+    {
+     "label": "B",
+     "text": "10 N/m"
+    },
+    {
+     "label": "C",
+     "text": "1.0 N/m"
+    },
+    {
+     "label": "D",
+     "text": "0.1 N/m"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. For a block on a spring the frequency of oscillation is $f = \\frac{1}{2\\pi}\\sqrt{\\frac{k}{m}}$, so the spring constant is $k = m(2\\pi f)^{2}$. With $m = 0.10\\ \\mathrm{kg}$ and $f = 5.0\\ \\mathrm{Hz}$,\n\n$k = (0.10\\ \\mathrm{kg})\\left(2\\pi(5.0\\ \\mathrm{Hz})\\right)^{2} = (0.10\\ \\mathrm{kg})(987\\ \\mathrm{s^{-2}}) \\approx 99\\ \\mathrm{N/m}$\n\nwhich is closest to 100 N/m. The standing wave drawn on the string only confirms that the block is oscillating steadily at 5.0 Hz; it does not enter the calculation.",
+   "images": [
+    {
+     "file": "ap1_u7_72_pq22.png",
+     "rel": "media/ap1_u7_72_pq22.png",
+     "width": 0.29
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.2-PQ23",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.2",
+   "topic_title": "Frequency and Period of SHM",
+   "number": 23,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.19\\linewidth]{media/ap1_u7_72_pq23.png}\n\nThe pendulum illustrated above has a length of 2 m and a bob of mass 0.04 kg. It is held at an angle $\\theta$, as shown, where $\\cos\\theta = 0.9$.\n\nThe frequency of oscillation is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$4\\pi$ Hz"
+    },
+    {
+     "label": "B",
+     "text": "$2\\pi\\sqrt{0.2}$ Hz"
+    },
+    {
+     "label": "C",
+     "text": "$(0.25/\\pi)$ Hz"
+    },
+    {
+     "label": "D",
+     "text": "$(\\sqrt{0.2}/2\\pi)$ Hz"
+    },
+    {
+     "label": "E",
+     "text": "$(\\sqrt{5}/2\\pi)$ Hz"
+    }
+   ],
+   "answer": "E",
+   "solution": "Correct. The frequency of a simple pendulum is $f = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{\\ell}}$. With $\\ell = 2\\ \\mathrm{m}$ and $g \\approx 10\\ \\mathrm{m/s^{2}}$,\n\n$f = \\frac{1}{2\\pi}\\sqrt{\\frac{10\\ \\mathrm{m/s^{2}}}{2\\ \\mathrm{m}}} = \\frac{1}{2\\pi}\\sqrt{5} = \\frac{\\sqrt{5}}{2\\pi}\\ \\mathrm{Hz} \\approx 0.36\\ \\mathrm{Hz}$\n\nThe mass of the bob and the release angle do not appear in this expression, so the 0.04 kg mass and $\\cos\\theta = 0.9$ are not needed; the small-angle approximation is what makes the frequency independent of the amplitude.",
+   "images": [
+    {
+     "file": "ap1_u7_72_pq23.png",
+     "rel": "media/ap1_u7_72_pq23.png",
+     "width": 0.19
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.3-PQ1",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.3",
+   "topic_title": "Representing and Analyzing SHM",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "An object moves up and down the $y$-axis with an acceleration given as a function of time $t$ by the expression $a = A\\sin\\omega t$, where $A$ and $\\omega$ are constants. What is the period of this motion?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\omega$"
+    },
+    {
+     "label": "B",
+     "text": "$2\\pi\\omega$"
+    },
+    {
+     "label": "C",
+     "text": "$\\omega^{2}A$"
+    },
+    {
+     "label": "D",
+     "text": "$2\\pi/\\omega$"
+    },
+    {
+     "label": "E",
+     "text": "$\\omega/2\\pi$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. In simple harmonic motion the acceleration is a sinusoidal function of time, $a = -\\omega^{2}x = A\\sin\\omega t$, so the constant $\\omega$ in the given expression is the angular frequency of the motion: it fixes how fast the phase $\\omega t$ of the sine advances. One complete cycle of the motion corresponds to a phase change of $2\\pi$, so $\\omega T = 2\\pi$ and therefore $T = \\frac{2\\pi}{\\omega}$. Choice D.\n\nThe amplitude $A$ only sets how large the acceleration is at a given instant and does not affect the period, which rules out choice C. Choices A, B and E have the units of an angular frequency (radians per second) rather than the units of a time, so none of them can be the period.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.3-PQ2",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.3",
+   "topic_title": "Representing and Analyzing SHM",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "The displacement $x$ with respect to time $t$ of a particle moving in simple harmonic motion is given by $x = 5\\cos(16\\pi t)$, where $x$ is in millimeters and $t$ is in seconds. If the particle starts at $x = 5$ mm and $t = 0$ s, at what time $t$ does it first pass through its equilibrium position?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{1}{32}\\ \\mathrm{s}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{1}{16}\\ \\mathrm{s}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{1}{5}\\ \\mathrm{s}$"
+    },
+    {
+     "label": "D",
+     "text": "4 s"
+    },
+    {
+     "label": "E",
+     "text": "8 s"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The particle passes through its equilibrium position when $x = 0$, so the equation to solve is $5\\cos(16\\pi t) = 0$, that is $\\cos(16\\pi t) = 0$. Starting from the maximum displacement at $t = 0$, the cosine first reaches zero when its phase is $\\frac{\\pi}{2}$:\n\n$16\\pi t = \\frac{\\pi}{2}$\n\n$t = \\frac{\\pi/2}{16\\pi} = \\frac{1}{32}\\ \\mathrm{s}$\n\nThe same answer follows from the period. The angular frequency is $\\omega = 16\\pi$ rad/s, so $T = \\frac{2\\pi}{\\omega} = \\frac{2\\pi}{16\\pi} = \\frac{1}{8}\\ \\mathrm{s}$, and the particle needs one quarter of a period to travel from maximum displacement to equilibrium, $\\frac{T}{4} = \\frac{1}{32}\\ \\mathrm{s}$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.3-PQ3",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.3",
+   "topic_title": "Representing and Analyzing SHM",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u7_73_pq3.png}\n\nA block that is connected to a horizontal spring is allowed to oscillate, and a graph of its velocity as a function of time is shown in the figure. At $t = 7$ s, the block detaches from the spring. All frictional forces are considered to be negligible. What distance will the block travel from $t = 7$ s to $t = 10$ s?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0.0 m"
+    },
+    {
+     "label": "B",
+     "text": "1.5 m"
+    },
+    {
+     "label": "C",
+     "text": "3.0 m"
+    },
+    {
+     "label": "D",
+     "text": "10.0 m"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The time it takes for one complete oscillation is 4 s, as can be determined from the graph. At $t = 7$ s, the block will have the same velocity that it does at $t = 3$ s, because the motion repeats every 4 s. Therefore this velocity can then be used with the appropriate kinematic equation to determine the distance traveled for a time interval of 3 s. With the spring detached and no friction, the acceleration is zero and the block moves at the constant velocity it had at $t = 7$ s, which the graph shows to be 1 m/s.\n\n$x = x_{0} + v_{0x}t + \\frac{1}{2}a_{x}t^{2}$\n\n$x = v_{0x}t$\n\n$x = (1\\ \\mathrm{m/s})(3\\ \\mathrm{s})$\n\n$x = 3\\ \\mathrm{m}$",
+   "images": [
+    {
+     "file": "ap1_u7_73_pq3.png",
+     "rel": "media/ap1_u7_73_pq3.png",
+     "width": 0.41
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-PQ1",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "An object is in simple harmonic motion. Of the following quantities related to the object, which set of three can have maximum magnitudes at the same instant of time?\n\nI. Displacement\n\nII. Velocity\n\nIII. Acceleration\n\nIV. Kinetic energy\n\nV. Potential energy",
+   "choices": [
+    {
+     "label": "A",
+     "text": "I, II, and III"
+    },
+    {
+     "label": "B",
+     "text": "I, II, and IV"
+    },
+    {
+     "label": "C",
+     "text": "I, III, and V"
+    },
+    {
+     "label": "D",
+     "text": "II, III, and IV"
+    },
+    {
+     "label": "E",
+     "text": "II, III, and V"
+    }
+   ],
+   "answer": "C",
+   "solution": "At the turning points of simple harmonic motion the object is momentarily at rest at its maximum displacement from equilibrium, so the magnitude of the displacement (I) is a maximum while the speed, and therefore the velocity (II) and the kinetic energy (IV), are zero. The restoring force is proportional to the displacement, $F=-kx$ for a spring or $F=-\\frac{mg}{L}x$ for a pendulum, so the magnitude of the acceleration (III) is also a maximum at that instant. The potential energy of the system is greatest at the turning points as well, $U_{s}=\\frac{1}{2}kx^{2}$ for a spring and $U_{g}=mgh$ at the top of a pendulum's swing, so the magnitude of the potential energy (V) is a maximum. Displacement, acceleration, and potential energy therefore reach their maximum magnitudes at the same instant, which is choice C.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-PQ2",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.61\\linewidth]{media/ap1_u7_74_pq2.png}\n\nA student attaches a block of mass $M$ to a vertical spring so that the block-spring system will oscillate if the block-spring system is released from rest at a vertical position that is not the system's equilibrium position. The figure shows three positions of the spring as it travels from point X to point Y and then from point Y to point Z. Point X is the lowest point of the center of mass of the block as it oscillates. Point Y is the equilibrium position of the block-spring system. Point Z is the highest point of the center of mass of the block as it oscillates. The gravitational potential energy of the block-spring-Earth system is considered to be zero at point X.\n\nWhich of the following claims is correct about the block-spring-Earth system?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The gravitational potential energy of the block-spring-Earth system is the same at point X as it is at point Z."
+    },
+    {
+     "label": "B",
+     "text": "The spring potential energy of the block-spring-Earth system is the same at point X as it is at point Z."
+    },
+    {
+     "label": "C",
+     "text": "The block-spring-Earth system does not have spring potential energy at point Y."
+    },
+    {
+     "label": "D",
+     "text": "The block-spring-Earth system has minimum potential energy at point Y."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. Point Y is the location where the block has the greatest kinetic energy. Since the total mechanical energy of the block-spring-Earth system remains constant, this must be the location where the potential energy of the block-spring-Earth system is the lowest.",
+   "images": [
+    {
+     "file": "ap1_u7_74_pq2.png",
+     "rel": "media/ap1_u7_74_pq2.png",
+     "width": 0.61
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-PQ3",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.84\\linewidth]{media/ap1_u7_74_pq3.png}\n\nA cart of mass 2.0 kg on a horizontal surface is attached to a horizontal spring of negligible mass. A 1.0 kg block is secured on top of the 2.0 kg cart. The other end of the spring is attached to a wall, and there is negligible friction between the cart-block-spring system and the horizontal surface. The cart-block-spring system then experiences simple harmonic motion as described by the graph that shows the velocity of the cart-block system as a function of time. The maximum spring potential energy of the cart-block-spring system is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0.32 J"
+    },
+    {
+     "label": "B",
+     "text": "0.64 J"
+    },
+    {
+     "label": "C",
+     "text": "0.96 J"
+    },
+    {
+     "label": "D",
+     "text": "1.92 J"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The maximum kinetic energy of the block will be equal to the maximum spring potential energy of the cart-block-spring system by the conservation of energy. Therefore, the maximum kinetic energy of the system should be determined as follows.\n\n$K=\\frac{1}{2}mv^{2}$\n\n$K=\\frac{1}{2}(3.0\\ \\mathrm{kg})(0.8\\ \\mathrm{m/s})^{2}$\n\n$K=0.96\\ \\mathrm{J}$\n\nTherefore, the cart-block-spring system's maximum spring potential energy is 0.96 J.",
+   "images": [
+    {
+     "file": "ap1_u7_74_pq3.png",
+     "rel": "media/ap1_u7_74_pq3.png",
+     "width": 0.84
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-PQ4",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.13\\linewidth]{media/ap1_u7_74_pq4.png}\n\nThree different experiments are conducted that pertain to the oscillatory motion of a pendulum. For each experiment, the length of the pendulum and the mass of the pendulum are indicated. In all experiments, the pendulum is released from the same angle with respect to the vertical.\n\nThe pendulum in Experiment 2 is released from rest at an angle of $\\theta_{0}$ with respect to the vertical. What is the magnitude of the change in kinetic energy of the pendulum from its lowest point to the highest point along its arc?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Zero"
+    },
+    {
+     "label": "B",
+     "text": "$2MgL$"
+    },
+    {
+     "label": "C",
+     "text": "$2MgL\\cos\\theta_{0}$"
+    },
+    {
+     "label": "D",
+     "text": "$2Mg(L-L\\cos\\theta_{0})$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The conservation of energy should be applied to this situation with the pendulum's initial position at its release point and the final position at its lowest point.\n\n$E_{0}=E_{f}$\n\n$U_{g0}+U_{s0}+K_{0}+W_{\\mathrm{External}}=U_{gf}+U_{sf}+K_{f}$\n\n$K_{f}-K_{0}=U_{g0}-U_{gf}$\n\n$\\Delta K=U_{g0}-U_{gf}$\n\n$\\Delta K=mgy_{0}-mgy_{f}$\n\n$\\Delta K=mg(y_{0}-y_{f})$\n\n$\\Delta K=2Mg(L-L\\cos\\theta_{0})$\n\nThis value represents the magnitude of the change in kinetic energy of the pendulum as it travels from its lowest point to the highest point along its arc.",
+   "images": [
+    {
+     "file": "ap1_u7_74_pq4.png",
+     "rel": "media/ap1_u7_74_pq4.png",
+     "width": 0.13
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-PQ5",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.69\\linewidth]{media/ap1_u7_74_pq5.png}\n\nA 2 kg block on a horizontal surface is attached to a horizontal spring of negligible mass. The other end of the spring is attached to a wall, and there is negligible friction between the block and the horizontal surface. The block is released from rest after the spring is stretched such that the block-spring system experiences simple harmonic motion, as shown in the graph that represents the block's velocity as a function of time.\n\nHow could a student use the known information and the graph to determine the magnitude of the change in spring potential energy of the system from the release point of the block to the moment when the system's spring potential energy is zero?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "By determining the kinetic energy of the block at 8 s by using $K=\\frac{1}{2}mv^{2}$."
+    },
+    {
+     "label": "B",
+     "text": "By determining the kinetic energy of the block at 2 s by using $K=\\frac{1}{2}mv^{2}$."
+    },
+    {
+     "label": "C",
+     "text": "By determining the kinetic energy of the block at 2 s and 6 s by using $K=\\frac{1}{2}mv^{2}$ and adding the two values of kinetic energy together."
+    },
+    {
+     "label": "D",
+     "text": "By determining the kinetic energy of the block at 2 s and 6 s by using $K=\\frac{1}{2}mv^{2}$, subtracting the two values of kinetic energy, and determining the magnitude of the result."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The kinetic energy at 2 s represents the maximum kinetic energy of the block because this is the location at which the block has the greatest speed. This is also the same location where the system is at its equilibrium position, which means that the system does not have any stored spring potential energy. The block's kinetic energy at this location is a result of the change in spring potential energy from the release point of the block to the moment when the system's spring potential energy is zero.",
+   "images": [
+    {
+     "file": "ap1_u7_74_pq5.png",
+     "rel": "media/ap1_u7_74_pq5.png",
+     "width": 0.69
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-PQ6",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u7_74_pq6.png}\n\nA sphere of mass $m_{1}$, which is attached to a spring, is displaced downward from its equilibrium position as shown above left and released from rest. A sphere of mass $m_{2}$, which is suspended from a string of length $l$ is displaced to the right as shown above right and released from rest so that it swings as a simple pendulum with small amplitude. Assume that both spheres undergo simple harmonic motion.\n\nWhich of the following is true for both spheres?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The maximum kinetic energy is attained as the sphere passes through its equilibrium position."
+    },
+    {
+     "label": "B",
+     "text": "The maximum kinetic energy is attained as the sphere reaches its point of release."
+    },
+    {
+     "label": "C",
+     "text": "The minimum gravitational potential energy is attained as the sphere passes through its equilibrium position."
+    },
+    {
+     "label": "D",
+     "text": "The maximum gravitational potential energy is attained when the sphere reaches its point of release."
+    },
+    {
+     "label": "E",
+     "text": "The maximum total energy is attained only as the sphere passes through its equilibrium position."
+    }
+   ],
+   "answer": "A",
+   "solution": "At the equilibrium position of either system the restoring force on the sphere is zero, so the net force along the direction of motion vanishes there and the sphere has its greatest speed. Since the kinetic energy depends only on the speed, $K=\\frac{1}{2}mv^{2}$, the maximum kinetic energy of each sphere is attained as it passes through its equilibrium position, which is choice A. At the point of release the sphere is momentarily at rest, so the kinetic energy is zero there and choice B is incorrect. The minimum gravitational potential energy occurs at the highest point of the motion; for the sphere on the spring that point is above the equilibrium position, so choice C is not true for both spheres. The sphere on the spring is released from its lowest point, where its gravitational potential energy is a minimum rather than a maximum, so choice D is incorrect. The total mechanical energy of each system is constant throughout the motion and is not attained only at the equilibrium position, so choice E is incorrect.",
+   "images": [
+    {
+     "file": "ap1_u7_74_pq6.png",
+     "rel": "media/ap1_u7_74_pq6.png",
+     "width": 0.85
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-PQ7",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u7_74_pq7.png}\n\nA student attaches a block to a horizontal spring so that the block-spring system will oscillate if the block-spring system released from rest at a horizontal position that is not the system's equilibrium position. The student creates a graph of the block-spring system's kinetic energy as a function of time, as shown. The spring potential energy of the block-spring system at 5.0 s is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0.0 J"
+    },
+    {
+     "label": "B",
+     "text": "0.27 J"
+    },
+    {
+     "label": "C",
+     "text": "0.73 J"
+    },
+    {
+     "label": "D",
+     "text": "1.0 J"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The total mechanical energy of the block-spring system is 1.0 J, because the maximum kinetic energy of the block as it undergoes simple harmonic motion is 1.0 J. At 5.00 s, the kinetic energy of the block is most nearly 0.27 J. Therefore, the law of conservation of energy may be applied in this situation.\n\n$E_{0}=E_{f}$\n\n$E_{T}=U_{s}+K$\n\n$U_{s}=E_{T}-K$\n\n$U_{s}=1.0\\ \\mathrm{J}-0.27\\ \\mathrm{J}$\n\n$U_{s}=0.73\\ \\mathrm{J}$",
+   "images": [
+    {
+     "file": "ap1_u7_74_pq7.png",
+     "rel": "media/ap1_u7_74_pq7.png",
+     "width": 0.49
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-PQ8",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=1.00\\linewidth]{media/ap1_u7_74_pq8.png}\n\nIn Trial 1 of an experiment, Block 1 of mass $M$ is oscillating at the end of a spring. The other end of the spring is attached to a wall. Friction between the block and the floor is negligible. Block 1 oscillates with amplitude $d_{0}$.\n\nIn Trial 2 of the experiment, a second identical block is attached to Block 1, and the two-block system oscillates with amplitude $d_{0}$.\n\nHow do the maximum speeds and maximum kinetic energies in the two trials compare?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "A"
+    },
+    {
+     "label": "B",
+     "text": "B"
+    },
+    {
+     "label": "C",
+     "text": "C"
+    },
+    {
+     "label": "D",
+     "text": "D"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Since the amplitude is the same in each trial, the maximum potential energy $U$ of the block-spring system is the same in each trial $U_{i}=\\frac{1}{2}kd^{2}$. The maximum kinetic energy occurs when the spring reaches its equilibrium length. All the potential energy has converted to kinetic energy. Therefore, the block reaches the same maximum kinetic energy in each trial. However, since the block is more massive in Trial 2, and since $K=\\frac{1}{2}mv^{2}$ the maximum speed must be less in Trial 2.",
+   "images": [
+    {
+     "file": "ap1_u7_74_pq8.png",
+     "rel": "media/ap1_u7_74_pq8.png",
+     "width": 1.0
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "stem_table": {
+    "position": "after",
+    "headers": [
+     "",
+     "Maximum Speed",
+     "Maximum Kinetic Energy"
+    ],
+    "rows": [
+     [
+      "A",
+      "Greater in Trial 1",
+      "Greater in Trial 1"
+     ],
+     [
+      "B",
+      "Greater in Trial 1",
+      "Equal in both trials"
+     ],
+     [
+      "C",
+      "Equal in both trials",
+      "Equal in both trials"
+     ],
+     [
+      "D",
+      "Equal in both trials",
+      "Greater in Trial 2"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "AP1-U7-7.4-PQ9",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.19\\linewidth]{media/ap1_u7_74_pq9.png}\n\nThe pendulum illustrated above has a length of 2 m and a bob of mass 0.04 kg. It is held at an angle $\\theta$, as shown, where $\\cos\\theta = 0.9$.\n\nIf the pendulum is released from rest, the maximum speed the bob attains is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "1 m/s"
+    },
+    {
+     "label": "B",
+     "text": "$\\sqrt{2}$ m/s"
+    },
+    {
+     "label": "C",
+     "text": "2 m/s"
+    },
+    {
+     "label": "D",
+     "text": "4 m/s"
+    },
+    {
+     "label": "E",
+     "text": "6 m/s"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. Gravity is the only force that does work on the bob, so the mechanical energy of the pendulum-Earth system is conserved. Released from rest at the angle $\\theta$ shown in the figure, the bob falls a vertical distance $h$ as it swings down to the lowest point of its arc, where its speed is greatest:\n\n$h = L - L\\cos\\theta = L(1-\\cos\\theta) = (2\\ \\mathrm{m})(1-0.9) = 0.20\\ \\mathrm{m}$\n\nEquating the loss of gravitational potential energy to the gain in kinetic energy,\n\n$mgh = \\frac{1}{2}mv^{2}$\n\n$v = \\sqrt{2gh} = \\sqrt{2(10\\ \\mathrm{N/kg})(0.20\\ \\mathrm{m})} = 2\\ \\mathrm{m/s}$\n\nThe mass of the bob cancels out of the equation, so the 0.04 kg value does not affect the result. The maximum speed is most nearly 2 m/s, which is choice C.",
+   "images": [
+    {
+     "file": "ap1_u7_74_pq9.png",
+     "rel": "media/ap1_u7_74_pq9.png",
+     "width": 0.19
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-PQ10",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 10,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.70\\linewidth]{media/ap1_u7_74_pq10.png}\n\n\\includegraphics[width=0.49\\linewidth]{media/ap1_u7_74_pq10b.png}\n\nA rope hangs from a tree that is on Earth's surface. Student X holds on to the end of a rope and hangs from rest. Student Y exerts a force onto student X so that student X undergoes simple harmonic motion while hanging onto the rope. Air resistance is considered to be negligible. Graph 1 shows the vertical position of student X as a function of time. Graph 2 shows the speed of student X as a function of the student's vertical position.\n\nWhat is the approximate length of the rope and the mass of the student if the maximum gravitational potential energy of the student-Earth system is 2000 J?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "2.5",
+     "text2": "41"
+    },
+    {
+     "label": "B",
+     "text": "2.5",
+     "text2": "82"
+    },
+    {
+     "label": "C",
+     "text": "3.1",
+     "text2": "41"
+    },
+    {
+     "label": "D",
+     "text": "3.1",
+     "text2": "82"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. To determine the approximate length of the rope, Graph 1 can be used because the period of the oscillation can be determined from this graph.\n\n$T_{p} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$\n\n$\\frac{T_{p}}{2\\pi} = \\sqrt{\\frac{\\ell}{g}}$\n\n$\\frac{T_{p}^{2}}{4\\pi^{2}} = \\frac{\\ell}{g}$\n\n$\\ell = \\frac{gT_{p}^{2}}{4\\pi^{2}} = \\frac{(10\\ \\mathrm{N/kg})(3.5\\ \\mathrm{s})^{2}}{4\\pi^{2}} \\approx 3.1\\ \\mathrm{m}$\n\nThe mass of the student can be determined from using either the maximum gravitational potential energy of the student-Earth system or the maximum kinetic energy of the student. The maximum gravitational potential energy of the student-Earth system is the same value as the total mechanical energy of the system and the maximum kinetic energy of the student at the student's lowest vertical position. When considering the maximum kinetic energy of the system, the mass can be determined as follows.\n\n$K = \\frac{1}{2}mv^{2}$\n\n$2K = mv^{2}$\n\n$m = \\frac{2K}{v^{2}} = \\frac{2(2000\\ \\mathrm{J})}{(7\\ \\mathrm{m/s})^{2}} \\approx 82\\ \\mathrm{kg}$\n\nWhen considering the maximum gravitational potential energy of the system, the mass can be determined as follows.\n\n$\\Delta U_{g} = mg\\Delta y$\n\n$m = \\frac{\\Delta U_{g}}{g\\Delta y} = \\frac{2000\\ \\mathrm{J}}{(9.8\\ \\mathrm{N/kg})(2.5\\ \\mathrm{m})} \\approx 82\\ \\mathrm{kg}$\n\nA rope of length 3.1 m and a student of mass 82 kg is choice D.",
+   "images": [
+    {
+     "file": "ap1_u7_74_pq10.png",
+     "rel": "media/ap1_u7_74_pq10.png",
+     "width": 0.7
+    },
+    {
+     "file": "ap1_u7_74_pq10b.png",
+     "rel": "media/ap1_u7_74_pq10b.png",
+     "width": 0.49
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "choice_layout": "table",
+   "table_headers": [
+    "Length of Rope (m)",
+    "Mass of Student (kg)"
+   ]
+  },
+  {
+   "id": "AP1-U7-7.4-PQ11",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 11,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u7_74_pq11.png}\n\nA block on a horizontal surface is attached to a horizontal spring of negligible mass. The other end of the spring is attached to a wall, and there is negligible friction between the block and the horizontal surface. The block-spring system is then placed into simple harmonic motion. The figure shows a graph of the velocity of the block as a function of time.\n\nAt which of the following times does the block-spring system have maximum spring potential energy?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "1.5 s"
+    },
+    {
+     "label": "B",
+     "text": "2.0 s"
+    },
+    {
+     "label": "C",
+     "text": "3.5 s"
+    },
+    {
+     "label": "D",
+     "text": "4.5 s"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The block-spring system will have maximum spring potential energy when the block has minimal kinetic energy. The block has minimal kinetic energy when the block has a speed of zero. This is the only option given that corresponds to the block having a speed of zero.",
+   "images": [
+    {
+     "file": "ap1_u7_74_pq11.png",
+     "rel": "media/ap1_u7_74_pq11.png",
+     "width": 0.43
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-PQ12",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 12,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u7_74_pq12.png}\n\nA block of mass 0.3 kg on a horizontal surface is attached to a horizontal spring of negligible mass. The other end of the spring is attached to a wall, and there is negligible friction between the block and the horizontal surface. The block-spring system is released from rest and undergoes simple harmonic motion. The graph shows the horizontal position of the block as a function of time.\n\nHow could the student estimate the total mechanical energy of the system by using the graph and the known information about the system?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Determine the slope of the curve between 0.0 s and 1.0 s. This value represents the average speed of the block between these instants in time. Then use $K = \\frac{1}{2}mv^{2}$."
+    },
+    {
+     "label": "B",
+     "text": "Determine the slope of the curve between 0.2 s and 0.8 s. This value represents the average speed of the block between these instants in time. Then use $K = \\frac{1}{2}mv^{2}$."
+    },
+    {
+     "label": "C",
+     "text": "Determine the slope of the curve between 0.4 s and 0.6 s. This value represents the average speed of the block between these instants in time. Then use $K = \\frac{1}{2}mv^{2}$."
+    },
+    {
+     "label": "D",
+     "text": "Determine the slope of the curve between 0.45 s and 0.55 s. This value represents the average speed of the block between these instants in time. Then use $K = \\frac{1}{2}mv^{2}$."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The slope of a position versus time graph represents the average velocity of an object between the two instants in time. This answer is the best answer because it uses the smallest time interval to determine the average velocity of the block near 0.5 s when the block is at its greatest speed.",
+   "images": [
+    {
+     "file": "ap1_u7_74_pq12.png",
+     "rel": "media/ap1_u7_74_pq12.png",
+     "width": 0.49
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-PQ13",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 13,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u7_74_pq13.png}\n\nOne end of a string is attached to an object of mass 0.5 kg, and the other end of the string is secured so that the object is at rest as it hangs from the string 1.5 m above the ground, as shown in the figure. The object is then pulled to an unknown height above the ground. The object is then released from rest. The speed of the pendulum at the position shown in the figure is 2.0 m/s when it undergoes simple harmonic motion.\n\nWhat is the approximate change in the gravitational potential energy of the pendulum-Earth system from the pendulum's maximum height to the position where its speed is 2.0 m/s?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "1.0 J"
+    },
+    {
+     "label": "B",
+     "text": "2.0 J"
+    },
+    {
+     "label": "C",
+     "text": "7.5 J"
+    },
+    {
+     "label": "D",
+     "text": "8.5 J"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The change in the gravitational potential energy of the pendulum-Earth system is equal to the maximum kinetic energy of the pendulum when it undergoes simple harmonic motion.\n\n$K = \\frac{1}{2}mv^{2}$\n\n$K = \\frac{1}{2}(0.5\\ \\mathrm{kg})(2.0\\ \\mathrm{m/s})^{2}$\n\n$K = 1.0\\ \\mathrm{J}$",
+   "images": [
+    {
+     "file": "ap1_u7_74_pq13.png",
+     "rel": "media/ap1_u7_74_pq13.png",
+     "width": 0.36
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-PQ14",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 14,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u7_74_pq14.png}\n\nOne end of a string is attached to an object of mass $M$, and the other end of the string is secured so that the object is at rest as it hangs from the string. When the object is raised to a height above its lowest point and released from rest, the object undergoes simple harmonic motion. Three possible positions of the pendulum, X, Y, and Z, are shown in the figure. Which of the following claims is correct regarding the mechanical energy of the pendulum?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The magnitude of the change in gravitational potential energy from point X to point Y is the same as from point Y to point Z."
+    },
+    {
+     "label": "B",
+     "text": "The pendulum has half of its maximum speed whenever it is at a vertical position that is halfway between point X and point Y."
+    },
+    {
+     "label": "C",
+     "text": "A pendulum with twice the mass will have twice the speed at the lowest point along the pendulum's arc when compared to the pendulum that is shown in the figure."
+    },
+    {
+     "label": "D",
+     "text": "A pendulum that is released at an angular amplitude that is twice what is shown in the figure will have the same total mechanical energy as the pendulum shown in the figure."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The change in gravitational potential energy of the pendulum can be calculated by using the appropriate equation, $\\Delta U_{g} = mg\\Delta y$. The change in vertical position from point X to point Y is the same change in vertical position from point Y to point Z. Therefore the magnitude of the change in gravitational potential energy is the same from point X to point Y and from point Y to point Z.",
+   "images": [
+    {
+     "file": "ap1_u7_74_pq14.png",
+     "rel": "media/ap1_u7_74_pq14.png",
+     "width": 0.33
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-PQ15",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 15,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u7_74_pq15.png}\n\nA block of mass 0.4 kg on a horizontal surface is attached to a horizontal spring of negligible mass and unknown spring constant. The other end of the spring is attached to a wall, and there is negligible friction between the block and the horizontal surface. When the spring is unstretched, the block is located at $x = 0\\ \\mathrm{m}$. The block is then pulled to $x = 0.2\\ \\mathrm{m}$ and released from rest so that the block-spring system oscillates between $x = -0.2\\ \\mathrm{m}$ and $x = 0.2\\ \\mathrm{m}$. The block-spring system undergoes 5 oscillations in 8 s.\n\nHow could a student determine the change in spring potential energy of the system from $x = 0.2\\ \\mathrm{m}$ to $x = 0.1\\ \\mathrm{m}$ by using the diagram and the known information?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "By dividing 5 oscillations by 8 s to determine the period of the system, using $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$ to determine the spring constant of the spring, using $U_{s} = \\frac{1}{2}kx^{2}$ to determine the spring potential energy at $x = 0.2\\ \\mathrm{m}$ and $x = 0.1\\ \\mathrm{m}$, and determining the magnitude of the difference of these two values."
+    },
+    {
+     "label": "B",
+     "text": "By dividing 5 oscillations by 8 s to determine the period of the system, using $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$ to determine the spring constant of the spring, using $U_{s} = \\frac{1}{2}kx^{2}$ to determine the spring potential energy at $x = 0.2\\ \\mathrm{m}$ and $x = 0.1\\ \\mathrm{m}$, and determining the sum of these two values."
+    },
+    {
+     "label": "C",
+     "text": "By dividing 8 s by 5 oscillations to determine the period of the system, using $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$ to determine the spring constant of the spring, using $U_{s} = \\frac{1}{2}kx^{2}$ to determine the spring potential energy at $x = 0.2\\ \\mathrm{m}$ and $x = 0.1\\ \\mathrm{m}$, and determining the magnitude of the difference of these two values."
+    },
+    {
+     "label": "D",
+     "text": "By dividing 8 s by 5 oscillations to determine the period of the system, using $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$ to determine the spring constant of the spring, using $U_{s} = \\frac{1}{2}kx^{2}$ to determine the spring potential energy at $x = 0.2\\ \\mathrm{m}$ and $x = 0.1\\ \\mathrm{m}$, and determining the sum of these two values."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. This procedure correctly determines the period of oscillation for the block-spring system, and it uses the correct procedure to determine the spring potential energy at both locations. The difference in the spring potential energy at both locations is equal to the change in the spring potential energy of the system between the two locations.",
+   "images": [
+    {
+     "file": "ap1_u7_74_pq15.png",
+     "rel": "media/ap1_u7_74_pq15.png",
+     "width": 0.55
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U7-7.4-PQ16",
+   "unit": 7,
+   "unit_title": "Oscillations",
+   "topic": "7.4",
+   "topic_title": "Energy of Simple Harmonic Oscillators",
+   "number": 16,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u7_74_pq16.png}\n\nThe graph above represents the potential energy $U$ as a function of displacement $x$ for an object on the end of a spring oscillating in simple harmonic motion with amplitude $x_{0}$. Which of the following graphs represents the kinetic energy $K$ of the object as a function of displacement $x$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u7_74_pq16a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u7_74_pq16b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u7_74_pq16c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u7_74_pq16d.png}"
+    },
+    {
+     "label": "E",
+     "text": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u7_74_pq16e.png}"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. For a block on a spring the total mechanical energy is constant, and the potential energy of the system is $U = \\frac{1}{2}kx^{2}$. With amplitude $x_{0}$ the total mechanical energy is therefore $E = \\frac{1}{2}kx_{0}^{2} = U_{0}$, so the kinetic energy is\n\n$K = E - U = \\frac{1}{2}kx_{0}^{2} - \\frac{1}{2}kx^{2} = \\frac{1}{2}k(x_{0}^{2} - x^{2})$\n\nAt $x = 0$ the kinetic energy is a maximum, $K = U_{0}$, because the block moves fastest as it passes the equilibrium position. At $x = \\pm x_{0}$ the kinetic energy is zero, because the block is momentarily at rest at the turning points. The graph of $K$ as a function of $x$ is therefore an inverted parabola, symmetric about $x = 0$, whose maximum value $U_{0}$ occurs at the origin. Choice D shows exactly this shape; choice A repeats the potential energy curve, choices B and E rise linearly (V-shaped) away from the origin, and choice C is a constant.",
+   "images": [
+    {
+     "file": "ap1_u7_74_pq16.png",
+     "rel": "media/ap1_u7_74_pq16.png",
+     "width": 0.27
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
   }
  ]
 }

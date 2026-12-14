@@ -54,7 +54,7 @@ _FONTS_XE = r"""\usepackage{fontspec}
 \IfFontExistsTF{Times New Roman}{%
   \setmathfont{Times New Roman}[range=up/{latin,Latin,greek,Greek,num}]%
   \setmathfont{Times New Roman Italic}[range=it/{latin,Latin,greek,Greek}]%
-  \setmathfont{Times New Roman}[range={"0028-"0029,"002B-"002F,"003A-"003E,"005B,"005D,"007C,"2212}]%
+  \setmathfont{Times New Roman}[range={"002B-"002F,"003A-"003E,"2212}]%
 }{}
 """
 

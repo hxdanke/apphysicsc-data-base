@@ -1,0 +1,736 @@
+{
+  "course": "ap1",
+  "topic": "7.2",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice7.2",
+    "title": "AP Physics 1 — MCQ Practice 7.2 (Scoring Guide)",
+    "file": "508d6f92-b866-4598-ab8d-cab6affd2c01_aa18b540-d14d-4541-bbc2-1e4ac8a9231b_SG_MCQPractice7.2-20261209-074909-fa12b0da-8bc4-46ea-a038-19aeb286d264.pdf",
+    "pages": 18
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "A block attached to the lower end of a vertical spring oscillates up and down. If the spring obeys Hooke’s law, the period of oscillation depends on which of the following?\n\nI. Mass of the block\n\nII. Amplitude of the oscillation\n\nIII. Force constant of the spring",
+      "choices": [
+        {
+          "label": "A",
+          "text": "I only"
+        },
+        {
+          "label": "B",
+          "text": "II only"
+        },
+        {
+          "label": "C",
+          "text": "III only"
+        },
+        {
+          "label": "D",
+          "text": "I and II"
+        },
+        {
+          "label": "E",
+          "text": "I and III"
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. For a block on a vertical spring that obeys Hooke’s law, the period of oscillation is $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$, where $m$ is the mass of the block and $k$ is the force constant of the spring. The mass appears in the numerator and the force constant in the denominator, so the period depends on both of them (statements I and III). The amplitude is not in this expression at all: a larger amplitude means a larger maximum displacement and a proportionally larger maximum speed, so the time for one oscillation is unchanged (statement II is wrong)."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "An object of mass $m$ attached to a spring with constant $k$ oscillates with amplitude $A$. Assuming air resistance and the mass of the spring to be negligible, which of the following changes alone would cause the period of this oscillation to increase?\n\nI. Increasing $m$\n\nII. Increasing $A$\n\nIII. Using a spring with greater $k$",
+      "choices": [
+        {
+          "label": "A",
+          "text": "I only"
+        },
+        {
+          "label": "B",
+          "text": "II only"
+        },
+        {
+          "label": "C",
+          "text": "I or III only"
+        },
+        {
+          "label": "D",
+          "text": "II or III only"
+        },
+        {
+          "label": "E",
+          "text": "I, II or III"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The period of an object on a spring is $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$. Increasing $m$ (statement I) increases the period, because the mass sits in the numerator of the square root. Increasing the amplitude $A$ (statement II) leaves the period unchanged, because the amplitude does not appear in the equation. Using a spring with a greater $k$ (statement III) decreases the period, because the spring constant sits in the denominator. Therefore only statement I makes the period increase."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "A pendulum consisting of a sphere suspended from a light string is oscillating with a small angle with respect to the vertical. The sphere is then replaced with a new sphere of the same size but greater density and is set into oscillation with the same angle. How do the period, maximum kinetic energy, and maximum acceleration of the new pendulum compare to those of the original pendulum?",
+      "choice_layout": "table",
+      "table_headers": [
+        "Period",
+        "Maximum Kinetic Energy",
+        "Maximum Acceleration"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Larger",
+          "text2": "Larger",
+          "text3": "Smaller"
+        },
+        {
+          "label": "B",
+          "text": "Smaller",
+          "text2": "Larger",
+          "text3": "Smaller"
+        },
+        {
+          "label": "C",
+          "text": "The same",
+          "text2": "The same",
+          "text3": "The same"
+        },
+        {
+          "label": "D",
+          "text": "The same",
+          "text2": "Larger",
+          "text3": "The same"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. For a pendulum swinging through a small angle, $T_{p} = 2\\pi\\sqrt{\\frac{l}{g}}$, so the period depends only on the length of the string and on the gravitational field strength. The new sphere has the same size, so the length of the pendulum is unchanged, and the period is the same.\n\nThe new sphere of the same size but greater density has a greater mass. Released from the same angle $\\theta$, it falls through the same vertical distance $h = l(1-\\cos\\theta)$ and reaches the same maximum speed $v_{\\mathrm{max}} = \\sqrt{2gh}$ at the lowest point. Its maximum kinetic energy is $K_{\\mathrm{max}} = \\frac{1}{2}mv_{\\mathrm{max}}^{2}$, which grows with $m$, so the maximum kinetic energy is larger.\n\nThe maximum acceleration occurs at the maximum angular displacement, where the tangential component of the gravitational force is $mg\\sin\\theta$ and $a_{\\mathrm{max}} = g\\sin\\theta$. The mass cancels, so the maximum acceleration is the same."
+    },
+    {
+      "number": 4,
+      "page": 2,
+      "stem": "A simple pendulum and a mass hanging on a spring both have a period of 1 s when set into small oscillatory motion on Earth. They are taken to Planet X, which has the same diameter as Earth but twice the mass. Which of the following statements is true about the periods of the two objects on Planet X compared to their periods on Earth?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Both are shorter."
+        },
+        {
+          "label": "B",
+          "text": "Both are the same."
+        },
+        {
+          "label": "C",
+          "text": "Both are longer."
+        },
+        {
+          "label": "D",
+          "text": "The period of the mass on the spring is shorter; that of the pendulum is the same."
+        },
+        {
+          "label": "E",
+          "text": "The period of the pendulum is shorter; that of the mass on the spring is the same."
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. The gravitational field strength at the surface of a planet is $g = \\frac{GM}{R^{2}}$. Planet X has the same diameter as Earth, so $R$ is unchanged, but its mass is twice as large, so $g_{X} = \\frac{G(2M)}{R^{2}} = 2g$.\n\nThe period of a simple pendulum is $T_{p} = 2\\pi\\sqrt{\\frac{l}{g}}$. The gravitational field strength is in the denominator, so the larger value of $g$ on Planet X gives a shorter period.\n\nThe period of a mass on a spring is $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$. This expression contains no gravitational field strength, so the period of the mass on the spring is the same on Planet X as it is on Earth."
+    },
+    {
+      "number": 5,
+      "page": 3,
+      "stem": "A simple pendulum consisting of a small object of mass $m$ attached to a string of length $l$ has a period $T$. A pendulum with which of the following combinations of object mass and string length will also have period $T$?",
+      "choice_layout": "table",
+      "table_headers": [
+        "Object Mass",
+        "String Length"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$m/2$",
+          "text2": "$l$"
+        },
+        {
+          "label": "B",
+          "text": "$m$",
+          "text2": "$l/4$"
+        },
+        {
+          "label": "C",
+          "text": "$\\sqrt{2}m$",
+          "text2": "$l/\\sqrt{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$2m$",
+          "text2": "$4l$"
+        },
+        {
+          "label": "E",
+          "text": "$4m$",
+          "text2": "$2l$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The period of a simple pendulum is $T_{p} = 2\\pi\\sqrt{\\frac{l}{g}}$. The mass of the object does not appear in this expression, so the period depends on the length of the string only: two pendulums with the same length have the same period whatever their masses are.\n\nOnly choice A keeps the string length at $l$, so its period is $T$ even though the mass is $m/2$. Every other choice changes the length, and therefore the period: choice B gives $T_{p} = 2\\pi\\sqrt{\\frac{l/4}{g}} = \\frac{1}{2}\\left(2\\pi\\sqrt{\\frac{l}{g}}\\right)$, choice C gives $2\\pi\\sqrt{\\frac{l/\\sqrt{2}}{g}}$, choice D gives $2\\pi\\sqrt{\\frac{4l}{g}} = 2\\left(2\\pi\\sqrt{\\frac{l}{g}}\\right)$ and choice E gives $2\\pi\\sqrt{\\frac{2l}{g}} = \\sqrt{2}\\left(2\\pi\\sqrt{\\frac{l}{g}}\\right)$."
+    },
+    {
+      "number": 6,
+      "page": 3,
+      "stem": "A simple pendulum is used to determine the acceleration due to gravity at the surface of a planet. The pendulum has a length of 2 m and its period is measured to be 2 s. The value of $g$ obtained in this investigation is most nearly",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$1\\ \\mathrm{m/s}^{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$2\\ \\mathrm{m/s}^{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$5\\ \\mathrm{m/s}^{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$10\\ \\mathrm{m/s}^{2}$"
+        },
+        {
+          "label": "E",
+          "text": "$20\\ \\mathrm{m/s}^{2}$"
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. The period of a simple pendulum is $T_{p} = 2\\pi\\sqrt{\\frac{l}{g}}$. Squaring both sides gives $T_{p}^{2} = \\frac{4\\pi^{2}l}{g}$, so $g = \\frac{4\\pi^{2}l}{T_{p}^{2}}$. Substituting $l = 2\\ \\mathrm{m}$ and $T_{p} = 2\\ \\mathrm{s}$,\n\n$g = \\frac{4\\pi^{2}(2\\ \\mathrm{m})}{(2\\ \\mathrm{s})^{2}} = \\frac{8\\pi^{2}}{4}\\ \\mathrm{m/s^{2}} \\approx 19.7\\ \\mathrm{m/s^{2}}$\n\nwhich is most nearly $20\\ \\mathrm{m/s^{2}}$."
+    },
+    {
+      "number": 7,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u7_72_pq7.png}\n\nA sphere of mass $m_{1}$, which is attached to a spring, is displaced downward from its equilibrium position as shown above left and released from rest. A sphere of mass $m_{2}$, which is suspended from a string of length $l$ is displaced to the right as shown above right and released from rest so that it swings as a simple pendulum with small amplitude. Assume that both spheres undergo simple harmonic motion.\n\nIf both spheres have the same period of oscillation, which of the following is an expression for the spring constant?",
+      "images": [
+        {
+          "file": "ap1_u7_72_pq7.png",
+          "rel": "media/ap1_u7_72_pq7.png",
+          "width": 0.85
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$l/(m_{1}g)$"
+        },
+        {
+          "label": "B",
+          "text": "$g/(m_{2}l)$"
+        },
+        {
+          "label": "C",
+          "text": "$m_{1}l/g$"
+        },
+        {
+          "label": "D",
+          "text": "$m_{2}g/l$"
+        },
+        {
+          "label": "E",
+          "text": "$m_{1}g/l$"
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. The period of the sphere hanging on the spring is $T_{s} = 2\\pi\\sqrt{\\frac{m_{1}}{k}}$, and the period of the sphere swinging as a pendulum is $T_{p} = 2\\pi\\sqrt{\\frac{l}{g}}$. Setting the two periods equal,\n\n$2\\pi\\sqrt{\\frac{m_{1}}{k}} = 2\\pi\\sqrt{\\frac{l}{g}}$\n\nSquaring both sides and cancelling $4\\pi^{2}$,\n\n$\\frac{m_{1}}{k} = \\frac{l}{g}$\n\nand solving for the spring constant gives\n\n$k = \\frac{m_{1}g}{l}$"
+    },
+    {
+      "number": 8,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.57\\linewidth]{media/ap1_u7_72_pq8.png}\n\nIn an experiment, one end of a string is attached to an object of mass $M$, and the other end of the string is secured so that the object is at rest as it hangs from the string. When the object is raised to a height above its lowest point, the object undergoes simple harmonic motion. Data collected from the experiment is graphed and linearized, as shown. What information from the graph can be used to determine the acceleration due to gravity for an object that is released from rest near Earth’s surface and allowed to fall to the ground?",
+      "images": [
+        {
+          "file": "ap1_u7_72_pq8.png",
+          "rel": "media/ap1_u7_72_pq8.png",
+          "width": 0.57
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The slope of the graph represents $\\frac{1}{\\sqrt{g}}$."
+        },
+        {
+          "label": "B",
+          "text": "The slope of the graph represents the quantity $\\frac{2\\pi}{\\sqrt{g}}$."
+        },
+        {
+          "label": "C",
+          "text": "The slope of the graph represents the quantity $\\frac{4\\pi^{2}}{g}$."
+        },
+        {
+          "label": "D",
+          "text": "The graph cannot be used to determine the acceleration due to gravity for an object that is released from rest and allowed to fall to the ground."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The equation that is related to the graph is the equation for the period of an oscillating pendulum, $T_{p} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$. However, the data collected from the experiment is linearized, so the equation should have the form of $y = mx + b$. Therefore, the equation for the period of a pendulum must be linearized as follows:\n\n$T_{p} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$\n\n$T_{p}^{2} = 4\\pi^{2}\\frac{\\ell}{g}$\n\n$T_{p}^{2} = \\frac{4\\pi^{2}}{g}\\ell + 0$\n\nTherefore, the slope of the graph must be equal to the quantity $\\frac{4\\pi^{2}}{g}$."
+    },
+    {
+      "number": 9,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.62\\linewidth]{media/ap1_u7_72_pq9.png}\n\nA student sets an object attached to a spring into oscillatory motion and uses a position sensor to record the displacement of the object from equilibrium as a function of time. A portion of the recorded data is shown in the figure above.\n\nThe frequency of oscillation is most nearly",
+      "images": [
+        {
+          "file": "ap1_u7_72_pq9.png",
+          "rel": "media/ap1_u7_72_pq9.png",
+          "width": 0.62
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.5 Hz"
+        },
+        {
+          "label": "B",
+          "text": "0.7 Hz"
+        },
+        {
+          "label": "C",
+          "text": "1.4 Hz"
+        },
+        {
+          "label": "D",
+          "text": "2.0 Hz"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. One complete oscillation takes the object from one maximum displacement back to the next maximum displacement in the same direction. On the graph the displacement is a maximum (about 4 cm) at $t \\approx 0.2$ s and again at $t \\approx 0.7$ s, so the period is $T \\approx 0.7\\ \\mathrm{s} - 0.2\\ \\mathrm{s} = 0.5\\ \\mathrm{s}$.\n\nThe frequency is\n\n$f = \\frac{1}{T} = \\frac{1}{0.5\\ \\mathrm{s}} = 2.0\\ \\mathrm{Hz}$"
+    },
+    {
+      "number": 10,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.66\\linewidth]{media/ap1_u7_72_pq10.png}\n\nA student sets an object attached to a spring into oscillatory motion and uses a motion detector to record the velocity of the object as a function of time. A portion of the recorded data is shown in the figure above.\n\nThe frequency of oscillation is most nearly",
+      "images": [
+        {
+          "file": "ap1_u7_72_pq10.png",
+          "rel": "media/ap1_u7_72_pq10.png",
+          "width": 0.66
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.63 Hz"
+        },
+        {
+          "label": "B",
+          "text": "0.80 Hz"
+        },
+        {
+          "label": "C",
+          "text": "1.25 Hz"
+        },
+        {
+          "label": "D",
+          "text": "1.60 Hz"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The velocity completes one full cycle in the time between two successive maxima (about 10 cm/s). On the graph the velocity is a maximum at $t \\approx 0.17$ s and again at $t \\approx 0.80$ s, so the period is $T \\approx 0.80\\ \\mathrm{s} - 0.17\\ \\mathrm{s} \\approx 0.63\\ \\mathrm{s}$.\n\nThe frequency is\n\n$f = \\frac{1}{T} = \\frac{1}{0.63\\ \\mathrm{s}} \\approx 1.6\\ \\mathrm{Hz}$"
+    },
+    {
+      "number": 11,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u7_72_pq11.png}\n\nA group of students must study the oscillatory motion of a pendulum. One end of a light string is attached to the ceiling, and the other end of the string is attached to a mass hanger so that small disks of various masses may be stacked on the hanger, as shown in the figure.\n\nStudents are provided with data in which an experiment was conducted to determine the relationship between the length of the pendulum and the period of oscillation. The data include a pendulum of length 0.5 m, for which it took 81 s for the pendulum bob to oscillate 10 times. However, the experiment was conducted at a location that is not near Earth’s surface. The gravitational field strength where the experiment was conducted is most nearly",
+      "images": [
+        {
+          "file": "ap1_u7_72_pq11.png",
+          "rel": "media/ap1_u7_72_pq11.png",
+          "width": 0.38
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.003 N/kg"
+        },
+        {
+          "label": "B",
+          "text": "0.024 N/kg"
+        },
+        {
+          "label": "C",
+          "text": "0.30 N/kg"
+        },
+        {
+          "label": "D",
+          "text": "2.40 N/kg"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The equation for the period of a pendulum can be used to make the determination.\n\n$T_{p} = 2\\pi\\sqrt{\\frac{l}{g}}$\n\n$\\frac{T_{p}}{2\\pi} = \\sqrt{\\frac{l}{g}}$\n\n$\\frac{T_{p}^{2}}{4\\pi^{2}} = \\frac{l}{g}$\n\n$\\frac{4\\pi^{2}}{T_{p}^{2}} = \\frac{g}{l}$\n\n$g = \\frac{4\\pi^{2}l}{T_{p}^{2}}$\n\nThe total time of 81 s must be divided by 10 in order to get the time it takes for the pendulum to make one oscillation.\n\n$g = \\frac{4\\pi^{2}l}{T_{p}^{2}}$\n\n$g = \\frac{4(0.5)\\pi^{2}}{(8.1)^{2}}$\n\n$g \\approx 0.30\\ \\mathrm{N/kg}$"
+    },
+    {
+      "number": 12,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u7_72_pq11.png}\n\nA group of students must study the oscillatory motion of a pendulum. One end of a light string is attached to the ceiling, and the other end of the string is attached to a mass hanger so that small disks of various masses may be stacked on the hanger, as shown in the figure.\n\n\\includegraphics[width=0.35\\linewidth]{media/ap1_u7_72_pq12.png}\n\nThe students perform four experiments, as described.\n\nExperiment 1: Determine the relationship between the mass of the pendulum and the period of oscillation.\n\nExperiment 2: Determine the relationship between the displacement of the pendulum and the period of oscillation.\n\nExperiment 3: Determine the relationship between the period of oscillation and the length of the pendulum.\n\nExperiment 4: Determine the relationship between the vertical release height of the hanger-disk system and its speed at the lowest point of its arc.\n\nThe students collect data to create the graph that is shown, but the horizontal and vertical axes are not labeled. Which experiments could be represented by the graph?",
+      "images": [
+        {
+          "file": "ap1_u7_72_pq11.png",
+          "rel": "media/ap1_u7_72_pq11.png",
+          "width": 0.38
+        },
+        {
+          "file": "ap1_u7_72_pq12.png",
+          "rel": "media/ap1_u7_72_pq12.png",
+          "width": 0.35
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Experiment 1 and Experiment 2"
+        },
+        {
+          "label": "B",
+          "text": "Experiment 1 and Experiment 3"
+        },
+        {
+          "label": "C",
+          "text": "Experiment 2 and Experiment 3"
+        },
+        {
+          "label": "D",
+          "text": "Experiment 3 and Experiment 4"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. For Experiment 3, the following equation for the period of a pendulum should be considered.\n\n$T_{p} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$\n\nThe relationship between the period of oscillation and the length of the pendulum would produce the square root relationship that is shown in the graph.\n\nFor Experiment 4, the conservation of energy should be considered.\n\n$E_{0} = E_{f}$\n\n$U_{g0} + U_{s0} + K_{0} + W_{\\mathrm{External}} = U_{gf} + U_{sf} + K_{f}$\n\n$U_{s0} = K_{f}$\n\n$mgy_{0} = \\frac{1}{2}mv_{f}^{2}$\n\n$gy_{0} = \\frac{1}{2}v_{f}^{2}$\n\n$v_{f} = \\sqrt{2gy_{0}}$\n\nThe relationship between the vertical release height of the hanger-disk system and its speed at the lowest point of its arc would produce the square root relationship that is shown in the graph."
+    },
+    {
+      "number": 13,
+      "page": 9,
+      "stem": "A group of students must study the oscillatory motion of a pendulum. One end of a light string is attached to the ceiling, and the other end of the string is attached to a mass hanger so that small disks of various masses may be stacked on the hanger, as shown in the figure.\n\nThe students want to determine how the length of the pendulum affects the period of the pendulum. Which of the following procedures should the students use to conduct the experiment?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Measure the length of the string with a meterstick. Place two disks on the hanger. Raise the hanger-disk system to a vertical position above its lowest point. Release the system from rest. Use a stopwatch to determine how long it takes the system to make ten oscillations. Repeat the experiment for different vertical heights."
+        },
+        {
+          "label": "B",
+          "text": "Measure the length of the string with a meterstick. Place two disks on the hanger. Raise the hanger-disk system to a vertical position above its lowest point. Release the system from rest. Use a stopwatch to determine how long it takes the system to make ten oscillations. Repeat the experiment for different string lengths."
+        },
+        {
+          "label": "C",
+          "text": "Measure the length of the string with a meterstick. Place two disks on the hanger. Raise the hanger-disk system to a vertical position above its lowest point. Release the system from rest. Use a stopwatch to determine how long it takes the system to make ten oscillations. Repeat the experiment for different vertical heights and string lengths."
+        },
+        {
+          "label": "D",
+          "text": "Measure the length of the string with a meterstick. Place two disks on the hanger. Raise the hanger-disk system to a vertical position above its lowest point. Release the system from rest. Use a stopwatch to determine how long it takes the system to make ten oscillations. Repeat the experiment for different string lengths and number of disks attached to the hanger."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. By changing the length of the string and keeping all other quantities constant within this experiment, the procedure tests the relationship between the length of the string and the period of oscillation. The period of a simple pendulum is $T_{p} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$, so the length $\\ell$ is the independent variable that has to be varied; varying the release height changes the amplitude and varying the number of disks changes the bob mass, and neither of those appears in the expression for the period."
+    },
+    {
+      "number": 14,
+      "page": 10,
+      "stem": "One end of a string is attached to an object of mass $M$, and the other end of the string is secured so that the object is at rest as it hangs from the string. When the object is raised to a height above its lowest point and released from rest, the object undergoes simple harmonic motion with a frequency $f_{0}$. In a second scenario, the length of the string is cut in half before the object undergoes simple harmonic motion again. What is the new frequency of oscillation of the object in terms of $f_{0}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{1}{2}f_{0}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{1}{\\sqrt{2}}f_{0}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\sqrt{2}f_{0}$"
+        },
+        {
+          "label": "D",
+          "text": "$2f_{0}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The new frequency of oscillation can be expressed in terms of the original frequency of oscillation.\n\n$T_{p} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$\n\n$f_{p} = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{\\ell}}$\n\nOriginal scenario: $f_{0} = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{\\ell}}$. New scenario, with the string shortened to $\\frac{\\ell}{2}$:\n\n$f_{\\mathrm{new}} = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{\\ell/2}} = \\frac{1}{2\\pi}\\sqrt{\\frac{2g}{\\ell}}$\n\n$f_{\\mathrm{new}} = \\sqrt{2}\\,\\frac{1}{2\\pi}\\sqrt{\\frac{g}{\\ell}}$\n\n$f_{\\mathrm{new}} = \\sqrt{2}f_{0}$"
+    },
+    {
+      "number": 15,
+      "page": 10,
+      "stem": "Two systems are in oscillation: a simple pendulum swinging back and forth through a very small angle and a block oscillating on a spring. The block-spring system takes twice as much time as the pendulum to complete one oscillation. Which of the following changes could make the two systems oscillate with the same period?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Increasing the mass of the pendulum bob"
+        },
+        {
+          "label": "B",
+          "text": "Increasing the angle through which the pendulum swings by a small amount"
+        },
+        {
+          "label": "C",
+          "text": "Decreasing the mass of both the block and the pendulum bob"
+        },
+        {
+          "label": "D",
+          "text": "Shortening the pendulum"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The period of a simple pendulum is $T_{p} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$, which does not contain the mass of the bob, and the period of a block on a spring is $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$. Because the block-spring system takes twice as long per oscillation, $T_{s} = 2T_{p}$, so the spring period has to be reduced while the pendulum period is left alone.\n\nIncreasing the mass of the bob (A) leaves $T_{p}$ unchanged, and at small angles the size of the swing (B) does not change the period either, so neither of those brings the two periods together. Shortening the pendulum (D) makes $T_{p}$ smaller, which moves the two periods further apart. Decreasing the mass of the block lowers $T_{s}$, and decreasing the mass of the pendulum bob leaves $T_{p}$ unchanged, so the two systems can be made to oscillate with the same period."
+    },
+    {
+      "number": 16,
+      "page": 11,
+      "stem": "\\includegraphics[width=0.52\\linewidth]{media/ap1_u7_72_pq16.png}\n\nA student attaches a block to a vertical spring of unknown spring constant $k_{0}$ so that the block-spring system will oscillate if the block-spring system is released from rest at a vertical position that is not the system’s equilibrium position. The student varies the object’s mass and uses a stopwatch to determine the time it takes the object to make one oscillation. The student creates the graph that is shown. The slope of the line of best fit is equal to which of the following quantities?",
+      "images": [
+        {
+          "file": "ap1_u7_72_pq16.png",
+          "rel": "media/ap1_u7_72_pq16.png",
+          "width": 0.52
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$2\\pi k_{0}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{2\\pi}{k_{0}}$"
+        },
+        {
+          "label": "C",
+          "text": "$2\\pi\\sqrt{k_{0}}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{2\\pi}{\\sqrt{k_{0}}}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The equation for the period of a mass on a spring is $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$. Since the square root of the mass is graphed on the horizontal axis, the data must be linearized. Thus $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$ must be rewritten in the form of $y = mx + b$ as follows:\n\n$T_{s} = 2\\pi\\sqrt{\\frac{m}{k_{0}}}$\n\n$T_{s} = \\frac{2\\pi}{\\sqrt{k_{0}}}\\sqrt{m} + 0$\n\nThe graphed quantity $\\sqrt{m}$ is multiplied by $\\frac{2\\pi}{\\sqrt{k_{0}}}$, so that factor is the slope of the line of best fit."
+    },
+    {
+      "number": 17,
+      "page": 12,
+      "stem": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u7_72_pq17.png}\n\nThree different experiments are conducted that pertain to the oscillatory motion of a pendulum. For each experiment, the length of the pendulum and the mass of the pendulum are indicated. In all experiments, the pendulum is released from the same angle with respect to the vertical.\n\nThe pendulum from Experiment 1 has been experimentally determined to have a period of $T_{0}$ when released from an angle $\\theta_{0}$. The pendulum is then attached to the ceiling of an elevator that travels upward. The pendulum is released from rest at an angle $\\theta_{0}$ at $t = 0$ s. From $t = 0$ s to $t = 10$ s, the elevator travels with a constant speed. From $t = 10$ s to $t = 20$ s, the elevator decreases its speed with a constant acceleration. From $t = 20$ s to $t = 30$ s, the elevator remains at rest. Which of the following graphs represents the period of the pendulum as a function of time?",
+      "images": [
+        {
+          "file": "ap1_u7_72_pq17.png",
+          "rel": "media/ap1_u7_72_pq17.png",
+          "width": 0.23
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u7_72_pq17a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u7_72_pq17b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u7_72_pq17c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u7_72_pq17d.png}"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The period of a simple pendulum can be described by the equation $T_{p} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$. In this equation, $g$ does not represent the gravitational field strength, but it does represent the apparent gravitational field strength. In most cases, the apparent gravitational field strength is the same as the true gravitational field strength. However, there are cases where the pendulum’s frame of reference accelerates, which changes the apparent gravitational field strength.\n\nWhen the elevator travels at a constant speed from $t = 0$ s to $t = 10$ s, $g$ is the same as if the elevator were at rest. Therefore, the period of the pendulum is the same as the experimental value of $T_{0}$. However, as the elevator decreases its speed from $t = 10$ s to $t = 20$ s, the apparent gravitational field strength decreases, which increases the period of the pendulum. When the elevator is at rest from $t = 20$ s to $t = 30$ s, $g$ is the same as the true gravitational field strength, which means that the period of the pendulum is the same as the experimental value of $T_{0}$."
+    },
+    {
+      "number": 18,
+      "page": 14,
+      "stem": "\\includegraphics[width=0.58\\linewidth]{media/ap1_u7_72_pq18.png}\n\nA block of mass 0.5 kg on a horizontal surface is attached to a horizontal spring of negligible mass and spring constant 50 N/m. The other end of the spring is attached to a wall, and there is negligible friction between the block and the horizontal surface. When the spring is unstretched, the block is located at $x = 0\\ \\mathrm{m}$. The block is then pulled to $x = 0.5\\ \\mathrm{m}$ and released from rest so that the block-spring system oscillates between $x = -0.5\\ \\mathrm{m}$ and $x = 0.5\\ \\mathrm{m}$, as shown in the figure. Which of the following claims is correct about the block’s period of oscillation?",
+      "images": [
+        {
+          "file": "ap1_u7_72_pq18.png",
+          "rel": "media/ap1_u7_72_pq18.png",
+          "width": 0.58
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The period would increase if the block were released from rest at $x = 0.8\\ \\mathrm{m}$."
+        },
+        {
+          "label": "B",
+          "text": "The period would increase if the block had a mass of 1.2 kg."
+        },
+        {
+          "label": "C",
+          "text": "The period would increase if the spring had a spring constant of 75 N/m."
+        },
+        {
+          "label": "D",
+          "text": "The period would increase if the block-spring system was oriented vertically so that the block-spring system oscillates between $y = -0.5\\ \\mathrm{m}$ and $y = 0.5\\ \\mathrm{m}$, the mass of the block is 0.5 kg, and the spring constant is 50 N/m."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The period for a mass connected by a spring is described by the equation $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$. If the mass of the block is increased, the period of the block is increased.\n\nThe amplitude does not appear in this expression, so releasing the block from $x = 0.8\\ \\mathrm{m}$ (A) leaves the period unchanged. A larger spring constant in the denominator makes the period smaller, so a spring constant of 75 N/m (C) decreases the period. Orienting the same block and spring vertically (D) does not change either $m$ or $k$, so the period stays the same; only the equilibrium position shifts."
+    },
+    {
+      "number": 19,
+      "page": 15,
+      "stem": "\\includegraphics[width=0.20\\linewidth]{media/ap1_u7_72_pq19.png}\n\nA clay ball of mass $2m$ is moving horizontally with speed $v_{0}$ just before colliding with a block of mass $m$, as shown above. The block is suspended from a light string with length $L$. The clay sticks to the block, and the block swings up to a maximum height $h_{0}$ above the block’s initial position (where $h_{0} \\ll L$). The block then oscillates about its lowest position with period $T_{0}$.\n\nIf the experiment is repeated, but the initial speed of the clay ball is $2v_{0}$, the period of oscillation of the block would be most nearly",
+      "images": [
+        {
+          "file": "ap1_u7_72_pq19.png",
+          "rel": "media/ap1_u7_72_pq19.png",
+          "width": 0.2
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$T_{0}/2$"
+        },
+        {
+          "label": "B",
+          "text": "$T_{0}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\sqrt{2}\\,T_{0}$"
+        },
+        {
+          "label": "D",
+          "text": "$2T_{0}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The period of a pendulum is $T_{p} = 2\\pi\\sqrt{\\frac{L}{g}}$. This means that the only factors that affect the period are the length of the pendulum arm and the acceleration due to gravity. The clay having a velocity of twice as much would change the amplitude but not the period."
+    },
+    {
+      "number": 20,
+      "page": 16,
+      "stem": "A student attaches a block to a vertical spring so that the block-spring system will oscillate if the block-spring system is released from rest at a vertical position that is not the system’s equilibrium position. The system oscillates near Earth’s surface. The system is then taken to the Moon’s surface, where the gravitational field strength is nearly $\\frac{1}{6}$ that of the gravitational field strength near Earth’s surface. Which of the following claims is correct about the period of oscillation for the system?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The system has a longer period on Earth than on the Moon."
+        },
+        {
+          "label": "B",
+          "text": "The system has a shorter period on Earth than on the Moon."
+        },
+        {
+          "label": "C",
+          "text": "The system has the same period on Earth as the Moon."
+        },
+        {
+          "label": "D",
+          "text": "The period of oscillation cannot be determined without knowledge of the spring constant, the mass of the block, and the exact gravitational field strength near Earth’s surface and the Moon’s surface."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The period of a mass connected to a spring is described by the equation $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$. The gravitational field strength does not influence the oscillatory motion of a mass connected to a spring. Therefore if the spring constant and the mass of the block remain unchanged, the period of the system is the same in both locations."
+    },
+    {
+      "number": 21,
+      "page": 17,
+      "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u7_72_pq21.png}\n\nTwo systems, a simple pendulum and a mass hanging on an ideal spring, both have a period of 1 s when set into small oscillatory motion on Earth. They are then set into small oscillatory motion on Planet X, which has the same diameter as Earth but twice the mass. Which of the following statements is true about the periods of the two objects on Planet X compared to their periods on Earth?",
+      "images": [
+        {
+          "file": "ap1_u7_72_pq21.png",
+          "rel": "media/ap1_u7_72_pq21.png",
+          "width": 0.56
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Both periods of oscillation are shorter."
+        },
+        {
+          "label": "B",
+          "text": "Both periods of oscillation are the same."
+        },
+        {
+          "label": "C",
+          "text": "The period of the mass on the spring is shorter; the period of the pendulum is the same."
+        },
+        {
+          "label": "D",
+          "text": "The period of the pendulum is shorter; the period of the mass on the spring is the same."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The period of oscillation for a mass on a spring is equal to $T_{s} = 2\\pi\\sqrt{\\frac{m}{k}}$ and is independent of the gravitational field strength. The period of oscillation of a simple pendulum is equal to $T_{p} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$ and is inversely proportional to the gravitational field strength. On Planet X, which has the same diameter and twice the mass, the gravitational field strength is equal to $2g$. Since the gravitational field strength is in the denominator, the larger field strength leads to a shorter period."
+    },
+    {
+      "number": 22,
+      "page": 18,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u7_72_pq22.png}\n\nThe figure above shows a pole with a spring around it and a 0.10 kg block with a hole in the middle on top of the spring. A light horizontal string is attached to the block and a wall. When the block is oscillating at 5.0 Hz, the standing wave shown is formed.\n\nThe spring constant of the spring is approximately which of the following?",
+      "images": [
+        {
+          "file": "ap1_u7_72_pq22.png",
+          "rel": "media/ap1_u7_72_pq22.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "100 N/m"
+        },
+        {
+          "label": "B",
+          "text": "10 N/m"
+        },
+        {
+          "label": "C",
+          "text": "1.0 N/m"
+        },
+        {
+          "label": "D",
+          "text": "0.1 N/m"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. For a block on a spring the frequency of oscillation is $f = \\frac{1}{2\\pi}\\sqrt{\\frac{k}{m}}$, so the spring constant is $k = m(2\\pi f)^{2}$. With $m = 0.10\\ \\mathrm{kg}$ and $f = 5.0\\ \\mathrm{Hz}$,\n\n$k = (0.10\\ \\mathrm{kg})\\left(2\\pi(5.0\\ \\mathrm{Hz})\\right)^{2} = (0.10\\ \\mathrm{kg})(987\\ \\mathrm{s^{-2}}) \\approx 99\\ \\mathrm{N/m}$\n\nwhich is closest to $100\\ \\mathrm{N/m}$. The standing wave drawn on the string only confirms that the block is oscillating steadily at 5.0 Hz; it does not enter the calculation."
+    },
+    {
+      "number": 23,
+      "page": 18,
+      "stem": "\\includegraphics[width=0.19\\linewidth]{media/ap1_u7_72_pq23.png}\n\nThe pendulum illustrated above has a length of 2 m and a bob of mass 0.04 kg. It is held at an angle $\\theta$, as shown, where $\\cos\\theta = 0.9$.\n\nThe frequency of oscillation is most nearly",
+      "images": [
+        {
+          "file": "ap1_u7_72_pq23.png",
+          "rel": "media/ap1_u7_72_pq23.png",
+          "width": 0.19
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$4\\pi$ Hz"
+        },
+        {
+          "label": "B",
+          "text": "$2\\pi\\sqrt{0.2}$ Hz"
+        },
+        {
+          "label": "C",
+          "text": "$(0.25/\\pi)$ Hz"
+        },
+        {
+          "label": "D",
+          "text": "$(\\sqrt{0.2}/2\\pi)$ Hz"
+        },
+        {
+          "label": "E",
+          "text": "$(\\sqrt{5}/2\\pi)$ Hz"
+        }
+      ],
+      "answer": "E",
+      "solution": "Correct. The frequency of a simple pendulum is $f = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{\\ell}}$. With $\\ell = 2\\ \\mathrm{m}$ and $g \\approx 10\\ \\mathrm{m/s^{2}}$,\n\n$f = \\frac{1}{2\\pi}\\sqrt{\\frac{10\\ \\mathrm{m/s^{2}}}{2\\ \\mathrm{m}}} = \\frac{1}{2\\pi}\\sqrt{5} = \\frac{\\sqrt{5}}{2\\pi}\\ \\mathrm{Hz} \\approx 0.36\\ \\mathrm{Hz}$\n\nThe mass of the bob and the release angle do not appear in this expression, so the 0.04 kg mass and $\\cos\\theta = 0.9$ are not needed; the small-angle approximation is what makes the frequency independent of the amplitude."
+    }
+  ]
+}
