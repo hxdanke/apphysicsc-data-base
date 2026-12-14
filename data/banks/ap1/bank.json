@@ -38656,6 +38656,2426 @@
    "needs_review": false,
    "stem_blocks": [],
    "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.1-PQ1",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.1",
+   "topic_title": "Rotational Kinematics",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.59\\linewidth]{media/ap1_u5_51_pq1.png}\n\nAn object rotates with an angular speed that varies with time, as shown in the graph. How can the graph be used to determine the magnitude of the angular acceleration $\\alpha$ of the object? Justify your selection.",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Subtract the greatest value of the angular speed from the smallest value of the angular speed, because $\\alpha = \\Delta\\omega$."
+    },
+    {
+     "label": "B",
+     "text": "Determine the slope of the line from 0 s to 2 s, because the slope represents $\\frac{\\Delta\\omega}{\\Delta t}$."
+    },
+    {
+     "label": "C",
+     "text": "Determine the area bounded by the line and the horizontal axis from 0 s to 2 s, because $\\alpha = \\frac{1}{2}\\omega\\Delta t$."
+    },
+    {
+     "label": "D",
+     "text": "The angular acceleration cannot be determined without knowing the rotational inertia of the object."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. When provided with a graph of the angular speed of a point that rotates as a function of time, the slope of the graph is equal to the rate of change of the angular speed. This value is also referred to as the point's magnitude of angular acceleration.\n\n$\\mathrm{Slope} = \\frac{\\Delta y}{\\Delta x}$\n\n$\\mathrm{Slope} = \\frac{\\Delta\\omega}{\\Delta t}$\n\n$\\alpha = \\frac{\\Delta\\omega}{\\Delta t}$",
+   "images": [
+    {
+     "file": "ap1_u5_51_pq1.png",
+     "rel": "media/ap1_u5_51_pq1.png",
+     "width": 0.59
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.1-PQ2",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.1",
+   "topic_title": "Rotational Kinematics",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "Two small objects of mass $m_{0}$ and a rotating platform of radius $R$ and rotational inertia $I_{p}$ about its center compose a single system. Students use the system to conduct two experiments. The objects are assumed to be point masses.\n\n\\includegraphics[width=0.20\\linewidth]{media/ap1_u5_51_pq2fig1.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{1}$ away from the center of the platform such that both masses are on opposite sides of the platform. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 1. The system is initially at rest.\n\n\\includegraphics[width=0.20\\linewidth]{media/ap1_u5_51_pq2fig2.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{2}$ away from the center of the platform such that both masses are on opposite sides of the platform. Distance $r_{2} < r_{1}$. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 2. The system is initially at rest.\n\nWhich of the following graphs represents the angular displacement of the system as a function of time for the system in experiment 1?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u5_51_pq2a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u5_51_pq2b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u5_51_pq2c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u5_51_pq2d.png}"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The slope of an angular position versus time graph represents the angular velocity of a point on an object that rotates. As time increases, the slope of this graph increases. This means that the angular speed of the system increases. Therefore, this graph represents the situation described for experiment 1.",
+   "images": [
+    {
+     "file": "ap1_u5_51_pq2fig1.png",
+     "rel": "media/ap1_u5_51_pq2fig1.png",
+     "width": 0.2
+    },
+    {
+     "file": "ap1_u5_51_pq2fig2.png",
+     "rel": "media/ap1_u5_51_pq2fig2.png",
+     "width": 0.2
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.1-PQ3",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.1",
+   "topic_title": "Rotational Kinematics",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u5_51_pq3.png}\n\nA graph of the angular velocity $\\omega$ as a function of time $t$ is shown for an object that rotates about an axis. Three time intervals, 1-3, are shown. Which of the following correctly compares the angular displacement $\\Delta\\theta$ of the object during each time interval?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\Delta\\theta_{1} = \\Delta\\theta_{3} > \\Delta\\theta_{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\Delta\\theta_{2} > \\Delta\\theta_{1} = \\Delta\\theta_{3}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\Delta\\theta_{3} > \\Delta\\theta_{2} > \\Delta\\theta_{1}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\Delta\\theta_{1} > \\Delta\\theta_{2} > \\Delta\\theta_{3}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The area bound by the curve and the horizontal axis for a particular time interval for a graph of an object's or point's angular velocity as a function of time is equal to the angular displacement of the object. Time interval 1 and time interval 3 are in the shape of a right triangle with the same base and height, so the angular displacement for both time intervals is the same. Time interval 2 is in the shape of a rectangle that has the same height as the right triangles that represent time interval 1 and time interval 2. Therefore, the area of the rectangle is greater than the area of the two right triangles. The greatest angular displacement takes place during time interval 2.",
+   "images": [
+    {
+     "file": "ap1_u5_51_pq3.png",
+     "rel": "media/ap1_u5_51_pq3.png",
+     "width": 0.49
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.1-PQ4",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.1",
+   "topic_title": "Rotational Kinematics",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u5_51_pq4.png}\n\nA disk-shaped platform has a known rotational inertia $I_{D}$. The platform is mounted on a fixed axle and rotates in a horizontal plane with an initial angular velocity of $\\omega_{D}$ in the counterclockwise direction, as shown. After an unknown time interval, the disk comes to rest. A single point on the disk revolves around the center axle hundreds of times before the disk comes to rest. Frictional forces are considered to be constant.\n\nA student must determine the angular impulse that frictional forces exert on the disk from the moment it rotates with angular velocity $\\omega_{D}$ in the counterclockwise direction until it stops. Which of the following could the student have used in order to approximate the initial angular velocity of the rotating disk?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "A motion sensor to collect data about the disk's linear position as a function of time after the disk was set into motion"
+    },
+    {
+     "label": "B",
+     "text": "A motion sensor to collect data about the disk's angular position as a function of time after the disk was set into motion"
+    },
+    {
+     "label": "C",
+     "text": "A slow-motion camera that filmed the disk to determine the amount of time it took a particular point on the disk to make its first revolution after the disk was set into motion"
+    },
+    {
+     "label": "D",
+     "text": "A stopwatch to determine the amount of time it took a particular point on the disk to make all of its revolutions from the instant in time when the disk was set into motion to the instant in time when the disk came to rest"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The change in angular position for a point on the disk for a single revolution around the disk's axle is $2\\pi$ radians. The slow-motion camera can record the amount of time it took the point on the disk to make one revolution. $\\bar{\\omega} = \\frac{\\Delta\\theta}{\\Delta t}$. Since $\\Delta t$ is very small compared to the total time the disk rotates, the average angular velocity may be treated as an approximate initial angular velocity for a point on the disk.",
+   "images": [
+    {
+     "file": "ap1_u5_51_pq4.png",
+     "rel": "media/ap1_u5_51_pq4.png",
+     "width": 0.23
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.1-PQ5",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.1",
+   "topic_title": "Rotational Kinematics",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.57\\linewidth]{media/ap1_u5_51_pq5.png}\n\nThe graph shows the angular velocity $\\omega$ as a function of time $t$ for a point on a rotating disk. The magnitude of the angular acceleration of the disk at $t = 2$ s is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$0.7\\ \\mathrm{rad/s^{2}}$"
+    },
+    {
+     "label": "B",
+     "text": "$1.5\\ \\mathrm{rad/s^{2}}$"
+    },
+    {
+     "label": "C",
+     "text": "$10.0\\ \\mathrm{rad/s^{2}}$"
+    },
+    {
+     "label": "D",
+     "text": "$20.0\\ \\mathrm{rad/s^{2}}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The slope of a graph of an object's or point's angular velocity as a function of time represents the angular acceleration of the object or point under consideration. The slope of this graph remains constant, which means that the average angular acceleration of the point is equal to the instantaneous angular acceleration of the point at all times.\n\n$\\mathrm{Slope} = \\frac{\\Delta y}{\\Delta x}$\n\n$\\alpha = \\frac{\\Delta\\omega}{\\Delta t}$\n\n$\\alpha = \\frac{(8\\ \\mathrm{rad/s} - (2\\ \\mathrm{rad/s}))}{(4\\ \\mathrm{s} - 0\\ \\mathrm{s})}$\n\n$\\alpha = \\frac{6\\ \\mathrm{rad/s}}{4\\ \\mathrm{s}}$\n\n$\\alpha = 1.5\\ \\mathrm{rad/s^{2}}$",
+   "images": [
+    {
+     "file": "ap1_u5_51_pq5.png",
+     "rel": "media/ap1_u5_51_pq5.png",
+     "width": 0.57
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.1-PQ6",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.1",
+   "topic_title": "Rotational Kinematics",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u5_51_pq6fig1.png}\n\n\\includegraphics[width=0.29\\linewidth]{media/ap1_u5_51_pq6fig2.png}\n\nA uniform disk spins about an axis that passes through the center of the disk and is perpendicular to the plane of the disk, as shown in Figure 1. The disk has an initial angular velocity of $\\omega_{d}$ and uniformly accelerates to rest over time. The angular velocity of the disk as a function of time is shown in Figure 2.\n\nA student must determine the angular displacement of a point on the edge of the disk from $t = 0$ to the instant in time the disk comes to rest if the point's initial velocity is changed to $2\\omega_{d}$ but its angular acceleration is the same as shown in Figure 2. How can the graph in Figure 2 be changed before the student can determine the angular displacement? Justify your selection.",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Recreate the graph with a vertical intercept that is twice the value of the intercept shown in Figure 2, because the angular velocity is increased from $\\omega_{d}$ to $2\\omega_{d}$. The horizontal intercept should be the same in both graphs, because the angular acceleration is the same in both graphs."
+    },
+    {
+     "label": "B",
+     "text": "Recreate the graph with a vertical intercept that is twice the value of the intercept shown in Figure 2, because the angular velocity is increased from $\\omega_{d}$ to $2\\omega_{d}$. The slope of the line should be the same in both graphs, because the angular acceleration is the same in both graphs."
+    },
+    {
+     "label": "C",
+     "text": "Recreate the graph with the same vertical intercept in both graphs, because the angular acceleration is the same in both graphs. The slope of the curve in the new graph should be twice as steep as the slope in Figure 2, because the angular velocity is increased from $\\omega_{d}$ to $2\\omega_{d}$."
+    },
+    {
+     "label": "D",
+     "text": "Recreate the graph with the same vertical intercept in both graphs, because the angular acceleration is the same in both graphs. The horizontal intercept in the new graph should be twice the value of the horizontal intercept in Figure 2, because the angular velocity is increased from $\\omega_{d}$ to $2\\omega_{d}$."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The vertical axis of a graph of an object's or point's angular velocity as a function of time represents the instantaneous angular velocity of the object or point. Therefore, if the initial angular velocity of the object is twice as large in the new scenario compared to the original scenario, the vertical intercept should be twice as high as the vertical intercept in Figure 2. The slope of a graph of an object's or point's angular velocity as a function of time represents the angular acceleration of the object or point under consideration. If the angular acceleration remains the same in both scenarios, the slope of the graph should be the same for the recreated graph and the graph in Figure 2.",
+   "images": [
+    {
+     "file": "ap1_u5_51_pq6fig1.png",
+     "rel": "media/ap1_u5_51_pq6fig1.png",
+     "width": 0.24
+    },
+    {
+     "file": "ap1_u5_51_pq6fig2.png",
+     "rel": "media/ap1_u5_51_pq6fig2.png",
+     "width": 0.29
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.1-PQ7",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.1",
+   "topic_title": "Rotational Kinematics",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u5_51_pq7.png}\n\nA student on another planet has two identical spheres, each of mass 0.6 kg, attached to the ends of a rod of negligible mass. The student gives the assembly a rotation in the vertical plane and then releases it so it falls, as shown in the top figure above. Sensors record the vertical velocity of the two spheres, and the data is shown in the graph of velocity $v$ as a function of time $t$. Another student wants to calculate the assembly's angular speed and the change in the linear momentum of the center of mass of the assembly between 0 s and 0.3 s. Which of these quantities can be determined using the graph?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Angular speed only"
+    },
+    {
+     "label": "B",
+     "text": "Change in linear momentum only"
+    },
+    {
+     "label": "C",
+     "text": "Angular speed and change in linear momentum"
+    },
+    {
+     "label": "D",
+     "text": "Neither of these quantities can be determined using the graph."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The graph plots the vertical velocity of each sphere, so two curves are shown. The velocity of the center of mass of the assembly is the mass-weighted average of the velocities of the two identical spheres, $v_{\\mathrm{cm}} = \\frac{v_{1} + v_{2}}{2}$, so the change in the linear momentum of the center of mass is $\\Delta p_{\\mathrm{cm}} = m_{\\mathrm{total}}\\Delta v_{\\mathrm{cm}} = (0.6\\ \\mathrm{kg} + 0.6\\ \\mathrm{kg})\\Delta v_{\\mathrm{cm}}$ and can be read from the graph. The two spheres sit at the same distance from the axis through the center of mass, so at any instant the difference between the two recorded velocities is the vertical component of the rotational motion of the spheres, which repeats once per revolution. The time between successive maxima of that difference is the period $T$ of the rotation, so the angular speed $\\omega = \\frac{2\\pi}{T}$ can be determined as well. Both quantities are obtainable, so choice C is correct.",
+   "images": [
+    {
+     "file": "ap1_u5_51_pq7.png",
+     "rel": "media/ap1_u5_51_pq7.png",
+     "width": 0.51
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.1-PQ8",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.1",
+   "topic_title": "Rotational Kinematics",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "Two identical wheels, wheel 1 and wheel 2, initially at rest begin to rotate with constant angular accelerations $\\alpha$. After rotating through the same angular displacement, $\\Delta\\theta_{0}$, the angular velocity of wheel 1 is $\\omega_{1}$ and the angular velocity of wheel 2 is $\\omega_{2} = 3\\omega_{1}$. How does the angular acceleration of wheel 2, $\\alpha_{2}$, compare to the angular acceleration of wheel 1, $\\alpha_{1}$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\alpha_{2} = \\alpha_{1}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\alpha_{2} = \\frac{\\alpha_{1}}{3}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\alpha_{2} = 3\\alpha_{1}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\alpha_{2} = 9\\alpha_{1}$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The angular acceleration of each wheel may be expressed in terms of the wheel's respective final angular velocity.\n\n$\\omega^{2} = \\omega_{0}^{2} + 2\\alpha(\\theta - \\theta_{0})$\n\n$\\omega^{2} - \\omega_{0}^{2} = 2\\alpha(\\theta - \\theta_{0})$\n\n$\\alpha = \\frac{\\omega^{2} - \\omega_{0}^{2}}{2(\\theta - \\theta_{0})}$\n\nThe angular acceleration for wheel 1 is as follows.\n\n$\\alpha_{1} = \\frac{\\omega_{1}^{2} - (0)^{2}}{2\\Delta\\theta_{1}}$\n\n$\\alpha_{1} = \\frac{\\omega_{1}^{2}}{2\\Delta\\theta_{1}}$\n\n$\\omega^{2} = \\omega_{0}^{2} + 2\\alpha(\\theta - \\theta_{0})$\n\n$\\omega^{2} - \\omega_{0}^{2} = 2\\alpha(\\theta - \\theta_{0})$\n\n$\\alpha = \\frac{\\omega^{2} - \\omega_{0}^{2}}{2(\\theta - \\theta_{0})}$\n\nThe angular acceleration for wheel 2 is as follows.\n\n$\\alpha_{2} = \\frac{\\omega_{2}^{2} - (0)^{2}}{2\\Delta\\theta_{1}}$\n\n$\\alpha_{2} = \\frac{(3\\omega_{1})^{2}}{2\\Delta\\theta_{1}}$\n\n$\\alpha_{2} = \\frac{9\\omega_{1}^{2}}{2\\Delta\\theta_{1}} = 9\\alpha_{1}$",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.2-PQ1",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.2",
+   "topic_title": "Connecting Linear and Rotational Motion",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u5_52_pq1.png}\n\nOne end of a string is attached to a 0.1 kg object. The string is wrapped around a pulley of known rotational inertia and radius 0.5 m that may rotate about its central axis. The central axis is supported by strings that are connected to the ceiling, as shown in Figure 1. In an experiment, the 0.1 kg object is released from rest, and the necessary data are collected to graph the distance fallen by the object as a function of the square of the time fallen, as shown in Figure 2. A student makes the following claim.\n\n“Figure 1 and Figure 2 can be used to determine the magnitude and direction of the net torque exerted on the pulley.”\n\nWhich of the following statements is correct about the student’s evaluation of the data from the graph? Justify your selection.",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The student is correct, because the linear acceleration of the 0.1 kg object can be determined from the graph. The angular acceleration of the pulley can then be determined. The direction of the net torque will be in the direction of the angular acceleration."
+    },
+    {
+     "label": "B",
+     "text": "The student is correct, because the average linear velocity of the 0.1 kg object can be determined from the graph. The average angular velocity of the pulley can then be determined. The direction of the net torque will be in the direction of the average angular velocity."
+    },
+    {
+     "label": "C",
+     "text": "The student is incorrect, because the linear acceleration of the 0.1 kg object can be determined from the graph. However, there is no relationship between the linear acceleration of the 0.1 kg object and the net torque exerted on the pulley."
+    },
+    {
+     "label": "D",
+     "text": "The student is incorrect, because the average linear velocity of the 0.1 kg object can be determined from the graph. However, there is no relationship between the average linear velocity of the 0.1 kg object and the net torque exerted on the pulley."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The linear acceleration of the 0.1 kg object can be determined from the slope of the graph, because the graph is a linearized version of the equation $y=\\frac{1}{2}a_y t^2$, so the slope equals $\\frac{1}{2}a_y$. After the linear acceleration has been determined, the radius of the pulley can be used to determine the angular acceleration of the pulley, since $a=r\\alpha$. The magnitude of the net torque exerted on the pulley can then be determined from $\\Sigma\\tau=I\\alpha$. The direction of the net torque will be in the same direction as the defined direction of the angular acceleration of the pulley.",
+   "images": [
+    {
+     "file": "ap1_u5_52_pq1.png",
+     "rel": "media/ap1_u5_52_pq1.png",
+     "width": 0.45
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.2-PQ2",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.2",
+   "topic_title": "Connecting Linear and Rotational Motion",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u5_52_pq2.png}\n\nIn an experiment, an external torque is applied to the edge of a disk of radius 0.5 m such that the edge of the disk speeds up as it continues to rotate. The tangential speed as a function of time is shown for the edge of the disk. The rotational inertia of the disk is $0.125\\ \\mathrm{kg\\cdot m^{2}}$. Can a student use the graph and the known information to calculate the net torque exerted on the edge of the disk?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Yes, because the slope of the graph multiplied by the rotational inertia is equal to the net torque exerted on the edge of the disk."
+    },
+    {
+     "label": "B",
+     "text": "Yes, because the change in tangential speed per unit of time can be multiplied by the rotational inertia divided by the radius of the disk."
+    },
+    {
+     "label": "C",
+     "text": "No, because the net force exerted on the edge of the disk must first be determined before the net torque can be calculated."
+    },
+    {
+     "label": "D",
+     "text": "No, because the change in tangential speed of the edge of the disk per unit of time cannot be used to determine the angular acceleration of the disk."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The change in tangential speed per unit of time represents the tangential acceleration of the edge of the disk, $\\frac{\\Delta v_T}{\\Delta t}=a_T$. By dividing this quantity by the radius of the disk, the angular acceleration can be determined, $\\frac{a_T}{r}=\\alpha$. Multiplying the result by the rotational inertia of the disk will allow for the net torque to be determined. The following relationship can be used: $\\Sigma\\tau=I\\alpha$, so $\\Sigma\\tau=\\frac{I}{r}\\frac{\\Delta v_T}{\\Delta t}$.",
+   "images": [
+    {
+     "file": "ap1_u5_52_pq2.png",
+     "rel": "media/ap1_u5_52_pq2.png",
+     "width": 0.42
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.3-PQ1",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.3",
+   "topic_title": "Torque",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u5_53_pq1.png}\n\nA uniform ladder of mass $M$ and length $L$ rests against a smooth wall at an angle $\\theta_{0}$, as shown in the figure. What is the torque due to the weight of the ladder about its base?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$MgL\\sin(\\theta_{0})$"
+    },
+    {
+     "label": "B",
+     "text": "$MgL\\cos(\\theta_{0})$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{MgL\\sin(\\theta_{0})}{2}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{MgL\\cos(\\theta_{0})}{2}$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The torque that is exerted on the ladder due to its weight can be determined from the mathematical definition of torque. $\\tau = r_{\\perp}F$. The distance $r$ represents the distance from the axis of rotation to the position at which the force is applied to the ladder. According to the equation, the perpendicular component of this distance, in relation to the downward force due to gravity, must be determined.\n\n$\\cos(\\theta_{0}) = \\frac{r_{\\perp}}{\\frac{L}{2}}$\n\n$r_{\\perp} = \\frac{L\\cos(\\theta_{0})}{2}$\n\nThe force can now be determined.\n\n$F_{g} = mg$\n\n$F_{g} = Mg$\n\nThe torque due to the weight of the ladder can now be determined.\n\n$\\tau = r_{\\perp}F$\n\n$\\tau = \\frac{MgL\\cos(\\theta_{0})}{2}$",
+   "images": [
+    {
+     "file": "ap1_u5_53_pq1.png",
+     "rel": "media/ap1_u5_53_pq1.png",
+     "width": 0.33
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.3-PQ2",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.3",
+   "topic_title": "Torque",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u5_53_pq2.png}\n\nThe figure above represents a stick of uniform density that is attached to a pivot at the right end and has equally spaced marks along its length. Any one or a combination of the four forces shown can be exerted on the stick as indicated.\n\nTwo of the four forces are exerted on the stick. Which of the following predictions is correct about the change in angular velocity of the stick per unit of time?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "When $F_{1}$ and $F_{2}$ are exerted on the stick, the stick will have the greatest change in angular velocity per unit of time."
+    },
+    {
+     "label": "B",
+     "text": "When $F_{1}$ and $F_{3}$ are exerted on the stick, the stick will not change its angular velocity per unit of time."
+    },
+    {
+     "label": "C",
+     "text": "When $F_{2}$ and $F_{3}$ are exerted on the stick, the stick's change in angular velocity per unit of time will be in the clockwise direction."
+    },
+    {
+     "label": "D",
+     "text": "When $F_{3}$ and $F_{4}$ are exerted on the stick, the stick will have the smallest change in angular velocity per unit of time."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The torque exerted on the stick by each force should be determined. For $F_{1}$, $\\tau = rF$.\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = (0.5\\ \\mathrm{m})(200\\ \\mathrm{N})$\n\n$\\tau = 100\\ \\mathrm{N\\cdot m}$\n\nFor $F_{2}$, $\\tau = rF$.\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = (1.0\\ \\mathrm{m})(100\\ \\mathrm{N})$\n\n$\\tau = 100\\ \\mathrm{N\\cdot m}$\n\nThe net torque should now be determined.\n\n$\\Sigma\\tau = \\tau_{1} + \\tau_{2}$\n\n$\\Sigma\\tau = 100\\ \\mathrm{N\\cdot m} + 100\\ \\mathrm{N\\cdot m}$\n\n$\\Sigma\\tau = 200\\ \\mathrm{N\\cdot m}$\n\nThis is the largest net torque exerted on the stick from any two of the four forces. According to Newton's second law of motion in the context of rotational motion, a net torque exerted on a system will cause the system to experience an angular acceleration as the system rotates around its axis of rotation. Therefore, the change in velocity per unit of time of the stick when these two forces are applied to the stick will be the greatest.",
+   "images": [
+    {
+     "file": "ap1_u5_53_pq2.png",
+     "rel": "media/ap1_u5_53_pq2.png",
+     "width": 0.55
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.3-PQ3",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.3",
+   "topic_title": "Torque",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "A solid metal bar is at rest on a horizontal frictionless surface. It is free to rotate about a vertical axis at the left end. The figures below show forces of different magnitudes that are exerted on the bar at different locations. In which case does the bar's angular speed about the axis increase at the fastest rate?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.44\\linewidth]{media/ap1_u5_53_pq3a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.19\\linewidth]{media/ap1_u5_53_pq3b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u5_53_pq3c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u5_53_pq3d.png}"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The angular speed changes at the rate given by $\\alpha = \\frac{\\tau_{\\mathrm{net}}}{I}$, and the rotational inertia $I$ is the same in all four cases because it is the same bar about the same axis. The torque of a force exerted perpendicular to the bar is $\\tau = rF$, so the case with the greatest net torque has the greatest angular acceleration and the fastest increase in angular speed.\n\nIn case A the force $F$ is exerted at the free end, a distance $L$ from the axis.\n\n$\\tau_{A} = FL$\n\nIn case B the force $2F$ is exerted very close to the axis, so its torque is small.\n\n$\\tau_{B} = (2F)r \\ll FL$\n\nIn case C the two forces of magnitude $\\frac{F}{2}$ are exerted at about three quarters of the length and at the free end, so the torques add.\n\n$\\tau_{C} = \\frac{F}{2}\\left(\\frac{3L}{4}\\right) + \\frac{F}{2}(L) = \\frac{7FL}{8}$\n\nIn case D the force $F$ at the midpoint rotates the bar in one direction and the force $\\frac{F}{2}$ at the free end rotates it in the other direction.\n\n$\\tau_{D} = F\\left(\\frac{L}{2}\\right) - \\frac{F}{2}(L) = 0$\n\n$\\tau_{A} = FL$ is the greatest net torque, so in case A the angular speed of the bar increases at the fastest rate.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.3-PQ4",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.3",
+   "topic_title": "Torque",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u5_53_pq4.png}\n\nThe figure above represents the top view of a bar that can pivot about point O. The arrows represent forces of equal magnitude that can be exerted near the ends of the bar in the directions shown. Which of the following forces, when exerted together, would produce a torque about point O with the greatest magnitude?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "1 and 2"
+    },
+    {
+     "label": "B",
+     "text": "1 and 3"
+    },
+    {
+     "label": "C",
+     "text": "1 and 4"
+    },
+    {
+     "label": "D",
+     "text": "4 and 5"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. Both 4 and 5 provide equal counterclockwise torques about point O. Since 4 and 5 have the largest $r$ values (distances from point O), they provide the greatest torque about point O.",
+   "images": [
+    {
+     "file": "ap1_u5_53_pq4.png",
+     "rel": "media/ap1_u5_53_pq4.png",
+     "width": 0.33
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.3-PQ5",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.3",
+   "topic_title": "Torque",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "A meteoroid is in a circular orbit 600 km above the surface of a distant planet. The planet has the same mass as Earth but has a radius that is 90 % of Earth's (where Earth's radius is approximately 6370 km).\n\nDoes the planet exert a torque on the meteoroid with respect to the center of mass of the planet? Why or why not?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Yes, because the planet exerts a centripetal force on the meteoroid."
+    },
+    {
+     "label": "B",
+     "text": "Yes, because the meteoroid's direction of motion is constantly changing."
+    },
+    {
+     "label": "C",
+     "text": "No, because the force exerted by the planet on the meteoroid has a negligible magnitude."
+    },
+    {
+     "label": "D",
+     "text": "No, because the planet exerts a force on the meteoroid parallel to its position vector relative to the center of mass of the planet."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The planet exerts a force toward the center of mass of the planet, which is parallel to the meteoroid's position vector relative to the planet's center of mass. The position vector therefore has no component perpendicular to the force, so the torque $\\tau = r_{\\perp}F$ is zero because $r_{\\perp}$ is zero.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.3-PQ6",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.3",
+   "topic_title": "Torque",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u5_53_pq6.png}\n\nAn axle passes through a pulley. Each end of the axle has a string that is tied to a support. A third string is looped many times around the edge of the pulley and the free end attached to a block of mass $m_{b}$, which is held at rest. When the block is released, the block falls downward. Consider clockwise to be the positive direction of rotation, frictional effects from the axle are negligible, and the string wrapped around the disk never fully unwinds. The rotational inertia of the pulley is $\\frac{1}{2}MR^{2}$ about its center of mass.\n\nHow many forces are applied to the pulley-axle system, and how many torques are applied to the pulley about its center when the block is released from rest?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "4",
+     "text2": "2"
+    },
+    {
+     "label": "B",
+     "text": "4",
+     "text2": "1"
+    },
+    {
+     "label": "C",
+     "text": "2",
+     "text2": "2"
+    },
+    {
+     "label": "D",
+     "text": "2",
+     "text2": "1"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. Four forces are exerted on the pulley: the force due to gravity from Earth, the force of tension as a result of the hanging block, the force of tension from one string that is connected to the ceiling, and the force of tension from the other string that is connected to the ceiling. There is only one torque that is exerted on the pulley. The net torque that is exerted on an object is directly proportional to the magnitude of the applied force exerted on the object and the radial distance between the applied force and the axis of rotation of the object. The only force that is not exerted along the pulley's axis of rotation is the force of tension as a result of the hanging block.",
+   "images": [
+    {
+     "file": "ap1_u5_53_pq6.png",
+     "rel": "media/ap1_u5_53_pq6.png",
+     "width": 0.34
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "choice_layout": "table",
+   "table_headers": [
+    "Number of Forces",
+    "Number of Torques"
+   ]
+  },
+  {
+   "id": "AP1-U5-5.3-PQ7",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.3",
+   "topic_title": "Torque",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u5_53_pq7.png}\n\nA regular hexagon of uniform density is initially at rest and free to rotate about an axis at its center. Three forces, $F_{A}$, $F_{B}$, and $F_{C}$, have equal magnitude and are able to be applied in the direction and at the point shown in the figure. Which of these forces, if applied individually and for the same time interval, will produce the greatest increase in the hexagon's angular speed?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Force $F_{A}$"
+    },
+    {
+     "label": "B",
+     "text": "Force $F_{B}$"
+    },
+    {
+     "label": "C",
+     "text": "Force $F_{C}$"
+    },
+    {
+     "label": "D",
+     "text": "All three forces produce the same change in the hexagon's angular speed."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. All the forces have identical magnitudes but are exerted in different directions. The greatest increase in angular speed will come from the force that exerts the greatest torque.\n\n$\\Delta L = \\tau_{\\mathrm{net}}\\Delta t$\n\n$I\\Delta\\omega = \\tau_{\\mathrm{net}}\\Delta t$\n\n$\\tau_{\\mathrm{net}} = rF\\sin\\theta$\n\nAll three forces are exerted at the same distance from the axis of rotation and have the same magnitude. Therefore, the greatest torque comes from force $F_{A}$ because it is directed at a 90° angle relative to the radial direction.",
+   "images": [
+    {
+     "file": "ap1_u5_53_pq7.png",
+     "rel": "media/ap1_u5_53_pq7.png",
+     "width": 0.29
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.3-PQ8",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.3",
+   "topic_title": "Torque",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u5_53_pq8.png}\n\nA uniform, rigid rod of length 2 m lies on a horizontal surface. One end of the rod can pivot about an axis that is perpendicular to the rod and along the plane of the page. A 10 N force is applied to the rod at its midpoint at an angle of 37°. A second force $F$ is applied to the free end of the rod so that the rod remains at rest, as shown in the figure. The magnitude of the torque produced by force $F$ is most nearly",
+   "choices": [
+    {
+     "label": "A",
+     "text": "3.0 N·m"
+    },
+    {
+     "label": "B",
+     "text": "6.0 N·m"
+    },
+    {
+     "label": "C",
+     "text": "8.0 N·m"
+    },
+    {
+     "label": "D",
+     "text": "12.0 N·m"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. For the rod to remain at rest, the net torque exerted on the rod must be zero.\n\n$\\Sigma\\tau = I\\alpha$\n\n$\\Sigma\\tau = I(0)$\n\n$\\Sigma\\tau = 0$\n\n$\\tau_{F} - \\tau_{10} = 0$\n\n$\\tau_{F} = \\tau_{10}$\n\n$\\tau_{F} = r_{\\perp}F_{10}$\n\n$\\tau_{F} = rF_{10}\\sin(\\theta)$\n\n$\\tau_{F} = (1\\ \\mathrm{m})(10\\ \\mathrm{N})\\sin(37^{\\circ})$\n\n$\\tau_{F} = 10\\sin(37^{\\circ})$\n\n$\\tau_{F} \\approx 6.0\\ \\mathrm{N\\cdot m}$",
+   "images": [
+    {
+     "file": "ap1_u5_53_pq8.png",
+     "rel": "media/ap1_u5_53_pq8.png",
+     "width": 0.47
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.3-PQ9",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.3",
+   "topic_title": "Torque",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u5_53_pq9.png}\n\nA uniform rod of mass $M_{0}$ and length $L$ is free to rotate about a pivot at its left end and is released from rest when the rod is 30° below the horizontal, as shown in the figure. With respect to the pivot, the rod has rotational inertia $I_{0} = \\frac{1}{3}M_{0}L^{2}$. Which of the following expressions correctly represents the magnitude of the net torque exerted on the rod about the pivot at the moment the rod is released?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$M_{0}g\\left(\\frac{L}{2}\\right)\\sin(30^{\\circ})$"
+    },
+    {
+     "label": "B",
+     "text": "$M_{0}g\\left(\\frac{L}{2}\\right)\\sin(60^{\\circ})$"
+    },
+    {
+     "label": "C",
+     "text": "$M_{0}gL\\sin(30^{\\circ})$"
+    },
+    {
+     "label": "D",
+     "text": "$M_{0}gL\\sin(60^{\\circ})$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The only torque exerted on the rod around the pivot is the force of gravity which can be treated as if it is exerted at the center of mass of the rod, a distance $\\frac{L}{2}$ from the pivot. The component of the gravitational force exerted perpendicular to the rod has a magnitude $M_{0}g\\sin(60^{\\circ})$.\n\n$\\tau = rF\\sin\\theta$\n\n$\\tau = \\left(\\frac{L}{2}\\right)M_{0}g\\sin(60^{\\circ})$",
+   "images": [
+    {
+     "file": "ap1_u5_53_pq9.png",
+     "rel": "media/ap1_u5_53_pq9.png",
+     "width": 0.49
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.3-PQ10",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.3",
+   "topic_title": "Torque",
+   "number": 10,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u5_53_pq10.png}\n\nIn an experiment, a disk of known rotational inertia $I$ rotates as a result of a known force that is applied to the disk's edge. The angular velocity of the disk is measured as a function of time, as shown in the graph. Students must determine the relationship between the magnitude of the change in angular momentum of the disk from $t = 0$ s to $t = 10$ s and the torque applied to the disk. What quantity could the students measure in order to make the determination? Justify your selection.",
+   "choices": [
+    {
+     "label": "A",
+     "text": "the radius $r$ of the disk, because $\\tau = Fr\\sin\\theta$"
+    },
+    {
+     "label": "B",
+     "text": "The acceleration of a point on the disk, because $F = ma$"
+    },
+    {
+     "label": "C",
+     "text": "The mass $m$ of the disk, because $I = \\frac{1}{2}mr^{2}$"
+    },
+    {
+     "label": "D",
+     "text": "The direction of the rotation, because a change in angular momentum is a vector quantity"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. Since the force applied to the edge of the disk is known, students need to measure the radius of the disk to be able to calculate the torque on the disk. The angular momentum can be calculated by multiplying the measured change in angular velocity by the disk's rotational inertia. They can then compare the torque to the change in angular momentum of the disk.",
+   "images": [
+    {
+     "file": "ap1_u5_53_pq10.png",
+     "rel": "media/ap1_u5_53_pq10.png",
+     "width": 0.45
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.3-PQ11",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.3",
+   "topic_title": "Torque",
+   "number": 11,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u5_53_pq11.png}\n\nA horizontal disk is free to rotate about an axle at its center. The labeled arrows in the figure represent forces of equal magnitude that are exerted on the edge of the disk in the directions shown. Which of the following correctly ranks the magnitude $\\tau$ of the torque about the axle exerted by each force?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\tau_{A} = \\tau_{B} = \\tau_{C} = \\tau_{D}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\tau_{A} > \\tau_{D} > (\\tau_{B} = \\tau_{C})$"
+    },
+    {
+     "label": "C",
+     "text": "$(\\tau_{A} = \\tau_{B} = \\tau_{D}) > \\tau_{C}$"
+    },
+    {
+     "label": "D",
+     "text": "$(\\tau_{B} = \\tau_{C}) > \\tau_{D} > \\tau_{A}$"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The torque exerted by each force can be determined from the equation: $\\tau = rF\\sin\\theta$. For the scenario depicted, $F$ and $r$ are the same for every force, so the torques by the value of $\\sin\\theta$, where $\\theta$ is the angle between $F$ and $r$. For choice A, $\\theta$ is 90° so $\\tau_{A} = rF\\sin 90^{\\circ} = rF$\n\nThe angle between $F$ and $r$ for force D is larger than 90°, which makes $\\sin\\theta$ less than 1.\n\nBoth forces B and C are exerted along the radius of the disk, so $\\theta$ is 0°, making $\\tau_{B} = \\tau_{C} = rF\\sin 0^{\\circ} = 0$\n\nRanking the torques exerted by the forces:\n\n$\\tau_{A} > \\tau_{D} > (\\tau_{B} = \\tau_{C})$",
+   "images": [
+    {
+     "file": "ap1_u5_53_pq11.png",
+     "rel": "media/ap1_u5_53_pq11.png",
+     "width": 0.32
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.3-PQ12",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.3",
+   "topic_title": "Torque",
+   "number": 12,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.58\\linewidth]{media/ap1_u5_53_pq12.png}\n\nOne end of a string is attached to the ceiling, and the other end of the string is attached to a cradle that has a meterstick that runs through it. The meterstick can slide through the cradle so that the horizontal position of a point on the meterstick can be changed in the horizontal direction. Students may hang objects of various masses from the meterstick, as shown in the figure. The students notice that when the meterstick-cradle-object-object system is not balanced, the meterstick will rotate.\n\n\\includegraphics[width=0.71\\linewidth]{media/ap1_u5_53_pq12b.png}\n\nConsider the situation shown above in which the center of the meterstick is aligned with the center of the cradle, which is at a position of $x = 0$ m. Which of the following statements is correct about the torques exerted on the meterstick?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The torque exerted by the force due to gravity is the greatest torque exerted on the meterstick."
+    },
+    {
+     "label": "B",
+     "text": "The torque exerted by the 1.0 kg object is the greatest torque exerted on the meterstick."
+    },
+    {
+     "label": "C",
+     "text": "The torque exerted by the 0.5 kg object is the greatest torque exerted on the meterstick."
+    },
+    {
+     "label": "D",
+     "text": "The torque exerted by the 1.0 kg object is equal to the torque exerted by the 0.5 kg object."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The torque exerted on the meterstick from each object should be determined and compared in order to reach this conclusion.\n\nThe equation for the torque exerted on an object should be considered.\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n1.0 kg object\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = rF$\n\n$\\tau = rmg$\n\n$\\tau = (0.25\\ \\mathrm{m})(1.0\\ \\mathrm{kg})\\left(10\\ \\frac{\\mathrm{N}}{\\mathrm{kg}}\\right)$\n\n$\\tau = 2.5\\ \\mathrm{N\\cdot m}$\n\n0.5 kg object\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = rF$\n\n$\\tau = rmg$\n\n$\\tau = (0.5\\ \\mathrm{m})(0.5\\ \\mathrm{kg})\\left(10\\ \\frac{\\mathrm{N}}{\\mathrm{kg}}\\right)$\n\n$\\tau = 2.5\\ \\mathrm{N\\cdot m}$\n\nTherefore, the torques exerted on the meterstick from both objects are the same.",
+   "images": [
+    {
+     "file": "ap1_u5_53_pq12.png",
+     "rel": "media/ap1_u5_53_pq12.png",
+     "width": 0.58
+    },
+    {
+     "file": "ap1_u5_53_pq12b.png",
+     "rel": "media/ap1_u5_53_pq12b.png",
+     "width": 0.71
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.4-PQ1",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.4",
+   "topic_title": "Rotational Inertia",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u5_54_pq1.png}\n\nIn an experiment, a solid, uniform cylinder of unknown radius $R$ and unknown rotational inertia $I_0$ about a central axle, is initially at rest. A light string is wrapped around the cylinder, as shown in the figure. The string is pulled with a constant unknown force $F_0$, causing the cylinder to rotate. After an unknown time interval $\\Delta t_0$, the string is completely unwound from the pulley and loses contact with it. To collect data, a student has access to a meterstick, stopwatch, and force probe. The cylinder may rotate but cannot be moved off of its axle. Indicate whether the force applied to the cylinder $F_0$ and the rotational inertia of the cylinder $I_0$ can be measured directly or calculated from measured quantities in the experiment.",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Measured directly",
+     "text2": "Measured directly"
+    },
+    {
+     "label": "B",
+     "text": "Measured directly",
+     "text2": "Calculated from measured quantities"
+    },
+    {
+     "label": "C",
+     "text": "Calculated from measured quantities",
+     "text2": "Measured directly"
+    },
+    {
+     "label": "D",
+     "text": "Calculated from measured quantities",
+     "text2": "Calculated from measured quantities"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The meterstick can be used to measure the radius of the cylinder. The meterstick may also be used to measure the length of string that was used to produce the constant force exerted on the cylinder to cause it to rotate. The force probe can be used to directly measure the force at which the string is pulled. The stopwatch can be used to measure the total time in which the experiment is conducted. The moment of inertia of the cylinder can then be calculated from the measured quantities. The torque exerted by the string is $\\Sigma\\tau=rF\\sin(90^{\\circ})=rF$, and the angular displacement follows from the length of string unwound, $\\Delta\\theta=\\frac{\\Delta s}{r}$. The angular acceleration can be determined from $\\theta-\\theta_0=\\frac{1}{2}\\alpha t^2$, so $\\alpha=\\frac{2(\\Delta\\theta)}{t^2}$. Then $I=\\frac{\\Sigma\\tau}{\\alpha}=\\frac{rF}{\\alpha}$, where the radius of the cylinder and the length of the string can be used to determine $\\Delta\\theta$.",
+   "images": [
+    {
+     "file": "ap1_u5_54_pq1.png",
+     "rel": "media/ap1_u5_54_pq1.png",
+     "width": 0.31
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "choice_layout": "table",
+   "table_headers": [
+    "$F_0$",
+    "$I_0$"
+   ]
+  },
+  {
+   "id": "AP1-U5-5.4-PQ2",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.4",
+   "topic_title": "Rotational Inertia",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u5_54_pq2.png}\n\nA person diving into a pool is initially rotating in a position with her legs pulled inward, as shown above in Figure 1. The person then stretches out her legs, as shown in Figure 2. Which of the following correctly describes the person’s rotational inertia and angular momentum about an axis though her center of mass in the two figures?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Greater in Figure 1",
+     "text2": "Greater in Figure 2"
+    },
+    {
+     "label": "B",
+     "text": "Greater in Figure 2",
+     "text2": "Greater in Figure 2"
+    },
+    {
+     "label": "C",
+     "text": "Greater in Figure 1",
+     "text2": "The same in both figures"
+    },
+    {
+     "label": "D",
+     "text": "Greater in Figure 2",
+     "text2": "The same in both figures"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The rotational inertia of an object, $I$, is proportional to $mr^2$, and the angular momentum of an object is $L=I\\omega$. By stretching her body out, the person increases the distance between some of her mass and the center, which increases the rotational inertia. Since no external net torque is acting on the person, the angular momentum stays the same.",
+   "images": [
+    {
+     "file": "ap1_u5_54_pq2.png",
+     "rel": "media/ap1_u5_54_pq2.png",
+     "width": 0.4
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "choice_layout": "table",
+   "table_headers": [
+    "Rotational Inertia",
+    "Angular Momentum"
+   ]
+  },
+  {
+   "id": "AP1-U5-5.5-PQ1",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u5_55_pq1.png}\n\nThe figure above shows a uniform beam of length $L$ and mass $M$ that hangs horizontally and is attached to a vertical wall. A block of mass $M$ is suspended from the far end of the beam by a cable. A support cable runs from the wall to the outer edge of the beam. Both cables are of negligible mass. The wall exerts a force $F_{W}$ on the left end of the beam. For which of the following actions is the magnitude of the vertical component of $F_{W}$ smallest?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Keeping the support cable and block as shown in the diagram"
+    },
+    {
+     "label": "B",
+     "text": "Moving the lower end of the support cable to the center of the beam and leaving the block at the outer end of the beam"
+    },
+    {
+     "label": "C",
+     "text": "Keeping the lower end of the support cable at the outer end of the beam and moving the block to the center of the beam"
+    },
+    {
+     "label": "D",
+     "text": "Moving both the support cable and the block to the center of the beam"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. Take torques about the hinge at the left end of the beam. If the support cable is attached a distance $x_{c}$ from the wall and the block hangs a distance $x_{b}$ from the wall, the vertical component $T_{y}$ of the tension in the support cable must balance both the weight of the beam, which acts at its center, and the weight of the block:\n\n$T_{y}x_{c}=Mg\\left(\\frac{L}{2}\\right)+Mgx_{b}$\n\n$T_{y}=\\frac{Mg\\left(\\frac{L}{2}+x_{b}\\right)}{x_{c}}$\n\nThe beam is also in vertical equilibrium, so $F_{Wy}+T_{y}=Mg+Mg$ and\n\n$F_{Wy}=2Mg-\\frac{Mg\\left(\\frac{L}{2}+x_{b}\\right)}{x_{c}}$\n\nFor (A), $x_{c}=L$ and $x_{b}=L$, so $T_{y}=1.5Mg$ and $F_{Wy}=0.5Mg$. For (B), $x_{c}=\\frac{L}{2}$ and $x_{b}=L$, so $T_{y}=3Mg$ and $F_{Wy}=-Mg$, whose magnitude is $Mg$. For (C), $x_{c}=L$ and $x_{b}=\\frac{L}{2}$, so $T_{y}=Mg$ and $F_{Wy}=Mg$. For (D), $x_{c}=\\frac{L}{2}$ and $x_{b}=\\frac{L}{2}$, so $T_{y}=2Mg$ and $F_{Wy}=0$. Moving both the support cable and the block to the center of the beam makes the vertical component of the force exerted by the wall zero, which is the smallest possible magnitude.",
+   "images": [
+    {
+     "file": "ap1_u5_55_pq1.png",
+     "rel": "media/ap1_u5_55_pq1.png",
+     "width": 0.49
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-PQ2",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.52\\linewidth]{media/ap1_u5_55_pq2.png}\n\nThe figure above shows a uniform meterstick that is set on a fulcrum at its center. A force of magnitude $F$ toward the bottom of the page is exerted on the meterstick at the position shown. At which of the labeled positions must an upward force of magnitude $2F$ be exerted on the meterstick to keep the meterstick in equilibrium?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "A"
+    },
+    {
+     "label": "B",
+     "text": "B"
+    },
+    {
+     "label": "C",
+     "text": "C"
+    },
+    {
+     "label": "D",
+     "text": "D"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The meterstick is uniform and is supported at its center, so the torques are taken about the center. The downward force $F$ is exerted two markings to the left of the center. With $d$ the distance between neighboring markings, its lever arm is $2d$ and it rotates the stick counterclockwise, with the left end going down, so its torque has magnitude $F(2d)$. An upward force of magnitude $2F$ applied a distance $x$ from the center exerts a torque of magnitude $(2F)x$, and equilibrium requires the two torques to be equal in magnitude and opposite in direction:\n\n$(2F)x=F(2d)$\n\n$x=d$\n\nThe force of magnitude $2F$ must therefore be applied one marking from the center. Because it points upward, it has to be on the same side of the fulcrum as $F$ for its torque to oppose the torque of $F$, and that is position B, one marking to the left of the center. An upward force at C or D would rotate the stick the same way as $F$ does, and an upward force at A, four markings from the center, would give a torque of $8Fd$, which is four times too large.",
+   "images": [
+    {
+     "file": "ap1_u5_55_pq2.png",
+     "rel": "media/ap1_u5_55_pq2.png",
+     "width": 0.52
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-PQ3",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u5_55_pq3.png}\n\nA uniform meterstick is balanced at the center, as shown above. Which of the following shows how a 0.50 kg mass and a 1.0 kg mass could be hung on the meterstick so that the stick stays balanced?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u5_55_pq3a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u5_55_pq3b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u5_55_pq3c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u5_55_pq3d.png}"
+    },
+    {
+     "label": "E",
+     "text": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u5_55_pq3e.png}"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The meterstick is balanced at its center, so the torques are taken about the center and the weight of the stick itself exerts no torque. A hanging mass produces a torque of magnitude $mgr$, so the 0.50 kg mass must hang twice as far from the center as the 1.0 kg mass, on the opposite side of the fulcrum:\n\n$(0.50\\ \\mathrm{kg})gr_{0.50}=(1.0\\ \\mathrm{kg})gr_{1.0}$\n\nIn (B) the 0.50 kg mass hangs four markings to the left of the center while the 1.0 kg mass hangs two markings to the right, so with $d$ the distance between markings the two torques are $(0.50\\ \\mathrm{kg})g(4d)$ and $(1.0\\ \\mathrm{kg})g(2d)$, which are equal in magnitude and opposite in direction, and the stick stays balanced. In (A) the two masses hang at equal distances from the center, in (C) and (E) the 0.50 kg mass hangs too close to the center, and in (D) it is the 1.0 kg mass that hangs farther from the center than the 0.50 kg mass; in each of those arrangements the torque from the 1.0 kg mass is the larger one.",
+   "images": [
+    {
+     "file": "ap1_u5_55_pq3.png",
+     "rel": "media/ap1_u5_55_pq3.png",
+     "width": 0.38
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-PQ4",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u5_55_pq4.png}\n\nA uniform horizontal beam of mass $M$ and length $L_{0}$ is attached to a hinge at point P, with the opposite end supported by a cable, as shown in the figure. The angle between the beam and the cable is $\\theta_{0}$. What is the magnitude of the torque that the cable exerts on the beam?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{MgL_{0}}{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$MgL$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{MgL_{0}\\sin(\\theta_{0})}{2}$"
+    },
+    {
+     "label": "D",
+     "text": "$MgL_{0}\\sin(\\theta_{0})$"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. Since the beam is uniform, the beam’s weight can be modeled as acting downward perpendicular to and at the center of the beam. The force that the hinge exerts on the beam is unknown. Calculating the sum of the individual torques about point P where the hinge is located allows for the torque exerted on the beam from the cable to be determined.\n\n$\\Sigma\\tau=I\\alpha$\n\n$\\Sigma\\tau=I(0)$\n\n$\\Sigma\\tau=0$\n\n$\\tau_{\\mathrm{cable}}-\\tau_{\\mathrm{gravity}}=0$\n\n$\\tau_{\\mathrm{cable}}=\\tau_{\\mathrm{gravity}}$\n\n$\\tau_{\\mathrm{cable}}=r_{\\perp}F_{g}$\n\n$\\tau_{\\mathrm{cable}}=\\left(\\frac{L_{0}}{2}\\right)Mg$\n\n$\\tau_{\\mathrm{cable}}=\\frac{MgL_{0}}{2}$",
+   "images": [
+    {
+     "file": "ap1_u5_55_pq4.png",
+     "rel": "media/ap1_u5_55_pq4.png",
+     "width": 0.41
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-PQ5",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u5_55_pq5.png}\n\nA wheel of radius $R$ and negligible mass is mounted on a horizontal frictionless axle so that the wheel is in a vertical plane. Three small objects having masses $m$, $M$, and $2M$, respectively, are mounted on the rim of the wheel, as shown above. If the system is in static equilibrium, what is the value of $m$ in terms of $M$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{M}{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$M$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{3M}{2}$"
+    },
+    {
+     "label": "D",
+     "text": "$2M$"
+    },
+    {
+     "label": "E",
+     "text": "$\\frac{5M}{2}$"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The wheel is in static equilibrium, so the net torque about the axle is zero. The object of mass $2M$ is on the horizontal diameter, at a distance $R$ to the right of the axle, and the object of mass $m$ is at a distance $R$ to the left of the axle. The object of mass $M$ is mounted $60^{\\circ}$ above the horizontal diameter, so its lever arm is the horizontal distance from the axle to its position, which is $R\\cos 60^{\\circ}=\\frac{R}{2}$.\n\n$\\Sigma\\tau=mgR+Mg(R\\cos 60^{\\circ})-2MgR=0$\n\n$mgR+\\frac{MgR}{2}=2MgR$\n\n$m=2M-\\frac{M}{2}=\\frac{3M}{2}$",
+   "images": [
+    {
+     "file": "ap1_u5_55_pq5.png",
+     "rel": "media/ap1_u5_55_pq5.png",
+     "width": 0.23
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-PQ6",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u5_55_pq6.png}\n\nA massless rigid rod of length $3d$ is pivoted at a fixed point W, and two forces each of magnitude $F$ are applied vertically upward as shown above. A third vertical force of magnitude $F$ may be applied, either upward or downward, at one of the labeled points. With the proper choice of direction at each point, the rod can be in equilibrium if the third force of magnitude $F$ is applied at point",
+   "choices": [
+    {
+     "label": "A",
+     "text": "W only"
+    },
+    {
+     "label": "B",
+     "text": "Y only"
+    },
+    {
+     "label": "C",
+     "text": "V or X only"
+    },
+    {
+     "label": "D",
+     "text": "V or Y only"
+    },
+    {
+     "label": "E",
+     "text": "V, W, or X"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. Take torques about the pivot at W, taking counterclockwise torques as positive. The upward force at V acts at a distance $d$ to the left of W, and the upward force at Y acts at a distance $2d$ to the right of W, so the net torque from these two forces is\n\n$\\Sigma\\tau=-Fd+F(2d)=+Fd$\n\nThe third force of magnitude $F$ must therefore produce a torque of $-Fd$. At V, an upward force has a lever arm of $d$ on the left of the pivot and gives $-Fd$, which balances the rod. At X, a downward force has a lever arm of $d$ on the right of the pivot and also gives $-Fd$, which balances the rod. At W the lever arm is zero, so a force there produces no torque, and at Y either direction gives a torque of magnitude $2Fd$, which is twice as large as needed. The rod can therefore be in equilibrium with the third force applied at V or at X only.",
+   "images": [
+    {
+     "file": "ap1_u5_55_pq6.png",
+     "rel": "media/ap1_u5_55_pq6.png",
+     "width": 0.4
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-PQ7",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "A horizontal, uniform board of weight 125 N and length 4 m is supported by vertical chains at each end. A person weighing 500 N is sitting on the board. The tension in the right chain is 250 N.\n\nHow far from the left end of the board is the person sitting?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0.4 m"
+    },
+    {
+     "label": "B",
+     "text": "1.5 m"
+    },
+    {
+     "label": "C",
+     "text": "2 m"
+    },
+    {
+     "label": "D",
+     "text": "2.5 m"
+    },
+    {
+     "label": "E",
+     "text": "3 m"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The board is uniform, so its weight of 125 N acts at its center, 2 m from either end. From the vertical force balance on the board, the left chain exerts\n\n$T_{L}=125\\ \\mathrm{N}+500\\ \\mathrm{N}-250\\ \\mathrm{N}=375\\ \\mathrm{N}$\n\nTaking torques about the left end of the board removes the left chain from the equation, because that force acts at the axis of rotation, so only the weight of the board, the person, and the right chain exert torques:\n\n$(250\\ \\mathrm{N})(4\\ \\mathrm{m})=(125\\ \\mathrm{N})(2\\ \\mathrm{m})+(500\\ \\mathrm{N})x$\n\n$1000\\ \\mathrm{N\\cdot m}=250\\ \\mathrm{N\\cdot m}+(500\\ \\mathrm{N})x$\n\n$x=1.5\\ \\mathrm{m}$\n\nThe person is sitting 1.5 m from the left end of the board.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-PQ8",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u5_55_pq8.png}\n\nAn object weighing 120 N is set on a rigid beam of negligible mass at a distance of 3 m from a pivot, as shown above. A vertical force is to be applied to the other end of the beam a distance of 4 m from the pivot to keep the beam at rest and horizontal. What is the magnitude $F$ of the force required?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "10 N"
+    },
+    {
+     "label": "B",
+     "text": "30 N"
+    },
+    {
+     "label": "C",
+     "text": "90 N"
+    },
+    {
+     "label": "D",
+     "text": "120 N"
+    },
+    {
+     "label": "E",
+     "text": "160 N"
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The beam has negligible mass, so the only forces that exert a torque about the pivot are the weight of the 120 N object and the applied force $F$. The beam is at rest and horizontal, so the net torque about the pivot is zero and the two torques must be equal in magnitude:\n\n$(120\\ \\mathrm{N})(3\\ \\mathrm{m})=F(4\\ \\mathrm{m})$\n\n$F=\\frac{360\\ \\mathrm{N\\cdot m}}{4\\ \\mathrm{m}}=90\\ \\mathrm{N}$",
+   "images": [
+    {
+     "file": "ap1_u5_55_pq8.png",
+     "rel": "media/ap1_u5_55_pq8.png",
+     "width": 0.33
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-PQ9",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u5_55_pq9.png}\n\nA meterstick with a uniformly distributed mass of 0.5 kg is supported by a pivot placed at the 0.25 m mark from the left, as shown. At the left end, a small object of mass 1.0 kg is placed at the zero mark, and a second small object of mass 0.5 kg is placed at the 0.5 m mark. The meterstick is supported so that it remains horizontal, and then it is released from rest. One second after it is released, what is the change in the angular momentum of the meterstick?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0"
+    },
+    {
+     "label": "B",
+     "text": "$500\\ \\mathrm{kg\\cdot m^{2}/s}$"
+    },
+    {
+     "label": "C",
+     "text": "$1000\\ \\mathrm{kg\\cdot m^{2}/s}$"
+    },
+    {
+     "label": "D",
+     "text": "The change in angular momentum of the meterstick cannot be determined from this information."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The change in angular momentum of the meterstick is equal to the net torque exerted on the meterstick times the time for which that torque is exerted. In this case, there are 5 forces exerted on the rod. The normal force upward from the pivot acts at the pivot and so exerts no torque. The force applied from the 1.0 kg object, which is equal to 10 N, gives a torque equal to $\\tau = Fd\\sin\\theta = (10\\ \\mathrm{N})(0.25\\ \\mathrm{m})\\sin 90^{\\circ} = 2.5\\ \\mathrm{N\\cdot m}$. This torque is exerted so that it would cause a counterclockwise rotation. The force of gravity exerted on the rod itself is equal to the weight of the rod, and causes a torque equal to $\\tau = Fd\\sin\\theta = (5\\ \\mathrm{N})(0.25\\ \\mathrm{m})\\sin 90^{\\circ} = 1.25\\ \\mathrm{N\\cdot m}$, and will cause a clockwise rotation. The 0.5 kg object also exerts a torque on the rod equal to $\\tau = Fd\\sin\\theta = (5\\ \\mathrm{N})(0.25\\ \\mathrm{m})\\sin 90^{\\circ} = 1.25\\ \\mathrm{N\\cdot m}$, also in a clockwise direction. The net torque then on the rod is equal to zero. The rod will not rotate when released, and its angular momentum will not change.",
+   "images": [
+    {
+     "file": "ap1_u5_55_pq9.png",
+     "rel": "media/ap1_u5_55_pq9.png",
+     "width": 0.47
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-PQ10",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 10,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.67\\linewidth]{media/ap1_u5_55_pq10.png}\n\nThe center of mass of a uniform meterstick is placed on a fulcrum. Two objects of known mass, $m_{1}$ and $m_{2}$, are hung at known positions on the meterstick. One end of a string is attached to one end of the meterstick, and the other end of the string is looped around a pulley and connected to hanging object X of unknown mass, as shown in the figure. The meterstick does not rotate and is level with the horizontal. Which of the following measuring devices, if any, should be used to make measurements to determine the unknown mass of object X? Justify your selection.",
+   "choices": [
+    {
+     "label": "A",
+     "text": "A ruler, because the length of the string that is looped around the pulley should be measured."
+    },
+    {
+     "label": "B",
+     "text": "A protractor, because the angle between the force due to gravity exerted on objects $m_{1}$ and $m_{2}$ and the distance between where the force is applied and the tip of the fulcrum should be measured."
+    },
+    {
+     "label": "C",
+     "text": "A motion sensor, because the distance per unit of time of object X should be measured."
+    },
+    {
+     "label": "D",
+     "text": "No additional equipment or measurements are needed, because the force due to gravity exerted on objects $m_{1}$ and $m_{2}$ and the distance between where the force is applied and the tip of the fulcrum are already known."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The mass of object X can be determined without additional measurements. The torque exerted on the meterstick from each object must be determined.\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = rF_{g}$\n\n$\\tau = rmg$\n\nFor object of mass $m_{1}$, $\\tau = r_{1}m_{1}g$. For object of mass $m_{2}$, $\\tau = r_{2}m_{2}g$. The distance $r$ represents the distance from the axis of rotation to the position at which the force is applied to the seesaw. Newton's second law of motion in the context of angular dynamics can now be applied.\n\n$\\Sigma\\tau = \\tau_{1} - \\tau_{2} + \\tau_{3}$\n\n$0 = \\tau_{1} - \\tau_{2} + \\tau_{3}$\n\n$\\tau_{3} = \\tau_{2} - \\tau_{1}$\n\n$r_{3}m_{3}g = r_{2}m_{2}g - r_{1}m_{1}g$\n\n$r_{3}m_{3} = r_{2}m_{2} - r_{1}m_{1}$\n\n$m_{3} = \\frac{r_{2}m_{2} - r_{1}m_{1}}{r_{3}}$\n\nAll quantities for $r$ can be measured directly from the meterstick, and the masses of objects $m_{1}$ and $m_{2}$ are known.",
+   "images": [
+    {
+     "file": "ap1_u5_55_pq10.png",
+     "rel": "media/ap1_u5_55_pq10.png",
+     "width": 0.67
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-PQ11",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 11,
+   "qtype": "mcq",
+   "stem": "Three identical forces of magnitude $F_{0}$ are applied to a meterstick that rests on a horizontal table, as shown in the diagram. At what location on the meterstick would a fourth force, also of magnitude $F_{0}$, need to be applied in order to establish static equilibrium?\n\n\\includegraphics[width=0.51\\linewidth]{media/ap1_u5_55_pq11.png}",
+   "choices": [
+    {
+     "label": "A",
+     "text": "A"
+    },
+    {
+     "label": "B",
+     "text": "B"
+    },
+    {
+     "label": "C",
+     "text": "C"
+    },
+    {
+     "label": "D",
+     "text": "D"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The meterstick will rotate about an axis through its center of mass, which is halfway between locations B and C. The two forces exerted at near the ends of the meterstick are equidistant from the center of mass so exert torques that are equal in magnitude but in opposite directions, resulting in a combined torque from these two forces of zero. The force that is exerted at point C creates a torque that is counterclockwise. For the meterstick to be in equilibrium, an additional force of magnitude $F_{0}$ directed upward should be exerted at point B. This would cause the net force exerted on the meterstick to be zero, and create a torque equal in magnitude but in the opposite direction to the torque created by the force exerted on the meterstick at point C. The meterstick will then be in translational and rotational equilibrium.",
+   "images": [
+    {
+     "file": "ap1_u5_55_pq11.png",
+     "rel": "media/ap1_u5_55_pq11.png",
+     "width": 0.51
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-PQ12",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 12,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u5_55_pq12.png}\n\nA rod initially at rest as shown in the figure rotates freely around a pivot such that frictional forces are considered to be negligible. The rod is divided equally into four sections, with the length of each segment equal to 2.0 m. A downward force $F_{1} = 100\\ \\mathrm{N}$ is applied in the position and direction shown. A student must apply a force $F_{2}$ to the rod so that the rod remains in equilibrium. To satisfy the condition, what magnitude of force can be exerted on the rod and at what distance away can $F_{2}$ be applied? Select two answers.",
+   "choices": [
+    {
+     "label": "A",
+     "text": "50",
+     "text2": "8.0"
+    },
+    {
+     "label": "B",
+     "text": "150",
+     "text2": "6.0"
+    },
+    {
+     "label": "C",
+     "text": "200",
+     "text2": "2.0"
+    },
+    {
+     "label": "D",
+     "text": "250",
+     "text2": "1.0"
+    }
+   ],
+   "answer": "A, C",
+   "solution": "Correct. To remain in equilibrium, the net torque acting on the rod must be zero. The magnitude of the torque exerted on the rod from $F_{1}$ must first be determined.\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = rF = (4.0\\ \\mathrm{m})(100\\ \\mathrm{N})$\n\n$\\tau = 400\\ \\mathrm{N\\cdot m}$\n\nThe torque exerted on the rod from $F_{2}$ must be of the same magnitude but opposite in direction. For the choice of 50 N at 8.0 m the torque is determined as follows.\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = rF = (8.0\\ \\mathrm{m})(50\\ \\mathrm{N})$\n\n$\\tau = 400\\ \\mathrm{N\\cdot m}$\n\nFor the choice of 200 N at 2.0 m the torque is determined as follows.\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = r F = (2.0\\ \\mathrm{m})(200\\ \\mathrm{N})$\n\n$\\tau = 400\\ \\mathrm{N\\cdot m}$\n\nBoth choices give a torque of 400 N·m about the pivot, equal in magnitude to the torque from $F_{1}$, so either one keeps the rod in rotational equilibrium.",
+   "images": [
+    {
+     "file": "ap1_u5_55_pq12.png",
+     "rel": "media/ap1_u5_55_pq12.png",
+     "width": 0.51
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "choice_layout": "table",
+   "table_headers": [
+    "Magnitude of $F_{2}$",
+    "Distance from pivot (m)"
+   ]
+  },
+  {
+   "id": "AP1-U5-5.5-PQ13",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 13,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.70\\linewidth]{media/ap1_u5_55_pq13.png}\n\nTwo students, X and Y, sit on a seesaw that is in static equilibrium, as shown in the figure. A fulcrum is located at the center of the seesaw. The mass $m_{Y}$ of Student Y is known. A third student, Z, must determine the mass of Student X. Which of the following measurements should Student Z make in order to determine the mass of Student X? Justify your selection.",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The length of the seesaw, because the entire length of the seesaw is in static equilibrium."
+    },
+    {
+     "label": "B",
+     "text": "The distance that Student X is from the edge of the seesaw and the distance that Student Y is from the edge of the seesaw, because the seesaw would no longer be in static equilibrium if one or both students moved closer to the edge of the seesaw."
+    },
+    {
+     "label": "C",
+     "text": "The distance that Student X is from the center of the seesaw and the distance that Student Y is from the center of the seesaw, because these are the distances from the fulcrum to the location of the forces exerted on the two-student-seesaw system."
+    },
+    {
+     "label": "D",
+     "text": "The mass of the seesaw, because a force due to gravity is exerted on the seesaw from Earth."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The torque exerted on the seesaw from Student X and Student Y must be determined.\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = rF_{g}$\n\n$\\tau = rmg$\n\nThe distance $r$ represents the distance from the axis of rotation to the position at which the force is applied to the seesaw. Therefore, the distance from each student to the edge of the seesaw is not necessary.\n\nFor Student X, $\\tau = r_{X}m_{X}g$. For Student Y, $\\tau = r_{Y}m_{Y}g$. Newton's second law of motion in the context of angular dynamics can now be applied. The mass of Student Y is known, which means that $r$ for both students should be measured. Setting the two torques equal, $r_{X}m_{X}g = r_{Y}m_{Y}g$, gives $m_{X} = \\frac{r_{Y}m_{Y}}{r_{X}}$, which is why the distance of each student from the center of the seesaw is the measurement that matters.",
+   "images": [
+    {
+     "file": "ap1_u5_55_pq13.png",
+     "rel": "media/ap1_u5_55_pq13.png",
+     "width": 0.7
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-PQ14",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 14,
+   "qtype": "mcq",
+   "stem": "The figures below indicate forces acting on a rod in different situations. The lengths of the force vectors are proportional to the magnitudes of the forces. In which situation is the rod in both translational and rotational equilibrium?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u5_55_pq14a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.12\\linewidth]{media/ap1_u5_55_pq14b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.11\\linewidth]{media/ap1_u5_55_pq14c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.15\\linewidth]{media/ap1_u5_55_pq14d.png}"
+    },
+    {
+     "label": "E",
+     "text": "\\includegraphics[width=0.13\\linewidth]{media/ap1_u5_55_pq14e.png}"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The rod is in translational equilibrium when the vector sum of the forces exerted on it is zero, and it is in rotational equilibrium when the sum of the torques about any point is zero. In the situation for choice B the two forces have equal magnitudes, because their arrows have the same length, and they point in opposite directions while acting at the same point on the rod. The net force is therefore zero, and because the two forces have the same line of action their torques cancel about every point, so $\\Sigma\\tau = 0$ as well; the rod is in both translational and rotational equilibrium. In the situation for choice A the two forces are also equal and opposite, so $\\Sigma F = 0$, but they are applied at opposite ends of the rod, so they form a couple whose torque is not zero and the rod would rotate. In the situation for choice C both force vectors point to the right, so $\\Sigma F \\neq 0$ and the rod accelerates. In the situation for choice D the two forces act at the same point, so their torques cancel, but the rightward arrow is about twice as long as the leftward arrow, so the net force is not zero. In the situation for choice E the two forces are equal and opposite but are applied at different points along the rod, so they again form a couple with a nonzero torque.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.5-PQ15",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 15,
+   "qtype": "mcq",
+   "stem": "Students place the center of mass of a meterstick at the tip of a fulcrum so the meterstick does not rotate. Three objects of various mass are placed at different positions on the meterstick, as shown in the table. A fourth object is placed on the meterstick so that the meterstick and all four objects remain in static equilibrium. Which of the following could represent the mass of the object and its position on the meterstick?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0.12",
+     "text2": "66"
+    },
+    {
+     "label": "B",
+     "text": "0.50",
+     "text2": "66"
+    },
+    {
+     "label": "C",
+     "text": "0.12",
+     "text2": "34"
+    },
+    {
+     "label": "D",
+     "text": "0.50",
+     "text2": "34"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The net torque exerted on the meterstick is zero because the meterstick remains at rest in static equilibrium. The position on the meterstick does not represent the distance of a hanging object from the tip of the fulcrum. Therefore, the distance from where the force is applied on the meterstick to the tip of the fulcrum should be used. Assume that counterclockwise torques are positive.\n\n$\\Sigma\\tau = \\tau_{1} + \\tau_{2} + \\tau_{3} + \\tau_{4}$\n\n$\\Sigma\\tau = r_{\\perp 1}F_{1} + r_{\\perp 2}F_{2} + r_{\\perp 3}F_{3} + r_{\\perp 4}F_{4}$\n\n$0 = r_{1}F_{1} - r_{2}F_{2} - r_{3}F_{3} + r_{4}F_{4}$\n\n$0 = r_{1}F_{g1} - r_{2}F_{g2} - r_{3}F_{g3} + r_{4}F_{g4}$\n\n$0 = r_{1}m_{1}g - r_{2}m_{2}g - r_{3}m_{3}g + r_{4}m_{4}g$\n\n$0 = r_{1}m_{1} - r_{2}m_{2} - r_{3}m_{3} + r_{4}m_{4}$\n\n$0 = (0.3\\ \\mathrm{m})(0.5\\ \\mathrm{kg}) - (0.1\\ \\mathrm{m})(0.3\\ \\mathrm{kg}) - (0.2\\ \\mathrm{m})(0.2\\ \\mathrm{kg}) + r_{4}m_{4}$\n\n$0 = 0.08\\ \\mathrm{m\\cdot kg} + r_{4}m_{4}$\n\n$-0.08\\ \\mathrm{m\\cdot kg} = r_{4}m_{4}$\n\nSince the numerical value is negative, the object will be placed at a position on the meterstick greater than 50 cm. With $r_{4} = 0.16\\ \\mathrm{m}$ and $m_{4} = 0.5\\ \\mathrm{kg}$, the meterstick remains in static equilibrium. Therefore, the position of the object should be at a position of 0.66 m on the meterstick.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "stem_table": {
+    "position": "before",
+    "headers": [
+     "Object",
+     "Mass (kg)",
+     "Position on Meterstick (m)"
+    ],
+    "rows": [
+     [
+      "1",
+      "0.5",
+      "20"
+     ],
+     [
+      "2",
+      "0.3",
+      "60"
+     ],
+     [
+      "3",
+      "0.2",
+      "70"
+     ],
+     [
+      "4",
+      "?",
+      "?"
+     ]
+    ]
+   },
+   "choice_layout": "table",
+   "table_headers": [
+    "Mass (kg)",
+    "Position on Meterstick (m)"
+   ]
+  },
+  {
+   "id": "AP1-U5-5.5-PQ16",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.5",
+   "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "number": 16,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.17\\linewidth]{media/ap1_u5_55_pq16.png}\n\nTwo blocks are connected by a string with negligible mass that passes over a pulley with nonzero rotational inertia $I$, as shown above. The axle of the pulley has negligible friction. The string does not slip on the pulley. Block 1 has mass 4 kg and block 2 has mass 6 kg. An additional force with magnitude $F$ is initially exerted on block 1 so that the blocks do not move and is then removed.\n\nWhich of the following is most nearly the value of $F$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "20 N"
+    },
+    {
+     "label": "B",
+     "text": "40 N"
+    },
+    {
+     "label": "C",
+     "text": "60 N"
+    },
+    {
+     "label": "D",
+     "text": "$F$ cannot be determined without knowing the value of $I$."
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. To prevent the pulley from spinning, the downward force exerted on the left strand of rope must equal the downward force exerted on the right strand of rope. Those forces are supplied by the blocks hanging from those strands. The weights of block 1 and 2 are $(4\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}}) = 40\\ \\mathrm{N}$ and $(6\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}}) = 60\\ \\mathrm{N}$, respectively. So, block 1 needs an additional 20 N downward force in order for the overall downward force on blocks 1 and 2 to be the same.",
+   "images": [
+    {
+     "file": "ap1_u5_55_pq16.png",
+     "rel": "media/ap1_u5_55_pq16.png",
+     "width": 0.17
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.6-PQ1",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.6",
+   "topic_title": "Newton's Second Law in Rotational Form",
+   "number": 1,
+   "qtype": "mcq",
+   "stem": "A disk of known radius and rotational inertia can rotate without friction in a horizontal plane around its fixed central axis. The disk has a cord of negligible mass wrapped around its edge. The disk is initially at rest, and the cord can be pulled to make the disk rotate. Which of the following procedures would best determine the relationship between applied torque and the resulting change in angular momentum of the disk?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Pulling on the cord, exerting a force of 15 N for 2 s and then 25 N for 3 s, and measuring the final angular velocity of the disk"
+    },
+    {
+     "label": "B",
+     "text": "For five different time intervals, pulling on the cord, exerting a force of 15 N, and then measuring the angle through which the disk rotates in each case"
+    },
+    {
+     "label": "C",
+     "text": "For five different time intervals, pulling on the cord, exerting a force of 15 N, and then measuring the final angular velocity of the disk"
+    },
+    {
+     "label": "D",
+     "text": "For five forces of different magnitude, pulling the cord for 5 s, and then measuring the final angular velocity of the disk"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The angular impulse delivered to the disk is equal to its change in angular momentum, so the relationship to be determined is $\\tau\\Delta t=\\Delta L$. Because the disk starts from rest, its final angular momentum is $L=I\\omega$, and the torque exerted by the cord is $\\tau=rF$, where $r$ is the known radius of the disk and $F$ is the force exerted on the cord. To determine how the change in angular momentum depends on the applied torque, the student must vary the force (and therefore the torque) while keeping the time interval fixed, and then measure the final angular velocity. Choice D does exactly this: five forces of different magnitude, the same 5 s interval in every trial, and the final angular velocity of the disk in each case, so that $\\Delta L=I\\omega$ can be graphed against $\\tau=rF$.\n\nChoice A gives only two data points and changes the time interval at the same time as the force, so the effect of the torque cannot be separated from the effect of the time interval. Choice B measures the angle through which the disk rotates, which is an angular displacement rather than an angular momentum, so $\\Delta L$ cannot be found. Choice C varies the time interval while holding the force constant, which shows how $\\Delta L$ depends on $\\Delta t$ rather than on $\\tau$.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.6-PQ2",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.6",
+   "topic_title": "Newton's Second Law in Rotational Form",
+   "number": 2,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u5_56_pq2.png}\n\nThe figure above shows a rod that is fixed to a horizontal surface at pivot P. The rod is initially rotating without friction in the counterclockwise direction. At time $t$, three forces of equal magnitude are applied to the rod as shown. Which of the following is true about the angular speed and direction of rotation of the rod immediately after time $t$?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Decreasing",
+     "text2": "Counterclockwise"
+    },
+    {
+     "label": "B",
+     "text": "Decreasing",
+     "text2": "Clockwise"
+    },
+    {
+     "label": "C",
+     "text": "Increasing",
+     "text2": "Counterclockwise"
+    },
+    {
+     "label": "D",
+     "text": "Increasing",
+     "text2": "Clockwise"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. A force that is perpendicular to the rod and applied a distance $r$ from the axis of rotation through pivot P exerts a torque of magnitude $\\tau=r_{\\perp}F=rF\\sin\\theta=rF$. The middle force acts at pivot P itself, so its distance from the axis is zero and it exerts no torque at all, and only the two end forces can change the angular momentum of the rod.\n\nThe pivot is much closer to the left end of the rod than to the right end, so the force applied at the left end has the smaller distance from the axis and therefore exerts the smaller torque. The two forces push the rod in the same direction along the surface, but because they act on opposite sides of pivot P their torques are in opposite directions: the force at the left end tends to rotate the rod counterclockwise and the force at the right end tends to rotate it clockwise. The torque from the force at the right end is larger, so the net torque is clockwise, in the direction opposite to the rod's counterclockwise rotation.\n\nAccording to Newton's second law for rotation, $\\Sigma\\tau=I\\alpha$, that net torque produces a clockwise angular acceleration, so the angular speed of the rod decreases. Immediately after time $t$ the rod is still turning in the counterclockwise direction, however, because the decreasing angular speed has not yet reached zero.",
+   "images": [
+    {
+     "file": "ap1_u5_56_pq2.png",
+     "rel": "media/ap1_u5_56_pq2.png",
+     "width": 0.37
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": [],
+   "choice_layout": "table",
+   "table_headers": [
+    "Angular Speed",
+    "Direction of Rotation"
+   ]
+  },
+  {
+   "id": "AP1-U5-5.6-PQ3",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.6",
+   "topic_title": "Newton's Second Law in Rotational Form",
+   "number": 3,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u5_56_pq3.png}\n\nA disk with radius of 0.5 m is free to rotate around its center without friction. A string wrapped around the disk is pulled, as shown above, exerting a 2 N force tangent to the edge of the disk for 1 s. If the disk starts from rest, what is its angular speed after 1 s?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0 rad/s"
+    },
+    {
+     "label": "B",
+     "text": "1 rad/s"
+    },
+    {
+     "label": "C",
+     "text": "4 rad/s"
+    },
+    {
+     "label": "D",
+     "text": "It cannot be determined without knowing the rotational inertia of the disk."
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The string is tangent to the edge of the disk, so the torque it exerts about the center of the disk is\n\n$\\tau=r_{\\perp}F=(0.5\\ \\mathrm{m})(2\\ \\mathrm{N})=1.0\\ \\mathrm{N\\cdot m}$\n\nNewton's second law for rotation, $\\Sigma\\tau=I\\alpha$, then gives the angular acceleration\n\n$\\alpha=\\frac{\\tau}{I}=\\frac{1.0\\ \\mathrm{N\\cdot m}}{I}$\n\nand, because the disk starts from rest and the torque is constant, the angular speed after 1 s is\n\n$\\omega=\\omega_{0}+\\alpha t=0+\\frac{1.0\\ \\mathrm{N\\cdot m}}{I}(1\\ \\mathrm{s})=\\frac{1.0}{I}$\n\nThe torque is known, but the angular acceleration also depends on the rotational inertia of the disk, which is not given. A disk with $I=1.0\\ \\mathrm{kg\\cdot m^{2}}$ would have an angular speed of 1 rad/s after 1 s and a disk with $I=0.25\\ \\mathrm{kg\\cdot m^{2}}$ would have 4 rad/s, so none of the numerical choices can be selected and the angular speed cannot be determined from the information given.",
+   "images": [
+    {
+     "file": "ap1_u5_56_pq3.png",
+     "rel": "media/ap1_u5_56_pq3.png",
+     "width": 0.25
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.6-PQ4",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.6",
+   "topic_title": "Newton's Second Law in Rotational Form",
+   "number": 4,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u5_56_pq4.png}\n\nAn axle passes through a pulley. Each end of the axle has a string that is tied to a support. A third string is looped many times around the edge of the pulley and the free end attached to a block of mass $m_{b}$, which is held at rest. When the block is released, the block falls downward. Consider clockwise to be the positive direction of rotation, frictional effects from the axle are negligible, and the string wrapped around the disk never fully unwinds. The rotational inertia of the pulley is $\\frac{1}{2}MR^{2}$ about its center of mass.\n\nWhich of the following graphs, if any, shows the angular velocity $\\omega$ of the pulley as a function of time $t$ after the block is released from rest?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u5_56_pq4a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u5_56_pq4b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u5_56_pq4c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u5_56_pq4d.png}"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The torque applied to the pulley is constant because the tension in the string does not change, and the distance from the pulley's axle does not change. Newton's second law in the rotational form shows that net torque and angular acceleration are directly proportional. The net torque is constant, so the angular acceleration must be constant. The slope of angular speed versus time is equal to angular acceleration; therefore, the slope of the graph shown must be constant. This graph must be of the pulley's angular velocity as a function of time.\n\nThe pulley starts from rest, so $\\omega=0$ at $t=0$, and the block falls downward, which unwinds the string and makes the pulley rotate clockwise — the positive direction — so $\\omega$ is positive and grows at a steady rate. Only the straight line that starts at the origin shown in the second graph has a constant positive slope that begins at zero.",
+   "images": [
+    {
+     "file": "ap1_u5_56_pq4.png",
+     "rel": "media/ap1_u5_56_pq4.png",
+     "width": 0.33
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.6-PQ5",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.6",
+   "topic_title": "Newton's Second Law in Rotational Form",
+   "number": 5,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.96\\linewidth]{media/ap1_u5_56_pq5.png}\n\nA disk of mass $m$ slides with negligible friction to the right with speed $v_{i}$ on a horizontal table. The disk collides elastically with a uniform rod of length $\\ell$ that is at rest and free to pivot about one end, as shown in Figure 1 above. The disk rebounds to the left with speed $v_{f}$, and the rod rotates with friction and stops at a final angle $\\theta_{f}$ from its initial position, as shown in Figure 2.\n\nImmediately after the collision, the rod has angular speed $\\omega$, and the rod comes to rest a time $\\Delta t$ after the collision. If the rotational inertia of the rod about the pivot is $I$, the average torque exerted on the rod by friction while the rod is coming to rest is",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$\\frac{I\\omega}{\\Delta t}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{2I\\omega}{\\Delta t}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{I\\omega}{\\ell\\Delta t}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{2I\\omega}{\\ell\\Delta t}$"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. The relationship between torque and angular momentum is given by $\\tau=\\frac{\\Delta L}{\\Delta t}$, and the change $\\Delta L$ of the angular momentum is given by $\\Delta L=I\\Delta\\omega$. Therefore, $\\tau=\\frac{I\\omega}{\\Delta t}$ because the initial angular speed is $\\omega$ and the final angular speed is zero.\n\nWriting the two relations together makes the result explicit:\n\n$\\tau=\\frac{\\Delta L}{\\Delta t}=\\frac{I\\Delta\\omega}{\\Delta t}=\\frac{I(\\omega-0)}{\\Delta t}=\\frac{I\\omega}{\\Delta t}$\n\nThe length $\\ell$ of the rod does not appear in the result, because the rotational inertia $I$ about the pivot already contains all of the geometry of the rod. A factor of 2 does not appear either, because friction brings the rod uniformly from $\\omega$ to rest; a factor of 2 would belong to the angular displacement, $\\Delta\\theta=\\frac{1}{2}\\omega\\Delta t$, not to the change in angular momentum.",
+   "images": [
+    {
+     "file": "ap1_u5_56_pq5.png",
+     "rel": "media/ap1_u5_56_pq5.png",
+     "width": 0.96
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.6-PQ6",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.6",
+   "topic_title": "Newton's Second Law in Rotational Form",
+   "number": 6,
+   "qtype": "mcq",
+   "stem": "A wheel with radius 0.33 m and rotational inertia $2.0\\ \\mathrm{kg\\cdot m^{2}}$ spins on an axle with an initial angular speed of 3.0 rad/s. Friction in the axle exerts a torque on the wheel, causing the wheel to stop after 6.0 s. The average torque exerted on the wheel as it slows down has magnitude",
+   "choices": [
+    {
+     "label": "A",
+     "text": "0.50 N·m"
+    },
+    {
+     "label": "B",
+     "text": "1.0 N·m"
+    },
+    {
+     "label": "C",
+     "text": "2.0 N·m"
+    },
+    {
+     "label": "D",
+     "text": "3.0 N·m"
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The average angular acceleration must first be determined by applying the correct angular kinematic equation.\n\n$\\omega=\\omega_{0}+\\alpha t$\n\n$\\alpha t=\\omega-\\omega_{0}$\n\n$\\alpha=\\frac{\\omega-\\omega_{0}}{t}$\n\n$\\alpha=\\frac{(0.0\\ \\mathrm{rad/s})-(3.0\\ \\mathrm{rad/s})}{6.0\\ \\mathrm{s}}$\n\n$\\alpha=\\frac{-3.0\\ \\mathrm{rad/s}}{6.0\\ \\mathrm{s}}$\n\n$\\alpha=-0.50\\ \\mathrm{rad/s^{2}}$\n\nNewton's second law in the context of rotational motion may now be applied to this situation.\n\n$\\Sigma\\tau=I\\alpha$\n\n$\\Sigma\\tau=(2.0\\ \\mathrm{kg\\cdot m^{2}})(0.50\\ \\mathrm{rad/s^{2}})$\n\n$\\Sigma\\tau=1.0\\ \\mathrm{N\\cdot m}$\n\nThe torque is opposite the rotation, so the wheel slows down, and its magnitude is 1.0 N·m. The radius of the wheel is not needed, because the rotational inertia about the axle is already given.",
+   "images": [],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.6-PQ7",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.6",
+   "topic_title": "Newton's Second Law in Rotational Form",
+   "number": 7,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.21\\linewidth]{media/ap1_u5_56_pq7.png}\n\nA bicycle wheel of known rotational inertia is free to rotate about its central axis. With the wheel initially at rest, a student wraps a string around the wheel and pulls the string with a spring scale, causing the wheel to rotate. The student records the tension in the string and the time for which the string was pulled. Without measuring the wheel's final angular speed, can the student find the magnitude of the wheel's final angular momentum, and what is a correct explanation?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "Yes. The student has sufficient information already."
+    },
+    {
+     "label": "B",
+     "text": "Yes. The student also needs to measure the wheel's radius to calculate the torque exerted on the wheel."
+    },
+    {
+     "label": "C",
+     "text": "No. Angular momentum can only be found by measuring rotational inertia and angular speed."
+    },
+    {
+     "label": "D",
+     "text": "No. Measuring the radius would allow the student to calculate the torque, not the angular momentum."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. The wheel is initially at rest, meaning that its initial angular momentum is zero. The force exerted on the wheel multiplied by the distance between the application of the force and the center of the wheel will give the torque exerted on the wheel. The torque exerted on the wheel multiplied by the time the force is exerted for is equal to the angular impulse or change in angular momentum of the wheel. For final angular momentum to be calculated, the student needs to measure the radius of the wheel.\n\nThe relationship is\n\n$\\Delta L=\\tau\\Delta t=(rT)\\Delta t$\n\nwhere $T$ is the tension read from the spring scale and $\\Delta t$ is the time for which the string was pulled. The tension and the time are already recorded and the rotational inertia of the wheel is known, but the lever arm $r$ — the radius of the wheel — is not, so the torque and therefore the change in angular momentum cannot be computed until the radius is measured.",
+   "images": [
+    {
+     "file": "ap1_u5_56_pq7.png",
+     "rel": "media/ap1_u5_56_pq7.png",
+     "width": 0.21
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.6-PQ8",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.6",
+   "topic_title": "Newton's Second Law in Rotational Form",
+   "number": 8,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.57\\linewidth]{media/ap1_u5_56_pq8.png}\n\nOne end of a string is attached to the ceiling, and the other end of the string is attached to a cradle that has a meterstick that runs through it. The meterstick can slide through the cradle so that the horizontal position of a point on the meterstick can be changed in the horizontal direction. Students may hang objects of various masses from the meterstick, as shown in the figure. The students notice that when the meterstick-cradle-object-object system is not balanced, the meterstick will rotate.\n\n\\includegraphics[width=0.68\\linewidth]{media/ap1_u5_56_pq8b.png}\n\nConsider the situation shown above in which the center of the meterstick is aligned with the center of the cradle, which is at a position of $x=0\\ \\mathrm{m}$. The system is released from rest. Which of the following claims is correct about the motion of the system containing the meterstick, cradle, and two objects if the system is free to rotate?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The system will rotate in the clockwise direction with a constant angular speed."
+    },
+    {
+     "label": "B",
+     "text": "The system will rotate in the clockwise direction with an increasing angular speed."
+    },
+    {
+     "label": "C",
+     "text": "The system will rotate in the counterclockwise direction with a constant angular speed."
+    },
+    {
+     "label": "D",
+     "text": "The system will rotate in the counterclockwise direction with an increasing angular speed."
+    }
+   ],
+   "answer": "B",
+   "solution": "Correct. According to Newton's second law of motion in the context of rotational motion, a net torque exerted on a system will cause the system to experience an angular acceleration as the system rotates around its axis of rotation. In this case, a net torque is exerted on the system. Note that the net torque, and therefore the angular acceleration, is not constant.\n\nThe equation for the torque exerted on an object should be considered.\n\n$\\tau=r_{\\perp}F=rF\\sin\\theta$\n\n1.0 kg object on the left side of the cradle\n\n$\\tau=r_{\\perp}F=rF\\sin\\theta$\n\n$\\tau=r_{\\perp}F=rF\\sin(90^{\\circ})$\n\n$\\tau=rF$\n\n$\\tau=rmg$\n\n$\\tau=(0.25\\ \\mathrm{m})(1.0\\ \\mathrm{kg})(10\\ \\mathrm{N/kg})$\n\n$\\tau=2.5\\ \\mathrm{N\\cdot m}$\n\n1.0 kg object on the right of the cradle\n\n$\\tau=r_{\\perp}F=rF\\sin\\theta$\n\n$\\tau=r_{\\perp}F=rF\\sin(90^{\\circ})$\n\n$\\tau=rF$\n\n$\\tau=rmg$\n\n$\\tau=(0.50\\ \\mathrm{m})(1.0\\ \\mathrm{kg})(10\\ \\mathrm{N/kg})$\n\n$\\tau=5.0\\ \\mathrm{N\\cdot m}$\n\nBecause the torques are not equal, the system will not remain at rest.\n\nNewton's second law of motion in the context of rotational motion can now be considered.\n\n$\\Sigma\\tau=I\\alpha$\n\n$\\tau_{Right}-\\tau_{Left}=I\\alpha$\n\n$\\alpha=\\frac{\\tau_{Right}-\\tau_{Left}}{I}$\n\nBecause the torque on the right side of the cradle is greater than the torque on the left side of the cradle, the system will experience an angular acceleration. If the system is released from rest and it may freely rotate, the system's angular speed will increase. Furthermore, the system will rotate in the clockwise direction, because the torque on the right side of the cradle is greater than the torque on the left side of the cradle, so the right end of the meterstick is pushed downward.\n\nThe net torque is not constant, because as the meterstick rotates the lever arm $r_{\\perp}=r\\cos\\theta$ of each hanging object changes, so the angular acceleration changes as well and the angular speed does not increase at a constant rate.",
+   "images": [
+    {
+     "file": "ap1_u5_56_pq8.png",
+     "rel": "media/ap1_u5_56_pq8.png",
+     "width": 0.57
+    },
+    {
+     "file": "ap1_u5_56_pq8b.png",
+     "rel": "media/ap1_u5_56_pq8b.png",
+     "width": 0.68
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.6-PQ9",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.6",
+   "topic_title": "Newton's Second Law in Rotational Form",
+   "number": 9,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u5_56_pq9.png}\n\nThe figure above represents a stick of uniform density that is attached to a pivot at the right end and has equally spaced marks along its length. Any one or a combination of the four forces shown can be exerted on the stick as indicated.\n\nWhich of the four forces, when exerted in the absence of the other three forces, will change the angular momentum of the stick at the smallest rate?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "$F_{1}$"
+    },
+    {
+     "label": "B",
+     "text": "$F_{2}$"
+    },
+    {
+     "label": "C",
+     "text": "$F_{3}$"
+    },
+    {
+     "label": "D",
+     "text": "$F_{4}$"
+    }
+   ],
+   "answer": "D",
+   "solution": "Correct. The rate of change of the angular momentum of the stick can be determined by applying the equation for angular impulse,\n\n$\\Delta L=\\tau\\Delta t$\n\nso that\n\n$\\tau=\\frac{\\Delta L}{\\Delta t}$\n\nThe applied force that results in the smallest torque exerted on the stick will be the applied force that changes the angular momentum of the stick at the smallest rate. The equation for torque may now be applied.\n\n$\\tau=r_{\\perp}F=rF\\sin\\theta$\n\n$\\tau=r_{\\perp}F=rF\\sin(90^{\\circ})$\n\n$\\tau=rF$\n\n$\\tau=(2.0\\ \\mathrm{m})(25\\ \\mathrm{N})$\n\n$\\tau=50\\ \\mathrm{N\\cdot m}$\n\nAll other torques have a magnitude of 100 N·m or 75 N·m: $F_{1}$ acts 0.50 m from the pivot, $F_{2}$ acts 1.0 m from the pivot, and $F_{3}$ acts 1.5 m from the pivot, so the four torques are $(0.50\\ \\mathrm{m})(200\\ \\mathrm{N})=100\\ \\mathrm{N\\cdot m}$, $(1.0\\ \\mathrm{m})(100\\ \\mathrm{N})=100\\ \\mathrm{N\\cdot m}$, $(1.5\\ \\mathrm{m})(50\\ \\mathrm{N})=75\\ \\mathrm{N\\cdot m}$, and $(2.0\\ \\mathrm{m})(25\\ \\mathrm{N})=50\\ \\mathrm{N\\cdot m}$. $F_{4}$ is the force that exerts the smallest torque, so it is the force that changes the angular momentum of the stick at the smallest rate.",
+   "images": [
+    {
+     "file": "ap1_u5_56_pq9.png",
+     "rel": "media/ap1_u5_56_pq9.png",
+     "width": 0.55
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.6-PQ10",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.6",
+   "topic_title": "Newton's Second Law in Rotational Form",
+   "number": 10,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u5_56_pq10.png}\n\nA disk is initially rotating counterclockwise around a fixed axis with angular speed $\\omega_{0}$.\n\nAt time $t=0$, the two forces shown in the figure above are exerted on the disk. If counterclockwise is positive, which of the following could show the angular velocity of the disk as a function of time?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u5_56_pq10a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u5_56_pq10b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u5_56_pq10c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u5_56_pq10d.png}"
+    }
+   ],
+   "answer": "C",
+   "solution": "This option is correct. The net torque on the disk is constant and oriented clockwise. So, the disk has a constant clockwise angular acceleration. Because counterclockwise is positive, this angular acceleration — the rate of change of the angular velocity — is constant and negative.\n\nBoth forces are tangent to the edge of the disk, so each exerts a torque of magnitude $\\tau=RF$ about the center. The 20 N force acts on the left edge and exerts a counterclockwise torque of $(20\\ \\mathrm{N})R$, while the 40 N force acts on the right edge and exerts a clockwise torque of $(40\\ \\mathrm{N})R$. The net torque is therefore $(20\\ \\mathrm{N})R$ clockwise, which is constant in both magnitude and direction, so by $\\Sigma\\tau=I\\alpha$ the angular acceleration is constant and negative. The graph must therefore be a straight line that starts at the positive value $\\omega_{0}$ at $t=0$ and decreases at a constant rate, eventually crossing zero and becoming negative — which is the graph in choice C.",
+   "images": [
+    {
+     "file": "ap1_u5_56_pq10.png",
+     "rel": "media/ap1_u5_56_pq10.png",
+     "width": 0.28
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.6-PQ11",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.6",
+   "topic_title": "Newton's Second Law in Rotational Form",
+   "number": 11,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u5_56_pq11.png}\n\nA student conducts an experiment to determine the relationship between applied torque and change in angular velocity. The student uses the apparatus shown in the figure above, consisting of two disks that are glued together and mounted on a horizontal axle. Blocks of varying mass are hung from a string wound around the smaller disk. The blocks are released from rest, exerting different torques on the disks, and are allowed to fall a fixed distance. For each block, the time of fall $t$ and the final angular velocity $\\omega_{f}$ of the disks are measured. There is considerable friction between the disks and the axle. Which of the following best represents a plot that can be obtained from the student's data?",
+   "choices": [
+    {
+     "label": "A",
+     "text": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u5_56_pq11a.png}"
+    },
+    {
+     "label": "B",
+     "text": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u5_56_pq11b.png}"
+    },
+    {
+     "label": "C",
+     "text": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u5_56_pq11c.png}"
+    },
+    {
+     "label": "D",
+     "text": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u5_56_pq11d.png}"
+    }
+   ],
+   "answer": "A",
+   "solution": "Correct. Each block is released from rest, so the disks turn with a constant angular acceleration and the final angular velocity is $\\omega_{f}=\\alpha t$. The quantity plotted on the vertical axis is therefore\n\n$\\frac{\\omega_{f}}{t}=\\alpha$\n\nNewton's second law for rotation applied to the disks gives $\\Sigma\\tau=I\\alpha$. The string exerts an applied torque $\\tau_{applied}$ on the smaller disk, but the considerable friction between the disks and the axle exerts a constant torque in the opposite direction, so\n\n$\\Sigma\\tau=\\tau_{applied}-\\tau_{friction}=I\\alpha$\n\n$\\alpha=\\frac{\\tau_{applied}-\\tau_{friction}}{I}=\\frac{1}{I}\\tau_{applied}-\\frac{\\tau_{friction}}{I}$\n\nA graph of $\\frac{\\omega_{f}}{t}$ against the applied torque is therefore a straight line whose slope is $\\frac{1}{I}$ and whose vertical intercept is negative: the line reaches the horizontal axis at a nonzero applied torque, the torque just large enough to overcome the friction torque, and it passes below the origin if it is extrapolated back to zero torque. Only the first graph shows data whose straight-line trend meets the horizontal axis at a finite applied torque (a negative vertical intercept).\n\nIn the second graph the data extrapolate to a large positive vertical intercept, which would mean an angular acceleration even when almost no torque is applied — impossible with considerable friction. The third graph passes through the origin, which would be the frictionless result. The fourth graph has a negative slope, which would mean that a larger applied torque produces a smaller angular acceleration.",
+   "images": [
+    {
+     "file": "ap1_u5_56_pq11.png",
+     "rel": "media/ap1_u5_56_pq11.png",
+     "width": 0.18
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
+  },
+  {
+   "id": "AP1-U5-5.6-PQ12",
+   "unit": 5,
+   "unit_title": "Torque and Rotational Dynamics",
+   "topic": "5.6",
+   "topic_title": "Newton's Second Law in Rotational Form",
+   "number": 12,
+   "qtype": "mcq",
+   "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u5_56_pq12.png}\n\nA student conducts an experiment in which the angular velocity of a rotating object about a central axis of rotation changes as a function of time, as shown by the graph. The student makes the following claim.\n\n“The net torque responsible for the rotation of the object changes direction at approximately 5.0 s.”\n\nWhich of the following statements is correct about the student's evaluation of the data from the graph? Justify your selection.",
+   "choices": [
+    {
+     "label": "A",
+     "text": "The student is correct, because the angular velocity cannot change direction unless the net torque also changes direction."
+    },
+    {
+     "label": "B",
+     "text": "The student is correct, because the net torque and direction exerted on the object before 5.0 s is different from the net torque and direction exerted on the object after 5.0 s."
+    },
+    {
+     "label": "C",
+     "text": "The student is incorrect, because the angular acceleration of the object remains constant."
+    },
+    {
+     "label": "D",
+     "text": "The student is incorrect, because the angular velocity is inversely related to the net torque exerted on the object."
+    }
+   ],
+   "answer": "C",
+   "solution": "Correct. The slope of a graph of an object's or point's angular velocity as a function of time represents the angular acceleration of the object or point under consideration. The slope of the graph in this experiment remains constant. Therefore, the net torque exerted on the object also remains constant due to Newton's second law of motion in an angular context.\n\n$\\alpha=\\frac{\\Delta\\omega}{\\Delta t}=\\frac{(-50\\ \\mathrm{rad/s})-(50\\ \\mathrm{rad/s})}{10\\ \\mathrm{s}}=-10\\ \\mathrm{rad/s^{2}}$\n\nThe slope is negative everywhere along the line, including at $t=5.0$ s where the angular velocity passes through zero, so $\\Sigma\\tau=I\\alpha$ is constant and directed clockwise both before and after 5.0 s. What changes at 5.0 s is only the direction of the angular velocity, not the direction of the net torque, so the student's claim is incorrect.",
+   "images": [
+    {
+     "file": "ap1_u5_56_pq12.png",
+     "rel": "media/ap1_u5_56_pq12.png",
+     "width": 0.42
+    }
+   ],
+   "difficulty": "",
+   "tags": [
+    "Practice Questions"
+   ],
+   "layout": "inline",
+   "needs_review": false,
+   "stem_blocks": [],
+   "additional_topics": []
   }
  ]
 }

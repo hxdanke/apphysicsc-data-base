@@ -1,0 +1,397 @@
+{
+  "course": "ap1",
+  "topic": "5.6",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice5.6",
+    "title": "AP Physics 1 — MCQ Practice 5.6 (Scoring Guide)",
+    "file": "402fb0fa-00de-4c1e-8100-882addf09a20_081ef041-807b-4247-a236-4537e5065945_SG_MCQPractice5.6-20261209-074600-575bdb63-8ee8-4d38-b126-3b6fcac67755.pdf",
+    "pages": 18
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "A disk of known radius and rotational inertia can rotate without friction in a horizontal plane around its fixed central axis. The disk has a cord of negligible mass wrapped around its edge. The disk is initially at rest, and the cord can be pulled to make the disk rotate. Which of the following procedures would best determine the relationship between applied torque and the resulting change in angular momentum of the disk?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Pulling on the cord, exerting a force of 15 N for 2 s and then 25 N for 3 s, and measuring the final angular velocity of the disk"
+        },
+        {
+          "label": "B",
+          "text": "For five different time intervals, pulling on the cord, exerting a force of 15 N, and then measuring the angle through which the disk rotates in each case"
+        },
+        {
+          "label": "C",
+          "text": "For five different time intervals, pulling on the cord, exerting a force of 15 N, and then measuring the final angular velocity of the disk"
+        },
+        {
+          "label": "D",
+          "text": "For five forces of different magnitude, pulling the cord for 5 s, and then measuring the final angular velocity of the disk"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The angular impulse delivered to the disk is equal to its change in angular momentum, so the relationship to be determined is $\\tau\\Delta t=\\Delta L$. Because the disk starts from rest, its final angular momentum is $L=I\\omega$, and the torque exerted by the cord is $\\tau=rF$, where $r$ is the known radius of the disk and $F$ is the force exerted on the cord. To determine how the change in angular momentum depends on the applied torque, the student must vary the force (and therefore the torque) while keeping the time interval fixed, and then measure the final angular velocity. Choice D does exactly this: five forces of different magnitude, the same 5 s interval in every trial, and the final angular velocity of the disk in each case, so that $\\Delta L=I\\omega$ can be graphed against $\\tau=rF$.\n\nChoice A gives only two data points and changes the time interval at the same time as the force, so the effect of the torque cannot be separated from the effect of the time interval. Choice B measures the angle through which the disk rotates, which is an angular displacement rather than an angular momentum, so $\\Delta L$ cannot be found. Choice C varies the time interval while holding the force constant, which shows how $\\Delta L$ depends on $\\Delta t$ rather than on $\\tau$."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u5_56_pq2.png}\n\nThe figure above shows a rod that is fixed to a horizontal surface at pivot P. The rod is initially rotating without friction in the counterclockwise direction. At time $t$, three forces of equal magnitude are applied to the rod as shown. Which of the following is true about the angular speed and direction of rotation of the rod immediately after time $t$?",
+      "images": [
+        {
+          "file": "ap1_u5_56_pq2.png",
+          "rel": "media/ap1_u5_56_pq2.png",
+          "width": 0.37
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Angular Speed",
+        "Direction of Rotation"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Decreasing",
+          "text2": "Counterclockwise"
+        },
+        {
+          "label": "B",
+          "text": "Decreasing",
+          "text2": "Clockwise"
+        },
+        {
+          "label": "C",
+          "text": "Increasing",
+          "text2": "Counterclockwise"
+        },
+        {
+          "label": "D",
+          "text": "Increasing",
+          "text2": "Clockwise"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. A force that is perpendicular to the rod and applied a distance $r$ from the axis of rotation through pivot P exerts a torque of magnitude $\\tau=r_{\\perp}F=rF\\sin\\theta=rF$. The middle force acts at pivot P itself, so its distance from the axis is zero and it exerts no torque at all, and only the two end forces can change the angular momentum of the rod.\n\nThe pivot is much closer to the left end of the rod than to the right end, so the force applied at the left end has the smaller distance from the axis and therefore exerts the smaller torque. The two forces push the rod in the same direction along the surface, but because they act on opposite sides of pivot P their torques are in opposite directions: the force at the left end tends to rotate the rod counterclockwise and the force at the right end tends to rotate it clockwise. The torque from the force at the right end is larger, so the net torque is clockwise, in the direction opposite to the rod's counterclockwise rotation.\n\nAccording to Newton's second law for rotation, $\\Sigma\\tau=I\\alpha$, that net torque produces a clockwise angular acceleration, so the angular speed of the rod decreases. Immediately after time $t$ the rod is still turning in the counterclockwise direction, however, because the decreasing angular speed has not yet reached zero."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u5_56_pq3.png}\n\nA disk with radius of 0.5 m is free to rotate around its center without friction. A string wrapped around the disk is pulled, as shown above, exerting a 2 N force tangent to the edge of the disk for 1 s. If the disk starts from rest, what is its angular speed after 1 s?",
+      "images": [
+        {
+          "file": "ap1_u5_56_pq3.png",
+          "rel": "media/ap1_u5_56_pq3.png",
+          "width": 0.25
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0 rad/s"
+        },
+        {
+          "label": "B",
+          "text": "1 rad/s"
+        },
+        {
+          "label": "C",
+          "text": "4 rad/s"
+        },
+        {
+          "label": "D",
+          "text": "It cannot be determined without knowing the rotational inertia of the disk."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The string is tangent to the edge of the disk, so the torque it exerts about the center of the disk is\n\n$\\tau=r_{\\perp}F=(0.5\\ \\mathrm{m})(2\\ \\mathrm{N})=1.0\\ \\mathrm{N\\cdot m}$\n\nNewton's second law for rotation, $\\Sigma\\tau=I\\alpha$, then gives the angular acceleration\n\n$\\alpha=\\frac{\\tau}{I}=\\frac{1.0\\ \\mathrm{N\\cdot m}}{I}$\n\nand, because the disk starts from rest and the torque is constant, the angular speed after 1 s is\n\n$\\omega=\\omega_{0}+\\alpha t=0+\\frac{1.0\\ \\mathrm{N\\cdot m}}{I}(1\\ \\mathrm{s})=\\frac{1.0}{I}$\n\nThe torque is known, but the angular acceleration also depends on the rotational inertia of the disk, which is not given. A disk with $I=1.0\\ \\mathrm{kg\\cdot m^{2}}$ would have an angular speed of 1 rad/s after 1 s and a disk with $I=0.25\\ \\mathrm{kg\\cdot m^{2}}$ would have 4 rad/s, so none of the numerical choices can be selected and the angular speed cannot be determined from the information given."
+    },
+    {
+      "number": 4,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u5_56_pq4.png}\n\nAn axle passes through a pulley. Each end of the axle has a string that is tied to a support. A third string is looped many times around the edge of the pulley and the free end attached to a block of mass $m_{b}$, which is held at rest. When the block is released, the block falls downward. Consider clockwise to be the positive direction of rotation, frictional effects from the axle are negligible, and the string wrapped around the disk never fully unwinds. The rotational inertia of the pulley is $\\frac{1}{2}MR^{2}$ about its center of mass.\n\nWhich of the following graphs, if any, shows the angular velocity $\\omega$ of the pulley as a function of time $t$ after the block is released from rest?",
+      "images": [
+        {
+          "file": "ap1_u5_56_pq4.png",
+          "rel": "media/ap1_u5_56_pq4.png",
+          "width": 0.33
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u5_56_pq4a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u5_56_pq4b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u5_56_pq4c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u5_56_pq4d.png}"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The torque applied to the pulley is constant because the tension in the string does not change, and the distance from the pulley's axle does not change. Newton's second law in the rotational form shows that net torque and angular acceleration are directly proportional. The net torque is constant, so the angular acceleration must be constant. The slope of angular speed versus time is equal to angular acceleration; therefore, the slope of the graph shown must be constant. This graph must be of the pulley's angular velocity as a function of time.\n\nThe pulley starts from rest, so $\\omega=0$ at $t=0$, and the block falls downward, which unwinds the string and makes the pulley rotate clockwise — the positive direction — so $\\omega$ is positive and grows at a steady rate. Only the straight line that starts at the origin shown in the second graph has a constant positive slope that begins at zero."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u5_56_pq5.png}\n\nA disk of mass $m$ slides with negligible friction to the right with speed $v_{i}$ on a horizontal table. The disk collides elastically with a uniform rod of length $\\ell$ that is at rest and free to pivot about one end, as shown in Figure 1 above. The disk rebounds to the left with speed $v_{f}$, and the rod rotates with friction and stops at a final angle $\\theta_{f}$ from its initial position, as shown in Figure 2.\n\nImmediately after the collision, the rod has angular speed $\\omega$, and the rod comes to rest a time $\\Delta t$ after the collision. If the rotational inertia of the rod about the pivot is $I$, the average torque exerted on the rod by friction while the rod is coming to rest is",
+      "images": [
+        {
+          "file": "ap1_u5_56_pq5.png",
+          "rel": "media/ap1_u5_56_pq5.png",
+          "width": 0.85
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{I\\omega}{\\Delta t}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\frac{2I\\omega}{\\Delta t}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{I\\omega}{\\ell\\Delta t}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{2I\\omega}{\\ell\\Delta t}$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The relationship between torque and angular momentum is given by $\\tau=\\frac{\\Delta L}{\\Delta t}$, and the change $\\Delta L$ of the angular momentum is given by $\\Delta L=I\\Delta\\omega$. Therefore, $\\tau=\\frac{I\\omega}{\\Delta t}$ because the initial angular speed is $\\omega$ and the final angular speed is zero.\n\nWriting the two relations together makes the result explicit:\n\n$\\tau=\\frac{\\Delta L}{\\Delta t}=\\frac{I\\Delta\\omega}{\\Delta t}=\\frac{I(\\omega-0)}{\\Delta t}=\\frac{I\\omega}{\\Delta t}$\n\nThe length $\\ell$ of the rod does not appear in the result, because the rotational inertia $I$ about the pivot already contains all of the geometry of the rod. A factor of 2 does not appear either, because friction brings the rod uniformly from $\\omega$ to rest; a factor of 2 would belong to the angular displacement, $\\Delta\\theta=\\frac{1}{2}\\omega\\Delta t$, not to the change in angular momentum."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "A wheel with radius 0.33 m and rotational inertia $2.0\\ \\mathrm{kg\\cdot m^{2}}$ spins on an axle with an initial angular speed of 3.0 rad/s. Friction in the axle exerts a torque on the wheel, causing the wheel to stop after 6.0 s. The average torque exerted on the wheel as it slows down has magnitude",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.50 N·m"
+        },
+        {
+          "label": "B",
+          "text": "1.0 N·m"
+        },
+        {
+          "label": "C",
+          "text": "2.0 N·m"
+        },
+        {
+          "label": "D",
+          "text": "3.0 N·m"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The average angular acceleration must first be determined by applying the correct angular kinematic equation.\n\n$\\omega=\\omega_{0}+\\alpha t$\n\n$\\alpha t=\\omega-\\omega_{0}$\n\n$\\alpha=\\frac{\\omega-\\omega_{0}}{t}$\n\n$\\alpha=\\frac{(0.0\\ \\mathrm{rad/s})-(3.0\\ \\mathrm{rad/s})}{6.0\\ \\mathrm{s}}$\n\n$\\alpha=\\frac{-3.0\\ \\mathrm{rad/s}}{6.0\\ \\mathrm{s}}$\n\n$\\alpha=-0.50\\ \\mathrm{rad/s^{2}}$\n\nNewton's second law in the context of rotational motion may now be applied to this situation.\n\n$\\Sigma\\tau=I\\alpha$\n\n$\\Sigma\\tau=(2.0\\ \\mathrm{kg\\cdot m^{2}})(0.50\\ \\mathrm{rad/s^{2}})$\n\n$\\Sigma\\tau=1.0\\ \\mathrm{N\\cdot m}$\n\nThe torque is opposite the rotation, so the wheel slows down, and its magnitude is 1.0 N·m. The radius of the wheel is not needed, because the rotational inertia about the axle is already given."
+    },
+    {
+      "number": 7,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.21\\linewidth]{media/ap1_u5_56_pq7.png}\n\nA bicycle wheel of known rotational inertia is free to rotate about its central axis. With the wheel initially at rest, a student wraps a string around the wheel and pulls the string with a spring scale, causing the wheel to rotate. The student records the tension in the string and the time for which the string was pulled. Without measuring the wheel's final angular speed, can the student find the magnitude of the wheel's final angular momentum, and what is a correct explanation?",
+      "images": [
+        {
+          "file": "ap1_u5_56_pq7.png",
+          "rel": "media/ap1_u5_56_pq7.png",
+          "width": 0.21
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes. The student has sufficient information already."
+        },
+        {
+          "label": "B",
+          "text": "Yes. The student also needs to measure the wheel's radius to calculate the torque exerted on the wheel."
+        },
+        {
+          "label": "C",
+          "text": "No. Angular momentum can only be found by measuring rotational inertia and angular speed."
+        },
+        {
+          "label": "D",
+          "text": "No. Measuring the radius would allow the student to calculate the torque, not the angular momentum."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The wheel is initially at rest, meaning that its initial angular momentum is zero. The force exerted on the wheel multiplied by the distance between the application of the force and the center of the wheel will give the torque exerted on the wheel. The torque exerted on the wheel multiplied by the time the force is exerted for is equal to the angular impulse or change in angular momentum of the wheel. For final angular momentum to be calculated, the student needs to measure the radius of the wheel.\n\nThe relationship is\n\n$\\Delta L=\\tau\\Delta t=(rT)\\Delta t$\n\nwhere $T$ is the tension read from the spring scale and $\\Delta t$ is the time for which the string was pulled. The tension and the time are already recorded and the rotational inertia of the wheel is known, but the lever arm $r$ — the radius of the wheel — is not, so the torque and therefore the change in angular momentum cannot be computed until the radius is measured."
+    },
+    {
+      "number": 8,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.57\\linewidth]{media/ap1_u5_56_pq8.png}\n\nOne end of a string is attached to the ceiling, and the other end of the string is attached to a cradle that has a meterstick that runs through it. The meterstick can slide through the cradle so that the horizontal position of a point on the meterstick can be changed in the horizontal direction. Students may hang objects of various masses from the meterstick, as shown in the figure. The students notice that when the meterstick-cradle-object-object system is not balanced, the meterstick will rotate.\n\n\\includegraphics[width=0.68\\linewidth]{media/ap1_u5_56_pq8b.png}\n\nConsider the situation shown above in which the center of the meterstick is aligned with the center of the cradle, which is at a position of $x=0\\ \\mathrm{m}$. The system is released from rest. Which of the following claims is correct about the motion of the system containing the meterstick, cradle, and two objects if the system is free to rotate?",
+      "images": [
+        {
+          "file": "ap1_u5_56_pq8.png",
+          "rel": "media/ap1_u5_56_pq8.png",
+          "width": 0.57
+        },
+        {
+          "file": "ap1_u5_56_pq8b.png",
+          "rel": "media/ap1_u5_56_pq8b.png",
+          "width": 0.68
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The system will rotate in the clockwise direction with a constant angular speed."
+        },
+        {
+          "label": "B",
+          "text": "The system will rotate in the clockwise direction with an increasing angular speed."
+        },
+        {
+          "label": "C",
+          "text": "The system will rotate in the counterclockwise direction with a constant angular speed."
+        },
+        {
+          "label": "D",
+          "text": "The system will rotate in the counterclockwise direction with an increasing angular speed."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. According to Newton's second law of motion in the context of rotational motion, a net torque exerted on a system will cause the system to experience an angular acceleration as the system rotates around its axis of rotation. In this case, a net torque is exerted on the system. Note that the net torque, and therefore the angular acceleration, is not constant.\n\nThe equation for the torque exerted on an object should be considered.\n\n$\\tau=r_{\\perp}F=rF\\sin\\theta$\n\n1.0 kg object on the left side of the cradle\n\n$\\tau=r_{\\perp}F=rF\\sin\\theta$\n\n$\\tau=r_{\\perp}F=rF\\sin(90^{\\circ})$\n\n$\\tau=rF$\n\n$\\tau=rmg$\n\n$\\tau=(0.25\\ \\mathrm{m})(1.0\\ \\mathrm{kg})(10\\ \\mathrm{N/kg})$\n\n$\\tau=2.5\\ \\mathrm{N\\cdot m}$\n\n1.0 kg object on the right of the cradle\n\n$\\tau=r_{\\perp}F=rF\\sin\\theta$\n\n$\\tau=r_{\\perp}F=rF\\sin(90^{\\circ})$\n\n$\\tau=rF$\n\n$\\tau=rmg$\n\n$\\tau=(0.50\\ \\mathrm{m})(1.0\\ \\mathrm{kg})(10\\ \\mathrm{N/kg})$\n\n$\\tau=5.0\\ \\mathrm{N\\cdot m}$\n\nBecause the torques are not equal, the system will not remain at rest.\n\nNewton's second law of motion in the context of rotational motion can now be considered.\n\n$\\Sigma\\tau=I\\alpha$\n\n$\\tau_{Right}-\\tau_{Left}=I\\alpha$\n\n$\\alpha=\\frac{\\tau_{Right}-\\tau_{Left}}{I}$\n\nBecause the torque on the right side of the cradle is greater than the torque on the left side of the cradle, the system will experience an angular acceleration. If the system is released from rest and it may freely rotate, the system's angular speed will increase. Furthermore, the system will rotate in the clockwise direction, because the torque on the right side of the cradle is greater than the torque on the left side of the cradle, so the right end of the meterstick is pushed downward.\n\nThe net torque is not constant, because as the meterstick rotates the lever arm $r_{\\perp}=r\\cos\\theta$ of each hanging object changes, so the angular acceleration changes as well and the angular speed does not increase at a constant rate."
+    },
+    {
+      "number": 9,
+      "page": 10,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u5_56_pq9.png}\n\nThe figure above represents a stick of uniform density that is attached to a pivot at the right end and has equally spaced marks along its length. Any one or a combination of the four forces shown can be exerted on the stick as indicated.\n\nWhich of the four forces, when exerted in the absence of the other three forces, will change the angular momentum of the stick at the smallest rate?",
+      "images": [
+        {
+          "file": "ap1_u5_56_pq9.png",
+          "rel": "media/ap1_u5_56_pq9.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$F_{1}$"
+        },
+        {
+          "label": "B",
+          "text": "$F_{2}$"
+        },
+        {
+          "label": "C",
+          "text": "$F_{3}$"
+        },
+        {
+          "label": "D",
+          "text": "$F_{4}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The rate of change of the angular momentum of the stick can be determined by applying the equation for angular impulse,\n\n$\\Delta L=\\tau\\Delta t$\n\nso that\n\n$\\tau=\\frac{\\Delta L}{\\Delta t}$\n\nThe applied force that results in the smallest torque exerted on the stick will be the applied force that changes the angular momentum of the stick at the smallest rate. The equation for torque may now be applied.\n\n$\\tau=r_{\\perp}F=rF\\sin\\theta$\n\n$\\tau=r_{\\perp}F=rF\\sin(90^{\\circ})$\n\n$\\tau=rF$\n\n$\\tau=(2.0\\ \\mathrm{m})(25\\ \\mathrm{N})$\n\n$\\tau=50\\ \\mathrm{N\\cdot m}$\n\nAll other torques have a magnitude of 100 N·m or 75 N·m: $F_{1}$ acts 0.50 m from the pivot, $F_{2}$ acts 1.0 m from the pivot, and $F_{3}$ acts 1.5 m from the pivot, so the four torques are $(0.50\\ \\mathrm{m})(200\\ \\mathrm{N})=100\\ \\mathrm{N\\cdot m}$, $(1.0\\ \\mathrm{m})(100\\ \\mathrm{N})=100\\ \\mathrm{N\\cdot m}$, $(1.5\\ \\mathrm{m})(50\\ \\mathrm{N})=75\\ \\mathrm{N\\cdot m}$, and $(2.0\\ \\mathrm{m})(25\\ \\mathrm{N})=50\\ \\mathrm{N\\cdot m}$. $F_{4}$ is the force that exerts the smallest torque, so it is the force that changes the angular momentum of the stick at the smallest rate."
+    },
+    {
+      "number": 10,
+      "page": 11,
+      "stem": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u5_56_pq10.png}\n\nA disk is initially rotating counterclockwise around a fixed axis with angular speed $\\omega_{0}$.\n\nAt time $t=0$, the two forces shown in the figure above are exerted on the disk. If counterclockwise is positive, which of the following could show the angular velocity of the disk as a function of time?",
+      "images": [
+        {
+          "file": "ap1_u5_56_pq10.png",
+          "rel": "media/ap1_u5_56_pq10.png",
+          "width": 0.28
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.68\\linewidth]{media/ap1_u5_56_pq10a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.68\\linewidth]{media/ap1_u5_56_pq10b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.64\\linewidth]{media/ap1_u5_56_pq10c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.64\\linewidth]{media/ap1_u5_56_pq10d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "This option is correct. The net torque on the disk is constant and oriented clockwise. So, the disk has a constant clockwise angular acceleration. Because counterclockwise is positive, this angular acceleration — the rate of change of the angular velocity — is constant and negative.\n\nBoth forces are tangent to the edge of the disk, so each exerts a torque of magnitude $\\tau=RF$ about the center. The 20 N force acts on the left edge and exerts a counterclockwise torque of $(20\\ \\mathrm{N})R$, while the 40 N force acts on the right edge and exerts a clockwise torque of $(40\\ \\mathrm{N})R$. The net torque is therefore $(20\\ \\mathrm{N})R$ clockwise, which is constant in both magnitude and direction, so by $\\Sigma\\tau=I\\alpha$ the angular acceleration is constant and negative. The graph must therefore be a straight line that starts at the positive value $\\omega_{0}$ at $t=0$ and decreases at a constant rate, eventually crossing zero and becoming negative — which is the graph in choice C."
+    },
+    {
+      "number": 11,
+      "page": 15,
+      "stem": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u5_56_pq11.png}\n\nA student conducts an experiment to determine the relationship between applied torque and change in angular velocity. The student uses the apparatus shown in the figure above, consisting of two disks that are glued together and mounted on a horizontal axle. Blocks of varying mass are hung from a string wound around the smaller disk. The blocks are released from rest, exerting different torques on the disks, and are allowed to fall a fixed distance. For each block, the time of fall $t$ and the final angular velocity $\\omega_{f}$ of the disks are measured. There is considerable friction between the disks and the axle. Which of the following best represents a plot that can be obtained from the student's data?",
+      "images": [
+        {
+          "file": "ap1_u5_56_pq11.png",
+          "rel": "media/ap1_u5_56_pq11.png",
+          "width": 0.18
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.63\\linewidth]{media/ap1_u5_56_pq11a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.63\\linewidth]{media/ap1_u5_56_pq11b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.64\\linewidth]{media/ap1_u5_56_pq11c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.64\\linewidth]{media/ap1_u5_56_pq11d.png}"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Each block is released from rest, so the disks turn with a constant angular acceleration and the final angular velocity is $\\omega_{f}=\\alpha t$. The quantity plotted on the vertical axis is therefore\n\n$\\frac{\\omega_{f}}{t}=\\alpha$\n\nNewton's second law for rotation applied to the disks gives $\\Sigma\\tau=I\\alpha$. The string exerts an applied torque $\\tau_{applied}$ on the smaller disk, but the considerable friction between the disks and the axle exerts a constant torque in the opposite direction, so\n\n$\\Sigma\\tau=\\tau_{applied}-\\tau_{friction}=I\\alpha$\n\n$\\alpha=\\frac{\\tau_{applied}-\\tau_{friction}}{I}=\\frac{1}{I}\\tau_{applied}-\\frac{\\tau_{friction}}{I}$\n\nA graph of $\\frac{\\omega_{f}}{t}$ against the applied torque is therefore a straight line whose slope is $\\frac{1}{I}$ and whose vertical intercept is negative: the line reaches the horizontal axis at a nonzero applied torque, the torque just large enough to overcome the friction torque, and it passes below the origin if it is extrapolated back to zero torque. Only the first graph shows data whose straight-line trend meets the horizontal axis at a finite applied torque (a negative vertical intercept).\n\nIn the second graph the data extrapolate to a large positive vertical intercept, which would mean an angular acceleration even when almost no torque is applied — impossible with considerable friction. The third graph passes through the origin, which would be the frictionless result. The fourth graph has a negative slope, which would mean that a larger applied torque produces a smaller angular acceleration."
+    },
+    {
+      "number": 12,
+      "page": 18,
+      "stem": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u5_56_pq12.png}\n\nA student conducts an experiment in which the angular velocity of a rotating object about a central axis of rotation changes as a function of time, as shown by the graph. The student makes the following claim.\n\n“The net torque responsible for the rotation of the object changes direction at approximately 5.0 s.”\n\nWhich of the following statements is correct about the student's evaluation of the data from the graph? Justify your selection.",
+      "images": [
+        {
+          "file": "ap1_u5_56_pq12.png",
+          "rel": "media/ap1_u5_56_pq12.png",
+          "width": 0.42
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The student is correct, because the angular velocity cannot change direction unless the net torque also changes direction."
+        },
+        {
+          "label": "B",
+          "text": "The student is correct, because the net torque and direction exerted on the object before 5.0 s is different from the net torque and direction exerted on the object after 5.0 s."
+        },
+        {
+          "label": "C",
+          "text": "The student is incorrect, because the angular acceleration of the object remains constant."
+        },
+        {
+          "label": "D",
+          "text": "The student is incorrect, because the angular velocity is inversely related to the net torque exerted on the object."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The slope of a graph of an object's or point's angular velocity as a function of time represents the angular acceleration of the object or point under consideration. The slope of the graph in this experiment remains constant. Therefore, the net torque exerted on the object also remains constant due to Newton's second law of motion in an angular context.\n\n$\\alpha=\\frac{\\Delta\\omega}{\\Delta t}=\\frac{(-50\\ \\mathrm{rad/s})-(50\\ \\mathrm{rad/s})}{10\\ \\mathrm{s}}=-10\\ \\mathrm{rad/s^{2}}$\n\nThe slope is negative everywhere along the line, including at $t=5.0$ s where the angular velocity passes through zero, so $\\Sigma\\tau=I\\alpha$ is constant and directed clockwise both before and after 5.0 s. What changes at 5.0 s is only the direction of the angular velocity, not the direction of the net torque, so the student's claim is incorrect."
+    }
+  ]
+}

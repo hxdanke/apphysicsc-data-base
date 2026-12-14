@@ -1,0 +1,95 @@
+{
+  "course": "ap1",
+  "topic": "5.4",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice5.4",
+    "title": "AP Physics 1 — MCQ Practice 5.4 (Scoring Guide)",
+    "file": "552e949f-3d8d-43db-a429-38b046152933_adaac698-1f72-451b-ad10-44467daf480f_SG_MCQPractice5.4-20261209-074502-0abd8d74-f959-496a-b6fd-8e896cf5d94f.pdf",
+    "pages": 4
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u5_54_pq1.png}\n\nIn an experiment, a solid, uniform cylinder of unknown radius $R$ and unknown rotational inertia $I_0$ about a central axle, is initially at rest. A light string is wrapped around the cylinder, as shown in the figure. The string is pulled with a constant unknown force $F_0$, causing the cylinder to rotate. After an unknown time interval $\\Delta t_0$, the string is completely unwound from the pulley and loses contact with it. To collect data, a student has access to a meterstick, stopwatch, and force probe. The cylinder may rotate but cannot be moved off of its axle. Indicate whether the force applied to the cylinder $F_0$ and the rotational inertia of the cylinder $I_0$ can be measured directly or calculated from measured quantities in the experiment.",
+      "images": [
+        {
+          "file": "ap1_u5_54_pq1.png",
+          "rel": "media/ap1_u5_54_pq1.png",
+          "width": 0.31
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "$F_0$",
+        "$I_0$"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Measured directly",
+          "text2": "Measured directly"
+        },
+        {
+          "label": "B",
+          "text": "Measured directly",
+          "text2": "Calculated from measured quantities"
+        },
+        {
+          "label": "C",
+          "text": "Calculated from measured quantities",
+          "text2": "Measured directly"
+        },
+        {
+          "label": "D",
+          "text": "Calculated from measured quantities",
+          "text2": "Calculated from measured quantities"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The meterstick can be used to measure the radius of the cylinder. The meterstick may also be used to measure the length of string that was used to produce the constant force exerted on the cylinder to cause it to rotate. The force probe can be used to directly measure the force at which the string is pulled. The stopwatch can be used to measure the total time in which the experiment is conducted. The moment of inertia of the cylinder can then be calculated from the measured quantities. The torque exerted by the string is $\\Sigma\\tau=rF\\sin(90^{\\circ})=rF$, and the angular displacement follows from the length of string unwound, $\\Delta\\theta=\\frac{\\Delta s}{r}$. The angular acceleration can be determined from $\\theta-\\theta_0=\\frac{1}{2}\\alpha t^2$, so $\\alpha=\\frac{2(\\Delta\\theta)}{t^2}$. Then $I=\\frac{\\Sigma\\tau}{\\alpha}=\\frac{rF}{\\alpha}$, where the radius of the cylinder and the length of the string can be used to determine $\\Delta\\theta$."
+    },
+    {
+      "number": 2,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u5_54_pq2.png}\n\nA person diving into a pool is initially rotating in a position with her legs pulled inward, as shown above in Figure 1. The person then stretches out her legs, as shown in Figure 2. Which of the following correctly describes the person’s rotational inertia and angular momentum about an axis though her center of mass in the two figures?",
+      "images": [
+        {
+          "file": "ap1_u5_54_pq2.png",
+          "rel": "media/ap1_u5_54_pq2.png",
+          "width": 0.4
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Rotational Inertia",
+        "Angular Momentum"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Greater in Figure 1",
+          "text2": "Greater in Figure 2"
+        },
+        {
+          "label": "B",
+          "text": "Greater in Figure 2",
+          "text2": "Greater in Figure 2"
+        },
+        {
+          "label": "C",
+          "text": "Greater in Figure 1",
+          "text2": "The same in both figures"
+        },
+        {
+          "label": "D",
+          "text": "Greater in Figure 2",
+          "text2": "The same in both figures"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The rotational inertia of an object, $I$, is proportional to $mr^2$, and the angular momentum of an object is $L=I\\omega$. By stretching her body out, the person increases the distance between some of her mass and the center, which increases the rotational inertia. Since no external net torque is acting on the person, the angular momentum stays the same."
+    }
+  ]
+}

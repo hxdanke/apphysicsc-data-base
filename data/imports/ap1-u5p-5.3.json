@@ -1,0 +1,397 @@
+{
+  "course": "ap1",
+  "topic": "5.3",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice5.3",
+    "title": "AP Physics 1 — MCQ Practice 5.3 (Scoring Guide)",
+    "file": "6e033248-7927-4eba-b97f-0114088e8e7e_7f1ee029-12e5-4927-99df-94bdf611a326_SG_MCQPractice5.3-20261209-074424-253fb4c7-6703-483c-8996-613881a78c49.pdf",
+    "pages": 14
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u5_53_pq1.png}\n\nA uniform ladder of mass $M$ and length $L$ rests against a smooth wall at an angle $\\theta_{0}$, as shown in the figure. What is the torque due to the weight of the ladder about its base?",
+      "images": [
+        {
+          "file": "ap1_u5_53_pq1.png",
+          "rel": "media/ap1_u5_53_pq1.png",
+          "width": 0.33
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$MgL\\sin(\\theta_{0})$"
+        },
+        {
+          "label": "B",
+          "text": "$MgL\\cos(\\theta_{0})$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{MgL\\sin(\\theta_{0})}{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\frac{MgL\\cos(\\theta_{0})}{2}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The torque that is exerted on the ladder due to its weight can be determined from the mathematical definition of torque. $\\tau = r_{\\perp}F$. The distance $r$ represents the distance from the axis of rotation to the position at which the force is applied to the ladder. According to the equation, the perpendicular component of this distance, in relation to the downward force due to gravity, must be determined.\n\n$\\cos(\\theta_{0}) = \\frac{r_{\\perp}}{\\frac{L}{2}}$\n\n$r_{\\perp} = \\frac{L\\cos(\\theta_{0})}{2}$\n\nThe force can now be determined.\n\n$F_{g} = mg$\n\n$F_{g} = Mg$\n\nThe torque due to the weight of the ladder can now be determined.\n\n$\\tau = r_{\\perp}F$\n\n$\\tau = \\frac{MgL\\cos(\\theta_{0})}{2}$"
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u5_53_pq2.png}\n\nThe figure above represents a stick of uniform density that is attached to a pivot at the right end and has equally spaced marks along its length. Any one or a combination of the four forces shown can be exerted on the stick as indicated.\n\nTwo of the four forces are exerted on the stick. Which of the following predictions is correct about the change in angular velocity of the stick per unit of time?",
+      "images": [
+        {
+          "file": "ap1_u5_53_pq2.png",
+          "rel": "media/ap1_u5_53_pq2.png",
+          "width": 0.55
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "When $F_{1}$ and $F_{2}$ are exerted on the stick, the stick will have the greatest change in angular velocity per unit of time."
+        },
+        {
+          "label": "B",
+          "text": "When $F_{1}$ and $F_{3}$ are exerted on the stick, the stick will not change its angular velocity per unit of time."
+        },
+        {
+          "label": "C",
+          "text": "When $F_{2}$ and $F_{3}$ are exerted on the stick, the stick's change in angular velocity per unit of time will be in the clockwise direction."
+        },
+        {
+          "label": "D",
+          "text": "When $F_{3}$ and $F_{4}$ are exerted on the stick, the stick will have the smallest change in angular velocity per unit of time."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The torque exerted on the stick by each force should be determined. For $F_{1}$, $\\tau = rF$.\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = (0.5\\ \\mathrm{m})(200\\ \\mathrm{N})$\n\n$\\tau = 100\\ \\mathrm{N\\cdot m}$\n\nFor $F_{2}$, $\\tau = rF$.\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = (1.0\\ \\mathrm{m})(100\\ \\mathrm{N})$\n\n$\\tau = 100\\ \\mathrm{N\\cdot m}$\n\nThe net torque should now be determined.\n\n$\\Sigma\\tau = \\tau_{1} + \\tau_{2}$\n\n$\\Sigma\\tau = 100\\ \\mathrm{N\\cdot m} + 100\\ \\mathrm{N\\cdot m}$\n\n$\\Sigma\\tau = 200\\ \\mathrm{N\\cdot m}$\n\nThis is the largest net torque exerted on the stick from any two of the four forces. According to Newton's second law of motion in the context of rotational motion, a net torque exerted on a system will cause the system to experience an angular acceleration as the system rotates around its axis of rotation. Therefore, the change in velocity per unit of time of the stick when these two forces are applied to the stick will be the greatest."
+    },
+    {
+      "number": 3,
+      "page": 4,
+      "stem": "A solid metal bar is at rest on a horizontal frictionless surface. It is free to rotate about a vertical axis at the left end. The figures below show forces of different magnitudes that are exerted on the bar at different locations. In which case does the bar's angular speed about the axis increase at the fastest rate?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.63\\linewidth]{media/ap1_u5_53_pq3a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u5_53_pq3b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.67\\linewidth]{media/ap1_u5_53_pq3c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.67\\linewidth]{media/ap1_u5_53_pq3d.png}"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The angular speed changes at the rate given by $\\alpha = \\frac{\\tau_{\\mathrm{net}}}{I}$, and the rotational inertia $I$ is the same in all four cases because it is the same bar about the same axis. The torque of a force exerted perpendicular to the bar is $\\tau = rF$, so the case with the greatest net torque has the greatest angular acceleration and the fastest increase in angular speed.\n\nIn case A the force $F$ is exerted at the free end, a distance $L$ from the axis.\n\n$\\tau_{A} = FL$\n\nIn case B the force $2F$ is exerted very close to the axis, so its torque is small.\n\n$\\tau_{B} = (2F)r \\ll FL$\n\nIn case C the two forces of magnitude $\\frac{F}{2}$ are exerted at about three quarters of the length and at the free end, so the torques add.\n\n$\\tau_{C} = \\frac{F}{2}\\left(\\frac{3L}{4}\\right) + \\frac{F}{2}(L) = \\frac{7FL}{8}$\n\nIn case D the force $F$ at the midpoint rotates the bar in one direction and the force $\\frac{F}{2}$ at the free end rotates it in the other direction.\n\n$\\tau_{D} = F\\left(\\frac{L}{2}\\right) - \\frac{F}{2}(L) = 0$\n\n$\\tau_{A} = FL$ is the greatest net torque, so in case A the angular speed of the bar increases at the fastest rate."
+    },
+    {
+      "number": 4,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u5_53_pq4.png}\n\nThe figure above represents the top view of a bar that can pivot about point O. The arrows represent forces of equal magnitude that can be exerted near the ends of the bar in the directions shown. Which of the following forces, when exerted together, would produce a torque about point O with the greatest magnitude?",
+      "images": [
+        {
+          "file": "ap1_u5_53_pq4.png",
+          "rel": "media/ap1_u5_53_pq4.png",
+          "width": 0.33
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "1 and 2"
+        },
+        {
+          "label": "B",
+          "text": "1 and 3"
+        },
+        {
+          "label": "C",
+          "text": "1 and 4"
+        },
+        {
+          "label": "D",
+          "text": "4 and 5"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Both 4 and 5 provide equal counterclockwise torques about point O. Since 4 and 5 have the largest $r$ values (distances from point O), they provide the greatest torque about point O."
+    },
+    {
+      "number": 5,
+      "page": 5,
+      "stem": "A meteoroid is in a circular orbit 600 km above the surface of a distant planet. The planet has the same mass as Earth but has a radius that is 90 % of Earth's (where Earth's radius is approximately 6370 km).\n\nDoes the planet exert a torque on the meteoroid with respect to the center of mass of the planet? Why or why not?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Yes, because the planet exerts a centripetal force on the meteoroid."
+        },
+        {
+          "label": "B",
+          "text": "Yes, because the meteoroid's direction of motion is constantly changing."
+        },
+        {
+          "label": "C",
+          "text": "No, because the force exerted by the planet on the meteoroid has a negligible magnitude."
+        },
+        {
+          "label": "D",
+          "text": "No, because the planet exerts a force on the meteoroid parallel to its position vector relative to the center of mass of the planet."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The planet exerts a force toward the center of mass of the planet, which is parallel to the meteoroid's position vector relative to the planet's center of mass. The position vector therefore has no component perpendicular to the force, so the torque $\\tau = r_{\\perp}F$ is zero because $r_{\\perp}$ is zero."
+    },
+    {
+      "number": 6,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u5_53_pq6.png}\n\nAn axle passes through a pulley. Each end of the axle has a string that is tied to a support. A third string is looped many times around the edge of the pulley and the free end attached to a block of mass $m_{b}$, which is held at rest. When the block is released, the block falls downward. Consider clockwise to be the positive direction of rotation, frictional effects from the axle are negligible, and the string wrapped around the disk never fully unwinds. The rotational inertia of the pulley is $\\frac{1}{2}MR^{2}$ about its center of mass.\n\nHow many forces are applied to the pulley-axle system, and how many torques are applied to the pulley about its center when the block is released from rest?",
+      "images": [
+        {
+          "file": "ap1_u5_53_pq6.png",
+          "rel": "media/ap1_u5_53_pq6.png",
+          "width": 0.34
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Number of Forces",
+        "Number of Torques"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "4",
+          "text2": "2"
+        },
+        {
+          "label": "B",
+          "text": "4",
+          "text2": "1"
+        },
+        {
+          "label": "C",
+          "text": "2",
+          "text2": "2"
+        },
+        {
+          "label": "D",
+          "text": "2",
+          "text2": "1"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. Four forces are exerted on the pulley: the force due to gravity from Earth, the force of tension as a result of the hanging block, the force of tension from one string that is connected to the ceiling, and the force of tension from the other string that is connected to the ceiling. There is only one torque that is exerted on the pulley. The net torque that is exerted on an object is directly proportional to the magnitude of the applied force exerted on the object and the radial distance between the applied force and the axis of rotation of the object. The only force that is not exerted along the pulley's axis of rotation is the force of tension as a result of the hanging block."
+    },
+    {
+      "number": 7,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u5_53_pq7.png}\n\nA regular hexagon of uniform density is initially at rest and free to rotate about an axis at its center. Three forces, $F_{A}$, $F_{B}$, and $F_{C}$, have equal magnitude and are able to be applied in the direction and at the point shown in the figure. Which of these forces, if applied individually and for the same time interval, will produce the greatest increase in the hexagon's angular speed?",
+      "images": [
+        {
+          "file": "ap1_u5_53_pq7.png",
+          "rel": "media/ap1_u5_53_pq7.png",
+          "width": 0.29
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Force $F_{A}$"
+        },
+        {
+          "label": "B",
+          "text": "Force $F_{B}$"
+        },
+        {
+          "label": "C",
+          "text": "Force $F_{C}$"
+        },
+        {
+          "label": "D",
+          "text": "All three forces produce the same change in the hexagon's angular speed."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. All the forces have identical magnitudes but are exerted in different directions. The greatest increase in angular speed will come from the force that exerts the greatest torque.\n\n$\\Delta L = \\tau_{\\mathrm{net}}\\Delta t$\n\n$I\\Delta\\omega = \\tau_{\\mathrm{net}}\\Delta t$\n\n$\\tau_{\\mathrm{net}} = rF\\sin\\theta$\n\nAll three forces are exerted at the same distance from the axis of rotation and have the same magnitude. Therefore, the greatest torque comes from force $F_{A}$ because it is directed at a 90° angle relative to the radial direction."
+    },
+    {
+      "number": 8,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u5_53_pq8.png}\n\nA uniform, rigid rod of length 2 m lies on a horizontal surface. One end of the rod can pivot about an axis that is perpendicular to the rod and along the plane of the page. A 10 N force is applied to the rod at its midpoint at an angle of 37°. A second force $F$ is applied to the free end of the rod so that the rod remains at rest, as shown in the figure. The magnitude of the torque produced by force $F$ is most nearly",
+      "images": [
+        {
+          "file": "ap1_u5_53_pq8.png",
+          "rel": "media/ap1_u5_53_pq8.png",
+          "width": 0.47
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "3.0 N·m"
+        },
+        {
+          "label": "B",
+          "text": "6.0 N·m"
+        },
+        {
+          "label": "C",
+          "text": "8.0 N·m"
+        },
+        {
+          "label": "D",
+          "text": "12.0 N·m"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. For the rod to remain at rest, the net torque exerted on the rod must be zero.\n\n$\\Sigma\\tau = I\\alpha$\n\n$\\Sigma\\tau = I(0)$\n\n$\\Sigma\\tau = 0$\n\n$\\tau_{F} - \\tau_{10} = 0$\n\n$\\tau_{F} = \\tau_{10}$\n\n$\\tau_{F} = r_{\\perp}F_{10}$\n\n$\\tau_{F} = rF_{10}\\sin(\\theta)$\n\n$\\tau_{F} = (1\\ \\mathrm{m})(10\\ \\mathrm{N})\\sin(37^{\\circ})$\n\n$\\tau_{F} = 10\\sin(37^{\\circ})$\n\n$\\tau_{F} \\approx 6.0\\ \\mathrm{N\\cdot m}$"
+    },
+    {
+      "number": 9,
+      "page": 10,
+      "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u5_53_pq9.png}\n\nA uniform rod of mass $M_{0}$ and length $L$ is free to rotate about a pivot at its left end and is released from rest when the rod is 30° below the horizontal, as shown in the figure. With respect to the pivot, the rod has rotational inertia $I_{0} = \\frac{1}{3}M_{0}L^{2}$. Which of the following expressions correctly represents the magnitude of the net torque exerted on the rod about the pivot at the moment the rod is released?",
+      "images": [
+        {
+          "file": "ap1_u5_53_pq9.png",
+          "rel": "media/ap1_u5_53_pq9.png",
+          "width": 0.49
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$M_{0}g\\left(\\frac{L}{2}\\right)\\sin(30^{\\circ})$"
+        },
+        {
+          "label": "B",
+          "text": "$M_{0}g\\left(\\frac{L}{2}\\right)\\sin(60^{\\circ})$"
+        },
+        {
+          "label": "C",
+          "text": "$M_{0}gL\\sin(30^{\\circ})$"
+        },
+        {
+          "label": "D",
+          "text": "$M_{0}gL\\sin(60^{\\circ})$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The only torque exerted on the rod around the pivot is the force of gravity which can be treated as if it is exerted at the center of mass of the rod, a distance $\\frac{L}{2}$ from the pivot. The component of the gravitational force exerted perpendicular to the rod has a magnitude $M_{0}g\\sin(60^{\\circ})$.\n\n$\\tau = rF\\sin\\theta$\n\n$\\tau = \\left(\\frac{L}{2}\\right)M_{0}g\\sin(60^{\\circ})$"
+    },
+    {
+      "number": 10,
+      "page": 11,
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u5_53_pq10.png}\n\nIn an experiment, a disk of known rotational inertia $I$ rotates as a result of a known force that is applied to the disk's edge. The angular velocity of the disk is measured as a function of time, as shown in the graph. Students must determine the relationship between the magnitude of the change in angular momentum of the disk from $t = 0$ s to $t = 10$ s and the torque applied to the disk. What quantity could the students measure in order to make the determination? Justify your selection.",
+      "images": [
+        {
+          "file": "ap1_u5_53_pq10.png",
+          "rel": "media/ap1_u5_53_pq10.png",
+          "width": 0.45
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "the radius $r$ of the disk, because $\\tau = Fr\\sin\\theta$"
+        },
+        {
+          "label": "B",
+          "text": "The acceleration of a point on the disk, because $F = ma$"
+        },
+        {
+          "label": "C",
+          "text": "The mass $m$ of the disk, because $I = \\frac{1}{2}mr^{2}$"
+        },
+        {
+          "label": "D",
+          "text": "The direction of the rotation, because a change in angular momentum is a vector quantity"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Since the force applied to the edge of the disk is known, students need to measure the radius of the disk to be able to calculate the torque on the disk. The angular momentum can be calculated by multiplying the measured change in angular velocity by the disk's rotational inertia. They can then compare the torque to the change in angular momentum of the disk."
+    },
+    {
+      "number": 11,
+      "page": 12,
+      "stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u5_53_pq11.png}\n\nA horizontal disk is free to rotate about an axle at its center. The labeled arrows in the figure represent forces of equal magnitude that are exerted on the edge of the disk in the directions shown. Which of the following correctly ranks the magnitude $\\tau$ of the torque about the axle exerted by each force?",
+      "images": [
+        {
+          "file": "ap1_u5_53_pq11.png",
+          "rel": "media/ap1_u5_53_pq11.png",
+          "width": 0.32
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\tau_{A} = \\tau_{B} = \\tau_{C} = \\tau_{D}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\tau_{A} > \\tau_{D} > (\\tau_{B} = \\tau_{C})$"
+        },
+        {
+          "label": "C",
+          "text": "$(\\tau_{A} = \\tau_{B} = \\tau_{D}) > \\tau_{C}$"
+        },
+        {
+          "label": "D",
+          "text": "$(\\tau_{B} = \\tau_{C}) > \\tau_{D} > \\tau_{A}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The torque exerted by each force can be determined from the equation: $\\tau = rF\\sin\\theta$. For the scenario depicted, $F$ and $r$ are the same for every force, so the torques by the value of $\\sin\\theta$, where $\\theta$ is the angle between $F$ and $r$. For choice A, $\\theta$ is 90° so $\\tau_{A} = rF\\sin 90^{\\circ} = rF$\n\nThe angle between $F$ and $r$ for force D is larger than 90°, which makes $\\sin\\theta$ less than 1.\n\nBoth forces B and C are exerted along the radius of the disk, so $\\theta$ is 0°, making $\\tau_{B} = \\tau_{C} = rF\\sin 0^{\\circ} = 0$\n\nRanking the torques exerted by the forces:\n\n$\\tau_{A} > \\tau_{D} > (\\tau_{B} = \\tau_{C})$"
+    },
+    {
+      "number": 12,
+      "page": 13,
+      "stem": "\\includegraphics[width=0.58\\linewidth]{media/ap1_u5_53_pq12.png}\n\nOne end of a string is attached to the ceiling, and the other end of the string is attached to a cradle that has a meterstick that runs through it. The meterstick can slide through the cradle so that the horizontal position of a point on the meterstick can be changed in the horizontal direction. Students may hang objects of various masses from the meterstick, as shown in the figure. The students notice that when the meterstick-cradle-object-object system is not balanced, the meterstick will rotate.\n\n\\includegraphics[width=0.71\\linewidth]{media/ap1_u5_53_pq12b.png}\n\nConsider the situation shown above in which the center of the meterstick is aligned with the center of the cradle, which is at a position of $x = 0$ m. Which of the following statements is correct about the torques exerted on the meterstick?",
+      "images": [
+        {
+          "file": "ap1_u5_53_pq12.png",
+          "rel": "media/ap1_u5_53_pq12.png",
+          "width": 0.58
+        },
+        {
+          "file": "ap1_u5_53_pq12b.png",
+          "rel": "media/ap1_u5_53_pq12b.png",
+          "width": 0.71
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The torque exerted by the force due to gravity is the greatest torque exerted on the meterstick."
+        },
+        {
+          "label": "B",
+          "text": "The torque exerted by the 1.0 kg object is the greatest torque exerted on the meterstick."
+        },
+        {
+          "label": "C",
+          "text": "The torque exerted by the 0.5 kg object is the greatest torque exerted on the meterstick."
+        },
+        {
+          "label": "D",
+          "text": "The torque exerted by the 1.0 kg object is equal to the torque exerted by the 0.5 kg object."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The torque exerted on the meterstick from each object should be determined and compared in order to reach this conclusion.\n\nThe equation for the torque exerted on an object should be considered.\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n1.0 kg object\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = rF$\n\n$\\tau = rmg$\n\n$\\tau = (0.25\\ \\mathrm{m})(1.0\\ \\mathrm{kg})\\left(10\\ \\frac{\\mathrm{N}}{\\mathrm{kg}}\\right)$\n\n$\\tau = 2.5\\ \\mathrm{N\\cdot m}$\n\n0.5 kg object\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = rF$\n\n$\\tau = rmg$\n\n$\\tau = (0.5\\ \\mathrm{m})(0.5\\ \\mathrm{kg})\\left(10\\ \\frac{\\mathrm{N}}{\\mathrm{kg}}\\right)$\n\n$\\tau = 2.5\\ \\mathrm{N\\cdot m}$\n\nTherefore, the torques exerted on the meterstick from both objects are the same."
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "course": "ap1",
+  "topic": "5.1",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice5.1",
+    "title": "AP Physics 1 — MCQ Practice 5.1 (Scoring Guide)",
+    "file": "6108e644-201c-4565-bc3a-7306676a4573_704825a8-b058-4424-aaa6-04aa782919b2_SG_MCQPractice5.1-20261209-074325-d4485ff6-6e35-401c-ae47-3521bd6b097a.pdf",
+    "pages": 9
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.59\\linewidth]{media/ap1_u5_51_pq1.png}\n\nAn object rotates with an angular speed that varies with time, as shown in the graph. How can the graph be used to determine the magnitude of the angular acceleration $\\alpha$ of the object? Justify your selection.",
+      "images": [
+        {
+          "file": "ap1_u5_51_pq1.png",
+          "rel": "media/ap1_u5_51_pq1.png",
+          "width": 0.59
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Subtract the greatest value of the angular speed from the smallest value of the angular speed, because $\\alpha = \\Delta\\omega$."
+        },
+        {
+          "label": "B",
+          "text": "Determine the slope of the line from 0 s to 2 s, because the slope represents $\\frac{\\Delta\\omega}{\\Delta t}$."
+        },
+        {
+          "label": "C",
+          "text": "Determine the area bounded by the line and the horizontal axis from 0 s to 2 s, because $\\alpha = \\frac{1}{2}\\omega\\Delta t$."
+        },
+        {
+          "label": "D",
+          "text": "The angular acceleration cannot be determined without knowing the rotational inertia of the object."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. When provided with a graph of the angular speed of a point that rotates as a function of time, the slope of the graph is equal to the rate of change of the angular speed. This value is also referred to as the point's magnitude of angular acceleration.\n\n$\\mathrm{Slope} = \\frac{\\Delta y}{\\Delta x}$\n\n$\\mathrm{Slope} = \\frac{\\Delta\\omega}{\\Delta t}$\n\n$\\alpha = \\frac{\\Delta\\omega}{\\Delta t}$"
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "stem": "Two small objects of mass $m_{0}$ and a rotating platform of radius $R$ and rotational inertia $I_{p}$ about its center compose a single system. Students use the system to conduct two experiments. The objects are assumed to be point masses.\n\n\\includegraphics[width=0.20\\linewidth]{media/ap1_u5_51_pq2fig1.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{1}$ away from the center of the platform such that both masses are on opposite sides of the platform. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 1. The system is initially at rest.\n\n\\includegraphics[width=0.20\\linewidth]{media/ap1_u5_51_pq2fig2.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{2}$ away from the center of the platform such that both masses are on opposite sides of the platform. Distance $r_{2} < r_{1}$. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 2. The system is initially at rest.\n\nWhich of the following graphs represents the angular displacement of the system as a function of time for the system in experiment 1?",
+      "images": [
+        {
+          "file": "ap1_u5_51_pq2fig1.png",
+          "rel": "media/ap1_u5_51_pq2fig1.png",
+          "width": 0.2
+        },
+        {
+          "file": "ap1_u5_51_pq2fig2.png",
+          "rel": "media/ap1_u5_51_pq2fig2.png",
+          "width": 0.2
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u5_51_pq2a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u5_51_pq2b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u5_51_pq2c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u5_51_pq2d.png}"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The slope of an angular position versus time graph represents the angular velocity of a point on an object that rotates. As time increases, the slope of this graph increases. This means that the angular speed of the system increases. Therefore, this graph represents the situation described for experiment 1."
+    },
+    {
+      "number": 3,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u5_51_pq3.png}\n\nA graph of the angular velocity $\\omega$ as a function of time $t$ is shown for an object that rotates about an axis. Three time intervals, 1-3, are shown. Which of the following correctly compares the angular displacement $\\Delta\\theta$ of the object during each time interval?",
+      "images": [
+        {
+          "file": "ap1_u5_51_pq3.png",
+          "rel": "media/ap1_u5_51_pq3.png",
+          "width": 0.49
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\Delta\\theta_{1} = \\Delta\\theta_{3} > \\Delta\\theta_{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\Delta\\theta_{2} > \\Delta\\theta_{1} = \\Delta\\theta_{3}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\Delta\\theta_{3} > \\Delta\\theta_{2} > \\Delta\\theta_{1}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\Delta\\theta_{1} > \\Delta\\theta_{2} > \\Delta\\theta_{3}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The area bound by the curve and the horizontal axis for a particular time interval for a graph of an object's or point's angular velocity as a function of time is equal to the angular displacement of the object. Time interval 1 and time interval 3 are in the shape of a right triangle with the same base and height, so the angular displacement for both time intervals is the same. Time interval 2 is in the shape of a rectangle that has the same height as the right triangles that represent time interval 1 and time interval 2. Therefore, the area of the rectangle is greater than the area of the two right triangles. The greatest angular displacement takes place during time interval 2."
+    },
+    {
+      "number": 4,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u5_51_pq4.png}\n\nA disk-shaped platform has a known rotational inertia $I_{D}$. The platform is mounted on a fixed axle and rotates in a horizontal plane with an initial angular velocity of $\\omega_{D}$ in the counterclockwise direction, as shown. After an unknown time interval, the disk comes to rest. A single point on the disk revolves around the center axle hundreds of times before the disk comes to rest. Frictional forces are considered to be constant.\n\nA student must determine the angular impulse that frictional forces exert on the disk from the moment it rotates with angular velocity $\\omega_{D}$ in the counterclockwise direction until it stops. Which of the following could the student have used in order to approximate the initial angular velocity of the rotating disk?",
+      "images": [
+        {
+          "file": "ap1_u5_51_pq4.png",
+          "rel": "media/ap1_u5_51_pq4.png",
+          "width": 0.23
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "A motion sensor to collect data about the disk's linear position as a function of time after the disk was set into motion"
+        },
+        {
+          "label": "B",
+          "text": "A motion sensor to collect data about the disk's angular position as a function of time after the disk was set into motion"
+        },
+        {
+          "label": "C",
+          "text": "A slow-motion camera that filmed the disk to determine the amount of time it took a particular point on the disk to make its first revolution after the disk was set into motion"
+        },
+        {
+          "label": "D",
+          "text": "A stopwatch to determine the amount of time it took a particular point on the disk to make all of its revolutions from the instant in time when the disk was set into motion to the instant in time when the disk came to rest"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The change in angular position for a point on the disk for a single revolution around the disk's axle is $2\\pi$ radians. The slow-motion camera can record the amount of time it took the point on the disk to make one revolution. $\\bar{\\omega} = \\frac{\\Delta\\theta}{\\Delta t}$. Since $\\Delta t$ is very small compared to the total time the disk rotates, the average angular velocity may be treated as an approximate initial angular velocity for a point on the disk."
+    },
+    {
+      "number": 5,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.57\\linewidth]{media/ap1_u5_51_pq5.png}\n\nThe graph shows the angular velocity $\\omega$ as a function of time $t$ for a point on a rotating disk. The magnitude of the angular acceleration of the disk at $t = 2$ s is most nearly",
+      "images": [
+        {
+          "file": "ap1_u5_51_pq5.png",
+          "rel": "media/ap1_u5_51_pq5.png",
+          "width": 0.57
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$0.7\\ \\mathrm{rad/s^{2}}$"
+        },
+        {
+          "label": "B",
+          "text": "$1.5\\ \\mathrm{rad/s^{2}}$"
+        },
+        {
+          "label": "C",
+          "text": "$10.0\\ \\mathrm{rad/s^{2}}$"
+        },
+        {
+          "label": "D",
+          "text": "$20.0\\ \\mathrm{rad/s^{2}}$"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The slope of a graph of an object's or point's angular velocity as a function of time represents the angular acceleration of the object or point under consideration. The slope of this graph remains constant, which means that the average angular acceleration of the point is equal to the instantaneous angular acceleration of the point at all times.\n\n$\\mathrm{Slope} = \\frac{\\Delta y}{\\Delta x}$\n\n$\\alpha = \\frac{\\Delta\\omega}{\\Delta t}$\n\n$\\alpha = \\frac{(8\\ \\mathrm{rad/s} - (2\\ \\mathrm{rad/s}))}{(4\\ \\mathrm{s} - 0\\ \\mathrm{s})}$\n\n$\\alpha = \\frac{6\\ \\mathrm{rad/s}}{4\\ \\mathrm{s}}$\n\n$\\alpha = 1.5\\ \\mathrm{rad/s^{2}}$"
+    },
+    {
+      "number": 6,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u5_51_pq6fig1.png}\n\n\\includegraphics[width=0.29\\linewidth]{media/ap1_u5_51_pq6fig2.png}\n\nA uniform disk spins about an axis that passes through the center of the disk and is perpendicular to the plane of the disk, as shown in Figure 1. The disk has an initial angular velocity of $\\omega_{d}$ and uniformly accelerates to rest over time. The angular velocity of the disk as a function of time is shown in Figure 2.\n\nA student must determine the angular displacement of a point on the edge of the disk from $t = 0$ to the instant in time the disk comes to rest if the point's initial velocity is changed to $2\\omega_{d}$ but its angular acceleration is the same as shown in Figure 2. How can the graph in Figure 2 be changed before the student can determine the angular displacement? Justify your selection.",
+      "images": [
+        {
+          "file": "ap1_u5_51_pq6fig1.png",
+          "rel": "media/ap1_u5_51_pq6fig1.png",
+          "width": 0.24
+        },
+        {
+          "file": "ap1_u5_51_pq6fig2.png",
+          "rel": "media/ap1_u5_51_pq6fig2.png",
+          "width": 0.29
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Recreate the graph with a vertical intercept that is twice the value of the intercept shown in Figure 2, because the angular velocity is increased from $\\omega_{d}$ to $2\\omega_{d}$. The horizontal intercept should be the same in both graphs, because the angular acceleration is the same in both graphs."
+        },
+        {
+          "label": "B",
+          "text": "Recreate the graph with a vertical intercept that is twice the value of the intercept shown in Figure 2, because the angular velocity is increased from $\\omega_{d}$ to $2\\omega_{d}$. The slope of the line should be the same in both graphs, because the angular acceleration is the same in both graphs."
+        },
+        {
+          "label": "C",
+          "text": "Recreate the graph with the same vertical intercept in both graphs, because the angular acceleration is the same in both graphs. The slope of the curve in the new graph should be twice as steep as the slope in Figure 2, because the angular velocity is increased from $\\omega_{d}$ to $2\\omega_{d}$."
+        },
+        {
+          "label": "D",
+          "text": "Recreate the graph with the same vertical intercept in both graphs, because the angular acceleration is the same in both graphs. The horizontal intercept in the new graph should be twice the value of the horizontal intercept in Figure 2, because the angular velocity is increased from $\\omega_{d}$ to $2\\omega_{d}$."
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The vertical axis of a graph of an object's or point's angular velocity as a function of time represents the instantaneous angular velocity of the object or point. Therefore, if the initial angular velocity of the object is twice as large in the new scenario compared to the original scenario, the vertical intercept should be twice as high as the vertical intercept in Figure 2. The slope of a graph of an object's or point's angular velocity as a function of time represents the angular acceleration of the object or point under consideration. If the angular acceleration remains the same in both scenarios, the slope of the graph should be the same for the recreated graph and the graph in Figure 2."
+    },
+    {
+      "number": 7,
+      "page": 8,
+      "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u5_51_pq7.png}\n\nA student on another planet has two identical spheres, each of mass 0.6 kg, attached to the ends of a rod of negligible mass. The student gives the assembly a rotation in the vertical plane and then releases it so it falls, as shown in the top figure above. Sensors record the vertical velocity of the two spheres, and the data is shown in the graph of velocity $v$ as a function of time $t$. Another student wants to calculate the assembly's angular speed and the change in the linear momentum of the center of mass of the assembly between 0 s and 0.3 s. Which of these quantities can be determined using the graph?",
+      "images": [
+        {
+          "file": "ap1_u5_51_pq7.png",
+          "rel": "media/ap1_u5_51_pq7.png",
+          "width": 0.51
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Angular speed only"
+        },
+        {
+          "label": "B",
+          "text": "Change in linear momentum only"
+        },
+        {
+          "label": "C",
+          "text": "Angular speed and change in linear momentum"
+        },
+        {
+          "label": "D",
+          "text": "Neither of these quantities can be determined using the graph."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The graph plots the vertical velocity of each sphere, so two curves are shown. The velocity of the center of mass of the assembly is the mass-weighted average of the velocities of the two identical spheres, $v_{\\mathrm{cm}} = \\frac{v_{1} + v_{2}}{2}$, so the change in the linear momentum of the center of mass is $\\Delta p_{\\mathrm{cm}} = m_{\\mathrm{total}}\\Delta v_{\\mathrm{cm}} = (0.6\\ \\mathrm{kg} + 0.6\\ \\mathrm{kg})\\Delta v_{\\mathrm{cm}}$ and can be read from the graph. The two spheres sit at the same distance from the axis through the center of mass, so at any instant the difference between the two recorded velocities is the vertical component of the rotational motion of the spheres, which repeats once per revolution. The time between successive maxima of that difference is the period $T$ of the rotation, so the angular speed $\\omega = \\frac{2\\pi}{T}$ can be determined as well. Both quantities are obtainable, so choice C is correct."
+    },
+    {
+      "number": 8,
+      "page": 9,
+      "stem": "Two identical wheels, wheel 1 and wheel 2, initially at rest begin to rotate with constant angular accelerations $\\alpha$. After rotating through the same angular displacement, $\\Delta\\theta_{0}$, the angular velocity of wheel 1 is $\\omega_{1}$ and the angular velocity of wheel 2 is $\\omega_{2} = 3\\omega_{1}$. How does the angular acceleration of wheel 2, $\\alpha_{2}$, compare to the angular acceleration of wheel 1, $\\alpha_{1}$?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\alpha_{2} = \\alpha_{1}$"
+        },
+        {
+          "label": "B",
+          "text": "$\\alpha_{2} = \\frac{\\alpha_{1}}{3}$"
+        },
+        {
+          "label": "C",
+          "text": "$\\alpha_{2} = 3\\alpha_{1}$"
+        },
+        {
+          "label": "D",
+          "text": "$\\alpha_{2} = 9\\alpha_{1}$"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The angular acceleration of each wheel may be expressed in terms of the wheel's respective final angular velocity.\n\n$\\omega^{2} = \\omega_{0}^{2} + 2\\alpha(\\theta - \\theta_{0})$\n\n$\\omega^{2} - \\omega_{0}^{2} = 2\\alpha(\\theta - \\theta_{0})$\n\n$\\alpha = \\frac{\\omega^{2} - \\omega_{0}^{2}}{2(\\theta - \\theta_{0})}$\n\nThe angular acceleration for wheel 1 is as follows.\n\n$\\alpha_{1} = \\frac{\\omega_{1}^{2} - (0)^{2}}{2\\Delta\\theta_{1}}$\n\n$\\alpha_{1} = \\frac{\\omega_{1}^{2}}{2\\Delta\\theta_{1}}$\n\n$\\omega^{2} = \\omega_{0}^{2} + 2\\alpha(\\theta - \\theta_{0})$\n\n$\\omega^{2} - \\omega_{0}^{2} = 2\\alpha(\\theta - \\theta_{0})$\n\n$\\alpha = \\frac{\\omega^{2} - \\omega_{0}^{2}}{2(\\theta - \\theta_{0})}$\n\nThe angular acceleration for wheel 2 is as follows.\n\n$\\alpha_{2} = \\frac{\\omega_{2}^{2} - (0)^{2}}{2\\Delta\\theta_{1}}$\n\n$\\alpha_{2} = \\frac{(3\\omega_{1})^{2}}{2\\Delta\\theta_{1}}$\n\n$\\alpha_{2} = \\frac{9\\omega_{1}^{2}}{2\\Delta\\theta_{1}} = 9\\alpha_{1}$"
+    }
+  ]
+}

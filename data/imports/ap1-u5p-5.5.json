@@ -1,0 +1,576 @@
+{
+  "course": "ap1",
+  "topic": "5.5",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_MCQPractice5.5",
+    "title": "AP Physics 1 — MCQ Practice 5.5 (Scoring Guide)",
+    "file": "1a198742-3040-476d-b728-099e3ace33bd_c4fa7611-e415-44a1-a910-254a41ced911_SG_MCQPractice5.5-20261209-074530-875dc7bb-8cf7-4c62-a9ba-f4d769771937.pdf",
+    "pages": 15
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u5_55_pq1.png}\n\nThe figure above shows a uniform beam of length $L$ and mass $M$ that hangs horizontally and is attached to a vertical wall. A block of mass $M$ is suspended from the far end of the beam by a cable. A support cable runs from the wall to the outer edge of the beam. Both cables are of negligible mass. The wall exerts a force $F_{W}$ on the left end of the beam. For which of the following actions is the magnitude of the vertical component of $F_{W}$ smallest?",
+      "images": [
+        {
+          "file": "ap1_u5_55_pq1.png",
+          "rel": "media/ap1_u5_55_pq1.png",
+          "width": 0.49
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "Keeping the support cable and block as shown in the diagram"
+        },
+        {
+          "label": "B",
+          "text": "Moving the lower end of the support cable to the center of the beam and leaving the block at the outer end of the beam"
+        },
+        {
+          "label": "C",
+          "text": "Keeping the lower end of the support cable at the outer end of the beam and moving the block to the center of the beam"
+        },
+        {
+          "label": "D",
+          "text": "Moving both the support cable and the block to the center of the beam"
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. Take torques about the hinge at the left end of the beam. If the support cable is attached a distance $x_{c}$ from the wall and the block hangs a distance $x_{b}$ from the wall, the vertical component $T_{y}$ of the tension in the support cable must balance both the weight of the beam, which acts at its center, and the weight of the block:\n\n$T_{y}x_{c}=Mg\\left(\\frac{L}{2}\\right)+Mgx_{b}$\n\n$T_{y}=\\frac{Mg\\left(\\frac{L}{2}+x_{b}\\right)}{x_{c}}$\n\nThe beam is also in vertical equilibrium, so $F_{Wy}+T_{y}=Mg+Mg$ and\n\n$F_{Wy}=2Mg-\\frac{Mg\\left(\\frac{L}{2}+x_{b}\\right)}{x_{c}}$\n\nFor (A), $x_{c}=L$ and $x_{b}=L$, so $T_{y}=1.5Mg$ and $F_{Wy}=0.5Mg$. For (B), $x_{c}=\\frac{L}{2}$ and $x_{b}=L$, so $T_{y}=3Mg$ and $F_{Wy}=-Mg$, whose magnitude is $Mg$. For (C), $x_{c}=L$ and $x_{b}=\\frac{L}{2}$, so $T_{y}=Mg$ and $F_{Wy}=Mg$. For (D), $x_{c}=\\frac{L}{2}$ and $x_{b}=\\frac{L}{2}$, so $T_{y}=2Mg$ and $F_{Wy}=0$. Moving both the support cable and the block to the center of the beam makes the vertical component of the force exerted by the wall zero, which is the smallest possible magnitude."
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "stem": "\\includegraphics[width=0.52\\linewidth]{media/ap1_u5_55_pq2.png}\n\nThe figure above shows a uniform meterstick that is set on a fulcrum at its center. A force of magnitude $F$ toward the bottom of the page is exerted on the meterstick at the position shown. At which of the labeled positions must an upward force of magnitude $2F$ be exerted on the meterstick to keep the meterstick in equilibrium?",
+      "images": [
+        {
+          "file": "ap1_u5_55_pq2.png",
+          "rel": "media/ap1_u5_55_pq2.png",
+          "width": 0.52
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The meterstick is uniform and is supported at its center, so the torques are taken about the center. The downward force $F$ is exerted two markings to the left of the center. With $d$ the distance between neighboring markings, its lever arm is $2d$ and it rotates the stick counterclockwise, with the left end going down, so its torque has magnitude $F(2d)$. An upward force of magnitude $2F$ applied a distance $x$ from the center exerts a torque of magnitude $(2F)x$, and equilibrium requires the two torques to be equal in magnitude and opposite in direction:\n\n$(2F)x=F(2d)$\n\n$x=d$\n\nThe force of magnitude $2F$ must therefore be applied one marking from the center. Because it points upward, it has to be on the same side of the fulcrum as $F$ for its torque to oppose the torque of $F$, and that is position B, one marking to the left of the center. An upward force at C or D would rotate the stick the same way as $F$ does, and an upward force at A, four markings from the center, would give a torque of $8Fd$, which is four times too large."
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u5_55_pq3.png}\n\nA uniform meterstick is balanced at the center, as shown above. Which of the following shows how a 0.50 kg mass and a 1.0 kg mass could be hung on the meterstick so that the stick stays balanced?",
+      "images": [
+        {
+          "file": "ap1_u5_55_pq3.png",
+          "rel": "media/ap1_u5_55_pq3.png",
+          "width": 0.38
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u5_55_pq3a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u5_55_pq3b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u5_55_pq3c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u5_55_pq3d.png}"
+        },
+        {
+          "label": "E",
+          "text": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u5_55_pq3e.png}"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The meterstick is balanced at its center, so the torques are taken about the center and the weight of the stick itself exerts no torque. A hanging mass produces a torque of magnitude $mgr$, so the 0.50 kg mass must hang twice as far from the center as the 1.0 kg mass, on the opposite side of the fulcrum:\n\n$(0.50\\ \\mathrm{kg})gr_{0.50}=(1.0\\ \\mathrm{kg})gr_{1.0}$\n\nIn (B) the 0.50 kg mass hangs four markings to the left of the center while the 1.0 kg mass hangs two markings to the right, so with $d$ the distance between markings the two torques are $(0.50\\ \\mathrm{kg})g(4d)$ and $(1.0\\ \\mathrm{kg})g(2d)$, which are equal in magnitude and opposite in direction, and the stick stays balanced. In (A) the two masses hang at equal distances from the center, in (C) and (E) the 0.50 kg mass hangs too close to the center, and in (D) it is the 1.0 kg mass that hangs farther from the center than the 0.50 kg mass; in each of those arrangements the torque from the 1.0 kg mass is the larger one."
+    },
+    {
+      "number": 4,
+      "page": 3,
+      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u5_55_pq4.png}\n\nA uniform horizontal beam of mass $M$ and length $L_{0}$ is attached to a hinge at point P, with the opposite end supported by a cable, as shown in the figure. The angle between the beam and the cable is $\\theta_{0}$. What is the magnitude of the torque that the cable exerts on the beam?",
+      "images": [
+        {
+          "file": "ap1_u5_55_pq4.png",
+          "rel": "media/ap1_u5_55_pq4.png",
+          "width": 0.41
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{MgL_{0}}{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$MgL$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{MgL_{0}\\sin(\\theta_{0})}{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$MgL_{0}\\sin(\\theta_{0})$"
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. Since the beam is uniform, the beam’s weight can be modeled as acting downward perpendicular to and at the center of the beam. The force that the hinge exerts on the beam is unknown. Calculating the sum of the individual torques about point P where the hinge is located allows for the torque exerted on the beam from the cable to be determined.\n\n$\\Sigma\\tau=I\\alpha$\n\n$\\Sigma\\tau=I(0)$\n\n$\\Sigma\\tau=0$\n\n$\\tau_{\\mathrm{cable}}-\\tau_{\\mathrm{gravity}}=0$\n\n$\\tau_{\\mathrm{cable}}=\\tau_{\\mathrm{gravity}}$\n\n$\\tau_{\\mathrm{cable}}=r_{\\perp}F_{g}$\n\n$\\tau_{\\mathrm{cable}}=\\left(\\frac{L_{0}}{2}\\right)Mg$\n\n$\\tau_{\\mathrm{cable}}=\\frac{MgL_{0}}{2}$"
+    },
+    {
+      "number": 5,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u5_55_pq5.png}\n\nA wheel of radius $R$ and negligible mass is mounted on a horizontal frictionless axle so that the wheel is in a vertical plane. Three small objects having masses $m$, $M$, and $2M$, respectively, are mounted on the rim of the wheel, as shown above. If the system is in static equilibrium, what is the value of $m$ in terms of $M$?",
+      "images": [
+        {
+          "file": "ap1_u5_55_pq5.png",
+          "rel": "media/ap1_u5_55_pq5.png",
+          "width": 0.23
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "$\\frac{M}{2}$"
+        },
+        {
+          "label": "B",
+          "text": "$M$"
+        },
+        {
+          "label": "C",
+          "text": "$\\frac{3M}{2}$"
+        },
+        {
+          "label": "D",
+          "text": "$2M$"
+        },
+        {
+          "label": "E",
+          "text": "$\\frac{5M}{2}$"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The wheel is in static equilibrium, so the net torque about the axle is zero. The object of mass $2M$ is on the horizontal diameter, at a distance $R$ to the right of the axle, and the object of mass $m$ is at a distance $R$ to the left of the axle. The object of mass $M$ is mounted $60^{\\circ}$ above the horizontal diameter, so its lever arm is the horizontal distance from the axle to its position, which is $R\\cos 60^{\\circ}=\\frac{R}{2}$.\n\n$\\Sigma\\tau=mgR+Mg(R\\cos 60^{\\circ})-2MgR=0$\n\n$mgR+\\frac{MgR}{2}=2MgR$\n\n$m=2M-\\frac{M}{2}=\\frac{3M}{2}$"
+    },
+    {
+      "number": 6,
+      "page": 4,
+      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u5_55_pq6.png}\n\nA massless rigid rod of length $3d$ is pivoted at a fixed point W, and two forces each of magnitude $F$ are applied vertically upward as shown above. A third vertical force of magnitude $F$ may be applied, either upward or downward, at one of the labeled points. With the proper choice of direction at each point, the rod can be in equilibrium if the third force of magnitude $F$ is applied at point",
+      "images": [
+        {
+          "file": "ap1_u5_55_pq6.png",
+          "rel": "media/ap1_u5_55_pq6.png",
+          "width": 0.4
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "W only"
+        },
+        {
+          "label": "B",
+          "text": "Y only"
+        },
+        {
+          "label": "C",
+          "text": "V or X only"
+        },
+        {
+          "label": "D",
+          "text": "V or Y only"
+        },
+        {
+          "label": "E",
+          "text": "V, W, or X"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. Take torques about the pivot at W, taking counterclockwise torques as positive. The upward force at V acts at a distance $d$ to the left of W, and the upward force at Y acts at a distance $2d$ to the right of W, so the net torque from these two forces is\n\n$\\Sigma\\tau=-Fd+F(2d)=+Fd$\n\nThe third force of magnitude $F$ must therefore produce a torque of $-Fd$. At V, an upward force has a lever arm of $d$ on the left of the pivot and gives $-Fd$, which balances the rod. At X, a downward force has a lever arm of $d$ on the right of the pivot and also gives $-Fd$, which balances the rod. At W the lever arm is zero, so a force there produces no torque, and at Y either direction gives a torque of magnitude $2Fd$, which is twice as large as needed. The rod can therefore be in equilibrium with the third force applied at V or at X only."
+    },
+    {
+      "number": 7,
+      "page": 5,
+      "stem": "A horizontal, uniform board of weight 125 N and length 4 m is supported by vertical chains at each end. A person weighing 500 N is sitting on the board. The tension in the right chain is 250 N.\n\nHow far from the left end of the board is the person sitting?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.4 m"
+        },
+        {
+          "label": "B",
+          "text": "1.5 m"
+        },
+        {
+          "label": "C",
+          "text": "2 m"
+        },
+        {
+          "label": "D",
+          "text": "2.5 m"
+        },
+        {
+          "label": "E",
+          "text": "3 m"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The board is uniform, so its weight of 125 N acts at its center, 2 m from either end. From the vertical force balance on the board, the left chain exerts\n\n$T_{L}=125\\ \\mathrm{N}+500\\ \\mathrm{N}-250\\ \\mathrm{N}=375\\ \\mathrm{N}$\n\nTaking torques about the left end of the board removes the left chain from the equation, because that force acts at the axis of rotation, so only the weight of the board, the person, and the right chain exert torques:\n\n$(250\\ \\mathrm{N})(4\\ \\mathrm{m})=(125\\ \\mathrm{N})(2\\ \\mathrm{m})+(500\\ \\mathrm{N})x$\n\n$1000\\ \\mathrm{N\\cdot m}=250\\ \\mathrm{N\\cdot m}+(500\\ \\mathrm{N})x$\n\n$x=1.5\\ \\mathrm{m}$\n\nThe person is sitting 1.5 m from the left end of the board."
+    },
+    {
+      "number": 8,
+      "page": 5,
+      "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u5_55_pq8.png}\n\nAn object weighing 120 N is set on a rigid beam of negligible mass at a distance of 3 m from a pivot, as shown above. A vertical force is to be applied to the other end of the beam a distance of 4 m from the pivot to keep the beam at rest and horizontal. What is the magnitude $F$ of the force required?",
+      "images": [
+        {
+          "file": "ap1_u5_55_pq8.png",
+          "rel": "media/ap1_u5_55_pq8.png",
+          "width": 0.33
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "10 N"
+        },
+        {
+          "label": "B",
+          "text": "30 N"
+        },
+        {
+          "label": "C",
+          "text": "90 N"
+        },
+        {
+          "label": "D",
+          "text": "120 N"
+        },
+        {
+          "label": "E",
+          "text": "160 N"
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The beam has negligible mass, so the only forces that exert a torque about the pivot are the weight of the 120 N object and the applied force $F$. The beam is at rest and horizontal, so the net torque about the pivot is zero and the two torques must be equal in magnitude:\n\n$(120\\ \\mathrm{N})(3\\ \\mathrm{m})=F(4\\ \\mathrm{m})$\n\n$F=\\frac{360\\ \\mathrm{N\\cdot m}}{4\\ \\mathrm{m}}=90\\ \\mathrm{N}$"
+    },
+    {
+      "number": 9,
+      "page": 6,
+      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u5_55_pq9.png}\n\nA meterstick with a uniformly distributed mass of 0.5 kg is supported by a pivot placed at the 0.25 m mark from the left, as shown. At the left end, a small object of mass 1.0 kg is placed at the zero mark, and a second small object of mass 0.5 kg is placed at the 0.5 m mark. The meterstick is supported so that it remains horizontal, and then it is released from rest. One second after it is released, what is the change in the angular momentum of the meterstick?",
+      "images": [
+        {
+          "file": "ap1_u5_55_pq9.png",
+          "rel": "media/ap1_u5_55_pq9.png",
+          "width": 0.47
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "$500\\ \\mathrm{kg\\cdot m^{2}/s}$"
+        },
+        {
+          "label": "C",
+          "text": "$1000\\ \\mathrm{kg\\cdot m^{2}/s}$"
+        },
+        {
+          "label": "D",
+          "text": "The change in angular momentum of the meterstick cannot be determined from this information."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. The change in angular momentum of the meterstick is equal to the net torque exerted on the meterstick times the time for which that torque is exerted. In this case, there are 5 forces exerted on the rod. The normal force upward from the pivot acts at the pivot and so exerts no torque. The force applied from the 1.0 kg object, which is equal to 10 N, gives a torque equal to $\\tau = Fd\\sin\\theta = (10\\ \\mathrm{N})(0.25\\ \\mathrm{m})\\sin 90^{\\circ} = 2.5\\ \\mathrm{N\\cdot m}$. This torque is exerted so that it would cause a counterclockwise rotation. The force of gravity exerted on the rod itself is equal to the weight of the rod, and causes a torque equal to $\\tau = Fd\\sin\\theta = (5\\ \\mathrm{N})(0.25\\ \\mathrm{m})\\sin 90^{\\circ} = 1.25\\ \\mathrm{N\\cdot m}$, and will cause a clockwise rotation. The 0.5 kg object also exerts a torque on the rod equal to $\\tau = Fd\\sin\\theta = (5\\ \\mathrm{N})(0.25\\ \\mathrm{m})\\sin 90^{\\circ} = 1.25\\ \\mathrm{N\\cdot m}$, also in a clockwise direction. The net torque then on the rod is equal to zero. The rod will not rotate when released, and its angular momentum will not change."
+    },
+    {
+      "number": 10,
+      "page": 7,
+      "stem": "\\includegraphics[width=0.67\\linewidth]{media/ap1_u5_55_pq10.png}\n\nThe center of mass of a uniform meterstick is placed on a fulcrum. Two objects of known mass, $m_{1}$ and $m_{2}$, are hung at known positions on the meterstick. One end of a string is attached to one end of the meterstick, and the other end of the string is looped around a pulley and connected to hanging object X of unknown mass, as shown in the figure. The meterstick does not rotate and is level with the horizontal. Which of the following measuring devices, if any, should be used to make measurements to determine the unknown mass of object X? Justify your selection.",
+      "images": [
+        {
+          "file": "ap1_u5_55_pq10.png",
+          "rel": "media/ap1_u5_55_pq10.png",
+          "width": 0.67
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "A ruler, because the length of the string that is looped around the pulley should be measured."
+        },
+        {
+          "label": "B",
+          "text": "A protractor, because the angle between the force due to gravity exerted on objects $m_{1}$ and $m_{2}$ and the distance between where the force is applied and the tip of the fulcrum should be measured."
+        },
+        {
+          "label": "C",
+          "text": "A motion sensor, because the distance per unit of time of object X should be measured."
+        },
+        {
+          "label": "D",
+          "text": "No additional equipment or measurements are needed, because the force due to gravity exerted on objects $m_{1}$ and $m_{2}$ and the distance between where the force is applied and the tip of the fulcrum are already known."
+        }
+      ],
+      "answer": "D",
+      "solution": "Correct. The mass of object X can be determined without additional measurements. The torque exerted on the meterstick from each object must be determined.\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = rF_{g}$\n\n$\\tau = rmg$\n\nFor object of mass $m_{1}$, $\\tau = r_{1}m_{1}g$. For object of mass $m_{2}$, $\\tau = r_{2}m_{2}g$. The distance $r$ represents the distance from the axis of rotation to the position at which the force is applied to the seesaw. Newton's second law of motion in the context of angular dynamics can now be applied.\n\n$\\Sigma\\tau = \\tau_{1} - \\tau_{2} + \\tau_{3}$\n\n$0 = \\tau_{1} - \\tau_{2} + \\tau_{3}$\n\n$\\tau_{3} = \\tau_{2} - \\tau_{1}$\n\n$r_{3}m_{3}g = r_{2}m_{2}g - r_{1}m_{1}g$\n\n$r_{3}m_{3} = r_{2}m_{2} - r_{1}m_{1}$\n\n$m_{3} = \\frac{r_{2}m_{2} - r_{1}m_{1}}{r_{3}}$\n\nAll quantities for $r$ can be measured directly from the meterstick, and the masses of objects $m_{1}$ and $m_{2}$ are known."
+    },
+    {
+      "number": 11,
+      "page": 8,
+      "stem": "Three identical forces of magnitude $F_{0}$ are applied to a meterstick that rests on a horizontal table, as shown in the diagram. At what location on the meterstick would a fourth force, also of magnitude $F_{0}$, need to be applied in order to establish static equilibrium?\n\n\\includegraphics[width=0.51\\linewidth]{media/ap1_u5_55_pq11.png}",
+      "images": [
+        {
+          "file": "ap1_u5_55_pq11.png",
+          "rel": "media/ap1_u5_55_pq11.png",
+          "width": 0.51
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "A"
+        },
+        {
+          "label": "B",
+          "text": "B"
+        },
+        {
+          "label": "C",
+          "text": "C"
+        },
+        {
+          "label": "D",
+          "text": "D"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The meterstick will rotate about an axis through its center of mass, which is halfway between locations B and C. The two forces exerted at near the ends of the meterstick are equidistant from the center of mass so exert torques that are equal in magnitude but in opposite directions, resulting in a combined torque from these two forces of zero. The force that is exerted at point C creates a torque that is counterclockwise. For the meterstick to be in equilibrium, an additional force of magnitude $F_{0}$ directed upward should be exerted at point B. This would cause the net force exerted on the meterstick to be zero, and create a torque equal in magnitude but in the opposite direction to the torque created by the force exerted on the meterstick at point C. The meterstick will then be in translational and rotational equilibrium."
+    },
+    {
+      "number": 12,
+      "page": 9,
+      "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u5_55_pq12.png}\n\nA rod initially at rest as shown in the figure rotates freely around a pivot such that frictional forces are considered to be negligible. The rod is divided equally into four sections, with the length of each segment equal to 2.0 m. A downward force $F_{1} = 100\\ \\mathrm{N}$ is applied in the position and direction shown. A student must apply a force $F_{2}$ to the rod so that the rod remains in equilibrium. To satisfy the condition, what magnitude of force can be exerted on the rod and at what distance away can $F_{2}$ be applied? Select two answers.",
+      "images": [
+        {
+          "file": "ap1_u5_55_pq12.png",
+          "rel": "media/ap1_u5_55_pq12.png",
+          "width": 0.51
+        }
+      ],
+      "choice_layout": "table",
+      "table_headers": [
+        "Magnitude of $F_{2}$",
+        "Distance from pivot (m)"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "50",
+          "text2": "8.0"
+        },
+        {
+          "label": "B",
+          "text": "150",
+          "text2": "6.0"
+        },
+        {
+          "label": "C",
+          "text": "200",
+          "text2": "2.0"
+        },
+        {
+          "label": "D",
+          "text": "250",
+          "text2": "1.0"
+        }
+      ],
+      "answer": "A, C",
+      "solution": "Correct. To remain in equilibrium, the net torque acting on the rod must be zero. The magnitude of the torque exerted on the rod from $F_{1}$ must first be determined.\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = rF = (4.0\\ \\mathrm{m})(100\\ \\mathrm{N})$\n\n$\\tau = 400\\ \\mathrm{N\\cdot m}$\n\nThe torque exerted on the rod from $F_{2}$ must be of the same magnitude but opposite in direction. For the choice of 50 N at 8.0 m the torque is determined as follows.\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = rF = (8.0\\ \\mathrm{m})(50\\ \\mathrm{N})$\n\n$\\tau = 400\\ \\mathrm{N\\cdot m}$\n\nFor the choice of 200 N at 2.0 m the torque is determined as follows.\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = r F = (2.0\\ \\mathrm{m})(200\\ \\mathrm{N})$\n\n$\\tau = 400\\ \\mathrm{N\\cdot m}$\n\nBoth choices give a torque of 400 N·m about the pivot, equal in magnitude to the torque from $F_{1}$, so either one keeps the rod in rotational equilibrium."
+    },
+    {
+      "number": 13,
+      "page": 11,
+      "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u5_55_pq13.png}\n\nTwo students, X and Y, sit on a seesaw that is in static equilibrium, as shown in the figure. A fulcrum is located at the center of the seesaw. The mass $m_{Y}$ of Student Y is known. A third student, Z, must determine the mass of Student X. Which of the following measurements should Student Z make in order to determine the mass of Student X? Justify your selection.",
+      "images": [
+        {
+          "file": "ap1_u5_55_pq13.png",
+          "rel": "media/ap1_u5_55_pq13.png",
+          "width": 0.53
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "The length of the seesaw, because the entire length of the seesaw is in static equilibrium."
+        },
+        {
+          "label": "B",
+          "text": "The distance that Student X is from the edge of the seesaw and the distance that Student Y is from the edge of the seesaw, because the seesaw would no longer be in static equilibrium if one or both students moved closer to the edge of the seesaw."
+        },
+        {
+          "label": "C",
+          "text": "The distance that Student X is from the center of the seesaw and the distance that Student Y is from the center of the seesaw, because these are the distances from the fulcrum to the location of the forces exerted on the two-student-seesaw system."
+        },
+        {
+          "label": "D",
+          "text": "The mass of the seesaw, because a force due to gravity is exerted on the seesaw from Earth."
+        }
+      ],
+      "answer": "C",
+      "solution": "Correct. The torque exerted on the seesaw from Student X and Student Y must be determined.\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = rF_{g}$\n\n$\\tau = rmg$\n\nThe distance $r$ represents the distance from the axis of rotation to the position at which the force is applied to the seesaw. Therefore, the distance from each student to the edge of the seesaw is not necessary.\n\nFor Student X, $\\tau = r_{X}m_{X}g$. For Student Y, $\\tau = r_{Y}m_{Y}g$. Newton's second law of motion in the context of angular dynamics can now be applied. The mass of Student Y is known, which means that $r$ for both students should be measured. Setting the two torques equal, $r_{X}m_{X}g = r_{Y}m_{Y}g$, gives $m_{X} = \\frac{r_{Y}m_{Y}}{r_{X}}$, which is why the distance of each student from the center of the seesaw is the measurement that matters."
+    },
+    {
+      "number": 14,
+      "page": 12,
+      "stem": "The figures below indicate forces acting on a rod in different situations. The lengths of the force vectors are proportional to the magnitudes of the forces. In which situation is the rod in both translational and rotational equilibrium?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u5_55_pq14a.png}"
+        },
+        {
+          "label": "B",
+          "text": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u5_55_pq14b.png}"
+        },
+        {
+          "label": "C",
+          "text": "\\includegraphics[width=0.11\\linewidth]{media/ap1_u5_55_pq14c.png}"
+        },
+        {
+          "label": "D",
+          "text": "\\includegraphics[width=0.15\\linewidth]{media/ap1_u5_55_pq14d.png}"
+        },
+        {
+          "label": "E",
+          "text": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u5_55_pq14e.png}"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The rod is in translational equilibrium when the vector sum of the forces exerted on it is zero, and it is in rotational equilibrium when the sum of the torques about any point is zero. In the situation for choice B the two forces have equal magnitudes, because their arrows have the same length, and they point in opposite directions while acting at the same point on the rod. The net force is therefore zero, and because the two forces have the same line of action their torques cancel about every point, so $\\Sigma\\tau = 0$ as well; the rod is in both translational and rotational equilibrium. In the situation for choice A the two forces are also equal and opposite, so $\\Sigma F = 0$, but they are applied at opposite ends of the rod, so they form a couple whose torque is not zero and the rod would rotate. In the situation for choice C both force vectors point to the right, so $\\Sigma F \\neq 0$ and the rod accelerates. In the situation for choice D the two forces act at the same point, so their torques cancel, but the rightward arrow is about twice as long as the leftward arrow, so the net force is not zero. In the situation for choice E the two forces are equal and opposite but are applied at different points along the rod, so they again form a couple with a nonzero torque."
+    },
+    {
+      "number": 15,
+      "page": 13,
+      "stem": "Students place the center of mass of a meterstick at the tip of a fulcrum so the meterstick does not rotate. Three objects of various mass are placed at different positions on the meterstick, as shown in the table. A fourth object is placed on the meterstick so that the meterstick and all four objects remain in static equilibrium. Which of the following could represent the mass of the object and its position on the meterstick?",
+      "stem_table": {
+        "position": "before",
+        "headers": [
+          "Object",
+          "Mass (kg)",
+          "Position on Meterstick (m)"
+        ],
+        "rows": [
+          [
+            "1",
+            "0.5",
+            "20"
+          ],
+          [
+            "2",
+            "0.3",
+            "60"
+          ],
+          [
+            "3",
+            "0.2",
+            "70"
+          ],
+          [
+            "4",
+            "?",
+            "?"
+          ]
+        ]
+      },
+      "choice_layout": "table",
+      "table_headers": [
+        "Mass (kg)",
+        "Position on Meterstick (m)"
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.12",
+          "text2": "66"
+        },
+        {
+          "label": "B",
+          "text": "0.50",
+          "text2": "66"
+        },
+        {
+          "label": "C",
+          "text": "0.12",
+          "text2": "34"
+        },
+        {
+          "label": "D",
+          "text": "0.50",
+          "text2": "34"
+        }
+      ],
+      "answer": "B",
+      "solution": "Correct. The net torque exerted on the meterstick is zero because the meterstick remains at rest in static equilibrium. The position on the meterstick does not represent the distance of a hanging object from the tip of the fulcrum. Therefore, the distance from where the force is applied on the meterstick to the tip of the fulcrum should be used. Assume that counterclockwise torques are positive.\n\n$\\Sigma\\tau = \\tau_{1} + \\tau_{2} + \\tau_{3} + \\tau_{4}$\n\n$\\Sigma\\tau = r_{\\perp 1}F_{1} + r_{\\perp 2}F_{2} + r_{\\perp 3}F_{3} + r_{\\perp 4}F_{4}$\n\n$0 = r_{1}F_{1} - r_{2}F_{2} - r_{3}F_{3} + r_{4}F_{4}$\n\n$0 = r_{1}F_{g1} - r_{2}F_{g2} - r_{3}F_{g3} + r_{4}F_{g4}$\n\n$0 = r_{1}m_{1}g - r_{2}m_{2}g - r_{3}m_{3}g + r_{4}m_{4}g$\n\n$0 = r_{1}m_{1} - r_{2}m_{2} - r_{3}m_{3} + r_{4}m_{4}$\n\n$0 = (0.3\\ \\mathrm{m})(0.5\\ \\mathrm{kg}) - (0.1\\ \\mathrm{m})(0.3\\ \\mathrm{kg}) - (0.2\\ \\mathrm{m})(0.2\\ \\mathrm{kg}) + r_{4}m_{4}$\n\n$0 = 0.08\\ \\mathrm{m\\cdot kg} + r_{4}m_{4}$\n\n$-0.08\\ \\mathrm{m\\cdot kg} = r_{4}m_{4}$\n\nSince the numerical value is negative, the object will be placed at a position on the meterstick greater than 50 cm. With $r_{4} = 0.16\\ \\mathrm{m}$ and $m_{4} = 0.5\\ \\mathrm{kg}$, the meterstick remains in static equilibrium. Therefore, the position of the object should be at a position of 0.66 m on the meterstick."
+    },
+    {
+      "number": 16,
+      "page": 15,
+      "stem": "\\includegraphics[width=0.17\\linewidth]{media/ap1_u5_55_pq16.png}\n\nTwo blocks are connected by a string with negligible mass that passes over a pulley with nonzero rotational inertia $I$, as shown above. The axle of the pulley has negligible friction. The string does not slip on the pulley. Block 1 has mass 4 kg and block 2 has mass 6 kg. An additional force with magnitude $F$ is initially exerted on block 1 so that the blocks do not move and is then removed.\n\nWhich of the following is most nearly the value of $F$?",
+      "images": [
+        {
+          "file": "ap1_u5_55_pq16.png",
+          "rel": "media/ap1_u5_55_pq16.png",
+          "width": 0.17
+        }
+      ],
+      "choices": [
+        {
+          "label": "A",
+          "text": "20 N"
+        },
+        {
+          "label": "B",
+          "text": "40 N"
+        },
+        {
+          "label": "C",
+          "text": "60 N"
+        },
+        {
+          "label": "D",
+          "text": "$F$ cannot be determined without knowing the value of $I$."
+        }
+      ],
+      "answer": "A",
+      "solution": "Correct. To prevent the pulley from spinning, the downward force exerted on the left strand of rope must equal the downward force exerted on the right strand of rope. Those forces are supplied by the blocks hanging from those strands. The weights of block 1 and 2 are $(4\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}}) = 40\\ \\mathrm{N}$ and $(6\\ \\mathrm{kg})(10\\ \\mathrm{m/s^{2}}) = 60\\ \\mathrm{N}$, respectively. So, block 1 needs an additional 20 N downward force in order for the overall downward force on blocks 1 and 2 to be the same."
+    }
+  ]
+}
