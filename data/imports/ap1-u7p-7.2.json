@@ -407,7 +407,7 @@
     {
       "number": 13,
       "page": 9,
-      "stem": "A group of students must study the oscillatory motion of a pendulum. One end of a light string is attached to the ceiling, and the other end of the string is attached to a mass hanger so that small disks of various masses may be stacked on the hanger, as shown in the figure.\n\nThe students want to determine how the length of the pendulum affects the period of the pendulum. Which of the following procedures should the students use to conduct the experiment?",
+      "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u7_72_pq11.png}\n\nA group of students must study the oscillatory motion of a pendulum. One end of a light string is attached to the ceiling, and the other end of the string is attached to a mass hanger so that small disks of various masses may be stacked on the hanger, as shown in the figure.\n\nThe students want to determine how the length of the pendulum affects the period of the pendulum. Which of the following procedures should the students use to conduct the experiment?",
       "choices": [
         {
           "label": "A",
@@ -427,7 +427,14 @@
         }
       ],
       "answer": "B",
-      "solution": "Correct. By changing the length of the string and keeping all other quantities constant within this experiment, the procedure tests the relationship between the length of the string and the period of oscillation. The period of a simple pendulum is $T_{p} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$, so the length $\\ell$ is the independent variable that has to be varied; varying the release height changes the amplitude and varying the number of disks changes the bob mass, and neither of those appears in the expression for the period."
+      "solution": "Correct. By changing the length of the string and keeping all other quantities constant within this experiment, the procedure tests the relationship between the length of the string and the period of oscillation. The period of a simple pendulum is $T_{p} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$, so the length $\\ell$ is the independent variable that has to be varied; varying the release height changes the amplitude and varying the number of disks changes the bob mass, and neither of those appears in the expression for the period.",
+      "images": [
+        {
+          "file": "ap1_u7_72_pq11.png",
+          "rel": "media/ap1_u7_72_pq11.png",
+          "width": 0.38
+        }
+      ]
     },
     {
       "number": 14,

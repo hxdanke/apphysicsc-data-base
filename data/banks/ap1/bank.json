@@ -43688,7 +43688,7 @@
    "topic_title": "Defining Simple Harmonic Motion (SHM)",
    "number": 3,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u7_71_pq3.png}\n\nStudents attach a thin strip of metal to a table so that the strip is horizontal in relation to the ground. A section of the strip hangs off the edge of the table. A mass is secured to the end of the hanging section of the strip and is then displaced so that the mass-strip system oscillates, as shown in the figure. Students make various measurements of the net force $F$ exerted on the mass as a result of the force due to gravity and the normal force from the strip, the vertical position $y$ of the mass above and below its equilibrium position $y$, and the period of oscillation $T$ when the mass is displaced by different amplitudes $A$. Which of the following explanations is correct about the evidence required to conclude that the mass undergoes simple harmonic motion?",
+   "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u7_71_pq3.png}\n\nStudents attach a thin strip of metal to a table so that the strip is horizontal in relation to the ground. A section of the strip hangs off the edge of the table. A mass is secured to the end of the hanging section of the strip and is then displaced so that the mass-strip system oscillates, as shown in the figure. Students make various measurements of the net force $F$ exerted on the mass as a result of the force due to gravity and the normal force from the strip, the vertical position $y$ of the mass above and below its equilibrium position, and the period of oscillation $T$ when the mass is displaced by different amplitudes $A$. Which of the following explanations is correct about the evidence required to conclude that the mass undergoes simple harmonic motion?",
    "choices": [
     {
      "label": "A",
@@ -44378,7 +44378,7 @@
    "topic_title": "Frequency and Period of SHM",
    "number": 13,
    "qtype": "mcq",
-   "stem": "A group of students must study the oscillatory motion of a pendulum. One end of a light string is attached to the ceiling, and the other end of the string is attached to a mass hanger so that small disks of various masses may be stacked on the hanger, as shown in the figure.\n\nThe students want to determine how the length of the pendulum affects the period of the pendulum. Which of the following procedures should the students use to conduct the experiment?",
+   "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u7_72_pq11.png}\n\nA group of students must study the oscillatory motion of a pendulum. One end of a light string is attached to the ceiling, and the other end of the string is attached to a mass hanger so that small disks of various masses may be stacked on the hanger, as shown in the figure.\n\nThe students want to determine how the length of the pendulum affects the period of the pendulum. Which of the following procedures should the students use to conduct the experiment?",
    "choices": [
     {
      "label": "A",
@@ -44399,7 +44399,13 @@
    ],
    "answer": "B",
    "solution": "Correct. By changing the length of the string and keeping all other quantities constant within this experiment, the procedure tests the relationship between the length of the string and the period of oscillation. The period of a simple pendulum is $T_{p} = 2\\pi\\sqrt{\\frac{\\ell}{g}}$, so the length $\\ell$ is the independent variable that has to be varied; varying the release height changes the amplitude and varying the number of disks changes the bob mass, and neither of those appears in the expression for the period.",
-   "images": [],
+   "images": [
+    {
+     "file": "ap1_u7_72_pq11.png",
+     "rel": "media/ap1_u7_72_pq11.png",
+     "width": 0.38
+    }
+   ],
    "difficulty": "",
    "tags": [
     "Practice Questions"
@@ -50214,7 +50220,7 @@
    "topic_title": "Fluids and Conservation Laws",
    "number": 36,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.44\\linewidth]{media/ap1_u8_84_pq36.png}\n\nHelium gas is flowing steadily through the pipe shown above. The diameter of the pipe at the left end is $2.00\\times10^{-2}$ m and at the right is $1.00\\times10^{-2}$ m. The flow is slow enough that the density of the gas remains essentially constant. The volume flow rate is $2.00\\times10^{-3}\\ \\mathrm{m^{3}/s}$.\n\nThe speed of the gas in the right end of the pipe is how many times the speed in the left end?",
+   "stem": "The speed of the gas in the right end of the pipe is how many times the speed in the left end?",
    "choices": [
     {
      "label": "A",
@@ -50253,7 +50259,18 @@
    "layout": "inline",
    "needs_review": false,
    "stem_blocks": [],
-   "additional_topics": []
+   "additional_topics": [],
+   "group_id": "G-AP1-U8-8.4-PQ36-37",
+   "group_title": "Questions 36-37",
+   "group_numbers": [
+    36,
+    37
+   ],
+   "group_members": [
+    "AP1-U8-8.4-PQ36",
+    "AP1-U8-8.4-PQ37"
+   ],
+   "group_stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u8_84_pq36.png}\n\nHelium gas is flowing steadily through the pipe shown above. The diameter of the pipe at the left end is $2.00\\times10^{-2}$ m and at the right is $1.00\\times10^{-2}$ m. The flow is slow enough that the density of the gas remains essentially constant. The volume flow rate is $2.00\\times10^{-3}\\ \\mathrm{m^{3}/s}$."
   },
   {
    "id": "AP1-U8-8.4-PQ37",
@@ -50263,7 +50280,7 @@
    "topic_title": "Fluids and Conservation Laws",
    "number": 37,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.44\\linewidth]{media/ap1_u8_84_pq37.png}\n\nHelium gas is flowing steadily through the pipe shown above. The diameter of the pipe at the left end is $2.00\\times10^{-2}$ m and at the right is $1.00\\times10^{-2}$ m. The flow is slow enough that the density of the gas remains essentially constant. The volume flow rate is $2.00\\times10^{-3}\\ \\mathrm{m^{3}/s}$.\n\nWhat is the speed of the gas in the left end of the pipe?",
+   "stem": "What is the speed of the gas in the left end of the pipe?",
    "choices": [
     {
      "label": "A",
@@ -50290,8 +50307,8 @@
    "solution": "The volume flow rate of the gas is the product of the cross-sectional area and the speed, $Q=Av$, so the speed at the left end is $v_{\\mathrm{left}}=\\frac{Q}{A_{\\mathrm{left}}}$. The area there is $A=\\pi r^{2}=\\frac{\\pi d^{2}}{4}$, with $d=2.00\\times10^{-2}$ m:\n\n$v_{\\mathrm{left}}=\\frac{2.00\\times10^{-3}\\ \\mathrm{m^{3}/s}}{\\pi(1.00\\times10^{-2}\\ \\mathrm{m})^{2}}=\\frac{2.00\\times10^{-3}}{3.14\\times10^{-4}}\\ \\mathrm{m/s}\\approx6.4\\ \\mathrm{m/s}=\\frac{20}{\\pi}\\ \\mathrm{m/s}$",
    "images": [
     {
-     "file": "ap1_u8_84_pq37.png",
-     "rel": "media/ap1_u8_84_pq37.png",
+     "file": "ap1_u8_84_pq36.png",
+     "rel": "media/ap1_u8_84_pq36.png",
      "width": 0.44
     }
    ],
@@ -50302,7 +50319,18 @@
    "layout": "inline",
    "needs_review": false,
    "stem_blocks": [],
-   "additional_topics": []
+   "additional_topics": [],
+   "group_id": "G-AP1-U8-8.4-PQ36-37",
+   "group_title": "Questions 36-37",
+   "group_numbers": [
+    36,
+    37
+   ],
+   "group_members": [
+    "AP1-U8-8.4-PQ36",
+    "AP1-U8-8.4-PQ37"
+   ],
+   "group_stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u8_84_pq36.png}\n\nHelium gas is flowing steadily through the pipe shown above. The diameter of the pipe at the left end is $2.00\\times10^{-2}$ m and at the right is $1.00\\times10^{-2}$ m. The flow is slow enough that the density of the gas remains essentially constant. The volume flow rate is $2.00\\times10^{-3}\\ \\mathrm{m^{3}/s}$."
   },
   {
    "id": "AP1-U8-8.4-PQ38",
