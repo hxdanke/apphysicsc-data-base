@@ -307,17 +307,17 @@
     {
       "number": 10,
       "page": 11,
-      "stem": "Two small objects of mass $m_{0}$ and a rotating platform of radius $R$ and rotational inertia $I_{p}$ about its center compose a single system. Students use the system to conduct two experiments. The objects are assumed to be point masses.\n\n\\includegraphics[width=0.22\\linewidth]{media/ap1_u6_63_pq10.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{1}$ away from the center of the platform such that both masses are on opposite sides of the platform. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 1. The system is initially at rest.\n\n\\includegraphics[width=0.22\\linewidth]{media/ap1_u6_63_pq10b.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{2}$ away from the center of the platform such that both masses are on opposite sides of the platform. Distance $r_{2} < r_{1}$. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 2. The system is initially at rest.\n\nConsider both experiments in Figure 1 and Figure 2. How do the angular momentum of each system, $L_{1}$ and $L_{2}$, and the angular speed of each system, $\\omega_{1}$ and $\\omega_{2}$, compare after a time $\\Delta t_{0}$?",
+      "stem": "Consider both experiments in Figure 1 and Figure 2. How do the angular momentum of each system, $L_{1}$ and $L_{2}$, and the angular speed of each system, $\\omega_{1}$ and $\\omega_{2}$, compare after a time $\\Delta t_{0}$?",
       "images": [
         {
-          "file": "ap1_u6_63_pq10.png",
-          "rel": "media/ap1_u6_63_pq10.png",
-          "width": 0.22
+          "file": "ap1_u5_51_pq2fig1.png",
+          "rel": "media/ap1_u5_51_pq2fig1.png",
+          "width": 0.2
         },
         {
-          "file": "ap1_u6_63_pq10b.png",
-          "rel": "media/ap1_u6_63_pq10b.png",
-          "width": 0.22
+          "file": "ap1_u5_51_pq2fig2.png",
+          "rel": "media/ap1_u5_51_pq2fig2.png",
+          "width": 0.2
         }
       ],
       "choice_layout": "table",
@@ -348,7 +348,18 @@
         }
       ],
       "answer": "B",
-      "solution": "Correct. In each experiment, the system is initially at rest. Therefore, an angular impulse is applied to each system. The equation $\\Delta L = \\tau\\Delta t$ describes angular impulse, and the torque can be described as well.\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = rF$\n\nThus, $\\Delta L = rF\\Delta t$. In both experiments, the magnitude of the applied force, the time interval in which the force is applied, and the distance from the center of the platform to the edge of the platform is the same. Therefore, each system will have the same angular momentum after time $\\Delta t_{0}$. In experiment 2, the two objects of mass $m_{0}$ are closer to the axis of rotation of the platform. This means that the rotational inertia for the system in experiment 2 is less than the rotational inertia for experiment 1. If the angular momentum of each system must be the same, the system in experiment 2 must have a greater angular speed than the system in experiment 1, because the rotational inertia of the system in experiment 2 is less than the rotational inertia of the system in experiment 1."
+      "solution": "Correct. In each experiment, the system is initially at rest. Therefore, an angular impulse is applied to each system. The equation $\\Delta L = \\tau\\Delta t$ describes angular impulse, and the torque can be described as well.\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = rF$\n\nThus, $\\Delta L = rF\\Delta t$. In both experiments, the magnitude of the applied force, the time interval in which the force is applied, and the distance from the center of the platform to the edge of the platform is the same. Therefore, each system will have the same angular momentum after time $\\Delta t_{0}$. In experiment 2, the two objects of mass $m_{0}$ are closer to the axis of rotation of the platform. This means that the rotational inertia for the system in experiment 2 is less than the rotational inertia for experiment 1. If the angular momentum of each system must be the same, the system in experiment 2 must have a greater angular speed than the system in experiment 1, because the rotational inertia of the system in experiment 2 is less than the rotational inertia of the system in experiment 1.",
+      "group_id": "G-AP1-U5-5.1-PQ2-U6-6.3-PQ10",
+      "group_title": "Questions 2 and 10",
+      "group_numbers": [
+        2,
+        10
+      ],
+      "group_members": [
+        "AP1-U5-5.1-PQ2",
+        "AP1-U6-6.3-PQ10"
+      ],
+      "group_stem": "Two small objects of mass $m_{0}$ and a rotating platform of radius $R$ and rotational inertia $I_{p}$ about its center compose a single system. Students use the system to conduct two experiments. The objects are assumed to be point masses.\n\n\\includegraphics[width=0.20\\linewidth]{media/ap1_u5_51_pq2fig1.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{1}$ away from the center of the platform such that both masses are on opposite sides of the platform. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 1. The system is initially at rest.\n\n\\includegraphics[width=0.20\\linewidth]{media/ap1_u5_51_pq2fig2.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{2}$ away from the center of the platform such that both masses are on opposite sides of the platform. Distance $r_{2} < r_{1}$. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 2. The system is initially at rest."
     },
     {
       "number": 11,
@@ -940,38 +951,6 @@
       ],
       "answer": "C",
       "solution": "Correct. The area bound by the curve and the horizontal axis for a particular time interval for the graph of the net torque exerted on a point that rotates as a function of time represents the angular impulse exerted on the point. This, in turn, is equal to the change in angular momentum of the disk. Since the area is a positive nonzero number, the angular momentum increased in the positive direction from 0 s to 10 s."
-    },
-    {
-      "number": 29,
-      "page": 32,
-      "stem": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u6_63_pq29.png}\n\nIn an experiment, students must determine the angular momentum of a vertically rotating nonuniform disk of diameter 1.0 m. A central axle of negligible friction is located at the center of the disk and is oriented perpendicular to the plane of the page. A string is wound around the disk, and an object of unknown mass is attached to the string, as shown in Figure 1. The object is released from rest, which causes the disk to rotate as the object falls. The disk’s angular position as a function of time is shown in Figure 2. The tension in the string is 5 N and remains constant. Which of the following mathematical routines could a student use to determine the change in angular momentum of the disk during a time interval $\\Delta t$? Justify your selection.",
-      "images": [
-        {
-          "file": "ap1_u6_63_pq29.png",
-          "rel": "media/ap1_u6_63_pq29.png",
-          "width": 0.18
-        }
-      ],
-      "choices": [
-        {
-          "label": "A",
-          "text": "Use $\\Delta L = \\tau\\Delta t$, where $\\tau = rF\\sin\\theta$ with $r = 0.5\\ \\mathrm{m}$, $F = 5\\ \\mathrm{N}$, and $\\theta = 0^{\\circ}$."
-        },
-        {
-          "label": "B",
-          "text": "Use $\\Delta L = \\tau\\Delta t$, where $\\tau = rF\\sin\\theta$ with $r = 0.5\\ \\mathrm{m}$, $F = 5\\ \\mathrm{N}$, and $\\theta = 90^{\\circ}$."
-        },
-        {
-          "label": "C",
-          "text": "Use $\\Delta L = \\tau\\Delta t$, where $\\tau = rF\\sin\\theta$ with $r = 1.0\\ \\mathrm{m}$, $F = 5\\ \\mathrm{N}$, and $\\theta = 0^{\\circ}$."
-        },
-        {
-          "label": "D",
-          "text": "Use $\\Delta L = \\tau\\Delta t$, where $\\tau = rF\\sin\\theta$ with $r = 1.0\\ \\mathrm{m}$, $F = 5\\ \\mathrm{N}$, and $\\theta = 90^{\\circ}$."
-        }
-      ],
-      "answer": "B",
-      "solution": "Correct. The force of tension from the string that is exerted on the disk is perpendicular to the lever arm of the disk. Therefore, the angle between the force of tension and the lever arm is $\\theta = 90^{\\circ}$. The diameter of the disk is 1.0 m, which means that the radius of the disk must be 0.5 m. The equation used for angular impulse $\\Delta L = \\tau\\Delta t$ can then be used to determine the change in angular momentum of the disk."
     },
     {
       "number": 30,

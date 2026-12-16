@@ -1,5 +1,5 @@
 import { api } from "./api.js";
-import { renderLatex, plainPreview } from "./render.js";
+import { renderLatex, plainPreview, groupHeaderHtml, frqPartsHtml, mergedStemHtml } from "./render.js";
 
 const selection = [];   // ordered list of question objects
 
@@ -160,13 +160,18 @@ function render() {
 function preview(q) {
   const choices = (q.choices || []).map(c =>
     `<li><span class="choice-label">${c.label}</span><span>${renderLatex(c.text)}</span></li>`).join("");
+  // A group only gets its "Questions xx-yy" heading when both members are in the
+  // paper.  A lone member prints the main stem and its own sub-question as one.
+  const groupMembers = q.group_id ? selection.filter(x => x.group_id === q.group_id) : [];
+  const lone = q.group_id && groupMembers.length < 2;
   // the preview mirrors the printed page: the question itself, nothing else
   els.preview.innerHTML = `
     <div class="qpaper">
-      <div class="qstem">${renderLatex(q.stem)}</div>
+      ${lone ? mergedStemHtml(q) : `${groupHeaderHtml(q)}<div class="qstem">${renderLatex(q.stem)}</div>`}
+      ${frqPartsHtml(q, { answers: true, solutions: true })}
       ${choices ? `<ul class="choices">${choices}</ul>` : ""}
-      ${q.answer ? `<div class="answer-box"><strong>Answer:</strong> ${q.answer}</div>` : ""}
-      ${q.solution ? `<div class="solution-box"><strong>Solution.</strong> ${renderLatex(q.solution)}</div>` : ""}
+      ${q.answer && !(q.frq_parts || []).length ? `<div class="answer-box"><strong>Answer:</strong> ${q.answer}</div>` : ""}
+      ${q.solution && !(q.frq_parts || []).length ? `<div class="solution-box"><strong>Solution.</strong> ${renderLatex(q.solution)}</div>` : ""}
     </div>`;
 }
 

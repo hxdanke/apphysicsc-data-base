@@ -47,7 +47,9 @@ from fit_figures import fit_entry as _fit_entry  # noqa: E402
 ALLOWED_FIELDS = {
     "stem", "choices", "answer", "solution", "difficulty", "tags",
     "images", "stem_table", "choice_layout", "table_headers", "stem_blocks",
-    "additional_topics", "qtype", "number",
+    "additional_topics", "qtype", "number", "frq_parts",
+    "group_id", "group_title", "group_numbers", "group_members",
+    "group_stem", "group_stem_table", "fixed_figure_widths",
 }
 
 
@@ -98,8 +100,12 @@ def build_entry(payload: dict, question: dict, course, unit: int,
     entry["qtype"] = question.get("qtype") or "mcq"
     entry["needs_review"] = False
 
+    # Figures the payload sizes by hand (a row of option drawings that must
+    # print at one scale) are not re-measured.
+    locked_figures = question.get("fixed_figure_widths") or ()
+
     for key, value in question.items():
-        if key in ("number", "page"):
+        if key in ("number", "page", "fixed_figure_widths"):
             continue
         entry[key] = value
 
@@ -139,7 +145,7 @@ def build_entry(payload: dict, question: dict, course, unit: int,
     # Figure widths follow the same rule as the rest of the bank: labels about
     # the size of the body text, line art near 0.75 pt.  Done here so a new
     # import lands already sized, instead of needing a pass of fit_figures.py.
-    _fit_entry(entry)
+    _fit_entry(entry, locked=locked_figures)
 
     for field in ("stem", "answer", "solution"):
         warnings += check_math(field, entry.get(field) or "", f"Q{number}")
@@ -148,15 +154,21 @@ def build_entry(payload: dict, question: dict, course, unit: int,
             if key.startswith("text"):
                 warnings += check_math(f"choice {choice.get('label')}.{key}", value, f"Q{number}")
 
-    if not entry.get("answer"):
+    parts = entry.get("frq_parts") or []
+    has_answer = bool(entry.get("answer")) or any(
+        str(part.get("answer") or "").strip() for part in parts)
+    has_solution = bool((entry.get("solution") or "").strip()) or any(
+        str(part.get("solution") or "").strip() for part in parts)
+    if not has_answer:
         warnings.append(f"Q{number}: no answer")
-    if not entry.get("solution"):
+    if not has_solution:
         warnings.append(f"Q{number}: no solution")
     return entry, warnings
 
 
 def _referenced_media(entry: dict) -> list:
     text = entry.get("stem") or ""
+    text += " " + (entry.get("group_stem") or "")
     text += " " + " ".join((c.get("text") or "") for c in entry.get("choices") or [])
     return [m for m in re.findall(r"\\includegraphics\s*(?:\[[^\]]*\])?\s*\{([^{}]*)\}", text)
             if m and m != "media/placeholder.png"]

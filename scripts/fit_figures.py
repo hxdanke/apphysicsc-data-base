@@ -267,14 +267,20 @@ def rewrite(text, plan):
     return IMG_RE.sub(sub, text), n
 
 
-def fit_entry(entry, media_root=None):
+def fit_entry(entry, media_root=None, locked=()):
     """Set every figure width in one bank entry to what `decide` asks for.
 
     Called by the importer, so a newly imported question comes out with its
     figures sized by the same rule as everything already in the banks.
+
+    ``locked`` names figures whose width the payload fixes by hand.  A set of
+    option figures -- five rods that have to print at one size, say -- cannot be
+    sized one by one: the stroke rule would shrink the bolder drawings and break
+    the alignment, so those widths are taken as given.
     """
     root = media_root or MEDIA
     plan = {}
+    locked = {os.path.basename(name) for name in locked}
 
     def scan(text):
         for m in IMG_RE.finditer(text or ""):
@@ -282,7 +288,7 @@ def fit_entry(entry, media_root=None):
             if not wm:
                 continue
             name = os.path.basename(m.group(2))
-            if name in plan:
+            if name in plan or name in locked:
                 continue
             full = os.path.join(root, name)
             if not os.path.exists(full):
@@ -307,7 +313,7 @@ def fit_entry(entry, media_root=None):
                 c[k], _ = rewrite(c[k], plan)
     for rec in entry.get("images") or []:
         name = os.path.basename(rec.get("file") or rec.get("rel") or "")
-        if name in plan:
+        if name in plan and name not in locked:
             rec["width"] = plan[name]
     return entry
 

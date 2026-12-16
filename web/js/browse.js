@@ -1,5 +1,5 @@
 import { api } from "./api.js";
-import { renderLatex, plainPreview, stemTableFor } from "./render.js";
+import { renderLatex, plainPreview, stemTableFor, groupHeaderHtml, groupTitle, frqPartsHtml } from "./render.js";
 import { openWholeEditor, openMathPopup } from "./edit.js";
 import * as courses from "./courses.js";
 import * as author from "./author.js";
@@ -192,7 +192,7 @@ function renderChoices(q) {
     }));
     const headers = (q.table_headers && q.table_headers.length) ? q.table_headers : [];
     const headCells = Array.from({ length: ncol },
-      (_, i) => `<th>${escapeHtml(headers[i] || "")}</th>`).join("");
+      (_, i) => `<th>${renderLatex(headers[i] || "")}</th>`).join("");
     const rows = choices.map(c => {
       const cells = [];
       for (const k of ["text", "text2", "text3", "text4"]) {
@@ -223,10 +223,12 @@ function renderDetail(q) {
         <h3>Question ${q.number || ""}</h3>
         <span class="muted">${q.id}</span>
       </div>
+      ${groupHeaderHtml(q)}
       <div class="qstem">${stemTableFor(q.stem_table, "before")}${renderLatex(q.stem, "stem")}${stemTableFor(q.stem_table, "after")}</div>
+      ${frqPartsHtml(q, { answers: true, solutions: true })}
       ${choices}
-      ${q.answer ? `<div class="answer-box"><strong>Answer:</strong> ${renderLatex(q.answer, "answer")}</div>` : ""}
-      ${q.solution ? `<div class="solution-box"><strong>Solution.</strong> ${renderLatex(q.solution, "solution")}</div>` : ""}
+      ${q.answer && !(q.frq_parts || []).length ? `<div class="answer-box"><strong>Answer:</strong> ${renderLatex(q.answer, "answer")}</div>` : ""}
+      ${q.solution && !(q.frq_parts || []).length ? `<div class="solution-box"><strong>Solution.</strong> ${renderLatex(q.solution, "solution")}</div>` : ""}
       <div class="qmeta">${meta.join("")}</div>
       <div class="qtags-block">
         <div class="lbl">Tags</div>
@@ -243,8 +245,23 @@ function renderDetail(q) {
       <div id="tex-slot"></div>
     </div>`;
 
-  els.detail.querySelector('[data-act="add"]').onclick = () => {
+  els.detail.querySelector('[data-act="add"]').onclick = async () => {
     state.onSelect(q);
+    // A question bound into a group shares one main stem with its partners; ask
+    // whether to bring the partners along, because the paper prints the shared
+    // material once either way.
+    const partners = (q.group_members || []).filter(id => id !== q.id);
+    if (q.group_id && partners.length &&
+        confirm(`${q.id} is bound with ${partners.join(", ")} (${groupTitle(q)}).\n\n` +
+                `Add the bound question(s) too?`)) {
+      for (const id of partners) {
+        try {
+          state.onSelect(await api.question(id));
+        } catch (err) {
+          toast(`Could not add ${id}: ${err.message || err}`, true);
+        }
+      }
+    }
     toast(`${q.id} added to the paper`);
   };
   els.detail.querySelector('[data-act="edit"]').onclick = () => {

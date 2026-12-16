@@ -454,27 +454,34 @@
       "choices": [
         {
           "label": "A",
-          "text": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u5_55_pq14a.png}"
+          "text": "\\includegraphics[width=0.180\\linewidth]{media/ap1_u5_55_pq14a.png}"
         },
         {
           "label": "B",
-          "text": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u5_55_pq14b.png}"
+          "text": "\\includegraphics[width=0.175\\linewidth]{media/ap1_u5_55_pq14b.png}"
         },
         {
           "label": "C",
-          "text": "\\includegraphics[width=0.11\\linewidth]{media/ap1_u5_55_pq14c.png}"
+          "text": "\\includegraphics[width=0.105\\linewidth]{media/ap1_u5_55_pq14c.png}"
         },
         {
           "label": "D",
-          "text": "\\includegraphics[width=0.15\\linewidth]{media/ap1_u5_55_pq14d.png}"
+          "text": "\\includegraphics[width=0.146\\linewidth]{media/ap1_u5_55_pq14d.png}"
         },
         {
           "label": "E",
-          "text": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u5_55_pq14e.png}"
+          "text": "\\includegraphics[width=0.181\\linewidth]{media/ap1_u5_55_pq14e.png}"
         }
       ],
       "answer": "B",
-      "solution": "Correct. The rod is in translational equilibrium when the vector sum of the forces exerted on it is zero, and it is in rotational equilibrium when the sum of the torques about any point is zero. In the situation for choice B the two forces have equal magnitudes, because their arrows have the same length, and they point in opposite directions while acting at the same point on the rod. The net force is therefore zero, and because the two forces have the same line of action their torques cancel about every point, so $\\Sigma\\tau = 0$ as well; the rod is in both translational and rotational equilibrium. In the situation for choice A the two forces are also equal and opposite, so $\\Sigma F = 0$, but they are applied at opposite ends of the rod, so they form a couple whose torque is not zero and the rod would rotate. In the situation for choice C both force vectors point to the right, so $\\Sigma F \\neq 0$ and the rod accelerates. In the situation for choice D the two forces act at the same point, so their torques cancel, but the rightward arrow is about twice as long as the leftward arrow, so the net force is not zero. In the situation for choice E the two forces are equal and opposite but are applied at different points along the rod, so they again form a couple with a nonzero torque."
+      "solution": "Correct. The rod is in translational equilibrium when the vector sum of the forces exerted on it is zero, and it is in rotational equilibrium when the sum of the torques about any point is zero. In the situation for choice B the two forces have equal magnitudes, because their arrows have the same length, and they point in opposite directions while acting at the same point on the rod. The net force is therefore zero, and because the two forces have the same line of action their torques cancel about every point, so $\\Sigma\\tau = 0$ as well; the rod is in both translational and rotational equilibrium. In the situation for choice A the two forces are also equal and opposite, so $\\Sigma F = 0$, but they are applied at opposite ends of the rod, so they form a couple whose torque is not zero and the rod would rotate. In the situation for choice C both force vectors point to the right, so $\\Sigma F \\neq 0$ and the rod accelerates. In the situation for choice D the two forces act at the same point, so their torques cancel, but the rightward arrow is about twice as long as the leftward arrow, so the net force is not zero. In the situation for choice E the two forces are equal and opposite but are applied at different points along the rod, so they again form a couple with a nonzero torque.",
+      "fixed_figure_widths": [
+        "ap1_u5_55_pq14a.png",
+        "ap1_u5_55_pq14b.png",
+        "ap1_u5_55_pq14c.png",
+        "ap1_u5_55_pq14d.png",
+        "ap1_u5_55_pq14e.png"
+      ]
     },
     {
       "number": 15,
@@ -485,7 +492,7 @@
         "headers": [
           "Object",
           "Mass (kg)",
-          "Position on Meterstick (m)"
+          "Position on Meterstick (cm)"
         ],
         "rows": [
           [
@@ -513,7 +520,7 @@
       "choice_layout": "table",
       "table_headers": [
         "Mass (kg)",
-        "Position on Meterstick (m)"
+        "Position on Meterstick (cm)"
       ],
       "choices": [
         {

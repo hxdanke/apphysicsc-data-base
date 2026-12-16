@@ -410,38 +410,6 @@
       "solution": "This option is correct. The gravitational force exerted by the planet on the moon is always directed toward the planet, so the line of action of the force passes through the planet and the force exerts no torque on the moon about the planet. The angular momentum of the moon with respect to the planet is therefore conserved, $L = m\\mu r\\sin\\theta$, where $\\theta$ is the angle between the velocity and the radius. At points A and B the velocity of the moon is perpendicular to the radius, so\n\n$m\\mu_{A}R_{A} = m\\mu_{B}R_{B}$\n\nand the distance at point B follows from the conserved angular momentum:\n\n$R_{B} = \\frac{\\mu_{A}}{\\mu_{B}}R_{A}$\n\nChoice C is not correct because the potential energy of the moon changes during the orbit, so energy conservation alone relates $\\mu_{B}$ to the distance but only through the unknown total energy, and choices A and D are not correct because the third-law pair of forces is not the reason the angular momentum is constant."
     },
     {
-      "number": 13,
-      "page": 14,
-      "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u6_64_pq13.png}\n\nDisk X is held at rest above disk Y, which rotates with angular velocity $+\\omega_{0}$ about its center, as shown in the figure. Disk Y is slowly lowered onto disk X until the disks remain in contact and travel together at angular velocity $+\\omega_{1}$. Which of the following linear collisions is analogous to the rotational collision that is described?",
-      "images": [
-        {
-          "file": "ap1_u6_64_pq13.png",
-          "rel": "media/ap1_u6_64_pq13.png",
-          "width": 0.24
-        }
-      ],
-      "choices": [
-        {
-          "label": "A",
-          "text": "Block X travels toward block Y with velocity $+v_{1}$. Block Y is initially at rest. After the collision, block Y travels with velocity $+v_{1}$, and block X remains at rest."
-        },
-        {
-          "label": "B",
-          "text": "Block X travels toward block Y with velocity $+v_{1}$. Block Y is initially at rest. After the collision, block X and block Y travel together with velocity $+v_{2}$."
-        },
-        {
-          "label": "C",
-          "text": "Block X travels toward block Y with velocity $+v_{1}$. Block Y is initially traveling toward block X with velocity $-v_{1}$. After the collision, block X and block Y travel together with velocity $+v_{2}$."
-        },
-        {
-          "label": "D",
-          "text": "Block X travels toward block Y with velocity $+v_{1}$. Block Y is initially traveling toward block X with velocity $-v_{1}$. After the collision, block X travels with velocity $-v_{2}$ and block Y travels with velocity $+v_{3}$."
-        }
-      ],
-      "answer": "B",
-      "solution": "Correct. The collision is considered inelastic. Disk X, initially at rest, is slowly lowered onto disk Y, which is initially traveling with a nonzero angular speed. When disk X is placed in contact with disk Y, the two disks then travel together with a common angular speed that is not the same angular speed as disk Y had before the rotational collision.\n\nThe analogous linear collision therefore has one object initially at rest, the second object moving before the collision, and the two objects moving together with a single common velocity afterward, which is choice B. Choice A describes an elastic collision in which the moving object stops, and choices C and D have both objects moving before the collision."
-    },
-    {
       "number": 14,
       "page": 15,
       "stem": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u6_64_pq14.png}\n\nA rod of length $2D_{0}$ and mass $2M_{0}$ is at rest on a flat, horizontal surface. One end of the rod is connected to a pivot that the rod will rotate around if acted upon by a net torque. A lump of clay of mass $m_{0}$ is launched horizontally toward the center of the rod with velocity $v_{0}$, as shown in the figure. After the clay collides with the rod, the clay sticks to the rod and both objects rotate around the pivot with the common angular velocity $\\omega_{f}$. The rotational inertia of the clay-rod system is $I_{s}$. Which of the following equations could a student use to solve for the common angular velocity $\\omega_{f}$ immediately after the collision? Justify your selection.",

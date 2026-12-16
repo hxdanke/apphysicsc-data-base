@@ -744,12 +744,96 @@ def stem_table_latex(spec: dict) -> str:
             + "\n".join(body) + "\n\\end{tabular}\n\\end{center}")
 
 
+def group_title(q: dict) -> str:
+    """The bold heading a bound question group prints above its shared stem.
+
+    Stored explicitly when present; otherwise derived from the source numbers so
+    older data still gets a sensible label.
+    """
+    title = (q.get("group_title") or "").strip()
+    if title:
+        return title
+    numbers = q.get("group_numbers") or []
+    if len(numbers) >= 2:
+        return f"Questions {numbers[0]}-{numbers[-1]}"
+    return "Questions"
+
+
+def merge_group_member(q: dict) -> dict:
+    """One member of a bound group selected on its own.
+
+    With no group on the page there is no heading, but the shared main stem still
+    has to appear.  It runs straight into the sub-question -- one paragraph, no
+    blank line between the two -- and any leading figure is lifted above the item
+    the way a normal leading figure is.
+    """
+    lead_stem = (q.get("group_stem") or "").strip()
+    sub_stem = (q.get("stem") or "").strip()
+    figures = []
+    match = RE_LEADING_IMG.match(lead_stem)
+    if match:
+        figures.append(match.group(1).strip())
+        lead_stem = lead_stem[match.end():].strip()
+    match = RE_LEADING_IMG.match(sub_stem)
+    if match:
+        figures.append(match.group(1).strip())
+        sub_stem = sub_stem[match.end():].strip()
+    text = " ".join(part for part in (lead_stem, sub_stem) if part)
+    merged = dict(q)
+    merged["stem"] = "\n\n".join(figures + [text]) if figures else text
+    spec = q.get("group_stem_table") or {}
+    if spec:
+        merged["stem_table"] = spec
+    else:
+        merged.pop("stem_table", None)
+    return merged
+
+
+
+def frq_parts_latex(q: dict, show_answer: bool = False,
+                    show_solution: bool = False) -> list:
+    """Free-response parts: the (a)/(b)/(c) prompts and their answers.
+
+    A free-response question has no options; its structure is the list of parts,
+    each with its own prompt, answer and worked solution.  Returning a list of
+    lines lets ``question_body`` slot them in exactly where options would go.
+    """
+    parts = q.get("frq_parts") or []
+    if not parts:
+        return []
+    out = []
+    for part in parts:
+        label = str(part.get("label") or "").strip()
+        prompt = tex_safe((part.get("prompt") or "").strip())
+        if prompt:
+            out.append(f"\\textbf{{({label})}}\\ {prompt}")
+    if show_answer:
+        bits = []
+        for part in parts:
+            answer = tex_safe((part.get("answer") or "").strip())
+            if answer:
+                bits.append(f"({part.get('label', '')}) {answer}")
+        if bits:
+            out.append("\\textbf{Answer:} " + " ".join(bits))
+    if show_solution:
+        solutions = [
+            (str(part.get("label") or ""), tex_safe((part.get("solution") or "").strip()))
+            for part in parts if (part.get("solution") or "").strip()
+        ]
+        if solutions:
+            out.append("\\paragraph*{Solution.}")
+            for label, solution in solutions:
+                out.append(f"\\textbf{{({label})}}\\ {solution}")
+    return out
+
+
 def question_body(q: dict, show_answer: bool = False, show_solution: bool = False,
                   indent_choices: bool = True) -> str:
     """LaTeX snippet for a single question."""
     lines = []
     stem = tex_safe((q.get("stem") or "").strip())
     choices = q.get("choices") or []
+    parts = q.get("frq_parts") or []
     is_table = (q.get("choice_layout") == "table"
                 and bool(choices) and all("text2" in c for c in choices))
     if stem:
@@ -764,6 +848,11 @@ def question_body(q: dict, show_answer: bool = False, show_solution: bool = Fals
     if stem and spec and spec.get("position") == "after":
         lines.append(stem_table_latex(spec))
         lines.append("")
+    if parts:
+        # A free-response question is its parts, not a list of options.
+        lines.extend(frq_parts_latex(q, show_answer, show_solution))
+        lines.append("")
+        return "\n".join(lines)
     if choices:
         if is_table:
             lines.append(_choices_table_latex(choices, q.get("table_headers") or []))
@@ -807,12 +896,14 @@ def build_document(questions: list, title: str = "AP Physics C: Mechanics Practi
     else:
         ordered = list(questions)
 
+    list_open = False
+    opened_before = False
+
     # A question whose stem opens with a figure gets that figure set on its own
     # line *above* the item; the list is closed for the figure and resumed
     # afterwards, so the number stays on the first line of the stem.
-    list_open = False
-    opened_before = False
-    for q in ordered:
+    def emit_item(q: dict) -> None:
+        nonlocal list_open, opened_before
         stem = q.get("stem") or ""
         m = RE_LEADING_IMG.match(stem)
         # A stem table printed before the text opens the question the same way a
@@ -840,6 +931,54 @@ def build_document(questions: list, title: str = "AP Physics C: Mechanics Practi
             list_open = True
             opened_before = True
         out.append("  \\item " + body.replace("\n", "\n  "))
+
+    # A bound question group shares one main stem (and its figures or table).
+    # The heading and the main stem are set once, above the sub-questions; each
+    # sub-question is then numbered on its own, so selecting both members never
+    # prints the shared material twice.
+    def emit_group_header(lead: dict) -> None:
+        nonlocal list_open
+        if list_open:
+            out.append("\\end{enumerate}\n")
+            list_open = False
+        out.append("\\textbf{" + tex_safe(group_title(lead)) + "}\\par\\vspace{4pt}\n")
+        stem = (lead.get("group_stem") or "").strip()
+        spec = lead.get("group_stem_table") or {}
+        if stem:
+            m = RE_LEADING_IMG.match(stem)
+            if m:
+                out.append("\\begin{center}" + m.group(1).strip() + "\\end{center}\n")
+                stem = stem[m.end():]
+            if spec.get("position") == "before":
+                out.append(stem_table_latex(spec) + "\n")
+            out.append(tex_safe(stem) + "\n\n")
+            if spec.get("position") == "after":
+                out.append(stem_table_latex(spec) + "\n")
+        elif spec:
+            out.append(stem_table_latex(spec) + "\n")
+
+    rendered_groups: set = set()
+    for q in ordered:
+        group_id = (q.get("group_id") or "").strip()
+        if group_id:
+            if group_id in rendered_groups:
+                continue
+            rendered_groups.add(group_id)
+            # Collect every selected member so the group stays together and the
+            # sub-questions keep their source order even after a manual reorder.
+            members = [m for m in ordered
+                       if (m.get("group_id") or "").strip() == group_id]
+            members.sort(key=lambda x: x.get("number", 0))
+            if len(members) == 1:
+                # Sole member on the page: no heading, but the shared main stem
+                # still prints, joined to the sub-question without a break.
+                emit_item(merge_group_member(members[0]))
+            else:
+                emit_group_header(q)
+                for member in members:
+                    emit_item(member)
+            continue
+        emit_item(q)
     if list_open:
         out.append("\\end{enumerate}\n")
 
@@ -860,6 +999,9 @@ def used_media(questions: list) -> list:
     for q in questions:
         text = (q.get("stem") or "") + " " + " ".join(
             (c.get("text") or "") for c in (q.get("choices") or []))
+        text += " " + (q.get("group_stem") or "")
+        for part in q.get("frq_parts") or []:
+            text += " " + (part.get("prompt") or "") + " " + (part.get("solution") or "")
         if (q.get("solution") or ""):
             text += " " + q["solution"]
         for rel in RE_IMG.findall(text):

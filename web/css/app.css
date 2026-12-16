@@ -228,6 +228,16 @@ textarea.input { resize: vertical; }
   font-size: 14px; font-family: var(--book);
 }
 
+/* A bound question group: the bold "Questions 24-25" heading and the main stem
+   that its sub-questions share, printed once above them. */
+.qgroup {
+  margin-bottom: 14px; padding-bottom: 12px; border-bottom: 1px solid var(--line-soft);
+}
+.qgroup-title { font-size: 15px; margin-bottom: 8px; }
+.qgroup-stem { font-size: 16px; line-height: 1.75; font-family: var(--book); }
+.frq-part { margin-top: 10px; font-size: 15px; line-height: 1.7; font-family: var(--book); }
+.frq-part-sol + .frq-part-sol { margin-top: 10px; }
+
 .qmeta { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 16px; }
 .qactions { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line-soft); }
 

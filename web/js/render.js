@@ -211,3 +211,58 @@ export function stemTableFor(spec, when) {
   if (!spec) return "";
   return (spec.position || "before") === when ? renderStemTable(spec) : "";
 }
+
+/** The bold heading a bound question group prints above its shared stem. */
+export function groupTitle(q) {
+  if (!q) return "";
+  if (q.group_title) return q.group_title;
+  const numbers = q.group_numbers || [];
+  if (numbers.length >= 2) return `Questions ${numbers[0]}-${numbers[numbers.length - 1]}`;
+  return "Questions";
+}
+
+/**
+ * The shared half of a bound question group: the bold "Questions 24-25" line and
+ * the main stem (with its own figure or table), printed once no matter how many
+ * members of the group are in the paper.
+ */
+export function groupHeaderHtml(q) {
+  if (!q || !q.group_id) return "";
+  const stem = q.group_stem
+    ? `<div class="qgroup-stem">${stemTableFor(q.group_stem_table, "before")}${renderLatex(q.group_stem)}${stemTableFor(q.group_stem_table, "after")}</div>`
+    : (q.group_stem_table
+        ? `<div class="qgroup-stem">${stemTableFor(q.group_stem_table, "before")}${stemTableFor(q.group_stem_table, "after")}</div>`
+        : "");
+  return `<div class="qgroup"><div class="qgroup-title"><strong>${escapeHtml(groupTitle(q))}</strong></div>${stem}</div>`;
+}
+
+/** One member of a group on its own: main stem joined to the sub-question. */
+export function mergedStemHtml(q) {
+  const stem = [q.group_stem, q.stem].filter(Boolean).join(" ").trim();
+  return `${stemTableFor(q.group_stem_table, "before")}`
+    + `<div class="qstem">${renderLatex(stem)}</div>`
+    + `${stemTableFor(q.group_stem_table, "after")}`;
+}
+
+/** Free-response parts: their prompts, and optionally their answers/solutions. */
+export function frqPartsHtml(q, opts = {}) {
+  const parts = (q && q.frq_parts) || [];
+  if (!parts.length) return "";
+  const prompts = parts.map(part =>
+    `<div class="frq-part"><strong>(${escapeHtml(part.label || "")})</strong> ${renderLatex(part.prompt || "")}</div>`
+  ).join("");
+  let answers = "";
+  if (opts.answers) {
+    const bits = parts.filter(part => (part.answer || "").trim())
+      .map(part => `(${escapeHtml(part.label || "")}) ${renderLatex(part.answer)}`).join(" ");
+    if (bits) answers = `<div class="answer-box"><strong>Answer:</strong> ${bits}</div>`;
+  }
+  let solutions = "";
+  if (opts.solutions) {
+    const bits = parts.filter(part => (part.solution || "").trim())
+      .map(part => `<div class="frq-part-sol"><strong>(${escapeHtml(part.label || "")})</strong> ${renderLatex(part.solution)}</div>`)
+      .join("");
+    if (bits) solutions = `<div class="solution-box"><strong>Solution.</strong> ${bits}</div>`;
+  }
+  return prompts + answers + solutions;
+}

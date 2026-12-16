@@ -771,32 +771,7 @@
     {
       "number": 24,
       "page": 23,
-      "stem_table": {
-        "position": "before",
-        "headers": [
-          "Scenario Number",
-          "Final Velocity of Cart X",
-          "Final Velocity of Cart Y"
-        ],
-        "rows": [
-          [
-            "1",
-            "0",
-            "$v_{Y1}$"
-          ],
-          [
-            "2",
-            "$v_{X2}$",
-            "$v_{Y2}$"
-          ],
-          [
-            "3",
-            "$-v_{X3}$",
-            "$v_{Y3}$"
-          ]
-        ]
-      },
-      "stem": "Cart X of mass $m_{0}$ travels along a horizontal surface with a constant speed in the positive horizontal direction. Cart X then collides with cart Y of mass $M_{0}$, which was initially at rest. After the collision, cart Y has a positive velocity. Immediately after the collision, cart X and cart Y could have one of three final velocities that are indicated in the table. In all scenarios, the total momentum of the two-cart system is the same before and after the collision.\n\n\\includegraphics[width=0.50\\linewidth]{media/ap1_u4_42_pq24.png}\n\nAssume that the collision in each scenario is elastic. A graph of the magnitude of the force exerted on Cart Y as a function of time for scenario 1 is shown. During which interval of time does the magnitude of the momentum of Cart Y change the most?",
+      "stem": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u4_42_pq24.png}\n\nAssume that the collision in each scenario is elastic. A graph of the magnitude of the force exerted on Cart Y as a function of time for scenario 1 is shown. During which interval of time does the magnitude of the momentum of Cart Y change the most?",
       "images": [
         {
           "file": "ap1_u4_42_pq24.png",
@@ -823,12 +798,19 @@
         }
       ],
       "answer": "B",
-      "solution": "Correct. When provided a graph of the force exerted on an object as a function of time, the change in the momentum of the object can be calculated by determining the area bound by the curve and the horizontal axis for the time interval under consideration. From 0.004 s to 0.006 s, one can determine that the greatest area is bound by the curve and the horizontal axis for this interval of time. Therefore, the momentum of the cart changes the most in this time interval."
-    },
-    {
-      "number": 25,
-      "page": 24,
-      "stem_table": {
+      "solution": "Correct. When provided a graph of the force exerted on an object as a function of time, the change in the momentum of the object can be calculated by determining the area bound by the curve and the horizontal axis for the time interval under consideration. From 0.004 s to 0.006 s, one can determine that the greatest area is bound by the curve and the horizontal axis for this interval of time. Therefore, the momentum of the cart changes the most in this time interval.",
+      "group_id": "G-AP1-U4-4.2-PQ24-25",
+      "group_title": "Questions 24-25",
+      "group_numbers": [
+        24,
+        25
+      ],
+      "group_members": [
+        "AP1-U4-4.2-PQ24",
+        "AP1-U4-4.2-PQ25"
+      ],
+      "group_stem": "Cart X of mass $m_{0}$ travels along a horizontal surface with a constant speed in the positive horizontal direction. Cart X then collides with cart Y of mass $M_{0}$, which was initially at rest. After the collision, cart Y has a positive velocity. Immediately after the collision, cart X and cart Y could have one of three final velocities that are indicated in the table. In all scenarios, the total momentum of the two-cart system is the same before and after the collision.",
+      "group_stem_table": {
         "position": "before",
         "headers": [
           "Scenario Number",
@@ -852,8 +834,12 @@
             "$v_{Y3}$"
           ]
         ]
-      },
-      "stem": "Cart X of mass $m_{0}$ travels along a horizontal surface with a constant speed in the positive horizontal direction. Cart X then collides with cart Y of mass $M_{0}$, which was initially at rest. After the collision, cart Y has a positive velocity. Immediately after the collision, cart X and cart Y could have one of three final velocities that are indicated in the table. In all scenarios, the total momentum of the two-cart system is the same before and after the collision.\n\nAssume that the collision in each scenario is elastic. How does the magnitude of the change in the momentum $\\Delta p$ of Object Y compare for each scenario?",
+      }
+    },
+    {
+      "number": 25,
+      "page": 24,
+      "stem": "Assume that the collision in each scenario is elastic. How does the magnitude of the change in the momentum $\\Delta p$ of Object Y compare for each scenario?",
       "choices": [
         {
           "label": "A",
@@ -873,7 +859,43 @@
         }
       ],
       "answer": "D",
-      "solution": "Correct. In scenario 3, Cart X travels in the positive direction before the collision and rebounds in the negative direction. There are no external horizontal forces exerted on the system, so the momentum of the system must be the same immediately before and after the collision. In this scenario, Cart X has a negative momentum immediately after the collision, which is not the case in the other scenarios. In order for the conservation of momentum to be conserved, Cart Y must have a greater positive momentum than in any of the other scenarios to offset the negative momentum gained by Cart X. In scenario 1, Cart X comes to rest immediately after the collision, which means that this cart does not have a momentum. Therefore, Cart Y must have all of the original momentum of the system. This will be the second largest change in momentum for Cart Y. In scenario 2, both carts travel in the positive direction immediately after the collision. That means that Cart X lost some of its original momentum and transferred it to Cart Y. However, Cart Y does not gain the full momentum of the system as is the case for scenario 2."
+      "solution": "Correct. In scenario 3, Cart X travels in the positive direction before the collision and rebounds in the negative direction. There are no external horizontal forces exerted on the system, so the momentum of the system must be the same immediately before and after the collision. In this scenario, Cart X has a negative momentum immediately after the collision, which is not the case in the other scenarios. In order for the conservation of momentum to be conserved, Cart Y must have a greater positive momentum than in any of the other scenarios to offset the negative momentum gained by Cart X. In scenario 1, Cart X comes to rest immediately after the collision, which means that this cart does not have a momentum. Therefore, Cart Y must have all of the original momentum of the system. This will be the second largest change in momentum for Cart Y. In scenario 2, both carts travel in the positive direction immediately after the collision. That means that Cart X lost some of its original momentum and transferred it to Cart Y. However, Cart Y does not gain the full momentum of the system as is the case for scenario 2.",
+      "group_id": "G-AP1-U4-4.2-PQ24-25",
+      "group_title": "Questions 24-25",
+      "group_numbers": [
+        24,
+        25
+      ],
+      "group_members": [
+        "AP1-U4-4.2-PQ24",
+        "AP1-U4-4.2-PQ25"
+      ],
+      "group_stem": "Cart X of mass $m_{0}$ travels along a horizontal surface with a constant speed in the positive horizontal direction. Cart X then collides with cart Y of mass $M_{0}$, which was initially at rest. After the collision, cart Y has a positive velocity. Immediately after the collision, cart X and cart Y could have one of three final velocities that are indicated in the table. In all scenarios, the total momentum of the two-cart system is the same before and after the collision.",
+      "group_stem_table": {
+        "position": "before",
+        "headers": [
+          "Scenario Number",
+          "Final Velocity of Cart X",
+          "Final Velocity of Cart Y"
+        ],
+        "rows": [
+          [
+            "1",
+            "0",
+            "$v_{Y1}$"
+          ],
+          [
+            "2",
+            "$v_{X2}$",
+            "$v_{Y2}$"
+          ],
+          [
+            "3",
+            "$-v_{X3}$",
+            "$v_{Y3}$"
+          ]
+        ]
+      }
     },
     {
       "number": 26,
@@ -1419,7 +1441,7 @@
       "number": 41,
       "page": 42,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u4_42_pq41.png}\n\nThe figure above represents two carts, with magnets attached, that make up a system. The mass of one cart and magnet is 1 kg and the mass of the other is 5 kg. The carts are initially at rest on a frictionless track. They are released from rest and exert a repulsive force on each other. The track is not quite horizontal, with the right side slightly lower than the left side.\n\nThe speeds of the carts are measured over a 10 s interval. The graph below shows the momentum of the two carts as a function of time for this interval as they move along the x-axis.\n\n\\includegraphics[width=0.57\\linewidth]{media/ap1_u4_42_pq41b.png}\n\na. Based on the graph, were the measurements started at the instant the carts were released? Justify your answer.\n\nb. Calculate the magnitude of the external force exerted on the system.\n\nc. Suppose the experiment is repeated with different carts, so that the masses of cart plus magnet are 2 kg and 4 kg. Would your answer to part (b) be different with the new masses? Justify your answer.",
+      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u4_42_pq41.png}\n\nThe figure above represents two carts, with magnets attached, that make up a system. The mass of one cart and magnet is 1 kg and the mass of the other is 5 kg. The carts are initially at rest on a frictionless track. They are released from rest and exert a repulsive force on each other. The track is not quite horizontal, with the right side slightly lower than the left side.\n\nThe speeds of the carts are measured over a 10 s interval. The graph below shows the momentum of the two carts as a function of time for this interval as they move along the x-axis.\n\n\\includegraphics[width=0.57\\linewidth]{media/ap1_u4_42_pq41b.png}",
       "images": [
         {
           "file": "ap1_u4_42_pq41.png",
@@ -1432,8 +1454,29 @@
           "width": 0.57
         }
       ],
-      "answer": "FRQ: (a) No; (b) 0.06 N; (c) No",
-      "solution": "Part A (1 point). No. The carts have a non-zero momentum at $t = 0$, so this cannot be the instant they were released.\n\nPart B (4 points). Use the relationship between force and momentum, or Newton's second law and the definitions of acceleration and momentum:\n\n$F = \\frac{\\Delta p}{\\Delta t}$, or $F = ma$, $a = \\frac{\\Delta v}{\\Delta t}$ and $p = mv$\n\nThe force causes a change in momentum (or a change in velocity) of each cart. Using reasonable values of momenta read from the graph,\n\n$F_{5} = \\frac{\\Delta p}{\\Delta t} = \\frac{1.25\\ \\mathrm{kg\\cdot m/s} - 0.25\\ \\mathrm{kg\\cdot m/s}}{10\\ \\mathrm{s}} = 0.10\\ \\mathrm{N}$\n\n$F_{1} = \\frac{\\Delta p}{\\Delta t} = \\frac{-0.6\\ \\mathrm{kg\\cdot m/s} - (-0.2\\ \\mathrm{kg\\cdot m/s})}{10\\ \\mathrm{s}} = -0.04\\ \\mathrm{N}$\n\nThe external force on the system is the sum of the two forces on the carts:\n\n$F_{\\mathrm{ext}} = F_{5} + F_{1} = 0.10\\ \\mathrm{N} - 0.04\\ \\mathrm{N} = 0.06\\ \\mathrm{N}$\n\nCalculating only the force on one of the carts earns a maximum of 1 point.\n\nPart C (2 points). No. The calculations in part (b) account for the effect of the external force on the motion of the entire system. The changes in individual masses do not change the total mass of the system, so the net effect on the system remains the same. In the absence of other correct reasoning, recognizing that the mass is the same for both situations earns 1 point."
+      "answer": "",
+      "solution": "Part A (1 point). No. The carts have a non-zero momentum at $t = 0$, so this cannot be the instant they were released.\n\nPart B (4 points). Use the relationship between force and momentum, or Newton's second law and the definitions of acceleration and momentum:\n\n$F = \\frac{\\Delta p}{\\Delta t}$, or $F = ma$, $a = \\frac{\\Delta v}{\\Delta t}$ and $p = mv$\n\nThe force causes a change in momentum (or a change in velocity) of each cart. Using reasonable values of momenta read from the graph,\n\n$F_{5} = \\frac{\\Delta p}{\\Delta t} = \\frac{1.25\\ \\mathrm{kg\\cdot m/s} - 0.25\\ \\mathrm{kg\\cdot m/s}}{10\\ \\mathrm{s}} = 0.10\\ \\mathrm{N}$\n\n$F_{1} = \\frac{\\Delta p}{\\Delta t} = \\frac{-0.6\\ \\mathrm{kg\\cdot m/s} - (-0.2\\ \\mathrm{kg\\cdot m/s})}{10\\ \\mathrm{s}} = -0.04\\ \\mathrm{N}$\n\nThe external force on the system is the sum of the two forces on the carts:\n\n$F_{\\mathrm{ext}} = F_{5} + F_{1} = 0.10\\ \\mathrm{N} - 0.04\\ \\mathrm{N} = 0.06\\ \\mathrm{N}$\n\nCalculating only the force on one of the carts earns a maximum of 1 point.\n\nPart C (2 points). No. The calculations in part (b) account for the effect of the external force on the motion of the entire system. The changes in individual masses do not change the total mass of the system, so the net effect on the system remains the same. In the absence of other correct reasoning, recognizing that the mass is the same for both situations earns 1 point.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "Based on the graph, were the measurements started at the instant the carts were released? Justify your answer.",
+          "answer": "No.",
+          "solution": "No. The carts have a non-zero momentum at $t = 0$, so this cannot be the instant they were released."
+        },
+        {
+          "label": "b",
+          "prompt": "Calculate the magnitude of the external force exerted on the system.",
+          "answer": "0.06 N",
+          "solution": "Use the relationship between force and momentum, or Newton's second law and the definitions of acceleration and momentum:\n\n$F = \\frac{\\Delta p}{\\Delta t}$, or $F = ma$, $a = \\frac{\\Delta v}{\\Delta t}$ and $p = mv$\n\nThe force causes a change in momentum (or a change in velocity) of each cart. Using reasonable values of momenta read from the graph,\n\n$F_{5} = \\frac{\\Delta p}{\\Delta t} = \\frac{1.25\\ \\mathrm{kg\\cdot m/s} - 0.25\\ \\mathrm{kg\\cdot m/s}}{10\\ \\mathrm{s}} = 0.10\\ \\mathrm{N}$\n\n$F_{1} = \\frac{\\Delta p}{\\Delta t} = \\frac{-0.6\\ \\mathrm{kg\\cdot m/s} - (-0.2\\ \\mathrm{kg\\cdot m/s})}{10\\ \\mathrm{s}} = -0.04\\ \\mathrm{N}$\n\nThe external force on the system is the sum of the two forces on the carts:\n\n$F_{\\mathrm{ext}} = F_{5} + F_{1} = 0.10\\ \\mathrm{N} - 0.04\\ \\mathrm{N} = 0.06\\ \\mathrm{N}$\n\nCalculating only the force on one of the carts earns a maximum of 1 point."
+        },
+        {
+          "label": "c",
+          "prompt": "Suppose the experiment is repeated with different carts, so that the masses of cart plus magnet are 2 kg and 4 kg. Would your answer to part (b) be different with the new masses? Justify your answer.",
+          "answer": "No.",
+          "solution": "No. The calculations in part (b) account for the effect of the external force on the motion of the entire system. The changes in individual masses do not change the total mass of the system, so the net effect on the system remains the same. In the absence of other correct reasoning, recognizing that the mass is the same for both situations earns 1 point."
+        }
+      ]
     },
     {
       "number": 42,

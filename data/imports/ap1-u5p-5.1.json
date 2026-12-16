@@ -44,7 +44,7 @@
     {
       "number": 2,
       "page": 2,
-      "stem": "Two small objects of mass $m_{0}$ and a rotating platform of radius $R$ and rotational inertia $I_{p}$ about its center compose a single system. Students use the system to conduct two experiments. The objects are assumed to be point masses.\n\n\\includegraphics[width=0.20\\linewidth]{media/ap1_u5_51_pq2fig1.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{1}$ away from the center of the platform such that both masses are on opposite sides of the platform. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 1. The system is initially at rest.\n\n\\includegraphics[width=0.20\\linewidth]{media/ap1_u5_51_pq2fig2.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{2}$ away from the center of the platform such that both masses are on opposite sides of the platform. Distance $r_{2} < r_{1}$. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 2. The system is initially at rest.\n\nWhich of the following graphs represents the angular displacement of the system as a function of time for the system in experiment 1?",
+      "stem": "Which of the following graphs represents the angular displacement of the system as a function of time for the system in experiment 1?",
       "images": [
         {
           "file": "ap1_u5_51_pq2fig1.png",
@@ -76,7 +76,18 @@
         }
       ],
       "answer": "C",
-      "solution": "Correct. The slope of an angular position versus time graph represents the angular velocity of a point on an object that rotates. As time increases, the slope of this graph increases. This means that the angular speed of the system increases. Therefore, this graph represents the situation described for experiment 1."
+      "solution": "Correct. The slope of an angular position versus time graph represents the angular velocity of a point on an object that rotates. As time increases, the slope of this graph increases. This means that the angular speed of the system increases. Therefore, this graph represents the situation described for experiment 1.",
+      "group_id": "G-AP1-U5-5.1-PQ2-U6-6.3-PQ10",
+      "group_title": "Questions 2 and 10",
+      "group_numbers": [
+        2,
+        10
+      ],
+      "group_members": [
+        "AP1-U5-5.1-PQ2",
+        "AP1-U6-6.3-PQ10"
+      ],
+      "group_stem": "Two small objects of mass $m_{0}$ and a rotating platform of radius $R$ and rotational inertia $I_{p}$ about its center compose a single system. Students use the system to conduct two experiments. The objects are assumed to be point masses.\n\n\\includegraphics[width=0.20\\linewidth]{media/ap1_u5_51_pq2fig1.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{1}$ away from the center of the platform such that both masses are on opposite sides of the platform. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 1. The system is initially at rest.\n\n\\includegraphics[width=0.20\\linewidth]{media/ap1_u5_51_pq2fig2.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{2}$ away from the center of the platform such that both masses are on opposite sides of the platform. Distance $r_{2} < r_{1}$. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 2. The system is initially at rest."
     },
     {
       "number": 3,

@@ -33,6 +33,7 @@ BROWSE_JS = (ROOT / "web" / "js" / "browse.js").read_text(encoding="utf-8")
 MAIN_PY = (ROOT / "server" / "main.py").read_text(encoding="utf-8")
 BANK_PY = (ROOT / "server" / "bank.py").read_text(encoding="utf-8")
 RENDER_JS = (ROOT / "web" / "js" / "render.js").read_text(encoding="utf-8")
+COMPOSE_JS = (ROOT / "web" / "js" / "compose.js").read_text(encoding="utf-8")
 
 
 def css_rule(selector: str) -> str:
@@ -125,6 +126,18 @@ class StemTablePreviewTest(unittest.TestCase):
         self.assertIn('(spec.position || "before") === when', RENDER_JS)
 
 
+class ChoiceTableHeaderPreviewTest(unittest.TestCase):
+    """The header row of an option table holds maths too ("Magnitude of $F_2$").
+
+    It used to be escaped as prose, so the preview printed the dollar signs while
+    the PDF, which typesets the same source, looked right.
+    """
+
+    def test_headers_go_through_the_renderer(self) -> None:
+        self.assertIn("renderLatex(headers[i]", BROWSE_JS)
+        self.assertNotIn("escapeHtml(headers[i]", BROWSE_JS)
+
+
 class WholeEditorPreservesColumnsTest(unittest.TestCase):
     """The editor shows one line per option, so it must not drop the other columns.
 
@@ -176,6 +189,32 @@ class WholeEditorTest(unittest.TestCase):
         # Only the whole-question editor changed: a single formula is still
         # compile-checked before it is committed.
         self.assertIn("api.validate(id, field, value)", EDIT_JS)
+
+
+class BoundGroupFrontendTest(unittest.TestCase):
+    """A bound group prints its shared main stem once, and offers its partners.
+
+    The paper side lives in ``server/latex.py``; these pin the browser half: the
+    heading and main stem are drawn above the sub-question, and picking one
+    member asks before pulling the others into the paper.
+    """
+
+    def test_the_renderer_exposes_the_group_and_frq_helpers(self) -> None:
+        self.assertIn("export function groupHeaderHtml", RENDER_JS)
+        self.assertIn("export function mergedStemHtml", RENDER_JS)
+        self.assertIn("export function frqPartsHtml", RENDER_JS)
+
+    def test_both_previews_draw_the_group_header(self) -> None:
+        self.assertIn("groupHeaderHtml(q)", BROWSE_JS)
+        self.assertIn("groupHeaderHtml(q)", COMPOSE_JS)
+
+    def test_a_lone_group_member_merges_the_stems_in_the_paper(self) -> None:
+        self.assertIn("mergedStemHtml(q)", COMPOSE_JS)
+        self.assertIn("groupMembers.length < 2", COMPOSE_JS)
+
+    def test_adding_a_bound_question_offers_its_partners(self) -> None:
+        self.assertIn("group_members", BROWSE_JS)
+        self.assertIn("Add the bound question(s) too?", BROWSE_JS)
 
 
 class NoUploadChannelTest(unittest.TestCase):

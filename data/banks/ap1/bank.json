@@ -29628,7 +29628,7 @@
    "topic_title": "Potential Energy",
    "number": 6,
    "qtype": "mcq",
-   "stem": "Refer to the following material to answer the group of questions.\n\nA student is observing an object of unknown mass that is oscillating horizontally at the end of an ideal spring. The student measures the object's period of oscillation with a stopwatch. Using a number of measurements, the student determines the following.\n\n\\includegraphics[width=0.32\\linewidth]{media/ap1_u3_33_pq6.png}\n\nThe total energy of the object-spring system is most nearly",
+   "stem": "A student is observing an object of unknown mass that is oscillating horizontally at the end of an ideal spring. The student measures the object's period of oscillation with a stopwatch. Using a number of measurements, the student determines the following.\n\n\\includegraphics[width=0.32\\linewidth]{media/ap1_u3_33_pq6.png}\n\nThe total energy of the object-spring system is most nearly",
    "choices": [
     {
      "label": "A",
@@ -29662,7 +29662,6 @@
    ],
    "layout": "inline",
    "needs_review": false,
-   "stem_blocks": [],
    "additional_topics": []
   },
   {
@@ -34575,7 +34574,7 @@
    "topic_title": "Change in Momentum and Impulse",
    "number": 24,
    "qtype": "mcq",
-   "stem": "Cart X of mass $m_{0}$ travels along a horizontal surface with a constant speed in the positive horizontal direction. Cart X then collides with cart Y of mass $M_{0}$, which was initially at rest. After the collision, cart Y has a positive velocity. Immediately after the collision, cart X and cart Y could have one of three final velocities that are indicated in the table. In all scenarios, the total momentum of the two-cart system is the same before and after the collision.\n\n\\includegraphics[width=0.50\\linewidth]{media/ap1_u4_42_pq24.png}\n\nAssume that the collision in each scenario is elastic. A graph of the magnitude of the force exerted on Cart Y as a function of time for scenario 1 is shown. During which interval of time does the magnitude of the momentum of Cart Y change the most?",
+   "stem": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u4_42_pq24.png}\n\nAssume that the collision in each scenario is elastic. A graph of the magnitude of the force exerted on Cart Y as a function of time for scenario 1 is shown. During which interval of time does the magnitude of the momentum of Cart Y change the most?",
    "choices": [
     {
      "label": "A",
@@ -34611,7 +34610,18 @@
    "needs_review": false,
    "stem_blocks": [],
    "additional_topics": [],
-   "stem_table": {
+   "group_id": "G-AP1-U4-4.2-PQ24-25",
+   "group_title": "Questions 24-25",
+   "group_numbers": [
+    24,
+    25
+   ],
+   "group_members": [
+    "AP1-U4-4.2-PQ24",
+    "AP1-U4-4.2-PQ25"
+   ],
+   "group_stem": "Cart X of mass $m_{0}$ travels along a horizontal surface with a constant speed in the positive horizontal direction. Cart X then collides with cart Y of mass $M_{0}$, which was initially at rest. After the collision, cart Y has a positive velocity. Immediately after the collision, cart X and cart Y could have one of three final velocities that are indicated in the table. In all scenarios, the total momentum of the two-cart system is the same before and after the collision.",
+   "group_stem_table": {
     "position": "before",
     "headers": [
      "Scenario Number",
@@ -34645,7 +34655,7 @@
    "topic_title": "Change in Momentum and Impulse",
    "number": 25,
    "qtype": "mcq",
-   "stem": "Cart X of mass $m_{0}$ travels along a horizontal surface with a constant speed in the positive horizontal direction. Cart X then collides with cart Y of mass $M_{0}$, which was initially at rest. After the collision, cart Y has a positive velocity. Immediately after the collision, cart X and cart Y could have one of three final velocities that are indicated in the table. In all scenarios, the total momentum of the two-cart system is the same before and after the collision.\n\nAssume that the collision in each scenario is elastic. How does the magnitude of the change in the momentum $\\Delta p$ of Object Y compare for each scenario?",
+   "stem": "Assume that the collision in each scenario is elastic. How does the magnitude of the change in the momentum $\\Delta p$ of Object Y compare for each scenario?",
    "choices": [
     {
      "label": "A",
@@ -34675,7 +34685,18 @@
    "needs_review": false,
    "stem_blocks": [],
    "additional_topics": [],
-   "stem_table": {
+   "group_id": "G-AP1-U4-4.2-PQ24-25",
+   "group_title": "Questions 24-25",
+   "group_numbers": [
+    24,
+    25
+   ],
+   "group_members": [
+    "AP1-U4-4.2-PQ24",
+    "AP1-U4-4.2-PQ25"
+   ],
+   "group_stem": "Cart X of mass $m_{0}$ travels along a horizontal surface with a constant speed in the positive horizontal direction. Cart X then collides with cart Y of mass $M_{0}$, which was initially at rest. After the collision, cart Y has a positive velocity. Immediately after the collision, cart X and cart Y could have one of three final velocities that are indicated in the table. In all scenarios, the total momentum of the two-cart system is the same before and after the collision.",
+   "group_stem_table": {
     "position": "before",
     "headers": [
      "Scenario Number",
@@ -35450,9 +35471,9 @@
    "topic_title": "Change in Momentum and Impulse",
    "number": 41,
    "qtype": "frq",
-   "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u4_42_pq41.png}\n\nThe figure above represents two carts, with magnets attached, that make up a system. The mass of one cart and magnet is 1 kg and the mass of the other is 5 kg. The carts are initially at rest on a frictionless track. They are released from rest and exert a repulsive force on each other. The track is not quite horizontal, with the right side slightly lower than the left side.\n\nThe speeds of the carts are measured over a 10 s interval. The graph below shows the momentum of the two carts as a function of time for this interval as they move along the x-axis.\n\n\\includegraphics[width=0.57\\linewidth]{media/ap1_u4_42_pq41b.png}\n\na. Based on the graph, were the measurements started at the instant the carts were released? Justify your answer.\n\nb. Calculate the magnitude of the external force exerted on the system.\n\nc. Suppose the experiment is repeated with different carts, so that the masses of cart plus magnet are 2 kg and 4 kg. Would your answer to part (b) be different with the new masses? Justify your answer.",
+   "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u4_42_pq41.png}\n\nThe figure above represents two carts, with magnets attached, that make up a system. The mass of one cart and magnet is 1 kg and the mass of the other is 5 kg. The carts are initially at rest on a frictionless track. They are released from rest and exert a repulsive force on each other. The track is not quite horizontal, with the right side slightly lower than the left side.\n\nThe speeds of the carts are measured over a 10 s interval. The graph below shows the momentum of the two carts as a function of time for this interval as they move along the x-axis.\n\n\\includegraphics[width=0.57\\linewidth]{media/ap1_u4_42_pq41b.png}",
    "choices": [],
-   "answer": "FRQ: (a) No; (b) 0.06 N; (c) No",
+   "answer": "",
    "solution": "Part A (1 point). No. The carts have a non-zero momentum at $t = 0$, so this cannot be the instant they were released.\n\nPart B (4 points). Use the relationship between force and momentum, or Newton's second law and the definitions of acceleration and momentum:\n\n$F = \\frac{\\Delta p}{\\Delta t}$, or $F = ma$, $a = \\frac{\\Delta v}{\\Delta t}$ and $p = mv$\n\nThe force causes a change in momentum (or a change in velocity) of each cart. Using reasonable values of momenta read from the graph,\n\n$F_{5} = \\frac{\\Delta p}{\\Delta t} = \\frac{1.25\\ \\mathrm{kg\\cdot m/s} - 0.25\\ \\mathrm{kg\\cdot m/s}}{10\\ \\mathrm{s}} = 0.10\\ \\mathrm{N}$\n\n$F_{1} = \\frac{\\Delta p}{\\Delta t} = \\frac{-0.6\\ \\mathrm{kg\\cdot m/s} - (-0.2\\ \\mathrm{kg\\cdot m/s})}{10\\ \\mathrm{s}} = -0.04\\ \\mathrm{N}$\n\nThe external force on the system is the sum of the two forces on the carts:\n\n$F_{\\mathrm{ext}} = F_{5} + F_{1} = 0.10\\ \\mathrm{N} - 0.04\\ \\mathrm{N} = 0.06\\ \\mathrm{N}$\n\nCalculating only the force on one of the carts earns a maximum of 1 point.\n\nPart C (2 points). No. The calculations in part (b) account for the effect of the external force on the motion of the entire system. The changes in individual masses do not change the total mass of the system, so the net effect on the system remains the same. In the absence of other correct reasoning, recognizing that the mass is the same for both situations earns 1 point.",
    "images": [
     {
@@ -35473,7 +35494,27 @@
    "layout": "inline",
    "needs_review": false,
    "stem_blocks": [],
-   "additional_topics": []
+   "additional_topics": [],
+   "frq_parts": [
+    {
+     "label": "a",
+     "prompt": "Based on the graph, were the measurements started at the instant the carts were released? Justify your answer.",
+     "answer": "No.",
+     "solution": "No. The carts have a non-zero momentum at $t = 0$, so this cannot be the instant they were released."
+    },
+    {
+     "label": "b",
+     "prompt": "Calculate the magnitude of the external force exerted on the system.",
+     "answer": "0.06 N",
+     "solution": "Use the relationship between force and momentum, or Newton's second law and the definitions of acceleration and momentum:\n\n$F = \\frac{\\Delta p}{\\Delta t}$, or $F = ma$, $a = \\frac{\\Delta v}{\\Delta t}$ and $p = mv$\n\nThe force causes a change in momentum (or a change in velocity) of each cart. Using reasonable values of momenta read from the graph,\n\n$F_{5} = \\frac{\\Delta p}{\\Delta t} = \\frac{1.25\\ \\mathrm{kg\\cdot m/s} - 0.25\\ \\mathrm{kg\\cdot m/s}}{10\\ \\mathrm{s}} = 0.10\\ \\mathrm{N}$\n\n$F_{1} = \\frac{\\Delta p}{\\Delta t} = \\frac{-0.6\\ \\mathrm{kg\\cdot m/s} - (-0.2\\ \\mathrm{kg\\cdot m/s})}{10\\ \\mathrm{s}} = -0.04\\ \\mathrm{N}$\n\nThe external force on the system is the sum of the two forces on the carts:\n\n$F_{\\mathrm{ext}} = F_{5} + F_{1} = 0.10\\ \\mathrm{N} - 0.04\\ \\mathrm{N} = 0.06\\ \\mathrm{N}$\n\nCalculating only the force on one of the carts earns a maximum of 1 point."
+    },
+    {
+     "label": "c",
+     "prompt": "Suppose the experiment is repeated with different carts, so that the masses of cart plus magnet are 2 kg and 4 kg. Would your answer to part (b) be different with the new masses? Justify your answer.",
+     "answer": "No.",
+     "solution": "No. The calculations in part (b) account for the effect of the external force on the motion of the entire system. The changes in individual masses do not change the total mass of the system, so the net effect on the system remains the same. In the absence of other correct reasoning, recognizing that the mass is the same for both situations earns 1 point."
+    }
+   ]
   },
   {
    "id": "AP1-U4-4.2-PQ42",
@@ -38710,7 +38751,7 @@
    "topic_title": "Rotational Kinematics",
    "number": 2,
    "qtype": "mcq",
-   "stem": "Two small objects of mass $m_{0}$ and a rotating platform of radius $R$ and rotational inertia $I_{p}$ about its center compose a single system. Students use the system to conduct two experiments. The objects are assumed to be point masses.\n\n\\includegraphics[width=0.20\\linewidth]{media/ap1_u5_51_pq2fig1.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{1}$ away from the center of the platform such that both masses are on opposite sides of the platform. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 1. The system is initially at rest.\n\n\\includegraphics[width=0.20\\linewidth]{media/ap1_u5_51_pq2fig2.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{2}$ away from the center of the platform such that both masses are on opposite sides of the platform. Distance $r_{2} < r_{1}$. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 2. The system is initially at rest.\n\nWhich of the following graphs represents the angular displacement of the system as a function of time for the system in experiment 1?",
+   "stem": "Which of the following graphs represents the angular displacement of the system as a function of time for the system in experiment 1?",
    "choices": [
     {
      "label": "A",
@@ -38750,7 +38791,18 @@
    "layout": "inline",
    "needs_review": false,
    "stem_blocks": [],
-   "additional_topics": []
+   "additional_topics": [],
+   "group_id": "G-AP1-U5-5.1-PQ2-U6-6.3-PQ10",
+   "group_title": "Questions 2 and 10",
+   "group_numbers": [
+    2,
+    10
+   ],
+   "group_members": [
+    "AP1-U5-5.1-PQ2",
+    "AP1-U6-6.3-PQ10"
+   ],
+   "group_stem": "Two small objects of mass $m_{0}$ and a rotating platform of radius $R$ and rotational inertia $I_{p}$ about its center compose a single system. Students use the system to conduct two experiments. The objects are assumed to be point masses.\n\n\\includegraphics[width=0.20\\linewidth]{media/ap1_u5_51_pq2fig1.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{1}$ away from the center of the platform such that both masses are on opposite sides of the platform. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 1. The system is initially at rest.\n\n\\includegraphics[width=0.20\\linewidth]{media/ap1_u5_51_pq2fig2.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{2}$ away from the center of the platform such that both masses are on opposite sides of the platform. Distance $r_{2} < r_{1}$. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 2. The system is initially at rest."
   },
   {
    "id": "AP1-U5-5.1-PQ3",
@@ -40381,23 +40433,23 @@
    "choices": [
     {
      "label": "A",
-     "text": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u5_55_pq14a.png}"
+     "text": "\\includegraphics[width=0.180\\linewidth]{media/ap1_u5_55_pq14a.png}"
     },
     {
      "label": "B",
-     "text": "\\includegraphics[width=0.12\\linewidth]{media/ap1_u5_55_pq14b.png}"
+     "text": "\\includegraphics[width=0.175\\linewidth]{media/ap1_u5_55_pq14b.png}"
     },
     {
      "label": "C",
-     "text": "\\includegraphics[width=0.11\\linewidth]{media/ap1_u5_55_pq14c.png}"
+     "text": "\\includegraphics[width=0.105\\linewidth]{media/ap1_u5_55_pq14c.png}"
     },
     {
      "label": "D",
-     "text": "\\includegraphics[width=0.15\\linewidth]{media/ap1_u5_55_pq14d.png}"
+     "text": "\\includegraphics[width=0.146\\linewidth]{media/ap1_u5_55_pq14d.png}"
     },
     {
      "label": "E",
-     "text": "\\includegraphics[width=0.13\\linewidth]{media/ap1_u5_55_pq14e.png}"
+     "text": "\\includegraphics[width=0.181\\linewidth]{media/ap1_u5_55_pq14e.png}"
     }
    ],
    "answer": "B",
@@ -40459,7 +40511,7 @@
     "headers": [
      "Object",
      "Mass (kg)",
-     "Position on Meterstick (m)"
+     "Position on Meterstick (cm)"
     ],
     "rows": [
      [
@@ -40487,7 +40539,7 @@
    "choice_layout": "table",
    "table_headers": [
     "Mass (kg)",
-    "Position on Meterstick (m)"
+    "Position on Meterstick (cm)"
    ]
   },
   {
@@ -41642,7 +41694,7 @@
    "topic_title": "Angular Momentum and Angular Impulse",
    "number": 10,
    "qtype": "mcq",
-   "stem": "Two small objects of mass $m_{0}$ and a rotating platform of radius $R$ and rotational inertia $I_{p}$ about its center compose a single system. Students use the system to conduct two experiments. The objects are assumed to be point masses.\n\n\\includegraphics[width=0.22\\linewidth]{media/ap1_u6_63_pq10.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{1}$ away from the center of the platform such that both masses are on opposite sides of the platform. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 1. The system is initially at rest.\n\n\\includegraphics[width=0.22\\linewidth]{media/ap1_u6_63_pq10b.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{2}$ away from the center of the platform such that both masses are on opposite sides of the platform. Distance $r_{2} < r_{1}$. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 2. The system is initially at rest.\n\nConsider both experiments in Figure 1 and Figure 2. How do the angular momentum of each system, $L_{1}$ and $L_{2}$, and the angular speed of each system, $\\omega_{1}$ and $\\omega_{2}$, compare after a time $\\Delta t_{0}$?",
+   "stem": "Consider both experiments in Figure 1 and Figure 2. How do the angular momentum of each system, $L_{1}$ and $L_{2}$, and the angular speed of each system, $\\omega_{1}$ and $\\omega_{2}$, compare after a time $\\Delta t_{0}$?",
    "choices": [
     {
      "label": "A",
@@ -41669,14 +41721,14 @@
    "solution": "Correct. In each experiment, the system is initially at rest. Therefore, an angular impulse is applied to each system. The equation $\\Delta L = \\tau\\Delta t$ describes angular impulse, and the torque can be described as well.\n\n$\\tau = r_{\\perp}F = rF\\sin\\theta$\n\n$\\tau = r_{\\perp}F = rF\\sin(90^{\\circ})$\n\n$\\tau = rF$\n\nThus, $\\Delta L = rF\\Delta t$. In both experiments, the magnitude of the applied force, the time interval in which the force is applied, and the distance from the center of the platform to the edge of the platform is the same. Therefore, each system will have the same angular momentum after time $\\Delta t_{0}$. In experiment 2, the two objects of mass $m_{0}$ are closer to the axis of rotation of the platform. This means that the rotational inertia for the system in experiment 2 is less than the rotational inertia for experiment 1. If the angular momentum of each system must be the same, the system in experiment 2 must have a greater angular speed than the system in experiment 1, because the rotational inertia of the system in experiment 2 is less than the rotational inertia of the system in experiment 1.",
    "images": [
     {
-     "file": "ap1_u6_63_pq10.png",
-     "rel": "media/ap1_u6_63_pq10.png",
-     "width": 0.22
+     "file": "ap1_u5_51_pq2fig1.png",
+     "rel": "media/ap1_u5_51_pq2fig1.png",
+     "width": 0.2
     },
     {
-     "file": "ap1_u6_63_pq10b.png",
-     "rel": "media/ap1_u6_63_pq10b.png",
-     "width": 0.22
+     "file": "ap1_u5_51_pq2fig2.png",
+     "rel": "media/ap1_u5_51_pq2fig2.png",
+     "width": 0.2
     }
    ],
    "difficulty": "",
@@ -41691,7 +41743,18 @@
    "table_headers": [
     "$L$",
     "$\\omega$"
-   ]
+   ],
+   "group_id": "G-AP1-U5-5.1-PQ2-U6-6.3-PQ10",
+   "group_title": "Questions 2 and 10",
+   "group_numbers": [
+    2,
+    10
+   ],
+   "group_members": [
+    "AP1-U5-5.1-PQ2",
+    "AP1-U6-6.3-PQ10"
+   ],
+   "group_stem": "Two small objects of mass $m_{0}$ and a rotating platform of radius $R$ and rotational inertia $I_{p}$ about its center compose a single system. Students use the system to conduct two experiments. The objects are assumed to be point masses.\n\n\\includegraphics[width=0.20\\linewidth]{media/ap1_u5_51_pq2fig1.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{1}$ away from the center of the platform such that both masses are on opposite sides of the platform. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 1. The system is initially at rest.\n\n\\includegraphics[width=0.20\\linewidth]{media/ap1_u5_51_pq2fig2.png}\n\nEach object of mass $m_{0}$ is placed a distance $r_{2}$ away from the center of the platform such that both masses are on opposite sides of the platform. Distance $r_{2} < r_{1}$. A constant tangential force $F_{0}$ is applied to the edge of the platform for a time $\\Delta t_{0}$, as shown in Figure 2. The system is initially at rest."
   },
   {
    "id": "AP1-U6-6.3-PQ11",
@@ -42521,51 +42584,6 @@
    "additional_topics": []
   },
   {
-   "id": "AP1-U6-6.3-PQ29",
-   "unit": 6,
-   "unit_title": "Energy and Momentum of Rotating Systems",
-   "topic": "6.3",
-   "topic_title": "Angular Momentum and Angular Impulse",
-   "number": 29,
-   "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u6_63_pq29.png}\n\nIn an experiment, students must determine the angular momentum of a vertically rotating nonuniform disk of diameter 1.0 m. A central axle of negligible friction is located at the center of the disk and is oriented perpendicular to the plane of the page. A string is wound around the disk, and an object of unknown mass is attached to the string, as shown in Figure 1. The object is released from rest, which causes the disk to rotate as the object falls. The disk’s angular position as a function of time is shown in Figure 2. The tension in the string is 5 N and remains constant. Which of the following mathematical routines could a student use to determine the change in angular momentum of the disk during a time interval $\\Delta t$? Justify your selection.",
-   "choices": [
-    {
-     "label": "A",
-     "text": "Use $\\Delta L = \\tau\\Delta t$, where $\\tau = rF\\sin\\theta$ with $r = 0.5\\ \\mathrm{m}$, $F = 5\\ \\mathrm{N}$, and $\\theta = 0^{\\circ}$."
-    },
-    {
-     "label": "B",
-     "text": "Use $\\Delta L = \\tau\\Delta t$, where $\\tau = rF\\sin\\theta$ with $r = 0.5\\ \\mathrm{m}$, $F = 5\\ \\mathrm{N}$, and $\\theta = 90^{\\circ}$."
-    },
-    {
-     "label": "C",
-     "text": "Use $\\Delta L = \\tau\\Delta t$, where $\\tau = rF\\sin\\theta$ with $r = 1.0\\ \\mathrm{m}$, $F = 5\\ \\mathrm{N}$, and $\\theta = 0^{\\circ}$."
-    },
-    {
-     "label": "D",
-     "text": "Use $\\Delta L = \\tau\\Delta t$, where $\\tau = rF\\sin\\theta$ with $r = 1.0\\ \\mathrm{m}$, $F = 5\\ \\mathrm{N}$, and $\\theta = 90^{\\circ}$."
-    }
-   ],
-   "answer": "B",
-   "solution": "Correct. The force of tension from the string that is exerted on the disk is perpendicular to the lever arm of the disk. Therefore, the angle between the force of tension and the lever arm is $\\theta = 90^{\\circ}$. The diameter of the disk is 1.0 m, which means that the radius of the disk must be 0.5 m. The equation used for angular impulse $\\Delta L = \\tau\\Delta t$ can then be used to determine the change in angular momentum of the disk.",
-   "images": [
-    {
-     "file": "ap1_u6_63_pq29.png",
-     "rel": "media/ap1_u6_63_pq29.png",
-     "width": 0.18
-    }
-   ],
-   "difficulty": "",
-   "tags": [
-    "Practice Questions"
-   ],
-   "layout": "inline",
-   "needs_review": false,
-   "stem_blocks": [],
-   "additional_topics": []
-  },
-  {
    "id": "AP1-U6-6.3-PQ30",
    "unit": 6,
    "unit_title": "Energy and Momentum of Rotating Systems",
@@ -43246,51 +43264,6 @@
      "file": "ap1_u6_64_pq12.png",
      "rel": "media/ap1_u6_64_pq12.png",
      "width": 0.31
-    }
-   ],
-   "difficulty": "",
-   "tags": [
-    "Practice Questions"
-   ],
-   "layout": "inline",
-   "needs_review": false,
-   "stem_blocks": [],
-   "additional_topics": []
-  },
-  {
-   "id": "AP1-U6-6.4-PQ13",
-   "unit": 6,
-   "unit_title": "Energy and Momentum of Rotating Systems",
-   "topic": "6.4",
-   "topic_title": "Conservation of Angular Momentum",
-   "number": 13,
-   "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u6_64_pq13.png}\n\nDisk X is held at rest above disk Y, which rotates with angular velocity $+\\omega_{0}$ about its center, as shown in the figure. Disk Y is slowly lowered onto disk X until the disks remain in contact and travel together at angular velocity $+\\omega_{1}$. Which of the following linear collisions is analogous to the rotational collision that is described?",
-   "choices": [
-    {
-     "label": "A",
-     "text": "Block X travels toward block Y with velocity $+v_{1}$. Block Y is initially at rest. After the collision, block Y travels with velocity $+v_{1}$, and block X remains at rest."
-    },
-    {
-     "label": "B",
-     "text": "Block X travels toward block Y with velocity $+v_{1}$. Block Y is initially at rest. After the collision, block X and block Y travel together with velocity $+v_{2}$."
-    },
-    {
-     "label": "C",
-     "text": "Block X travels toward block Y with velocity $+v_{1}$. Block Y is initially traveling toward block X with velocity $-v_{1}$. After the collision, block X and block Y travel together with velocity $+v_{2}$."
-    },
-    {
-     "label": "D",
-     "text": "Block X travels toward block Y with velocity $+v_{1}$. Block Y is initially traveling toward block X with velocity $-v_{1}$. After the collision, block X travels with velocity $-v_{2}$ and block Y travels with velocity $+v_{3}$."
-    }
-   ],
-   "answer": "B",
-   "solution": "Correct. The collision is considered inelastic. Disk X, initially at rest, is slowly lowered onto disk Y, which is initially traveling with a nonzero angular speed. When disk X is placed in contact with disk Y, the two disks then travel together with a common angular speed that is not the same angular speed as disk Y had before the rotational collision.\n\nThe analogous linear collision therefore has one object initially at rest, the second object moving before the collision, and the two objects moving together with a single common velocity afterward, which is choice B. Choice A describes an elastic collision in which the moving object stops, and choices C and D have both objects moving before the collision.",
-   "images": [
-    {
-     "file": "ap1_u6_64_pq13.png",
-     "rel": "media/ap1_u6_64_pq13.png",
-     "width": 0.24
     }
    ],
    "difficulty": "",
