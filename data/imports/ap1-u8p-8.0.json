@@ -1,0 +1,1144 @@
+{
+  "course": "ap1",
+  "topic": "8.0",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_FRQPractice8",
+    "title": "AP Physics 1 — FRQ Practice 8 (Scoring Guide)",
+    "file": "SG_FRQPractice8-20261209-073119-f37ef264-5d4d-4f21-8b2d-6d9c566346c0.pdf",
+    "pages": 85
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u8_80_pq1.png}\n\nA drinking fountain projects water at an initial angle of $50^{\\circ}$ above the horizontal, and the water reaches a maximum height of 0.150 m above the point of exit. Assume air resistance is negligible.",
+      "images": [
+        {
+          "file": "ap1_u8_80_pq1.png",
+          "rel": "media/ap1_u8_80_pq1.png",
+          "width": 0.43
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). At the top of the arc the vertical velocity is zero, so the vertical motion gives\n\n$v_{y0}^{2} = 2gh$\n\n$v_{0}\\sin 50^{\\circ} = \\sqrt{2gh}$\n\n$v_{0} = \\frac{\\sqrt{2(9.8\\ \\mathrm{m/s^{2}})(0.150\\ \\mathrm{m})}}{\\sin 50^{\\circ}} = 2.24\\ \\mathrm{m/s}$\n\nUsing $g = 10\\ \\mathrm{m/s^{2}}$ gives 2.26 m/s.\n\nPart (b). The volume flow rate is the cross-sectional area of the exit hole times the exit speed:\n\n$Q = A_{0}v_{0} = \\pi r_{0}^{2}v_{0}$\n\n$Q = \\pi(4.00 \\times 10^{-3}\\ \\mathrm{m})^{2}(2.24\\ \\mathrm{m/s}) = 1.13 \\times 10^{-4}\\ \\mathrm{m^{3}/s}$\n\nPart (c). Continuity gives the speed in the feeder pipe:\n\n$A_{0}v_{0} = A_{p}v_{p}$ so $v_{p} = \\left(\\frac{r_{0}}{r_{p}}\\right)^{2}v_{0} = \\left(\\frac{4.00 \\times 10^{-3}\\ \\mathrm{m}}{7.00 \\times 10^{-3}\\ \\mathrm{m}}\\right)^{2}(2.24\\ \\mathrm{m/s}) = 0.731\\ \\mathrm{m/s}$\n\nBernoulli's equation between the opening (at atmospheric pressure $P_{0}$) and the feeder pipe 3.00 m below gives\n\n$P_{0} + \\rho g h_{0} + \\frac{1}{2}\\rho v_{0}^{2} = P_{p} + \\rho g h_{p} + \\frac{1}{2}\\rho v_{p}^{2}$\n\n$P_{p} - P_{0} = \\rho g(h_{0} - h_{p}) + \\frac{1}{2}\\rho(v_{0}^{2} - v_{p}^{2})$\n\n$P_{\\mathrm{gauge}} = (1.0 \\times 10^{3}\\ \\mathrm{kg/m^{3}})(9.8\\ \\mathrm{m/s^{2}})(3.00\\ \\mathrm{m}) + \\frac{1}{2}(1.0 \\times 10^{3}\\ \\mathrm{kg/m^{3}})\\left[(2.24\\ \\mathrm{m/s})^{2} - (0.731\\ \\mathrm{m/s})^{2}\\right] = 3.16 \\times 10^{4}\\ \\mathrm{Pa}$",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "Calculate the speed at which the water leaves the fountain.",
+          "answer": "$v_{0} = 2.24\\ \\mathrm{m/s}$ (or $2.26\\ \\mathrm{m/s}$ using $g = 10\\ \\mathrm{m/s^{2}}$)",
+          "solution": "At the top of the arc the vertical velocity is zero, so the vertical motion gives\n\n$v_{y0}^{2} = 2gh$\n\n$v_{0}\\sin 50^{\\circ} = \\sqrt{2gh}$\n\n$v_{0} = \\frac{\\sqrt{2(9.8\\ \\mathrm{m/s^{2}})(0.150\\ \\mathrm{m})}}{\\sin 50^{\\circ}} = 2.24\\ \\mathrm{m/s}$\n\nUsing $g = 10\\ \\mathrm{m/s^{2}}$ gives 2.26 m/s."
+        },
+        {
+          "label": "b",
+          "prompt": "The radius of the fountain's exit hole is $4.00 \\times 10^{-3}\\ \\mathrm{m}$. Calculate the volume rate of flow of the water.",
+          "answer": "$1.13 \\times 10^{-4}\\ \\mathrm{m^{3}/s}$",
+          "solution": "The volume flow rate is the cross-sectional area of the exit hole times the exit speed:\n\n$Q = A_{0}v_{0} = \\pi r_{0}^{2}v_{0}$\n\n$Q = \\pi(4.00 \\times 10^{-3}\\ \\mathrm{m})^{2}(2.24\\ \\mathrm{m/s}) = 1.13 \\times 10^{-4}\\ \\mathrm{m^{3}/s}$"
+        },
+        {
+          "label": "c",
+          "prompt": "The fountain is fed by a pipe that at one point has a radius of $7.00 \\times 10^{-3}\\ \\mathrm{m}$ and is 3.00 m below the fountain's opening. The density of water is $1.0 \\times 10^{3}\\ \\mathrm{kg/m^{3}}$. Calculate the gauge pressure in the feeder pipe at this point.",
+          "answer": "$P_{\\mathrm{gauge}} = 3.16 \\times 10^{4}\\ \\mathrm{Pa}$ (or $3.23 \\times 10^{4}\\ \\mathrm{Pa}$ using $g = 10\\ \\mathrm{m/s^{2}}$)",
+          "solution": "Continuity gives the speed in the feeder pipe:\n\n$A_{0}v_{0} = A_{p}v_{p}$ so $v_{p} = \\left(\\frac{r_{0}}{r_{p}}\\right)^{2}v_{0} = \\left(\\frac{4.00 \\times 10^{-3}\\ \\mathrm{m}}{7.00 \\times 10^{-3}\\ \\mathrm{m}}\\right)^{2}(2.24\\ \\mathrm{m/s}) = 0.731\\ \\mathrm{m/s}$\n\nBernoulli's equation between the opening (at atmospheric pressure $P_{0}$) and the feeder pipe 3.00 m below gives\n\n$P_{0} + \\rho g h_{0} + \\frac{1}{2}\\rho v_{0}^{2} = P_{p} + \\rho g h_{p} + \\frac{1}{2}\\rho v_{p}^{2}$\n\n$P_{p} - P_{0} = \\rho g(h_{0} - h_{p}) + \\frac{1}{2}\\rho(v_{0}^{2} - v_{p}^{2})$\n\n$P_{\\mathrm{gauge}} = (1.0 \\times 10^{3}\\ \\mathrm{kg/m^{3}})(9.8\\ \\mathrm{m/s^{2}})(3.00\\ \\mathrm{m}) + \\frac{1}{2}(1.0 \\times 10^{3}\\ \\mathrm{kg/m^{3}})\\left[(2.24\\ \\mathrm{m/s})^{2} - (0.731\\ \\mathrm{m/s})^{2}\\right] = 3.16 \\times 10^{4}\\ \\mathrm{Pa}$"
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u8_80_pq1.png"
+      ]
+    },
+    {
+      "number": 2,
+      "page": 5,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.14\\linewidth]{media/ap1_u8_80_pq2.png}\n\nA cube of mass $m$ and side length $L$ is completely submerged in a tank of water and is attached to the bottom of the tank by a string, as shown in the figure above. The tension in the string is 0.25 times the weight of the cube. The density of water is $1000\\ \\mathrm{kg/m^{3}}$.",
+      "images": [
+        {
+          "file": "ap1_u8_80_pq2.png",
+          "rel": "media/ap1_u8_80_pq2.png",
+          "width": 0.14
+        },
+        {
+          "file": "ap1_u8_80_pq2b.png",
+          "rel": "media/ap1_u8_80_pq2b.png",
+          "width": 0.12
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). Three forces act on the submerged cube: the buoyant force $F_{B}$ upward, the weight $mg$ downward, and the tension $F_{T}$ downward because the string is attached to the bottom. Since the string tension is only $0.25mg$, the upward buoyant force must be the largest: $F_{B} = mg + 0.25mg = 1.25mg$.\n\nPart (b). The cube is at rest, so the upward buoyant force balances the downward weight and tension:\n\n$F_{B} = F_{g} + F_{T} = mg + 0.25mg = 1.25mg$\n\nArchimedes' principle gives $F_{B} = \\rho_{w}V_{\\mathrm{cube}}g$, so\n\n$\\rho_{w}V_{\\mathrm{cube}}g = 1.25mg$ and $(1000\\ \\mathrm{kg/m^{3}})V_{\\mathrm{cube}} = 1.25m$\n\n$\\rho_{\\mathrm{cube}} = \\frac{m}{V_{\\mathrm{cube}}} = \\frac{1000\\ \\mathrm{kg/m^{3}}}{1.25} = 800\\ \\mathrm{kg/m^{3}}$\n\nPart (c). After the string is cut the only forces are the buoyant force upward and the weight downward, and the buoyant force is still $1.25mg$. Newton's second law gives\n\n$F_{\\mathrm{net}} = ma = F_{B} - mg = 1.25mg - mg = 0.25mg$\n\n$a = 0.25g = 0.25(9.8\\ \\mathrm{m/s^{2}}) \\approx 2.5\\ \\mathrm{m/s^{2}}$ upward.\n\nEquivalently, using $F_{B} = \\rho_{w}gV$ and $V = m/\\rho_{\\mathrm{cube}}$ with $\\rho_{\\mathrm{cube}} = 800\\ \\mathrm{kg/m^{3}}$ gives $a = \\frac{\\rho_{w}}{\\rho_{\\mathrm{cube}}}g - g = 2.5\\ \\mathrm{m/s^{2}}$.\n\nPart (d). While the cube is fully submerged, the volume of water it displaces is always its own constant volume. Since $F_{B} = \\rho_{w}Vg$ and $\\rho_{w}$, $V$, and $g$ do not change, the buoyant force remains the same as the cube rises.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "On the dot below that represents the cube, draw and label the forces (not components) that act on the cube while it is attached to the string. Each force must be represented by a distinct arrow starting on, and pointing away from, the dot.\n\n\\includegraphics[width=0.12\\linewidth]{media/ap1_u8_80_pq2b.png}",
+          "answer": "Buoyant force upward, weight downward, and tension downward; the upward buoyant force is the longest arrow.",
+          "solution": "Three forces act on the submerged cube: the buoyant force $F_{B}$ upward, the weight $mg$ downward, and the tension $F_{T}$ downward because the string is attached to the bottom. Since the string tension is only $0.25mg$, the upward buoyant force must be the largest: $F_{B} = mg + 0.25mg = 1.25mg$."
+        },
+        {
+          "label": "b",
+          "prompt": "Calculate the density of the cube.",
+          "answer": "$800\\ \\mathrm{kg/m^{3}}$",
+          "solution": "The cube is at rest, so the upward buoyant force balances the downward weight and tension:\n\n$F_{B} = F_{g} + F_{T} = mg + 0.25mg = 1.25mg$\n\nArchimedes' principle gives $F_{B} = \\rho_{w}V_{\\mathrm{cube}}g$, so\n\n$\\rho_{w}V_{\\mathrm{cube}}g = 1.25mg$ and $(1000\\ \\mathrm{kg/m^{3}})V_{\\mathrm{cube}} = 1.25m$\n\n$\\rho_{\\mathrm{cube}} = \\frac{m}{V_{\\mathrm{cube}}} = \\frac{1000\\ \\mathrm{kg/m^{3}}}{1.25} = 800\\ \\mathrm{kg/m^{3}}$"
+        },
+        {
+          "label": "c",
+          "prompt": "The string is now cut. Calculate the magnitude of the acceleration of the cube immediately after the string is cut. If you need to draw anything other than what you have shown in part (a) to assist in your solution, use the space below. Do NOT add anything to the figure in part (a).",
+          "answer": "$a = 2.5\\ \\mathrm{m/s^{2}}$ upward",
+          "solution": "After the string is cut the only forces are the buoyant force upward and the weight downward, and the buoyant force is still $1.25mg$. Newton's second law gives\n\n$F_{\\mathrm{net}} = ma = F_{B} - mg = 1.25mg - mg = 0.25mg$\n\n$a = 0.25g = 0.25(9.8\\ \\mathrm{m/s^{2}}) \\approx 2.5\\ \\mathrm{m/s^{2}}$ upward.\n\nEquivalently, using $F_{B} = \\rho_{w}gV$ and $V = m/\\rho_{\\mathrm{cube}}$ with $\\rho_{\\mathrm{cube}} = 800\\ \\mathrm{kg/m^{3}}$ gives $a = \\frac{\\rho_{w}}{\\rho_{\\mathrm{cube}}}g - g = 2.5\\ \\mathrm{m/s^{2}}$."
+        },
+        {
+          "label": "d",
+          "prompt": "Indicate whether the magnitude of the buoyant force on the cube increases, decreases, or remains the same while the cube is rising, but before it reaches the surface.\n\n\\_\\_\\_\\_\\_ Increases    \\_\\_\\_\\_\\_ Decreases    \\_\\_\\_\\_\\_ Remains the same\n\nJustify your answer.",
+          "answer": "Remains the same.",
+          "solution": "While the cube is fully submerged, the volume of water it displaces is always its own constant volume. Since $F_{B} = \\rho_{w}Vg$ and $\\rho_{w}$, $V$, and $g$ do not change, the buoyant force remains the same as the cube rises."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u8_80_pq2.png",
+        "ap1_u8_80_pq2b.png"
+      ]
+    },
+    {
+      "number": 3,
+      "page": 10,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.68\\linewidth]{media/ap1_u8_80_pq3.png}\n\nCylinders X and Y shown above are each partially filled to the same height $h$ with an incompressible oil of density $D$. Cylinder X has a cross-sectional area of $A_{X}$ and cylinder Y has a cross-sectional area of $A_{Y}$, where $A_{X} > A_{Y}$. Each cylinder is sealed by a piston that can move with negligible friction. The pistons have the same density and thickness. The piston in cylinder X has mass $M_{X}$ and the piston in cylinder Y has mass $M_{Y}$. The atmospheric pressure is $P_{\\mathrm{atm}}$.",
+      "images": [
+        {
+          "file": "ap1_u8_80_pq3.png",
+          "rel": "media/ap1_u8_80_pq3.png",
+          "width": 0.68
+        },
+        {
+          "file": "ap1_u8_80_pq3b.png",
+          "rel": "media/ap1_u8_80_pq3b.png",
+          "width": 0.68
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). The pressure at the bottom of each cylinder is the atmospheric pressure plus the pressure due to the piston and the pressure due to the oil. The oil has the same density $D$ and the same height $h$ in both cylinders, so $Dgh$ is the same. The pistons have the same density and thickness, so their weights per area are also the same. Therefore the absolute pressures at the two bottoms are equal.\n\nPart (b). The downward force exerted by the oil is the oil pressure times the bottom area. The oil produces the same pressure $Dgh$ at the bottom of both cylinders because the oil has the same density and height. Since $A_{X} > A_{Y}$, the force $F = (Dgh)A_{X}$ on cylinder X is greater than the force on cylinder Y. Equivalently, cylinder X contains a larger volume and therefore a larger mass of oil.\n\nPart (c). The absolute pressure at the bottom of cylinder X is the sum of three contributions: the atmospheric pressure, the pressure from the piston's weight, and the oil pressure:\n\n$P_{\\mathrm{bottom}} = P_{\\mathrm{atm}} + \\frac{M_{X}g}{A_{X}} + Dgh$\n\nMultiplying by the bottom area gives the total downward force:\n\n$F_{\\mathrm{down}} = P_{\\mathrm{bottom}}A_{X} = DghA_{X} + M_{X}g + P_{\\mathrm{atm}}A_{X}$\n\nPart (d). At equilibrium the pressures exerted at the bottoms of the two connected cylinders must be equal. Removing the piston's mass from cylinder X decreases the pressure and force at the bottom of cylinder X, so oil flows from cylinder Y into cylinder X to compensate. The oil rises in cylinder X and falls in cylinder Y until the pressures are again equal. The volume of oil that leaves Y equals the volume that enters X, so $A_{X}\\Delta h_{X} = A_{Y}\\Delta h_{Y}$. Because cylinder X has the larger cross-sectional area, its oil level moves a smaller distance than the oil level in cylinder Y.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "Compare the absolute pressure at the bottom of cylinders X and Y. Justify your answer.",
+          "answer": "$P_{\\mathrm{bottom},X} = P_{\\mathrm{bottom},Y}$.",
+          "solution": "The pressure at the bottom of each cylinder is the atmospheric pressure plus the pressure due to the piston and the pressure due to the oil. The oil has the same density $D$ and the same height $h$ in both cylinders, so $Dgh$ is the same. The pistons have the same density and thickness, so their weights per area are also the same. Therefore the absolute pressures at the two bottoms are equal."
+        },
+        {
+          "label": "b",
+          "prompt": "Is the downward force exerted on the bottom of cylinder X by the oil greater than, less than, or equal to the downward force exerted on the bottom of cylinder Y by the oil? Explicitly indicate if a comparison cannot be made. Justify your answer using physics principles.",
+          "answer": "Greater than; a comparison can be made.",
+          "solution": "The downward force exerted by the oil is the oil pressure times the bottom area. The oil produces the same pressure $Dgh$ at the bottom of both cylinders because the oil has the same density and height. Since $A_{X} > A_{Y}$, the force $F = (Dgh)A_{X}$ on cylinder X is greater than the force on cylinder Y. Equivalently, cylinder X contains a larger volume and therefore a larger mass of oil."
+        },
+        {
+          "label": "c",
+          "prompt": "Determine an expression for the downward force exerted on the bottom of cylinder X in terms of the given quantities and physical constants, as appropriate.",
+          "answer": "$F_{\\mathrm{down}} = DghA_{X} + M_{X}g + P_{\\mathrm{atm}}A_{X}$",
+          "solution": "The absolute pressure at the bottom of cylinder X is the sum of three contributions: the atmospheric pressure, the pressure from the piston's weight, and the oil pressure:\n\n$P_{\\mathrm{bottom}} = P_{\\mathrm{atm}} + \\frac{M_{X}g}{A_{X}} + Dgh$\n\nMultiplying by the bottom area gives the total downward force:\n\n$F_{\\mathrm{down}} = P_{\\mathrm{bottom}}A_{X} = DghA_{X} + M_{X}g + P_{\\mathrm{atm}}A_{X}$"
+        },
+        {
+          "label": "d",
+          "prompt": "Cylinders X and Y are then connected by a pipe that is small enough so that the amount of oil the pipe contains is negligible. The piston above cylinder X is removed. The system comes to rest with the height of oil in each cylinder at the positions shown, where the original height $h$ is indicated on each cylinder.\n\n\\includegraphics[width=0.68\\linewidth]{media/ap1_u8_80_pq3b.png}\n\nIn a clear, coherent paragraph-length response, use concepts of pressure and forces to explain why the system comes to rest with the oil at the heights shown. Include an explanation of why the displacements of the oil levels from the height $h$ are different for the two cylinders.",
+          "answer": "The oil in cylinder X rises and the oil in cylinder Y falls until the pressures at the two bottoms are equal again; the level in X moves less than the level in Y because cylinder X has the larger area.",
+          "solution": "At equilibrium the pressures exerted at the bottoms of the two connected cylinders must be equal. Removing the piston's mass from cylinder X decreases the pressure and force at the bottom of cylinder X, so oil flows from cylinder Y into cylinder X to compensate. The oil rises in cylinder X and falls in cylinder Y until the pressures are again equal. The volume of oil that leaves Y equals the volume that enters X, so $A_{X}\\Delta h_{X} = A_{Y}\\Delta h_{Y}$. Because cylinder X has the larger cross-sectional area, its oil level moves a smaller distance than the oil level in cylinder Y."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u8_80_pq3.png",
+        "ap1_u8_80_pq3b.png"
+      ]
+    },
+    {
+      "number": 4,
+      "page": 14,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u8_80_pq4.png}\n\nCylinders X and Y shown above are each partially filled to different heights with an incompressible oil of density $D$. The height of oil $h_{X}$ in cylinder X is greater than the height of oil $h_{Y}$ in cylinder Y. Cylinder X has a cross-sectional area of $A_{X}$ and cylinder Y has a cross-sectional area of $A_{Y}$ where $A_{X} > A_{Y}$. The atmospheric pressure is $P_{\\mathrm{atm}}$.",
+      "images": [
+        {
+          "file": "ap1_u8_80_pq4.png",
+          "rel": "media/ap1_u8_80_pq4.png",
+          "width": 0.53
+        },
+        {
+          "file": "ap1_u8_80_pq4b.png",
+          "rel": "media/ap1_u8_80_pq4b.png",
+          "width": 0.53
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). The pressure at the bottom of each cylinder is atmospheric pressure plus the pressure due to the oil, $\\rho g h$. Both cylinders are open to the same atmosphere, and the oil density $D$ is the same, but the oil in cylinder X is deeper ($h_{X} > h_{Y}$). Therefore the oil contributes more pressure in cylinder X, so the absolute pressure at the bottom of cylinder X is greater.\n\nPart (b). The oil pressure at the bottom of cylinder X is greater because the oil is deeper, and the bottom area is also greater because $A_{X} > A_{Y}$. Since the downward force is pressure times area, $F_{X} = (Dgh_{X})A_{X}$ is greater than $F_{Y} = (Dgh_{Y})A_{Y}$. Cylinder X also contains a larger volume and mass of oil, confirming the larger force.\n\nPart (c). The absolute pressure at the bottom of cylinder X is the atmospheric pressure plus the oil pressure:\n\n$P_{\\mathrm{bottom}} = P_{\\mathrm{atm}} + Dgh_{X}$\n\nMultiplying by the bottom area gives the total downward force exerted on the bottom:\n\n$F_{\\mathrm{down}} = P_{\\mathrm{bottom}}A_{X} = Dgh_{X}A_{X} + P_{\\mathrm{atm}}A_{X}$\n\nPart (d). At equilibrium the pressures exerted at the bottoms of the two connected cylinders must be equal. Placing the piston on cylinder X adds a downward force that increases the pressure at the bottom of cylinder X, so oil is pushed from cylinder X into cylinder Y to compensate. The oil level in cylinder X falls and the level in cylinder Y rises until the pressures at the two bottoms are equal. Because the same volume change occurs in both cylinders and $A_{Y} < A_{X}$, the relation $A_{X}\\Delta h_{X} = A_{Y}\\Delta h_{Y}$ shows that the oil level in cylinder Y moves a larger distance than the oil level in cylinder X.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "Compare the absolute pressure at the bottom of cylinders X and Y. Justify your answer.",
+          "answer": "$P_{\\mathrm{bottom},X} > P_{\\mathrm{bottom},Y}$.",
+          "solution": "The pressure at the bottom of each cylinder is atmospheric pressure plus the pressure due to the oil, $\\rho g h$. Both cylinders are open to the same atmosphere, and the oil density $D$ is the same, but the oil in cylinder X is deeper ($h_{X} > h_{Y}$). Therefore the oil contributes more pressure in cylinder X, so the absolute pressure at the bottom of cylinder X is greater."
+        },
+        {
+          "label": "b",
+          "prompt": "Is the downward force exerted on the bottom of cylinder X by the oil greater than, less than, or equal to the downward force exerted on the bottom of cylinder Y by the oil? Explicitly indicate if a comparison cannot be made. Justify your answer using physics principles.",
+          "answer": "Greater than; a comparison can be made.",
+          "solution": "The oil pressure at the bottom of cylinder X is greater because the oil is deeper, and the bottom area is also greater because $A_{X} > A_{Y}$. Since the downward force is pressure times area, $F_{X} = (Dgh_{X})A_{X}$ is greater than $F_{Y} = (Dgh_{Y})A_{Y}$. Cylinder X also contains a larger volume and mass of oil, confirming the larger force."
+        },
+        {
+          "label": "c",
+          "prompt": "Determine an expression for the downward force exerted on the bottom of cylinder X in terms of the given quantities and physical constants, as appropriate.",
+          "answer": "$F_{\\mathrm{down}} = Dgh_{X}A_{X} + P_{\\mathrm{atm}}A_{X}$",
+          "solution": "The absolute pressure at the bottom of cylinder X is the atmospheric pressure plus the oil pressure:\n\n$P_{\\mathrm{bottom}} = P_{\\mathrm{atm}} + Dgh_{X}$\n\nMultiplying by the bottom area gives the total downward force exerted on the bottom:\n\n$F_{\\mathrm{down}} = P_{\\mathrm{bottom}}A_{X} = Dgh_{X}A_{X} + P_{\\mathrm{atm}}A_{X}$"
+        },
+        {
+          "label": "d",
+          "prompt": "Cylinders X and Y are then connected by a pipe, as shown above, that is small enough that the amount of oil the pipe contains is negligible. Cylinder X is sealed by a piston of mass $M$ that can move with negligible friction. The system comes to rest with the height of oil in each cylinder at the positions shown, where $h_{X}$ and $h_{Y}$ are the original heights.\n\n\\includegraphics[width=0.53\\linewidth]{media/ap1_u8_80_pq4b.png}\n\nIn a clear, coherent paragraph-length response, use concepts of pressure and forces to explain why the system comes to rest with the oil at the heights shown. Include an explanation of why the displacements of the oil levels from their original heights are different for the two cylinders.",
+          "answer": "Adding the piston increases the pressure at the bottom of cylinder X, so oil flows from X into Y until the bottom pressures are equal; the oil level in Y moves farther than the level in X because cylinder Y has the smaller area.",
+          "solution": "At equilibrium the pressures exerted at the bottoms of the two connected cylinders must be equal. Placing the piston on cylinder X adds a downward force that increases the pressure at the bottom of cylinder X, so oil is pushed from cylinder X into cylinder Y to compensate. The oil level in cylinder X falls and the level in cylinder Y rises until the pressures at the two bottoms are equal. Because the same volume change occurs in both cylinders and $A_{Y} < A_{X}$, the relation $A_{X}\\Delta h_{X} = A_{Y}\\Delta h_{Y}$ shows that the oil level in cylinder Y moves a larger distance than the oil level in cylinder X."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u8_80_pq4.png",
+        "ap1_u8_80_pq4b.png"
+      ]
+    },
+    {
+      "number": 5,
+      "page": 17,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.62\\linewidth]{media/ap1_u8_80_pq5a.png}\n\nThe following information applies to parts A and B.\n\nA group of students are given a cylindrical container half filled with a liquid of unknown density $\\rho$ as shown in Figure 1. The students have access to an additional container with more of the same liquid, meter sticks, and a pressure sensor. They do not have access to a scale.",
+      "images": [
+        {
+          "file": "ap1_u8_80_pq5a.png",
+          "rel": "media/ap1_u8_80_pq5a.png",
+          "width": 0.62
+        },
+        {
+          "file": "ap1_u8_80_pq5b.png",
+          "rel": "media/ap1_u8_80_pq5b.png",
+          "width": 0.61
+        },
+        {
+          "file": "ap1_u8_80_pq5c.png",
+          "rel": "media/ap1_u8_80_pq5c.png",
+          "width": 0.55
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a i). The gauge pressure at a depth $h$ in the liquid is $P = \\rho gh$, so $\\rho = P/(gh)$. Measuring the pressure with the sensor and the corresponding height with a meterstick gives the quantities needed for a linear graph. A graph of $P$ versus $h$ is a straight line whose slope is $\\rho g$.\n\nPart (a ii). Take several pressure readings at the same depth and average them to reduce random error. In addition, add more liquid and repeat the height and pressure measurements for many different heights so that a best-fit line through all the points averages out the remaining variations.\n\nPart (b i). Since $P = \\rho gh$, plotting pressure against the height of the liquid gives a straight line through the origin. The slope of that line is $\\rho g$, which depends directly on the density of the liquid.\n\nPart (b ii). For a graph of pressure versus height the best-fit line has slope $\\rho g$. Measuring the slope and dividing by $g$ therefore gives the density of the liquid, $\\rho = \\frac{\\mathrm{slope}}{g}$. If height were graphed against pressure instead, the slope would be $\\frac{1}{\\rho g}$ and the density would be $\\rho = \\frac{1}{g\\,\\mathrm{slope}}$.\n\nPart (c i). Squaring $v = \\sqrt{2gh}$ gives $v^{2} = 2gh$, so $v^{2}$ is proportional to $h$. Since $v^{2}$ is already plotted on the vertical axis in $\\mathrm{m^{2}/s^{2}}$, the horizontal axis should carry the height $h$ in m, which gives a straight line with slope $2g$.\n\nPart (c ii). Square each measured speed: $v^{2} = 4.84$, $4.00$, $3.24$, $1.96$, and $1.21\\ \\mathrm{m^{2}/s^{2}}$ at $h = 0.25$, $0.20$, $0.15$, $0.10$, and 0.05 m. Choose a horizontal scale that uses most of the grid, for example 0 to 0.25 m with labelled tick marks, and plot the five points $(h, v^{2})$.\n\nPart (c iii). The points lie close to a straight line, so draw the line that best follows their trend. The example line passes near the origin and through the data from about $(0.05\\ \\mathrm{m}, 1.0\\ \\mathrm{m^{2}/s^{2}})$ to $(0.25\\ \\mathrm{m}, 4.9\\ \\mathrm{m^{2}/s^{2}})$.\n\nPart (d). From the example best-fit line, the slope is about\n\n$\\mathrm{slope} = \\frac{5.0 - 0.0}{0.25 - 0.0} \\approx 20\\ \\mathrm{m/s^{2}}$\n\nSince $v^{2} = 2gh$, the slope of the $v^{2}$ versus $h$ graph equals $2g$, so\n\n$g = \\frac{\\mathrm{slope}}{2} = \\frac{20\\ \\mathrm{m/s^{2}}}{2} = 10\\ \\mathrm{m/s^{2}}$",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "",
+          "answer": "",
+          "solution": ""
+        },
+        {
+          "label": "a i",
+          "prompt": "Indicate quantities that could be measured by the students that would allow them to determine the density of the liquid using a linear graph.",
+          "answer": "The pressure $P$ of the liquid and its height (depth) $h$.",
+          "solution": "The gauge pressure at a depth $h$ in the liquid is $P = \\rho gh$, so $\\rho = P/(gh)$. Measuring the pressure with the sensor and the corresponding height with a meterstick gives the quantities needed for a linear graph. A graph of $P$ versus $h$ is a straight line whose slope is $\\rho g$."
+        },
+        {
+          "label": "a ii",
+          "prompt": "Briefly describe a method to reduce experimental uncertainty for the measured quantities.",
+          "answer": "Repeat each measurement several times and take pressure readings at several different liquid heights, using a best-fit line.",
+          "solution": "Take several pressure readings at the same depth and average them to reduce random error. In addition, add more liquid and repeat the height and pressure measurements for many different heights so that a best-fit line through all the points averages out the remaining variations."
+        },
+        {
+          "label": "b",
+          "prompt": "",
+          "answer": "",
+          "solution": ""
+        },
+        {
+          "label": "b i",
+          "prompt": "Indicate what quantities students could graph on the horizontal and vertical axes to create a linear graph that can be used to determine the density of the liquid.",
+          "answer": "Pressure $P$ on the vertical axis and height $h$ on the horizontal axis.",
+          "solution": "Since $P = \\rho gh$, plotting pressure against the height of the liquid gives a straight line through the origin. The slope of that line is $\\rho g$, which depends directly on the density of the liquid."
+        },
+        {
+          "label": "b ii",
+          "prompt": "Briefly describe the relationship between the density of the liquid and a feature of the graph from Part B (i). Your answer may include an equation that relates the density of the liquid and the chosen feature of the graph.",
+          "answer": "The slope of the line equals $\\rho g$, so $\\rho = \\frac{\\mathrm{slope}}{g}$.",
+          "solution": "For a graph of pressure versus height the best-fit line has slope $\\rho g$. Measuring the slope and dividing by $g$ therefore gives the density of the liquid, $\\rho = \\frac{\\mathrm{slope}}{g}$. If height were graphed against pressure instead, the slope would be $\\frac{1}{\\rho g}$ and the density would be $\\rho = \\frac{1}{g\\,\\mathrm{slope}}$."
+        },
+        {
+          "label": "c",
+          "prompt": "\\includegraphics[width=0.61\\linewidth]{media/ap1_u8_80_pq5b.png}\n\nThe students perform another experiment with another cylinder which is filled with water, as shown in Figure 2. The students make a small hole in the side of the cylinder and measure the speed $v$ at which water exits the hole. The students plug the first hole, make another one at a different height, and repeat this procedure. The following table shows height $h$ of each hole relative to the top of the water and the corresponding water speed $v$.\n\nTable 1\n\nHeight $h$ (m): 0.25, 0.20, 0.15, 0.10, 0.05\n\nSpeed $v$ (m/s): 2.20, 2.00, 1.8, 1.4, 1.1\n\nThe students correctly determine that the relationship between $h$ and $v$ is given by $v = \\sqrt{2gh}$. The students want to determine an experimental value for the acceleration due to gravity. The students create a graph with $v^{2}$ plotted on the vertical axis.",
+          "answer": "",
+          "solution": ""
+        },
+        {
+          "label": "c i",
+          "prompt": "Label the horizontal axis of Figure 3 with a measured or calculated quantity. Include units, as appropriate. The graphed quantities should yield a linear graph that can be used to determine the acceleration due to gravity.\n\n\\includegraphics[width=0.55\\linewidth]{media/ap1_u8_80_pq5c.png}",
+          "answer": "Height $h$ in m on the horizontal axis.",
+          "solution": "Squaring $v = \\sqrt{2gh}$ gives $v^{2} = 2gh$, so $v^{2}$ is proportional to $h$. Since $v^{2}$ is already plotted on the vertical axis in $\\mathrm{m^{2}/s^{2}}$, the horizontal axis should carry the height $h$ in m, which gives a straight line with slope $2g$."
+        },
+        {
+          "label": "c ii",
+          "prompt": "On the grid provided in Figure 3, create a graph of the quantities indicated in part C i. Clearly label the horizontal axis with a numerical scale. Plot the corresponding data points on the grid. Table 2 is provided in your booklet for scratch work and will not be scored.",
+          "answer": "A horizontal scale from 0 to 0.25 m with the five points for $v^{2}$ plotted against $h$.",
+          "solution": "Square each measured speed: $v^{2} = 4.84$, $4.00$, $3.24$, $1.96$, and $1.21\\ \\mathrm{m^{2}/s^{2}}$ at $h = 0.25$, $0.20$, $0.15$, $0.10$, and 0.05 m. Choose a horizontal scale that uses most of the grid, for example 0 to 0.25 m with labelled tick marks, and plot the five points $(h, v^{2})$."
+        },
+        {
+          "label": "c iii",
+          "prompt": "Draw a best fit line to the data graphed in part C ii.",
+          "answer": "A straight best-fit line through the plotted points that passes close to the origin.",
+          "solution": "The points lie close to a straight line, so draw the line that best follows their trend. The example line passes near the origin and through the data from about $(0.05\\ \\mathrm{m}, 1.0\\ \\mathrm{m^{2}/s^{2}})$ to $(0.25\\ \\mathrm{m}, 4.9\\ \\mathrm{m^{2}/s^{2}})$."
+        },
+        {
+          "label": "d",
+          "prompt": "Calculate an experimental value for the acceleration due to gravity using the best-fit line that you drew in part C iii.",
+          "answer": "$g \\approx 10\\ \\mathrm{m/s^{2}}$ (accepted range $9\\ \\mathrm{m/s^{2}}$ to $12\\ \\mathrm{m/s^{2}}$)",
+          "solution": "From the example best-fit line, the slope is about\n\n$\\mathrm{slope} = \\frac{5.0 - 0.0}{0.25 - 0.0} \\approx 20\\ \\mathrm{m/s^{2}}$\n\nSince $v^{2} = 2gh$, the slope of the $v^{2}$ versus $h$ graph equals $2g$, so\n\n$g = \\frac{\\mathrm{slope}}{2} = \\frac{20\\ \\mathrm{m/s^{2}}}{2} = 10\\ \\mathrm{m/s^{2}}$"
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u8_80_pq5a.png",
+        "ap1_u8_80_pq5b.png",
+        "ap1_u8_80_pq5c.png"
+      ]
+    },
+    {
+      "number": 6,
+      "page": 24,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.59\\linewidth]{media/ap1_u8_80_pq6.png}\n\nWater flows from left to right through five sections of cylindrical pipe, as shown in the side view above. The radii of sections 1 - 5 are $r_{1}$, $r_{2}$, $r_{3}$, $r_{4}$, and $r_{5}$, respectively. The radii are sized such that $r_{3} < (r_{2} = r_{4}) < (r_{1} = r_{5})$. A small object with the same density as water travels along with the water through the pipes so that the object passes through points A, B, C, D, and E.",
+      "images": [
+        {
+          "file": "ap1_u8_80_pq6.png",
+          "rel": "media/ap1_u8_80_pq6.png",
+          "width": 0.59
+        },
+        {
+          "file": "ap1_u8_80_pq6b.png",
+          "rel": "media/ap1_u8_80_pq6b.png",
+          "width": 0.66
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). The water is incompressible, so the continuity equation $Av = \\text{constant}$ applies. Points B and D are in sections with equal radii $r_{2} = r_{4}$, so their cross-sectional areas and speeds are equal. Point C is in the narrowest section with radius $r_{3}$, so its area is smallest and its speed is greatest, giving $v_{C} > v_{B} = v_{D}$.\n\nPart (b). The object travels with the water at constant speed along the horizontal pipe, so its acceleration is zero and the net force on it is zero. The only forces are the downward gravitational force and the upward buoyant force. Because the object has the same density as water, $\\rho_{w}Vg = \\rho_{\\mathrm{object}}Vg$, so the two forces are equal in magnitude and opposite in direction at both C and D.\n\nPart (c). Point A is in the wider section with radius $r_{1}$, while point B is in the narrower section with radius $r_{2}$. By continuity, the water moves slower at A than at B. Both points are at the same height, so Bernoulli's equation $P + \\frac{1}{2}\\rho v^{2} + \\rho gy = \\text{constant}$ requires that the slower-moving water at A has the greater pressure.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "The speed of the object at locations B, C, and D is $v_{B}$, $v_{C}$, and $v_{D}$, respectively. Rank the speeds $v_{B}$, $v_{C}$, and $v_{D}$ from greatest to least in the spaces indicated below. Use 1 for the greatest speed, 2 for the next greatest speed, and so on. If any of the speeds are the same, use the same number for their ranking.\n\n\\_\\_\\_\\_\\_ $v_{B}$    \\_\\_\\_\\_\\_ $v_{C}$    \\_\\_\\_\\_\\_ $v_{D}$\n\nBriefly justify your reasoning.",
+          "answer": "$v_{B}$: 2, $v_{C}$: 1, $v_{D}$: 2 (so $v_{C} > v_{B} = v_{D}$).",
+          "solution": "The water is incompressible, so the continuity equation $Av = \\text{constant}$ applies. Points B and D are in sections with equal radii $r_{2} = r_{4}$, so their cross-sectional areas and speeds are equal. Point C is in the narrowest section with radius $r_{3}$, so its area is smallest and its speed is greatest, giving $v_{C} > v_{B} = v_{D}$."
+        },
+        {
+          "label": "b",
+          "prompt": "The dots below represent the object when it is located at points C and D. On each dot, draw and label the forces (not components) exerted on the object at the indicated locations. Each force must be represented by a distinct arrow starting on, and pointing away from, the appropriate dot. Note: Draw the relative lengths of all vectors to reflect the relative magnitudes of all the forces.\n\n\\includegraphics[width=0.66\\linewidth]{media/ap1_u8_80_pq6b.png}",
+          "answer": "On each dot, one upward buoyant-force arrow and one downward gravitational-force arrow of equal length; no other forces.",
+          "solution": "The object travels with the water at constant speed along the horizontal pipe, so its acceleration is zero and the net force on it is zero. The only forces are the downward gravitational force and the upward buoyant force. Because the object has the same density as water, $\\rho_{w}Vg = \\rho_{\\mathrm{object}}Vg$, so the two forces are equal in magnitude and opposite in direction at both C and D."
+        },
+        {
+          "label": "c",
+          "prompt": "Is the pressure at point A greater than, less than, or equal to the pressure at point B? Justify your reasoning using physics principles.",
+          "answer": "The pressure at point A is greater than the pressure at point B.",
+          "solution": "Point A is in the wider section with radius $r_{1}$, while point B is in the narrower section with radius $r_{2}$. By continuity, the water moves slower at A than at B. Both points are at the same height, so Bernoulli's equation $P + \\frac{1}{2}\\rho v^{2} + \\rho gy = \\text{constant}$ requires that the slower-moving water at A has the greater pressure."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u8_80_pq6.png",
+        "ap1_u8_80_pq6b.png"
+      ]
+    },
+    {
+      "number": 7,
+      "page": 27,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u8_80_pq7.png}\n\nA group of students design an experiment to investigate the relationship between the density and pressure of a sample of gas at a constant temperature. The gas may or may not be ideal. They will create a graph of density as a function of pressure. They have the following materials and equipment.\n\nA sample of the gas of known mass $M_{g}$ in a sealed, clear, cylindrical container, as shown above, with a movable piston of known mass $m_{p}$\n\nA collection of objects each of known mass $m_{o}$\n\nA meterstick",
+      "images": [
+        {
+          "file": "ap1_u8_80_pq7.png",
+          "rel": "media/ap1_u8_80_pq7.png",
+          "width": 0.26
+        },
+        {
+          "file": "ap1_u8_80_pq7b.png",
+          "rel": "media/ap1_u8_80_pq7b.png",
+          "width": 0.39
+        },
+        {
+          "file": "ap1_u8_80_pq7c.png",
+          "rel": "media/ap1_u8_80_pq7c.png",
+          "width": 0.29
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a i). Place the container in an ice bath so the part below the piston is submerged and the gas stays at a constant temperature. Use the meterstick to measure the radius $r$ (or diameter) of the piston and, for each trial, the height $h$ of the piston above the bottom of the container. For eight different objects of known mass placed one at a time on the piston, record the number $N$ of objects and the resulting piston height $h$; using many objects gives more than two data points and reduces uncertainty.\n\nPart (a ii). The pressure of the gas supports atmospheric pressure, the weight of the piston, and the weight of the $N$ objects placed on the piston. Dividing that total weight by the piston area $A = \\pi r^{2}$ gives the pressure it adds to the atmosphere:\n\n$P_{\\mathrm{tot}} = P_{\\mathrm{atm}} + \\frac{(m_{p} + Nm_{o})g}{A} = P_{\\mathrm{atm}} + \\frac{(m_{p} + Nm_{o})g}{\\pi r^{2}}$\n\nHere $N$ is the number of objects on the piston and $r$ is the measured radius of the piston.\n\nPart (a iii). The gas fills the cylindrical volume under the piston, $V = \\pi r^{2}h$, where $h$ is the measured piston height. The mass of the gas $M_{g}$ is known and constant, so its density is\n\n$\\rho = \\frac{M_{g}}{V} = \\frac{M_{g}}{\\pi r^{2}h}$.\n\nPart (a iv). For an ideal gas at constant temperature, the ideal gas law (Boyle's law) gives $P \\propto 1/V$. Since the mass of the gas is constant, $\\rho \\propto 1/V$, so pressure is directly proportional to density. An ideal gas would therefore produce a straight line through the origin on a density-versus-pressure graph. The given data curve downward and are not linear, so the gas is not ideal.\n\nPart (b). In a fluid, pressure increases with depth according to $P = P_{\\mathrm{atm}} + \\rho_{w}gd$. Submerging the balloon deeper therefore lets the water apply a series of different, controllable pressures to the gas. Each pressure change compresses the balloon, reducing the volume of the gas and increasing its density, so the density can be measured over a range of pressures to test the density-pressure relationship.\n\nPart (c). With the balloon at rest, the net force is zero. The upward buoyant force is $F_{B} = \\rho_{w}V_{b}g$. The downward forces are the weight of the balloon, $m_{b}g$, the weight of the gas, $\\rho_{g}V_{b}g$, and the downward force $F_{\\mathrm{student}}$ exerted by the student:\n\n$\\sum F = 0 = F_{B} - W_{\\mathrm{balloon}} - W_{\\mathrm{gas}} - F_{\\mathrm{student}}$\n\n$F_{\\mathrm{student}} = \\rho_{w}V_{b}g - (\\rho_{g}V_{b}g + m_{b}g)$",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "",
+          "answer": "",
+          "solution": ""
+        },
+        {
+          "label": "a i",
+          "prompt": "Describe the measurements the students should take and a procedure they could use to collect the data needed to create the graph. Specifically indicate how the students could keep the temperature constant. Include enough detail that another student could follow the procedure and obtain similar data.",
+          "answer": "Keep the container in an ice bath, measure the piston radius $r$, and for eight different numbers of known objects on the piston measure the piston height $h$.",
+          "solution": "Place the container in an ice bath so the part below the piston is submerged and the gas stays at a constant temperature. Use the meterstick to measure the radius $r$ (or diameter) of the piston and, for each trial, the height $h$ of the piston above the bottom of the container. For eight different objects of known mass placed one at a time on the piston, record the number $N$ of objects and the resulting piston height $h$; using many objects gives more than two data points and reduces uncertainty."
+        },
+        {
+          "label": "a ii",
+          "prompt": "Determine an expression for the absolute pressure of the gas in terms of measured quantities, given quantities, and physical constants, as appropriate. Define any symbols used that are not already defined.",
+          "answer": "$P_{\\mathrm{tot}} = P_{\\mathrm{atm}} + \\frac{(m_{p} + Nm_{o})g}{\\pi r^{2}}$",
+          "solution": "The pressure of the gas supports atmospheric pressure, the weight of the piston, and the weight of the $N$ objects placed on the piston. Dividing that total weight by the piston area $A = \\pi r^{2}$ gives the pressure it adds to the atmosphere:\n\n$P_{\\mathrm{tot}} = P_{\\mathrm{atm}} + \\frac{(m_{p} + Nm_{o})g}{A} = P_{\\mathrm{atm}} + \\frac{(m_{p} + Nm_{o})g}{\\pi r^{2}}$\n\nHere $N$ is the number of objects on the piston and $r$ is the measured radius of the piston."
+        },
+        {
+          "label": "a iii",
+          "prompt": "Determine an expression for the density of the gas in terms of measured quantities, given quantities, and physical constants, as appropriate. Define any symbols used that are not already defined.",
+          "answer": "$\\rho = \\frac{M_{g}}{V} = \\frac{M_{g}}{\\pi r^{2}h}$",
+          "solution": "The gas fills the cylindrical volume under the piston, $V = \\pi r^{2}h$, where $h$ is the measured piston height. The mass of the gas $M_{g}$ is known and constant, so its density is\n\n$\\rho = \\frac{M_{g}}{V} = \\frac{M_{g}}{\\pi r^{2}h}$."
+        },
+        {
+          "label": "a iv",
+          "prompt": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u8_80_pq7b.png}\n\nThe graph above represents the students' data. Does the data indicate that the gas is ideal? Describe the application of physics principles in an analysis of the graph that can be used to arrive at your answer.",
+          "answer": "No; the density-versus-pressure graph is not linear, whereas an ideal gas at constant temperature would give a straight line through the origin.",
+          "solution": "For an ideal gas at constant temperature, the ideal gas law (Boyle's law) gives $P \\propto 1/V$. Since the mass of the gas is constant, $\\rho \\propto 1/V$, so pressure is directly proportional to density. An ideal gas would therefore produce a straight line through the origin on a density-versus-pressure graph. The given data curve downward and are not linear, so the gas is not ideal."
+        },
+        {
+          "label": "b",
+          "prompt": "Why could submerging the balloon to increasing depths be useful for determining the relationship between the density and pressure of the gas?",
+          "answer": "Increasing depth increases the water pressure on the balloon, which compresses the gas and changes both its volume and density.",
+          "solution": "In a fluid, pressure increases with depth according to $P = P_{\\mathrm{atm}} + \\rho_{w}gd$. Submerging the balloon deeper therefore lets the water apply a series of different, controllable pressures to the gas. Each pressure change compresses the balloon, reducing the volume of the gas and increasing its density, so the density can be measured over a range of pressures to test the density-pressure relationship."
+        },
+        {
+          "label": "c",
+          "prompt": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u8_80_pq7c.png}\n\nThe balloon is kept underwater in the deep pool by a student pushing down on the balloon, as shown above. Let $V_{b}$ represent the volume of the inflated balloon, $m_{b}$ represent the mass of just the balloon (not including the mass of the gas), $\\rho_{g}$ represent the density of the gas in the balloon, and $\\rho_{w}$ represent the density of the water. Derive an expression for the force the student must exert to hold the balloon at rest under the water, in terms of the quantities given in this part and physical constants, as appropriate.",
+          "answer": "$F_{\\mathrm{student}} = \\rho_{w}V_{b}g - \\rho_{g}V_{b}g - m_{b}g = (\\rho_{w} - \\rho_{g})V_{b}g - m_{b}g$ downward",
+          "solution": "With the balloon at rest, the net force is zero. The upward buoyant force is $F_{B} = \\rho_{w}V_{b}g$. The downward forces are the weight of the balloon, $m_{b}g$, the weight of the gas, $\\rho_{g}V_{b}g$, and the downward force $F_{\\mathrm{student}}$ exerted by the student:\n\n$\\sum F = 0 = F_{B} - W_{\\mathrm{balloon}} - W_{\\mathrm{gas}} - F_{\\mathrm{student}}$\n\n$F_{\\mathrm{student}} = \\rho_{w}V_{b}g - (\\rho_{g}V_{b}g + m_{b}g)$"
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u8_80_pq7.png",
+        "ap1_u8_80_pq7b.png",
+        "ap1_u8_80_pq7c.png"
+      ]
+    },
+    {
+      "number": 8,
+      "page": 31,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u8_80_pq8.png}\n\nOil is flowing through a long pipe and completely fills the pipe. The oil moves up with constant speed in the uniform, vertical section of pipe shown above. The upward and downward forces on the ends of the shaded volume of oil from the oil on either side are $F_{\\mathrm{up}}$ and $F_{\\mathrm{down}}$, respectively, and the gravitational force on this volume is $mg$. The forces are not drawn to scale.",
+      "images": [
+        {
+          "file": "ap1_u8_80_pq8.png",
+          "rel": "media/ap1_u8_80_pq8.png",
+          "width": 0.36
+        },
+        {
+          "file": "ap1_u8_80_pq8b.png",
+          "rel": "media/ap1_u8_80_pq8b.png",
+          "width": 0.7
+        },
+        {
+          "file": "ap1_u8_80_pq8c.png",
+          "rel": "media/ap1_u8_80_pq8c.png",
+          "width": 0.7
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). The shaded volume of oil moves upward at constant speed, so its acceleration is zero and the net force on it must be zero. The upward force $F_{\\mathrm{up}}$ balances the two downward forces, the downward force from the oil above $F_{\\mathrm{down}}$ and the gravitational force $mg$, so $F_{\\mathrm{up}} = F_{\\mathrm{down}} + mg$.\n\nPart (b). The equation shows that $F_{\\mathrm{up}}$ is greater than $F_{\\mathrm{down}}$, since it must also support the weight $mg$. Pressure is force divided by area, and the top and bottom faces of the shaded cylinder have the same area, so the greater upward force means the pressure below the shaded volume is greater than the pressure above it.\n\nPart (c). Each section of pipe has volume equal to cross-sectional area times length, so the two equal volumes satisfy $A_{L}x_{L} = A_{R}x_{R}$. The oil moves through both sections in the same time interval $t$, so the speeds are $v_{L} = x_{L}/t$ and $v_{R} = x_{R}/t$. Substituting $x_{L} = v_{L}t$ and $x_{R} = v_{R}t$ gives $A_{L}v_{L} = A_{R}v_{R}$. The wider section has the larger area, so its oil speed must be smaller.\n\nPart (d). The oil moves from the higher left section to the lower right section, so its height decreases and its gravitational potential energy decreases; this change is given by term $T_{1} = \\rho g(y_{R} - y_{L})$. Since $v_{R} < v_{L}$, the speed decreases and the kinetic energy also decreases, which is term $T_{2} = \\frac{1}{2}\\rho(v_{R}^{2} - v_{L}^{2})$. The sum of these two energy changes is negative, so negative work must be done on the volume of oil. Term $T_{3} = (P_{L} - P_{R})$ represents the work done on the oil due to the pressure difference between the two sections.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "Write an equation that relates the forces based on the motion of the shaded volume of oil. Justify your answer.",
+          "answer": "$F_{\\mathrm{down}} + mg = F_{\\mathrm{up}}$.",
+          "solution": "The shaded volume of oil moves upward at constant speed, so its acceleration is zero and the net force on it must be zero. The upward force $F_{\\mathrm{up}}$ balances the two downward forces, the downward force from the oil above $F_{\\mathrm{down}}$ and the gravitational force $mg$, so $F_{\\mathrm{up}} = F_{\\mathrm{down}} + mg$."
+        },
+        {
+          "label": "b",
+          "prompt": "Indicate how your equation leads to a conclusion about the relationship between the pressures of the oil above and below the shaded volume.",
+          "answer": "The pressure below the shaded volume is greater than the pressure above it.",
+          "solution": "The equation shows that $F_{\\mathrm{up}}$ is greater than $F_{\\mathrm{down}}$, since it must also support the weight $mg$. Pressure is force divided by area, and the top and bottom faces of the shaded cylinder have the same area, so the greater upward force means the pressure below the shaded volume is greater than the pressure above it."
+        },
+        {
+          "label": "c",
+          "prompt": "Oil is pumped through a different section of the pipe, which is shown below. The left horizontal section of pipe has cross-sectional area $A_{L}$, is at height $y_{L}$, and the oil has speed $v_{L}$. The right horizontal section of pipe has cross-sectional area $A_{R}$, is at height $y_{R}$, and the oil has speed $v_{R}$, where $v_{R} < v_{L}$. The pressure of the oil to the left of the shaded volume is $P_{L}$, and the pressure of the oil to the right of the shaded volume is $P_{R}$.\n\n\\includegraphics[width=0.70\\linewidth]{media/ap1_u8_80_pq8b.png}\n\nAt some later time, the shaded volume of oil has moved to the right as shown in the figure below. The oil has moved out of a section of length $x_{L}$ on the left, and moved into a section of length $x_{R}$ on the right.\n\n\\includegraphics[width=0.70\\linewidth]{media/ap1_u8_80_pq8c.png}\n\nUse the fact that the volumes of the sections labeled by $x_{L}$ and $x_{R}$ are the same to explain why the speed of the oil is less in the wider section of pipe.",
+          "answer": "The volume $A_{L}x_{L}$ equals $A_{R}x_{R}$; the oil travels each length in the same time, so the wider section with the larger area has the smaller speed.",
+          "solution": "Each section of pipe has volume equal to cross-sectional area times length, so the two equal volumes satisfy $A_{L}x_{L} = A_{R}x_{R}$. The oil moves through both sections in the same time interval $t$, so the speeds are $v_{L} = x_{L}/t$ and $v_{R} = x_{R}/t$. Substituting $x_{L} = v_{L}t$ and $x_{R} = v_{R}t$ gives $A_{L}v_{L} = A_{R}v_{R}$. The wider section has the larger area, so its oil speed must be smaller."
+        },
+        {
+          "label": "d",
+          "prompt": "Bernoulli's equation for this situation can be written as shown below, where each term can be represented and referred to by its term number: T1, T2, and T3.\n\n$\\underbrace{\\rho g(y_{R} - y_{L})}_{T_{1}} + \\underbrace{\\frac{1}{2}\\rho(v_{R}^{2} - v_{L}^{2})}_{T_{2}} = \\underbrace{(P_{L} - P_{R})}_{T_{3}}$\n\nIn a clear, coherent paragraph-length response, describe the changes in energy of the volume of oil resulting from the changes of the section of pipe the volume of oil occupies. Describe how the energy changes relate to the work done on the oil. Indicate how Bernoulli's equation accounts for the changes in the energy and the work done on the oil. Refer to each term (T1, T2, and T3) in your description.",
+          "answer": "Both gravitational potential energy and kinetic energy decrease, so negative work is done on the oil; term $T_{1}$ is the potential-energy change, $T_{2}$ is the kinetic-energy change, and $T_{3}$ is the work due to the pressure difference.",
+          "solution": "The oil moves from the higher left section to the lower right section, so its height decreases and its gravitational potential energy decreases; this change is given by term $T_{1} = \\rho g(y_{R} - y_{L})$. Since $v_{R} < v_{L}$, the speed decreases and the kinetic energy also decreases, which is term $T_{2} = \\frac{1}{2}\\rho(v_{R}^{2} - v_{L}^{2})$. The sum of these two energy changes is negative, so negative work must be done on the volume of oil. Term $T_{3} = (P_{L} - P_{R})$ represents the work done on the oil due to the pressure difference between the two sections."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u8_80_pq8.png",
+        "ap1_u8_80_pq8b.png",
+        "ap1_u8_80_pq8c.png"
+      ]
+    },
+    {
+      "number": 9,
+      "page": 35,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.59\\linewidth]{media/ap1_u8_80_pq9.png}\n\nOil is flowing through a long pipe and completely fills the pipe. The oil moves up and to the right with constant speed in the uniform section of pipe shown above. The force on the bottom and top ends of the shaded volume of oil are $F_{b}$ and $F_{t}$, respectively. The component of the gravitational force exerted on the shaded volume of oil parallel to the pipe is $F_{g,p}$. The forces are not drawn to scale.",
+      "images": [
+        {
+          "file": "ap1_u8_80_pq9.png",
+          "rel": "media/ap1_u8_80_pq9.png",
+          "width": 0.59
+        },
+        {
+          "file": "ap1_u8_80_pq9b.png",
+          "rel": "media/ap1_u8_80_pq9b.png",
+          "width": 0.7
+        },
+        {
+          "file": "ap1_u8_80_pq9c.png",
+          "rel": "media/ap1_u8_80_pq9c.png",
+          "width": 0.7
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). The shaded volume of oil moves up the pipe at constant speed, so its acceleration is zero and the net force along the pipe must be zero. The force $F_{b}$ from the oil below pushes in the direction of motion and balances the opposing force $F_{t}$ from the oil above plus the component of gravity along the pipe $F_{g,p}$, so $F_{b} = F_{t} + F_{g,p}$.\n\nPart (b). The equation shows that $F_{b}$ is greater than $F_{t}$ because it must balance both $F_{t}$ and the gravity component $F_{g,p}$. Pressure is force divided by area, and the bottom and top faces of the shaded volume have the same cross-sectional area, so the pressure on the bottom side is greater than the pressure on the top side.\n\nPart (c). The oil is incompressible, so the same mass of oil occupies equal volumes in the two sections; equating the volumes gives $A_{1}x_{1} = A_{2}x_{2}$. In the same time interval $t$ the oil travels $x_{1} = v_{1}t$ and $x_{2} = v_{2}t$, so $A_{1}v_{1} = A_{2}v_{2}$. When the cross-sectional area decreases from $A_{1}$ to $A_{2}$, the speed must increase to keep the volume flow rate constant, so $v_{2} > v_{1}$ in the narrower section.\n\nPart (d). The oil moves to a higher section of pipe, so its height increases and its gravitational potential energy increases; this change is given by term $T_{2} = \\rho g(y_{2} - y_{1})$. The oil also enters a narrower section and speeds up, so its kinetic energy increases, which is term $T_{3} = \\frac{1}{2}\\rho(v_{2}^{2} - v_{1}^{2})$. The total energy increases, so positive work must be done on the volume of oil. Term $T_{1} = (P_{1} - P_{2})$ represents the work done on the oil due to the pressure difference between the two sides.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "Write an equation that relates the forces based on the motion of the shaded volume of oil. Justify your answer.",
+          "answer": "$F_{t} + F_{g,p} = F_{b}$.",
+          "solution": "The shaded volume of oil moves up the pipe at constant speed, so its acceleration is zero and the net force along the pipe must be zero. The force $F_{b}$ from the oil below pushes in the direction of motion and balances the opposing force $F_{t}$ from the oil above plus the component of gravity along the pipe $F_{g,p}$, so $F_{b} = F_{t} + F_{g,p}$."
+        },
+        {
+          "label": "b",
+          "prompt": "Indicate how your equation leads to a conclusion about the relationship between the pressures of the oil on either side of the shaded volume.",
+          "answer": "The pressure on the bottom side of the shaded volume is greater than the pressure on the top side.",
+          "solution": "The equation shows that $F_{b}$ is greater than $F_{t}$ because it must balance both $F_{t}$ and the gravity component $F_{g,p}$. Pressure is force divided by area, and the bottom and top faces of the shaded volume have the same cross-sectional area, so the pressure on the bottom side is greater than the pressure on the top side."
+        },
+        {
+          "label": "c",
+          "prompt": "Oil is pumped through a different section of the pipe, which is shown below. The left horizontal section of pipe has cross-sectional area $A_{1}$, is at height $y_{1}$, and the oil has speed $v_{1}$. The right horizontal section of pipe has cross-sectional area $A_{2}$, is at height $y_{2}$, and the oil has speed $v_{2}$, where $v_{2} > v_{1}$. The oil to the left of the shaded volume has a pressure $P_{1}$, and the oil to the right of the shaded volume has a pressure $P_{2}$.\n\n\\includegraphics[width=0.70\\linewidth]{media/ap1_u8_80_pq9b.png}\n\nAt some later time, the shaded volume of oil has moved to the right as shown in the figure below. The oil has moved out of a section of length $x_{1}$ on the left, and moved into a section of length $x_{2}$ on the right.\n\n\\includegraphics[width=0.70\\linewidth]{media/ap1_u8_80_pq9c.png}\n\nIndicate what property of the moving oil is conserved as it moves from a section of pipe with a larger cross-sectional area to a section of pipe with a smaller cross-sectional area, and how this conservation principle can be used to explain why the speed of the oil is greater in the narrower section of pipe.",
+          "answer": "The mass (or mass flow rate) of the oil is conserved, or equivalently the volumes in the two sections are the same; $A_{1}v_{1} = A_{2}v_{2}$ shows that the narrower section has the greater speed.",
+          "solution": "The oil is incompressible, so the same mass of oil occupies equal volumes in the two sections; equating the volumes gives $A_{1}x_{1} = A_{2}x_{2}$. In the same time interval $t$ the oil travels $x_{1} = v_{1}t$ and $x_{2} = v_{2}t$, so $A_{1}v_{1} = A_{2}v_{2}$. When the cross-sectional area decreases from $A_{1}$ to $A_{2}$, the speed must increase to keep the volume flow rate constant, so $v_{2} > v_{1}$ in the narrower section."
+        },
+        {
+          "label": "d",
+          "prompt": "Bernoulli's equation for this situation can be written as shown below, where each term can be represented and referred to by its term number: T1, T2, and T3.\n\n$\\underbrace{(P_{1} - P_{2})}_{T_{1}} = \\underbrace{\\rho g(y_{2} - y_{1})}_{T_{2}} + \\underbrace{\\frac{1}{2}\\rho(v_{2}^{2} - v_{1}^{2})}_{T_{3}}$\n\nIn a clear, coherent paragraph-length response, describe the changes in energy of the volume of oil resulting from the changes of the section of pipe the volume of oil occupies. Describe how the energy changes relate to the work done on the oil. Indicate how Bernoulli's equation accounts for the changes in the energy and the work done on the oil, referring to each term (T1, T2, and T3) in your description.",
+          "answer": "Gravitational potential energy and kinetic energy both increase, so positive work is done on the oil; term $T_{2}$ is the potential-energy change, $T_{3}$ is the kinetic-energy change, and $T_{1}$ is the work due to the pressure difference.",
+          "solution": "The oil moves to a higher section of pipe, so its height increases and its gravitational potential energy increases; this change is given by term $T_{2} = \\rho g(y_{2} - y_{1})$. The oil also enters a narrower section and speeds up, so its kinetic energy increases, which is term $T_{3} = \\frac{1}{2}\\rho(v_{2}^{2} - v_{1}^{2})$. The total energy increases, so positive work must be done on the volume of oil. Term $T_{1} = (P_{1} - P_{2})$ represents the work done on the oil due to the pressure difference between the two sides."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u8_80_pq9.png",
+        "ap1_u8_80_pq9b.png",
+        "ap1_u8_80_pq9c.png"
+      ]
+    },
+    {
+      "number": 10,
+      "page": 39,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u8_80_pq10.png}\n\nThe figure on the left shows a rectangular raft with volume $V_{R}$, density $D_{R}$, mass $M_{R}$, and whose largest face has surface area $A$. The raft floats on the surface of water of density $D_{W}$. Initially, a height $h$ of the raft is above the water, as shown on the right.",
+      "images": [
+        {
+          "file": "ap1_u8_80_pq10.png",
+          "rel": "media/ap1_u8_80_pq10.png",
+          "width": 0.56
+        },
+        {
+          "file": "ap1_u8_80_pq10b.png",
+          "rel": "media/ap1_u8_80_pq10b.png",
+          "width": 0.38
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). The new raft has more mass in the same volume, so its density $D_{R}$ is greater. The fraction of the raft that is submerged is $D_{R}/D_{W}$, so a denser raft must be more submerged. Equivalently, the greater weight requires a greater buoyant force and thus a greater displaced volume of water. With the same dimensions, more of the raft is below the surface, so less is above it and $h_{\\mathrm{new}} < h$.\n\nPart (b). The term $V_{R}/A$ is the total height of the raft, and it stays the same because the physical dimensions do not change. The new raft has a larger mass in the same volume, so $D_{R}$ and the ratio $D_{R}/D_{W}$ increase. That makes the term in parentheses smaller, so the equation gives a smaller $h_{\\mathrm{new}}$, in agreement with part (a).\n\nPart (c). When $D_{R} > D_{W}$, the ratio $D_{R}/D_{W}$ is greater than 1, so the factor $1 - D_{R}/D_{W}$ is negative. The equation then gives a negative $h_{\\mathrm{new}}$. A negative height above the water means that the top of the raft lies below the surface, so the raft is completely submerged.\n\nPart (d). The forces on the raft are its weight $M_{R}g$ downward, the spring force $F_{\\mathrm{spring}}$ downward (the spring holds the raft more submerged than it would float freely), and the buoyant force $F_{B}$ upward. Since the raft is in equilibrium, the net force is zero: $F_{B} - M_{R}g - F_{\\mathrm{spring}} = 0$, so the upward buoyant force equals the sum of the two downward forces.\n\nPart (e). Adding water raises the water level and increases the volume of the raft that is submerged, so the upward buoyant force increases. To keep the raft in equilibrium, the downward spring force must increase to balance the larger buoyant force. A larger spring force requires the spring to stretch more, so the amount of stretch increases.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "A new raft that has greater mass but the same physical dimensions replaces the original raft in the water. The new raft floats and has a height $h_{\\mathrm{new}}$ above the water. Indicate whether the value of $h_{\\mathrm{new}}$ above the water would be greater than, less than, or equal to the initial height $h$. Explain your reasoning using physics principles.",
+          "answer": "$h_{\\mathrm{new}} < h$; less than.",
+          "solution": "The new raft has more mass in the same volume, so its density $D_{R}$ is greater. The fraction of the raft that is submerged is $D_{R}/D_{W}$, so a denser raft must be more submerged. Equivalently, the greater weight requires a greater buoyant force and thus a greater displaced volume of water. With the same dimensions, more of the raft is below the surface, so less is above it and $h_{\\mathrm{new}} < h$."
+        },
+        {
+          "label": "b",
+          "prompt": "Students write the equation $h_{\\mathrm{new}} = \\frac{V_{R}}{A}\\left(1 - \\frac{D_{R}}{D_{W}}\\right)$ for the height of the new raft above the water. Whether or not this equation is correct, does it support your answer to part (a)? Explain your reasoning.",
+          "answer": "Yes, the equation supports the answer $h_{\\mathrm{new}} < h$.",
+          "solution": "The term $V_{R}/A$ is the total height of the raft, and it stays the same because the physical dimensions do not change. The new raft has a larger mass in the same volume, so $D_{R}$ and the ratio $D_{R}/D_{W}$ increase. That makes the term in parentheses smaller, so the equation gives a smaller $h_{\\mathrm{new}}$, in agreement with part (a)."
+        },
+        {
+          "label": "c",
+          "prompt": "How does the equation in part (b) show that if $D_{R} > D_{W}$ the raft will be completely submerged in the water?",
+          "answer": "If $D_{R} > D_{W}$ the density ratio exceeds 1, the parentheses are negative, and $h_{\\mathrm{new}}$ is negative, meaning the top of the raft is below the water surface.",
+          "solution": "When $D_{R} > D_{W}$, the ratio $D_{R}/D_{W}$ is greater than 1, so the factor $1 - D_{R}/D_{W}$ is negative. The equation then gives a negative $h_{\\mathrm{new}}$. A negative height above the water means that the top of the raft lies below the surface, so the raft is completely submerged."
+        },
+        {
+          "label": "d",
+          "prompt": "A spring is now used to attach the original raft to the bottom of the pool it is floating in, as shown in the figure above. The spring holds the raft such that a height $h_{s}$ of the raft is above the water where $h_{s} < h$.\n\n\\includegraphics[width=0.38\\linewidth]{media/ap1_u8_80_pq10b.png}\n\nList the forces exerted on the raft that keep it in equilibrium. Describe how the forces are related using Newton's second law in a way that addresses the magnitude and direction of the forces.",
+          "answer": "Weight downward, spring force downward, and buoyant force upward; the buoyant force equals the sum of the weight and the spring force, $F_{B} = M_{R}g + F_{\\mathrm{spring}}$.",
+          "solution": "The forces on the raft are its weight $M_{R}g$ downward, the spring force $F_{\\mathrm{spring}}$ downward (the spring holds the raft more submerged than it would float freely), and the buoyant force $F_{B}$ upward. Since the raft is in equilibrium, the net force is zero: $F_{B} - M_{R}g - F_{\\mathrm{spring}} = 0$, so the upward buoyant force equals the sum of the two downward forces."
+        },
+        {
+          "label": "e",
+          "prompt": "Additional water is added to the pool. Indicate whether the amount that the spring is stretched increases, decreases, or remains the same. Explain your reasoning in terms of forces.",
+          "answer": "The stretch of the spring increases.",
+          "solution": "Adding water raises the water level and increases the volume of the raft that is submerged, so the upward buoyant force increases. To keep the raft in equilibrium, the downward spring force must increase to balance the larger buoyant force. A larger spring force requires the spring to stretch more, so the amount of stretch increases."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u8_80_pq10.png",
+        "ap1_u8_80_pq10b.png"
+      ]
+    },
+    {
+      "number": 11,
+      "page": 43,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u8_80_pq11.png}\n\nThe figure on the left shows a rectangular raft with volume $V_{R}$, density $D_{R}$, and mass $M_{R}$. The height of the raft is $H$ and the top face of the raft has surface area $A$. The raft floats on the surface of water of density $D_{W}$. Initially, a height $h$ of the raft is above the water, as shown on the right.",
+      "images": [
+        {
+          "file": "ap1_u8_80_pq11.png",
+          "rel": "media/ap1_u8_80_pq11.png",
+          "width": 0.56
+        },
+        {
+          "file": "ap1_u8_80_pq11b.png",
+          "rel": "media/ap1_u8_80_pq11b.png",
+          "width": 0.23
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). The fraction of the raft that is submerged depends on the ratio of the raft's density to the water's density, $D_{R}/D_{W}$, which does not change when the height increases at the same density. The larger raft therefore has the same fraction submerged, but it has a greater total height. The unsubmerged fraction of the greater height is larger, so $h_{\\mathrm{new}} > h$.\n\nPart (b). The quantity $V_{R}/A$ equals the height of the raft, and it increases for the new, taller raft. The density of the raft and the density ratio $D_{R}/D_{W}$ do not change, so the term in parentheses stays the same. The equation therefore gives a larger $h_{\\mathrm{new}}$, which agrees with part (a).\n\nPart (c). For the top face to be above the water, $h_{\\mathrm{new}}$ must be positive (or at least zero). In the equation, $V_{R}/A$ is positive, so the factor $1 - D_{R}/D_{W}$ must be positive (or zero). That requires the density ratio $D_{R}/D_{W}$ to be less than (or equal to) 1, or $D_{R} < D_{W}$ (or equal).\n\nPart (d). The forces on the raft are its weight $M_{R}g$ downward, the normal force $N$ from the block downward, the tension $T$ in the string pulling downward, and the buoyant force $F_{B}$ upward. The raft is in equilibrium, so Newton's second law gives\n\n$F_{B} - M_{R}g - N - T = 0$,\n\nmeaning the upward buoyant force equals the sum of the three downward forces.\n\nPart (e). Removing the block eliminates the downward normal force that the block exerted on the raft. Because the raft is still just submerged, the volume of water displaced and the buoyant force do not change. The downward tension in the string must therefore increase to make up for the lost normal force and keep the net force on the raft zero.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "A new raft that has a larger height $H_{\\mathrm{new}}$ but the same density replaces the original raft in the water. The new raft floats and has a height $h_{\\mathrm{new}}$ above the water. Indicate whether the value of $h_{\\mathrm{new}}$ above the water would be greater than, less than, or equal to the initial height $h$. Explain your reasoning using physics principles.",
+          "answer": "$h_{\\mathrm{new}} > h$; greater than.",
+          "solution": "The fraction of the raft that is submerged depends on the ratio of the raft's density to the water's density, $D_{R}/D_{W}$, which does not change when the height increases at the same density. The larger raft therefore has the same fraction submerged, but it has a greater total height. The unsubmerged fraction of the greater height is larger, so $h_{\\mathrm{new}} > h$."
+        },
+        {
+          "label": "b",
+          "prompt": "Students write the equation $h_{\\mathrm{new}} = \\frac{V_{R}}{A}\\left(1 - \\frac{D_{R}}{D_{W}}\\right)$ for the height of the new raft above the water. Whether or not this equation is correct, does it support your answer to part (a)? Explain your reasoning.",
+          "answer": "Yes, the equation supports the answer $h_{\\mathrm{new}} > h$.",
+          "solution": "The quantity $V_{R}/A$ equals the height of the raft, and it increases for the new, taller raft. The density of the raft and the density ratio $D_{R}/D_{W}$ do not change, so the term in parentheses stays the same. The equation therefore gives a larger $h_{\\mathrm{new}}$, which agrees with part (a)."
+        },
+        {
+          "label": "c",
+          "prompt": "What relationship between the densities in the equation in part (b) is required for the raft to float such that the top face is above the surface of the water? Explain your reasoning.",
+          "answer": "$D_{R} < D_{W}$ (or $D_{R} \\le D_{W}$); the density of the raft must be less than or equal to the density of the water.",
+          "solution": "For the top face to be above the water, $h_{\\mathrm{new}}$ must be positive (or at least zero). In the equation, $V_{R}/A$ is positive, so the factor $1 - D_{R}/D_{W}$ must be positive (or zero). That requires the density ratio $D_{R}/D_{W}$ to be less than (or equal to) 1, or $D_{R} < D_{W}$ (or equal)."
+        },
+        {
+          "label": "d",
+          "prompt": "A string now attaches the original raft to the bottom of the pool of water and there is a block on top of the raft. There is a non-zero tension in the string. The raft is just submerged, as shown in the figure above.\n\n\\includegraphics[width=0.23\\linewidth]{media/ap1_u8_80_pq11b.png}\n\nList the forces exerted on the raft that keep it in equilibrium. Describe how the forces are related using Newton's second law in a way that addresses the magnitude and direction of the forces.",
+          "answer": "Weight of the raft, normal force of the block, and tension in the string all act downward, and the buoyant force acts upward; $F_{B} = M_{R}g + N + T$.",
+          "solution": "The forces on the raft are its weight $M_{R}g$ downward, the normal force $N$ from the block downward, the tension $T$ in the string pulling downward, and the buoyant force $F_{B}$ upward. The raft is in equilibrium, so Newton's second law gives\n\n$F_{B} - M_{R}g - N - T = 0$,\n\nmeaning the upward buoyant force equals the sum of the three downward forces."
+        },
+        {
+          "label": "e",
+          "prompt": "The block is now removed. Indicate whether the tension in the string increases, decreases, or remains the same. Explain your reasoning.",
+          "answer": "The tension increases.",
+          "solution": "Removing the block eliminates the downward normal force that the block exerted on the raft. Because the raft is still just submerged, the volume of water displaced and the buoyant force do not change. The downward tension in the string must therefore increase to make up for the lost normal force and keep the net force on the raft zero."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u8_80_pq11.png",
+        "ap1_u8_80_pq11b.png"
+      ]
+    },
+    {
+      "number": 12,
+      "page": 47,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=1.00\\linewidth]{media/ap1_u8_80_pq12.png}\n\nA beaker weighing 2.0 N is filled with $5.0 \\times 10^{-3}\\ \\mathrm{m^{3}}$ of water. A rubber ball weighing 3.0 N is held entirely underwater by a massless string attached to the bottom of the beaker, as represented in the figure above. The tension in the string is 4.0 N. The water fills the beaker to a depth of 0.20 m. Water has a density of $1000\\ \\mathrm{kg/m^{3}}$. The effects of atmospheric pressure may be neglected.",
+      "images": [
+        {
+          "file": "ap1_u8_80_pq12.png",
+          "rel": "media/ap1_u8_80_pq12.png",
+          "width": 1.0
+        },
+        {
+          "file": "ap1_u8_80_pq12b.png",
+          "rel": "media/ap1_u8_80_pq12b.png",
+          "width": 0.06
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). The total weight is the sum of the weights of the beaker, ball, and water. The mass of the water is $m = \\rho V$, so\n\n$W_{\\mathrm{water}} = \\rho_{\\mathrm{water}}V_{\\mathrm{water}}g = (1000\\ \\mathrm{kg/m^{3}})(5.0 \\times 10^{-3}\\ \\mathrm{m^{3}})(9.8\\ \\mathrm{m/s^{2}}) = 49\\ \\mathrm{N}$\n\n$W_{\\mathrm{tot}} = 2.0\\ \\mathrm{N} + 3.0\\ \\mathrm{N} + 49\\ \\mathrm{N} = 54\\ \\mathrm{N}$\n\nUsing $g = 10\\ \\mathrm{m/s^{2}}$ gives 50 N for the water and 55 N total.\n\nPart (b). The ball is held at rest underwater, so three forces act on it: the buoyant force $F_{B}$ upward, the gravitational force (weight) of 3.0 N downward, and the tension of 4.0 N downward from the string attached to the bottom. Equilibrium requires the upward buoyant force to equal the sum of the two downward forces, so it is the largest arrow.\n\nPart (c). The ball is in equilibrium, so the net vertical force is zero:\n\n$\\sum F_{y} = F_{B} - T - m_{b}g = 0$\n\n$F_{B} = T + m_{b}g = 4.0\\ \\mathrm{N} + 3.0\\ \\mathrm{N} = 7.0\\ \\mathrm{N}$\n\nPart (d). The gauge pressure at the bottom of the liquid depends on the depth $h = 0.20\\ \\mathrm{m}$:\n\n$P = \\rho gh = (1000\\ \\mathrm{kg/m^{3}})(9.8\\ \\mathrm{m/s^{2}})(0.20\\ \\mathrm{m}) = 1960\\ \\mathrm{Pa}$\n\nUsing $g = 10\\ \\mathrm{m/s^{2}}$ gives 2000 Pa.\n\nPart (e). While the ball is held entirely underwater it displaces its full volume of water. After the string is cut it floats, so only part of its volume is submerged and it displaces less water. Displacing less water lowers the water level in the beaker.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "Calculate the weight of the entire apparatus.",
+          "answer": "$W_{\\mathrm{tot}} = 54\\ \\mathrm{N}$ (or 55 N using $g = 10\\ \\mathrm{m/s^{2}}$)",
+          "solution": "The total weight is the sum of the weights of the beaker, ball, and water. The mass of the water is $m = \\rho V$, so\n\n$W_{\\mathrm{water}} = \\rho_{\\mathrm{water}}V_{\\mathrm{water}}g = (1000\\ \\mathrm{kg/m^{3}})(5.0 \\times 10^{-3}\\ \\mathrm{m^{3}})(9.8\\ \\mathrm{m/s^{2}}) = 49\\ \\mathrm{N}$\n\n$W_{\\mathrm{tot}} = 2.0\\ \\mathrm{N} + 3.0\\ \\mathrm{N} + 49\\ \\mathrm{N} = 54\\ \\mathrm{N}$\n\nUsing $g = 10\\ \\mathrm{m/s^{2}}$ gives 50 N for the water and 55 N total."
+        },
+        {
+          "label": "b",
+          "prompt": "On the dot below that represents the ball, draw and label the forces (not components) that act on the ball.\n\n\\includegraphics[width=0.06\\linewidth]{media/ap1_u8_80_pq12b.png}",
+          "answer": "Buoyant force upward, weight 3.0 N downward, and tension 4.0 N downward; the upward buoyant force is the longest arrow.",
+          "solution": "The ball is held at rest underwater, so three forces act on it: the buoyant force $F_{B}$ upward, the gravitational force (weight) of 3.0 N downward, and the tension of 4.0 N downward from the string attached to the bottom. Equilibrium requires the upward buoyant force to equal the sum of the two downward forces, so it is the largest arrow."
+        },
+        {
+          "label": "c",
+          "prompt": "Calculate the buoyant force exerted on the ball by the water. If you need to draw anything other than what you have shown in part (b) to assist in your solution, use the space below. Do NOT add anything to the figure in part (b).",
+          "answer": "$F_{B} = 7.0\\ \\mathrm{N}$",
+          "solution": "The ball is in equilibrium, so the net vertical force is zero:\n\n$\\sum F_{y} = F_{B} - T - m_{b}g = 0$\n\n$F_{B} = T + m_{b}g = 4.0\\ \\mathrm{N} + 3.0\\ \\mathrm{N} = 7.0\\ \\mathrm{N}$"
+        },
+        {
+          "label": "d",
+          "prompt": "Calculate the pressure due to the liquid (the gauge pressure) at the bottom of the beaker.",
+          "answer": "$P = 1960\\ \\mathrm{Pa}$ (or 2000 Pa using $g = 10\\ \\mathrm{m/s^{2}}$)",
+          "solution": "The gauge pressure at the bottom of the liquid depends on the depth $h = 0.20\\ \\mathrm{m}$:\n\n$P = \\rho gh = (1000\\ \\mathrm{kg/m^{3}})(9.8\\ \\mathrm{m/s^{2}})(0.20\\ \\mathrm{m}) = 1960\\ \\mathrm{Pa}$\n\nUsing $g = 10\\ \\mathrm{m/s^{2}}$ gives 2000 Pa."
+        },
+        {
+          "label": "e",
+          "prompt": "The string is cut, and the ball rises to the surface and floats. Indicate whether the water level is higher, lower, or the same after equilibrium is reached.\n\n\\_\\_\\_\\_\\_ Higher    \\_\\_\\_\\_\\_ Lower    \\_\\_\\_\\_\\_ The same\n\nJustify your answer.",
+          "answer": "Lower.",
+          "solution": "While the ball is held entirely underwater it displaces its full volume of water. After the string is cut it floats, so only part of its volume is submerged and it displaces less water. Displacing less water lowers the water level in the beaker."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u8_80_pq12.png",
+        "ap1_u8_80_pq12b.png"
+      ]
+    },
+    {
+      "number": 13,
+      "page": 52,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u8_80_pq13.png}\n\nA sailboat at rest on a calm lake has its anchor dropped a distance of 4.0 m below the surface of the water. The anchor is suspended by a rope of negligible mass and volume. The mass of the anchor is 50 kg, and its volume is $6.25 \\times 10^{-3}\\ \\mathrm{m^{3}}$. The density of water is $1000\\ \\mathrm{kg/m^{3}}$.",
+      "images": [
+        {
+          "file": "ap1_u8_80_pq13.png",
+          "rel": "media/ap1_u8_80_pq13.png",
+          "width": 0.43
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). The anchor is at rest in the water, so three forces act on it: the buoyant force $F_{B}$ upward, the tension $F_{T}$ in the rope upward, and the gravitational force $mg$ downward. The two upward forces together balance the much larger downward weight.\n\nPart (b). Archimedes' principle gives the buoyant force as the weight of the displaced water:\n\n$F_{B} = \\rho_{w}Vg = (1000\\ \\mathrm{kg/m^{3}})(6.25 \\times 10^{-3}\\ \\mathrm{m^{3}})(9.8\\ \\mathrm{m/s^{2}}) = 61.3\\ \\mathrm{N}$\n\nUsing $g = 10\\ \\mathrm{m/s^{2}}$ gives 62.5 N.\n\nPart (c). With the anchor at equilibrium, the upward forces balance the downward weight:\n\n$F_{T} + F_{B} = mg$\n\n$F_{T} = mg - F_{B} = (50\\ \\mathrm{kg})(9.8\\ \\mathrm{m/s^{2}}) - 61.3\\ \\mathrm{N} = 429\\ \\mathrm{N}$\n\nUsing $g = 10\\ \\mathrm{m/s^{2}}$ with $F_{B} = 62.5\\ \\mathrm{N}$ gives 438 N.\n\nPart (d). Before the anchor is lifted, the boat alone supports its own weight and displaces water accordingly. After the anchor is placed in the boat, the boat must support the weight of both the boat and the 50 kg anchor, so the buoyant force on the boat must increase. A greater buoyant force requires the boat to displace a greater volume of water, so the boat sinks deeper and the new depth satisfies $d' > d$.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "On the dot below that represents the anchor, draw and label the forces (not components) that act on the anchor.",
+          "answer": "Buoyant force upward, tension upward, and gravitational force downward.",
+          "solution": "The anchor is at rest in the water, so three forces act on it: the buoyant force $F_{B}$ upward, the tension $F_{T}$ in the rope upward, and the gravitational force $mg$ downward. The two upward forces together balance the much larger downward weight."
+        },
+        {
+          "label": "b",
+          "prompt": "Calculate the magnitude of the buoyant force acting on the anchor. If you need to draw anything other than what you have shown in part (a) to assist in your solution, use the space below. DO NOT add anything to the figure in part (a).",
+          "answer": "$F_{B} = 61.3\\ \\mathrm{N}$ (or 62.5 N using $g = 10\\ \\mathrm{m/s^{2}}$)",
+          "solution": "Archimedes' principle gives the buoyant force as the weight of the displaced water:\n\n$F_{B} = \\rho_{w}Vg = (1000\\ \\mathrm{kg/m^{3}})(6.25 \\times 10^{-3}\\ \\mathrm{m^{3}})(9.8\\ \\mathrm{m/s^{2}}) = 61.3\\ \\mathrm{N}$\n\nUsing $g = 10\\ \\mathrm{m/s^{2}}$ gives 62.5 N."
+        },
+        {
+          "label": "c",
+          "prompt": "Calculate the tension in the rope. If you need to draw anything other than what you have shown in part (a) to assist in your solution, use the space below. DO NOT add anything to the figure in part (a).",
+          "answer": "$F_{T} = 429\\ \\mathrm{N}$ (or 438 N using $g = 10\\ \\mathrm{m/s^{2}}$)",
+          "solution": "With the anchor at equilibrium, the upward forces balance the downward weight:\n\n$F_{T} + F_{B} = mg$\n\n$F_{T} = mg - F_{B} = (50\\ \\mathrm{kg})(9.8\\ \\mathrm{m/s^{2}}) - 61.3\\ \\mathrm{N} = 429\\ \\mathrm{N}$\n\nUsing $g = 10\\ \\mathrm{m/s^{2}}$ with $F_{B} = 62.5\\ \\mathrm{N}$ gives 438 N."
+        },
+        {
+          "label": "d",
+          "prompt": "The bottom of the boat is at a depth $d$ below the surface of the water. Suppose the anchor is lifted back into the boat so that the bottom of the boat is at a new depth $d'$ below the surface of the water. How does $d'$ compare to $d$?\n\n\\_\\_\\_\\_\\_ $d' < d$    \\_\\_\\_\\_\\_ $d' = d$    \\_\\_\\_\\_\\_ $d' > d$\n\nJustify your answer.",
+          "answer": "$d' > d$.",
+          "solution": "Before the anchor is lifted, the boat alone supports its own weight and displaces water accordingly. After the anchor is placed in the boat, the boat must support the weight of both the boat and the 50 kg anchor, so the buoyant force on the boat must increase. A greater buoyant force requires the boat to displace a greater volume of water, so the boat sinks deeper and the new depth satisfies $d' > d$."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u8_80_pq13.png"
+      ]
+    },
+    {
+      "number": 14,
+      "page": 56,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.71\\linewidth]{media/ap1_u8_80_pq14.png}\n\nThe large container shown in the cross section above is filled with a liquid of density $1.1 \\times 10^{3}\\ \\mathrm{kg/m^{3}}$. A small hole of area $2.5 \\times 10^{-6}\\ \\mathrm{m^{2}}$ is opened in the side of the container a distance $h$ below the liquid surface, which allows a stream of liquid to flow through the hole and into a beaker placed to the right of the container. At the same time, liquid is also added to the container at an appropriate rate so that $h$ remains constant. The amount of liquid collected in the beaker in 2.0 minutes is $7.2 \\times 10^{-4}\\ \\mathrm{m^{3}}$.",
+      "images": [
+        {
+          "file": "ap1_u8_80_pq14.png",
+          "rel": "media/ap1_u8_80_pq14.png",
+          "width": 0.71
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). The volume flow rate is the volume collected divided by the time in seconds:\n\n$Q = \\frac{V}{t} = \\frac{7.2 \\times 10^{-4}\\ \\mathrm{m^{3}}}{(2.0\\ \\mathrm{min})(60\\ \\mathrm{s/min})} = 6.0 \\times 10^{-6}\\ \\mathrm{m^{3}/s}$\n\nPart (b). The volume flow rate equals the exit speed times the area of the hole, $Q = vA$, so\n\n$v = \\frac{Q}{A} = \\frac{6.0 \\times 10^{-6}\\ \\mathrm{m^{3}/s}}{2.5 \\times 10^{-6}\\ \\mathrm{m^{2}}} = 2.4\\ \\mathrm{m/s}$\n\nPart (c). Applying Bernoulli's equation between the top surface and the hole, both at atmospheric pressure and with negligible speed at the top surface, gives\n\n$\\rho gh = \\frac{1}{2}\\rho v_{e}^{2}$\n\n$h = \\frac{v_{e}^{2}}{2g} = \\frac{(2.4\\ \\mathrm{m/s})^{2}}{2(9.8\\ \\mathrm{m/s^{2}})} = 0.29\\ \\mathrm{m}$\n\nPart (d). Reducing the height to $\\frac{1}{2}h$ decreases the pressure at the hole and therefore decreases the exit speed of the liquid. The hole is at the same height above the tabletop, so the time of flight of the liquid is unchanged. With a smaller horizontal speed and the same flight time, the horizontal range $x = vt$ is shorter, so the stream lands on the tabletop to the left of the beaker instead of reaching the beaker.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "Calculate the volume rate of flow of liquid from the hole in $\\mathrm{m^{3}/s}$.",
+          "answer": "$Q = 6.0 \\times 10^{-6}\\ \\mathrm{m^{3}/s}$",
+          "solution": "The volume flow rate is the volume collected divided by the time in seconds:\n\n$Q = \\frac{V}{t} = \\frac{7.2 \\times 10^{-4}\\ \\mathrm{m^{3}}}{(2.0\\ \\mathrm{min})(60\\ \\mathrm{s/min})} = 6.0 \\times 10^{-6}\\ \\mathrm{m^{3}/s}$"
+        },
+        {
+          "label": "b",
+          "prompt": "Calculate the speed of the liquid as it exits from the hole.",
+          "answer": "$v = 2.4\\ \\mathrm{m/s}$",
+          "solution": "The volume flow rate equals the exit speed times the area of the hole, $Q = vA$, so\n\n$v = \\frac{Q}{A} = \\frac{6.0 \\times 10^{-6}\\ \\mathrm{m^{3}/s}}{2.5 \\times 10^{-6}\\ \\mathrm{m^{2}}} = 2.4\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "c",
+          "prompt": "Calculate the height $h$ of liquid needed above the hole to cause the speed you determined in part (b).",
+          "answer": "$h = 0.29\\ \\mathrm{m}$",
+          "solution": "Applying Bernoulli's equation between the top surface and the hole, both at atmospheric pressure and with negligible speed at the top surface, gives\n\n$\\rho gh = \\frac{1}{2}\\rho v_{e}^{2}$\n\n$h = \\frac{v_{e}^{2}}{2g} = \\frac{(2.4\\ \\mathrm{m/s})^{2}}{2(9.8\\ \\mathrm{m/s^{2}})} = 0.29\\ \\mathrm{m}$"
+        },
+        {
+          "label": "d",
+          "prompt": "Suppose that there is now less liquid in the container so that the height $h$ is reduced to $\\frac{1}{2}h$. In relation to the beaker, where will the liquid hit the tabletop?\n\n\\_\\_\\_\\_\\_ Left of the beaker    \\_\\_\\_\\_\\_ In the beaker    \\_\\_\\_\\_\\_ Right of the beaker\n\nJustify your answer.",
+          "answer": "Left of the beaker; the liquid lands on the tabletop short of the beaker.",
+          "solution": "Reducing the height to $\\frac{1}{2}h$ decreases the pressure at the hole and therefore decreases the exit speed of the liquid. The hole is at the same height above the tabletop, so the time of flight of the liquid is unchanged. With a smaller horizontal speed and the same flight time, the horizontal range $x = vt$ is shorter, so the stream lands on the tabletop to the left of the beaker instead of reaching the beaker."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u8_80_pq14.png"
+      ]
+    },
+    {
+      "number": 15,
+      "page": 61,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u8_80_pq15.png}\n\nThe figure on the left shows a rectangular raft with volume $V_{R}$, density $D_{R}$, and mass $M_{R}$. The height of the raft is $H$ and the top face of the raft has surface area $A$. The raft floats on the surface of water of density $D_{W}$. Initially, a height $h$ of the raft is above the water, as shown on the right.",
+      "images": [
+        {
+          "file": "ap1_u8_80_pq15.png",
+          "rel": "media/ap1_u8_80_pq15.png",
+          "width": 0.56
+        },
+        {
+          "file": "ap1_u8_80_pq15b.png",
+          "rel": "media/ap1_u8_80_pq15b.png",
+          "width": 0.33
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). Because the mass of the raft is unchanged, it still needs the same upward buoyant force to support its weight, so it must displace the same volume of water. With the same top area $A$, the submerged depth of the raft is therefore the same. The new raft is taller, so the extra height lies above the water and $h_{\\mathrm{new}} > h$.\n\nPart (b). The coefficient $V_{R}/A$ is the height of the raft, which is larger for the new taller raft. Since the mass is the same but the volume increases, the raft's density $D_{R}$ decreases, so the ratio $D_{R}/D_{W}$ decreases and the term in parentheses becomes larger. Both factors increase, so the equation gives a larger $h_{\\mathrm{new}}$, supporting part (a).\n\nPart (c). As the density of the raft increases and exceeds that of the water, the ratio $D_{R}/D_{W}$ becomes greater than 1. Then $1 - D_{R}/D_{W}$ becomes negative, so the equation predicts a negative $h_{\\mathrm{new}}$. A negative height above the surface means the top of the raft is below the water, so the raft sinks and is completely submerged.\n\nPart (d). The forces on the raft are its weight $M_{R}g$ downward, the buoyant force $F_{B}$ upward, and the upward force $F_{\\mathrm{scale}}$ from the scale. Because $h_{s} > h$, the scale lifts the raft so that it is less submerged than when floating freely and the buoyant force is less than the weight. With the raft in equilibrium, Newton's second law gives $F_{B} + F_{\\mathrm{scale}} - M_{R}g = 0$, so the upward forces balance the downward weight.\n\nPart (e). Because the amount of the raft submerged is kept the same, the volume of water displaced and the buoyant force do not change. The added object exerts an additional downward force on the raft, so the system's total downward weight is greater. To keep the raft in equilibrium, the upward force from the scale must increase, so the scale reading increases.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "A new raft that has a greater height $H_{\\mathrm{new}}$ but the same mass and area $A$ replaces the original raft in the water. The new raft floats and has a height $h_{\\mathrm{new}}$ above the water. Indicate whether the value of $h_{\\mathrm{new}}$ would be greater than, less than, or equal to the initial height $h$. Explain your reasoning using physics principles.",
+          "answer": "$h_{\\mathrm{new}} > h$; greater than.",
+          "solution": "Because the mass of the raft is unchanged, it still needs the same upward buoyant force to support its weight, so it must displace the same volume of water. With the same top area $A$, the submerged depth of the raft is therefore the same. The new raft is taller, so the extra height lies above the water and $h_{\\mathrm{new}} > h$."
+        },
+        {
+          "label": "b",
+          "prompt": "Students write the equation $h_{\\mathrm{new}} = \\frac{V_{R}}{A}\\left(1 - \\frac{D_{R}}{D_{W}}\\right)$ for the height of the new raft above the water. Whether or not this equation is correct, does it support your answer to part (a)? Explain your reasoning.",
+          "answer": "Yes, the equation supports the answer $h_{\\mathrm{new}} > h$.",
+          "solution": "The coefficient $V_{R}/A$ is the height of the raft, which is larger for the new taller raft. Since the mass is the same but the volume increases, the raft's density $D_{R}$ decreases, so the ratio $D_{R}/D_{W}$ decreases and the term in parentheses becomes larger. Both factors increase, so the equation gives a larger $h_{\\mathrm{new}}$, supporting part (a)."
+        },
+        {
+          "label": "c",
+          "prompt": "Use the equation in part (b) to explain what happens to the raft as its density increases and becomes greater than that of the water.",
+          "answer": "The raft sinks: the density ratio becomes greater than 1, the term in parentheses becomes negative, and $h_{\\mathrm{new}}$ becomes negative, so the top of the raft is below the surface.",
+          "solution": "As the density of the raft increases and exceeds that of the water, the ratio $D_{R}/D_{W}$ becomes greater than 1. Then $1 - D_{R}/D_{W}$ becomes negative, so the equation predicts a negative $h_{\\mathrm{new}}$. A negative height above the surface means the top of the raft is below the water, so the raft sinks and is completely submerged."
+        },
+        {
+          "label": "d",
+          "prompt": "The original raft is attached to a scale and is partially submerged in the water, as shown in the figure above. The scale holds the raft such that a height $h_{s}$ of the raft is above the water, where $h_{s} > h$.\n\n\\includegraphics[width=0.33\\linewidth]{media/ap1_u8_80_pq15b.png}\n\nList the forces exerted on the raft that keep it in equilibrium. Describe how the forces are related using Newton's second law in a way that addresses the magnitude and direction of the forces.",
+          "answer": "Weight downward, scale force upward, and buoyant force upward; the upward buoyant force plus the scale force equals the downward weight, $F_{B} + F_{\\mathrm{scale}} = M_{R}g$.",
+          "solution": "The forces on the raft are its weight $M_{R}g$ downward, the buoyant force $F_{B}$ upward, and the upward force $F_{\\mathrm{scale}}$ from the scale. Because $h_{s} > h$, the scale lifts the raft so that it is less submerged than when floating freely and the buoyant force is less than the weight. With the raft in equilibrium, Newton's second law gives $F_{B} + F_{\\mathrm{scale}} - M_{R}g = 0$, so the upward forces balance the downward weight."
+        },
+        {
+          "label": "e",
+          "prompt": "An object is placed on the raft, but the amount of raft submerged is kept the same. Indicate whether the reading on the scale increases, decreases, or remains the same when the object is added. Explain your reasoning.",
+          "answer": "The scale reading increases.",
+          "solution": "Because the amount of the raft submerged is kept the same, the volume of water displaced and the buoyant force do not change. The added object exerts an additional downward force on the raft, so the system's total downward weight is greater. To keep the raft in equilibrium, the upward force from the scale must increase, so the scale reading increases."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u8_80_pq15.png",
+        "ap1_u8_80_pq15b.png"
+      ]
+    },
+    {
+      "number": 16,
+      "page": 66,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u8_80_pq16.png}\n\nTank X is a large cylindrical tank that is partially filled with water, as shown in Figure 1. The bottom of Tank X is connected to a short horizontal pipe. A valve that is initially closed can be opened to allow water to flow through the pipe and exit through the other end of the pipe.",
+      "images": [
+        {
+          "file": "ap1_u8_80_pq16.png",
+          "rel": "media/ap1_u8_80_pq16.png",
+          "width": 0.35
+        },
+        {
+          "file": "ap1_u8_80_pq16b.png",
+          "rel": "media/ap1_u8_80_pq16b.png",
+          "width": 0.35
+        },
+        {
+          "file": "ap1_u8_80_pq16c.png",
+          "rel": "media/ap1_u8_80_pq16c.png",
+          "width": 0.35
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a i). The air particles above the block collide with its top surface and exert downward forces, while the water particles below the block collide with its bottom surface and exert upward forces. Because the water is denser and the pressure is greater at the bottom, the upward pushes from the water particles are greater than the downward pushes from the air particles. The resultant of these particle collisions is an upward buoyant force on the block.\n\nPart (a ii). Block A settles to the bottom while Block B is still floating, which means Block A displaces a larger volume of water and therefore experiences a greater buoyant force than Block B. Since each block floats with buoyant force equal to its own weight, Block A must weigh more than Block B. The blocks have identical volumes, so the more massive Block A has the greater density.\n\nPart (b i). Apply Bernoulli's equation from the water surface (1) to the pipe exit (2):\n\n$P_{1} + \\rho gy_{1} + \\frac{1}{2}\\rho v_{1}^{2} = P_{2} + \\rho gy_{2} + \\frac{1}{2}\\rho v_{2}^{2}$\n\nBoth the tank top and the pipe exit are open to the atmosphere, so $P_{1} = P_{2}$. Taking the pipe height as $y_{2} = 0$, the surface is at $y_{1} = h$, with $v_{1} = v_{s}$ and $v_{2} = v_{p}$:\n\n$\\frac{1}{2}\\rho v_{s}^{2} + \\rho gh = \\frac{1}{2}\\rho v_{p}^{2}$\n\n$v_{p}^{2} = v_{s}^{2} + 2gh$ so $v_{p} = \\sqrt{v_{s}^{2} + 2gh}$\n\nPart (b ii). The water is incompressible, so the continuity equation requires the same volume flow rate through the top surface and through the pipe:\n\n$A_{1}v_{1} = A_{2}v_{2}$\n\n$\\pi R^{2}v_{s} = \\pi r^{2}v_{p}$\n\nSolving for $v_{p}$ gives\n\n$v_{p} = \\frac{R^{2}}{r^{2}}v_{s}$\n\nPart (b iii). From part (b)(ii), $v_{s} = \\frac{r^{2}}{R^{2}}v_{p}$. When $R$ is much larger than $r$, the factor $r^{2}/R^{2}$ is very small, so the surface speed $v_{s}$ is much less than the exit speed $v_{p}$. Then $v_{s}^{2}$ in $v_{p} = \\sqrt{v_{s}^{2} + 2gh}$ is negligible compared with $2gh$, and the exit speed is well approximated by $v_{p} \\approx \\sqrt{2gh}$.\n\nPart (c). From part (b)(i), $v_{p} = \\sqrt{v_{s}^{2} + 2gh}$ (or $v_{p} \\approx \\sqrt{2gh}$ when $R \\gg r$), so as the water level falls and $h$ decreases, the exit speed $v_{p}$ decreases. From part (b)(ii), $v_{p} = \\frac{R^{2}}{r^{2}}v_{s}$, which gives $v_{s} = \\frac{r^{2}}{R^{2}}v_{p}$. In Tank Z the radius $R$ of the water surface increases as the level falls, so $\\frac{r^{2}}{R^{2}}$ decreases while $v_{p}$ also decreases. Both changes make $v_{s}$ smaller, so the surface moves downward more slowly as time goes on.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "Two blocks, A and B, have identical dimensions and are placed in the tank. Both blocks float at rest and are partially submerged in the water.",
+          "answer": "",
+          "solution": ""
+        },
+        {
+          "label": "a i",
+          "prompt": "The water and air can be modeled as consisting of individual particles that are in continuous random motion. In terms of interactions with both water and air particles, explain why there is an upward buoyant force exerted on each block.",
+          "answer": "Water particles collide with the bottom of the block and push upward more strongly than air particles colliding with the top push downward, so the net force is upward.",
+          "solution": "The air particles above the block collide with its top surface and exert downward forces, while the water particles below the block collide with its bottom surface and exert upward forces. Because the water is denser and the pressure is greater at the bottom, the upward pushes from the water particles are greater than the downward pushes from the air particles. The resultant of these particle collisions is an upward buoyant force on the block."
+        },
+        {
+          "label": "a ii",
+          "prompt": "The valve is then opened, and water flows out through the pipe. The surface of the water moves downward. When Block A touches the bottom of Tank X, Block B is still above the bottom of Tank X. Which block has a greater density? Briefly explain your reasoning.",
+          "answer": "Block A has the greater density.",
+          "solution": "Block A settles to the bottom while Block B is still floating, which means Block A displaces a larger volume of water and therefore experiences a greater buoyant force than Block B. Since each block floats with buoyant force equal to its own weight, Block A must weigh more than Block B. The blocks have identical volumes, so the more massive Block A has the greater density."
+        },
+        {
+          "label": "b",
+          "prompt": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u8_80_pq16b.png}\n\nTank Y is a large tank with the top open to the air, as shown in Figure 2. The bottom of Tank Y is connected to a short horizontal pipe of radius $r$ with a closed valve. Tank Y is filled with water to height $h_{0}$ above the horizontal pipe. Tank Y is specially designed so that when the valve is opened, the surface of the water moves downward at constant speed $v_{s}$.\n\nAt time $t = 0$, the valve is opened.",
+          "answer": "",
+          "solution": ""
+        },
+        {
+          "label": "b i",
+          "prompt": "Derive the relationship between the speed $v_{p}$ at which water exits the pipe and the changing height $h$ of the surface of the water above the pipe to show that $v_{p} = \\sqrt{v_{s}^{2} + 2gh}$.",
+          "answer": "$v_{p} = \\sqrt{v_{s}^{2} + 2gh}$",
+          "solution": "Apply Bernoulli's equation from the water surface (1) to the pipe exit (2):\n\n$P_{1} + \\rho gy_{1} + \\frac{1}{2}\\rho v_{1}^{2} = P_{2} + \\rho gy_{2} + \\frac{1}{2}\\rho v_{2}^{2}$\n\nBoth the tank top and the pipe exit are open to the atmosphere, so $P_{1} = P_{2}$. Taking the pipe height as $y_{2} = 0$, the surface is at $y_{1} = h$, with $v_{1} = v_{s}$ and $v_{2} = v_{p}$:\n\n$\\frac{1}{2}\\rho v_{s}^{2} + \\rho gh = \\frac{1}{2}\\rho v_{p}^{2}$\n\n$v_{p}^{2} = v_{s}^{2} + 2gh$ so $v_{p} = \\sqrt{v_{s}^{2} + 2gh}$"
+        },
+        {
+          "label": "b ii",
+          "prompt": "Derive the relationship between $v_{p}$ and the changing radius $R$ of the top surface of the water to show that $v_{p} = \\frac{R^{2}}{r^{2}}v_{s}$.",
+          "answer": "$v_{p} = \\frac{R^{2}}{r^{2}}v_{s}$",
+          "solution": "The water is incompressible, so the continuity equation requires the same volume flow rate through the top surface and through the pipe:\n\n$A_{1}v_{1} = A_{2}v_{2}$\n\n$\\pi R^{2}v_{s} = \\pi r^{2}v_{p}$\n\nSolving for $v_{p}$ gives\n\n$v_{p} = \\frac{R^{2}}{r^{2}}v_{s}$"
+        },
+        {
+          "label": "b iii",
+          "prompt": "When the radius $R$ of the tank is sufficiently greater than $r$, the speed $v_{p}$ can be approximated as $v_{p} = \\sqrt{2gh}$. Justify this claim.",
+          "answer": "For $R \\gg r$, continuity gives $v_{s} = \\frac{r^{2}}{R^{2}}v_{p} \\ll v_{p}$, so $v_{s}^{2}$ is negligible compared with $2gh$ and $v_{p} \\approx \\sqrt{2gh}$.",
+          "solution": "From part (b)(ii), $v_{s} = \\frac{r^{2}}{R^{2}}v_{p}$. When $R$ is much larger than $r$, the factor $r^{2}/R^{2}$ is very small, so the surface speed $v_{s}$ is much less than the exit speed $v_{p}$. Then $v_{s}^{2}$ in $v_{p} = \\sqrt{v_{s}^{2} + 2gh}$ is negligible compared with $2gh$, and the exit speed is well approximated by $v_{p} \\approx \\sqrt{2gh}$."
+        },
+        {
+          "label": "c",
+          "prompt": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u8_80_pq16c.png}\n\nTank Z is a large tank whose top is open to the air and is shaped as shown in Figure 3. The bottom of Tank Z is connected to a short horizontal pipe with a closed valve. Tank Z is filled with water to a height $h_{0}$ above the horizontal pipe.\n\nAt time $t = 0$, the valve of Tank Z is opened.\n\nDoes the speed $v_{s}$ at which the surface of the water moves downward increase, decrease, or remain the same over time as water exits the other end of the pipe? Justify your answer by using or referencing equations from both part (b)(i) and part (b)(ii).",
+          "answer": "The surface speed $v_{s}$ decreases over time.",
+          "solution": "From part (b)(i), $v_{p} = \\sqrt{v_{s}^{2} + 2gh}$ (or $v_{p} \\approx \\sqrt{2gh}$ when $R \\gg r$), so as the water level falls and $h$ decreases, the exit speed $v_{p}$ decreases. From part (b)(ii), $v_{p} = \\frac{R^{2}}{r^{2}}v_{s}$, which gives $v_{s} = \\frac{r^{2}}{R^{2}}v_{p}$. In Tank Z the radius $R$ of the water surface increases as the level falls, so $\\frac{r^{2}}{R^{2}}$ decreases while $v_{p}$ also decreases. Both changes make $v_{s}$ smaller, so the surface moves downward more slowly as time goes on."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u8_80_pq16.png",
+        "ap1_u8_80_pq16b.png",
+        "ap1_u8_80_pq16c.png"
+      ]
+    },
+    {
+      "number": 17,
+      "page": 71,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u8_80_pq17.png}\n\nThe figure above represents the water system for a building. A pump pushes water upward into a tank on the top of the building. The top of the tank is open to the air and the bottom of the tank is connected to a vertical pipe. The vertical pipe extends from the bottom of the tank to the lowest level of the building. Two sections of pipe extend horizontally from the bottom of the vertical pipe. Pipe L has a cross-sectional area of $A$, and pipe R has a cross-sectional area of $2A$. The centers of pipes L and R are at a height $y = 0$. Pipe S has a cross-sectional area of $A$ and is at a height $y = h$. Pipe T has a cross-sectional area of $2A$ and is at a height $y = 2h$. The horizontal pipes are completely filled with water, which has a density $\\rho_{W}$, and are closed by caps at the ends.",
+      "images": [
+        {
+          "file": "ap1_u8_80_pq17.png",
+          "rel": "media/ap1_u8_80_pq17.png",
+          "width": 0.43
+        },
+        {
+          "file": "ap1_u8_80_pq17b.png",
+          "rel": "media/ap1_u8_80_pq17b.png",
+          "width": 0.18
+        },
+        {
+          "file": "ap1_u8_80_pq17c.png",
+          "rel": "media/ap1_u8_80_pq17c.png",
+          "width": 0.67
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). Both pipes have the same cross-sectional area $A$, so the forces depend only on the pressures. Pipe L is at $y = 0$ and pipe S is at $y = h$, so pipe L is farther below the water surface in the tank. The water pressure is greater at the greater depth, so the pressure on the cap of pipe L is greater and the force on it is greater.\n\nPart (b). The equation contains the same area $A$ for both pipes, but it predicts that the force increases with height $y$ because $\\rho_{W}gy$ becomes larger. Since pipe S is at a greater height than pipe L, the equation would predict a greater force on pipe S. Our reasoning in part (a) says the opposite: pressure, and therefore force, is greater at the lower pipe L because it is deeper below the water surface.\n\nPart (c). Pipe T is connected to the vertical pipe at the same height, so the pressure at its right side is set by the pressure in the vertical pipe at that height. Before the cap was removed, the water was at rest. When water flows out of pipe S, the water in the vertical pipe at the height of T is moving with a nonzero speed. By Bernoulli's equation, the kinetic term $\\frac{1}{2}\\rho_{W}v^{2}$ at the same height takes energy from the pressure term, so the pressure at that height decreases.\n\nPart (d). Apply Bernoulli's equation between the pump, taken at $y = 0$ with pressure $8P_{\\mathrm{atm}}$ and speed $v_{P}$, and the top opening at $y = 3h$, where the water exits to the atmosphere at pressure $P_{\\mathrm{atm}}$ and has the unknown speed $v_{T}$:\n\n$8P_{\\mathrm{atm}} + \\frac{1}{2}\\rho_{W}v_{P}^{2} = P_{\\mathrm{atm}} + \\rho_{W}g(3h) + \\frac{1}{2}\\rho_{W}v_{T}^{2}$\n\nBecause the pipe has different diameters at the pump and at the top, the two speeds are not assumed equal. The quantities used are the pump pressure $8P_{\\mathrm{atm}}$, the pump speed $v_{P}$, atmospheric pressure $P_{\\mathrm{atm}}$, the water density $\\rho_{W}$, $g$, and the height $3h$. Solving for $v_{T}$ gives $v_{T} = \\sqrt{v_{P}^{2} + \\frac{14P_{\\mathrm{atm}}}{\\rho_{W}} - 6gh}$.\n\nPart (e). The total mass of water and ice in the tank does not change as the ice melts, so the total weight pushing down on the bottom remains the same. Also, the floating ice displaces a volume of water whose weight equals the ice's weight, and when it melts it produces exactly that volume of water, so the water level does not change. With the same total weight and the same bottom area, the pressure at the bottom stays the same.\n\nPart (f). The buoyant force is given by $F_{B} = \\rho_{W}gV_{\\mathrm{sub}}$. The water density and $g$ are constant, so $F_{B}$ is directly proportional to the submerged volume: the graph is a straight line with a constant positive slope that passes through the origin, with $F_{B} = 0$ when no ice is submerged. That matches Graph 4.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "Is the force exerted on the cap on pipe L by the water greater than, less than, or equal to the force exerted on the cap on pipe S by the water? Justify your answer.",
+          "answer": "$F_{L} > F_{S}$; the force on the cap of pipe L is greater.",
+          "solution": "Both pipes have the same cross-sectional area $A$, so the forces depend only on the pressures. Pipe L is at $y = 0$ and pipe S is at $y = h$, so pipe L is farther below the water surface in the tank. The water pressure is greater at the greater depth, so the pressure on the cap of pipe L is greater and the force on it is greater."
+        },
+        {
+          "label": "b",
+          "prompt": "A group of students writes the following equation for the force exerted by water in a pipe:\n\n$F = (P_{\\mathrm{atm}} + \\rho_{W}gy)A$\n\nwhere $P_{\\mathrm{atm}}$ is atmospheric pressure. Regardless of whether this equation is correct, is it consistent with your reasoning from part (a)? Justify your answer.",
+          "answer": "No, the equation is not consistent with the reasoning in part (a).",
+          "solution": "The equation contains the same area $A$ for both pipes, but it predicts that the force increases with height $y$ because $\\rho_{W}gy$ becomes larger. Since pipe S is at a greater height than pipe L, the equation would predict a greater force on pipe S. Our reasoning in part (a) says the opposite: pressure, and therefore force, is greater at the lower pipe L because it is deeper below the water surface."
+        },
+        {
+          "label": "c",
+          "prompt": "The cap on pipe S is removed and water flows out of the end of the pipe. As the water flows out of pipe S, the pump adds water to the tank so that the amount of water in the tank remains constant. A student claims that when the cap is removed, the pressure of the water to the right of pipe T remains the same as before the cap was removed. Describe one aspect of the situation that could contradict the student's claim and explain your reasoning.",
+          "answer": "Once water flows out of pipe S, the water in the vertical pipe at the height of pipe T has a nonzero speed, so by Bernoulli's equation its pressure is lower than when the water was at rest; the pressure to the right of pipe T does not remain the same.",
+          "solution": "Pipe T is connected to the vertical pipe at the same height, so the pressure at its right side is set by the pressure in the vertical pipe at that height. Before the cap was removed, the water was at rest. When water flows out of pipe S, the water in the vertical pipe at the height of T is moving with a nonzero speed. By Bernoulli's equation, the kinetic term $\\frac{1}{2}\\rho_{W}v^{2}$ at the same height takes energy from the pressure term, so the pressure at that height decreases."
+        },
+        {
+          "label": "d",
+          "prompt": "The pressure exerted by the pump on the water is $8P_{\\mathrm{atm}}$. The pipe that fills the tank has a different diameter at the pump than at the top. The water leaves the pump at a speed $v_{P}$ and leaves the opening at the top of the pipe at height $3h$ and unknown speed $v_{T}$. Describe how to calculate the speed $v_{T}$. Explicitly indicate which quantities would be used in your calculation.",
+          "answer": "$v_{T} = \\sqrt{v_{P}^{2} + \\frac{14P_{\\mathrm{atm}}}{\\rho_{W}} - 6gh}$, using the pump pressure $8P_{\\mathrm{atm}}$, the pump speed $v_{P}$, atmospheric pressure $P_{\\mathrm{atm}}$, the density $\\rho_{W}$, $g$, and the height difference $3h$.",
+          "solution": "Apply Bernoulli's equation between the pump, taken at $y = 0$ with pressure $8P_{\\mathrm{atm}}$ and speed $v_{P}$, and the top opening at $y = 3h$, where the water exits to the atmosphere at pressure $P_{\\mathrm{atm}}$ and has the unknown speed $v_{T}$:\n\n$8P_{\\mathrm{atm}} + \\frac{1}{2}\\rho_{W}v_{P}^{2} = P_{\\mathrm{atm}} + \\rho_{W}g(3h) + \\frac{1}{2}\\rho_{W}v_{T}^{2}$\n\nBecause the pipe has different diameters at the pump and at the top, the two speeds are not assumed equal. The quantities used are the pump pressure $8P_{\\mathrm{atm}}$, the pump speed $v_{P}$, atmospheric pressure $P_{\\mathrm{atm}}$, the water density $\\rho_{W}$, $g$, and the height $3h$. Solving for $v_{T}$ gives $v_{T} = \\sqrt{v_{P}^{2} + \\frac{14P_{\\mathrm{atm}}}{\\rho_{W}} - 6gh}$."
+        },
+        {
+          "label": "e",
+          "prompt": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u8_80_pq17b.png}\n\nA large piece of ice is placed in the water in the tank. The ice floats as shown above. Over time, the ice melts and eventually completely mixes with the water in the tank.\n\nAs the ice melts, does the pressure at the bottom of the tank increase, decrease, or remain the same? Justify your answer.",
+          "answer": "The pressure at the bottom of the tank remains the same.",
+          "solution": "The total mass of water and ice in the tank does not change as the ice melts, so the total weight pushing down on the bottom remains the same. Also, the floating ice displaces a volume of water whose weight equals the ice's weight, and when it melts it produces exactly that volume of water, so the water level does not change. With the same total weight and the same bottom area, the pressure at the bottom stays the same."
+        },
+        {
+          "label": "f",
+          "prompt": "Students draw the following graphs to represent the buoyant force $F_{B}$ exerted on the ice by the water, as a function of the volume of ice $V_{\\mathrm{sub}}$ that is submerged in the water.\n\n\\includegraphics[width=0.67\\linewidth]{media/ap1_u8_80_pq17c.png}\n\nWhich graph correctly shows the relationship between $F_{B}$ and $V_{\\mathrm{sub}}$? Justify your answer.",
+          "answer": "Graph 4.",
+          "solution": "The buoyant force is given by $F_{B} = \\rho_{W}gV_{\\mathrm{sub}}$. The water density and $g$ are constant, so $F_{B}$ is directly proportional to the submerged volume: the graph is a straight line with a constant positive slope that passes through the origin, with $F_{B} = 0$ when no ice is submerged. That matches Graph 4."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u8_80_pq17.png",
+        "ap1_u8_80_pq17b.png",
+        "ap1_u8_80_pq17c.png"
+      ]
+    },
+    {
+      "number": 18,
+      "page": 76,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u8_80_pq18.png}\n\nThe figure above represents the water system for a building. A pump pushes water upward into a tank on the top of the building. The top of the tank is open to the air and the bottom of the tank is connected to a vertical pipe. The vertical pipe extends from the bottom of the tank to the lowest level of the building. Two sections of pipe extend horizontally from the bottom of the vertical pipe. Pipe L has a cross-sectional area of $A$, and pipe R has a cross-sectional area of $2A$. The centers of pipes L and R are at a height $y = 0$. Pipe S has a cross-sectional area of $A$ and is at a height $y = h$. Pipe T has a cross-sectional area of $2A$ and is at a height $y = 2h$. The horizontal pipes are completely filled with water, which has a density $\\rho_{W}$ and are closed by caps at the ends.",
+      "images": [
+        {
+          "file": "ap1_u8_80_pq18.png",
+          "rel": "media/ap1_u8_80_pq18.png",
+          "width": 0.43
+        },
+        {
+          "file": "ap1_u8_80_pq18b.png",
+          "rel": "media/ap1_u8_80_pq18b.png",
+          "width": 0.25
+        },
+        {
+          "file": "ap1_u8_80_pq18c.png",
+          "rel": "media/ap1_u8_80_pq18c.png",
+          "width": 0.67
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). Pipes L and R are at the same height $y = 0$, so the water exerts the same pressure on both caps. Pressure is force divided by area, so $F = PA$. Pipe R has twice the cross-sectional area of pipe L, so the force on the cap of pipe R is greater than the force on the cap of pipe L.\n\nPart (b). Pipes L and R are at the same height $y = 0$, so the expression in parentheses, and therefore the pressure, is the same for both pipes. The equation shows that the force is proportional to the area $A$, and pipe R has the larger area $2A$. Thus it predicts $F_{R} > F_{L}$, which agrees with part (a).\n\nPart (c). The pump replaces the water that flows out of pipe T so that the amount of water in the tank remains constant, which keeps the water surface at the same height. Pipe S is capped at a fixed height $y = h$, so the depth of water above it is unchanged. The hydrostatic pressure at S depends on that depth, so the pressure and the force on the cap of pipe S can remain the same rather than decrease.\n\nPart (d). Apply Bernoulli's equation between the pump and the highest point reached by the water. Because the pipe has the same diameter everywhere, the speed terms are equal and cancel. At the maximum height the water has zero speed and exits at atmospheric pressure $P_{\\mathrm{atm}}$, while the pump provides $6P_{\\mathrm{atm}}$:\n\n$6P_{\\mathrm{atm}} = P_{\\mathrm{atm}} + \\rho_{W}gH_{\\max}$\n\n$H_{\\max} = \\frac{6P_{\\mathrm{atm}} - P_{\\mathrm{atm}}}{\\rho_{W}g} = \\frac{5P_{\\mathrm{atm}}}{\\rho_{W}g}$\n\nThe quantities used are the maximum pump pressure $6P_{\\mathrm{atm}}$, atmospheric pressure $P_{\\mathrm{atm}}$, the water density $\\rho_{W}$, and $g$.\n\nPart (e). As metal blocks are added, the total mass and weight of the water-wood-blocks system increase. The bottom of the tank must support this greater weight, so the downward force of the water on the bottom increases. Since the bottom area is unchanged, the pressure at the bottom increases. The extra weight also displaces more water, raising the water level, which further increases the pressure at the bottom.\n\nPart (f). Since the wood floats and is never completely submerged, the upward buoyant force balances the total downward weight of the wood and the metal blocks: $F_{B} = M_{\\mathrm{wood}}g + m_{M}g$. Thus $F_{B}$ increases linearly with $m_{M}$ with slope $g$, and when no blocks are added ($m_{M} = 0$) there is still a nonzero buoyant force equal to the weight of the wood. That is a straight line with a positive vertical intercept and positive slope, which is Graph 3.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "Is the force exerted on the cap on pipe L by the water greater than, less than, or equal to the force exerted on the cap on pipe R by the water? Justify your answer.",
+          "answer": "$F_{L} < F_{R}$; the force on the cap of pipe L is less than the force on the cap of pipe R.",
+          "solution": "Pipes L and R are at the same height $y = 0$, so the water exerts the same pressure on both caps. Pressure is force divided by area, so $F = PA$. Pipe R has twice the cross-sectional area of pipe L, so the force on the cap of pipe R is greater than the force on the cap of pipe L."
+        },
+        {
+          "label": "b",
+          "prompt": "A group of students writes the following equation for the force exerted by water in a pipe:\n\n$F = (P_{\\mathrm{atm}} + \\rho_{W}gy)A$\n\nwhere $P_{\\mathrm{atm}}$ is atmospheric pressure. Regardless of whether this equation is correct, is it consistent with your reasoning from part (a)? Justify your answer.",
+          "answer": "Yes, the equation is consistent with the reasoning in part (a).",
+          "solution": "Pipes L and R are at the same height $y = 0$, so the expression in parentheses, and therefore the pressure, is the same for both pipes. The equation shows that the force is proportional to the area $A$, and pipe R has the larger area $2A$. Thus it predicts $F_{R} > F_{L}$, which agrees with part (a)."
+        },
+        {
+          "label": "c",
+          "prompt": "The cap on pipe T is removed and water flows out of the end of the pipe. As the water flows out of pipe T, the pump adds water to the tank so that the amount of water in the tank remains constant. A student claims that when the cap is removed, the force exerted on the cap on pipe S decreases. Describe one aspect of the situation that could contradict the student's claim and explain your reasoning.",
+          "answer": "Because the pump keeps the amount of water in the tank constant, the water level in the tank stays at the same height; the pressure at the fixed height of pipe S therefore remains the same, so the force on the cap of pipe S does not decrease.",
+          "solution": "The pump replaces the water that flows out of pipe T so that the amount of water in the tank remains constant, which keeps the water surface at the same height. Pipe S is capped at a fixed height $y = h$, so the depth of water above it is unchanged. The hydrostatic pressure at S depends on that depth, so the pressure and the force on the cap of pipe S can remain the same rather than decrease."
+        },
+        {
+          "label": "d",
+          "prompt": "The maximum absolute pressure that the pump can exert on the water is $6P_{\\mathrm{atm}}$. The pipe that fills the tank has the same diameter along its whole length. Describe how to calculate the maximum height to which the water can be raised by the pump. Explicitly indicate which quantities would be used in your calculation.",
+          "answer": "$H_{\\max} = \\frac{5P_{\\mathrm{atm}}}{\\rho_{W}g}$, using the pump pressure $6P_{\\mathrm{atm}}$, atmospheric pressure $P_{\\mathrm{atm}}$, the water density $\\rho_{W}$, and $g$.",
+          "solution": "Apply Bernoulli's equation between the pump and the highest point reached by the water. Because the pipe has the same diameter everywhere, the speed terms are equal and cancel. At the maximum height the water has zero speed and exits at atmospheric pressure $P_{\\mathrm{atm}}$, while the pump provides $6P_{\\mathrm{atm}}$:\n\n$6P_{\\mathrm{atm}} = P_{\\mathrm{atm}} + \\rho_{W}gH_{\\max}$\n\n$H_{\\max} = \\frac{6P_{\\mathrm{atm}} - P_{\\mathrm{atm}}}{\\rho_{W}g} = \\frac{5P_{\\mathrm{atm}}}{\\rho_{W}g}$\n\nThe quantities used are the maximum pump pressure $6P_{\\mathrm{atm}}$, atmospheric pressure $P_{\\mathrm{atm}}$, the water density $\\rho_{W}$, and $g$."
+        },
+        {
+          "label": "e",
+          "prompt": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u8_80_pq18b.png}\n\nA piece of wood is placed in the water in the tank. The wood floats, and several metal blocks are placed on top of the wood, but the wood is never completely submerged in the water, as shown above.\n\nDoes the pressure at the bottom of the tank increase, decrease, or remain the same as the metal blocks are added to the wood? Justify your answer.",
+          "answer": "The pressure at the bottom of the tank increases.",
+          "solution": "As metal blocks are added, the total mass and weight of the water-wood-blocks system increase. The bottom of the tank must support this greater weight, so the downward force of the water on the bottom increases. Since the bottom area is unchanged, the pressure at the bottom increases. The extra weight also displaces more water, raising the water level, which further increases the pressure at the bottom."
+        },
+        {
+          "label": "f",
+          "prompt": "Students draw the following graphs to represent the buoyant force $F_{B}$ exerted on the wood by the water as a function of the mass of the metal blocks $m_{M}$ placed on top of the wood.\n\n\\includegraphics[width=0.67\\linewidth]{media/ap1_u8_80_pq18c.png}\n\nWhich graph correctly shows the relationship between $F_{B}$ and $m_{M}$? Justify your answer.",
+          "answer": "Graph 3.",
+          "solution": "Since the wood floats and is never completely submerged, the upward buoyant force balances the total downward weight of the wood and the metal blocks: $F_{B} = M_{\\mathrm{wood}}g + m_{M}g$. Thus $F_{B}$ increases linearly with $m_{M}$ with slope $g$, and when no blocks are added ($m_{M} = 0$) there is still a nonzero buoyant force equal to the weight of the wood. That is a straight line with a positive vertical intercept and positive slope, which is Graph 3."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u8_80_pq18.png",
+        "ap1_u8_80_pq18b.png",
+        "ap1_u8_80_pq18c.png"
+      ]
+    },
+    {
+      "number": 19,
+      "page": 81,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u8_80_pq19.png}\n\nThe figure above represents the water system for a building. A pump pushes water upward into a tank on the top of the building. The top of the tank is open to the air and the bottom of the tank is connected to a vertical pipe. The vertical pipe extends from the bottom of the tank to the lowest level of the building. Two sections of pipe extend horizontally from the bottom of the vertical pipe. Pipe L has a cross-sectional area of $A$, and pipe R has a cross-sectional area of $2A$. The centers of pipes L and R are at a height $y = 0$. Pipe S has a cross-sectional area of $A$ and is at a height $y = h$. Pipe T has a cross-sectional area of $2A$ and is at a height $y = 2h$. The horizontal pipes are completely filled with water, which has a density $\\rho_{W}$ and are closed by caps at the ends.",
+      "images": [
+        {
+          "file": "ap1_u8_80_pq19.png",
+          "rel": "media/ap1_u8_80_pq19.png",
+          "width": 0.43
+        },
+        {
+          "file": "ap1_u8_80_pq19b.png",
+          "rel": "media/ap1_u8_80_pq19b.png",
+          "width": 0.18
+        },
+        {
+          "file": "ap1_u8_80_pq19c.png",
+          "rel": "media/ap1_u8_80_pq19c.png",
+          "width": 0.67
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). Pipes T and R have the same cross-sectional area $2A$, so the forces depend only on the pressures. Pipe T is at $y = 2h$, higher than pipe R at $y = 0$, so pipe T is at a smaller depth below the water surface in the tank. The pressure is lower at pipe T because it is at the lesser depth, so the force on its cap is less than the force on the cap of pipe R.\n\nPart (b). For pipes T and R the area $A$ in the equation is the same ($2A$). Pipe T is at a larger height $y = 2h$ than pipe R at $y = 0$, so the quantity $H_{T} - y$, which is the depth below the water surface, is smaller for T than for R. The equation therefore gives a smaller pressure and a smaller force on pipe T, showing that $F$ decreases as $y$ increases, which agrees with part (a).\n\nPart (c). The water exits both pipes into the air, so the pressure at each exit is atmospheric pressure. Applying Bernoulli's equation between the water surface in the tank and each exit, the height drop to pipe L ($y = 0$) is greater than the height drop to pipe S ($y = h$). The kinetic energy term at the exit must make up the difference, so the lower pipe L produces a greater exit speed than pipe S; the two speeds are not the same.\n\nPart (d). Apply Bernoulli's equation between the pump at $y = 0$ and the top opening at $y = 4h$. Because the pipe has a constant diameter, the water has the same speed $v_{T}$ at the pump and at the top, so the kinetic-energy terms cancel. At the top opening the water exits into the air at atmospheric pressure $P_{\\mathrm{atm}}$:\n\n$P_{P} = P_{\\mathrm{atm}} + \\rho_{W}g(4h)$\n\nThe quantities used are atmospheric pressure $P_{\\mathrm{atm}}$, the density $\\rho_{W}$ of water, $g$, and the height difference $4h$; the required speed $v_{T}$ does not appear because the constant diameter makes the two kinetic terms equal.\n\nPart (e). While the rock is being lifted slowly, the forces on it are balanced: the upward tension and buoyant force together equal its weight, so $T = mg - F_{B}$. As more of the rock rises above the water, the submerged volume $V_{\\mathrm{sub}}$ decreases and the buoyant force $F_{B} = \\rho_{w}V_{\\mathrm{sub}}g$ decreases. The tension must therefore increase to support more of the rock's weight. The rope breaks only after enough of the rock has emerged that the tension exceeds the rope's maximum strength.\n\nPart (f). The downward force exerted on the tank by the water increases as the buoyant force on the rock increases, and the buoyant force is $F_{B} = \\rho_{W}gV_{\\mathrm{sub}}$. Thus $F_{W}$ increases linearly with the submerged volume $V_{\\mathrm{sub}}$. When no part of the rock is submerged ($V_{\\mathrm{sub}} = 0$), the water still has weight and exerts a nonzero downward force on the tank, so the graph must have a positive vertical intercept. That is the straight line with positive slope and positive intercept in Graph 2.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "Is the force exerted on the cap on pipe T by the water greater than, less than, or equal to the force exerted on the cap on pipe R by the water? Justify your answer.",
+          "answer": "$F_{T} < F_{R}$; the force on the cap of pipe T is less than the force on the cap of pipe R.",
+          "solution": "Pipes T and R have the same cross-sectional area $2A$, so the forces depend only on the pressures. Pipe T is at $y = 2h$, higher than pipe R at $y = 0$, so pipe T is at a smaller depth below the water surface in the tank. The pressure is lower at pipe T because it is at the lesser depth, so the force on its cap is less than the force on the cap of pipe R."
+        },
+        {
+          "label": "b",
+          "prompt": "A group of students writes the following equation for the force exerted by water in a pipe:\n\n$F = \\rho_{W}g(H_{T} - y)A$\n\nwhere the surface of the water in the tank is at the height $y = H_{T}$. Regardless of whether this equation is correct, is it consistent with your reasoning from part (a)? Justify your answer.",
+          "answer": "Yes, the equation is consistent with the reasoning in part (a).",
+          "solution": "For pipes T and R the area $A$ in the equation is the same ($2A$). Pipe T is at a larger height $y = 2h$ than pipe R at $y = 0$, so the quantity $H_{T} - y$, which is the depth below the water surface, is smaller for T than for R. The equation therefore gives a smaller pressure and a smaller force on pipe T, showing that $F$ decreases as $y$ increases, which agrees with part (a)."
+        },
+        {
+          "label": "c",
+          "prompt": "The cap on pipe L is removed and water flows out of the end of the pipe. As the water flows out of pipe L, the pump adds water to the tank so that the amount of water in the tank remains constant. A student claims that if the cap on pipe S was removed instead of the cap on pipe L, the speed of the water exiting the pipe would be the same in both cases. Describe one aspect of the situation that could contradict the student's claim and explain your reasoning.",
+          "answer": "Pipes L and S are at different heights; with both exits at atmospheric pressure, Bernoulli's equation gives a larger exit speed for the lower pipe L than for the higher pipe S.",
+          "solution": "The water exits both pipes into the air, so the pressure at each exit is atmospheric pressure. Applying Bernoulli's equation between the water surface in the tank and each exit, the height drop to pipe L ($y = 0$) is greater than the height drop to pipe S ($y = h$). The kinetic energy term at the exit must make up the difference, so the lower pipe L produces a greater exit speed than pipe S; the two speeds are not the same."
+        },
+        {
+          "label": "d",
+          "prompt": "The pressure exerted by the pump on the water is $P_{P}$. The pipe that fills the tank has a constant diameter and the top of the pipe is at a height $y = 4h$. It is required that the lowest speed that the water exits the top of the pipe is $v_{T}$. Describe how to calculate the minimum pressure required by the pump to produce the minimum speed at the top of the pipe. Explicitly indicate which quantities would be used in your calculation.",
+          "answer": "$P_{P} = P_{\\mathrm{atm}} + 4\\rho_{W}gh$, using atmospheric pressure $P_{\\mathrm{atm}}$, the water density $\\rho_{W}$, $g$, and the height $4h$; the speed terms cancel because the pipe has a constant diameter.",
+          "solution": "Apply Bernoulli's equation between the pump at $y = 0$ and the top opening at $y = 4h$. Because the pipe has a constant diameter, the water has the same speed $v_{T}$ at the pump and at the top, so the kinetic-energy terms cancel. At the top opening the water exits into the air at atmospheric pressure $P_{\\mathrm{atm}}$:\n\n$P_{P} = P_{\\mathrm{atm}} + \\rho_{W}g(4h)$\n\nThe quantities used are atmospheric pressure $P_{\\mathrm{atm}}$, the density $\\rho_{W}$ of water, $g$, and the height difference $4h$; the required speed $v_{T}$ does not appear because the constant diameter makes the two kinetic terms equal."
+        },
+        {
+          "label": "e",
+          "prompt": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u8_80_pq19b.png}\n\nA large rock is at rest at the bottom of the tank. A maintenance worker attempts to remove the rock by slowly lifting the rock out of the water with a rope. When the rock has almost completely been removed from the water, the rope breaks and the rock falls back into the water.\n\nExplain why the rope does not break until a certain amount of the rock has been removed from the water.",
+          "answer": "As more of the rock is lifted out of the water, the buoyant force on it decreases, so the tension in the rope must increase; the rope breaks only once the tension exceeds the rope's strength.",
+          "solution": "While the rock is being lifted slowly, the forces on it are balanced: the upward tension and buoyant force together equal its weight, so $T = mg - F_{B}$. As more of the rock rises above the water, the submerged volume $V_{\\mathrm{sub}}$ decreases and the buoyant force $F_{B} = \\rho_{w}V_{\\mathrm{sub}}g$ decreases. The tension must therefore increase to support more of the rock's weight. The rope breaks only after enough of the rock has emerged that the tension exceeds the rope's maximum strength."
+        },
+        {
+          "label": "f",
+          "prompt": "Students draw the following graphs to represent the net downward force $F_{W}$ exerted on the tank by the water as a function of the volume of the rock $V_{\\mathrm{sub}}$ that is submerged in the water.\n\n\\includegraphics[width=0.67\\linewidth]{media/ap1_u8_80_pq19c.png}\n\nWhich graph correctly shows the relationship between $F_{W}$ and $V_{\\mathrm{sub}}$? Justify your answer.",
+          "answer": "Graph 2.",
+          "solution": "The downward force exerted on the tank by the water increases as the buoyant force on the rock increases, and the buoyant force is $F_{B} = \\rho_{W}gV_{\\mathrm{sub}}$. Thus $F_{W}$ increases linearly with the submerged volume $V_{\\mathrm{sub}}$. When no part of the rock is submerged ($V_{\\mathrm{sub}} = 0$), the water still has weight and exerts a nonzero downward force on the tank, so the graph must have a positive vertical intercept. That is the straight line with positive slope and positive intercept in Graph 2."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u8_80_pq19.png",
+        "ap1_u8_80_pq19b.png",
+        "ap1_u8_80_pq19c.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,643 @@
+{
+  "course": "ap1",
+  "topic": "6.0",
+  "tag": "Practice Questions",
+  "source": {
+    "doc": "SG_FRQPractice6",
+    "title": "AP Physics 1 — FRQ Practice 6 (Scoring Guide)",
+    "file": "SG_FRQPractice6-20261209-073013-f86b4ece-8e8b-4fd4-883f-561b56edf359.pdf",
+    "pages": 52
+  },
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u6_60_pq1.png}\n\nTwo bars, bar 1 and bar 2, are at rest on a smooth horizontal table as shown in the top view above. Each bar is connected to the table with a vertical pin. Bar 1 and bar 2 are made from the same material and have the same physical dimensions, but bar 1 has three additional large holes drilled through it. The two bars are each accelerated from rest by forces of equal magnitude $F$ applied at their right end. The forces remain perpendicular to the bars and the forces are exerted for an equal amount of time $t_{1}$.",
+      "images": [
+        {
+          "file": "ap1_u6_60_pq1.png",
+          "rel": "media/ap1_u6_60_pq1.png",
+          "width": 0.5
+        },
+        {
+          "file": "ap1_u6_60_pq1b.png",
+          "rel": "media/ap1_u6_60_pq1b.png",
+          "width": 0.55
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). Both bars are pushed by the same force $F$ at the same distance from the pin, so the torque about the pin is the same for both. Drilling the holes removed mass from bar 1, mainly far from the pin, so its rotational inertia is smaller: $I_{1} < I_{2}$. From $\\tau = I\\alpha$ the same torque therefore produces a larger angular acceleration for bar 1. Both bars start from rest and are accelerated for the same time $t_{1}$, and $\\Delta\\theta = \\frac{1}{2}\\alpha t_{1}^{2}$, so bar 1 turns through the larger angular displacement.\n\nPart (b). While the force is applied each bar has a constant angular acceleration $\\alpha = \\tau/I$, so each graph is a straight line from the origin with positive slope and both end at $t_{1}$. Because bar 1 has the smaller rotational inertia, its slope is larger, so the “Bar 1” line lies above the “Bar 2” line.\n\nPart (c). Both bars experience the same torque, because the same force $F$ acts perpendicular to the bar at the same distance from the pin. The change in angular momentum equals torque times the time it acts, $\\Delta L = \\tau\\,\\Delta t$, so with the same torque for the same time $t_{1}$ both bars gain the same angular momentum starting from rest. Their angular speeds differ because their rotational inertias differ, but $L = I\\omega$ is the same for both.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "Briefly explain using physics principles why the angular displacement for bar 1 is larger than the angular displacement for bar 2.",
+          "answer": "Bar 1 has the smaller rotational inertia, so the same torque gives it the larger angular acceleration and, over the same time, the larger angular displacement.",
+          "solution": "Both bars are pushed by the same force $F$ at the same distance from the pin, so the torque about the pin is the same for both. Drilling the holes removed mass from bar 1, mainly far from the pin, so its rotational inertia is smaller: $I_{1} < I_{2}$. From $\\tau = I\\alpha$ the same torque therefore produces a larger angular acceleration for bar 1. Both bars start from rest and are accelerated for the same time $t_{1}$, and $\\Delta\\theta = \\frac{1}{2}\\alpha t_{1}^{2}$, so bar 1 turns through the larger angular displacement."
+        },
+        {
+          "label": "b",
+          "prompt": "On the axes below, sketch the angular velocity of each bar as a function of time. Label the sketch for bar 1 “Bar 1”. Label the sketch for bar 2, “Bar 2”.\n\n\\includegraphics[width=0.55\\linewidth]{media/ap1_u6_60_pq1b.png}",
+          "answer": "Two straight lines starting at the origin with positive slopes and ending at $t_{1}$, with the line labelled “Bar 1” steeper and above the line labelled “Bar 2”",
+          "solution": "While the force is applied each bar has a constant angular acceleration $\\alpha = \\tau/I$, so each graph is a straight line from the origin with positive slope and both end at $t_{1}$. Because bar 1 has the smaller rotational inertia, its slope is larger, so the “Bar 1” line lies above the “Bar 2” line."
+        },
+        {
+          "label": "c",
+          "prompt": "After the force has been applied to both bars for a time $t_{1}$, is the angular momentum of bar 1 larger than, smaller than, or the same as the angular momentum of bar 2? Indicate your answer by writing one of the following.\n\nLarger\n\nSmaller\n\nThe same\n\nJustify your answer.",
+          "answer": "The same.",
+          "solution": "Both bars experience the same torque, because the same force $F$ acts perpendicular to the bar at the same distance from the pin. The change in angular momentum equals torque times the time it acts, $\\Delta L = \\tau\\,\\Delta t$, so with the same torque for the same time $t_{1}$ both bars gain the same angular momentum starting from rest. Their angular speeds differ because their rotational inertias differ, but $L = I\\omega$ is the same for both."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u6_60_pq1.png",
+        "ap1_u6_60_pq1b.png"
+      ]
+    },
+    {
+      "number": 2,
+      "page": 4,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u6_60_pq2.png}\n\nA satellite is traveling around Earth in a circular orbit at a constant speed $v$ and at a constant distance $d$ from Earth's surface, as shown above.\n\nAn identical satellite is set into orbit around a new planet. The new planet has the same radius as the radius of Earth but is significantly more massive than Earth. The satellite orbits the same distance $d$ from the surface of the new planet.",
+      "images": [
+        {
+          "file": "ap1_u6_60_pq2.png",
+          "rel": "media/ap1_u6_60_pq2.png",
+          "width": 0.49
+        },
+        {
+          "file": "ap1_u6_60_pq2b.png",
+          "rel": "media/ap1_u6_60_pq2b.png",
+          "width": 0.56
+        },
+        {
+          "file": "ap1_u6_60_pq2c.png",
+          "rel": "media/ap1_u6_60_pq2c.png",
+          "width": 0.71
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). For a circular orbit of radius $R$ the gravitational force supplies the centripetal force: $\\frac{GmM}{R^{2}} = \\frac{mv^{2}}{R}$, so $v = \\sqrt{\\frac{GM}{R}}$. The new planet has the same radius as Earth and the satellite orbits the same distance $d$ above the surface, so the orbital radius $R$ is the same in both cases. The new planet is significantly more massive, so its gravitational force on the satellite is greater and the speed needed for a circular orbit at that radius is greater.\n\nPart (b). The equation gives $T^{2} = \\frac{C}{M}R^{3}$, so for the same orbit radius $R$ a larger planet mass $M$ means a smaller period $T$: $M$ is inversely proportional to $T^{2}$. Since the satellite still travels the same circumference $2\\pi R$, taking less time to go around must mean it is going faster, which is exactly the conclusion of part (a). (In fact $C = 4\\pi^{2}/G$, from setting the gravitational force equal to the centripetal force.)\n\nPart (c). At point A the new solid orbit lies closer to Earth than the original dashed circle, while on the opposite side it reaches farther from Earth than the circle does. Point A is therefore the point of closest approach of the new elliptical orbit, where the satellite must be moving faster than it did in the circular orbit. A force in the direction of the satellite's motion does positive work and increases its speed, so the thruster fired forward, in the same direction as the velocity at A. A force perpendicular to the velocity would only change its direction and could not increase the speed.\n\nPart (d). Point A is the closest point of the elliptical orbit to Earth, so the satellite is at its fastest there. The gravitational force on the satellite always points toward Earth's center, so it exerts no torque about that center and the satellite's angular momentum is conserved: $r_{A}v_{A} = r_{B}v_{B}$. With $r_{A} < r_{B}$ this gives $v_{A} > v_{B}$, so Student 1 is right that the satellite moves faster at A.\n\nPart (e). The only force on the satellite is Earth's gravity, which is directed along the line from the satellite to Earth's center. Its torque about that center is zero, so the angular momentum of the satellite about Earth's center is constant throughout the elliptical orbit and is the same at A and at B. The satellite does move faster at A, but only because its distance $r_{A}$ from Earth is smaller, not because its angular momentum is larger.\n\nPart (f). Point B is farther from Earth than point A. The gravitational potential energy $U = -\\frac{GMm}{r}$ becomes less negative as $r$ increases, so the satellite-Earth system has more gravitational potential energy at B than at A.\n\nPart (g). Point B is the farthest point of the orbit from Earth, so the satellite is at its slowest there, not its fastest. As the satellite moves from A to B its potential energy increases, so its kinetic energy and speed decrease; conservation of angular momentum, $r_{A}v_{A} = r_{B}v_{B}$ with $r_{B} > r_{A}$, gives the same conclusion $v_{B} < v_{A}$. Student 2's premise about the potential energy is correct, but the conclusion drawn from it is backwards.\n\nPart (h). The gravitational field of Earth at the satellite's position is $g = \\frac{GM}{r^{2}}$, where $r$ is the satellite's distance from Earth's center: the field is largest where the satellite is closest to Earth and smallest where it is farthest. The satellite is closest at point A and farthest at point B, so the field starts high at A, drops to a minimum at B and returns to its original value at A after one orbit. Graph 2 shows exactly this.\n\nPart (i). The only force acting on the satellite is Earth's gravity, which is an internal force of the satellite-Earth system, so no external work is done on the system and its total mechanical energy is constant throughout the orbit. As the satellite moves between A and B its kinetic and potential energies trade off, but their sum does not change. Graph 1, the horizontal line, is therefore the correct graph.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "Is the speed of the satellite orbiting the new planet greater than, less than, or the same as the speed of the satellite orbiting Earth? Explain your reasoning.",
+          "answer": "Greater than.",
+          "solution": "For a circular orbit of radius $R$ the gravitational force supplies the centripetal force: $\\frac{GmM}{R^{2}} = \\frac{mv^{2}}{R}$, so $v = \\sqrt{\\frac{GM}{R}}$. The new planet has the same radius as Earth and the satellite orbits the same distance $d$ above the surface, so the orbital radius $R$ is the same in both cases. The new planet is significantly more massive, so its gravitational force on the satellite is greater and the speed needed for a circular orbit at that radius is greater."
+        },
+        {
+          "label": "b",
+          "prompt": "Students find the following equation on the Internet to describe circular orbits in general. The equation may or may not be correct.\n\n$\\frac{MT^{2}}{R^{3}} = C$\n\nIn the equation above, $M$ is the mass of a planet; $T$ is the orbital period of a satellite in a circular orbit; $R$ is the distance from the planet's center to the satellite; and $C$ is a constant with appropriate units.\n\nIs this equation consistent with your reasoning in part (a)? Explain your reasoning.",
+          "answer": "Yes, it is consistent.",
+          "solution": "The equation gives $T^{2} = \\frac{C}{M}R^{3}$, so for the same orbit radius $R$ a larger planet mass $M$ means a smaller period $T$: $M$ is inversely proportional to $T^{2}$. Since the satellite still travels the same circumference $2\\pi R$, taking less time to go around must mean it is going faster, which is exactly the conclusion of part (a). (In fact $C = 4\\pi^{2}/G$, from setting the gravitational force equal to the centripetal force.)"
+        },
+        {
+          "label": "c",
+          "prompt": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u6_60_pq2b.png}\n\nThe original satellite is orbiting clockwise around Earth. When the satellite is at point A in the above figure, it fires a thruster (which exerts a force on the satellite) for a short time, modifying the orbital path. The dashed line in the figure shows the original orbit of the satellite, and the solid line shows the modified orbit.\n\nConsider the force exerted by the thruster at point A that modifies the satellite's orbit from the dashed-line original orbit to the solid-line new orbit. Was the force exerted in the same direction as, in the opposite direction of, or perpendicular to the satellite's velocity at point A? Explain your answer.",
+          "answer": "In the same direction as the satellite's velocity at point A.",
+          "solution": "At point A the new solid orbit lies closer to Earth than the original dashed circle, while on the opposite side it reaches farther from Earth than the circle does. Point A is therefore the point of closest approach of the new elliptical orbit, where the satellite must be moving faster than it did in the circular orbit. A force in the direction of the satellite's motion does positive work and increases its speed, so the thruster fired forward, in the same direction as the velocity at A. A force perpendicular to the velocity would only change its direction and could not increase the speed."
+        },
+        {
+          "label": "d",
+          "prompt": "The satellite has now been in its new orbit for a long time. Two students are discussing the satellite in its new clockwise, elliptical orbit as it travels from point A to point B, and state the following:\n\nStudent 1: The satellite is moving faster at point A because the satellite's angular momentum is greater at point A than at point B.\n\nStudent 2: The satellite is moving faster at point B because the gravitational potential energy of the satellite-Earth system is higher at point B than at point A.\n\nWhich underlined phrase or phrases in student 1's statement are correct, if either? If neither phrase is correct, write “none.”",
+          "answer": "“The satellite is moving faster at point A”",
+          "solution": "Point A is the closest point of the elliptical orbit to Earth, so the satellite is at its fastest there. The gravitational force on the satellite always points toward Earth's center, so it exerts no torque about that center and the satellite's angular momentum is conserved: $r_{A}v_{A} = r_{B}v_{B}$. With $r_{A} < r_{B}$ this gives $v_{A} > v_{B}$, so Student 1 is right that the satellite moves faster at A."
+        },
+        {
+          "label": "e",
+          "prompt": "Which underlined phrase or phrases in student 1's statement are incorrect, if either? If neither phrase is incorrect, write “none.”",
+          "answer": "“the satellite's angular momentum is greater at point A than at point B”",
+          "solution": "The only force on the satellite is Earth's gravity, which is directed along the line from the satellite to Earth's center. Its torque about that center is zero, so the angular momentum of the satellite about Earth's center is constant throughout the elliptical orbit and is the same at A and at B. The satellite does move faster at A, but only because its distance $r_{A}$ from Earth is smaller, not because its angular momentum is larger."
+        },
+        {
+          "label": "f",
+          "prompt": "Which underlined phrase or phrases in student 2's statement are correct, if either? If neither phrase is correct, write “none.”",
+          "answer": "“the gravitational potential energy of the satellite-Earth system is higher at point B than at point A”",
+          "solution": "Point B is farther from Earth than point A. The gravitational potential energy $U = -\\frac{GMm}{r}$ becomes less negative as $r$ increases, so the satellite-Earth system has more gravitational potential energy at B than at A."
+        },
+        {
+          "label": "g",
+          "prompt": "Which underlined phrase or phrases in student 2's statement are incorrect, if either? If neither phrase is incorrect, write “none.”",
+          "answer": "“The satellite is moving faster at point B”",
+          "solution": "Point B is the farthest point of the orbit from Earth, so the satellite is at its slowest there, not its fastest. As the satellite moves from A to B its potential energy increases, so its kinetic energy and speed decrease; conservation of angular momentum, $r_{A}v_{A} = r_{B}v_{B}$ with $r_{B} > r_{A}$, gives the same conclusion $v_{B} < v_{A}$. Student 2's premise about the potential energy is correct, but the conclusion drawn from it is backwards."
+        },
+        {
+          "label": "h",
+          "prompt": "In each of the graphs shown below, the vertical axis represents a quantity that could be related to the satellite and/or Earth while the satellite is in the new elliptical orbit. The horizontal axis represents the position of the satellite as it completes one elliptical orbit, starting and ending at point A.\n\n\\includegraphics[width=0.71\\linewidth]{media/ap1_u6_60_pq2c.png}\n\nWhich of the above graphs best represents the magnitude of the gravitational field at the location of the satellite as it orbits? Briefly explain your reasoning.",
+          "answer": "Graph 2.",
+          "solution": "The gravitational field of Earth at the satellite's position is $g = \\frac{GM}{r^{2}}$, where $r$ is the satellite's distance from Earth's center: the field is largest where the satellite is closest to Earth and smallest where it is farthest. The satellite is closest at point A and farthest at point B, so the field starts high at A, drops to a minimum at B and returns to its original value at A after one orbit. Graph 2 shows exactly this."
+        },
+        {
+          "label": "i",
+          "prompt": "Which of the above graphs best represents the total mechanical energy of the satellite-Earth system as the satellite orbits? Briefly explain your reasoning.",
+          "answer": "Graph 1.",
+          "solution": "The only force acting on the satellite is Earth's gravity, which is an internal force of the satellite-Earth system, so no external work is done on the system and its total mechanical energy is constant throughout the orbit. As the satellite moves between A and B its kinetic and potential energies trade off, but their sum does not change. Graph 1, the horizontal line, is therefore the correct graph."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u6_60_pq2.png",
+        "ap1_u6_60_pq2b.png",
+        "ap1_u6_60_pq2c.png"
+      ]
+    },
+    {
+      "number": 3,
+      "page": 11,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.71\\linewidth]{media/ap1_u6_60_pq3.png}\n\nThe left end of a rod of length $d$ and rotational inertia $I$ is attached to a frictionless horizontal surface by a frictionless pivot, as shown above. Point C marks the center (midpoint) of the rod. The rod is initially motionless but is free to rotate around the pivot. A student will slide a disk of mass $m_{\\mathrm{disk}}$ toward the rod with velocity $v_{0}$ perpendicular to the rod, and the disk will stick to the rod a distance $x$ from the pivot. The student wants the rod-disk system to end up with as much angular speed as possible.",
+      "images": [
+        {
+          "file": "ap1_u6_60_pq3.png",
+          "rel": "media/ap1_u6_60_pq3.png",
+          "width": 0.71
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). The disk's angular momentum about the pivot is $m_{\\mathrm{disk}}v_{0}x$, which grows with the distance $x$ from the pivot, and the torque (or impulse) it delivers to the rod is likewise larger when it strikes farther from the pivot. Because the rod is much more massive than the disk, the disk essentially stops and gives up its angular momentum to the rod. A larger $x$ therefore leaves the rod with more angular momentum and, since its rotational inertia is fixed, more angular speed, so the disk should hit to the right of C, the point farthest from the pivot.\n\nPart (b). In the equation $\\omega$ is directly proportional to $x$, so a bigger $x$ produces a bigger postcollision angular speed. That is the same dependence reasoned in part (a), where hitting the rod farther from the pivot (to the right of C) transfers more angular momentum and gives the rod more angular speed.\n\nPart (c). A more massive disk carries more angular momentum $m_{\\mathrm{disk}}v_{0}x$ into the collision and transfers more of it to the rod, so a larger $m_{\\mathrm{disk}}$ should increase the final angular speed. The equation instead has $m_{\\mathrm{disk}}$ in the denominator, which would make the rod spin more slowly when struck by a heavier disk. It also puts $I$ in the numerator, although a rod with larger rotational inertia should be harder to spin and gain less angular speed for the same angular momentum. The equation even has the right units (1/s), so the flaw is in its dependence on $m_{\\mathrm{disk}}$ and $I$, not in its dimensions.\n\nPart (d). The pivot force acts at the pivot itself and gravity is vertical, parallel to the rotation axis, so neither exerts a torque about the pivot; angular momentum about the pivot is therefore conserved during the collision:\n\n$L_{i} = L_{f}$\n\n$m_{\\mathrm{disk}}v_{0}x = \\left(I + m_{\\mathrm{disk}}x^{2}\\right)\\omega$\n\nThe disk sticks to the rod at distance $x$, so afterwards the system's rotational inertia is the rod's $I$ plus the disk's $m_{\\mathrm{disk}}x^{2}$ about the pivot. Solving:\n\n$\\omega = \\frac{m_{\\mathrm{disk}}v_{0}x}{I + m_{\\mathrm{disk}}x^{2}}$\n\nThe rod length $d$ does not appear because the rod's rotational inertia $I$ already accounts for its size.\n\nPart (e). If the disk bounces backward it ends up with angular momentum in the clockwise direction about the pivot, opposite to its original angular momentum. Its change in angular momentum is therefore larger in magnitude than when it sticks, which is the same rebound argument as for a ball bouncing off a wall. By conservation of angular momentum the rod must gain the extra angular momentum, and since the rod's rotational inertia is unchanged, a larger angular momentum means a larger angular speed. (Equivalently, the disk pushes the rod with a larger impulse when it bounces.)",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "Suppose the rod is much more massive than the disk. To give the rod as much angular speed as possible, should the student make the disk hit the rod to the left of point C, at point C, or to the right of point C?\n\n\\_\\_\\_\\_\\_ To the left of C    \\_\\_\\_\\_\\_ At C    \\_\\_\\_\\_\\_ To the right of C\n\nBriefly explain your reasoning without manipulating equations.",
+          "answer": "To the right of C.",
+          "solution": "The disk's angular momentum about the pivot is $m_{\\mathrm{disk}}v_{0}x$, which grows with the distance $x$ from the pivot, and the torque (or impulse) it delivers to the rod is likewise larger when it strikes farther from the pivot. Because the rod is much more massive than the disk, the disk essentially stops and gives up its angular momentum to the rod. A larger $x$ therefore leaves the rod with more angular momentum and, since its rotational inertia is fixed, more angular speed, so the disk should hit to the right of C, the point farthest from the pivot."
+        },
+        {
+          "label": "b",
+          "prompt": "On the Internet, a student finds the following equation for the postcollision angular speed $\\omega$ of the rod in this situation:\n\n$\\omega = \\frac{m_{\\mathrm{disk}}xv_{0}}{I}$\n\nRegardless of whether this equation for angular speed is correct, does it agree with your qualitative reasoning in part (a)? In other words, does this equation for $\\omega$ have the expected dependence as reasoned in part (a)?\n\n\\_\\_\\_\\_\\_ Yes    \\_\\_\\_\\_\\_ No\n\nBriefly explain your reasoning without deriving an equation for $\\omega$.",
+          "answer": "Yes.",
+          "solution": "In the equation $\\omega$ is directly proportional to $x$, so a bigger $x$ produces a bigger postcollision angular speed. That is the same dependence reasoned in part (a), where hitting the rod farther from the pivot (to the right of C) transfers more angular momentum and gives the rod more angular speed."
+        },
+        {
+          "label": "c",
+          "prompt": "Another student deriving an equation for the postcollision angular speed $\\omega$ of the rod makes a mistake and comes up with\n\n$\\omega = \\frac{Ixv_{0}}{m_{\\mathrm{disk}}d^{4}}$\n\nWithout deriving the correct equation, how can you tell that this equation is not plausible—in other words, that it does not make physical sense? Briefly explain your reasoning.",
+          "answer": "The equation predicts that a larger disk mass gives a smaller angular speed, and that a larger rod rotational inertia gives a larger one; both dependences are backwards.",
+          "solution": "A more massive disk carries more angular momentum $m_{\\mathrm{disk}}v_{0}x$ into the collision and transfers more of it to the rod, so a larger $m_{\\mathrm{disk}}$ should increase the final angular speed. The equation instead has $m_{\\mathrm{disk}}$ in the denominator, which would make the rod spin more slowly when struck by a heavier disk. It also puts $I$ in the numerator, although a rod with larger rotational inertia should be harder to spin and gain less angular speed for the same angular momentum. The equation even has the right units (1/s), so the flaw is in its dependence on $m_{\\mathrm{disk}}$ and $I$, not in its dimensions."
+        },
+        {
+          "label": "d",
+          "prompt": "Immediately before colliding with the rod, the disk's rotational inertia about the pivot is $m_{\\mathrm{disk}}x^{2}$ and its angular momentum with respect to the pivot is $m_{\\mathrm{disk}}v_{0}x$. Derive an equation for the postcollision angular speed $\\omega$ of the rod. Express your answer in terms of $d$, $m_{\\mathrm{disk}}$, $I$, $x$, $v_{0}$, and physical constants, as appropriate.",
+          "answer": "$\\omega = \\frac{m_{\\mathrm{disk}}v_{0}x}{I + m_{\\mathrm{disk}}x^{2}}$",
+          "solution": "The pivot force acts at the pivot itself and gravity is vertical, parallel to the rotation axis, so neither exerts a torque about the pivot; angular momentum about the pivot is therefore conserved during the collision:\n\n$L_{i} = L_{f}$\n\n$m_{\\mathrm{disk}}v_{0}x = \\left(I + m_{\\mathrm{disk}}x^{2}\\right)\\omega$\n\nThe disk sticks to the rod at distance $x$, so afterwards the system's rotational inertia is the rod's $I$ plus the disk's $m_{\\mathrm{disk}}x^{2}$ about the pivot. Solving:\n\n$\\omega = \\frac{m_{\\mathrm{disk}}v_{0}x}{I + m_{\\mathrm{disk}}x^{2}}$\n\nThe rod length $d$ does not appear because the rod's rotational inertia $I$ already accounts for its size."
+        },
+        {
+          "label": "e",
+          "prompt": "Consider the collision for which your equation in part (d) was derived, except now suppose the disk bounces backward off the rod instead of sticking to the rod. Is the postcollision angular speed of the rod when the disk bounces off it greater than, less than, or equal to the postcollision angular speed of the rod when the disk sticks to it?\n\n\\_\\_\\_\\_\\_ Greater than    \\_\\_\\_\\_\\_ Less than    \\_\\_\\_\\_\\_ Equal to\n\nBriefly explain your reasoning.",
+          "answer": "Greater than.",
+          "solution": "If the disk bounces backward it ends up with angular momentum in the clockwise direction about the pivot, opposite to its original angular momentum. Its change in angular momentum is therefore larger in magnitude than when it sticks, which is the same rebound argument as for a ball bouncing off a wall. By conservation of angular momentum the rod must gain the extra angular momentum, and since the rod's rotational inertia is unchanged, a larger angular momentum means a larger angular speed. (Equivalently, the disk pushes the rod with a larger impulse when it bounces.)"
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u6_60_pq3.png"
+      ]
+    },
+    {
+      "number": 4,
+      "page": 16,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u6_60_pq4.png}\n\nTwo ladybugs are standing on a rotating disk that is spinning counterclockwise, as shown in the figure above. Assume that friction in the bearings of the axle is negligible.",
+      "images": [
+        {
+          "file": "ap1_u6_60_pq4.png",
+          "rel": "media/ap1_u6_60_pq4.png",
+          "width": 0.46
+        },
+        {
+          "file": "ap1_u6_60_pq4b.png",
+          "rel": "media/ap1_u6_60_pq4b.png",
+          "width": 0.95
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a i). The two ladybugs stand on the same rigid disk, so they turn through the same angle in the same time and all points on the disk share the same angular speed $\\omega = \\frac{\\Delta\\theta}{\\Delta t}$. Ladybug A is farther from the axle than ladybug B, but that does not change the angular speed, only the linear speed.\n\nPart (a ii). Both ladybugs have the same angular speed $\\omega$, but the linear speed of a point is $v = \\omega r$, where $r$ is its distance from the center. In the figure ladybug A is farther from the axle than ladybug B, so $r_{A} > r_{B}$ and the linear speed of ladybug A is greater.\n\nPart (b). With negligible friction in the bearings there is no external torque on the ladybugs-disk system, so its total angular momentum is conserved. By walking in the direction of rotation, ladybug A gains angular momentum about the axle; to keep the total constant the disk must lose the same amount, so the magnitude of the disk's angular momentum decreases. (Equivalently, while the ladybug accelerates it pushes the disk backward and exerts a torque opposite to the disk's rotation.)\n\nPart (c i). With negligible friction in the axle there is no net external torque, so the angular momentum of the ladybug-disk system is conserved:\n\n$I_{2}\\omega_{2} = I_{1}\\omega_{1}$\n\nOne rotation takes 2.5 s before and 2.0 s after, so $\\omega_{1} = 1/2.5$ and $\\omega_{2} = 1/2.0$ rotations per second (that is, $2\\pi/2.5$ and $2\\pi/2.0$ rad/s). Solving for $I_{2}$:\n\n$I_{2} = \\frac{\\omega_{1}}{\\omega_{2}}I_{1} = \\frac{1/2.5}{1/2.0}I_{1} = \\frac{2.0}{2.5}I_{1} = \\frac{4}{5}I_{1}$\n\nThe system's rotational inertia drops because the ladybug is closer to the axis, and the disk spins faster to compensate.\n\nPart (c ii). The disk's motion changes while the ladybug walks inward: the system's rotational inertia falls and the disk ends up completing a rotation in 2.0 s instead of 2.5 s, so the disk's angular momentum changes. A change in the disk's angular momentum requires a net torque on the disk, which the ladybug exerts. Equivalently, while the ladybug accelerates to stay with the rotating disk, the disk pushes it sideways and, by Newton's third law, the ladybug pushes back on the disk with a non-radial force that torques the disk.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "",
+          "answer": "",
+          "solution": ""
+        },
+        {
+          "label": "a i",
+          "prompt": "Is the angular speed of ladybug A greater than, less than, or the same as the angular speed of ladybug B?\n\n\\_\\_\\_\\_\\_ Greater    \\_\\_\\_\\_\\_ Less    \\_\\_\\_\\_\\_ The same\n\nBriefly justify your answer.",
+          "answer": "The same.",
+          "solution": "The two ladybugs stand on the same rigid disk, so they turn through the same angle in the same time and all points on the disk share the same angular speed $\\omega = \\frac{\\Delta\\theta}{\\Delta t}$. Ladybug A is farther from the axle than ladybug B, but that does not change the angular speed, only the linear speed."
+        },
+        {
+          "label": "a ii",
+          "prompt": "Is the linear speed of ladybug A greater than, less than, or the same as the linear speed of ladybug B?\n\n\\_\\_\\_\\_\\_ Greater    \\_\\_\\_\\_\\_ Less    \\_\\_\\_\\_\\_ The same\n\nBriefly justify your answer.",
+          "answer": "Greater.",
+          "solution": "Both ladybugs have the same angular speed $\\omega$, but the linear speed of a point is $v = \\omega r$, where $r$ is its distance from the center. In the figure ladybug A is farther from the axle than ladybug B, so $r_{A} > r_{B}$ and the linear speed of ladybug A is greater."
+        },
+        {
+          "label": "b",
+          "prompt": "Ladybug A begins walking in a circular path in the direction of the disk's rotation. Does the magnitude of the angular momentum of the disk alone (not the ladybugs-disk system) increase, decrease, or stay the same?\n\n\\_\\_\\_\\_\\_ Increase    \\_\\_\\_\\_\\_ Decrease    \\_\\_\\_\\_\\_ Stay the same\n\nBriefly justify your answer.",
+          "answer": "Decrease.",
+          "solution": "With negligible friction in the bearings there is no external torque on the ladybugs-disk system, so its total angular momentum is conserved. By walking in the direction of rotation, ladybug A gains angular momentum about the axle; to keep the total constant the disk must lose the same amount, so the magnitude of the disk's angular momentum decreases. (Equivalently, while the ladybug accelerates it pushes the disk backward and exerts a torque opposite to the disk's rotation.)"
+        },
+        {
+          "label": "c",
+          "prompt": "In a different scenario, a single ladybug is standing near the edge of the disk at a distance of $0.9R$ from the center, where $R$ is the radius of the disk, as shown in Figure 1 below. The rotational inertia of the ladybug-disk system is $I_{1}$, and the disk completes one rotation in 2.5 s. The ladybug then walks toward the center of the disk to a distance of $0.1R$ from the center and comes to a stop relative to the disk, as shown in Figure 2. Now the rotational inertia of the system is $I_{2}$, and the disk completes one rotation every 2.0 s.\n\n\\includegraphics[width=0.95\\linewidth]{media/ap1_u6_60_pq4b.png}",
+          "answer": "",
+          "solution": ""
+        },
+        {
+          "label": "c i",
+          "prompt": "Derive an equation for $I_{2}$ in terms of $I_{1}$.",
+          "answer": "$I_{2} = \\frac{4}{5}I_{1} = 0.80I_{1}$",
+          "solution": "With negligible friction in the axle there is no net external torque, so the angular momentum of the ladybug-disk system is conserved:\n\n$I_{2}\\omega_{2} = I_{1}\\omega_{1}$\n\nOne rotation takes 2.5 s before and 2.0 s after, so $\\omega_{1} = 1/2.5$ and $\\omega_{2} = 1/2.0$ rotations per second (that is, $2\\pi/2.5$ and $2\\pi/2.0$ rad/s). Solving for $I_{2}$:\n\n$I_{2} = \\frac{\\omega_{1}}{\\omega_{2}}I_{1} = \\frac{1/2.5}{1/2.0}I_{1} = \\frac{2.0}{2.5}I_{1} = \\frac{4}{5}I_{1}$\n\nThe system's rotational inertia drops because the ladybug is closer to the axis, and the disk spins faster to compensate."
+        },
+        {
+          "label": "c ii",
+          "prompt": "While the ladybug is walking toward the center of the disk, does it exert a torque on the disk?\n\n\\_\\_\\_\\_\\_ Yes    \\_\\_\\_\\_\\_ No\n\nBriefly explain your reasoning.",
+          "answer": "Yes.",
+          "solution": "The disk's motion changes while the ladybug walks inward: the system's rotational inertia falls and the disk ends up completing a rotation in 2.0 s instead of 2.5 s, so the disk's angular momentum changes. A change in the disk's angular momentum requires a net torque on the disk, which the ladybug exerts. Equivalently, while the ladybug accelerates to stay with the rotating disk, the disk pushes it sideways and, by Newton's third law, the ladybug pushes back on the disk with a non-radial force that torques the disk."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u6_60_pq4.png",
+        "ap1_u6_60_pq4b.png"
+      ]
+    },
+    {
+      "number": 5,
+      "page": 21,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u6_60_pq5.png}\n\nIdentical blocks 1 and 2 are placed on a horizontal surface at points A and E, respectively, as shown. The surface is frictionless except for the region between points C and D, where the surface is rough. Beginning at time $t_{A}$, block 1 is pushed with a constant horizontal force from point A to point B by a mechanical plunger. Upon reaching point B, block 1 loses contact with the plunger and continues moving to the right along the horizontal surface toward block 2. Block 1 collides with and sticks to block 2 at point E, after which the two-block system continues moving across the surface, eventually passing point F.",
+      "images": [
+        {
+          "file": "ap1_u6_60_pq5.png",
+          "rel": "media/ap1_u6_60_pq5.png",
+          "width": 0.56
+        },
+        {
+          "file": "ap1_u6_60_pq5b.png",
+          "rel": "media/ap1_u6_60_pq5b.png",
+          "width": 0.65
+        },
+        {
+          "file": "ap1_u6_60_pq5c.png",
+          "rel": "media/ap1_u6_60_pq5c.png",
+          "width": 0.53
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). From $t_{A}$ to $t_{B}$ the plunger exerts a constant force, so the center of mass of the two-block system accelerates constantly and its speed rises linearly from rest. From $t_{B}$ to $t_{C}$ the surface is frictionless, so the speed is constant. From $t_{C}$ to $t_{D}$ kinetic friction acts on block 1, so the speed decreases linearly at a constant rate. From $t_{D}$ onward the surface is frictionless again and the speed stays constant; when block 1 sticks to block 2 at $t_{E}$, the collision is internal to the two-block system and conserves its momentum, so the speed of the center of mass does not change at $t_{E}$ and the graph stays continuous there.\n\nPart (b). The angular momentum of the sphere about its center of mass changes only when a net external torque acts about that center. From A to B the pushing force points toward the center of mass, so its lever arm is zero and it exerts no torque about the center. From B to C and from D to E the surface is frictionless, so no force acts on the sphere except gravity and the normal force, which are collinear and through the center and produce no torque. Only between C and D does friction act at the bottom of the sphere, perpendicular to the radius from the center, producing a torque that changes the sphere's angular momentum about its center of mass (making it start to spin).",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "On the axes below, sketch the speed of the center of mass of the two-block system as a function of time, from time $t_{A}$ until the blocks pass point F at time $t_{F}$. The times at which block 1 reaches points A through F are indicated on the time axis.\n\n\\includegraphics[width=0.65\\linewidth]{media/ap1_u6_60_pq5b.png}",
+          "answer": "A straight line from zero at $t_{A}$ rising to a maximum at $t_{B}$; a horizontal segment from $t_{B}$ to $t_{C}$; a straight segment decreasing linearly from $t_{C}$ to $t_{D}$; then a horizontal segment at a lower constant value from $t_{D}$ through $t_{F}$, with no jump at $t_{E}$.",
+          "solution": "From $t_{A}$ to $t_{B}$ the plunger exerts a constant force, so the center of mass of the two-block system accelerates constantly and its speed rises linearly from rest. From $t_{B}$ to $t_{C}$ the surface is frictionless, so the speed is constant. From $t_{C}$ to $t_{D}$ kinetic friction acts on block 1, so the speed decreases linearly at a constant rate. From $t_{D}$ onward the surface is frictionless again and the speed stays constant; when block 1 sticks to block 2 at $t_{E}$, the collision is internal to the two-block system and conserves its momentum, so the speed of the center of mass does not change at $t_{E}$ and the graph stays continuous there."
+        },
+        {
+          "label": "b",
+          "prompt": "The plunger is returned to its original position, and both blocks are removed. A uniform solid sphere is placed at point A, as shown.\n\n\\includegraphics[width=0.53\\linewidth]{media/ap1_u6_60_pq5c.png}\n\nThe sphere is pushed by the plunger from point A to point B with a constant horizontal force that is directed toward the sphere's center of mass. The sphere loses contact with the plunger at point B and continues moving across the horizontal surface toward point E. In which interval(s), if any, does the sphere's angular momentum about its center of mass change? Check all that apply.\n\n\\_\\_\\_\\_\\_ A to B    \\_\\_\\_\\_\\_ B to C    \\_\\_\\_\\_\\_ C to D    \\_\\_\\_\\_\\_ D to E\n\n\\_\\_\\_\\_\\_ None\n\nBriefly explain your reasoning.",
+          "answer": "C to D only.",
+          "solution": "The angular momentum of the sphere about its center of mass changes only when a net external torque acts about that center. From A to B the pushing force points toward the center of mass, so its lever arm is zero and it exerts no torque about the center. From B to C and from D to E the surface is frictionless, so no force acts on the sphere except gravity and the normal force, which are collinear and through the center and produce no torque. Only between C and D does friction act at the bottom of the sphere, perpendicular to the radius from the center, producing a torque that changes the sphere's angular momentum about its center of mass (making it start to spin)."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u6_60_pq5.png",
+        "ap1_u6_60_pq5b.png",
+        "ap1_u6_60_pq5c.png"
+      ]
+    },
+    {
+      "number": 6,
+      "page": 24,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u6_60_pq6.png}\n\nA vertical support rod is fixed at the center of a platform. A light string of length $L$ is attached to the top of the support rod, and the other end of the string is attached to a sphere of mass $m$, as shown above. The platform rotates with an angular speed that can be varied. When the platform rotates with a constant angular speed $\\omega$, the string makes an angle $\\theta$ with the rod.",
+      "images": [
+        {
+          "file": "ap1_u6_60_pq6.png",
+          "rel": "media/ap1_u6_60_pq6.png",
+          "width": 0.34
+        },
+        {
+          "file": "ap1_u6_60_pq6b.png",
+          "rel": "media/ap1_u6_60_pq6b.png",
+          "width": 0.59
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). The platform turns with a constant angular speed $\\omega$ and its rotational inertia is fixed, so its angular momentum $L = I\\omega$ has a constant magnitude. A quantity that does not change with time is a horizontal line, which is Graph B. Graph A would represent a platform whose angular speed first grows and then falls.\n\nPart (b). Because the platform rotates with a constant angular speed, its angular acceleration is zero. The net torque on the platform equals its rotational inertia times its angular acceleration, $\\tau_{\\mathrm{net}} = I\\alpha$, so a zero angular acceleration means the net torque about the center is zero.\n\nPart (c). A very small period means the platform is rotating very rapidly, so the sphere must be whirled around its circle at a very high speed and needs a very large centripetal force. The only horizontal force available is the horizontal component of the string tension, which for a nearly vertical string is small; to provide the needed force the string must swing out almost horizontal, so the angle $\\theta$ with the rod approaches $90^{\\circ}$.\n\nPart (d). The equation shows that $T^{2}$ is proportional to $\\cos\\theta$. As $\\theta$ approaches $90^{\\circ}$, $\\cos\\theta$ becomes very small, so the period $T$ becomes very small, which is exactly what part (c) concluded: a very short period goes with a string that is nearly horizontal.\n\nPart (e). With $\\theta$ held constant, the factor $\\frac{4\\pi^{2}\\cos\\theta}{g}$ in the equation is a constant, so $T^{2} = \\frac{4\\pi^{2}\\cos\\theta}{g}L$ is a straight line when $T^{2}$ is graphed against $L$. The slope is $\\frac{4\\pi^{2}\\cos\\theta}{g}$, so measuring the slope and knowing $\\theta$ gives $g = \\frac{4\\pi^{2}\\cos\\theta}{\\mathrm{slope}}$.\n\nPart (f). The sphere goes around with the platform, so its period of revolution is the period of the platform. A larger angular speed means the platform completes each revolution in less time, $T = 2\\pi/\\omega$, so the period of the sphere decreases.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "\\includegraphics[width=0.59\\linewidth]{media/ap1_u6_60_pq6b.png}\n\nThe platform rotates with a constant angular speed. Which of the above graphs correctly shows the magnitude of the angular momentum of the platform as a function of time $t$ about a vertical axis at the center of the support rod? Briefly justify your answer.",
+          "answer": "Graph B.",
+          "solution": "The platform turns with a constant angular speed $\\omega$ and its rotational inertia is fixed, so its angular momentum $L = I\\omega$ has a constant magnitude. A quantity that does not change with time is a horizontal line, which is Graph B. Graph A would represent a platform whose angular speed first grows and then falls."
+        },
+        {
+          "label": "b",
+          "prompt": "The platform rotates with a constant angular speed. Is the net torque exerted on the platform about its center clockwise, counterclockwise, or zero? Explain your reasoning.",
+          "answer": "Zero.",
+          "solution": "Because the platform rotates with a constant angular speed, its angular acceleration is zero. The net torque on the platform equals its rotational inertia times its angular acceleration, $\\tau_{\\mathrm{net}} = I\\alpha$, so a zero angular acceleration means the net torque about the center is zero."
+        },
+        {
+          "label": "c",
+          "prompt": "As the period of rotation becomes very small, what value does $\\theta$ approach? Without writing any equations or formulas, justify your answer.",
+          "answer": "$\\theta$ approaches $90^{\\circ}$ (the string becomes nearly horizontal).",
+          "solution": "A very small period means the platform is rotating very rapidly, so the sphere must be whirled around its circle at a very high speed and needs a very large centripetal force. The only horizontal force available is the horizontal component of the string tension, which for a nearly vertical string is small; to provide the needed force the string must swing out almost horizontal, so the angle $\\theta$ with the rod approaches $90^{\\circ}$."
+        },
+        {
+          "label": "d",
+          "prompt": "A student derives an equation for the square of the period of revolution $T$ of the sphere as a function of $\\theta$:\n\n$T^{2} = (4\\pi^{2})\\frac{L\\cos\\theta}{g}$\n\nIndicate whether the equation is consistent with your answer in part (c) and explain why.",
+          "answer": "Yes, it is consistent.",
+          "solution": "The equation shows that $T^{2}$ is proportional to $\\cos\\theta$. As $\\theta$ approaches $90^{\\circ}$, $\\cos\\theta$ becomes very small, so the period $T$ becomes very small, which is exactly what part (c) concluded: a very short period goes with a string that is nearly horizontal."
+        },
+        {
+          "label": "e",
+          "prompt": "In a series of experimental trials, a group of students changes $L$ and adjusts $T$ to keep $\\theta$ constant. They record $L$ and $T$ for each trial. If the students use the equation given in part (d), what quantities could they graph to yield a straight line whose slope could be used to find the acceleration due to gravity, $g$?",
+          "answer": "$T^{2}$ on the vertical axis and $L$ on the horizontal axis.",
+          "solution": "With $\\theta$ held constant, the factor $\\frac{4\\pi^{2}\\cos\\theta}{g}$ in the equation is a constant, so $T^{2} = \\frac{4\\pi^{2}\\cos\\theta}{g}L$ is a straight line when $T^{2}$ is graphed against $L$. The slope is $\\frac{4\\pi^{2}\\cos\\theta}{g}$, so measuring the slope and knowing $\\theta$ gives $g = \\frac{4\\pi^{2}\\cos\\theta}{\\mathrm{slope}}$."
+        },
+        {
+          "label": "f",
+          "prompt": "As the angular speed of the platform increases, does the period of revolution of the sphere increase, decrease, or stay the same? Briefly explain your reasoning.",
+          "answer": "It decreases.",
+          "solution": "The sphere goes around with the platform, so its period of revolution is the period of the platform. A larger angular speed means the platform completes each revolution in less time, $T = 2\\pi/\\omega$, so the period of the sphere decreases."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u6_60_pq6.png",
+        "ap1_u6_60_pq6b.png"
+      ]
+    },
+    {
+      "number": 7,
+      "page": 28,
+      "qtype": "frq",
+      "stem": "",
+      "images": [
+        {
+          "file": "ap1_u6_60_pq7.png",
+          "rel": "media/ap1_u6_60_pq7.png",
+          "width": 0.5
+        },
+        {
+          "file": "ap1_u6_60_pq7b.png",
+          "rel": "media/ap1_u6_60_pq7b.png",
+          "width": 0.22
+        },
+        {
+          "file": "ap1_u6_60_pq7c.png",
+          "rel": "media/ap1_u6_60_pq7c.png",
+          "width": 0.4
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). Both spring scales pull with the same constant force $F_{S}$ at the same radius $R_{p}$, so the two pulleys experience the same torque. Pulley A is a solid disk with its mass spread evenly, while Pulley B has most of its mass concentrated at the outer rim, far from the axis, so Pulley B has the larger rotational inertia. The same torque on the smaller rotational inertia gives Pulley A a larger angular acceleration, so its angular speed grows faster and it completes one revolution before Pulley B.\n\nPart (b i). The rotational form of Newton's second law for Pulley A is\n\n$\\vec{\\alpha} = \\frac{\\vec{\\tau}_{\\mathrm{net}}}{I}$ so $\\alpha = \\frac{F_{S}R_{p}}{I_{A}}$\n\nbecause the cord is pulled tangentially at the rim, a distance $R_{p}$ from the axis, so the torque is $\\tau = F_{S}R_{p}$. One revolution is an angular displacement of $2\\pi$ radians, and the pulley starts from rest, so\n\n$\\theta = \\theta_{0} + \\omega_{0}t + \\frac{1}{2}\\alpha t^{2}$ gives $2\\pi = 0 + 0 + \\frac{1}{2}\\left(\\frac{F_{S}R_{p}}{I_{A}}\\right)t_{A}^{2}$\n\n$t_{A}^{2} = 4\\pi\\left(\\frac{I_{A}}{F_{S}R_{p}}\\right)$ so $t_{A} = \\sqrt{\\frac{4\\pi I_{A}}{F_{S}R_{p}}}$\n\nThe mass $M_{p}$ does not appear separately because it is already contained in $I_{A}$.\n\nPart (b ii). The derived equation shows that $t_{A}$ grows with the rotational inertia $I_{A}$ (it is proportional to $\\sqrt{I_{A}}$). A pulley with a smaller rotational inertia therefore needs less time to complete one revolution, which is exactly the conclusion reached in part (a): Pulley A, with the smaller rotational inertia, finishes first.\n\nPart (c). The torque on Pulley A comes from the tension $T$ in the rope acting at radius $R_{p}$, so $\\tau = TR_{p}$. The block falls with a constant acceleration, so the tension is constant (and smaller than $Mg$, since the block is accelerating) and the net torque on the pulley is not changing. This constant torque points in the same direction as the pulley's rotation, so the pulley's angular speed keeps increasing; with a fixed rotational inertia, the magnitude of its angular momentum $L = I_{A}\\omega$ is increasing.\n\nPart (d). The torque from the cord is $\\tau = F_{S}r$, where $r$ is the perpendicular distance from the pulley's center to the line of the cord. As the cord unwinds and the vertical part moves closer to the center, $r$ decreases, so with the same constant force $F_{S}$ the net torque on the pulley is decreasing. That torque still acts in the same direction as the pulley's rotation, so the angular speed keeps increasing and the rotational kinetic energy $\\frac{1}{2}I\\omega^{2}$ is increasing.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u6_60_pq7.png}\n\nTwo identical spring scales are each attached to a cord that is wrapped around a pulley, as shown in Figure 1. The two pulleys have identical mass $M_{p}$ and radius $R_{p}$. However, Pulley A is a solid disk, whereas Pulley B has most of its mass located at its outer rim. Both pulleys can rotate about their centers with negligible friction in their axles.\n\nThe pulleys are initially at rest when the two spring scales are pulled with the same constant force $F_{S}$, causing both pulleys to rotate. Indicate which of the pulleys, if either, will complete one revolution first by writing one of the following.\n\nPulley A\n\nPulley B\n\nBoth pulleys will complete one revolution at the same time.\n\nJustify your answer using qualitative reasoning beyond referencing equations.",
+          "answer": "Pulley A.",
+          "solution": "Both spring scales pull with the same constant force $F_{S}$ at the same radius $R_{p}$, so the two pulleys experience the same torque. Pulley A is a solid disk with its mass spread evenly, while Pulley B has most of its mass concentrated at the outer rim, far from the axis, so Pulley B has the larger rotational inertia. The same torque on the smaller rotational inertia gives Pulley A a larger angular acceleration, so its angular speed grows faster and it completes one revolution before Pulley B."
+        },
+        {
+          "label": "b i",
+          "prompt": "Derive an equation for the time $t_{A}$ it takes Pulley A to complete one revolution. Let $I_{A}$ be the pulley's rotational inertia. Express your answer in terms of $F_{S}$, $I_{A}$, $M_{p}$, $R_{p}$, and physical constants, as appropriate. Begin your derivation by writing a fundamental physics principle or an equation from the reference information.",
+          "answer": "$t_{A} = \\sqrt{\\frac{4\\pi I_{A}}{F_{S}R_{p}}}$",
+          "solution": "The rotational form of Newton's second law for Pulley A is\n\n$\\vec{\\alpha} = \\frac{\\vec{\\tau}_{\\mathrm{net}}}{I}$ so $\\alpha = \\frac{F_{S}R_{p}}{I_{A}}$\n\nbecause the cord is pulled tangentially at the rim, a distance $R_{p}$ from the axis, so the torque is $\\tau = F_{S}R_{p}$. One revolution is an angular displacement of $2\\pi$ radians, and the pulley starts from rest, so\n\n$\\theta = \\theta_{0} + \\omega_{0}t + \\frac{1}{2}\\alpha t^{2}$ gives $2\\pi = 0 + 0 + \\frac{1}{2}\\left(\\frac{F_{S}R_{p}}{I_{A}}\\right)t_{A}^{2}$\n\n$t_{A}^{2} = 4\\pi\\left(\\frac{I_{A}}{F_{S}R_{p}}\\right)$ so $t_{A} = \\sqrt{\\frac{4\\pi I_{A}}{F_{S}R_{p}}}$\n\nThe mass $M_{p}$ does not appear separately because it is already contained in $I_{A}$."
+        },
+        {
+          "label": "b ii",
+          "prompt": "Justify how your derived equation in part (b)(i) is or is not consistent with your reasoning in part (a).",
+          "answer": "The equation is consistent: $t_{A}$ is proportional to $\\sqrt{I_{A}}$, so the pulley with the smaller rotational inertia completes a revolution in less time.",
+          "solution": "The derived equation shows that $t_{A}$ grows with the rotational inertia $I_{A}$ (it is proportional to $\\sqrt{I_{A}}$). A pulley with a smaller rotational inertia therefore needs less time to complete one revolution, which is exactly the conclusion reached in part (a): Pulley A, with the smaller rotational inertia, finishes first."
+        },
+        {
+          "label": "c",
+          "prompt": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u6_60_pq7b.png}\n\nA block of mass $M$ is attached to Pulley A, as shown in Figure 2. The block is released from rest.\n\nDescribe how the net torque exerted on the pulley and the magnitude of the angular momentum of the pulley are changing, if at all, a short time after the block is released.\n\nNet torque: \\_\\_\\_\\_\\_ Increasing    \\_\\_\\_\\_\\_ Decreasing    \\_\\_\\_\\_\\_ Not changing\n\nAngular momentum: \\_\\_\\_\\_\\_ Increasing    \\_\\_\\_\\_\\_ Decreasing    \\_\\_\\_\\_\\_ Not changing\n\nBriefly describe how you arrived at your answers.",
+          "answer": "Net torque: Not changing. Angular momentum: Increasing.",
+          "solution": "The torque on Pulley A comes from the tension $T$ in the rope acting at radius $R_{p}$, so $\\tau = TR_{p}$. The block falls with a constant acceleration, so the tension is constant (and smaller than $Mg$, since the block is accelerating) and the net torque on the pulley is not changing. This constant torque points in the same direction as the pulley's rotation, so the pulley's angular speed keeps increasing; with a fixed rotational inertia, the magnitude of its angular momentum $L = I_{A}\\omega$ is increasing."
+        },
+        {
+          "label": "d",
+          "prompt": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u6_60_pq7c.png}\n\nA long cord of negligible mass is wrapped around a third pulley, Pulley C, and attached to a spring scale, as shown in Figure 3. The spring scale is pulled downward so that it exerts a constant force of magnitude $F_{S}$ on the cord. As the spring scale moves down a significant distance, the vertical portion of the cord moves closer and closer to the center of the pulley.\n\nPredict how the net torque exerted on the pulley and the rotational kinetic energy of the pulley will be changing, if at all, as the spring scale moves downward and the vertical portion moves closer to the center of the pulley.\n\nNet torque: \\_\\_\\_\\_\\_ Increasing    \\_\\_\\_\\_\\_ Decreasing    \\_\\_\\_\\_\\_ Not changing\n\nRotational kinetic energy: \\_\\_\\_\\_\\_ Increasing    \\_\\_\\_\\_\\_ Decreasing    \\_\\_\\_\\_\\_ Not changing\n\nBriefly provide reasoning for your predictions.",
+          "answer": "Net torque: Decreasing. Rotational kinetic energy: Increasing.",
+          "solution": "The torque from the cord is $\\tau = F_{S}r$, where $r$ is the perpendicular distance from the pulley's center to the line of the cord. As the cord unwinds and the vertical part moves closer to the center, $r$ decreases, so with the same constant force $F_{S}$ the net torque on the pulley is decreasing. That torque still acts in the same direction as the pulley's rotation, so the angular speed keeps increasing and the rotational kinetic energy $\\frac{1}{2}I\\omega^{2}$ is increasing."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u6_60_pq7.png",
+        "ap1_u6_60_pq7b.png",
+        "ap1_u6_60_pq7c.png"
+      ]
+    },
+    {
+      "number": 8,
+      "page": 35,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.65\\linewidth]{media/ap1_u6_60_pq8.png}\n\nA light string of total length $L$ is wrapped completely around the axle of a spinning toy top. The radius of the axle is $r$ and the rotational inertia of the top is $I$. The top is initially at rest and the axle is held vertically with respect to a horizontal table. At time $t = 0$ a force with constant magnitude $F$ pulls the string outwards from the axle of the top, which causes the top to rotate. After a time $T$ the string loses contact with the axle of the top and the top spins on the table with an angular speed $\\omega$. Assume the top always remains upright and there is negligible friction between the top and the table.",
+      "images": [
+        {
+          "file": "ap1_u6_60_pq8.png",
+          "rel": "media/ap1_u6_60_pq8.png",
+          "width": 0.65
+        },
+        {
+          "file": "ap1_u6_60_pq8b.png",
+          "rel": "media/ap1_u6_60_pq8b.png",
+          "width": 0.76
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). The force pulls the string out over the length of the string, so a string of length $2L$ is pulled through twice the distance and the same force $F$ does twice as much work on the top. That work becomes the top's rotational kinetic energy, $\\frac{1}{2}I\\omega^{2}$, and since the top's rotational inertia is unchanged, more rotational kinetic energy means a larger angular speed.\n\nPart (b). The same force pulling the same string length $L$ does the same work on either top, so both tops gain the same rotational kinetic energy. But $\\frac{1}{2}I_{B}\\omega_{B}^{2}$ equals $\\frac{1}{2}I\\omega^{2}$ with $I_{B} = 2I$, so the larger rotational inertia must be balanced by a smaller angular speed. Equivalently, the same torque acts through the same angular displacement, and the top with the larger rotational inertia has the smaller angular acceleration and ends with the smaller angular speed.\n\nPart (c). In the equation $\\omega$ is proportional to $\\sqrt{L}$, so a longer string gives a larger angular speed, which agrees with part (a), where the string of length $2L$ produced the larger $\\omega_{A}$. The inertia $I$ is in the denominator under the square root, so a larger rotational inertia gives a smaller angular speed, which agrees with part (b), where the top with $I_{B} = 2I$ produced the smaller $\\omega_{B}$.\n\nPart (d). After the string loses contact, the top spins on the table with negligible friction, so there is no net external torque on the top about the vertical axis through its center. With zero net torque the angular momentum $L = I\\omega$ is constant, so the top keeps spinning at the angular speed $\\omega$ it had when the string came off.\n\nPart (e). After the string loses contact at time $T$ no torque acts on the top, so it keeps spinning at the constant angular speed $\\omega$ it has reached. Its angular displacement must then keep increasing at a constant rate, so the graph after $T$ should be a straight line with a positive slope, not the horizontal line shown, which would mean the top stopped. The concave-up curve before $T$ is correct, because the angular speed is increasing.\n\nPart (f). While the string is being pulled, the constant force $F$ at radius $r$ gives a constant torque, and the rotational inertia is fixed, so the angular acceleration is constant. The angular velocity must therefore increase linearly with time: the graph before $T$ should be a straight line with positive slope from the origin to $T$, not the curve shown. The horizontal part after $T$ is correct, because the angular speed is then constant.\n\nPart (g). After the string loses contact there is no net torque on the top, so the angular acceleration should be zero: the graph after $T$ should be a horizontal line lying on the time axis, not a constant negative value. The positive constant value before $T$ is correct, because the torque $Fr$ from the constant force is constant.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "The original string is replaced with a new string of length $2L$. The string is again pulled with a constant force of magnitude $F$. When the string loses contact with the top, the angular speed of the top is $\\omega_{A}$. Is $\\omega_{A}$ greater than, less than, or equal to $\\omega$? Justify your answer without citing or manipulating equations.",
+          "answer": "$\\omega_{A}$ is greater than $\\omega$.",
+          "solution": "The force pulls the string out over the length of the string, so a string of length $2L$ is pulled through twice the distance and the same force $F$ does twice as much work on the top. That work becomes the top's rotational kinetic energy, $\\frac{1}{2}I\\omega^{2}$, and since the top's rotational inertia is unchanged, more rotational kinetic energy means a larger angular speed."
+        },
+        {
+          "label": "b",
+          "prompt": "The original string of length $L$ is used to spin a second top that also has an axle with radius $r$, but a larger rotational inertia $I_{B} = 2I$. The string is pulled with the same constant force of magnitude $F$. When the string loses contact with the top, the angular speed of the second top is $\\omega_{B}$. Is $\\omega_{B}$ greater than, less than, or equal to $\\omega$? Justify your answer without citing or manipulating equations.",
+          "answer": "$\\omega_{B}$ is less than $\\omega$.",
+          "solution": "The same force pulling the same string length $L$ does the same work on either top, so both tops gain the same rotational kinetic energy. But $\\frac{1}{2}I_{B}\\omega_{B}^{2}$ equals $\\frac{1}{2}I\\omega^{2}$ with $I_{B} = 2I$, so the larger rotational inertia must be balanced by a smaller angular speed. Equivalently, the same torque acts through the same angular displacement, and the top with the larger rotational inertia has the smaller angular acceleration and ends with the smaller angular speed."
+        },
+        {
+          "label": "c",
+          "prompt": "A student derives the following equation to predict the final angular speed of the top:\n\n$\\omega = \\sqrt{\\frac{2FL}{I}}$\n\nWhether or not this equation is correct, does it match your reasoning in parts (a) and (b)?",
+          "answer": "Yes, it matches.",
+          "solution": "In the equation $\\omega$ is proportional to $\\sqrt{L}$, so a longer string gives a larger angular speed, which agrees with part (a), where the string of length $2L$ produced the larger $\\omega_{A}$. The inertia $I$ is in the denominator under the square root, so a larger rotational inertia gives a smaller angular speed, which agrees with part (b), where the top with $I_{B} = 2I$ produced the smaller $\\omega_{B}$."
+        },
+        {
+          "label": "d",
+          "prompt": "Once the string has been pulled for a certain amount of time $T$, the string comes off and the top spins on the table.\n\nDescribe any changes in the top's angular momentum about a vertical axis through the center of the top after the string loses contact with the top. Explain your answer.",
+          "answer": "The angular momentum does not change; it stays the same.",
+          "solution": "After the string loses contact, the top spins on the table with negligible friction, so there is no net external torque on the top about the vertical axis through its center. With zero net torque the angular momentum $L = I\\omega$ is constant, so the top keeps spinning at the angular speed $\\omega$ it had when the string came off."
+        },
+        {
+          "label": "e",
+          "prompt": "A student makes sketches of the angular displacement $\\theta$, angular velocity $\\omega$, and angular acceleration $\\alpha$ of the top as functions of time. The graphs below represent the time interval from when the string is first pulled until after the string loses contact with the top at time $T$. Consider the parts of the graph for the time before $T$ and the time after $T$. Each graph is consistent with the motion of the top for one part and inconsistent for the other part.\n\n\\includegraphics[width=0.76\\linewidth]{media/ap1_u6_60_pq8b.png}\n\nFor which part of the graph, either the time before $T$ or the time after $T$, is the graph of the angular displacement $\\theta$ inconsistent with the motion of the top as described directly above the graphs? Explain how to correct the part of the graph that is inconsistent.",
+          "answer": "The part after $T$ is inconsistent.",
+          "solution": "After the string loses contact at time $T$ no torque acts on the top, so it keeps spinning at the constant angular speed $\\omega$ it has reached. Its angular displacement must then keep increasing at a constant rate, so the graph after $T$ should be a straight line with a positive slope, not the horizontal line shown, which would mean the top stopped. The concave-up curve before $T$ is correct, because the angular speed is increasing."
+        },
+        {
+          "label": "f",
+          "prompt": "For which part of the graph, either the time before $T$ or the time after $T$, is the graph of the angular velocity $\\omega$ inconsistent with the motion of the top as described directly above the graphs? Explain how to correct the part of the graph that is inconsistent.",
+          "answer": "The part before $T$ is inconsistent.",
+          "solution": "While the string is being pulled, the constant force $F$ at radius $r$ gives a constant torque, and the rotational inertia is fixed, so the angular acceleration is constant. The angular velocity must therefore increase linearly with time: the graph before $T$ should be a straight line with positive slope from the origin to $T$, not the curve shown. The horizontal part after $T$ is correct, because the angular speed is then constant."
+        },
+        {
+          "label": "g",
+          "prompt": "For which part of the graph, either the time before $T$ or the time after $T$, is the graph of the angular acceleration $\\alpha$ inconsistent with the motion of the top as described directly above the graphs? Explain how to correct the part of the graph that is inconsistent.",
+          "answer": "The part after $T$ is inconsistent.",
+          "solution": "After the string loses contact there is no net torque on the top, so the angular acceleration should be zero: the graph after $T$ should be a horizontal line lying on the time axis, not a constant negative value. The positive constant value before $T$ is correct, because the torque $Fr$ from the constant force is constant."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u6_60_pq8.png",
+        "ap1_u6_60_pq8b.png"
+      ]
+    },
+    {
+      "number": 9,
+      "page": 41,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.65\\linewidth]{media/ap1_u6_60_pq9.png}\n\nA light string of total length $L$ is wrapped completely around the axle of a spinning toy top. The radius of the axle is $r$ and the rotational inertia of the top is $I$. The top is initially at rest and the axle is held vertically with respect to a horizontal table. At time $t = 0$ a force with constant magnitude $F$ pulls the string outwards from the axle of the top, which causes the top to rotate. After a time $T$ the string loses contact with the axle of the top and the top spins on the table with an angular speed $\\omega$. Assume the top always remains upright and there is negligible friction between the top and the table.",
+      "images": [
+        {
+          "file": "ap1_u6_60_pq9.png",
+          "rel": "media/ap1_u6_60_pq9.png",
+          "width": 0.65
+        },
+        {
+          "file": "ap1_u6_60_pq9b.png",
+          "rel": "media/ap1_u6_60_pq9b.png",
+          "width": 0.76
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a). A larger force at the same axle radius gives a larger torque on the top, so the top has a larger angular acceleration and speeds up faster. Spinning faster, it winds the same string of length $L$ off the axle in less time, so the string loses contact with the top after a shorter time: $T_{A} < T$.\n\nPart (b). With the same axle radius, the same force gives the same torque $Fr$ on either top. The second top has the smaller rotational inertia, so its angular acceleration is larger and it spins up faster. Reaching the angular speed that unwinds the string sooner, it lets go of the string in less time: $T_{B} < T$.\n\nPart (c). In the equation the force $F$ is in the denominator under the square root, so a larger force gives a smaller time: the doubled force $F_{A} = 2F$ gives $T_{A} < T$, as reasoned in part (a). The rotational inertia $I$ is in the numerator, so a smaller rotational inertia gives a smaller time: $I_{B} = \\frac{1}{2}I$ gives $T_{B} < T$, as reasoned in part (b).\n\nPart (d). After the string comes off, the friction between the top and the table exerts a constant external torque on the top about the vertical axis, directed opposite to the rotation. That torque reduces the top's angular momentum, so the angular momentum (and with it the angular speed) decreases steadily with time instead of staying constant.\n\nPart (e). After the string comes off, the constant frictional torque slows the top at a constant rate, so its angular speed decreases uniformly and $\\theta$ must grow ever more slowly. The graph after $T$ should therefore be a concave-down curve whose slope decreases with time, not the straight line of constant positive slope shown. The concave-up curve before $T$ is correct, because the top speeds up with constant angular acceleration while the string is pulled.\n\nPart (f). After the pull ends, the constant torque from friction on the table slows the top, so the angular speed should decrease linearly with time: the graph after $T$ should be a straight line with negative slope, not the horizontal line shown, which would mean no friction. The rising straight line before $T$ is correct, because the torque from the constant force is constant.\n\nPart (g). After the string loses contact the table exerts a constant resistive torque opposite to the top's rotation, so the angular acceleration should be a negative constant: the graph after $T$ should be a horizontal line below the time axis, not the same positive value extending past $T$. The constant positive value before $T$ is correct, because the string exerts a constant torque $Fr$ in the direction of rotation.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "The string is again wrapped around the axle of the top. The string is pulled with a new constant force $F_{A} = 2F$, and at time $T_{A}$ the string loses contact with the top. Is $T_{A}$ greater than, less than, or equal to $T$? Justify your answer without citing or manipulating equations.",
+          "answer": "$T_{A}$ is less than $T$.",
+          "solution": "A larger force at the same axle radius gives a larger torque on the top, so the top has a larger angular acceleration and speeds up faster. Spinning faster, it winds the same string of length $L$ off the axle in less time, so the string loses contact with the top after a shorter time: $T_{A} < T$."
+        },
+        {
+          "label": "b",
+          "prompt": "The string is wrapped around a second top with smaller rotational inertia $I_{B} = \\frac{1}{2}I$. The axle of the second top is the same radius as the radius of the axle of the first top. The same constant force with magnitude $F$ is applied to the string, and at time $T_{B}$ the string loses contact with the top. Is $T_{B}$ greater than, less than, or equal to $T$? Justify your answer without citing or manipulating equations.",
+          "answer": "$T_{B}$ is less than $T$.",
+          "solution": "With the same axle radius, the same force gives the same torque $Fr$ on either top. The second top has the smaller rotational inertia, so its angular acceleration is larger and it spins up faster. Reaching the angular speed that unwinds the string sooner, it lets go of the string in less time: $T_{B} < T$."
+        },
+        {
+          "label": "c",
+          "prompt": "A student derives the following equation to predict the amount of time over which the string is in contact with the top:\n\n$T = \\sqrt{\\frac{2IL}{Fr^{2}}}$\n\nWhether or not this equation is correct, does it match your reasoning in parts (a) and (b)?",
+          "answer": "Yes, it matches.",
+          "solution": "In the equation the force $F$ is in the denominator under the square root, so a larger force gives a smaller time: the doubled force $F_{A} = 2F$ gives $T_{A} < T$, as reasoned in part (a). The rotational inertia $I$ is in the numerator, so a smaller rotational inertia gives a smaller time: $I_{B} = \\frac{1}{2}I$ gives $T_{B} < T$, as reasoned in part (b)."
+        },
+        {
+          "label": "d",
+          "prompt": "Once the string has been pulled for a certain amount of time $T$, the string comes off and the top spins on the table. Now consider the case in which friction between the top and the table is not negligible, and the friction exerts a constant torque on the top about a vertical axis through the center of the top.\n\nDescribe any changes in the top's angular momentum about a vertical axis through the center of the top after the string loses contact with the top. Explain your answer.",
+          "answer": "The angular momentum decreases.",
+          "solution": "After the string comes off, the friction between the top and the table exerts a constant external torque on the top about the vertical axis, directed opposite to the rotation. That torque reduces the top's angular momentum, so the angular momentum (and with it the angular speed) decreases steadily with time instead of staying constant."
+        },
+        {
+          "label": "e",
+          "prompt": "A student makes sketches of the angular displacement $\\theta$, angular velocity $\\omega$, and angular acceleration $\\alpha$ of the top as functions of time. The graphs below represent the time interval from when the string is first pulled until after the string loses contact with the top at time $T$. Consider the parts of the graph for the time before $T$ and the time after $T$. Each graph is consistent with the motion of the top for one part and inconsistent for the other part.\n\n\\includegraphics[width=0.76\\linewidth]{media/ap1_u6_60_pq9b.png}\n\nFor which part of the graph, either the time before $T$ or the time after $T$, is the graph of the angular displacement $\\theta$ inconsistent with the motion of the top in the case in which friction is not negligible? Explain how to correct the part of the graph that is inconsistent.",
+          "answer": "The part after $T$ is inconsistent.",
+          "solution": "After the string comes off, the constant frictional torque slows the top at a constant rate, so its angular speed decreases uniformly and $\\theta$ must grow ever more slowly. The graph after $T$ should therefore be a concave-down curve whose slope decreases with time, not the straight line of constant positive slope shown. The concave-up curve before $T$ is correct, because the top speeds up with constant angular acceleration while the string is pulled."
+        },
+        {
+          "label": "f",
+          "prompt": "For which part of the graph, either the time before $T$ or the time after $T$, is the graph of the angular velocity $\\omega$ inconsistent with the motion of the top in the case in which friction is not negligible? Explain how to correct the part of the graph that is inconsistent.",
+          "answer": "The part after $T$ is inconsistent.",
+          "solution": "After the pull ends, the constant torque from friction on the table slows the top, so the angular speed should decrease linearly with time: the graph after $T$ should be a straight line with negative slope, not the horizontal line shown, which would mean no friction. The rising straight line before $T$ is correct, because the torque from the constant force is constant."
+        },
+        {
+          "label": "g",
+          "prompt": "For which part of the graph, either the time before $T$ or the time after $T$, is the graph of the angular acceleration $\\alpha$ inconsistent with the motion of the top in the case in which friction is not negligible? Explain how to correct the part of the graph that is inconsistent.",
+          "answer": "The part after $T$ is inconsistent.",
+          "solution": "After the string loses contact the table exerts a constant resistive torque opposite to the top's rotation, so the angular acceleration should be a negative constant: the graph after $T$ should be a horizontal line below the time axis, not the same positive value extending past $T$. The constant positive value before $T$ is correct, because the string exerts a constant torque $Fr$ in the direction of rotation."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u6_60_pq9.png",
+        "ap1_u6_60_pq9b.png"
+      ]
+    },
+    {
+      "number": 10,
+      "page": 47,
+      "qtype": "frq",
+      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u6_60_pq10.png}\n\nA wooden wheel of mass $M$, consisting of a rim with spokes, rolls down a ramp that makes an angle $\\theta$ with the horizontal, as shown above. The ramp exerts a force of static friction on the wheel so that the wheel rolls without slipping.",
+      "images": [
+        {
+          "file": "ap1_u6_60_pq10.png",
+          "rel": "media/ap1_u6_60_pq10.png",
+          "width": 0.55
+        },
+        {
+          "file": "ap1_u6_60_pq10b.png",
+          "rel": "media/ap1_u6_60_pq10b.png",
+          "width": 0.35
+        }
+      ],
+      "answer": "",
+      "solution": "Part (a i). The wheel touches the ramp at one point, the contact point. Gravity acts at the center of mass and points straight down, labelled $Mg$. At the contact point the ramp pushes the wheel with the normal force, perpendicular to the ramp and toward the center of the wheel, and with the force of static friction, along the ramp pointing up the incline (toward the left) so that the contact point does not slip. Each arrow starts on the point where the force acts and points away from it, and no other forces act on the wheel.\n\nPart (a ii). The angular velocity about the center of mass changes only if there is a net torque about that center. Gravity acts at the center itself, and the normal force points along the line from the contact point to the center, so neither has a lever arm about the center of mass. Only the friction force at the contact point is perpendicular to the radius from the center and exerts a torque about the center of mass, so friction alone is responsible for the changing angular velocity.\n\nPart (b). Along the ramp, the component of the wheel's weight pulls down the incline with magnitude $Mg\\sin\\theta$, and static friction $F_{f}$ opposes it, pointing up the incline. The force directed opposite to friction is that component of gravity, so the given information says $F_{f} = 0.4Mg\\sin\\theta$. Newton's second law along the ramp then gives\n\n$\\sum F_{\\parallel} = Mg\\sin\\theta - F_{f} = Mg\\sin\\theta - 0.4Mg\\sin\\theta = 0.6Mg\\sin\\theta$\n\n$a = \\frac{\\sum F_{\\parallel}}{M} = \\frac{0.6Mg\\sin\\theta}{M} = 0.6g\\sin\\theta$\n\nso the center of mass accelerates down the ramp at $0.6g\\sin\\theta$.\n\nPart (c i). Along the ramp gravity pulls each object down the incline with the same component $Mg\\sin\\theta$, since both have mass $M$. The wheel also experiences static friction pointing up the incline to make it roll without slipping, so the net force along the ramp on the wheel is smaller, $Mg\\sin\\theta - F_{f}$. The ice block slides with negligible friction, so its net force is the full $Mg\\sin\\theta$, it has the greater acceleration, and it reaches the bottom with the greater speed.\n\nPart (c ii). Both objects start from rest at the same height, so the wheel-Earth system and the block-Earth system lose the same gravitational potential energy $Mg\\Delta h$ on the way down. For the ice block all of that energy becomes translational kinetic energy, $\\frac{1}{2}Mv^{2}$. For the wheel, rolling without slipping also makes it spin, so part of the energy becomes rotational kinetic energy and only the remainder is translational; the wheel therefore reaches the bottom with the smaller speed.",
+      "choices": [],
+      "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "",
+          "answer": "",
+          "solution": ""
+        },
+        {
+          "label": "a i",
+          "prompt": "On the diagram below, draw and label the forces (not components) that act on the wheel as it rolls down the ramp, which is indicated by the dashed line. To clearly indicate at which point on the wheel each force is exerted, draw each force as a distinct arrow starting on, and pointing away from, the point at which the force is exerted. The lengths of the arrows need not indicate the relative magnitudes of the forces.\n\n\\includegraphics[width=0.35\\linewidth]{media/ap1_u6_60_pq10b.png}",
+          "answer": "Three forces: the gravitational force $Mg$ downward from the wheel's center; the static friction force at the contact point, pointing up the ramp (up and to the left); and the normal force at the contact point, perpendicular to the ramp and toward the wheel's center.",
+          "solution": "The wheel touches the ramp at one point, the contact point. Gravity acts at the center of mass and points straight down, labelled $Mg$. At the contact point the ramp pushes the wheel with the normal force, perpendicular to the ramp and toward the center of the wheel, and with the force of static friction, along the ramp pointing up the incline (toward the left) so that the contact point does not slip. Each arrow starts on the point where the force acts and points away from it, and no other forces act on the wheel."
+        },
+        {
+          "label": "a ii",
+          "prompt": "As the wheel rolls down the ramp, which force causes a change in the angular velocity of the wheel with respect to its center of mass? Briefly explain your reasoning.",
+          "answer": "The force of static friction.",
+          "solution": "The angular velocity about the center of mass changes only if there is a net torque about that center. Gravity acts at the center itself, and the normal force points along the line from the contact point to the center, so neither has a lever arm about the center of mass. Only the friction force at the contact point is perpendicular to the radius from the center and exerts a torque about the center of mass, so friction alone is responsible for the changing angular velocity."
+        },
+        {
+          "label": "b",
+          "prompt": "For this ramp angle, the force of friction exerted on the wheel is less than the maximum possible static friction force. Instead, the magnitude of the force of static friction exerted on the wheel is 40 percent of the magnitude of the force or force component directed opposite to the force of friction. Derive an expression for the linear acceleration of the wheel's center of mass in terms of $M$, $\\theta$, and physical constants, as appropriate.",
+          "answer": "$a = 0.6g\\sin\\theta$",
+          "solution": "Along the ramp, the component of the wheel's weight pulls down the incline with magnitude $Mg\\sin\\theta$, and static friction $F_{f}$ opposes it, pointing up the incline. The force directed opposite to friction is that component of gravity, so the given information says $F_{f} = 0.4Mg\\sin\\theta$. Newton's second law along the ramp then gives\n\n$\\sum F_{\\parallel} = Mg\\sin\\theta - F_{f} = Mg\\sin\\theta - 0.4Mg\\sin\\theta = 0.6Mg\\sin\\theta$\n\n$a = \\frac{\\sum F_{\\parallel}}{M} = \\frac{0.6Mg\\sin\\theta}{M} = 0.6g\\sin\\theta$\n\nso the center of mass accelerates down the ramp at $0.6g\\sin\\theta$."
+        },
+        {
+          "label": "c",
+          "prompt": "In a second experiment on the same ramp, a block of ice, also with mass $M$, is released from rest at the same instant the wheel is released from rest, and from the same height. The block slides down the ramp with negligible friction.",
+          "answer": "",
+          "solution": ""
+        },
+        {
+          "label": "c i",
+          "prompt": "Which object, if either, reaches the bottom of the ramp with the greatest speed?\n\n\\_\\_\\_\\_\\_ Wheel    \\_\\_\\_\\_\\_ Block    \\_\\_\\_\\_\\_ Neither; both reach the bottom with the same speed.\n\nBriefly explain your answer, reasoning in terms of forces.",
+          "answer": "Block.",
+          "solution": "Along the ramp gravity pulls each object down the incline with the same component $Mg\\sin\\theta$, since both have mass $M$. The wheel also experiences static friction pointing up the incline to make it roll without slipping, so the net force along the ramp on the wheel is smaller, $Mg\\sin\\theta - F_{f}$. The ice block slides with negligible friction, so its net force is the full $Mg\\sin\\theta$, it has the greater acceleration, and it reaches the bottom with the greater speed."
+        },
+        {
+          "label": "c ii",
+          "prompt": "Briefly explain your answer again, now reasoning in terms of energy.",
+          "answer": "Block.",
+          "solution": "Both objects start from rest at the same height, so the wheel-Earth system and the block-Earth system lose the same gravitational potential energy $Mg\\Delta h$ on the way down. For the ice block all of that energy becomes translational kinetic energy, $\\frac{1}{2}Mv^{2}$. For the wheel, rolling without slipping also makes it spin, so part of the energy becomes rotational kinetic energy and only the remainder is translational; the wheel therefore reaches the bottom with the smaller speed."
+        }
+      ],
+      "fixed_figure_widths": [
+        "ap1_u6_60_pq10.png",
+        "ap1_u6_60_pq10b.png"
+      ]
+    }
+  ]
+}
