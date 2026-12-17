@@ -1167,7 +1167,7 @@
         },
         {
           "label": "b",
-          "prompt": "After several swings, the string breaks. The mass of the string and air resistance are negligible. On the same diagrams, sketch the path of the ball if the break occurs when the ball is at point $P$ or point $Q$. In each case, briefly describe the motion of the ball after the break.",
+          "prompt": "After several swings, the string breaks. The mass of the string and air resistance are negligible. On the following diagrams, sketch the path of the ball if the break occurs when the ball is at point $P$ or point $Q$. In each case, briefly describe the motion of the ball after the break.\n\n\\includegraphics[width=0.59\\linewidth]{media/ap1_u2_20_pq19b.png}",
           "answer": "At $P$ the ball flies off horizontally and follows a parabolic path; at $Q$ it falls straight down.",
           "solution": "At $P$ the ball is moving horizontally, so after the string breaks it is a projectile: the horizontal velocity stays constant while gravity gives it a downward acceleration, producing a parabola that starts out horizontal. At $Q$ the ball is momentarily at rest, so with no horizontal velocity it simply falls straight down with the acceleration $g$."
         }

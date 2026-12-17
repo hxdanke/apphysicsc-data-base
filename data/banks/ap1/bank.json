@@ -52578,7 +52578,7 @@
     },
     {
      "label": "b",
-     "prompt": "After several swings, the string breaks. The mass of the string and air resistance are negligible. On the same diagrams, sketch the path of the ball if the break occurs when the ball is at point $P$ or point $Q$. In each case, briefly describe the motion of the ball after the break.",
+     "prompt": "After several swings, the string breaks. The mass of the string and air resistance are negligible. On the following diagrams, sketch the path of the ball if the break occurs when the ball is at point $P$ or point $Q$. In each case, briefly describe the motion of the ball after the break.\n\n\\includegraphics[width=0.59\\linewidth]{media/ap1_u2_20_pq19b.png}",
      "answer": "At $P$ the ball flies off horizontally and follows a parabolic path; at $Q$ it falls straight down.",
      "solution": "At $P$ the ball is moving horizontally, so after the string breaks it is a projectile: the horizontal velocity stays constant while gravity gives it a downward acceleration, producing a parabola that starts out horizontal. At $Q$ the ball is momentarily at rest, so with no horizontal velocity it simply falls straight down with the acceleration $g$."
     }
@@ -57186,11 +57186,17 @@
    "topic_title": "Unit Practice",
    "number": 20,
    "qtype": "frq",
-   "stem": "Block 1 of mass $M_{1}$ slides to the right along a horizontal surface with speed $v_{0}$ toward Block 2 of mass $M_{2}$, which is initially at rest. When Block 1 collides with Block 2, the blocks stick together. Friction between the blocks and the surface is negligible.",
+   "stem": "\\includegraphics[width=0.68\\linewidth]{media/ap1_u4_40_pq20.png}\n\nBlock 1 of mass $M_{1}$ slides to the right along a horizontal surface with speed $v_{0}$ toward Block 2 of mass $M_{2}$, which is initially at rest, as shown in Figure 1. When Block 1 collides with Block 2, the blocks stick together. Friction between the blocks and the surface is negligible.",
    "choices": [],
    "answer": "",
    "solution": "Part (a). A very light Block 2 carries almost no momentum of its own, and adding its tiny mass to the system barely changes the total momentum or the total mass. The stuck-together blocks therefore continue at essentially the speed Block 1 already had. Newton's third law says the same thing: the equal and opposite forces give the tiny block a large acceleration and the heavy block an almost negligible one, so Block 1's speed hardly changes.\n\nPart (b). With no external horizontal force on the two blocks, the momentum of the system is conserved:\n\n$p_{i} = p_{f}$\n\n$M_{1}v_{1i} + M_{2}(0) = (M_{1}+M_{2})v_{f}$\n\n$M_{1}v_{0} = (M_{1}+M_{2})v_{f}$\n\n$v_{f} = \\frac{M_{1}v_{0}}{M_{1}+M_{2}}$\n\nPart (c). When $M_{2}$ is negligible compared with $M_{1}$, the sum $M_{1}+M_{2}$ is essentially $M_{1}$, which cancels the $M_{1}$ in the numerator and leaves $v_{f} \\approx v_{0}$. That is precisely the estimate made in part (a), so the equation and the reasoning agree.",
-   "images": [],
+   "images": [
+    {
+     "file": "ap1_u4_40_pq20.png",
+     "rel": "media/ap1_u4_40_pq20.png",
+     "width": 0.68
+    }
+   ],
    "difficulty": "",
    "tags": [
     "Practice Questions"
