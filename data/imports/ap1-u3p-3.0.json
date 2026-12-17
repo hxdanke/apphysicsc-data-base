@@ -90,35 +90,35 @@
         }
       ],
       "answer": "",
-      "solution": "Part (a). Mechanical energy is conserved from the first hill to point A:\n\n$\\frac{1}{2}mv_{0}^{2} + mgh_{0} = \\frac{1}{2}mv_{A}^{2} + mgh_{A}$\n\n$v_{A}^{2} = v_{0}^{2} + 2g(h_{0} - h_{A}) = (1.5\\ \\mathrm{m/s})^{2} + 2(9.8\\ \\mathrm{m/s}^{2})(2.0\\ \\mathrm{m} - 1.9\\ \\mathrm{m}) = 4.2\\ \\mathrm{m^{2}/s^{2}}$\n\n$v_{A} = 2.0\\ \\mathrm{m/s}$\n\nPart (b). The car is at the top of the circular second hill, so the centre of the arc is below it and the track pushes outward on the car, i.e. upward. Gravity is the only other force, drawn downward. Each correctly drawn and labelled force earns a point, and any extraneous force removes one point.\n\nPart (c). At point A the radial forces give the centripetal acceleration, with the centre below the car:\n\n$mg - N = \\frac{mv_{A}^{2}}{r}$\n\n$N = mg - \\frac{mv_{A}^{2}}{r} = (0.50\\ \\mathrm{kg})(9.8\\ \\mathrm{m/s}^{2}) - \\frac{(0.50\\ \\mathrm{kg})(4.2\\ \\mathrm{m^{2}/s^{2}})}{0.95\\ \\mathrm{m}} = 4.9\\ \\mathrm{N} - 2.2\\ \\mathrm{N} = 2.7\\ \\mathrm{N}$\n\nThe signs matter: the weight points toward the centre and the normal force away from it.\n\nPart (d). If friction removes all of the car's kinetic energy at point A, and the change in potential energy along the rough section is ignored as the rubric does, the work equals minus the kinetic energy there:\n\n$W_{\\mathrm{friction}} = -\\frac{1}{2}mv_{A}^{2} = -\\frac{1}{2}(0.50\\ \\mathrm{kg})(4.2\\ \\mathrm{m^{2}/s^{2}}) = -1.1\\ \\mathrm{J}$\n\nThe negative sign is required: friction does negative work.\n\nPart (e). The car leaves the track when the normal force reaches zero, that is when\n\n$N = mg - \\frac{mv_{A}^{2}}{r} \\le 0$\n\nDecreasing the radius $r$ increases the term $mv_{A}^{2}/r$, so the condition $N \\le 0$ is met. Making the first hill higher or the second hill lower does the same thing by increasing $v_{A}$, which also increases $mv_{A}^{2}/r$.",
+      "solution": "Part (a.). Mechanical energy is conserved from the first hill to point A:\n\n$\\frac{1}{2}mv_{0}^{2} + mgh_{0} = \\frac{1}{2}mv_{A}^{2} + mgh_{A}$\n\n$v_{A}^{2} = v_{0}^{2} + 2g(h_{0} - h_{A}) = (1.5\\ \\mathrm{m/s})^{2} + 2(9.8\\ \\mathrm{m/s}^{2})(2.0\\ \\mathrm{m} - 1.9\\ \\mathrm{m}) = 4.2\\ \\mathrm{m^{2}/s^{2}}$\n\n$v_{A} = 2.0\\ \\mathrm{m/s}$\n\nPart (b.). The car is at the top of the circular second hill, so the centre of the arc is below it and the track pushes outward on the car, i.e. upward. Gravity is the only other force, drawn downward. Each correctly drawn and labelled force earns a point, and any extraneous force removes one point.\n\nPart (c.). At point A the radial forces give the centripetal acceleration, with the centre below the car:\n\n$mg - N = \\frac{mv_{A}^{2}}{r}$\n\n$N = mg - \\frac{mv_{A}^{2}}{r} = (0.50\\ \\mathrm{kg})(9.8\\ \\mathrm{m/s}^{2}) - \\frac{(0.50\\ \\mathrm{kg})(4.2\\ \\mathrm{m^{2}/s^{2}})}{0.95\\ \\mathrm{m}} = 4.9\\ \\mathrm{N} - 2.2\\ \\mathrm{N} = 2.7\\ \\mathrm{N}$\n\nThe signs matter: the weight points toward the centre and the normal force away from it.\n\nPart (d.). If friction removes all of the car's kinetic energy at point A, and the change in potential energy along the rough section is ignored as the rubric does, the work equals minus the kinetic energy there:\n\n$W_{\\mathrm{friction}} = -\\frac{1}{2}mv_{A}^{2} = -\\frac{1}{2}(0.50\\ \\mathrm{kg})(4.2\\ \\mathrm{m^{2}/s^{2}}) = -1.1\\ \\mathrm{J}$\n\nThe negative sign is required: friction does negative work.\n\nPart (e.). The car leaves the track when the normal force reaches zero, that is when\n\n$N = mg - \\frac{mv_{A}^{2}}{r} \\le 0$\n\nDecreasing the radius $r$ increases the term $mv_{A}^{2}/r$, so the condition $N \\le 0$ is met. Making the first hill higher or the second hill lower does the same thing by increasing $v_{A}$, which also increases $mv_{A}^{2}/r$.",
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "Calculate the speed of the car at point A.",
           "answer": "$v_{A} = 2.0\\ \\mathrm{m/s}$ (2.1 m/s if $v_{A}^{2}$ is not rounded or if $g = 10\\ \\mathrm{m/s}^{2}$ is used)",
           "solution": "Mechanical energy is conserved from the first hill to point A:\n\n$\\frac{1}{2}mv_{0}^{2} + mgh_{0} = \\frac{1}{2}mv_{A}^{2} + mgh_{A}$\n\n$v_{A}^{2} = v_{0}^{2} + 2g(h_{0} - h_{A}) = (1.5\\ \\mathrm{m/s})^{2} + 2(9.8\\ \\mathrm{m/s}^{2})(2.0\\ \\mathrm{m} - 1.9\\ \\mathrm{m}) = 4.2\\ \\mathrm{m^{2}/s^{2}}$\n\n$v_{A} = 2.0\\ \\mathrm{m/s}$"
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "On the figure of the car below, draw and label vectors to represent the forces on the car at point A.\n\n\\includegraphics[width=0.10\\linewidth]{media/ap1_u3_30_pq2b.png}",
           "answer": "Weight $mg$ drawn downward and the normal force $N$ of the track drawn upward, away from the centre of the circular arc; no other forces.",
           "solution": "The car is at the top of the circular second hill, so the centre of the arc is below it and the track pushes outward on the car, i.e. upward. Gravity is the only other force, drawn downward. Each correctly drawn and labelled force earns a point, and any extraneous force removes one point."
         },
         {
-          "label": "c",
+          "label": "c.",
           "prompt": "Calculate the magnitude of the force of the track on the car at point A.",
           "answer": "$N = 2.7\\ \\mathrm{N}$",
           "solution": "At point A the radial forces give the centripetal acceleration, with the centre below the car:\n\n$mg - N = \\frac{mv_{A}^{2}}{r}$\n\n$N = mg - \\frac{mv_{A}^{2}}{r} = (0.50\\ \\mathrm{kg})(9.8\\ \\mathrm{m/s}^{2}) - \\frac{(0.50\\ \\mathrm{kg})(4.2\\ \\mathrm{m^{2}/s^{2}})}{0.95\\ \\mathrm{m}} = 4.9\\ \\mathrm{N} - 2.2\\ \\mathrm{N} = 2.7\\ \\mathrm{N}$\n\nThe signs matter: the weight points toward the centre and the normal force away from it."
         },
         {
-          "label": "d",
+          "label": "d.",
           "prompt": "In order to stop the car at point A, some friction must be introduced. Calculate the work that must be done by the friction force in order to stop the car at point A.",
           "answer": "$W_{\\mathrm{friction}} = -1.1\\ \\mathrm{J}$",
           "solution": "If friction removes all of the car's kinetic energy at point A, and the change in potential energy along the rough section is ignored as the rubric does, the work equals minus the kinetic energy there:\n\n$W_{\\mathrm{friction}} = -\\frac{1}{2}mv_{A}^{2} = -\\frac{1}{2}(0.50\\ \\mathrm{kg})(4.2\\ \\mathrm{m^{2}/s^{2}}) = -1.1\\ \\mathrm{J}$\n\nThe negative sign is required: friction does negative work."
         },
         {
-          "label": "e",
+          "label": "e.",
           "prompt": "Explain how to modify the track design to cause the car to lose contact with the track at point A before descending down the track. Justify your answer.",
           "answer": "Make the radius of the circular arc at the second hill smaller (equivalently, raise the first hill or lower point A).",
           "solution": "The car leaves the track when the normal force reaches zero, that is when\n\n$N = mg - \\frac{mv_{A}^{2}}{r} \\le 0$\n\nDecreasing the radius $r$ increases the term $mv_{A}^{2}/r$, so the condition $N \\le 0$ is met. Making the first hill higher or the second hill lower does the same thing by increasing $v_{A}$, which also increases $mv_{A}^{2}/r$."
@@ -147,23 +147,23 @@
         }
       ],
       "answer": "",
-      "solution": "Part (a). Only the two strings and the Earth touch the bob, so there are exactly three forces. $T_{p}$ acts along the pendulum string, upward and toward the pivot; $T_{h}$ acts horizontally toward the wall; $mg$ acts downward. Each force needs an arrowhead, a correct direction, and a label, and any extra force loses a point. Showing the components of $T_{p}$ instead of $T_{p}$ itself is acceptable if they are labelled as such.\n\nPart (b). The bob is at rest, so the net force is zero. Resolving along and perpendicular to the pendulum string:\n\n$T_{h} = T_{p}\\sin 30^{\\circ}$ and $mg = T_{p}\\cos 30^{\\circ}$\n\nDividing the first by the second eliminates $T_{p}$:\n\n$\\frac{T_{h}}{mg} = \\tan 30^{\\circ}$\n\n$T_{h} = (1.8\\ \\mathrm{kg})(9.8\\ \\mathrm{m/s}^{2})\\tan 30^{\\circ} = 10\\ \\mathrm{N}$\n\nEquivalently, the three force vectors form a 30-60-90 triangle with $mg$ and $T_{h}$ as the legs.\n\nPart (c). With the horizontal string cut the bob starts from rest, so\n\n$mgh_{0} = mgh_{f} + \\frac{1}{2}mv_{f}^{2}$\n\nThe bob drops through\n\n$\\Delta h = L - L\\cos 30^{\\circ} = (2.3\\ \\mathrm{m})(1 - \\cos 30^{\\circ}) = 0.31\\ \\mathrm{m}$\n\n$v_{f} = \\sqrt{2g\\Delta h} = \\sqrt{2(9.8\\ \\mathrm{m/s}^{2})(0.31\\ \\mathrm{m})} = 2.5\\ \\mathrm{m/s}$",
+      "solution": "Part (a.). Only the two strings and the Earth touch the bob, so there are exactly three forces. $T_{p}$ acts along the pendulum string, upward and toward the pivot; $T_{h}$ acts horizontally toward the wall; $mg$ acts downward. Each force needs an arrowhead, a correct direction, and a label, and any extra force loses a point. Showing the components of $T_{p}$ instead of $T_{p}$ itself is acceptable if they are labelled as such.\n\nPart (b.). The bob is at rest, so the net force is zero. Resolving along and perpendicular to the pendulum string:\n\n$T_{h} = T_{p}\\sin 30^{\\circ}$ and $mg = T_{p}\\cos 30^{\\circ}$\n\nDividing the first by the second eliminates $T_{p}$:\n\n$\\frac{T_{h}}{mg} = \\tan 30^{\\circ}$\n\n$T_{h} = (1.8\\ \\mathrm{kg})(9.8\\ \\mathrm{m/s}^{2})\\tan 30^{\\circ} = 10\\ \\mathrm{N}$\n\nEquivalently, the three force vectors form a 30-60-90 triangle with $mg$ and $T_{h}$ as the legs.\n\nPart (c.). With the horizontal string cut the bob starts from rest, so\n\n$mgh_{0} = mgh_{f} + \\frac{1}{2}mv_{f}^{2}$\n\nThe bob drops through\n\n$\\Delta h = L - L\\cos 30^{\\circ} = (2.3\\ \\mathrm{m})(1 - \\cos 30^{\\circ}) = 0.31\\ \\mathrm{m}$\n\n$v_{f} = \\sqrt{2g\\Delta h} = \\sqrt{2(9.8\\ \\mathrm{m/s}^{2})(0.31\\ \\mathrm{m})} = 2.5\\ \\mathrm{m/s}$",
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "On the figure below, draw a free-body diagram showing and labeling the forces on the bob in the position shown above.\n\n\\includegraphics[width=0.34\\linewidth]{media/ap1_u3_30_pq3b.png}",
           "answer": "Weight $mg$ straight down, the tension $T_{p}$ of the pendulum string along the string toward its support, and the tension $T_{h}$ of the horizontal string toward the wall.",
           "solution": "Only the two strings and the Earth touch the bob, so there are exactly three forces. $T_{p}$ acts along the pendulum string, upward and toward the pivot; $T_{h}$ acts horizontally toward the wall; $mg$ acts downward. Each force needs an arrowhead, a correct direction, and a label, and any extra force loses a point. Showing the components of $T_{p}$ instead of $T_{p}$ itself is acceptable if they are labelled as such."
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "Calculate the tension in the horizontal string.",
           "answer": "$T_{h} = 10\\ \\mathrm{N}$",
           "solution": "The bob is at rest, so the net force is zero. Resolving along and perpendicular to the pendulum string:\n\n$T_{h} = T_{p}\\sin 30^{\\circ}$ and $mg = T_{p}\\cos 30^{\\circ}$\n\nDividing the first by the second eliminates $T_{p}$:\n\n$\\frac{T_{h}}{mg} = \\tan 30^{\\circ}$\n\n$T_{h} = (1.8\\ \\mathrm{kg})(9.8\\ \\mathrm{m/s}^{2})\\tan 30^{\\circ} = 10\\ \\mathrm{N}$\n\nEquivalently, the three force vectors form a 30-60-90 triangle with $mg$ and $T_{h}$ as the legs."
         },
         {
-          "label": "c",
+          "label": "c.",
           "prompt": "The horizontal string is now cut close to the bob, and the pendulum swings down. Calculate the speed of the bob at its lowest position.",
           "answer": "$v_{f} = 2.5\\ \\mathrm{m/s}$",
           "solution": "With the horizontal string cut the bob starts from rest, so\n\n$mgh_{0} = mgh_{f} + \\frac{1}{2}mv_{f}^{2}$\n\nThe bob drops through\n\n$\\Delta h = L - L\\cos 30^{\\circ} = (2.3\\ \\mathrm{m})(1 - \\cos 30^{\\circ}) = 0.31\\ \\mathrm{m}$\n\n$v_{f} = \\sqrt{2g\\Delta h} = \\sqrt{2(9.8\\ \\mathrm{m/s}^{2})(0.31\\ \\mathrm{m})} = 2.5\\ \\mathrm{m/s}$"
@@ -214,7 +214,8 @@
         },
         {
           "label": "c",
-          "prompt": "Next the student is given a rubber band and asked to determine whether the relationship between the restoring force exerted by the rubber band and the amount it is stretched is the same as that of an ideal spring. Describe an experimental procedure that the student could use to collect the necessary data, including all the equipment the student would need.",
+          "pre": "Next the student is given a rubber band and asked to determine whether the relationship between the restoring force exerted by the rubber band and the amount it is stretched is the same as that of an ideal spring.",
+          "prompt": "Describe an experimental procedure that the student could use to collect the necessary data, including all the equipment the student would need.",
           "answer": "Hang the rubber band from a horizontal rod, measure its length, then hang objects of known mass on it and measure the new lengths; repeat with several different masses.",
           "solution": "Equipment: the rubber band, a horizontal rod, a set of objects of known mass, and a meterstick or ruler. Hook the rubber band over the rod and measure its unstretched length. Hang one object on the lower end and measure the new length; the stretch is the difference of the two readings and the restoring force is the object's weight. Repeat for a number of different objects, so that each trial gives one (stretch, force) pair."
         },
@@ -266,13 +267,14 @@
         },
         {
           "label": "c",
-          "prompt": "The system is now pulled to the left, as shown below, with both blocks again experiencing equal constant acceleration.\n\n\\includegraphics[width=0.51\\linewidth]{media/ap1_u3_30_pq5b.png}\n\nIs the magnitude of the acceleration greater than, less than, or the same as before? Justify your answer.",
+          "pre": "The system is now pulled to the left, as shown below, with both blocks again experiencing equal constant acceleration.\n\n\\includegraphics[width=0.51\\linewidth]{media/ap1_u3_30_pq5b.png}",
+          "prompt": "Is the magnitude of the acceleration greater than, less than, or the same as before?\n\n\\_\\_\\_\\_\\_ Greater    \\_\\_\\_\\_\\_ Less    \\_\\_\\_\\_\\_ The same\n\nJustify your answer.",
           "answer": "The same as before, $a = 0.40\\ \\mathrm{m/s}^{2}$.",
           "solution": "In both cases a 4.0 N horizontal force pulls a combined mass of 10 kg on a frictionless surface, so\n\n$a = \\frac{F}{m_{A} + m_{B}} = \\frac{4.0\\ \\mathrm{N}}{10\\ \\mathrm{kg}} = 0.40\\ \\mathrm{m/s}^{2}$\n\nNeither the net force on the two-block system nor its mass has changed, so the acceleration is unchanged."
         },
         {
           "label": "d",
-          "prompt": "Is the amount the spring has stretched greater than, less than, or the same as before? Justify your answer.",
+          "prompt": "Is the amount the spring has stretched greater than, less than, or the same as before?\n\n\\_\\_\\_\\_\\_ Greater    \\_\\_\\_\\_\\_ Less    \\_\\_\\_\\_\\_ The same\n\nJustify your answer.",
           "answer": "Greater: the extension becomes 0.040 m.",
           "solution": "When the system is pulled to the left, the spring force must accelerate the 8.0 kg block, not the 2.0 kg block:\n\n$F_{\\mathrm{spring}} = m_{B}a = (8.0\\ \\mathrm{kg})(0.40\\ \\mathrm{m/s}^{2}) = 3.2\\ \\mathrm{N}$\n\n$x = \\frac{3.2\\ \\mathrm{N}}{80\\ \\mathrm{N/m}} = 0.040\\ \\mathrm{m}$\n\nThe same acceleration now has to be given to a larger mass, so the spring force — and hence the extension — is four times larger."
         },
@@ -328,7 +330,8 @@
         },
         {
           "label": "c",
-          "prompt": "The applied force is removed. Block B of mass 1.5 kg is now attached to the string, as shown above. The system is released from rest so that the 1.5 kg box descends and the 2.0 kg block is again pulled across the table.\n\n\\includegraphics[width=1.00\\linewidth]{media/ap1_u3_30_pq6c.png}\n\nCalculate the acceleration of the 1.5 kg block as it descends.",
+          "pre": "\\includegraphics[width=1.00\\linewidth]{media/ap1_u3_30_pq6c.png}\n\nThe applied force is removed. Block B of mass 1.5 kg is now attached to the string, as shown above. The system is released from rest so that the 1.5 kg box descends and the 2.0 kg block is again pulled across the table.",
+          "prompt": "Calculate the acceleration of the 1.5 kg block as it descends.",
           "answer": "$a = 2.8\\ \\mathrm{m/s}^{2}$ (2.9 m/s² using $g = 10\\ \\mathrm{m/s}^{2}$)",
           "solution": "Applying Newton's second law to each block, with the same acceleration magnitude and the same tension:\n\n$\\Sigma F_{A} = m_{A}a = F_{T} - f$ and $\\Sigma F_{B} = m_{B}a = m_{B}g - F_{T}$\n\nAdding them eliminates the tension:\n\n$(m_{A} + m_{B})a = m_{B}g - \\mu_{k}m_{A}g$\n\n$a = \\frac{(1.5\\ \\mathrm{kg})(9.8\\ \\mathrm{m/s}^{2}) - (0.25)(2.0\\ \\mathrm{kg})(9.8\\ \\mathrm{m/s}^{2})}{2.0\\ \\mathrm{kg} + 1.5\\ \\mathrm{kg}} = 2.8\\ \\mathrm{m/s}^{2}$"
         },
@@ -403,7 +406,7 @@
         },
         {
           "label": "d",
-          "prompt": "The students correctly derive an equation for the speed $v$ of the block when it is at the edge of the tabletop, in terms of $s$:\n\n$v = \\sqrt{\\frac{k}{m}(2Ls - s^{2}) - 2\\mu gs}$\n\nDoes this equation for $v$ support your argument from part (a) that the block launched from table 2 could have a larger speed when it leaves the table than the block on table 1 does? Briefly explain why or why not.",
+          "prompt": "The students correctly derive an equation for the speed $v$ of the block when it is at the edge of the tabletop, in terms of $s$ (the distance between the launcher and the edge of the tabletop):\n\n$v = \\sqrt{\\frac{k}{m}(2Ls - s^{2}) - 2\\mu gs}$.\n\nDoes this equation for $v$ support your argument from part (a) that the block launched from table 2 could have a larger speed when it leaves the table than the block on table 1 does? Briefly explain why or why not.",
           "answer": "Yes. Both $s$ terms inside the radical are subtracted, so as $s$ decreases the quantity under the radical can increase, and $v$ increases with it.",
           "solution": "The radical contains $\\frac{k}{m}(2Ls) - \\frac{k}{m}s^{2} - 2\\mu gs$. The quadratic term and the friction term both grow with $s$, and for $s$ close to $L$ the spring-force term $\\frac{k}{m}(2L - 2s)$ is nearly zero while the friction term $-2\\mu g$ remains, so the function is decreasing there. Reducing $s$ from $A$ to $B$ therefore raises the value under the radical and gives a larger launch speed, exactly as argued in part (a)."
         },
@@ -415,7 +418,8 @@
         },
         {
           "label": "f",
-          "prompt": "Two students each try to sketch a graph of the horizontal position and speed of the block as a function of time while the block is being pushed by the plunger. Their graphs are shown above. In which pair of graphs are the two graphs consistent with each other? Justify your selection.\n\n\\includegraphics[width=0.75\\linewidth]{media/ap1_u3_30_pq7c.png}",
+          "pre": "\\includegraphics[width=0.75\\linewidth]{media/ap1_u3_30_pq7c.png}",
+          "prompt": "Two students each try to sketch a graph of the horizontal position and speed of the block as a function of time while the block is being pushed by the plunger. Their graphs are shown above. In which pair of graphs are the two graphs consistent with each other? Justify your selection.",
           "answer": "Pair 2, because the slope of its position graph starts at zero and then increases, which is exactly what its speed graph shows.",
           "solution": "The speed is the magnitude of the slope of the position graph. In pair 2 the position curve starts flat and becomes steeper, so the speed starts at zero and grows — consistent with the speed graph beside it. In pair 1 the position graph is a straight line, which would require a constant speed, so its speed graph (which starts at zero and curves upward) cannot match it."
         }
@@ -449,25 +453,26 @@
       "frq_parts": [
         {
           "label": "a",
-          "prompt": "On the axes below, sketch and label graphs of the following two quantities as a function of the position of the block between $x = -D$ and $x = 3D$. You do not need to calculate values for the vertical axis, but the same vertical scale should be used for both quantities.\n\ni. The kinetic energy $K$ of the block\n\nii. The potential energy $U$ of the block-spring system\n\n\\includegraphics[width=0.72\\linewidth]{media/ap1_u3_30_pq8b.png}",
+          "prompt": "On the axes below, sketch and label graphs of the following two quantities as a function of the position of the block between $x = -D$ and $x = 3D$. You do not need to calculate values for the vertical axis, but the same vertical scale should be used for both quantities.",
           "answer": "",
           "solution": ""
         },
         {
           "label": "a i",
-          "prompt": "The kinetic energy $K$ of the block.",
+          "prompt": "The kinetic energy $K$ of the block",
           "answer": "Zero at $x = -D$, rising to its maximum at $x = 0$, then falling linearly to zero at $x = 3D$ and staying at zero beyond it.",
           "solution": "At $x = -D$ the block is at rest against the compressed spring, so $K = 0$. Between $x = -D$ and $x = 0$ the spring pushes it, so $K$ grows as $U$ falls and the total stays constant. From $x = 0$ to $x = 3D$ the block is on the rough track; friction removes energy at a constant rate with distance, so $K$ decreases linearly from its maximum to zero at $x = 3D$, where the block stops."
         },
         {
           "label": "a ii",
-          "prompt": "The potential energy $U$ of the block-spring system.",
+          "prompt": "The potential energy $U$ of the block-spring system\n\n\\includegraphics[width=0.72\\linewidth]{media/ap1_u3_30_pq8b.png}",
           "answer": "Zero at $x = 0$, rising to its maximum at $x = -D$ (as $\\frac{1}{2}kx^{2}$), and zero for all $x \\ge 0$.",
           "solution": "The spring energy is $U = \\frac{1}{2}kx^{2}$, a parabola in $x$ with its maximum at $x = -D$ where the compression is $D$. Once the block passes $x = 0$ the spring is uncompressed and stays that way, so $U = 0$ from $x = 0$ out to $x = 3D$. On the same axes the two curves sum to the constant total energy between $x = -D$ and $x = 0$."
         },
         {
           "label": "b",
-          "prompt": "The spring is now compressed twice as much, to $\\Delta x = 2D$. A student is asked to predict whether the final position of the block will be twice as far, at $x = 6D$. The student reasons that since the spring will be compressed twice as much as before, the block will have more energy when it leaves the spring, so it will slide farther along the track before stopping at position $x = 6D$.",
+          "pre": "The spring is now compressed twice as much, to $\\Delta x = 2D$. A student is asked to predict whether the final position of the block will be twice as far, at $x = 6D$. The student reasons that since the spring will be compressed twice as much as before, the block will have more energy when it leaves the spring, so it will slide farther along the track before stopping at position $x = 6D$.",
+          "prompt": "",
           "answer": "",
           "solution": ""
         },
@@ -524,19 +529,19 @@
       "frq_parts": [
         {
           "label": "a",
-          "prompt": "On the axes below, sketch and label graphs of the following quantities as a function of the position of the block between $x = -D$ and $x = 4D$. Calculations for values for the vertical axis are not necessary, but the same vertical scale should be used for both quantities.\n\ni. The kinetic energy $K$ of the block\n\nii. The gravitational potential energy $U_{g}$ of the block-Earth system\n\n\\includegraphics[width=0.48\\linewidth]{media/ap1_u3_30_pq9b.png}",
+          "prompt": "On the axes below, sketch and label graphs of the following quantities as a function of the position of the block between $x = -D$ and $x = 4D$. Calculations for values for the vertical axis are not necessary, but the same vertical scale should be used for both quantities.",
           "answer": "",
           "solution": ""
         },
         {
           "label": "a i",
-          "prompt": "The kinetic energy $K$ of the block.",
+          "prompt": "The kinetic energy $K$ of the block",
           "answer": "Zero at $x = -D$, increasing as the block descends the ramp, maximum at $x = 0$, then decreasing linearly to zero at $x = 4D$.",
           "solution": "The block starts from rest at the top of the ramp, so $K = 0$ at $x = -D$. On the frictionless ramp the loss of potential energy becomes kinetic energy, so $K$ rises along a straight line (the height falls linearly with position on a straight ramp) and is largest at the base, $x = 0$. On the rough surface friction removes energy at a constant rate per metre, so $K$ falls linearly and reaches zero at $x = 4D$, where the block stops."
         },
         {
           "label": "a ii",
-          "prompt": "The gravitational potential energy $U_{g}$ of the block-Earth system.",
+          "prompt": "The gravitational potential energy $U_{g}$ of the block-Earth system\n\n\\includegraphics[width=0.48\\linewidth]{media/ap1_u3_30_pq9b.png}",
           "answer": "Maximum at $x = -D$ (with $U_{g} = MgH$ and $H = D\\tan\\theta_{0}$), falling linearly to zero at $x = 0$, and zero for all $x \\ge 0$.",
           "solution": "Taking $U_{g} = 0$ at the level of the horizontal surface, the block starts a height $H = D\\tan\\theta_{0}$ above it. The ramp is straight, so the height — and therefore $U_{g}$ — decreases linearly with position until the block reaches the base at $x = 0$. Along the horizontal rough surface the height does not change, so $U_{g}$ stays zero out to $x = 4D$. Between $x = -D$ and $x = 0$ the two curves add to the constant total energy."
         },
@@ -611,7 +616,8 @@
         },
         {
           "label": "c",
-          "prompt": "Two students are discussing the motion of the box when it is at its maximum height and make the following statements:\n\nStudent 1: The speed of the block at its maximum height is zero because the kinetic energy is a minimum at the top of the trajectory.\n\nStudent 2: Only the vertical component of the velocity is zero at the maximum height, because the vertical component of the acceleration is zero at the top of the trajectory.\n\nWhich underlined phrase or phrases in student 1's statement are correct, if either? If neither phrase is correct, write “none.”",
+          "pre": "Two students are discussing the motion of the box when it is at its maximum height and make the following statements:\n\nStudent 1: The speed of the block at its maximum height is zero because the kinetic energy is a minimum at the top of the trajectory.\n\nStudent 2: Only the vertical component of the velocity is zero at the maximum height, because the vertical component of the acceleration is zero at the top of the trajectory.",
+          "prompt": "Which underlined phrase or phrases in student 1's statement are correct, if either? If neither phrase is correct, write “none.”",
           "answer": "“The kinetic energy is a minimum at the top of the trajectory.”",
           "solution": "At the top of the flight the vertical velocity is zero, so the speed — and with it the kinetic energy — is at its smallest value for the flight. The kinetic energy there is not zero, because the box still moves horizontally, but it is a minimum."
         },
@@ -647,7 +653,8 @@
         },
         {
           "label": "i",
-          "prompt": "The graph below shows the horizontal component of the displacement of the box as a function of time. The graph represents the entire time the box is in the air after the box is launched from the ramp at an angle $\\theta$ to the horizontal.\n\n\\includegraphics[width=0.57\\linewidth]{media/ap1_u3_30_pq10b.png}\n\nHow would the slope of the graph be different, if at all, if the ramp angle were larger than $\\theta$, but less than 90 degrees, and the height of the end of the ramp were the same? Justify your response.",
+          "pre": "The graph below shows the horizontal component of the displacement of the box as a function of time. The graph represents the entire time the box is in the air after the box is launched from the ramp at an angle $\\theta$ to the horizontal.\n\n\\includegraphics[width=0.57\\linewidth]{media/ap1_u3_30_pq10b.png}",
+          "prompt": "How would the slope of the graph be different, if at all, if the ramp angle were larger than $\\theta$, but less than 90 degrees, and the height of the end of the ramp were the same? Justify your response.",
           "answer": "The slope would be smaller (but still constant and positive).",
           "solution": "The slope of a horizontal-position-versus-time graph is the horizontal component of the velocity. The same ramp height gives the same launch speed $v$, but a larger angle leaves a smaller share of it horizontal: $v_{x} = v\\cos\\theta$ decreases as $\\theta$ grows. The line therefore starts at the origin as before, but with a smaller constant slope."
         }
@@ -692,7 +699,8 @@
         },
         {
           "label": "c",
-          "prompt": "Two students, student 1 and student 2, are discussing the graph shown above, which shows the vertical component of the velocity of the box from when it leaves the ramp to immediately before it hits the floor. The students make the following statements.\n\nStudent 1: This graph shows that the vertical acceleration of the box is constant, and that the box's speed decreases for the entire time shown.\n\nStudent 2: The area between the graph and the time axis is the box's vertical displacement, but the graph is incorrect because the positive displacement should be equal to the negative displacement.\n\n\\includegraphics[width=0.26\\linewidth]{media/ap1_u3_30_pq11b.png}\n\nWhich underlined phrase or phrases in student 1's statement are correct, if either? If neither phrase is correct, write “none.”",
+          "pre": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u3_30_pq11b.png}\n\nTwo students, student 1 and student 2, are discussing the graph shown above, which shows the vertical component of the velocity of the box from when it leaves the ramp to immediately before it hits the floor. The students make the following statements.\n\nStudent 1: This graph shows that the vertical acceleration of the box is constant, and that the box's speed decreases for the entire time shown.\n\nStudent 2: The area between the graph and the time axis is the box's vertical displacement, but the graph is incorrect because the positive displacement should be equal to the negative displacement.",
+          "prompt": "Which underlined phrase or phrases in student 1's statement are correct, if either? If neither phrase is correct, write “none.”",
           "answer": "“the vertical acceleration of the box is constant”",
           "solution": "The graph of vertical velocity against time is a straight line, so its slope — the vertical acceleration — is constant. That is what free fall means: the only force is gravity, so $a_{y} = -g$ throughout the flight."
         },
@@ -722,7 +730,8 @@
         },
         {
           "label": "h",
-          "prompt": "The angle of the ramp is changed such that it is larger than $\\theta$ but less than 90 degrees, while the height of the end of the ramp remains the same. How would the maximum height of the box compare to the original scenario in which the ramp angle was equal to $\\theta$? Justify your answer.",
+          "pre": "The angle of the ramp is changed such that it is larger than $\\theta$ but less than 90 degrees, while the height of the end of the ramp remains the same.",
+          "prompt": "How would the maximum height of the box compare to the original scenario in which the ramp angle was equal to $\\theta$ ? Justify your answer.",
           "answer": "The maximum height would be greater.",
           "solution": "The same ramp height means the same launch speed $v$. A larger angle aims more of that speed upward, so $v_{y} = v\\sin\\theta$ is larger, and the extra height above the ramp is $v_{y}^{2}/2g$. Since the launch point is at the same height, a larger vertical component means a greater maximum height."
         },
@@ -802,41 +811,47 @@
         }
       ],
       "answer": "",
-      "solution": "Part (a i). A small $h_{1}$ means the block-Earth system loses little potential energy on the slide, so the block arrives at the edge of the table with little kinetic energy and a small speed. The time in the air is set by the large $h_{2}$ and is long, but the horizontal distance is speed times time, and a small speed multiplied by any time gives a small distance.\n\nPart (a ii). A large $h_{1}$ gives the block a large horizontal speed at the edge of the table. A small $h_{2}$ leaves almost no time for that speed to carry it sideways, since the fall is over very quickly. The product of a large speed and a very short time is again a small distance.\n\nPart (b). Step 1: energy conservation on the frictionless slide gives the launch speed at the table edge:\n\n$mgh_{1} = \\frac{1}{2}mv_{1}^{2}$ so $v_{1} = \\sqrt{2gh_{1}}$\n\nStep 2a: the block leaves horizontally, so the vertical motion is free fall and\n\n$h_{2} = \\frac{1}{2}gt^{2}$ so $t = \\sqrt{\\frac{2h_{2}}{g}}$\n\nStep 2b: the horizontal velocity is constant, so\n\n$d = v_{1}t = \\sqrt{2gh_{1}}\\sqrt{\\frac{2h_{2}}{g}} = 2\\sqrt{h_{1}h_{2}}$\n\nThe mass cancels throughout, so $d$ does not depend on $m$.\n\nPart (c i). This is the energy step of the derivation. It shows that the launch speed is set by $h_{1}$ alone, so a small $h_{1}$ gives a small potential-energy drop and hence a small speed, which is exactly the reason given in part (a)i for the small range.\n\nPart (c ii). This is the time-of-flight step. It shows that the time in the air depends only on $h_{2}$ and grows only as its square root, so a very small $h_{2}$ gives a very short flight time — the reason given in part (a)ii for the small range despite the large speed.\n\nPart (d). The derived expression $d = 2\\sqrt{h_{1}h_{2}}$ contains no $g$, so the landing distance does not depend on the strength of gravity. On the Moon the block leaves the slide more slowly, but it also falls for a much longer time, and the two effects cancel exactly.",
+      "solution": "Part (a. i). A small $h_{1}$ means the block-Earth system loses little potential energy on the slide, so the block arrives at the edge of the table with little kinetic energy and a small speed. The time in the air is set by the large $h_{2}$ and is long, but the horizontal distance is speed times time, and a small speed multiplied by any time gives a small distance.\n\nPart (a. ii). A large $h_{1}$ gives the block a large horizontal speed at the edge of the table. A small $h_{2}$ leaves almost no time for that speed to carry it sideways, since the fall is over very quickly. The product of a large speed and a very short time is again a small distance.\n\nPart (b.). Step 1: energy conservation on the frictionless slide gives the launch speed at the table edge:\n\n$mgh_{1} = \\frac{1}{2}mv_{1}^{2}$ so $v_{1} = \\sqrt{2gh_{1}}$\n\nStep 2a: the block leaves horizontally, so the vertical motion is free fall and\n\n$h_{2} = \\frac{1}{2}gt^{2}$ so $t = \\sqrt{\\frac{2h_{2}}{g}}$\n\nStep 2b: the horizontal velocity is constant, so\n\n$d = v_{1}t = \\sqrt{2gh_{1}}\\sqrt{\\frac{2h_{2}}{g}} = 2\\sqrt{h_{1}h_{2}}$\n\nThe mass cancels throughout, so $d$ does not depend on $m$.\n\nPart (c. i). This is the energy step of the derivation. It shows that the launch speed is set by $h_{1}$ alone, so a small $h_{1}$ gives a small potential-energy drop and hence a small speed, which is exactly the reason given in part (a)i for the small range.\n\nPart (c. ii). This is the time-of-flight step. It shows that the time in the air depends only on $h_{2}$ and grows only as its square root, so a very small $h_{2}$ gives a very short flight time — the reason given in part (a)ii for the small range despite the large speed.\n\nPart (d.). The derived expression $d = 2\\sqrt{h_{1}h_{2}}$ contains no $g$, so the landing distance does not depend on the strength of gravity. On the Moon the block leaves the slide more slowly, but it also falls for a much longer time, and the two effects cancel exactly.",
       "choices": [],
       "frq_parts": [
         {
-          "label": "a i",
+          "label": "a.",
+          "prompt": "",
+          "answer": "",
+          "solution": ""
+        },
+        {
+          "label": "a. i",
           "prompt": "Without using equations, explain why making $h_{1}$ very small would cause $d$ to be small, even though $h_{2}$ would be large.",
           "answer": "With a small $h_{1}$ the block converts little gravitational potential energy into kinetic energy, so it leaves the table with a small horizontal speed and cannot travel far even though it stays in the air for a long time.",
           "solution": "A small $h_{1}$ means the block-Earth system loses little potential energy on the slide, so the block arrives at the edge of the table with little kinetic energy and a small speed. The time in the air is set by the large $h_{2}$ and is long, but the horizontal distance is speed times time, and a small speed multiplied by any time gives a small distance."
         },
         {
-          "label": "a ii",
+          "label": "a. ii",
           "prompt": "Without using equations, explain why making $h_{2}$ very small would cause $d$ to be small, even though $h_{1}$ would be large.",
           "answer": "The block leaves the table fast, but with little height to fall through it lands almost immediately, so it covers only a short horizontal distance.",
           "solution": "A large $h_{1}$ gives the block a large horizontal speed at the edge of the table. A small $h_{2}$ leaves almost no time for that speed to carry it sideways, since the fall is over very quickly. The product of a large speed and a very short time is again a small distance."
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "Derive an equation for $d$ in terms of $h_{1}$, $h_{2}$, $m$, and physical constants, as appropriate.",
           "answer": "$d = 2\\sqrt{h_{1}h_{2}}$",
           "solution": "Step 1: energy conservation on the frictionless slide gives the launch speed at the table edge:\n\n$mgh_{1} = \\frac{1}{2}mv_{1}^{2}$ so $v_{1} = \\sqrt{2gh_{1}}$\n\nStep 2a: the block leaves horizontally, so the vertical motion is free fall and\n\n$h_{2} = \\frac{1}{2}gt^{2}$ so $t = \\sqrt{\\frac{2h_{2}}{g}}$\n\nStep 2b: the horizontal velocity is constant, so\n\n$d = v_{1}t = \\sqrt{2gh_{1}}\\sqrt{\\frac{2h_{2}}{g}} = 2\\sqrt{h_{1}h_{2}}$\n\nThe mass cancels throughout, so $d$ does not depend on $m$."
         },
         {
-          "label": "c i",
-          "prompt": "Write the equation or step in your derivation in part (b) (not your final answer) that supports your reasoning in part (a)i. Briefly explain your choice.",
+          "label": "c. i",
+          "prompt": "Write the equation or step in your derivation in part (b) (not your final answer) that supports your reasoning in part (a)i.\n\nBriefly explain your choice.",
           "answer": "$mgh_{1} = \\frac{1}{2}mv_{1}^{2}$, i.e. $v_{1} = \\sqrt{2gh_{1}}$.",
           "solution": "This is the energy step of the derivation. It shows that the launch speed is set by $h_{1}$ alone, so a small $h_{1}$ gives a small potential-energy drop and hence a small speed, which is exactly the reason given in part (a)i for the small range."
         },
         {
-          "label": "c ii",
-          "prompt": "Write the equation or step in your derivation in part (b) (not your final answer) that supports your reasoning in part (a)ii. Briefly explain your choice.",
+          "label": "c. ii",
+          "prompt": "Write the equation or step in your derivation in part (b) (not your final answer) that supports your reasoning in part (a)ii.\n\nBriefly explain your choice.",
           "answer": "$h_{2} = \\frac{1}{2}gt^{2}$, i.e. $t = \\sqrt{2h_{2}/g}$.",
           "solution": "This is the time-of-flight step. It shows that the time in the air depends only on $h_{2}$ and grows only as its square root, so a very small $h_{2}$ gives a very short flight time — the reason given in part (a)ii for the small range despite the large speed."
         },
         {
-          "label": "d",
+          "label": "d.",
           "prompt": "If the experiment is repeated on the Moon without changing $h_{1}$ or $h_{2}$, will the new landing distance $d$ be greater than, less than, or the same as the landing distance when the experiment is performed on Earth?\n\n\\_\\_\\_\\_\\_ Greater than    \\_\\_\\_\\_\\_ Less than    \\_\\_\\_\\_\\_ The same as\n\nBriefly explain your choice.",
           "answer": "The same as.",
           "solution": "The derived expression $d = 2\\sqrt{h_{1}h_{2}}$ contains no $g$, so the landing distance does not depend on the strength of gravity. On the Moon the block leaves the slide more slowly, but it also falls for a much longer time, and the two effects cancel exactly."
@@ -880,19 +895,22 @@
         },
         {
           "label": "b",
-          "prompt": "Students find the following equation on the Internet to describe circular orbits in general. The equation may or may not be correct.\n\n$\\frac{Rv^{2}}{M} = C$\n\nIn the equation above, $R$ is the distance from a planet's center to a satellite in a circular orbit; $v$ is the speed of the satellite; $M$ is the mass of the planet; and \\$ is a constant with appropriate units.\n\nIs this equation consistent with your reasoning in part (a)? Explain your reasoning.",
+          "pre": "Students find the following equation on the Internet to describe circular orbits in general. The equation may or may not be correct.\n\n$\\frac{Rv^{2}}{M} = C$\n\nIn the equation above\n\n$R$ is the distance from a planet's center to a satellite in a circular orbit; $v$ is the speed of the satellite; $M$ is the mass of the planet; and $C$ is a constant with appropriate units.",
+          "prompt": "Is this equation consistent with your reasoning in part (a)? Explain your reasoning.",
           "answer": "Yes, it is consistent.",
           "solution": "From the circular-orbit condition, $\\frac{GM}{R^{2}} = \\frac{v^{2}}{R}$ gives $\\frac{Rv^{2}}{M} = G$, a universal constant, so the equation is correct with $C = G$. To see the dependence on $M$ at fixed period, use $v = \\frac{2\\pi R}{T}$:\n\n$\\frac{R(2\\pi R/T)^{2}}{M} = C$ so $R^{3} = \\frac{CMT^{2}}{4\\pi^{2}}$\n\nWith $T$ the same, a larger $M$ requires a larger $R$, exactly as argued in part (a)."
         },
         {
           "label": "c",
-          "prompt": "The original satellite is orbiting clockwise around Earth. When the satellite is at point A in the above figure, it fires a thruster (which exerts a force on the satellite) for a short time, modifying the orbital path. The dashed line in the figure shows the original orbit of the satellite, and the solid line shows the modified orbit.\n\n\\includegraphics[width=0.45\\linewidth]{media/ap1_u3_30_pq14b.png}\n\nConsider the force exerted by the thruster at point A that modifies the satellite's orbit from the dashed-line original orbit to the solid-line new orbit. Was the force exerted in the same direction as, in the opposite direction of, or perpendicular to the satellite's velocity at point A? Explain your answer.",
+          "pre": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u3_30_pq14b.png}\n\nThe original satellite is orbiting clockwise around Earth. When the satellite is at point A in the above figure, it fires a thruster (which exerts a force on the satellite) for a short time, modifying the orbital path. The dashed line in the figure shows the original orbit of the satellite, and the solid line shows the modified orbit.",
+          "prompt": "Consider the force exerted by the thruster at point A that modifies the satellite's orbit from the dashed-line original orbit to the solid-line new orbit. Was the force exerted in the same direction as, in the opposite direction of, or perpendicular to the satellite's velocity at point A? Explain your answer.",
           "answer": "In the opposite direction of the satellite's velocity at point A.",
           "solution": "In the new orbit point A is the farthest point from Earth, so the satellite must be moving more slowly there than it did in the circular orbit. A force opposite to the motion does negative work and reduces the speed, which is what makes the satellite fall into a smaller orbit on the other side of A. A force perpendicular to the velocity would change the direction of the motion without changing the speed, and would not produce the new path shown."
         },
         {
           "label": "d",
-          "prompt": "The satellite has now been in its new orbit for a long time. Two students are discussing the satellite in its new clockwise, elliptical orbit as it travels from point A to point B, and state the following:\n\nStudent 1: The satellite is moving faster at point A because the total mechanical energy of the satellite-Earth system is constant.\n\nStudent 2: The satellite is moving faster at point B because the gravitational potential energy of the satellite-Earth system is higher at point B than at point A.\n\nWhich underlined phrase or phrases in student 1's statement are correct, if either? If neither phrase is correct, write “none.”",
+          "pre": "The satellite has now been in its new orbit for a long time. Two students are discussing the satellite in its new clockwise, elliptical orbit as it travels from point A to point B, and state the following:\n\nStudent 1: The satellite is moving faster at point A because the total mechanical energy of the satellite-Earth system is constant.\n\nStudent 2: The satellite is moving faster at point B because the gravitational potential energy of the satellite-Earth system is higher at point B than at point A.",
+          "prompt": "Which underlined phrase or phrases in student 1's statement are correct, if either? If neither phrase is correct, write “none.”",
           "answer": "“the total mechanical energy of the satellite-Earth system is constant”",
           "solution": "The only force on the satellite in orbit is gravity, which does no work over a closed orbit, so the mechanical energy of the satellite-Earth system is the same at every point of the orbit. That constant total, $K + U$, is what relates the speed to the distance."
         },
@@ -916,7 +934,8 @@
         },
         {
           "label": "h",
-          "prompt": "In each of the graphs shown below, the vertical axis represents a quantity that could be related to the satellite and/or Earth while the satellite is in the new elliptical orbit. The horizontal axis represents the position of the satellite as it completes one elliptical orbit, starting and ending at point A.\n\n\\includegraphics[width=0.68\\linewidth]{media/ap1_u3_30_pq14c.png}\n\nWhich of the above graphs best represents the potential energy of the satellite-Earth system as the satellite orbits? Briefly explain your reasoning.",
+          "pre": "In each of the graphs shown below, the vertical axis represents a quantity that could be related to the satellite and/or Earth while the satellite is in the new elliptical orbit. The horizontal axis represents the position of the satellite as it completes one elliptical orbit, starting and ending at point A.\n\n\\includegraphics[width=0.68\\linewidth]{media/ap1_u3_30_pq14c.png}",
+          "prompt": "Which of the above graphs best represents the potential energy of the satellite-Earth system as the satellite orbits? Briefly explain your reasoning.",
           "answer": "Graph 3.",
           "solution": "The potential energy is higher wherever the satellite is farther from Earth, so it is highest at A, at both ends of the plotted orbit, and lowest at the opposite point. Graph 3 shows a curve that starts at its maximum at A, dips in the middle and returns to the same maximum at the end of the orbit."
         },
@@ -967,19 +986,22 @@
         },
         {
           "label": "b",
-          "prompt": "Students find the following equation on the Internet to describe circular orbits in general. The equation may or may not be correct.\n\n$\\frac{R^{3}}{MT^{2}} = C$\n\nIn the equation above, $R$ is the distance from a planet's center to a satellite in a circular orbit; $M$ is the mass of the planet; $T$ is the orbital period of the satellite; and \\$ is a constant with appropriate units.\n\nIs this equation consistent with your reasoning in part (a)? Explain your reasoning.",
+          "pre": "Students find the following equation on the Internet to describe circular orbits in general. The equation may or may not be correct.\n\n$\\frac{R^{3}}{MT^{2}} = C$\n\nIn the equation above\n\n$R$ is the distance from a planet's center to a satellite in a circular orbit; $M$ is the mass of the planet; $T$ is the orbital period of the satellite; and $C$ is a constant with appropriate units.",
+          "prompt": "Is this equation consistent with your reasoning in part (a)? Explain your reasoning.",
           "answer": "Yes, it is consistent.",
           "solution": "This is Kepler's third law. Setting the gravitational force equal to the centripetal force gives $\\frac{R^{3}}{T^{2}} = \\frac{GM}{4\\pi^{2}}$, so $\\frac{R^{3}}{MT^{2}} = \\frac{G}{4\\pi^{2}} = C$, a universal constant. Since the speed is unchanged and $v = \\frac{2\\pi R}{T}$, a larger $R$ means a larger $T$ as well; with both $M$ and $T$ larger, $R$ must be larger for $C$ to stay constant — the same conclusion as part (a)."
         },
         {
           "label": "c",
-          "prompt": "The original satellite is orbiting clockwise around Earth. When the satellite is at point A in the above figure, it fires a thruster (which exerts a force on the satellite) for a short time, modifying the orbital path. The dashed line in the figure shows the original orbit of the satellite, and the solid line shows the modified orbit.\n\nIn the modified orbit, the satellite's speed at point A, after the thrusters were fired, is the same as it was in the original orbit.\n\n\\includegraphics[width=0.43\\linewidth]{media/ap1_u3_30_pq15b.png}\n\nConsider the force exerted by the thruster at point A that modifies the satellite's orbit from the dashed-line original orbit to the solid-line new orbit. Was the force exerted in the same direction as, in the opposite direction of, or perpendicular to the satellite's velocity at point A? Explain your answer.",
+          "pre": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u3_30_pq15b.png}\n\nThe original satellite is orbiting clockwise around Earth. When the satellite is at point A in the above figure, it fires a thruster (which exerts a force on the satellite) for a short time, modifying the orbital path. The dashed line in the figure shows the original orbit of the satellite, and the solid line shows the modified orbit. In the modified orbit, the satellite's speed at point A, after the thrusters were fired, is the same as it was in the original orbit.",
+          "prompt": "Consider the force exerted by the thruster at point A that modifies the satellite's orbit from the dashed-line original orbit to the solid-line new orbit. Was the force exerted in the same direction as, in the opposite direction of, or perpendicular to the satellite's velocity at point A? Explain your answer.",
           "answer": "Perpendicular to the satellite's velocity at point A.",
           "solution": "The speed at A is unchanged by the burn, so the thruster did no work on the satellite: the force must have been perpendicular to the velocity there. A force along or opposite the velocity would have changed the speed. The perpendicular impulse changes the direction of the velocity, turning the circular path into the elliptical one shown."
         },
         {
           "label": "d",
-          "prompt": "The satellite has now been in its new orbit for a long time. Two students are discussing the satellite in its new clockwise, elliptical orbit as it travels from point B to point C, and state the following:\n\nStudent 1: The satellite is moving faster at point B because the gravitational potential energy of the satellite-Earth system is negative.\n\nStudent 2: The satellite is moving faster at point C because the total mechanical energy of the satellite-Earth system is greater at point C than at point B.\n\nWhich underlined phrase or phrases in student 1's statement are correct, if either? If neither phrase is correct, write “none.”",
+          "pre": "The satellite has now been in its new orbit for a long time. Two students are discussing the satellite in its new clockwise, elliptical orbit as it travels from point B to point C, and state the following:\n\nStudent 1: The satellite is moving faster at point B because the gravitational potential energy of the satellite-Earth system is negative.\n\nStudent 2: The satellite is moving faster at point C because the total mechanical energy of the satellite-Earth system is greater at point C than at point B.",
+          "prompt": "Which underlined phrase or phrases in student 1's statement are correct, if either? If neither phrase is correct, write “none.”",
           "answer": "“the gravitational potential energy of the satellite-Earth system is negative”",
           "solution": "With the zero of potential energy at infinite separation, $U = -\\frac{GmM}{R}$ is negative everywhere in orbit. So the statement about the sign of the potential energy is correct, even though the conclusion drawn from it is not."
         },
@@ -1003,7 +1025,8 @@
         },
         {
           "label": "h",
-          "prompt": "In each of the graphs shown below, the vertical axis represents a quantity that could be related to the satellite and/or Earth while the satellite is in the new elliptical orbit. The horizontal axis represents the position of the satellite as it completes one elliptical orbit, starting and ending at point B.\n\n\\includegraphics[width=0.68\\linewidth]{media/ap1_u3_30_pq15c.png}\n\nWhich of the above graphs best represents the magnitude of the acceleration of the satellite as it orbits? Briefly explain your reasoning.",
+          "pre": "In each of the graphs shown below, the vertical axis represents a quantity that could be related to the satellite and/or Earth while the satellite is in the new elliptical orbit. The horizontal axis represents the position of the satellite as it completes one elliptical orbit, starting and ending at point B.\n\n\\includegraphics[width=0.68\\linewidth]{media/ap1_u3_30_pq15c.png}",
+          "prompt": "Which of the above graphs best represents the magnitude of the acceleration of the satellite as it orbits? Briefly explain your reasoning.",
           "answer": "Graph 1.",
           "solution": "The acceleration is the gravitational field, $a = \\frac{GM}{R^{2}}$, so its magnitude grows as the satellite gets closer to Earth. The satellite is closest at C, in the middle of the plotted orbit, so the graph must peak in the middle — that is Graph 1. The same follows from $a = v^{2}/R$, which is largest where $v$ is largest and $R$ smallest."
         },
@@ -1038,29 +1061,30 @@
         }
       ],
       "answer": "",
-      "solution": "Part (a). Both blocks leave horizontally from the same height $h$ above the floor, so they are in the air for the same time. The potential energy each block gives up on its slide is $mg\\Delta h$, and that drop is smaller for block 2 because the right end of team 2's slide rises above its tabletop, eating into the drop $d$. Block 1 therefore arrives at the table with the greater kinetic energy and the greater launch speed, and with equal flight times the greater speed gives the greater distance.\n\nPart (b i). The two slides have the same height and are frictionless, so both blocks lose the same potential energy and leave the table with the same speed. They also leave horizontally from the same height above the floor, so their flight times are identical. Equal speeds and equal times give equal landing distances.\n\nPart (b ii). Block 1's slide is much steeper at the start, so it gains speed quickly and spends the rest of the slide moving at nearly its maximum speed, while block 2's gradual slope builds speed only slowly. Block 1 therefore has the greater average speed on the slide and reaches the table — and the floor — first. Both blocks leave the table with the same speed and fall from the same height, so the difference comes entirely from the time spent on the slides.",
+      "solution": "Part (a.). Both blocks leave horizontally from the same height $h$ above the floor, so they are in the air for the same time. The potential energy each block gives up on its slide is $mg\\Delta h$, and that drop is smaller for block 2 because the right end of team 2's slide rises above its tabletop, eating into the drop $d$. Block 1 therefore arrives at the table with the greater kinetic energy and the greater launch speed, and with equal flight times the greater speed gives the greater distance.\n\nPart (b. i). The two slides have the same height and are frictionless, so both blocks lose the same potential energy and leave the table with the same speed. They also leave horizontally from the same height above the floor, so their flight times are identical. Equal speeds and equal times give equal landing distances.\n\nPart (b. ii). Block 1's slide is much steeper at the start, so it gains speed quickly and spends the rest of the slide moving at nearly its maximum speed, while block 2's gradual slope builds speed only slowly. Block 1 therefore has the greater average speed on the slide and reaches the table — and the floor — first. Both blocks leave the table with the same speed and fall from the same height, so the difference comes entirely from the time spent on the slides.",
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "Both blocks are released from rest at the top of their respective slides. Do block 1 and block 2 land the same distance from their respective tables?\n\n\\_\\_\\_\\_\\_ Yes    \\_\\_\\_\\_\\_ No\n\nJustify your answer.",
           "answer": "No.",
           "solution": "Both blocks leave horizontally from the same height $h$ above the floor, so they are in the air for the same time. The potential energy each block gives up on its slide is $mg\\Delta h$, and that drop is smaller for block 2 because the right end of team 2's slide rises above its tabletop, eating into the drop $d$. Block 1 therefore arrives at the table with the greater kinetic energy and the greater launch speed, and with equal flight times the greater speed gives the greater distance."
         },
         {
-          "label": "b",
-          "prompt": "In another experiment, teams 1 and 2 use tables and low-friction slides with the same height. However, the two slides have different shapes, as shown below.\n\n\\includegraphics[width=0.95\\linewidth]{media/ap1_u3_30_pq16b.png}",
+          "label": "b.",
+          "pre": "In another experiment, teams 1 and 2 use tables and low-friction slides with the same height. However, the two slides have different shapes, as shown below.\n\n\\includegraphics[width=0.95\\linewidth]{media/ap1_u3_30_pq16b.png}",
+          "prompt": "Both blocks are released from rest at the top of their respective slides at the same time.",
           "answer": "",
           "solution": ""
         },
         {
-          "label": "b i",
-          "prompt": "Both blocks are released from rest at the top of their respective slides at the same time. Which block, if either, lands farther from its respective table?\n\n\\_\\_\\_\\_\\_ Block 1    \\_\\_\\_\\_\\_ Block 2    \\_\\_\\_\\_\\_ The two blocks land the same distance from their respective tables.\n\nBriefly explain your reasoning without manipulating equations.",
+          "label": "b. i",
+          "prompt": "Which block, if either, lands farther from its respective table?\n\n\\_\\_\\_\\_\\_ Block 1    \\_\\_\\_\\_\\_ Block 2    \\_\\_\\_\\_\\_ The two blocks land the same distance from their respective tables.\n\nBriefly explain your reasoning without manipulating equations.",
           "answer": "The two blocks land the same distance from their respective tables.",
           "solution": "The two slides have the same height and are frictionless, so both blocks lose the same potential energy and leave the table with the same speed. They also leave horizontally from the same height above the floor, so their flight times are identical. Equal speeds and equal times give equal landing distances."
         },
         {
-          "label": "b ii",
+          "label": "b. ii",
           "prompt": "Which block, if either, hits the floor first?\n\n\\_\\_\\_\\_\\_ Block 1    \\_\\_\\_\\_\\_ Block 2    \\_\\_\\_\\_\\_ The two blocks hit the floor at the same time.\n\nBriefly explain your reasoning without manipulating equations.",
           "answer": "Block 1.",
           "solution": "Block 1's slide is much steeper at the start, so it gains speed quickly and spends the rest of the slide moving at nearly its maximum speed, while block 2's gradual slope builds speed only slowly. Block 1 therefore has the greater average speed on the slide and reaches the table — and the floor — first. Both blocks leave the table with the same speed and fall from the same height, so the difference comes entirely from the time spent on the slides."
@@ -1104,7 +1128,8 @@
       "frq_parts": [
         {
           "label": "a",
-          "prompt": "Which of the graphs above, Graph 1 or Graph 2, could represent the kinetic energy of the block as a function of its height on the track, and which graph could represent the speed as a function of the block's height on the track? Justify both of your choices with physics principles.\n\n\\includegraphics[width=0.59\\linewidth]{media/ap1_u3_30_pq17b.png}",
+          "pre": "\\includegraphics[width=0.59\\linewidth]{media/ap1_u3_30_pq17b.png}",
+          "prompt": "Which of the graphs above, Graph 1 or Graph 2, could represent the kinetic energy of the block as a function of its height on the track, and which graph could represent the speed as a function of the block's height on the track? Justify both of your choices with physics principles.",
           "answer": "Graph 2 is the kinetic energy and Graph 1 is the speed.",
           "solution": "The kinetic energy falls linearly with height, because $K = E - mgh$: the total mechanical energy is constant and the potential energy grows linearly with height, so $K$ decreases linearly to zero at $h$. That is Graph 2. The speed is $\\sqrt{2K/m}$, which is not linear in $h$: it curves, and it is zero at $h$ where the block stops before turning around — that is Graph 1."
         },
@@ -1116,13 +1141,15 @@
         },
         {
           "label": "c",
-          "prompt": "Graph 3 below incorrectly represents the horizontal position of the block as a function of time. Identify a feature of the graph that does not correctly represent the motion of the block. Justify your answer.\n\n\\includegraphics[width=0.55\\linewidth]{media/ap1_u3_30_pq17c.png}",
+          "pre": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u3_30_pq17c.png}",
+          "prompt": "Graph 3 above incorrectly represents the horizontal position of the block as a function of time. Identify a feature of the graph that does not correctly represent the motion of the block. Justify your answer.",
           "answer": "The period is wrong: the graph repeats every 2.0 s, but the period should be 4.0 s (the maxima should occur at $t = 2.0\\ \\mathrm{s}$ and $4.0\\ \\mathrm{s}$, not at 1.0 s).",
           "solution": "The block's speed is zero at $t = 0$ and next at $t = 2.0\\ \\mathrm{s}$, which is only half of a full cycle — from $x = +D$ to $x = -D$. A full period, returning the block to the same position, therefore takes 4.0 s. On Graph 3 the extremes of position recur every 2.0 s and the slope is zero at $t = 1.0\\ \\mathrm{s}$, both of which contradict that timing."
         },
         {
           "label": "d",
-          "prompt": "Track 2 is similar to Track 1, but the maximum height $H$ on Track 2 is greater than $h$ and is still much smaller than $D$, as shown above. The center of mass of the block oscillates between $x = -D$ and $x = +D$, the same as on Track 1. How does the period of the block's oscillation on Track 2 compare to the period of the block's oscillation on Track 1? Justify your answer.\n\n\\includegraphics[width=0.59\\linewidth]{media/ap1_u3_30_pq17d.png}",
+          "pre": "\\includegraphics[width=0.59\\linewidth]{media/ap1_u3_30_pq17d.png}",
+          "prompt": "Track 2 is similar to Track 1, but the maximum height $H$ on Track 2 is greater than $h$ and is still much smaller than $D$, as shown above. The center of mass of the block oscillates between $x = -D$ and $x = +D$, the same as on Track 1. How does the period of the block's oscillation on Track 2 compare to the period of the block's oscillation on Track 1? Justify your answer.",
           "answer": "The period is shorter on Track 2.",
           "solution": "With a greater maximum height, the block has a greater total mechanical energy, so it moves faster everywhere along the track: its average speed between $x = +D$ and $x = -D$ is larger than on Track 1. The distance traveled per half-cycle, $2D$, is the same on both tracks, so the block covers it in less time. A larger average acceleration as it descends the steeper curve leads to the same conclusion."
         },
@@ -1175,7 +1202,48 @@
         },
         {
           "label": "b",
-          "prompt": "With the spring compressed a distance $x = 0.020\\ \\mathrm{m}$ in each trial, the students obtained the following data for different values of $m$.\n\ni. What quantities should be graphed so that the slope of a best-fit straight line through the data points can be used to calculate the spring constant $k$?\n\nii. Fill in one or both of the blank columns in the table with calculated values of your quantities, including units.",
+          "pre": "With the spring compressed a distance $x = 0.020\\ \\mathrm{m}$ in each trial, the students obtained the following data for different values of $m$.\n\n[[TABLE]]",
+          "table": {
+            "headers": [
+              "",
+              "$m$ (kg)",
+              "$h$ (m)",
+              ""
+            ],
+            "rows": [
+              [
+                "",
+                "0.020",
+                "0.49",
+                ""
+              ],
+              [
+                "",
+                "0.030",
+                "0.34",
+                ""
+              ],
+              [
+                "",
+                "0.040",
+                "0.28",
+                ""
+              ],
+              [
+                "",
+                "0.050",
+                "0.19",
+                ""
+              ],
+              [
+                "",
+                "0.060",
+                "0.18",
+                ""
+              ]
+            ]
+          },
+          "prompt": "",
           "answer": "",
           "solution": ""
         },
@@ -1213,36 +1281,7 @@
       "fixed_figure_widths": [
         "ap1_u3_30_pq18.png",
         "ap1_u3_30_pq18b.png"
-      ],
-      "stem_table": {
-        "position": "after",
-        "headers": [
-          "$m$ (kg)",
-          "$h$ (m)"
-        ],
-        "rows": [
-          [
-            "0.020",
-            "0.49"
-          ],
-          [
-            "0.030",
-            "0.34"
-          ],
-          [
-            "0.040",
-            "0.28"
-          ],
-          [
-            "0.050",
-            "0.19"
-          ],
-          [
-            "0.060",
-            "0.18"
-          ]
-        ]
-      }
+      ]
     },
     {
       "number": 19,
@@ -1285,19 +1324,22 @@
         },
         {
           "label": "d",
-          "prompt": "Students derive the following equation, which may or may not be correct, to describe the distance $D$ traveled by the original disk in Trial 2 on the rough section: $D = \\frac{Fx}{\\mu mg}$, where $F$ is the force exerted by the sensor, $x$ is the distance over which the sensor exerts a force on the disk, $\\mu$ (mu) is the coefficient of kinetic friction, and $m$ is the mass of the disk.\n\nWithout algebraic manipulation of equations or attempting to derive this equation, indicate whether the equation is consistent with your answer in part (b). Explain your reasoning.",
+          "pre": "Students derive the following equation, which may or may not be correct, to describe the distance $D$ traveled by the original disk in Trial 2 on the rough section: $D = \\frac{Fx}{\\mu mg}$, where $F$ is the force exerted by the sensor, $x$ is the distance over which the sensor exerts a force on the disk, $\\mu$ (mu) is the coefficient of kinetic friction, and $m$ is the mass of the disk.",
+          "prompt": "Without algebraic manipulation of equations or attempting to derive this equation, indicate whether the equation is consistent with your answer in part (b). Explain your reasoning.",
           "answer": "Yes, it is consistent.",
           "solution": "The equation says that the distance depends on the push through the product $Fx$ — the work done by the sensor — and that everything else in it is the same for the two trials. Trial 2 has the larger $Fx$, so it is predicted to travel the greater distance in the rough section, which is what part (b) concluded. The inverse dependence on $m$, $\\mu$ and $g$ is also physically sensible: more friction or more mass shortens the slide."
         },
         {
           "label": "e",
-          "prompt": "A student measures the time $t$ that the disk is in contact with the force sensor in Trial 2. The disk then travels a distance $D$ along the rough section. The student claims that if the same force is exerted on the disk for a time $2t$, the disk would travel a distance $2D$ in the rough section.\n\nIs the above claim correct or incorrect? Justify your answer without citing or manipulating equations.",
+          "pre": "A student measures the time $t$ that the disk is in contact with the force sensor in Trial 2. The disk then travels a distance $D$ along the rough section. The student claims that if the same force is exerted on the disk for a time $2t$, the disk would travel a distance $2D$ in the rough section.",
+          "prompt": "Is the above claim correct or incorrect? Justify your answer without citing or manipulating equations.",
           "answer": "Incorrect.",
           "solution": "Pushing with the same force for twice as long delivers twice the impulse, so the disk leaves with twice the speed. But the rough section removes a fixed amount of kinetic energy per metre, and kinetic energy depends on the square of the speed. Doubling the speed quadruples the kinetic energy, so the disk slides four times as far, not twice as far."
         },
         {
           "label": "f",
-          "prompt": "The student finds the following equation on the Internet describing the relationship between the time $t$ the disk is pushed and the distance $D$ it slides in the rough section: $D = \\frac{CF^{2}t^{2}}{2\\mu m^{2}g}$, where $C$ is a constant with appropriate units.\n\nIndicate whether or not the above equation is consistent with your statement in part (e) relating $D$ and $t$. Explain your reasoning.",
+          "pre": "The student finds the following equation on the Internet describing the relationship between the time $t$ the disk is pushed and the distance $D$ it slides in the rough section: $D = \\frac{CF^{2}t^{2}}{2\\mu m^{2}g}$, where $C$ is a constant with appropriate units.",
+          "prompt": "Indicate whether or not the above equation is consistent with your statement in part (e) relating $D$ and $t$. Explain your reasoning.",
           "answer": "It is consistent.",
           "solution": "In the equation $D$ is proportional to $t^{2}$, so a push lasting twice as long gives four times the sliding distance — exactly the conclusion of part (e). The equation encodes the same physics: the force over a longer time gives a proportional impulse and speed, and the stopping distance grows with the square of the speed."
         }
@@ -1330,77 +1372,77 @@
         }
       ],
       "answer": "",
-      "solution": "Part (a i). With the fan pointing straight down at $90^{\\circ}$, the air force is vertical, so it adds directly to the weight the support must bear. The two measurements needed are therefore the weight (or mass) of the system with the fan off and the force (or apparent mass) shown by the scale when the fan is running.\n\nPart (a ii). Hang the spring scale from a firm support such as a ring stand and suspend the fan-block system from its hook, so that the scale reads the downward force the system exerts. The diagram should show the support, the scale, the fan-block system and the fan pointing straight down, with the scale reading labelled.\n\nPart (a iii). Adjust the fan pivot so the fan points vertically downward, $\\theta = 90^{\\circ}$. With the fan switched off, record the reading on the spring scale; this is the weight $W$ of the fan-block system. Switch the fan on and record the new steady reading. Repeat the pair of readings several times and average, to reduce the uncertainty in reading the scale while the system swings slightly.\n\nPart (a iv). With the fan pushing downward, the scale must support the weight plus the air force, so the difference between the fan-on and fan-off readings is exactly $F$. If a balance was used, the difference of the two mass readings is $F/g$, so $F = \\Delta m\\,g$. Averaging the repeated readings first keeps the subtraction honest.\n\nPart (b i). With the fan horizontal, the net force along the track is the air force minus friction, so the acceleration determines the friction force once the air force and the mass are known. Measuring velocity as a function of time gives that acceleration as the slope of the graph; the mass was already found in part (a).\n\nPart (b ii). Place the motion detector at one end of the track, aimed along it, and start it before releasing the system so that it records position and velocity as functions of time. Alternatively, space two photogates a measured distance apart and use the meterstick to find that distance, so the speeds at the two gates give the acceleration. The diagram should show the track, the fan-block system with the fan horizontal, and the detector or photogates with their separation.\n\nPart (b iii). Set the fan pivot to $\\theta = 0^{\\circ}$ and place the system at one end of the track with the motion detector behind it. Start recording, switch on the fan and release the system from rest. Repeat the run several times, then take the slope of each velocity-versus-time graph as an acceleration and average them.\n\nPart (b iv). The fan blows the air backward, so the air pushes the fan-block system forward along the track: $F$ points in the direction of the acceleration. Friction opposes the sliding, so $f$ points the other way along the track. The track supports the system with $N$ while gravity pulls it down with $mg$. No other force acts, and adding one costs the point.\n\nPart (c). Because the acceleration is purely horizontal, the vertical forces balance and $N = mg$, so $f = \\mu_{k}mg$. Newton's second law along the track then reads\n\n$F - \\mu_{k}mg = ma$\n\nso\n\n$\\mu_{k} = \\frac{F - ma}{mg}$\n\nwith $F$ the air force from part (a), $m$ the mass of the system and $a$ the average slope of the velocity-versus-time graphs. If the fan is used at an angle, the normal force becomes $mg + F\\sin\\theta$ and the driving component $F\\cos\\theta$, giving $\\mu_{k} = \\frac{F\\cos\\theta - ma}{mg + F\\sin\\theta}$.\n\nPart (d). Over a fixed distance $D$ the work done by the air is $W = FD\\cos\\theta$, because only the component of the force along the displacement does work. At $\\theta = 0^{\\circ}$ the whole force is along the motion and $W = FD$; at $\\theta = 90^{\\circ}$ the force is perpendicular to the motion and $W = 0$. The cosine curve falls with an increasing steepness up to 90º, so the graph is concave down.",
+      "solution": "Part (a. i). With the fan pointing straight down at $90^{\\circ}$, the air force is vertical, so it adds directly to the weight the support must bear. The two measurements needed are therefore the weight (or mass) of the system with the fan off and the force (or apparent mass) shown by the scale when the fan is running.\n\nPart (a. ii). Hang the spring scale from a firm support such as a ring stand and suspend the fan-block system from its hook, so that the scale reads the downward force the system exerts. The diagram should show the support, the scale, the fan-block system and the fan pointing straight down, with the scale reading labelled.\n\nPart (a. iii). Adjust the fan pivot so the fan points vertically downward, $\\theta = 90^{\\circ}$. With the fan switched off, record the reading on the spring scale; this is the weight $W$ of the fan-block system. Switch the fan on and record the new steady reading. Repeat the pair of readings several times and average, to reduce the uncertainty in reading the scale while the system swings slightly.\n\nPart (a. iv). With the fan pushing downward, the scale must support the weight plus the air force, so the difference between the fan-on and fan-off readings is exactly $F$. If a balance was used, the difference of the two mass readings is $F/g$, so $F = \\Delta m\\,g$. Averaging the repeated readings first keeps the subtraction honest.\n\nPart (b. i). With the fan horizontal, the net force along the track is the air force minus friction, so the acceleration determines the friction force once the air force and the mass are known. Measuring velocity as a function of time gives that acceleration as the slope of the graph; the mass was already found in part (a).\n\nPart (b. ii). Place the motion detector at one end of the track, aimed along it, and start it before releasing the system so that it records position and velocity as functions of time. Alternatively, space two photogates a measured distance apart and use the meterstick to find that distance, so the speeds at the two gates give the acceleration. The diagram should show the track, the fan-block system with the fan horizontal, and the detector or photogates with their separation.\n\nPart (b. iii). Set the fan pivot to $\\theta = 0^{\\circ}$ and place the system at one end of the track with the motion detector behind it. Start recording, switch on the fan and release the system from rest. Repeat the run several times, then take the slope of each velocity-versus-time graph as an acceleration and average them.\n\nPart (b. iv). The fan blows the air backward, so the air pushes the fan-block system forward along the track: $F$ points in the direction of the acceleration. Friction opposes the sliding, so $f$ points the other way along the track. The track supports the system with $N$ while gravity pulls it down with $mg$. No other force acts, and adding one costs the point.\n\nPart (c.). Because the acceleration is purely horizontal, the vertical forces balance and $N = mg$, so $f = \\mu_{k}mg$. Newton's second law along the track then reads\n\n$F - \\mu_{k}mg = ma$\n\nso\n\n$\\mu_{k} = \\frac{F - ma}{mg}$\n\nwith $F$ the air force from part (a), $m$ the mass of the system and $a$ the average slope of the velocity-versus-time graphs. If the fan is used at an angle, the normal force becomes $mg + F\\sin\\theta$ and the driving component $F\\cos\\theta$, giving $\\mu_{k} = \\frac{F\\cos\\theta - ma}{mg + F\\sin\\theta}$.\n\nPart (d.). Over a fixed distance $D$ the work done by the air is $W = FD\\cos\\theta$, because only the component of the force along the displacement does work. At $\\theta = 0^{\\circ}$ the whole force is along the motion and $W = FD$; at $\\theta = 90^{\\circ}$ the force is perpendicular to the motion and $W = 0$. The cosine curve falls with an increasing steepness up to 90º, so the graph is concave down.",
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "Describe an experimental procedure that the student could use to measure the force $F$ that the air exerts on the fan-block system when the fan is turned on. Assume that the magnitude of this force is the same for all angles $\\theta$.",
           "answer": "",
           "solution": ""
         },
         {
-          "label": "a i",
+          "label": "a. i",
           "prompt": "What quantities would be measured?",
           "answer": "The weight of the fan-block system (or its mass) with the fan off, and the force (or apparent mass) read from the scale with the fan running at $\\theta = 90^{\\circ}$.",
           "solution": "With the fan pointing straight down at $90^{\\circ}$, the air force is vertical, so it adds directly to the weight the support must bear. The two measurements needed are therefore the weight (or mass) of the system with the fan off and the force (or apparent mass) shown by the scale when the fan is running."
         },
         {
-          "label": "a ii",
+          "label": "a. ii",
           "prompt": "What equipment would be used for the measurements, and how would that equipment be used? Include a labeled diagram of the experimental setup.",
           "answer": "A spring scale (or a mechanical balance) hung from a support, with the fan-block system hanging from it.",
           "solution": "Hang the spring scale from a firm support such as a ring stand and suspend the fan-block system from its hook, so that the scale reads the downward force the system exerts. The diagram should show the support, the scale, the fan-block system and the fan pointing straight down, with the scale reading labelled."
         },
         {
-          "label": "a iii",
+          "label": "a. iii",
           "prompt": "Describe the overall procedure to be used. Give enough detail so that another student could replicate the experiment.",
           "answer": "Set the fan to 90º, record the scale reading with the fan off, then turn the fan on and record the new reading; repeat the pair of readings several times.",
           "solution": "Adjust the fan pivot so the fan points vertically downward, $\\theta = 90^{\\circ}$. With the fan switched off, record the reading on the spring scale; this is the weight $W$ of the fan-block system. Switch the fan on and record the new steady reading. Repeat the pair of readings several times and average, to reduce the uncertainty in reading the scale while the system swings slightly."
         },
         {
-          "label": "a iv",
+          "label": "a. iv",
           "prompt": "Describe how the force can be determined from the measurements described in parts (a)i–iii.",
           "answer": "$F$ is the difference of the two scale readings; if masses were measured instead, multiply the difference of the mass readings by $g$.",
           "solution": "With the fan pushing downward, the scale must support the weight plus the air force, so the difference between the fan-on and fan-off readings is exactly $F$. If a balance was used, the difference of the two mass readings is $F/g$, so $F = \\Delta m\\,g$. Averaging the repeated readings first keeps the subtraction honest."
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "Describe an experimental procedure that would allow the student to use the fan-block system, with the fan turned on, to find the coefficient of kinetic friction between the block and the track.",
           "answer": "",
           "solution": ""
         },
         {
-          "label": "b i",
+          "label": "b. i",
           "prompt": "What quantities would be measured?",
           "answer": "The acceleration of the fan-block system along the track (from its velocity as a function of time), and the mass of the system.",
           "solution": "With the fan horizontal, the net force along the track is the air force minus friction, so the acceleration determines the friction force once the air force and the mass are known. Measuring velocity as a function of time gives that acceleration as the slope of the graph; the mass was already found in part (a)."
         },
         {
-          "label": "b ii",
+          "label": "b. ii",
           "prompt": "What equipment would be used for the measurements, and how would that equipment be used? Include a labeled diagram of the experimental setup.",
           "answer": "A motion detector (or two photogates and a meterstick) to record the speed of the system along the track, plus the balance used in part (a).",
           "solution": "Place the motion detector at one end of the track, aimed along it, and start it before releasing the system so that it records position and velocity as functions of time. Alternatively, space two photogates a measured distance apart and use the meterstick to find that distance, so the speeds at the two gates give the acceleration. The diagram should show the track, the fan-block system with the fan horizontal, and the detector or photogates with their separation."
         },
         {
-          "label": "b iii",
+          "label": "b. iii",
           "prompt": "Describe the overall procedure to be used. Give enough detail so that another student could replicate the experiment.",
           "answer": "Set the fan horizontally, switch it on, release the system from rest and record velocity versus time; repeat several times and average the accelerations.",
           "solution": "Set the fan pivot to $\\theta = 0^{\\circ}$ and place the system at one end of the track with the motion detector behind it. Start recording, switch on the fan and release the system from rest. Repeat the run several times, then take the slope of each velocity-versus-time graph as an acceleration and average them."
         },
         {
-          "label": "b iv",
+          "label": "b. iv",
           "prompt": "On the dot to the right, which represents the fan-block system, draw and label the forces (not components) that are exerted on the system during the experiment described in parts (b)i–iii. Represent each force by a distinct arrow starting on, and pointing away from, the dot.\n\n\\includegraphics[width=0.19\\linewidth]{media/ap1_u3_30_pq20b.png}",
           "answer": "Four arrows: the air force $F$ horizontal in the direction the fan blows (the direction of acceleration), kinetic friction $f$ opposite that direction, the weight $mg$ downward and the normal force $N$ upward.",
           "solution": "The fan blows the air backward, so the air pushes the fan-block system forward along the track: $F$ points in the direction of the acceleration. Friction opposes the sliding, so $f$ points the other way along the track. The track supports the system with $N$ while gravity pulls it down with $mg$. No other force acts, and adding one costs the point."
         },
         {
-          "label": "c",
+          "label": "c.",
           "prompt": "Describe how to analyze the data from the experiment described in parts (b)i–iii in order to determine the coefficient of kinetic friction between the block and the track. Your analysis may include the force $F$ exerted by the air on the fan-block system. Do not add to the free-body diagram in part (b)iv.",
           "answer": "Take $a$ from the slope of each velocity graph and average them, then use $\\mu_{k} = \\frac{F - ma}{mg}$ with $N = mg$ for $\\theta = 0^{\\circ}$.",
           "solution": "Because the acceleration is purely horizontal, the vertical forces balance and $N = mg$, so $f = \\mu_{k}mg$. Newton's second law along the track then reads\n\n$F - \\mu_{k}mg = ma$\n\nso\n\n$\\mu_{k} = \\frac{F - ma}{mg}$\n\nwith $F$ the air force from part (a), $m$ the mass of the system and $a$ the average slope of the velocity-versus-time graphs. If the fan is used at an angle, the normal force becomes $mg + F\\sin\\theta$ and the driving component $F\\cos\\theta$, giving $\\mu_{k} = \\frac{F\\cos\\theta - ma}{mg + F\\sin\\theta}$."
         },
         {
-          "label": "d",
+          "label": "d.",
           "prompt": "In a different experiment, the student attaches the block to the top of a low-friction cart. On the axes below, sketch a graph of the work done by air on the fan-block-cart system as a function of $\\theta$ when the system travels a fixed distance $D$.\n\n\\includegraphics[width=0.52\\linewidth]{media/ap1_u3_30_pq20c.png}",
           "answer": "A curve that starts at its maximum at $\\theta = 0^{\\circ}$ and decreases smoothly, concave down, to zero at $\\theta = 90^{\\circ}$.",
           "solution": "Over a fixed distance $D$ the work done by the air is $W = FD\\cos\\theta$, because only the component of the force along the displacement does work. At $\\theta = 0^{\\circ}$ the whole force is along the motion and $W = FD$; at $\\theta = 90^{\\circ}$ the force is perpendicular to the motion and $W = 0$. The cosine curve falls with an increasing steepness up to 90º, so the graph is concave down."
@@ -1516,7 +1558,41 @@
         },
         {
           "label": "b",
-          "prompt": "Design an experimental procedure to test the hypothesis in which the student uses the launcher to launch the sphere. Assume equipment usually found in a school physics laboratory is available. In the table below, list the quantities and associated symbols that would be measured in your experiment. Also list the equipment that would be used to measure each quantity. You do not need to fill in every row. If you need additional rows, you may add them to the space just below the table.\n\nDescribe the overall procedure to be used to test the hypothesis that the spring constant of the spring inside the launcher has the same value for different compression distances, referring to the table. Provide enough detail so that another student could replicate the experiment, including any steps necessary to reduce experimental uncertainty. As needed, use the symbols defined in the table and/or include a simple diagram of the setup.",
+          "prompt": "Design an experimental procedure to test the hypothesis in which the student uses the launcher to launch the sphere. Assume equipment usually found in a school physics laboratory is available.\n\nIn the table below, list the quantities and associated symbols that would be measured in your experiment. Also list the equipment that would be used to measure each quantity. You do not need to fill in every row. If you need additional rows, you may add them to the space just below the table.\n\n[[TABLE]]\n\nDescribe the overall procedure to be used to test the hypothesis that the spring constant of the spring inside the launcher has the same value for different compression distances, referring to the table. Provide enough detail so that another student could replicate the experiment, including any steps necessary to reduce experimental uncertainty. As needed, use the symbols defined in the table and/or include a simple diagram of the setup.",
+          "table": {
+            "headers": [
+              "Quantity to be Measured",
+              "Symbol for Quantity",
+              "Equipment for Measurement"
+            ],
+            "rows": [
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ]
+            ]
+          },
           "answer": "Measure the mass of the sphere, the compression distance for each pin position, and the launch speed at each position (from a motion sensor or from the projectile's displacements); repeat each launch several times.",
           "solution": "Aim the launcher horizontally from a level tabletop toward a motion sensor. Measure the mass $m_{S}$ of the sphere on a balance. Compress the spring to pin position A, measure $d$ from the plate's position to its uncompressed position with a ruler, release the pin and let the sensor record $v_{L}$; repeat the launch three times at A and average the launch speeds. Repeat the whole procedure at positions B and C, giving three different $d$ values. As an alternative to the sensor, let the sphere follow a projectile path to the floor and measure the horizontal and vertical displacements $\\Delta x$ and $\\Delta y$, so that $v_{L} = \\Delta x\\sqrt{g/2\\Delta y}$; repeating each launch reduces the random error in the landing mark."
         },
@@ -1536,37 +1612,7 @@
       "fixed_figure_widths": [
         "ap1_u3_30_pq22.png",
         "ap1_u3_30_pq22b.png"
-      ],
-      "stem_table": {
-        "position": "after",
-        "headers": [
-          "Quantity to be Measured",
-          "Symbol for Quantity",
-          "Equipment for Measurement"
-        ],
-        "rows": [
-          [
-            "",
-            "",
-            ""
-          ],
-          [
-            "",
-            "",
-            ""
-          ],
-          [
-            "",
-            "",
-            ""
-          ],
-          [
-            "",
-            "",
-            ""
-          ]
-        ]
-      }
+      ]
     },
     {
       "number": 23,
@@ -1590,6 +1636,12 @@
       "choices": [],
       "frq_parts": [
         {
+          "label": "a",
+          "prompt": "",
+          "answer": "",
+          "solution": ""
+        },
+        {
           "label": "a i",
           "prompt": "Indicate on the figure the point P at which the maximum speed of the car is attained.",
           "answer": "Point P is at the lowest point of the track, in the dip between the first hill and the loop.",
@@ -1606,6 +1658,12 @@
           "prompt": "Calculate the speed $v_{B}$ of the car at point B.",
           "answer": "$v_{B} = 28\\ \\mathrm{m/s}$ (28.3 m/s using $g = 10\\ \\mathrm{m/s}^{2}$)",
           "solution": "Energy conservation between A and B:\n\n$\\frac{1}{2}mv_{B}^{2} + mgy_{B} = mgy_{A}$\n\n$v_{B} = \\sqrt{2g(y_{A} - y_{B})} = \\sqrt{2(9.8\\ \\mathrm{m/s}^{2})(90\\ \\mathrm{m} - 50\\ \\mathrm{m})} = 28\\ \\mathrm{m/s}$"
+        },
+        {
+          "label": "c",
+          "prompt": "",
+          "answer": "",
+          "solution": ""
         },
         {
           "label": "c i",
@@ -1635,7 +1693,7 @@
       "number": 24,
       "page": 130,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u3_30_pq24.png}\n\nA sphere of mass $M$ is attached to one end of a rigid stick of negligible mass. The other end of the stick is fixed in place so that the sphere can move in a circular path of radius $R$, as shown in Figure 1.",
+      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u3_30_pq24.png}\n\nA sphere of mass $M$ is attached to one end of a rigid stick of negligible mass. The other end of the stick is fixed in place so that the sphere can move in a circular path of radius $R$, as shown in Figure 1.\n\n\\includegraphics[width=0.33\\linewidth]{media/ap1_u3_30_pq24b.png}",
       "images": [
         {
           "file": "ap1_u3_30_pq24.png",
@@ -1664,25 +1722,26 @@
       "frq_parts": [
         {
           "label": "a",
-          "prompt": "The sphere is released from rest with the stick at an angle of 60 degrees from the vertical, as shown in Figure 2. Derive an expression for the speed of the sphere when it is at point B, the bottommost point of the circular path.\n\n\\includegraphics[width=0.33\\linewidth]{media/ap1_u3_30_pq24b.png}",
+          "prompt": "The sphere is released from rest with the stick at an angle of 60 degrees from the vertical, as shown in Figure 2. Derive an expression for the speed of the sphere when it is at point B, the bottommost point of the circular path.",
           "answer": "$v_{B} = \\sqrt{gR}$",
           "solution": "The sphere starts a height\n\n$R - R\\cos 60^{\\circ} = R - \\frac{R}{2} = \\frac{R}{2}$\n\nabove the bottom of the path. Energy conservation from rest at that point to point B:\n\n$Mg\\left(\\frac{R}{2}\\right) = \\frac{1}{2}Mv_{B}^{2}$\n\nThe mass cancels, giving $v_{B}^{2} = gR$ and $v_{B} = \\sqrt{gR}$."
         },
         {
           "label": "b",
-          "prompt": "An external force is exerted on the sphere to speed it up. After the force is removed, the sphere has enough speed to move in a complete circle, as shown in Figure 3. The angle $\\theta$ is equal to zero when the sphere is at point B and is 180 degrees when the sphere is at point T, the topmost point of the circular path.\n\n\\includegraphics[width=0.32\\linewidth]{media/ap1_u3_30_pq24c.png}",
+          "pre": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u3_30_pq24c.png}",
+          "prompt": "An external force is exerted on the sphere to speed it up. After the force is removed, the sphere has enough speed to move in a complete circle, as shown in Figure 3. The angle $\\theta$ is equal to zero when the sphere is at point B and is 180 degrees when the sphere is at point T, the topmost point of the circular path.",
           "answer": "",
           "solution": ""
         },
         {
           "label": "b i",
-          "prompt": "On the axes shown, sketch a possible graph of the potential energy of the sphere-Earth system as a function of $\\theta$. Label the graph “U.”\n\n\\includegraphics[width=0.60\\linewidth]{media/ap1_u3_30_pq24d.png}",
+          "prompt": "On the axes shown, sketch a possible graph of the potential energy of the sphere-Earth system as a function of $\\theta$. Label the graph “U.”",
           "answer": "A curve with its minimum at $\\theta = 0^{\\circ}$ and $360^{\\circ}$ and its maximum at $\\theta = 180^{\\circ}$, following $-\\cos\\theta$.",
           "solution": "With the zero of potential energy at the bottom of the circle, the height of the sphere is $R - R\\cos\\theta$, so\n\n$U = MgR(1 - \\cos\\theta)$\n\nThat is a negative cosine curve: lowest at $\\theta = 0^{\\circ}$ (point B), highest at $\\theta = 180^{\\circ}$ (point T), and back to its starting value at $360^{\\circ}$."
         },
         {
           "label": "b ii",
-          "prompt": "On the same axes, sketch a possible graph of the kinetic energy of the sphere as a function of the $\\theta$. Label this graph “K.”",
+          "prompt": "On the same axes, sketch a possible graph of the kinetic energy of the sphere as a function of the $\\theta$. Label this graph “K.”\n\n\\includegraphics[width=0.60\\linewidth]{media/ap1_u3_30_pq24d.png}",
           "answer": "A curve with its maximum at $\\theta = 0^{\\circ}$ and $360^{\\circ}$ and its minimum at $\\theta = 180^{\\circ}$, mirroring the potential-energy curve so that $U + K$ is constant.",
           "solution": "The sphere keeps a constant total energy, so $K = E - U$: the kinetic energy is greatest where the potential energy is least, at the bottom of the circle, and least at the top. Its graph is the potential-energy graph turned upside down and shifted up so that it stays nonnegative for every angle."
         },
@@ -1718,35 +1777,35 @@
         }
       ],
       "answer": "",
-      "solution": "Part (a). Reaching the vertical axis would require a fluid that puts up no resistance to a rod moving through it, i.e. zero stiffness. Even at room temperature this oil is a liquid with some viscosity, so the smallest measured stiffness is a positive number and the data stop to the right of the axis. As the oil is cooled toward the gel state its stiffness grows without limit, so the curve never bends back to the axis either.\n\nPart (b). The most energy the ball-Earth system can lose is all of the energy it has at the start, measured from the top of the oil: the gravitational potential energy $MgD$. In an extremely stiff oil the ball barely falls at all, so it gains essentially no kinetic energy on the way down and $\\Delta K \\approx 0$. Then\n\n$E_{\\mathrm{lost}} = |\\Delta K + \\Delta U| \\approx |\\Delta U| = MgD$\n\nPart (c). First, $E_{\\mathrm{lost}} = \\frac{C}{2}S^{2}$ increases indefinitely with stiffness, but no more than $MgD$ can be lost, so the equation must fail at large $S$. Second, the equation is a parabola opening upward, while the measured curve rises steeply at first and then flattens as it approaches $E_{\\max}$ — the opposite curvature, so the $S^{2}$ dependence cannot describe the plotted points.\n\nPart (d). According to $t = Z/S$, a very stiff oil (large $S$) would let the ball through in a very short time and a thin oil would take a long time. That is backwards: a thicker, stiffer oil resists the ball's motion more, so the ball should take longer to reach the bottom. The equation has the dependence on stiffness inverted.\n\nPart (e). The ball starts from rest, so $\\Delta K$ is its kinetic energy just before it lands, and $\\Delta K = MgD - E_{\\mathrm{lost}}$. Since $E_{\\mathrm{lost}}$ rises toward $MgD$ as the oil stiffens, $\\Delta K$ falls from its maximum in a thin oil toward zero. It must stay nonnegative and must not cross the axis, because the ball cannot arrive with negative kinetic energy.",
+      "solution": "Part (a.). Reaching the vertical axis would require a fluid that puts up no resistance to a rod moving through it, i.e. zero stiffness. Even at room temperature this oil is a liquid with some viscosity, so the smallest measured stiffness is a positive number and the data stop to the right of the axis. As the oil is cooled toward the gel state its stiffness grows without limit, so the curve never bends back to the axis either.\n\nPart (b.). The most energy the ball-Earth system can lose is all of the energy it has at the start, measured from the top of the oil: the gravitational potential energy $MgD$. In an extremely stiff oil the ball barely falls at all, so it gains essentially no kinetic energy on the way down and $\\Delta K \\approx 0$. Then\n\n$E_{\\mathrm{lost}} = |\\Delta K + \\Delta U| \\approx |\\Delta U| = MgD$\n\nPart (c.). First, $E_{\\mathrm{lost}} = \\frac{C}{2}S^{2}$ increases indefinitely with stiffness, but no more than $MgD$ can be lost, so the equation must fail at large $S$. Second, the equation is a parabola opening upward, while the measured curve rises steeply at first and then flattens as it approaches $E_{\\max}$ — the opposite curvature, so the $S^{2}$ dependence cannot describe the plotted points.\n\nPart (d.). According to $t = Z/S$, a very stiff oil (large $S$) would let the ball through in a very short time and a thin oil would take a long time. That is backwards: a thicker, stiffer oil resists the ball's motion more, so the ball should take longer to reach the bottom. The equation has the dependence on stiffness inverted.\n\nPart (e.). The ball starts from rest, so $\\Delta K$ is its kinetic energy just before it lands, and $\\Delta K = MgD - E_{\\mathrm{lost}}$. Since $E_{\\mathrm{lost}}$ rises toward $MgD$ as the oil stiffens, $\\Delta K$ falls from its maximum in a thin oil toward zero. It must stay nonnegative and must not cross the axis, because the ball cannot arrive with negative kinetic energy.",
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "Give a physical reason why the curve in the graph would not reach the vertical ($E_{\\mathrm{lost}}$) axis even if the scientists had taken data over a broader range of temperatures.",
           "answer": "The vertical axis is $S = 0$, which would mean an oil that offers no resistance at all, and no real liquid has zero stiffness.",
           "solution": "Reaching the vertical axis would require a fluid that puts up no resistance to a rod moving through it, i.e. zero stiffness. Even at room temperature this oil is a liquid with some viscosity, so the smallest measured stiffness is a positive number and the data stop to the right of the axis. As the oil is cooled toward the gel state its stiffness grows without limit, so the curve never bends back to the axis either."
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "As $S$ increases, $E_{\\mathrm{lost}}$ approaches a maximum value labeled $E_{\\max}$ on the graph above. Write an equation for $E_{\\max}$ in terms of $M$, $D$, and physical constants, as appropriate. Justify your answer.",
           "answer": "$E_{\\max} = MgD$",
           "solution": "The most energy the ball-Earth system can lose is all of the energy it has at the start, measured from the top of the oil: the gravitational potential energy $MgD$. In an extremely stiff oil the ball barely falls at all, so it gains essentially no kinetic energy on the way down and $\\Delta K \\approx 0$. Then\n\n$E_{\\mathrm{lost}} = |\\Delta K + \\Delta U| \\approx |\\Delta U| = MgD$"
         },
         {
-          "label": "c",
+          "label": "c.",
           "prompt": "One of the scientists, in trying to represent the relationship between the oil stiffness and the mechanical energy lost, writes down the equation $2E_{\\mathrm{lost}} = CS^{2}$, where $C$ is a constant with appropriate units. Another scientist points out that this equation cannot be correct. Give two reasons why the equation cannot be correct.",
           "answer": "It predicts energy that grows without limit as $S$ grows, whereas the data level off at $MgD$; and it is a concave-up parabola, which does not match the concave-down curve through the data.",
           "solution": "First, $E_{\\mathrm{lost}} = \\frac{C}{2}S^{2}$ increases indefinitely with stiffness, but no more than $MgD$ can be lost, so the equation must fail at large $S$. Second, the equation is a parabola opening upward, while the measured curve rises steeply at first and then flattens as it approaches $E_{\\max}$ — the opposite curvature, so the $S^{2}$ dependence cannot describe the plotted points."
         },
         {
-          "label": "d",
+          "label": "d.",
           "prompt": "Further attempting to model the ball's motion, the scientists write the following equation for the time $t$ the ball takes to fall through the oil: $t = \\frac{Z}{S}$, where $Z$ is a constant with appropriate units. Is this equation plausible - in other words, does it make physical sense? Indicate your response by writing one of the following.\n\nPlausible\n\nNot plausible\n\nBriefly explain your reasoning.",
           "answer": "Not plausible.",
           "solution": "According to $t = Z/S$, a very stiff oil (large $S$) would let the ball through in a very short time and a thin oil would take a long time. That is backwards: a thicker, stiffer oil resists the ball's motion more, so the ball should take longer to reach the bottom. The equation has the dependence on stiffness inverted."
         },
         {
-          "label": "e",
+          "label": "e.",
           "prompt": "$\\Delta K$ is the change in kinetic energy of the ball between the time it is released from rest and the time just before the ball strikes the bottom of the container. On the axes below, sketch $\\Delta K$ as a function of $S$, the oil stiffness.\n\n\\includegraphics[width=0.45\\linewidth]{media/ap1_u3_30_pq25b.png}",
           "answer": "A concave-up curve that is largest at the smallest stiffness ($S = 0$ or the lowest graphed value) and falls toward the horizontal axis at large $S$ without crossing it.",
           "solution": "The ball starts from rest, so $\\Delta K$ is its kinetic energy just before it lands, and $\\Delta K = MgD - E_{\\mathrm{lost}}$. Since $E_{\\mathrm{lost}}$ rises toward $MgD$ as the oil stiffens, $\\Delta K$ falls from its maximum in a thin oil toward zero. It must stay nonnegative and must not cross the axis, because the ball cannot arrive with negative kinetic energy."
@@ -1815,29 +1874,29 @@
         }
       ],
       "answer": "",
-      "solution": "Part (a i). The mechanical energy of the car-Earth system is constant from A to the highest point of the flight, because only gravity does work. At point A all of the energy is potential; at the highest point the car still has the horizontal kinetic energy $\\frac{1}{2}m(v_{B}\\cos\\theta)^{2}$. With the total fixed, less potential energy is available, so the car must be lower than at A.\n\nPart (a ii). After leaving the track the car is a projectile, so its horizontal velocity component is constant and equals $v_{B}\\cos\\theta$. At the highest point the vertical component of the velocity is zero, so the speed there is just the horizontal component, $v_{B}\\cos\\theta$. No force acts on the car after the launch except gravity, which has no horizontal component.\n\nPart (b). If the highest point of the flight is at the same height as point A, the car-Earth system has the same gravitational potential energy at the beginning and at the end, so the kinetic energies must be equal as well. The kinetic energy at A is $\\frac{1}{2}mv_{A}^{2}$ and at the top of the flight it is $\\frac{1}{2}m(v_{B}\\cos\\theta)^{2}$, so $v_{A} = v_{B}\\cos\\theta$. It is the same result as part (a)ii, because the energy supplied at A exactly makes up the potential energy that was missing.",
+      "solution": "Part (a. i). The mechanical energy of the car-Earth system is constant from A to the highest point of the flight, because only gravity does work. At point A all of the energy is potential; at the highest point the car still has the horizontal kinetic energy $\\frac{1}{2}m(v_{B}\\cos\\theta)^{2}$. With the total fixed, less potential energy is available, so the car must be lower than at A.\n\nPart (a. ii). After leaving the track the car is a projectile, so its horizontal velocity component is constant and equals $v_{B}\\cos\\theta$. At the highest point the vertical component of the velocity is zero, so the speed there is just the horizontal component, $v_{B}\\cos\\theta$. No force acts on the car after the launch except gravity, which has no horizontal component.\n\nPart (b.). If the highest point of the flight is at the same height as point A, the car-Earth system has the same gravitational potential energy at the beginning and at the end, so the kinetic energies must be equal as well. The kinetic energy at A is $\\frac{1}{2}mv_{A}^{2}$ and at the top of the flight it is $\\frac{1}{2}m(v_{B}\\cos\\theta)^{2}$, so $v_{A} = v_{B}\\cos\\theta$. It is the same result as part (a)ii, because the energy supplied at A exactly makes up the potential energy that was missing.",
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "Suppose the toy car is released from rest at point A ($v_{A} = 0$).",
           "answer": "",
           "solution": ""
         },
         {
-          "label": "a i",
+          "label": "a. i",
           "prompt": "After the car leaves the track and reaches the highest point in its trajectory it will be at a different height than it was at point A. Briefly explain why this is so.",
           "answer": "The car is still moving at the highest point of its trajectory, so it still has kinetic energy; the car-Earth system must therefore have less gravitational potential energy there — the car is lower than point A.",
           "solution": "The mechanical energy of the car-Earth system is constant from A to the highest point of the flight, because only gravity does work. At point A all of the energy is potential; at the highest point the car still has the horizontal kinetic energy $\\frac{1}{2}m(v_{B}\\cos\\theta)^{2}$. With the total fixed, less potential energy is available, so the car must be lower than at A."
         },
         {
-          "label": "a ii",
+          "label": "a. ii",
           "prompt": "Determine the speed of the car when it is at the highest point in its trajectory after leaving the track, in terms of $v_{B}$ and $\\theta$. Briefly explain how you arrived at your answer.",
           "answer": "$v_{\\mathrm{top}} = v_{B}\\cos\\theta$",
           "solution": "After leaving the track the car is a projectile, so its horizontal velocity component is constant and equals $v_{B}\\cos\\theta$. At the highest point the vertical component of the velocity is zero, so the speed there is just the horizontal component, $v_{B}\\cos\\theta$. No force acts on the car after the launch except gravity, which has no horizontal component."
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "Suppose the toy car is given an initial push so that it has nonzero speed at point A. Determine the speed $v_{A}$ of the car at point A such that the highest point in its trajectory after leaving the track is the same as its height at point A. Express your answer in terms of $v_{B}$ and $\\theta$. Explain how you arrived at your answer.",
           "answer": "$v_{A} = v_{B}\\cos\\theta$",
           "solution": "If the highest point of the flight is at the same height as point A, the car-Earth system has the same gravitational potential energy at the beginning and at the end, so the kinetic energies must be equal as well. The kinetic energy at A is $\\frac{1}{2}mv_{A}^{2}$ and at the top of the flight it is $\\frac{1}{2}m(v_{B}\\cos\\theta)^{2}$, so $v_{A} = v_{B}\\cos\\theta$. It is the same result as part (a)ii, because the energy supplied at A exactly makes up the potential energy that was missing."

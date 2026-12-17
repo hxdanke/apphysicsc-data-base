@@ -26,43 +26,44 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "Describe an experimental procedure the student could use to collect the data needed to find the frictional torque exerted on the platform while it rotates.",
           "answer": "",
           "solution": ""
         },
         {
-          "label": "a i",
+          "label": "a. i",
           "prompt": "What quantities would be measured?",
           "answer": "The angular position $\\theta$ of the platform as a function of time (giving the angular speeds $\\omega_{1}$ and $\\omega_{2}$ at two chosen instants), and the elapsed time $\\Delta t$ between those instants.",
           "solution": "Spin the platform and let it coast freely while tracking a mark on it. Record its angular position $\\theta$ at a sequence of times, so that the angular speed $\\omega$ can be found at any chosen instant. In particular, the angular speeds $\\omega_{1}$ and $\\omega_{2}$ at two instants separated by a measured time interval $\\Delta t$ are enough to calculate the angular acceleration."
         },
         {
-          "label": "a ii",
+          "label": "a. ii",
           "prompt": "What equipment would be used for the measurements, and how would that equipment be used?",
           "answer": "A video camera (or a rotary motion sensor) to record angular position versus time, a stopwatch for the time calibration, and a piece of tape or chalk to mark a reference line on the platform.",
           "solution": "Put a strip of tape on the rim of the platform as a marker and record the rotating platform from above with the video camera, using the stopwatch (or the camera's known frame rate) to assign times to the frames. Reading the angular position of the marker in successive frames gives the angular position versus time data, and hence the angular speed at any instant. A rotary motion sensor attached to the axle can record the same angle versus time data directly."
         },
         {
-          "label": "a iii",
+          "label": "a. iii",
           "prompt": "Describe the overall procedure to be used, including any steps necessary to reduce experimental uncertainty. Give enough detail so that another student could replicate the experiment.",
           "answer": "Record the freely spinning platform over many revolutions, read its angular speeds at two times from the recording, and repeat several runs and average the results.",
           "solution": "Tape the marker on the platform, position the camera above it, and give the platform an initial spin so that it rotates freely about the axle. Record its motion until it slows noticeably, then from the frames choose two instants separated by a long time interval $\\Delta t$ and determine the angular speed at each instant from the angular displacement of the marker over a few frames. Repeat the run several times with different initial angular speeds and average the calculated angular accelerations. Reading the angle over many revolutions and using a long $\\Delta t$ reduces the relative timing and reading error, and repeated trials average out random uncertainty."
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "Describe how the data from the measurements could be analyzed to determine the frictional torque exerted on the rotating platform.",
           "answer": "Plot angular velocity versus time, find the angular acceleration from the slope (or from $\\alpha = (\\omega_{2}-\\omega_{1})/\\Delta t$), and calculate $\\tau_{f} = I|\\alpha|$ with the known rotational inertia $I$.",
           "solution": "With the platform spinning freely, the frictional torque is the only torque about the axle, so the rotational form of Newton's second law gives\n\n$\\tau_{f} = I|\\alpha|$\n\nwhere $I$ is the known rotational inertia of the platform. Graph the angular velocity of the platform versus time; the angular acceleration is the slope of the graph (or, for two chosen instants, $\\alpha = (\\omega_{2}-\\omega_{1})/\\Delta t$). The magnitude of the frictional torque is then $\\tau_{f} = I|\\alpha|$."
         },
         {
-          "label": "c",
-          "prompt": "It is often assumed that the frictional force between two surfaces is independent of their relative speed. However, the details of the axle's construction are unknown, and it is possible that the frictional torque for the axle depends on the platform's angular speed.\n\nDoes the experiment described in parts (a) and (b) depend on the assumption that the frictional torque is independent of the platform's angular speed? Indicate your answer by writing one of the following.\n\n\\_\\_\\_\\_\\_ Yes    \\_\\_\\_\\_\\_ No\n\nNote: Either answer may be correct, depending on your experimental design.\n\nIf you answered yes, describe which part of your analysis depends on this assumption.\n\nIf you answered no, explain how your analysis does not depend on this assumption.",
+          "label": "c.",
+          "pre": "It is often assumed that the frictional force between two surfaces is independent of their relative speed. However, the details of the axle's construction are unknown, and it is possible that the frictional torque for the axle depends on the platform's angular speed.",
+          "prompt": "Does the experiment described in parts (a) and (b) depend on the assumption that the frictional torque is independent of the platform's angular speed? Indicate your answer by writing one of the following.\n\n\\_\\_\\_\\_\\_ Yes    \\_\\_\\_\\_\\_ No\n\nNote: Either answer may be correct, depending on your experimental design.\n\nIf you answered yes, describe which part of your analysis depends on this assumption.\n\nIf you answered no, explain how your analysis does not depend on this assumption.",
           "answer": "No.",
           "solution": "No. The analysis uses $\\tau_{f} = I|\\alpha|$ with $\\alpha$ obtained from the slope of the angular velocity versus time graph at the angular speed of interest. The rotational form of Newton's second law holds at each instant whether or not the frictional torque is the same at other angular speeds. If the frictional torque does depend on angular speed, the slope of the $\\omega$–$t$ graph simply changes as the platform slows, and the local slope still gives the torque at that angular speed."
         },
         {
-          "label": "d",
+          "label": "d.",
           "prompt": "Briefly describe how the experimental procedure described in parts (a) and (b) could be modified to determine whether the frictional torque stays constant as the angular speed changes. If no modification is necessary, state that explicitly. In either case, describe how the data could be analyzed to determine whether the frictional torque stays constant as the angular speed changes.",
           "answer": "No modification is necessary; calculate $|\\alpha|$ at many different angular speeds and plot $\\tau_{f} = I|\\alpha|$ against $\\omega$.",
           "solution": "No modification is necessary, because the time-resolved angular position data already cover a range of angular speeds as the platform slows down. For several values of the angular speed $\\omega$, find the slope of the $\\omega$–$t$ graph at that instant to get $\\alpha$, and compute the frictional torque $\\tau_{f} = I|\\alpha|$. Plot $\\tau_{f}$ against $\\omega$: if the points lie on a horizontal line, the frictional torque is independent of angular speed; if $\\tau_{f}$ varies systematically with $\\omega$, the torque depends on the angular speed."
@@ -99,50 +100,50 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "At time $t = 0$ the disk has an initial counterclockwise (positive) angular velocity $\\omega_{0}$. The disk later comes to rest at time $t = t_{1}$.",
           "answer": "",
           "solution": ""
         },
         {
-          "label": "a i",
+          "label": "a. i",
           "prompt": "On the grid at left below, sketch a graph that could represent the disk's angular velocity as a function of time $t$ from $t = 0$ until the disk comes to rest at time $t = t_{1}$.",
           "answer": "A straight line starting at $+\\omega_{0}$ at $t = 0$ and decreasing with constant negative slope to zero at $t = t_{1}$.",
           "solution": "The frictional torque has constant magnitude and opposes the rotation, so the angular acceleration $\\alpha = -\\tau_{0}/I$ is constant and negative. The angular velocity therefore starts at $+\\omega_{0}$ at $t = 0$ and decreases linearly to zero at $t = t_{1}$, which is a straight line with negative slope."
         },
         {
-          "label": "a ii",
+          "label": "a. ii",
           "prompt": "On the grid at right below, sketch the disk's angular acceleration as a function of time $t$ from $t = 0$ until the disk comes to rest at time $t = t_{1}$.\n\n\\includegraphics[width=0.89\\linewidth]{media/ap1_u5_50_pq2b.png}",
           "answer": "A horizontal line at a constant negative value of angular acceleration from $t = 0$ to the axis at $t = t_{1}$.",
           "solution": "Constant frictional torque acting on constant rotational inertia gives a constant angular acceleration $\\alpha = -\\tau_{0}/I$. The graph is therefore a horizontal line at a negative nonzero value from $t = 0$ to $t = t_{1}$."
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "The magnitude of the frictional torque exerted on the disk is $\\tau_{0}$. Derive an equation for the rotational inertia $I$ of the disk in terms of $\\tau_{0}$, $\\omega_{0}$, $t_{1}$, and physical constants, as appropriate.",
           "answer": "$I = \\frac{\\tau_{0}t_{1}}{\\omega_{0}}$",
           "solution": "The constant frictional torque produces a constant angular acceleration opposite the initial rotation:\n\n$\\tau_{0} = I|\\alpha|$\n\n$\\alpha = \\frac{\\Delta\\omega}{\\Delta t} = \\frac{0 - \\omega_{0}}{t_{1}} = -\\frac{\\omega_{0}}{t_{1}}$\n\nSubstituting the magnitude of the angular acceleration:\n\n$I = \\frac{\\tau_{0}}{|\\alpha|} = \\frac{\\tau_{0}t_{1}}{\\omega_{0}}$\n\nThe minus sign only tracks the direction. Equivalently, rotational impulse $\\Delta L = -\\tau_{0}t_{1} = 0 - I\\omega_{0}$ gives the same result."
         },
         {
-          "label": "c",
+          "label": "c.",
           "prompt": "In another experiment, the disk again has an initial positive angular velocity $\\omega_{0}$ at time $t = 0$. At time $t = \\frac{1}{2}t_{1}$, the student starts dripping oil on the contact surface between the axle and the disk to reduce the friction. As time passes, more and more oil reaches that contact surface, reducing the friction even further.",
           "answer": "",
           "solution": ""
         },
         {
-          "label": "c i",
+          "label": "c. i",
           "prompt": "On the grid at left below, sketch a graph that could represent the disk's angular velocity as a function of time from $t = 0$ to $t = t_{1}$, which is the time at which the disk came to rest in part (a).",
           "answer": "The angular velocity starts at $+\\omega_{0}$ at $t = 0$, falls linearly to $+\\frac{1}{2}\\omega_{0}$ at $t = \\frac{1}{2}t_{1}$, then decreases with decreasing magnitude of slope (concave up) and is still positive at $t = t_{1}$.",
           "solution": "From $t = 0$ to $\\frac{1}{2}t_{1}$ the friction is constant, so $\\omega$ falls linearly from $+\\omega_{0}$ to $+\\frac{1}{2}\\omega_{0}$ at $\\frac{1}{2}t_{1}$. Once oil is added, the frictional torque and the magnitude of the angular acceleration decrease as more oil reaches the surface, so the $\\omega$–$t$ curve becomes less and less steep (concave up). Because the friction is now weaker, the disk slows at a decreasing rate and does not reach zero at or before $t = t_{1}$."
         },
         {
-          "label": "c ii",
+          "label": "c. ii",
           "prompt": "On the grid at right below, sketch the disk's angular acceleration as a function of time from $t = 0$ to $t = t_{1}$.\n\n\\includegraphics[width=0.89\\linewidth]{media/ap1_u5_50_pq2c.png}",
           "answer": "A constant negative value from $t = 0$ to $\\frac{1}{2}t_{1}$, then from $\\frac{1}{2}t_{1}$ to $t_{1}$ a still-negative acceleration whose magnitude decreases toward zero (remaining zero if it reaches zero before $t_{1}$).",
           "solution": "Before the oil is added, the angular acceleration is the constant negative value $\\alpha = -\\tau_{0}/I$ from part (a). After $t = \\frac{1}{2}t_{1}$ the oil makes the frictional torque weaker with time, so the angular acceleration remains negative but its magnitude decreases. It may reach zero at or before $t_{1}$, in which case it must remain zero for the remaining time; the change at $\\frac{1}{2}t_{1}$ is continuous because the oil does not remove the torque instantly."
         },
         {
-          "label": "d",
-          "prompt": "The student is trying to mathematically model the magnitude $\\tau$ of the torque exerted by the axle on the disk when the oil is present at times $t > \\frac{1}{2}t_{1}$. The student writes down the following two equations, each of which includes a positive constant ($C_{1}$ or $C_{2}$) with appropriate units.\n\n(1) $\\tau = C_{1}\\left(t - \\frac{1}{2}t_{1}\\right)$ for $t > \\frac{1}{2}t_{1}$\n\n(2) $\\tau = \\frac{C_{2}}{t + \\frac{1}{2}t_{1}}$ for $t > \\frac{1}{2}t_{1}$\n\nWhich equation better mathematically models this experiment?\n\n\\_\\_\\_\\_\\_ Equation (1)    \\_\\_\\_\\_\\_ Equation (2)\n\nBriefly explain why the equation you selected is plausible and why the other equation is not plausible.",
+          "label": "d.",
+          "prompt": "The student is trying to mathematically model the magnitude $\\tau$ of the torque exerted by the axle on the disk when the oil is present at times $t > \\frac{1}{2}t_{1}$. The student writes down the following two equations, each of which includes a positive constant ($C_{1}$ or $C_{2}$) with appropriate units.\n\n(1) $\\tau = C_{1}\\left(t - \\frac{1}{2}t_{1}\\right)$ (for $t > \\frac{1}{2}t_{1}$)\n\n(2) $\\tau = \\frac{C_{2}}{t + \\frac{1}{2}t_{1}}$ (for $t > \\frac{1}{2}t_{1}$)\n\nWhich equation better mathematically models this experiment?\n\n\\_\\_\\_\\_\\_ Equation (1)    \\_\\_\\_\\_\\_ Equation (2)\n\nBriefly explain why the equation you selected is plausible and why the other equation is not plausible.",
           "answer": "Equation (2).",
           "solution": "Equation (2), $\\tau = \\frac{C_{2}}{t + \\frac{1}{2}t_{1}}$, decreases with time, which is plausible because more oil reaches the contact surface as time passes and reduces the friction further. Equation (1), $\\tau = C_{1}\\left(t - \\frac{1}{2}t_{1}\\right)$, increases with time after $\\frac{1}{2}t_{1}$, so it predicts that the friction grows as more oil is present, which is not plausible."
         }
@@ -245,7 +246,8 @@
         },
         {
           "label": "d",
-          "prompt": "One of the following two equations for the square of the tangential speed $v$ of the sphere as a function of $\\theta$ is consistent with the statement in part (c) that the string can never be horizontal as the platform is rotating.\n\nEquation 1: $v^{2} = \\frac{gL(\\sin^{2}\\theta)}{\\cos\\theta}$    Equation 2: $v^{2} = \\frac{gL(\\cos^{2}\\theta)}{\\sin\\theta}$\n\nIndicate which equation is consistent with the statement in part (c), and explain why. Also explain why the other equation is not consistent with the statement in part (c).",
+          "pre": "One of the following two equations for the square of the tangential speed $v$ of the sphere as a function of $\\theta$ is consistent with the statement in part (c) that the string can never be horizontal as the platform is rotating.\n\nEquation 1: $v^{2} = \\frac{gL(\\sin^{2}\\theta)}{\\cos\\theta}$    Equation 2: $v^{2} = \\frac{gL(\\cos^{2}\\theta)}{\\sin\\theta}$",
+          "prompt": "Indicate which equation is consistent with the statement in part (c), and explain why. Also explain why the other equation is not consistent with the statement in part (c).",
           "answer": "Equation 1.",
           "solution": "Equation 1 is consistent because, as $\\theta$ approaches $90^{\\circ}$ (the string approaching horizontal), $\\cos\\theta$ approaches zero, so the speed required grows without bound (becomes infinite or undefined). No matter how large the speed is, $\\theta$ can never reach $90^{\\circ}$, which is exactly the statement in part (c). Equation 2 stays finite at $\\theta = 90^{\\circ}$ (it gives $v = 0$), so it would allow the string to be horizontal at a finite speed, contradicting part (c)."
         },
@@ -290,42 +292,43 @@
         }
       ],
       "answer": "",
-      "solution": "Part (a i). Gravity acts on the disk straight downward, drawn from the center of the circle. The ramp pushes perpendicular to the dashed surface at the contact point, so the normal force $F_{N}$ points away from the ramp at that point. Because the disk rolls down without slipping, static friction acts at the contact point up the ramp, opposing the tendency of the contact point to slip; it is drawn along the ramp starting at the contact point.\n\nPart (a ii). About the center of the disk, gravity and the normal force both pass through the center, so their lever arms are zero and they produce no torque. The friction force acts at the contact point, a distance $R$ from the center and perpendicular to that radius, so its torque is\n\n$\\tau_{\\mathrm{net}} = \\tau_{\\mathrm{friction}} = F_{f}R$\n\nThe magnitude of the net torque about the center is $F_{f}R$, in the sense that gives the disk its angular acceleration of rolling.\n\nPart (a iii). Newton's second law for the disk (the net force along the ramp) with the positive direction down the ramp gives\n\n$F_{\\mathrm{net}} = Mg\\sin\\theta - F_{f}$\n\nThe component of gravity along the ramp is $Mg\\sin\\theta$ down the ramp, while the friction force $F_{f}$ points up the ramp, opposite to the motion. Perpendicular to the ramp the normal force balances $Mg\\cos\\theta$, so there is no net force in that direction.\n\nPart (a iv). The rotational form of Newton's second law about the center of the disk gives\n\n$\\tau_{\\mathrm{net}} = I_{\\mathrm{disk}}\\alpha = F_{f}R$\n\nWith $I_{\\mathrm{disk}} = \\frac{1}{2}MR^{2}$, this becomes $F_{f} = \\frac{1}{2}MR\\alpha$. For rolling without slipping, $\\alpha = \\frac{a}{R}$, so $F_{f} = \\frac{1}{2}Ma$. Newton's second law along the ramp gives\n\n$Mg\\sin\\theta - F_{f} = Ma$\n\nSubstituting $F_{f} = \\frac{1}{2}Ma$:\n\n$Mg\\sin\\theta - \\frac{1}{2}Ma = Ma$\n\n$Mg\\sin\\theta = \\frac{3}{2}Ma$\n\n$a = \\frac{2}{3}g\\sin\\theta$\n\nThe translational acceleration is independent of the disk's mass and radius.\n\nPart (b). The block of ice slides without friction, so the full component of gravity along the ramp, $Mg\\sin\\theta$, accelerates it, giving $a_{\\mathrm{block}} = g\\sin\\theta$. For the rolling disk, static friction acts up the ramp, so the net force along the ramp is only $Mg\\sin\\theta - F_{f}$, which is smaller; its translational acceleration is only $a_{\\mathrm{disk}} = \\frac{2}{3}g\\sin\\theta$. Equivalently, part of the disk's gravitational potential energy becomes rotational kinetic energy, leaving it less translational kinetic energy and a smaller speed at the bottom than the block. Both objects start from rest and travel the same distance along the ramp, so the disk's smaller acceleration means it takes the greater time: $t_{\\mathrm{disk}} > t_{\\mathrm{block}}$.",
+      "solution": "Part A(i). Gravity acts on the disk straight downward, drawn from the center of the circle. The ramp pushes perpendicular to the dashed surface at the contact point, so the normal force $F_{N}$ points away from the ramp at that point. Because the disk rolls down without slipping, static friction acts at the contact point up the ramp, opposing the tendency of the contact point to slip; it is drawn along the ramp starting at the contact point.\n\nPart A(ii). About the center of the disk, gravity and the normal force both pass through the center, so their lever arms are zero and they produce no torque. The friction force acts at the contact point, a distance $R$ from the center and perpendicular to that radius, so its torque is\n\n$\\tau_{\\mathrm{net}} = \\tau_{\\mathrm{friction}} = F_{f}R$\n\nThe magnitude of the net torque about the center is $F_{f}R$, in the sense that gives the disk its angular acceleration of rolling.\n\nPart A(iii). Newton's second law for the disk (the net force along the ramp) with the positive direction down the ramp gives\n\n$F_{\\mathrm{net}} = Mg\\sin\\theta - F_{f}$\n\nThe component of gravity along the ramp is $Mg\\sin\\theta$ down the ramp, while the friction force $F_{f}$ points up the ramp, opposite to the motion. Perpendicular to the ramp the normal force balances $Mg\\cos\\theta$, so there is no net force in that direction.\n\nPart A(iv). The rotational form of Newton's second law about the center of the disk gives\n\n$\\tau_{\\mathrm{net}} = I_{\\mathrm{disk}}\\alpha = F_{f}R$\n\nWith $I_{\\mathrm{disk}} = \\frac{1}{2}MR^{2}$, this becomes $F_{f} = \\frac{1}{2}MR\\alpha$. For rolling without slipping, $\\alpha = \\frac{a}{R}$, so $F_{f} = \\frac{1}{2}Ma$. Newton's second law along the ramp gives\n\n$Mg\\sin\\theta - F_{f} = Ma$\n\nSubstituting $F_{f} = \\frac{1}{2}Ma$:\n\n$Mg\\sin\\theta - \\frac{1}{2}Ma = Ma$\n\n$Mg\\sin\\theta = \\frac{3}{2}Ma$\n\n$a = \\frac{2}{3}g\\sin\\theta$\n\nThe translational acceleration is independent of the disk's mass and radius.\n\nPart B. The block of ice slides without friction, so the full component of gravity along the ramp, $Mg\\sin\\theta$, accelerates it, giving $a_{\\mathrm{block}} = g\\sin\\theta$. For the rolling disk, static friction acts up the ramp, so the net force along the ramp is only $Mg\\sin\\theta - F_{f}$, which is smaller; its translational acceleration is only $a_{\\mathrm{disk}} = \\frac{2}{3}g\\sin\\theta$. Equivalently, part of the disk's gravitational potential energy becomes rotational kinetic energy, leaving it less translational kinetic energy and a smaller speed at the bottom than the block. Both objects start from rest and travel the same distance along the ramp, so the disk's smaller acceleration means it takes the greater time: $t_{\\mathrm{disk}} > t_{\\mathrm{block}}$.",
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "Part A",
           "prompt": "",
           "answer": "",
           "solution": ""
         },
         {
-          "label": "a i",
+          "label": "Part A i",
           "prompt": "On the diagram in Figure 2, draw and label arrows that represent the forces (not components) that are exerted on the disk as it rolls down the ramp, which is indicated by the dashed line. Each force in your diagram must be represented by a distinct arrow starting on, and pointing away from, the point at which the force is exerted on the disk.\n\n\\includegraphics[width=0.31\\linewidth]{media/ap1_u5_50_pq5b.png}",
           "answer": "Three arrows: the gravitational force $F_{g}$ straight down from the center of the disk, the normal force $F_{N}$ perpendicular to the ramp pointing away from the ramp, and the friction force $F_{f}$ directed up the ramp along the surface; each starts at the point where that force acts on the disk.",
           "solution": "Gravity acts on the disk straight downward, drawn from the center of the circle. The ramp pushes perpendicular to the dashed surface at the contact point, so the normal force $F_{N}$ points away from the ramp at that point. Because the disk rolls down without slipping, static friction acts at the contact point up the ramp, opposing the tendency of the contact point to slip; it is drawn along the ramp starting at the contact point."
         },
         {
-          "label": "a ii",
+          "label": "Part A ii",
           "prompt": "Determine an expression for the net torque exerted on the disk around the center in terms of $\\theta$, $F_{f}$, $M$, $R$, and physical constants as appropriate.",
           "answer": "$\\tau_{\\mathrm{net}} = F_{f}R$",
           "solution": "About the center of the disk, gravity and the normal force both pass through the center, so their lever arms are zero and they produce no torque. The friction force acts at the contact point, a distance $R$ from the center and perpendicular to that radius, so its torque is\n\n$\\tau_{\\mathrm{net}} = \\tau_{\\mathrm{friction}} = F_{f}R$\n\nThe magnitude of the net torque about the center is $F_{f}R$, in the sense that gives the disk its angular acceleration of rolling."
         },
         {
-          "label": "a iii",
+          "label": "Part A iii",
           "prompt": "Determine an expression for the net force exerted on the disk in terms of $\\theta$, $F_{f}$, $M$, $R$, and physical constants as appropriate. Begin your derivation by writing a fundamental physics principle or an equation from the reference information.",
           "answer": "$F_{\\mathrm{net}} = Mg\\sin\\theta - F_{f}$ down the ramp.",
           "solution": "Newton's second law for the disk (the net force along the ramp) with the positive direction down the ramp gives\n\n$F_{\\mathrm{net}} = Mg\\sin\\theta - F_{f}$\n\nThe component of gravity along the ramp is $Mg\\sin\\theta$ down the ramp, while the friction force $F_{f}$ points up the ramp, opposite to the motion. Perpendicular to the ramp the normal force balances $Mg\\cos\\theta$, so there is no net force in that direction."
         },
         {
-          "label": "a iv",
+          "label": "Part A iv",
           "prompt": "Derive an expression for the translational acceleration of the center of mass of the disk. Express your answer in terms of $M$, $\\theta$, $R$, and physical constants as appropriate. Begin your derivation by writing a fundamental physics principle or an equation from the reference information.",
           "answer": "$a = \\frac{2}{3}g\\sin\\theta$",
           "solution": "The rotational form of Newton's second law about the center of the disk gives\n\n$\\tau_{\\mathrm{net}} = I_{\\mathrm{disk}}\\alpha = F_{f}R$\n\nWith $I_{\\mathrm{disk}} = \\frac{1}{2}MR^{2}$, this becomes $F_{f} = \\frac{1}{2}MR\\alpha$. For rolling without slipping, $\\alpha = \\frac{a}{R}$, so $F_{f} = \\frac{1}{2}Ma$. Newton's second law along the ramp gives\n\n$Mg\\sin\\theta - F_{f} = Ma$\n\nSubstituting $F_{f} = \\frac{1}{2}Ma$:\n\n$Mg\\sin\\theta - \\frac{1}{2}Ma = Ma$\n\n$Mg\\sin\\theta = \\frac{3}{2}Ma$\n\n$a = \\frac{2}{3}g\\sin\\theta$\n\nThe translational acceleration is independent of the disk's mass and radius."
         },
         {
-          "label": "b",
-          "prompt": "\\includegraphics[width=0.72\\linewidth]{media/ap1_u5_50_pq5c.png}\n\nIn Experiment 1, the disk reaches the bottom of the ramp in time $t_{\\mathrm{disk}}$. In Experiment 2, the students release a block of ice from rest from the same height on a ramp inclined at the same angle $\\theta$, as shown in Figure 3. Friction between the block and the ramp is negligible. The block reaches the bottom of the ramp in time $t_{\\mathrm{block}}$.\n\nIndicate whether $t_{\\mathrm{disk}}$ is greater than, less than, or equal to $t_{\\mathrm{block}}$ by writing one of the following.\n\n\\_\\_\\_\\_\\_ $t_{\\mathrm{disk}} > t_{\\mathrm{block}}$    \\_\\_\\_\\_\\_ $t_{\\mathrm{disk}} = t_{\\mathrm{block}}$    \\_\\_\\_\\_\\_ $t_{\\mathrm{disk}} < t_{\\mathrm{block}}$\n\nJustify your reasoning. In your justification, include qualitative reasoning beyond mathematical derivations or expressions.",
+          "label": "Part B",
+          "pre": "\\includegraphics[width=0.72\\linewidth]{media/ap1_u5_50_pq5c.png}",
+          "prompt": "In Experiment 1, the disk reaches the bottom of the ramp in time $t_{\\mathrm{disk}}$. In Experiment 2, the students release a block of ice from rest from the same height on a ramp inclined at the same angle $\\theta$, as shown in Figure 3. Friction between the block and the ramp is negligible. The block reaches the bottom of the ramp in time $t_{\\mathrm{block}}$.\n\nIndicate whether $t_{\\mathrm{disk}}$ is greater than, less than, or equal to $t_{\\mathrm{block}}$ by writing one of the following.\n\n\\_\\_\\_\\_\\_ $t_{\\mathrm{disk}} > t_{\\mathrm{block}}$    \\_\\_\\_\\_\\_ $t_{\\mathrm{disk}} = t_{\\mathrm{block}}$    \\_\\_\\_\\_\\_ $t_{\\mathrm{disk}} < t_{\\mathrm{block}}$\n\nJustify your reasoning. In your justification, include qualitative reasoning beyond mathematical derivations or expressions.",
           "answer": "$t_{\\mathrm{disk}} > t_{\\mathrm{block}}$",
           "solution": "The block of ice slides without friction, so the full component of gravity along the ramp, $Mg\\sin\\theta$, accelerates it, giving $a_{\\mathrm{block}} = g\\sin\\theta$. For the rolling disk, static friction acts up the ramp, so the net force along the ramp is only $Mg\\sin\\theta - F_{f}$, which is smaller; its translational acceleration is only $a_{\\mathrm{disk}} = \\frac{2}{3}g\\sin\\theta$. Equivalently, part of the disk's gravitational potential energy becomes rotational kinetic energy, leaving it less translational kinetic energy and a smaller speed at the bottom than the block. Both objects start from rest and travel the same distance along the ramp, so the disk's smaller acceleration means it takes the greater time: $t_{\\mathrm{disk}} > t_{\\mathrm{block}}$."
         }

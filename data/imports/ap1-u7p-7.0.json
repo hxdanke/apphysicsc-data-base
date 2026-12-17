@@ -125,9 +125,10 @@
         },
         {
           "label": "c",
-          "prompt": "Two students are discussing the motion of the dart-block system at the instant it reaches height $H$. The students make the following statements.\n\nStudent 1: \\underline{The speed of the system at height }$H$\\underline{ is zero.} Since it is moving in circular motion and centripetal acceleration is given by $a_{c} = \\frac{v^{2}}{r}$, \\underline{the acceleration must also be zero.}\n\nStudent 2: \\underline{The acceleration of the system at height }$H$\\underline{ can't be zero, or the system would not swing back down.} \\underline{The acceleration must be equal to }$g$\\underline{ at height }$H$\\underline{.}\n\nWhich underlined phrase or phrases, if either, are correct about student 1's statement? If neither phrase is correct, write \"none.\"",
+          "prompt": "Which underlined phrase or phrases, if either, are correct about student 1's statement? If neither phrase is correct, write \"none.\"",
           "answer": "The first phrase: \"The speed of the system at height $H$ is zero.\"",
-          "solution": "At height $H$ the dart-block system is at the highest point of its swing and is momentarily at rest, so its speed is zero. That statement is correct; the claim that the acceleration must also be zero is not (see part d)."
+          "solution": "At height $H$ the dart-block system is at the highest point of its swing and is momentarily at rest, so its speed is zero. That statement is correct; the claim that the acceleration must also be zero is not (see part d).",
+          "pre": "Two students are discussing the motion of the dart-block system at the instant it reaches height $H$. The students make the following statements.\n\nStudent 1: \\underline{The speed of the system at height }$H$\\underline{ is zero.} Since it is moving in circular motion and centripetal acceleration is given by $a_{c} = \\frac{v^{2}}{r}$, \\underline{the acceleration must also be zero.}\n\nStudent 2: \\underline{The acceleration of the system at height }$H$\\underline{ can't be zero, or the system would not swing back down.} \\underline{The acceleration must be equal to }$g$\\underline{ at height }$H$\\underline{.}"
         },
         {
           "label": "d",
@@ -155,15 +156,17 @@
         },
         {
           "label": "h",
-          "prompt": "The students perform several experimental trials. In each trial, a different speed $v$ is used, and the resulting maximum height reached by the center of mass of the dart-block system is measured.\n\nWhich quantities could the students graph to produce a straight line whose slope can be used to find the acceleration due to gravity, $g$?",
+          "prompt": "Which quantities could the students graph to produce a straight line whose slope can be used to find the acceleration due to gravity, $g$?",
           "answer": "$H$ as a function of $v^{2}$ (or $v^{2}$ as a function of $H$)",
-          "solution": "Solving the given equation for $H$:\n\n$H = \\frac{1}{2g}\\left(\\frac{m_{d}}{m_{d}+m_{b}}\\right)^{2}v^{2}$\n\nso $H$ is proportional to $v^{2}$. Graphing $H$ versus $v^{2}$ gives a straight line through the origin whose slope is $\\frac{1}{2g}\\left(\\frac{m_{d}}{m_{d}+m_{b}}\\right)^{2}$, from which $g$ can be determined. Other equivalent choices, such as $v^{2}$ versus $H$, are linear as well."
+          "solution": "Solving the given equation for $H$:\n\n$H = \\frac{1}{2g}\\left(\\frac{m_{d}}{m_{d}+m_{b}}\\right)^{2}v^{2}$\n\nso $H$ is proportional to $v^{2}$. Graphing $H$ versus $v^{2}$ gives a straight line through the origin whose slope is $\\frac{1}{2g}\\left(\\frac{m_{d}}{m_{d}+m_{b}}\\right)^{2}$, from which $g$ can be determined. Other equivalent choices, such as $v^{2}$ versus $H$, are linear as well.",
+          "pre": "The students perform several experimental trials. In each trial, a different speed $v$ is used, and the resulting maximum height reached by the center of mass of the dart-block system is measured."
         },
         {
           "label": "i",
-          "prompt": "After the collision, the dart-block system is then allowed to swing freely, and the students produce the graph shown below at left, labeled Group 1, of the vertical position of the center of mass of the dart-block system as a function of time. A second group of students makes a single change to the setup and then repeats the experiment. Their graph, labeled Group 2, of the vertical position of the center of mass of the dart-block system as a function of time is shown below at right.\n\n\\includegraphics[width=0.75\\linewidth]{media/ap1_u7_70_pq2b.png}\n\nIndicate the single difference in either the dart mass, initial dart speed, block mass, or string length between group 1's setup and group 2's setup that could lead to the difference between the two graphs. Justify your answer.",
+          "prompt": "Indicate the single difference in either the dart mass, initial dart speed, block mass, or string length between group 1's setup and group 2's setup that could lead to the difference between the two graphs. Justify your answer.",
           "answer": "The string length was shorter for Group 2.",
-          "solution": "The graph for Group 2 shows a shorter period than the graph for Group 1. The period of a pendulum depends on the length of the pendulum, not on the mass of the swinging object, and a shorter period corresponds to a shorter length. Therefore the single change that could produce the Group 2 graph is a shorter string length."
+          "solution": "The graph for Group 2 shows a shorter period than the graph for Group 1. The period of a pendulum depends on the length of the pendulum, not on the mass of the swinging object, and a shorter period corresponds to a shorter length. Therefore the single change that could produce the Group 2 graph is a shorter string length.",
+          "pre": "After the collision, the dart-block system is then allowed to swing freely, and the students produce the graph shown below at left, labeled Group 1, of the vertical position of the center of mass of the dart-block system as a function of time. A second group of students makes a single change to the setup and then repeats the experiment. Their graph, labeled Group 2, of the vertical position of the center of mass of the dart-block system as a function of time is shown below at right.\n\n\\includegraphics[width=0.75\\linewidth]{media/ap1_u7_70_pq2b.png}"
         }
       ],
       "fixed_figure_widths": [
@@ -270,29 +273,29 @@
         }
       ],
       "answer": "",
-      "solution": "Part (a). In both situations the only forces on the bob are the tension from the string and the gravitational force, and no other force is drawn. At point P the bob is momentarily at rest at its maximum displacement, so the tension points along the string toward the pivot and the weight points straight down. At the lowest position the bob is moving horizontally with maximum speed, so the net force must be upward toward the pivot; therefore the upward tension arrow is drawn longer than the downward weight arrow.\n\nPart (b). Conservation of energy from the raised point to the lowest position gives\n\n$\\frac{1}{2}mu^{2} = mg\\Delta h$\n\n$u = \\sqrt{2g\\Delta h} = \\sqrt{2(9.8\\ \\mathrm{m/s}^{2})(0.08\\ \\mathrm{m})} = \\sqrt{1.568}\\ \\mathrm{m/s} = 1.3\\ \\mathrm{m/s}$\n\nPart (c). At the lowest position, with upward taken as positive, Newton's second law for the centripetal direction gives\n\n$T - mg = \\frac{mu^{2}}{r}$\n\n$T = m\\left(g + \\frac{u^{2}}{r}\\right)$\n\n$T = (0.085\\ \\mathrm{kg})\\left[9.8\\ \\mathrm{m/s}^{2} + \\frac{(1.3\\ \\mathrm{m/s})^{2}}{1.5\\ \\mathrm{m}}\\right] = 0.93\\ \\mathrm{N}$\n\nPart (d). For a simple pendulum the period is $T = 2\\pi\\sqrt{\\frac{L}{g}}$, so the period is proportional to the square root of the length. Doubling the period therefore requires multiplying the string length by 4, for example lengthening the string from 1.5 m to 6.0 m.",
+      "solution": "Part a.. In both situations the only forces on the bob are the tension from the string and the gravitational force, and no other force is drawn. At point P the bob is momentarily at rest at its maximum displacement, so the tension points along the string toward the pivot and the weight points straight down. At the lowest position the bob is moving horizontally with maximum speed, so the net force must be upward toward the pivot; therefore the upward tension arrow is drawn longer than the downward weight arrow.\n\nPart b.. Conservation of energy from the raised point to the lowest position gives\n\n$\\frac{1}{2}mu^{2} = mg\\Delta h$\n\n$u = \\sqrt{2g\\Delta h} = \\sqrt{2(9.8\\ \\mathrm{m/s}^{2})(0.08\\ \\mathrm{m})} = \\sqrt{1.568}\\ \\mathrm{m/s} = 1.3\\ \\mathrm{m/s}$\n\nPart c.. At the lowest position, with upward taken as positive, Newton's second law for the centripetal direction gives\n\n$T - mg = \\frac{mu^{2}}{r}$\n\n$T = m\\left(g + \\frac{u^{2}}{r}\\right)$\n\n$T = (0.085\\ \\mathrm{kg})\\left[9.8\\ \\mathrm{m/s}^{2} + \\frac{(1.3\\ \\mathrm{m/s})^{2}}{1.5\\ \\mathrm{m}}\\right] = 0.93\\ \\mathrm{N}$\n\nPart d.. For a simple pendulum the period is $T = 2\\pi\\sqrt{\\frac{L}{g}}$, so the period is proportional to the square root of the length. Doubling the period therefore requires multiplying the string length by 4, for example lengthening the string from 1.5 m to 6.0 m.",
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "On the figures below, draw free-body diagrams showing and labeling the forces acting on the bob in each of the situations described.\n\n\\includegraphics[width=0.73\\linewidth]{media/ap1_u7_70_pq4b.png}",
           "answer": "i. Two forces: tension along the string toward the pivot, and gravitational force (weight) straight down. ii. Two forces: tension straight up and weight straight down, with the tension arrow longer.",
           "solution": "In both situations the only forces on the bob are the tension from the string and the gravitational force, and no other force is drawn. At point P the bob is momentarily at rest at its maximum displacement, so the tension points along the string toward the pivot and the weight points straight down. At the lowest position the bob is moving horizontally with maximum speed, so the net force must be upward toward the pivot; therefore the upward tension arrow is drawn longer than the downward weight arrow."
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "Calculate the speed $u$ of the bob at its lowest position.",
           "answer": "$u = 1.3\\ \\mathrm{m/s}$",
           "solution": "Conservation of energy from the raised point to the lowest position gives\n\n$\\frac{1}{2}mu^{2} = mg\\Delta h$\n\n$u = \\sqrt{2g\\Delta h} = \\sqrt{2(9.8\\ \\mathrm{m/s}^{2})(0.08\\ \\mathrm{m})} = \\sqrt{1.568}\\ \\mathrm{m/s} = 1.3\\ \\mathrm{m/s}$"
         },
         {
-          "label": "c",
+          "label": "c.",
           "prompt": "Calculate the tension in the string when the bob is passing through its lowest position.",
           "answer": "$T = 0.93\\ \\mathrm{N}$ (or an equivalent answer depending on rounding or use of $g = 10\\ \\mathrm{m/s}^{2}$)",
           "solution": "At the lowest position, with upward taken as positive, Newton's second law for the centripetal direction gives\n\n$T - mg = \\frac{mu^{2}}{r}$\n\n$T = m\\left(g + \\frac{u^{2}}{r}\\right)$\n\n$T = (0.085\\ \\mathrm{kg})\\left[9.8\\ \\mathrm{m/s}^{2} + \\frac{(1.3\\ \\mathrm{m/s})^{2}}{1.5\\ \\mathrm{m}}\\right] = 0.93\\ \\mathrm{N}$"
         },
         {
-          "label": "d",
+          "label": "d.",
           "prompt": "Describe one modification that could be made to double the period of oscillation.",
           "answer": "Make the string four times longer (for example, increase the length from 1.5 m to 6.0 m).",
           "solution": "For a simple pendulum the period is $T = 2\\pi\\sqrt{\\frac{L}{g}}$, so the period is proportional to the square root of the length. Doubling the period therefore requires multiplying the string length by 4, for example lengthening the string from 1.5 m to 6.0 m."
@@ -347,15 +350,17 @@
         },
         {
           "label": "b",
-          "prompt": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u7_70_pq5c.png}\n\nAfter the block has been oscillating on the table, a motion detector is turned on and the velocity of block 1 as a function of time is measured and plotted in a graph. The students correctly draw a best-fit curve that represents the collected data, as shown above.\n\nA student looking at the graph of velocity as a function of time makes the following claim.\n\n“The motion sensor was turned on when the block was at point A and was moving to the left.”\n\nDoes the data in this graph support the student's claim about the location AND the direction of the block's motion when the motion sensor was turned on? For any incorrect claims, if any, state the correct position and/or direction of motion. Justify your answer.",
+          "prompt": "A student looking at the graph of velocity as a function of time makes the following claim.\n\n“The motion sensor was turned on when the block was at point A and was moving to the left.”\n\nDoes the data in this graph support the student's claim about the location AND the direction of the block's motion when the motion sensor was turned on? For any incorrect claims, if any, state the correct position and/or direction of motion. Justify your answer.",
           "answer": "The claim about the location is not supported: the block was at point B (the equilibrium position). The claim about the direction is supported: the block was moving to the left.",
-          "solution": "At $t = 0$ the velocity has its maximum magnitude, with a negative value. The block has its maximum speed at the equilibrium position, point B, not at the turning point A where it would be momentarily at rest. Because the velocity is negative and the positive direction was defined to be toward the right, the block is moving to the left through point B."
+          "solution": "At $t = 0$ the velocity has its maximum magnitude, with a negative value. The block has its maximum speed at the equilibrium position, point B, not at the turning point A where it would be momentarily at rest. Because the velocity is negative and the positive direction was defined to be toward the right, the block is moving to the left through point B.",
+          "pre": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u7_70_pq5c.png}\n\nAfter the block has been oscillating on the table, a motion detector is turned on and the velocity of block 1 as a function of time is measured and plotted in a graph. The students correctly draw a best-fit curve that represents the collected data, as shown above."
         },
         {
           "label": "c",
-          "prompt": "\\includegraphics[width=0.68\\linewidth]{media/ap1_u7_70_pq5d.png}\n\nBlock 1 is stopped, and again block 1 is held at rest at point A. A second identical block, block 2, is placed at point B. Block 1 is released from rest, and then collides with and sticks to Block 2. After the collision, the two blocks oscillate together on the spring. On the graph below, sketch a curve to indicate the new velocity as a function of time of the two blocks after the collision. For reference, the dashed curve represents the students' best-fit curve of the velocity as a function of time described in part (b).\n\n\\includegraphics[width=0.56\\linewidth]{media/ap1_u7_70_pq5e.png}\n\nNote: Do any scratch (practice) work on the graph below. Sketches made below will NOT be graded.",
+          "prompt": "Block 1 is stopped, and again block 1 is held at rest at point A. A second identical block, block 2, is placed at point B. Block 1 is released from rest, and then collides with and sticks to Block 2. After the collision, the two blocks oscillate together on the spring. On the graph below, sketch a curve to indicate the new velocity as a function of time of the two blocks after the collision. For reference, the dashed curve represents the students' best-fit curve of the velocity as a function of time described in part (b).\n\n\\includegraphics[width=0.56\\linewidth]{media/ap1_u7_70_pq5e.png}\n\nNote: Do any scratch (practice) work on the graph below. Sketches made below will NOT be graded.\n\n\\includegraphics[width=0.56\\linewidth]{media/ap1_u7_70_pq5e.png}",
           "answer": "A sinusoidal curve with a smaller maximum speed (amplitude) and a longer period than the dashed curve",
-          "solution": "When block 1 collides with block 2 at point B and they stick, momentum is conserved: $m v_{\\max} = (2m)v'$, so the maximum speed of the combined mass is half as large. The period of a mass-spring oscillator is $T = 2\\pi\\sqrt{\\frac{m}{k}}$, so doubling the oscillating mass to $2m$ makes the period $\\sqrt{2}$ times longer. The new graph is therefore still sinusoidal, with a smaller maximum velocity and a longer period than the dashed curve."
+          "solution": "When block 1 collides with block 2 at point B and they stick, momentum is conserved: $m v_{\\max} = (2m)v'$, so the maximum speed of the combined mass is half as large. The period of a mass-spring oscillator is $T = 2\\pi\\sqrt{\\frac{m}{k}}$, so doubling the oscillating mass to $2m$ makes the period $\\sqrt{2}$ times longer. The new graph is therefore still sinusoidal, with a smaller maximum velocity and a longer period than the dashed curve.",
+          "pre": "\\includegraphics[width=0.68\\linewidth]{media/ap1_u7_70_pq5d.png}"
         }
       ],
       "fixed_figure_widths": [
@@ -445,15 +450,17 @@
         },
         {
           "label": "c",
-          "prompt": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u7_70_pq6b.png}\n\nInstead of moving in a horizontal circle, the sphere now moves in a vertical plane so that it is a simple pendulum, as shown above. The maximum angle $\\theta_{\\max}$ that the string makes from the vertical can be assumed to be small. The graph below shows data for the square of the pendulum period $T$ as a function of string length $L$.\n\n\\includegraphics[width=0.61\\linewidth]{media/ap1_u7_70_pq6c.png}\n\nOn the graph above, draw a best-fit line for the data. Then use the line to calculate a numerical value for the gravitational acceleration $g$.",
+          "prompt": "On the graph above, draw a best-fit line for the data. Then use the line to calculate a numerical value for the gravitational acceleration $g$.",
           "answer": "$g \\approx 9.7\\ \\mathrm{m/s}^{2}$",
-          "solution": "Draw a straight best-fit line through the data points. Using two points on the line, for example $(0.3\\ \\mathrm{m}, 1.3\\ \\mathrm{s}^{2})$ and $(1.0\\ \\mathrm{m}, 4.15\\ \\mathrm{s}^{2})$:\n\n$\\text{slope} = \\frac{\\Delta(T^{2})}{\\Delta L} = \\frac{4.15 - 1.3}{1.0 - 0.3} = 4.07\\ \\mathrm{s}^{2}/\\mathrm{m}$\n\nFor a simple pendulum, $T = 2\\pi\\sqrt{\\frac{L}{g}}$, so $T^{2} = \\frac{4\\pi^{2}}{g}L$ and the slope equals $\\frac{4\\pi^{2}}{g}$:\n\n$g = \\frac{4\\pi^{2}}{\\text{slope}} = \\frac{4\\pi^{2}}{4.07\\ \\mathrm{s}^{2}/\\mathrm{m}} = 9.7\\ \\mathrm{m/s}^{2}$"
+          "solution": "Draw a straight best-fit line through the data points. Using two points on the line, for example $(0.3\\ \\mathrm{m}, 1.3\\ \\mathrm{s}^{2})$ and $(1.0\\ \\mathrm{m}, 4.15\\ \\mathrm{s}^{2})$:\n\n$\\text{slope} = \\frac{\\Delta(T^{2})}{\\Delta L} = \\frac{4.15 - 1.3}{1.0 - 0.3} = 4.07\\ \\mathrm{s}^{2}/\\mathrm{m}$\n\nFor a simple pendulum, $T = 2\\pi\\sqrt{\\frac{L}{g}}$, so $T^{2} = \\frac{4\\pi^{2}}{g}L$ and the slope equals $\\frac{4\\pi^{2}}{g}$:\n\n$g = \\frac{4\\pi^{2}}{\\text{slope}} = \\frac{4\\pi^{2}}{4.07\\ \\mathrm{s}^{2}/\\mathrm{m}} = 9.7\\ \\mathrm{m/s}^{2}$",
+          "pre": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u7_70_pq6b.png}\n\nInstead of moving in a horizontal circle, the sphere now moves in a vertical plane so that it is a simple pendulum, as shown above. The maximum angle $\\theta_{\\max}$ that the string makes from the vertical can be assumed to be small. The graph below shows data for the square of the pendulum period $T$ as a function of string length $L$.\n\n\\includegraphics[width=0.61\\linewidth]{media/ap1_u7_70_pq6c.png}"
         },
         {
           "label": "d",
-          "prompt": "\\includegraphics[width=0.76\\linewidth]{media/ap1_u7_70_pq6d.png}\n\nThe graph above shows the angle $\\theta$ from the vertical as a function of time for the pendulum. On the axes below, sketch a graph of the gravitational potential energy of the sphere-Earth system for the same time interval. Take the zero of potential energy to be when the potential energy has its minimum value.\n\n\\includegraphics[width=0.64\\linewidth]{media/ap1_u7_70_pq6e.png}",
+          "prompt": "The graph above shows the angle $\\theta$ from the vertical as a function of time for the pendulum. On the axes below, sketch a graph of the gravitational potential energy of the sphere-Earth system for the same time interval. Take the zero of potential energy to be when the potential energy has its minimum value.\n\n\\includegraphics[width=0.64\\linewidth]{media/ap1_u7_70_pq6e.png}",
           "answer": "A graph with equal maxima at $t = 0$, $0.5\\ \\mathrm{s}$ and $1.0\\ \\mathrm{s}$ (any common maximum value) and minima of zero at $t = 0.25\\ \\mathrm{s}$ and $t = 0.75\\ \\mathrm{s}$, symmetric (mirror-symmetric) about $t = 0.5\\ \\mathrm{s}$",
-          "solution": "For small angles the gravitational potential energy is $U = MgL(1 - \\cos\\theta) \\approx \\frac{1}{2}MgL\\theta^{2}$, so it is maximum when $|\\theta|$ is maximum and zero when $\\theta = 0$. From the graph, $|\\theta|$ is maximum at $t = 0$, $t = 0.5\\ \\mathrm{s}$ and $t = 1.0\\ \\mathrm{s}$, and $\\theta$ passes through zero at $t = 0.25\\ \\mathrm{s}$ and $t = 0.75\\ \\mathrm{s}$. The potential energy graph therefore has equal maxima at 0, 0.5 s and 1.0 s, minima of zero at 0.25 s and 0.75 s, and mirror symmetry about $t = 0.5\\ \\mathrm{s}$."
+          "solution": "For small angles the gravitational potential energy is $U = MgL(1 - \\cos\\theta) \\approx \\frac{1}{2}MgL\\theta^{2}$, so it is maximum when $|\\theta|$ is maximum and zero when $\\theta = 0$. From the graph, $|\\theta|$ is maximum at $t = 0$, $t = 0.5\\ \\mathrm{s}$ and $t = 1.0\\ \\mathrm{s}$, and $\\theta$ passes through zero at $t = 0.25\\ \\mathrm{s}$ and $t = 0.75\\ \\mathrm{s}$. The potential energy graph therefore has equal maxima at 0, 0.5 s and 1.0 s, minima of zero at 0.25 s and 0.75 s, and mirror symmetry about $t = 0.5\\ \\mathrm{s}$.",
+          "pre": "\\includegraphics[width=0.76\\linewidth]{media/ap1_u7_70_pq6d.png}"
         },
         {
           "label": "e",
@@ -516,9 +523,10 @@
         },
         {
           "label": "c",
-          "prompt": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u7_70_pq7c.png}\n\nGraph 3 above shows the total horizontal distance traveled by the block as a function of time as it completes two oscillations. Using the graph, determine the distance $D$ between the midpoint of the ramp and the maximum position of the block on the ramp. Explain how you arrived at your answer.",
+          "prompt": "Graph 3 above shows the total horizontal distance traveled by the block as a function of time as it completes two oscillations. Using the graph, determine the distance $D$ between the midpoint of the ramp and the maximum position of the block on the ramp. Explain how you arrived at your answer.",
           "answer": "$D = 1.5\\ \\mathrm{m}$",
-          "solution": "In one full oscillation the block travels from $x = -D$ to $x = +D$ and back, a distance of $4D$, so in two full oscillations it travels $8D$. From Graph 3, the total distance traveled in 8 s is 12 m:\n\n$8D = 12\\ \\mathrm{m}$\n\n$D = \\frac{12\\ \\mathrm{m}}{8} = 1.5\\ \\mathrm{m}$"
+          "solution": "In one full oscillation the block travels from $x = -D$ to $x = +D$ and back, a distance of $4D$, so in two full oscillations it travels $8D$. From Graph 3, the total distance traveled in 8 s is 12 m:\n\n$8D = 12\\ \\mathrm{m}$\n\n$D = \\frac{12\\ \\mathrm{m}}{8} = 1.5\\ \\mathrm{m}$",
+          "pre": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u7_70_pq7c.png}"
         },
         {
           "label": "d",
@@ -534,9 +542,10 @@
         },
         {
           "label": "f",
-          "prompt": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u7_70_pq7d.png}\n\nTrack 2 is identical to Track 1 except there is nonnegligible friction between the block and Track 2. The block is released from rest on Track 2 at position $x = +D$. At time $T_{1}$, the block moves to the left, passing through position $x = -\\frac{1}{2}D$, as shown above. After the block reverses direction near $x = -D$, the block moves to the right, passing through position $x = -\\frac{1}{2}D$ at time $T_{2}$. At which time, $T_{1}$ or $T_{2}$, if either, is the magnitude of the tangential acceleration of the block greater? Justify your answer.",
+          "prompt": "Track 2 is identical to Track 1 except there is nonnegligible friction between the block and Track 2. The block is released from rest on Track 2 at position $x = +D$. At time $T_{1}$, the block moves to the left, passing through position $x = -\\frac{1}{2}D$, as shown above. After the block reverses direction near $x = -D$, the block moves to the right, passing through position $x = -\\frac{1}{2}D$ at time $T_{2}$. At which time, $T_{1}$ or $T_{2}$, if either, is the magnitude of the tangential acceleration of the block greater? Justify your answer.",
           "answer": "The magnitude of the tangential acceleration is greater at $T_{1}$.",
-          "solution": "At $T_{1}$ the block is moving to the left, up the incline toward $x = -D$. The component of gravity along the track points down the incline, to the right, and the friction force also points to the right because it opposes the leftward motion; the two forces act in the same direction, so the net force along the track is large. At $T_{2}$ the block is moving to the right, down the incline toward the midpoint. The component of gravity still points down the incline (to the right), but the friction force now points to the left, opposite to the gravity component, so the net force along the track is smaller. Because the tangential acceleration is proportional to the tangential net force, its magnitude is greater at $T_{1}$."
+          "solution": "At $T_{1}$ the block is moving to the left, up the incline toward $x = -D$. The component of gravity along the track points down the incline, to the right, and the friction force also points to the right because it opposes the leftward motion; the two forces act in the same direction, so the net force along the track is large. At $T_{2}$ the block is moving to the right, down the incline toward the midpoint. The component of gravity still points down the incline (to the right), but the friction force now points to the left, opposite to the gravity component, so the net force along the track is smaller. Because the tangential acceleration is proportional to the tangential net force, its magnitude is greater at $T_{1}$.",
+          "pre": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u7_70_pq7d.png}"
         }
       ],
       "fixed_figure_widths": [
@@ -550,7 +559,7 @@
       "number": 8,
       "page": 40,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=0.59\\linewidth]{media/ap1_u7_70_pq8.png}\n\nA block slides back and forth on a track with a slight circular curvature, where friction is negligible, as shown above. The maximum height $H$ of the track at each end is much smaller than $D$. The center of mass of the block oscillates between $x = -D$ and $x = +D$. The curve is so gradual that the total distance traveled along the curved portion of the track by the center of mass of the block can be considered to be $2D$. At time $t = 0$ the block is released from rest at position $x = +D$. The period of the block's oscillation is 2.0 seconds.\n\n\\includegraphics[width=0.69\\linewidth]{media/ap1_u7_70_pq8b.png}\n\n\\includegraphics[width=0.56\\linewidth]{media/ap1_u7_70_pq8c.png}",
+      "stem": "\\includegraphics[width=0.59\\linewidth]{media/ap1_u7_70_pq8.png}\n\nA block slides back and forth on a track with a slight circular curvature, where friction is negligible, as shown above. The maximum height $H$ of the track at each end is much smaller than $D$. The center of mass of the block oscillates between $x = -D$ and $x = +D$. The curve is so gradual that the total distance traveled along the curved portion of the track by the center of mass of the block can be considered to be $2D$. At time $t = 0$ the block is released from rest at position $x = +D$. The period of the block's oscillation is 2.0 seconds.\n\n\\includegraphics[width=0.69\\linewidth]{media/ap1_u7_70_pq8b.png}",
       "images": [
         {
           "file": "ap1_u7_70_pq8.png",
@@ -598,13 +607,15 @@
           "label": "c",
           "prompt": "Graph 3 above incorrectly shows the horizontal velocity of the block as a function of time. Identify a feature of the graph that does not correctly represent the motion of the block. Justify your answer.",
           "answer": "The period shown in Graph 3 is too long: the graph should cross the horizontal axis at $t = 1.0\\ \\mathrm{s}$ (half of the 2.0 s period), but it crosses later.",
-          "solution": "The block is released from rest at $t = 0$, so its velocity is zero at $t = 0$ and must again be zero at $t = T/2 = 1.0\\ \\mathrm{s}$, with maximum magnitude at $t = T/4 = 0.5\\ \\mathrm{s}$. Graph 3 stays negative past 1.0 s and reaches its maximum near $t = 2.0\\ \\mathrm{s}$, so it shows a period longer than 2.0 s; the graph should be compressed horizontally to have a period of 2.0 s."
+          "solution": "The block is released from rest at $t = 0$, so its velocity is zero at $t = 0$ and must again be zero at $t = T/2 = 1.0\\ \\mathrm{s}$, with maximum magnitude at $t = T/4 = 0.5\\ \\mathrm{s}$. Graph 3 stays negative past 1.0 s and reaches its maximum near $t = 2.0\\ \\mathrm{s}$, so it shows a period longer than 2.0 s; the graph should be compressed horizontally to have a period of 2.0 s.",
+          "pre": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u7_70_pq8c.png}"
         },
         {
           "label": "d",
-          "prompt": "\\includegraphics[width=0.74\\linewidth]{media/ap1_u7_70_pq8d.png}\n\nTrack 2, shown above, has a horizontal length that is greater than that of Track 1 and the same maximum height $H$. The block is released from rest at position $x = +2D$. Is the period of the block's oscillation on Track 2 greater than, less than, or equal to the period of oscillation on Track 1? Justify your answer.",
+          "prompt": "Track 2, shown above, has a horizontal length that is greater than that of Track 1 and the same maximum height $H$. The block is released from rest at position $x = +2D$. Is the period of the block's oscillation on Track 2 greater than, less than, or equal to the period of oscillation on Track 1? Justify your answer.",
           "answer": "The period on Track 2 is greater than on Track 1.",
-          "solution": "Track 2 has the same maximum height $H$, so the block reaches the same maximum speed at the bottom, $v = \\sqrt{2gH}$, but the track is longer and slopes are gentler, so the average acceleration and average speed are smaller over a greater distance. With the same maximum speed spread over a much longer path, the time to travel the length of the track and back is larger; therefore the period on Track 2 is greater."
+          "solution": "Track 2 has the same maximum height $H$, so the block reaches the same maximum speed at the bottom, $v = \\sqrt{2gH}$, but the track is longer and slopes are gentler, so the average acceleration and average speed are smaller over a greater distance. With the same maximum speed spread over a much longer path, the time to travel the length of the track and back is larger; therefore the period on Track 2 is greater.",
+          "pre": "\\includegraphics[width=0.74\\linewidth]{media/ap1_u7_70_pq8d.png}"
         },
         {
           "label": "e",
@@ -614,9 +625,10 @@
         },
         {
           "label": "f",
-          "prompt": "\\includegraphics[width=0.59\\linewidth]{media/ap1_u7_70_pq8e.png}\n\nOn Track 1, shown above again for reference, friction is negligible and the center of mass of the block oscillates between a horizontal position of $+D$ and $-D$ with a period of 2.0 seconds. If a sphere with a mass equal to that of the block were to roll without slipping between $+D$ and $-D$ along Track 3 shown above, which is identical to Track 1 but has nonnegligible friction, would the period of the motion of the sphere be greater than, less than, or equal to 2.0 seconds? Justify your answer.",
+          "prompt": "On Track 1, shown above again for reference, friction is negligible and the center of mass of the block oscillates between a horizontal position of $+D$ and $-D$ with a period of 2.0 seconds. If a sphere with a mass equal to that of the block were to roll without slipping between $+D$ and $-D$ along Track 3 shown above, which is identical to Track 1 but has nonnegligible friction, would the period of the motion of the sphere be greater than, less than, or equal to 2.0 seconds? Justify your answer.",
           "answer": "The period of the sphere would be greater than 2.0 seconds.",
-          "solution": "The sphere starts at the same height $H$ as the block, so the same gravitational potential energy becomes kinetic energy as it passes through $x = 0$. For the rolling sphere, however, part of that kinetic energy is rotational, so its translational speed is smaller than the block's at every position. Moving on average more slowly through the same distance between $+D$ and $-D$, the sphere takes longer to complete the motion, so its period is greater than 2.0 seconds."
+          "solution": "The sphere starts at the same height $H$ as the block, so the same gravitational potential energy becomes kinetic energy as it passes through $x = 0$. For the rolling sphere, however, part of that kinetic energy is rotational, so its translational speed is smaller than the block's at every position. Moving on average more slowly through the same distance between $+D$ and $-D$, the sphere takes longer to complete the motion, so its period is greater than 2.0 seconds.",
+          "pre": "\\includegraphics[width=0.59\\linewidth]{media/ap1_u7_70_pq8e.png}"
         }
       ],
       "fixed_figure_widths": [
@@ -679,9 +691,10 @@
         },
         {
           "label": "b",
-          "prompt": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u7_70_pq9c.png}\n\nAnother group of students performs a similar experiment in which the same block-spring system from trial 1 oscillates, but in the horizontal direction, as shown in Figure 2. Frictional forces between the block and the surface are considered to be negligible. Furthermore, the students pull the block-spring system 0.8 m from the system's equilibrium before they release the system so that it oscillates. Will this change in the experiment affect the value of the period of oscillation $T$ for the block-spring system compared to the situation from part (a)? Indicate your answer by writing one of the following.\n\nYes\n\nNo\n\nBriefly justify your claim.",
+          "prompt": "Another group of students performs a similar experiment in which the same block-spring system from trial 1 oscillates, but in the horizontal direction, as shown in Figure 2. Frictional forces between the block and the surface are considered to be negligible. Furthermore, the students pull the block-spring system 0.8 m from the system's equilibrium before they release the system so that it oscillates. Will this change in the experiment affect the value of the period of oscillation $T$ for the block-spring system compared to the situation from part (a)? Indicate your answer by writing one of the following.\n\nYes\n\nNo\n\nBriefly justify your claim.",
           "answer": "No",
-          "solution": "The period of a block-spring oscillator is $T = 2\\pi\\sqrt{\\frac{M}{k}}$, which depends only on the oscillating mass and the spring constant. Changing the oscillation from vertical to horizontal does not change either quantity, and the period does not depend on the amplitude, so pulling the block 0.8 m from equilibrium instead of 0.5 m does not change the period."
+          "solution": "The period of a block-spring oscillator is $T = 2\\pi\\sqrt{\\frac{M}{k}}$, which depends only on the oscillating mass and the spring constant. Changing the oscillation from vertical to horizontal does not change either quantity, and the period does not depend on the amplitude, so pulling the block 0.8 m from equilibrium instead of 0.5 m does not change the period.",
+          "pre": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u7_70_pq9c.png}"
         },
         {
           "label": "c",
@@ -790,9 +803,10 @@
         },
         {
           "label": "c",
-          "prompt": "\\includegraphics[width=0.95\\linewidth]{media/ap1_u7_70_pq10b.png}\n\nAfter the collision, the two masses undergo simple harmonic motion about their position at impact.\n\nDetermine the amplitude of the harmonic motion.",
+          "prompt": "Determine the amplitude of the harmonic motion.",
           "answer": "$A = 0.05\\ \\mathrm{m}$",
-          "solution": "The kinetic energy just after the impact becomes the maximum elastic potential energy at the turning point:\n\n$K_{f} = \\frac{1}{2}kA^{2}$\n\n$A = \\sqrt{\\frac{2K_{f}}{k}} = \\sqrt{\\frac{2(0.12\\ \\mathrm{J})}{100\\ \\mathrm{N/m}}} = \\sqrt{0.0024}\\ \\mathrm{m} = 0.049\\ \\mathrm{m} \\approx 0.05\\ \\mathrm{m}$"
+          "solution": "The kinetic energy just after the impact becomes the maximum elastic potential energy at the turning point:\n\n$K_{f} = \\frac{1}{2}kA^{2}$\n\n$A = \\sqrt{\\frac{2K_{f}}{k}} = \\sqrt{\\frac{2(0.12\\ \\mathrm{J})}{100\\ \\mathrm{N/m}}} = \\sqrt{0.0024}\\ \\mathrm{m} = 0.049\\ \\mathrm{m} \\approx 0.05\\ \\mathrm{m}$",
+          "pre": "\\includegraphics[width=0.95\\linewidth]{media/ap1_u7_70_pq10b.png}\n\nAfter the collision, the two masses undergo simple harmonic motion about their position at impact."
         },
         {
           "label": "d",
@@ -862,15 +876,17 @@
         },
         {
           "label": "d",
-          "prompt": "Suppose the rope is pulled with a force that has a magnitude that is one-third the weight of the block, or $\\frac{Mg}{3}$. In this case, when the block accelerates, its acceleration is $a = g\\left(\\frac{1}{3}\\cos\\theta + \\frac{\\mu}{3}\\sin\\theta - \\mu\\right)$.\n\nExplain why the above equation is consistent with the claim that an increase in the angle $\\theta$ could cause a decrease in the acceleration.",
+          "prompt": "Explain why the above equation is consistent with the claim that an increase in the angle $\\theta$ could cause a decrease in the acceleration.",
           "answer": "As $\\theta$ increases, the cosine term decreases and the sine term increases; if the decrease in the cosine term is greater than the increase in the sine term, the acceleration decreases.",
-          "solution": "In the expression, the terms that depend on the angle are $\\frac{1}{3}\\cos\\theta$ and $\\frac{\\mu}{3}\\sin\\theta$. As $\\theta$ increases, $\\cos\\theta$ decreases (making $a$ smaller) while $\\sin\\theta$ increases (making $a$ larger). If the decrease in the cosine term is greater than the increase in the sine term, the acceleration $a$ decreases, which is consistent with the claim."
+          "solution": "In the expression, the terms that depend on the angle are $\\frac{1}{3}\\cos\\theta$ and $\\frac{\\mu}{3}\\sin\\theta$. As $\\theta$ increases, $\\cos\\theta$ decreases (making $a$ smaller) while $\\sin\\theta$ increases (making $a$ larger). If the decrease in the cosine term is greater than the increase in the sine term, the acceleration $a$ decreases, which is consistent with the claim.",
+          "pre": "Suppose the rope is pulled with a force that has a magnitude that is one-third the weight of the block, or $\\frac{Mg}{3}$. In this case, when the block accelerates, its acceleration is $a = g\\left(\\frac{1}{3}\\cos\\theta + \\frac{\\mu}{3}\\sin\\theta - \\mu\\right)$."
         },
         {
           "label": "e",
-          "prompt": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u7_70_pq11c.png}\n\nThe rope is now attached to the center of the top of the block, as shown above. The force exerted by the rope is initially zero newtons at time $t = 0$. The force steadily increases, becomes equal to the block's weight $W$ at time $t_{1}$, and continues to increase further. Three students sketch the graphs shown below to represent the normal force exerted by the floor on the block as a function of time $t$. One of the graphs is consistent with this scenario, while the other graphs are not consistent with this scenario.\n\n\\includegraphics[width=0.73\\linewidth]{media/ap1_u7_70_pq11d.png}\n\nWhich graph is consistent with the scenario in which the force exerted by the rope on the block steadily increases?",
+          "prompt": "Which graph is consistent with the scenario in which the force exerted by the rope on the block steadily increases?",
           "answer": "Graph 1.",
-          "solution": "As long as the tension $T$ in the rope is less than the weight, the block stays on the floor, and the normal force is $F_{N} = W - T$. Because $T$ starts at zero at $t = 0$ and increases steadily to $W$ at $t_{1}$, the normal force starts at $W$ and decreases linearly to zero at $t_{1}$. For $t > t_{1}$ the tension exceeds the weight, the block is lifted off the floor, and the normal force remains zero. Graph 1 shows exactly this behavior."
+          "solution": "As long as the tension $T$ in the rope is less than the weight, the block stays on the floor, and the normal force is $F_{N} = W - T$. Because $T$ starts at zero at $t = 0$ and increases steadily to $W$ at $t_{1}$, the normal force starts at $W$ and decreases linearly to zero at $t_{1}$. For $t > t_{1}$ the tension exceeds the weight, the block is lifted off the floor, and the normal force remains zero. Graph 1 shows exactly this behavior.",
+          "pre": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u7_70_pq11c.png}\n\nThe rope is now attached to the center of the top of the block, as shown above. The force exerted by the rope is initially zero newtons at time $t = 0$. The force steadily increases, becomes equal to the block's weight $W$ at time $t_{1}$, and continues to increase further. Three students sketch the graphs shown below to represent the normal force exerted by the floor on the block as a function of time $t$. One of the graphs is consistent with this scenario, while the other graphs are not consistent with this scenario.\n\n\\includegraphics[width=0.73\\linewidth]{media/ap1_u7_70_pq11d.png}"
         },
         {
           "label": "f",
@@ -880,9 +896,10 @@
         },
         {
           "label": "g",
-          "prompt": "\\includegraphics[width=0.61\\linewidth]{media/ap1_u7_70_pq11e.png}\n\nWith one end of the rope still attached to the block, the other end of the rope is attached to a ceiling to create a pendulum with length $L$, where $L$ is much greater than the dimensions of the block. A second pendulum is made from an identical block and a rope of length $\\frac{L}{2}$, as shown above. Both pendulums are displaced by the same small angle and released from rest.\n\nDoes the longer pendulum or the shorter pendulum have a greater period of oscillation? Briefly explain your choice without reference to equations, but by describing the restoring forces exerted on and motion of each block.",
+          "prompt": "Does the longer pendulum or the shorter pendulum have a greater period of oscillation? Briefly explain your choice without reference to equations, but by describing the restoring forces exerted on and motion of each block.",
           "answer": "The longer pendulum.",
-          "solution": "Because both pendulums are displaced by the same small angle, their blocks are at the same angular displacement and experience the same maximum restoring force, so they have the same maximum acceleration. The longer pendulum's block, however, is farther from the pivot and must travel along a longer path while moving with that same acceleration. Traveling a greater distance at the same acceleration takes more time, so the longer pendulum has the greater period."
+          "solution": "Because both pendulums are displaced by the same small angle, their blocks are at the same angular displacement and experience the same maximum restoring force, so they have the same maximum acceleration. The longer pendulum's block, however, is farther from the pivot and must travel along a longer path while moving with that same acceleration. Traveling a greater distance at the same acceleration takes more time, so the longer pendulum has the greater period.",
+          "pre": "\\includegraphics[width=0.61\\linewidth]{media/ap1_u7_70_pq11e.png}\n\nWith one end of the rope still attached to the block, the other end of the rope is attached to a ceiling to create a pendulum with length $L$, where $L$ is much greater than the dimensions of the block. A second pendulum is made from an identical block and a rope of length $\\frac{L}{2}$, as shown above. Both pendulums are displaced by the same small angle and released from rest."
         }
       ],
       "fixed_figure_widths": [
@@ -897,7 +914,7 @@
       "number": 12,
       "page": 64,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u7_70_pq12.png}\n\nOne end of a string is secured to the ceiling of a classroom, and the other end of the string is attached to a sphere of mass 0.2 kg so that a pendulum is established. The sphere is raised at an angle of 15° above the sphere's equilibrium position and then released from rest so that the pendulum oscillates, as shown in the figure. Location 1 is shown in the figure. A graph of the pendulum's horizontal position as a function of time is shown in the graph.\n\n\\includegraphics[width=0.69\\linewidth]{media/ap1_u7_70_pq12b.png}",
+      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u7_70_pq12.png}\n\n\\includegraphics[width=0.69\\linewidth]{media/ap1_u7_70_pq12b.png}\n\nOne end of a string is secured to the ceiling of a classroom, and the other end of the string is attached to a sphere of mass 0.2 kg so that a pendulum is established. The sphere is raised at an angle of 15° above the sphere's equilibrium position and then released from rest so that the pendulum oscillates, as shown in the figure. Location 1 is shown in the figure. A graph of the pendulum's horizontal position as a function of time is shown in the graph.",
       "images": [
         {
           "file": "ap1_u7_70_pq12.png",
@@ -948,78 +965,80 @@
       "number": 13,
       "page": 68,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=0.79\\linewidth]{media/ap1_u7_70_pq13.png}\n\nA block of mass $m$ is attached to an ideal spring, whose other end is fixed to a wall. The block is displaced a distance $x_{0}$ to the left of the spring's equilibrium position, as shown in Figure 1. The block is then released from rest and oscillates with negligible friction along the horizontal surface. While the block is oscillating, it has a maximum speed $v_{\\max}$.",
+      "stem": "\\includegraphics[width=0.76\\linewidth]{media/ap1_u7_70_pq13.png}\n\nA block of mass $m$ is attached to an ideal spring, whose other end is fixed to a wall. The block is displaced a distance $x_{0}$ to the left of the spring's equilibrium position, as shown in Figure 1. The block is then released from rest and oscillates with negligible friction along the horizontal surface. While the block is oscillating, it has a maximum speed $v_{\\max}$.",
       "images": [
         {
           "file": "ap1_u7_70_pq13.png",
           "rel": "media/ap1_u7_70_pq13.png",
-          "width": 0.79
+          "width": 0.76
         },
         {
           "file": "ap1_u7_70_pq13b.png",
           "rel": "media/ap1_u7_70_pq13b.png",
-          "width": 0.87
+          "width": 0.83
         },
         {
           "file": "ap1_u7_70_pq13c.png",
           "rel": "media/ap1_u7_70_pq13c.png",
-          "width": 0.45
+          "width": 0.44
         },
         {
           "file": "ap1_u7_70_pq13d.png",
           "rel": "media/ap1_u7_70_pq13d.png",
-          "width": 0.48
+          "width": 0.46
         },
         {
           "file": "ap1_u7_70_pq13e.png",
           "rel": "media/ap1_u7_70_pq13e.png",
-          "width": 0.56
+          "width": 0.53
         },
         {
           "file": "ap1_u7_70_pq13f.png",
           "rel": "media/ap1_u7_70_pq13f.png",
-          "width": 0.3
+          "width": 0.27
         }
       ],
       "answer": "",
-      "solution": "Part (a). At $x = 0$ the spring is at its equilibrium length, so the spring potential energy is zero and all of the energy is kinetic energy. The chart at $x = 0$ therefore has a single shaded bar of the same height as the $U_{s}$ bar at $x = -x_{0}$ (four units) in the $K$ column, and a distinct line on the zero-energy line in the $U_{s}$ column. At $x = +x_{0}$ the block is momentarily at rest at the other turning point, so the kinetic energy is zero and the potential energy equals the total energy; the chart has a single shaded bar four units high in the $U_{s}$ column and a distinct line on the zero-energy line in the $K$ column. In all three charts the total energy (the bar height) is the same.\n\nPart (b i). From Figure 4 the maximum force exerted by the spring has magnitude $F_{\\max}$, and it occurs at the turning points, where the displacement from equilibrium has magnitude $x_{0}$ (Figure 3). For example, at $t = 0$ the block is at $x = -x_{0}$ and the spring force is $+F_{\\max}$. Hooke's law, $F = kx$, therefore gives\n\n$k = \\frac{F_{\\max}}{x_{0}}$\n\nPart (b ii). The period of a mass on a spring is\n\n$T = 2\\pi\\sqrt{\\frac{m}{k}}$\n\nFrom Figure 3 the period is $2t_{0}$, and from part (b)i $k = \\frac{F_{\\max}}{x_{0}}$. Substituting:\n\n$2t_{0} = 2\\pi\\sqrt{\\frac{m}{F_{\\max}/x_{0}}}$\n\n$t_{0} = \\pi\\sqrt{\\frac{mx_{0}}{F_{\\max}}}$\n\n$\\left(\\frac{t_{0}}{\\pi}\\right)^{2} = \\frac{mx_{0}}{F_{\\max}}$\n\n$m = \\left(\\frac{t_{0}}{\\pi}\\right)^{2}\\frac{F_{\\max}}{x_{0}}$\n\nPart (c). At $t = 0$ the block is at the turning point $x = -x_{0}$, so its velocity is zero and, because it moves to the right toward equilibrium, the velocity becomes positive: the graph is a positive sine curve. From Figure 3 the position is a negative cosine with period $2t_{0}$, so the velocity is proportional to $\\sin\\left(\\frac{\\pi t}{t_{0}}\\right)$: it has the same period $2t_{0}$, oscillates symmetrically between $+v_{\\max}$ and $-v_{\\max}$ (same magnitude above and below zero), reaches $+v_{\\max}$ at $t = t_{0}/2$ and $-v_{\\max}$ at $t = 1.5t_{0}$.\n\nPart (d). At $t = 1.5t_{0}$ the velocity graph is at its maximum magnitude, where the slope of the velocity-versus-time graph is zero. The slope of a velocity graph is the acceleration, so the acceleration is zero at $t = 1.5t_{0}$; therefore the net force must be zero and the spring force must be zero. The student's Figure 6 shows a nonzero spring force $F_{S}$ and a normal force that is longer than the gravitational force, which would give a nonzero net force, so the sketch and claim are not consistent with the velocity graph.",
+      "solution": "Part Part A. At $x = 0$ the spring is at its equilibrium length, so the spring potential energy is zero and all of the energy is kinetic energy. The chart at $x = 0$ therefore has a single shaded bar of the same height as the $U_{s}$ bar at $x = -x_{0}$ (four units) in the $K$ column, and a distinct line on the zero-energy line in the $U_{s}$ column. At $x = +x_{0}$ the block is momentarily at rest at the other turning point, so the kinetic energy is zero and the potential energy equals the total energy; the chart has a single shaded bar four units high in the $U_{s}$ column and a distinct line on the zero-energy line in the $K$ column. In all three charts the total energy (the bar height) is the same.\n\nPart Part B i. From Figure 4 the maximum force exerted by the spring has magnitude $F_{\\max}$, and it occurs at the turning points, where the displacement from equilibrium has magnitude $x_{0}$ (Figure 3). For example, at $t = 0$ the block is at $x = -x_{0}$ and the spring force is $+F_{\\max}$. Hooke's law, $F = kx$, therefore gives\n\n$k = \\frac{F_{\\max}}{x_{0}}$\n\nPart Part B ii. The period of a mass on a spring is\n\n$T = 2\\pi\\sqrt{\\frac{m}{k}}$\n\nFrom Figure 3 the period is $2t_{0}$, and from part (b)i $k = \\frac{F_{\\max}}{x_{0}}$. Substituting:\n\n$2t_{0} = 2\\pi\\sqrt{\\frac{m}{F_{\\max}/x_{0}}}$\n\n$t_{0} = \\pi\\sqrt{\\frac{mx_{0}}{F_{\\max}}}$\n\n$\\left(\\frac{t_{0}}{\\pi}\\right)^{2} = \\frac{mx_{0}}{F_{\\max}}$\n\n$m = \\left(\\frac{t_{0}}{\\pi}\\right)^{2}\\frac{F_{\\max}}{x_{0}}$\n\nPart Part C. At $t = 0$ the block is at the turning point $x = -x_{0}$, so its velocity is zero and, because it moves to the right toward equilibrium, the velocity becomes positive: the graph is a positive sine curve. From Figure 3 the position is a negative cosine with period $2t_{0}$, so the velocity is proportional to $\\sin\\left(\\frac{\\pi t}{t_{0}}\\right)$: it has the same period $2t_{0}$, oscillates symmetrically between $+v_{\\max}$ and $-v_{\\max}$ (same magnitude above and below zero), reaches $+v_{\\max}$ at $t = t_{0}/2$ and $-v_{\\max}$ at $t = 1.5t_{0}$.\n\nPart Part D. At $t = 1.5t_{0}$ the velocity graph is at its maximum magnitude, where the slope of the velocity-versus-time graph is zero. The slope of a velocity graph is the acceleration, so the acceleration is zero at $t = 1.5t_{0}$; therefore the net force must be zero and the spring force must be zero. The student's Figure 6 shows a nonzero spring force $F_{S}$ and a normal force that is longer than the gravitational force, which would give a nonzero net force, so the sketch and claim are not consistent with the velocity graph.",
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
-          "prompt": "\\includegraphics[width=0.87\\linewidth]{media/ap1_u7_70_pq13b.png}\n\nThe energy bar charts in Figure 2 represent the spring potential energy $U_{s}$ of the block-spring system, and the kinetic energy $K$ of the block, as the block passes through positions $x = -x_{0}$, $x = 0$ and $x = +x_{0}$ while the block oscillates. The bar chart at $x = -x_{0}$ is complete. Draw shaded rectangles to complete the energy bar charts in Figure 2 for positions $x = 0$ and $x = +x_{0}$.\n\nPositive energy values are above the zero-energy line (“0”), and negative energy values are below the zero-energy line.\n\nShaded regions should start at the dashed line representing zero energy.\n\nRepresent any energy that is equal to zero with a distinct line on the zero-energy line.\n\nThe relative height of each shaded region should reflect the magnitude of the respective energy consistent with the scale shown.",
+          "label": "Part A",
+          "prompt": "The energy bar charts in Figure 2 represent the spring potential energy $U_{s}$ of the block-spring system, and the kinetic energy $K$ of the block, as the block passes through positions $x = -x_{0}$, $x = 0$ and $x = +x_{0}$ while the block oscillates. The bar chart at $x = -x_{0}$ is complete. Draw shaded rectangles to complete the energy bar charts in Figure 2 for positions $x = 0$ and $x = +x_{0}$.\n\nPositive energy values are above the zero-energy line (“0”), and negative energy values are below the zero-energy line.\n\nShaded regions should start at the dashed line representing zero energy.\n\nRepresent any energy that is equal to zero with a distinct line on the zero-energy line.\n\nThe relative height of each shaded region should reflect the magnitude of the respective energy consistent with the scale shown.\n\n\\includegraphics[width=0.83\\linewidth]{media/ap1_u7_70_pq13b.png}",
           "answer": "At $x = 0$: a single shaded bar four units high in the $K$ column and a distinct line on the zero-energy line in the $U_{s}$ column. At $x = +x_{0}$: a single shaded bar four units high in the $U_{s}$ column and a distinct line on the zero-energy line in the $K$ column.",
           "solution": "At $x = 0$ the spring is at its equilibrium length, so the spring potential energy is zero and all of the energy is kinetic energy. The chart at $x = 0$ therefore has a single shaded bar of the same height as the $U_{s}$ bar at $x = -x_{0}$ (four units) in the $K$ column, and a distinct line on the zero-energy line in the $U_{s}$ column. At $x = +x_{0}$ the block is momentarily at rest at the other turning point, so the kinetic energy is zero and the potential energy equals the total energy; the chart has a single shaded bar four units high in the $U_{s}$ column and a distinct line on the zero-energy line in the $K$ column. In all three charts the total energy (the bar height) is the same."
         },
         {
-          "label": "b",
-          "prompt": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u7_70_pq13c.png}\n\n\\includegraphics[width=0.48\\linewidth]{media/ap1_u7_70_pq13d.png}\n\nFigure 3 shows the position of the block as a function of time. Figure 4 shows the force exerted by the spring on the block as a function of time.",
+          "label": "Part B",
+          "prompt": "",
           "answer": "",
-          "solution": ""
+          "solution": "",
+          "pre": "Figure 3 shows the position of the block as a function of time. Figure 4 shows the force exerted by the spring on the block as a function of time.\n\n\\includegraphics[width=0.44\\linewidth]{media/ap1_u7_70_pq13c.png}\n\n\\includegraphics[width=0.46\\linewidth]{media/ap1_u7_70_pq13d.png}"
         },
         {
-          "label": "b i",
+          "label": "Part B i",
           "prompt": "Using figures 3 and 4, determine an expression for the spring constant of the spring.",
           "answer": "$k = \\frac{F_{\\max}}{x_{0}}$",
           "solution": "From Figure 4 the maximum force exerted by the spring has magnitude $F_{\\max}$, and it occurs at the turning points, where the displacement from equilibrium has magnitude $x_{0}$ (Figure 3). For example, at $t = 0$ the block is at $x = -x_{0}$ and the spring force is $+F_{\\max}$. Hooke's law, $F = kx$, therefore gives\n\n$k = \\frac{F_{\\max}}{x_{0}}$"
         },
         {
-          "label": "b ii",
+          "label": "Part B ii",
           "prompt": "Starting with the equation for the period of a mass on a spring, derive an expression for the mass of the block. Express your answer in terms of $t_{0}$, $x_{0}$, $F_{\\max}$, and physical constants, as appropriate. Begin your derivation by writing a fundamental physics principle or an equation from the reference information.",
           "answer": "$m = \\left(\\frac{t_{0}}{\\pi}\\right)^{2}\\frac{F_{\\max}}{x_{0}}$",
           "solution": "The period of a mass on a spring is\n\n$T = 2\\pi\\sqrt{\\frac{m}{k}}$\n\nFrom Figure 3 the period is $2t_{0}$, and from part (b)i $k = \\frac{F_{\\max}}{x_{0}}$. Substituting:\n\n$2t_{0} = 2\\pi\\sqrt{\\frac{m}{F_{\\max}/x_{0}}}$\n\n$t_{0} = \\pi\\sqrt{\\frac{mx_{0}}{F_{\\max}}}$\n\n$\\left(\\frac{t_{0}}{\\pi}\\right)^{2} = \\frac{mx_{0}}{F_{\\max}}$\n\n$m = \\left(\\frac{t_{0}}{\\pi}\\right)^{2}\\frac{F_{\\max}}{x_{0}}$"
         },
         {
-          "label": "c",
-          "prompt": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u7_70_pq13e.png}\n\nOn the axes provided in Figure 5 sketch a graph of the velocity of the block as a function of time.",
+          "label": "Part C",
+          "prompt": "On the axes provided in Figure 5 sketch a graph of the velocity of the block as a function of time.\n\n\\includegraphics[width=0.53\\linewidth]{media/ap1_u7_70_pq13e.png}",
           "answer": "A positive sine curve with period $2t_{0}$ that starts at zero at $t = 0$ and rises, reaches $+v_{\\max}$ at $t = t_{0}/2$, crosses zero at $t = t_{0}$, reaches $-v_{\\max}$ at $t = 1.5t_{0}$, returns to zero at $t = 2t_{0}$, and repeats through $t = 4t_{0}$",
           "solution": "At $t = 0$ the block is at the turning point $x = -x_{0}$, so its velocity is zero and, because it moves to the right toward equilibrium, the velocity becomes positive: the graph is a positive sine curve. From Figure 3 the position is a negative cosine with period $2t_{0}$, so the velocity is proportional to $\\sin\\left(\\frac{\\pi t}{t_{0}}\\right)$: it has the same period $2t_{0}$, oscillates symmetrically between $+v_{\\max}$ and $-v_{\\max}$ (same magnitude above and below zero), reaches $+v_{\\max}$ at $t = t_{0}/2$ and $-v_{\\max}$ at $t = 1.5t_{0}$."
         },
         {
-          "label": "d",
-          "prompt": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u7_70_pq13f.png}\n\nA student sketches the free-body diagram in Figure 6, and makes the following claim:\n\n“The free-body diagram shows the forces exerted on the block at time $t = 1.5t_{0}$”.\n\nJustify why the student's sketch (Figure 6) and claim are or are not consistent with the graph of velocity as a function of time you sketched in part C.",
+          "label": "Part D",
+          "prompt": "A student sketches the free-body diagram in Figure 6, and makes the following claim:\n\n“The free-body diagram shows the forces exerted on the block at time $t = 1.5t_{0}$”.\n\nJustify why the student's sketch (Figure 6) and claim are or are not consistent with the graph of velocity as a function of time you sketched in part C.",
           "answer": "The sketch and claim are not consistent with the velocity graph: at $t = 1.5t_{0}$ the slope of the velocity graph is zero, so the acceleration is zero and the net force (the spring force) must be zero.",
-          "solution": "At $t = 1.5t_{0}$ the velocity graph is at its maximum magnitude, where the slope of the velocity-versus-time graph is zero. The slope of a velocity graph is the acceleration, so the acceleration is zero at $t = 1.5t_{0}$; therefore the net force must be zero and the spring force must be zero. The student's Figure 6 shows a nonzero spring force $F_{S}$ and a normal force that is longer than the gravitational force, which would give a nonzero net force, so the sketch and claim are not consistent with the velocity graph."
+          "solution": "At $t = 1.5t_{0}$ the velocity graph is at its maximum magnitude, where the slope of the velocity-versus-time graph is zero. The slope of a velocity graph is the acceleration, so the acceleration is zero at $t = 1.5t_{0}$; therefore the net force must be zero and the spring force must be zero. The student's Figure 6 shows a nonzero spring force $F_{S}$ and a normal force that is longer than the gravitational force, which would give a nonzero net force, so the sketch and claim are not consistent with the velocity graph.",
+          "pre": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u7_70_pq13f.png}"
         }
       ],
       "fixed_figure_widths": [
@@ -1093,9 +1112,10 @@
         },
         {
           "label": "e",
-          "prompt": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u7_70_pq14c.png}\n\nThe rope is now attached to the center of the top of the block, as shown above. The force exerted by the rope is initially zero newtons at time $t = 0$. The force steadily increases, becomes equal to the block's weight $W$ at time $t_{1}$, and continues to increase further. Three students sketch the graphs shown below to represent the speed of the block as a function of time $t$. One of the graphs is consistent with this scenario, while the other graphs are not consistent with this scenario.\n\n\\includegraphics[width=0.71\\linewidth]{media/ap1_u7_70_pq14d.png}\n\nWhich graph is consistent with the scenario in which the force exerted by the rope on the block steadily increases?",
+          "prompt": "Which graph is consistent with the scenario in which the force exerted by the rope on the block steadily increases?",
           "answer": "Graph 3.",
-          "solution": "The rope is attached vertically to the top of the block, so while the tension is less than the weight the block remains at rest on the floor and its speed is zero until $t_{1}$. After $t_{1}$ the tension exceeds the weight and the block is lifted; because the tension keeps increasing, the upward net force and the upward acceleration increase with time. The speed therefore starts from zero at $t_{1}$ and increases with an ever-steepening slope, which is the concave-up curve of Graph 3."
+          "solution": "The rope is attached vertically to the top of the block, so while the tension is less than the weight the block remains at rest on the floor and its speed is zero until $t_{1}$. After $t_{1}$ the tension exceeds the weight and the block is lifted; because the tension keeps increasing, the upward net force and the upward acceleration increase with time. The speed therefore starts from zero at $t_{1}$ and increases with an ever-steepening slope, which is the concave-up curve of Graph 3.",
+          "pre": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u7_70_pq14c.png}\n\nThe rope is now attached to the center of the top of the block, as shown above. The force exerted by the rope is initially zero newtons at time $t = 0$. The force steadily increases, becomes equal to the block's weight $W$ at time $t_{1}$, and continues to increase further. Three students sketch the graphs shown below to represent the speed of the block as a function of time $t$. One of the graphs is consistent with this scenario, while the other graphs are not consistent with this scenario.\n\n\\includegraphics[width=0.71\\linewidth]{media/ap1_u7_70_pq14d.png}"
         },
         {
           "label": "f",
@@ -1105,9 +1125,10 @@
         },
         {
           "label": "g",
-          "prompt": "\\includegraphics[width=0.61\\linewidth]{media/ap1_u7_70_pq14e.png}\n\nWith one end of the rope still attached to the block, the other end of the rope is attached to a ceiling to create a pendulum with length $L$, where $L$ is much greater than the dimensions of the block. A second identical pendulum is located on the Moon, where the acceleration due to gravity is less than that on Earth. Both pendulums are displaced by the same small angle and released from rest.\n\nDoes the pendulum on Earth or the pendulum on the Moon have a greater period of oscillation? Briefly explain your choice without reference to equations, but by describing the restoring forces exerted on and motion of each block.",
+          "prompt": "Does the pendulum on Earth or the pendulum on the Moon have a greater period of oscillation? Briefly explain your choice without reference to equations, but by describing the restoring forces exerted on and motion of each block.",
           "answer": "The pendulum on the Moon.",
-          "solution": "Because the two pendulums have the same length, displacing them by the same small angle gives them the same amplitude. However, the smaller gravitational field strength on the Moon produces a smaller restoring force, and thus a smaller acceleration, on the block there. With a smaller acceleration the Moon pendulum takes longer to move through the same distance and complete one cycle, so the pendulum on the Moon has the greater period."
+          "solution": "Because the two pendulums have the same length, displacing them by the same small angle gives them the same amplitude. However, the smaller gravitational field strength on the Moon produces a smaller restoring force, and thus a smaller acceleration, on the block there. With a smaller acceleration the Moon pendulum takes longer to move through the same distance and complete one cycle, so the pendulum on the Moon has the greater period.",
+          "pre": "\\includegraphics[width=0.61\\linewidth]{media/ap1_u7_70_pq14e.png}\n\nWith one end of the rope still attached to the block, the other end of the rope is attached to a ceiling to create a pendulum with length $L$, where $L$ is much greater than the dimensions of the block. A second identical pendulum is located on the Moon, where the acceleration due to gravity is less than that on Earth. Both pendulums are displaced by the same small angle and released from rest."
         }
       ],
       "fixed_figure_widths": [
@@ -1122,16 +1143,11 @@
       "number": 15,
       "page": 80,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=0.73\\linewidth]{media/ap1_u7_70_pq15.png}\n\nThe apparatus shown above consists of two identical springs of negligible mass, each with spring constant $k = 20.4\\ \\mathrm{N/m}$ and each attached at one end to a vertical rotating pole. Identical small spheres of mass $m$ are attached to the other ends of the springs. The spheres are constrained to horizontal motion by horizontal guides of negligible friction, each of which has a ruler below it for measuring the radial position $r$ of the sphere. The system can be manually rotated about the pole's axis. In a lab experiment, a student adjusts the rotational speed so that the spheres move to a desired radius $r$. For each such value of $r$, the student measures the rotational period $T$. The student's partially completed data table is shown below.\n\n\\includegraphics[width=0.73\\linewidth]{media/ap1_u7_70_pq15b.png}\n\nThe length of each unstretched spring is $L = 0.15\\ \\mathrm{m}$.",
+      "stem": "\\includegraphics[width=0.73\\linewidth]{media/ap1_u7_70_pq15.png}\n\nThe apparatus shown above consists of two identical springs of negligible mass, each with spring constant $k = 20.4\\ \\mathrm{N/m}$ and each attached at one end to a vertical rotating pole. Identical small spheres of mass $m$ are attached to the other ends of the springs. The spheres are constrained to horizontal motion by horizontal guides of negligible friction, each of which has a ruler below it for measuring the radial position $r$ of the sphere. The system can be manually rotated about the pole's axis. In a lab experiment, a student adjusts the rotational speed so that the spheres move to a desired radius $r$. For each such value of $r$, the student measures the rotational period $T$. The student's partially completed data table is shown below. The length of each unstretched spring is $L = 0.15\\ \\mathrm{m}$.",
       "images": [
         {
           "file": "ap1_u7_70_pq15.png",
           "rel": "media/ap1_u7_70_pq15.png",
-          "width": 0.73
-        },
-        {
-          "file": "ap1_u7_70_pq15b.png",
-          "rel": "media/ap1_u7_70_pq15b.png",
           "width": 0.73
         },
         {
@@ -1181,7 +1197,7 @@
         },
         {
           "label": "d",
-          "prompt": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u7_70_pq15d.png}\n\nOne sphere and one spring are removed from the rotation apparatus. They are hung vertically so that the sphere is now suspended from the spring, as shown below.",
+          "prompt": "One sphere and one spring are removed from the rotation apparatus. They are hung vertically so that the sphere is now suspended from the spring, as shown below.\n\n\\includegraphics[width=0.51\\linewidth]{media/ap1_u7_70_pq15d.png}",
           "answer": "",
           "solution": ""
         },
@@ -1200,10 +1216,56 @@
       ],
       "fixed_figure_widths": [
         "ap1_u7_70_pq15.png",
-        "ap1_u7_70_pq15b.png",
         "ap1_u7_70_pq15c.png",
         "ap1_u7_70_pq15d.png"
-      ]
+      ],
+      "stem_table": {
+        "position": "after",
+        "headers": [
+          "Trial",
+          "Radial Position $r$ (m)",
+          "Period $T$ (s)",
+          "Acceleration $a_{c}$ (m/s$^{2}$)",
+          "Spring Force $F_{\\mathrm{spring}}$ (N)"
+        ],
+        "rows": [
+          [
+            "1",
+            "0.300",
+            "0.440",
+            "61.2",
+            "3.06"
+          ],
+          [
+            "2",
+            "0.270",
+            "0.475",
+            "47.2",
+            "2.45"
+          ],
+          [
+            "3",
+            "0.240",
+            "0.530",
+            "",
+            ""
+          ],
+          [
+            "4",
+            "0.210",
+            "0.570",
+            "25.5",
+            "1.22"
+          ],
+          [
+            "5",
+            "0.180",
+            "0.795",
+            "11.2",
+            "0.61"
+          ]
+        ]
+      }
     },
     {
       "number": 16,
@@ -1241,9 +1303,38 @@
         },
         {
           "label": "b",
-          "prompt": "Design an experimental procedure the students could use to collect the data needed to test the company's claim. Assume equipment usually found in a school physics laboratory is available.\n\nIn the table below, list the quantities and associated symbols that would be measured in your experiment and the equipment used to measure them. Also list the equipment that would be used to measure each quantity. You do not need to fill in every row. If you need additional rows, you may add them to the space just below the table.\n\nQuantity to Be Measured\\quad Symbol for Quantity\\quad Equipment for Measurement\n\n\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\quad \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\quad \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n\n\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\quad \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\quad \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n\n\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\quad \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\quad \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n\n\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\quad \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\quad \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n\nDescribe the overall procedure to be used, referring to the table. Provide enough detail so another student could replicate the experiment, including any steps necessary to reduce experimental uncertainty. As needed, use the symbols defined in the table and/or include a simple diagram of the setup.",
+          "prompt": "Design an experimental procedure the students could use to collect the data needed to test the company's claim. Assume equipment usually found in a school physics laboratory is available.\n\nIn the table below, list the quantities and associated symbols that would be measured in your experiment and the equipment used to measure them. Also list the equipment that would be used to measure each quantity. You do not need to fill in every row. If you need additional rows, you may add them to the space just below the table.\n\n[[TABLE]]\n\nDescribe the overall procedure to be used, referring to the table. Provide enough detail so another student could replicate the experiment, including any steps necessary to reduce experimental uncertainty. As needed, use the symbols defined in the table and/or include a simple diagram of the setup.",
           "answer": "Compress the spring a measured distance $D$ with a block, measure $D$ with a meterstick, release the block, and use a motion sensor to measure the block's maximum speed $v_{\\max}$ (equivalently, measure the maximum force $F_{\\max}$ at compression $D$ with a force sensor). Compress and release the spring hundreds of times, then repeat the measurements and compare the stored energy $\\frac{1}{2}mv_{\\max}^{2}$ (or $\\frac{1}{2}F_{\\max}D$) at the same $D$.",
-          "solution": "Attach the spring to a wall horizontally. Compress the spring to a distance $D$ with a block, measuring $D$ with a meterstick, then release the block and use a motion sensor to record the block's maximum speed $v_{\\max}$; the stored elastic energy is $U_{s} = \\frac{1}{2}mv_{\\max}^{2}$ (alternatively, measure the maximum force $F_{\\max}$ at compression $D$ with a force sensor, giving $U_{s} = \\frac{1}{2}F_{\\max}D$). Repeat each measurement for several trials and average to reduce uncertainty. Then compress and release the spring hundreds of times, and repeat the same measurements at the same compression $D$. Compare the energy stored before and after the hundreds of compressions: if it does not decrease, the company's claim is supported."
+          "solution": "Attach the spring to a wall horizontally. Compress the spring to a distance $D$ with a block, measuring $D$ with a meterstick, then release the block and use a motion sensor to record the block's maximum speed $v_{\\max}$; the stored elastic energy is $U_{s} = \\frac{1}{2}mv_{\\max}^{2}$ (alternatively, measure the maximum force $F_{\\max}$ at compression $D$ with a force sensor, giving $U_{s} = \\frac{1}{2}F_{\\max}D$). Repeat each measurement for several trials and average to reduce uncertainty. Then compress and release the spring hundreds of times, and repeat the same measurements at the same compression $D$. Compare the energy stored before and after the hundreds of compressions: if it does not decrease, the company's claim is supported.",
+          "table": {
+            "headers": [
+              "Quantity to Be Measured",
+              "Symbol for Quantity",
+              "Equipment for Measurement"
+            ],
+            "rows": [
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ]
+            ]
+          }
         },
         {
           "label": "c",
@@ -1253,7 +1344,7 @@
         },
         {
           "label": "d",
-          "prompt": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u7_70_pq16.png}\n\nThe students also investigate two springs, spring A and spring B, made by another company. The students hang spring A vertically, attaching blocks of various known masses from the bottom end of the spring and measuring the total length of the spring for each block. The students graph the spring length as a function of hanging mass and draw the line of best fit, as shown below.",
+          "prompt": "The students also investigate two springs, spring A and spring B, made by another company. The students hang spring A vertically, attaching blocks of various known masses from the bottom end of the spring and measuring the total length of the spring for each block. The students graph the spring length as a function of hanging mass and draw the line of best fit, as shown below.\n\n\\includegraphics[width=0.54\\linewidth]{media/ap1_u7_70_pq16.png}",
           "answer": "",
           "solution": ""
         },
@@ -1265,7 +1356,7 @@
         },
         {
           "label": "d ii",
-          "prompt": "The students attach a block to spring B and let it hang at rest. The students pull the block down by 1 cm, release it, and measure the time interval $\\Delta t$ for one oscillation. The students then repeat the procedure, but pull the block down by 2 cm instead of 1 cm. For which initial displacement, if either, is $\\Delta t$ greater? Indicate your answer by writing one of the following.\n\n$\\Delta t$ is greater for the 1 cm displacement\n\n$\\Delta t$ is greater for the 2 cm displacement\n\n$\\Delta t$ is the same in both cases\n\nBriefly explain your reasoning.",
+          "prompt": "The students attach a block to spring B and let it hang at rest. The students pull the block down by 1 cm, release it, and measure the time interval $\\Delta t$ for one oscillation. The students then repeat the procedure, but pull the block down by 2 cm instead of 1 cm. For which initial displacement, if either, is $\\Delta t$ greater? Indicate your answer by writing one of the following.\n\n• $\\Delta t$ is greater for the 1 cm displacement\n\n• $\\Delta t$ is greater for the 2 cm displacement\n\n• $\\Delta t$ is the same in both cases\n\nBriefly explain your reasoning.",
           "answer": "$\\Delta t$ is the same in both cases.",
           "solution": "For a block of mass $M$ on a spring of constant $k$, the period is $T = 2\\pi\\sqrt{\\frac{M}{k}}$, which depends only on the mass and the spring constant and is independent of the amplitude of the oscillation. Pulling the block down 1 cm or 2 cm therefore produces the same period, so the time interval $\\Delta t$ for one oscillation is the same in both cases."
         }

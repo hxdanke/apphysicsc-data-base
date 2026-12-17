@@ -21,15 +21,44 @@
       "frq_parts": [
         {
           "label": "a",
-          "prompt": "The student hypothesizes that a greater fraction of kinetic energy is lost from the system during the collision when the speed of the first cart is greater. Briefly state one reason the hypothesis might be correct.",
+          "prompt": "The student hypothesizes that a greater fraction of kinetic energy is lost from the system during the collision when the speed of the first cart is greater.\n\nBriefly state one reason the hypothesis might be correct.",
           "answer": "At higher collision speeds the carts are damaged more, so a larger share of the initial kinetic energy ends up as internal energy, heat and sound.",
           "solution": "What sets the fraction lost is how much of the initial kinetic energy is turned into internal energy inside the carts. A faster collision compresses the carts and their bumpers further, and they do not spring back cleanly, so more of $K_{\\mathrm{init}}$ is spent permanently deforming them and making sound and heat. A slow collision lets the carts compress and decompress without permanent deformation, so almost all of the energy is returned as kinetic energy and the fraction lost is small."
         },
         {
           "label": "b",
-          "prompt": "Design an experimental procedure that could be used to test the student's hypothesis. Assume equipment usually found in a school physics laboratory is available.\n\nList the quantities that would be measured, the symbol that represents each quantity, and the equipment that would be used to measure each quantity. You do not need to use every row and may add additional rows as needed.\n\nDescribe the overall procedure to be used, referring to the list above. Provide enough detail so that another student could replicate the experiment. As needed, use the symbols defined above and/or include a simple diagram of the setup. Be sure to address how experimental uncertainty could be reduced.",
+          "prompt": "Design an experimental procedure that could be used to test the student's hypothesis. Assume equipment usually found in a school physics laboratory is available.\n\nIn the table below, list the quantities that would be measured and the equipment that would be used to measure each quantity. Also, define a symbol to represent each quantity. You do not need to use every row and may add additional rows as needed.\n\n[[TABLE]]\n\nDescribe the overall procedure to be used, referring to the table above. Provide enough detail so that another student could replicate the experiment. As needed, use the symbols defined in the table and/or include a simple diagram of the setup. Be sure to address how experimental uncertainty could be reduced.",
           "answer": "Measure the mass of each cart and the velocity of both carts before and after the collision, and repeat the collision at several different initial speeds of the heavy cart.",
-          "solution": "Weigh each cart with a triple-beam balance to get $m_{H}$ and $m_{L}$. Set the carts and two motion detectors on the track, one behind the heavy cart and one beyond the light cart, and record the velocity $v_{iH}$ of the heavy cart just before the collision and the velocities $v_{fH}$ and $v_{fL}$ of both carts just after it. Push the heavy cart harder each time so that a wide range of initial speeds is covered, and run at least eight trials with at least three different initial speeds. Repeat each chosen speed several times and average the velocities from the motion detectors; that averaging, plus using several different speeds, is what reduces the experimental uncertainty and makes the initial speed the independent variable."
+          "solution": "Weigh each cart with a triple-beam balance to get $m_{H}$ and $m_{L}$. Set the carts and two motion detectors on the track, one behind the heavy cart and one beyond the light cart, and record the velocity $v_{iH}$ of the heavy cart just before the collision and the velocities $v_{fH}$ and $v_{fL}$ of both carts just after it. Push the heavy cart harder each time so that a wide range of initial speeds is covered, and run at least eight trials with at least three different initial speeds. Repeat each chosen speed several times and average the velocities from the motion detectors; that averaging, plus using several different speeds, is what reduces the experimental uncertainty and makes the initial speed the independent variable.",
+          "table": {
+            "headers": [
+              "Quantity to be Measured",
+              "Symbol",
+              "Equipment for Measurement"
+            ],
+            "rows": [
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ]
+            ]
+          }
         },
         {
           "label": "c",
@@ -57,44 +86,50 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "Design an experiment to test the student's hypothesis about collisions of the ball with a hard surface. The student has equipment that would usually be found in a school physics laboratory.",
           "answer": "",
           "solution": ""
         },
         {
-          "label": "a i",
+          "label": "a. i",
           "prompt": "What quantities would be measured?",
           "answer": "The drop height $h_{i}$ and the bounce height $h_{f}$ of the ball.",
           "solution": "Release the ball from a measured height and record the greatest height it reaches after bouncing off the hard floor. Those two heights fix the speeds just before and just after the collision, so they are enough to test the hypothesis."
         },
         {
-          "label": "a ii",
+          "label": "a. ii",
           "prompt": "What equipment would be used for the measurements, and how would that equipment be used?",
           "answer": "A meterstick taped upright against the wall, together with a video camera (or a photogate just above the floor) to record the heights or speeds.",
           "solution": "Stand the meterstick vertically beside the drop point and read the release height and the top of the bounce from it. A video camera replaying the bounce in slow motion makes the highest point easy to read; alternatively a photogate placed about one ball diameter above the floor records the speed of the ball as it passes down and again as it comes back up."
         },
         {
-          "label": "a iii",
+          "label": "a. iii",
           "prompt": "Describe the procedure to be used to test the student's hypothesis. Give enough detail so that another student could replicate the experiment.",
           "answer": "Drop the ball from at least five heights ranging from low to high, recording the bounce height (or the two speeds) each time.",
           "solution": "Hold the ball so its bottom is level with a mark on the meterstick and release it from rest, removing a support rather than pushing the ball so that the drop speed is zero. Record the highest point of the bounce from the video, then repeat each drop height several times and average the bounce heights. Cover at least five drop heights, from a few centimetres up to the highest the student can manage, so that the collisions span the range from low speed to high speed that the hypothesis refers to."
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "Describe how you would represent the data in a graph or table. Explain how that representation would be used to determine whether the data are consistent with the student's hypothesis.",
           "answer": "Graph the bounce height $h_{f}$ against the drop height $h_{i}$; the points lie on $h_{f} = h_{i}$ at low drop heights and below that line at high drop heights.",
           "solution": "Plot $h_{f}$ vertically against $h_{i}$ horizontally and draw the line $h_{f} = h_{i}$ as a reference. Both heights are proportional to the mechanical energy at the floor, $mgh$, so the ratio $h_{f}/h_{i}$ is the fraction of the energy the ball keeps in the bounce. If the hypothesis is right the low-height points sit close to that line, which is nearly elastic behaviour, and the points fall further below it as the drop height grows, which is the deviation at high speed."
         },
         {
-          "label": "c i",
-          "prompt": "A student carries out the experiment and analysis described in parts (a) and (b). The student immediately concludes that something went wrong in the experiment because the graph or table shows behavior that is elastic for low-speed collisions but appears to violate a basic physics principle for high-speed collisions.\n\nGive an example of a graph or table that indicates nearly elastic behavior for low-speed collisions but appears to violate a basic physics principle for high-speed collisions.",
+          "label": "c.",
+          "prompt": "A student carries out the experiment and analysis described in parts (a) and (b). The student immediately concludes that something went wrong in the experiment because the graph or table shows behavior that is elastic for low-speed collisions but appears to violate a basic physics principle for high-speed collisions.",
+          "answer": "",
+          "solution": ""
+        },
+        {
+          "label": "c. i",
+          "prompt": "Give an example of a graph or table that indicates nearly elastic behavior for low-speed collisions but appears to violate a basic physics principle for high-speed collisions.",
           "answer": "A graph of (post-collision mechanical energy)/(pre-collision mechanical energy) against the pre-collision speed, staying near 1.0 at low speeds and rising above 1.0 at high speeds.",
           "solution": "Plot the ratio of the ball's mechanical energy just after the bounce to its mechanical energy just before, as a function of the collision speed. At low collision speeds the ratio comes out very close to 1.0, which is what nearly elastic behaviour looks like. At the highest speeds the points climb above 1.0, so the ball appears to leave the floor with more energy than it arrived with."
         },
         {
-          "label": "c ii",
-          "prompt": "State one physics principle that appears to be violated in the graph or table given in part (c)i. Several physics principles might appear to be violated, but you only need to identify one. Briefly explain what aspect of the graph or table indicates that the physics principle is violated, and why.",
+          "label": "c. ii",
+          "prompt": "State one physics principle that appears to be violated in the graph or table given in part (c)i. Several physics principles might appear to be violated, but you only need to identify one.\n\nBriefly explain what aspect of the graph or table indicates that the physics principle is violated, and why.",
           "answer": "Conservation of energy: a ratio greater than 1.0 means the ball leaves with more mechanical energy than it had, which that principle forbids.",
           "solution": "The offending feature is the part of the graph above 1.0. Conservation of energy lets the bounced ball keep at most the mechanical energy it had immediately before the collision, so the ratio can never exceed 1.0. Data above 1.0 say that the post-collision energy is larger than the pre-collision energy, which would require energy to be created in the collision."
         }
@@ -150,7 +185,7 @@
       "number": 4,
       "page": 17,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=1.00\\linewidth]{media/ap1_u4_40_pq4.png}\n\nA small and a large sphere, of mass $M$ and $3M$ respectively, are arranged as shown on the left side of the figure above. The spheres are then simultaneously dropped from rest. When the large sphere strikes the floor, the spheres have fallen a height $H$. Assume air resistance is negligible. Express all answers in terms of $M$, $H$, and fundamental constants, as appropriate.\n\nImmediately after striking the floor, the large sphere is moving upward with speed $v_{b}$ and collides head-on with the small sphere, which is moving downward with identical speed $v_{b}$ at that instant. Immediately after the collision, the small sphere moves upward with speed $v_{S}$ and the large sphere has speed $v_{L}$.",
+      "stem": "\\includegraphics[width=1.00\\linewidth]{media/ap1_u4_40_pq4.png}\n\nA small and a large sphere, of mass $M$ and $3M$ respectively, are arranged as shown on the left side of the figure above. The spheres are then simultaneously dropped from rest. When the large sphere strikes the floor, the spheres have fallen a height $H$. Assume air resistance is negligible. Express all answers in terms of $M$, $H$, and fundamental constants, as appropriate.",
       "images": [
         {
           "file": "ap1_u4_40_pq4.png",
@@ -172,13 +207,15 @@
           "label": "b",
           "prompt": "Derive an equation that relates $v_{b}$, $v_{S}$, and $v_{L}$.",
           "answer": "$2v_{b} = 3v_{L} + v_{S}$",
-          "solution": "The collision is brief and the only external force on the two-sphere system during it is vertical, so the vertical momentum of the system is conserved. Taking upward as positive, the large sphere moves up at $+v_{b}$ and the small sphere moves down at $-v_{b}$ just before the collision:\n\n$m_{1}v_{1i} + m_{2}v_{2i} = m_{1}v_{1f} + m_{2}v_{2f}$\n\n$3M(v_{b}) + M(-v_{b}) = 3Mv_{L} + Mv_{S}$\n\n$2Mv_{b} = 3Mv_{L} + Mv_{S}$\n\n$2v_{b} = 3v_{L} + v_{S}$"
+          "solution": "The collision is brief and the only external force on the two-sphere system during it is vertical, so the vertical momentum of the system is conserved. Taking upward as positive, the large sphere moves up at $+v_{b}$ and the small sphere moves down at $-v_{b}$ just before the collision:\n\n$m_{1}v_{1i} + m_{2}v_{2i} = m_{1}v_{1f} + m_{2}v_{2f}$\n\n$3M(v_{b}) + M(-v_{b}) = 3Mv_{L} + Mv_{S}$\n\n$2Mv_{b} = 3Mv_{L} + Mv_{S}$\n\n$2v_{b} = 3v_{L} + v_{S}$",
+          "pre": "Immediately after striking the floor, the large sphere is moving upward with speed $v_{b}$ and collides head-on with the small sphere, which is moving downward with identical speed $v_{b}$ at that instant. Immediately after the collision, the small sphere moves upward with speed $v_{S}$ and the large sphere has speed $v_{L}$."
         },
         {
           "label": "c",
-          "prompt": "In this particular situation $v_{L} = 0$. Use your relationship from part (b) to determine the speed of the small sphere in terms of $v_{b}$.",
+          "prompt": "Use your relationship from part (b) to determine the speed of the small sphere in terms of $v_{b}$.",
           "answer": "$v_{S} = 2v_{b}$",
-          "solution": "Substituting $v_{L} = 0$ into the result of part (b):\n\n$2v_{b} = 3v_{L} + v_{S}$\n\n$2v_{b} = 0 + v_{S}$\n\n$v_{S} = 2v_{b}$\n\nThe small sphere rebounds upward at twice the speed with which the large sphere struck the floor."
+          "solution": "Substituting $v_{L} = 0$ into the result of part (b):\n\n$2v_{b} = 3v_{L} + v_{S}$\n\n$2v_{b} = 0 + v_{S}$\n\n$v_{S} = 2v_{b}$\n\nThe small sphere rebounds upward at twice the speed with which the large sphere struck the floor.",
+          "pre": "In this particular situation $v_{L} = 0$."
         },
         {
           "label": "d",
@@ -238,13 +275,14 @@
         },
         {
           "label": "d",
-          "prompt": "Block B, also of mass 4.0 kg, is now placed at the edge of the table. The spring is again compressed a distance $x$, and block A is released. As it nears the end of the table, it instantaneously collides with and sticks to block B. The blocks follow the trajectory shown in the figure below and strike the floor at a horizontal distance $d$ from the edge of the table. Calculate $d$ if $x$ is equal to the value determined in part (c).\n\n\\includegraphics[width=1.00\\linewidth]{media/ap1_u4_40_pq5b.png}",
+          "prompt": "Calculate $d$ if $x$ is equal to the value determined in part (c).",
           "answer": "$d = 0.60\\ \\mathrm{m}$",
-          "solution": "The collision in which the blocks stick together conserves momentum:\n\n$m_{A}v_{i} = (m_{A}+m_{B})v_{f}$\n\n$v_{f} = \\left(\\frac{4.0\\ \\mathrm{kg}}{4.0\\ \\mathrm{kg} + 4.0\\ \\mathrm{kg}}\\right)(3.0\\ \\mathrm{m/s}) = 1.5\\ \\mathrm{m/s}$\n\nThe pair then leaves the table horizontally and falls for the same 0.40 s as in part (a), so\n\n$d = v_{f}t = (1.5\\ \\mathrm{m/s})(0.40\\ \\mathrm{s}) = 0.60\\ \\mathrm{m}$"
+          "solution": "The collision in which the blocks stick together conserves momentum:\n\n$m_{A}v_{i} = (m_{A}+m_{B})v_{f}$\n\n$v_{f} = \\left(\\frac{4.0\\ \\mathrm{kg}}{4.0\\ \\mathrm{kg} + 4.0\\ \\mathrm{kg}}\\right)(3.0\\ \\mathrm{m/s}) = 1.5\\ \\mathrm{m/s}$\n\nThe pair then leaves the table horizontally and falls for the same 0.40 s as in part (a), so\n\n$d = v_{f}t = (1.5\\ \\mathrm{m/s})(0.40\\ \\mathrm{s}) = 0.60\\ \\mathrm{m}$",
+          "pre": "Block B, also of mass 4.0 kg, is now placed at the edge of the table. The spring is again compressed a distance $x$, and block A is released. As it nears the end of the table, it instantaneously collides with and sticks to block B. The blocks follow the trajectory shown in the figure below and strike the floor at a horizontal distance $d$ from the edge of the table.\n\n\\includegraphics[width=1.00\\linewidth]{media/ap1_u4_40_pq5b.png}"
         },
         {
           "label": "e",
-          "prompt": "Consider the system consisting of the spring, the blocks, and the table. How does the total mechanical energy $E_{2}$ of the system just before the blocks leave the table compare to the total mechanical energy $E_{1}$ of the system just before block A is released? Indicate whether $E_{2} < E_{1}$, $E_{2} = E_{1}$, or $E_{2} > E_{1}$, and justify your answer.",
+          "prompt": "Consider the system consisting of the spring, the blocks, and the table. How does the total mechanical energy $E_{2}$ of the system just before the blocks leave the table compare to the total mechanical energy $E_{1}$ of the system just before block A is released?\n\n\\_\\_\\_\\_\\_ $E_{1} < E_{2}$    \\_\\_\\_\\_\\_ $E_{2} = E_{1}$    \\_\\_\\_\\_\\_ $E_{2} > E_{1}$\n\nJustify your answer.",
           "answer": "$E_{2} < E_{1}$",
           "solution": "Before block A is released the system holds only the elastic potential energy of the compressed spring, $\\frac{1}{2}(650\\ \\mathrm{N/m})(0.24\\ \\mathrm{m})^{2} = 19\\ \\mathrm{J}$. Just before the blocks leave the table that energy has become the kinetic energy of the two blocks moving together, but block A first had to catch up with block B and stick to it, and that inelastic collision turned some of the kinetic energy into internal energy and sound. What is left is $\\frac{1}{2}(8.0\\ \\mathrm{kg})(1.5\\ \\mathrm{m/s})^{2} = 9.0\\ \\mathrm{J}$, so $E_{2} < E_{1}$."
         }
@@ -300,9 +338,10 @@
         },
         {
           "label": "d",
-          "prompt": "The students correctly derive an equation for the horizontal distance $D$ from the edge of the tabletop that the block lands, in terms of $s$ (the distance between the launcher and the edge of the tabletop):\n\n$D = t\\sqrt{\\frac{k}{m}(2Ls - s^{2}) - 2\\mu gs}$,\n\nwhere $t$ is the time interval between the instant the block leaves the table and the instant immediately before it reaches the ground.\n\nDoes this equation for $D$ support your argument from part (a) that the block launched from table 1 could land farther from the table than the block launched from table 2? Briefly explain why or why not.",
+          "prompt": "Does this equation for $D$ support your argument from part (a) that the block launched from table 1 could land farther from the table than the block launched from table 2? Briefly explain why or why not.",
           "answer": "Yes. Because $s$ is always less than $L$, the factor $2Ls - s^{2}$ grows as $s$ grows, so a larger $s$ gives a larger $D$.",
-          "solution": "Write the factor as $s(2L - s)$. For $s < L$ the quantity $2L - s$ is larger than $s$, and increasing $s$ increases the product, so the expression under the root grows with $s$ while the friction term $2\\mu gs$ grows only linearly. Table 1, with the larger $s$, therefore gives the larger landing distance, which is exactly the argument of part (a)."
+          "solution": "Write the factor as $s(2L - s)$. For $s < L$ the quantity $2L - s$ is larger than $s$, and increasing $s$ increases the product, so the expression under the root grows with $s$ while the friction term $2\\mu gs$ grows only linearly. Table 1, with the larger $s$, therefore gives the larger landing distance, which is exactly the argument of part (a).",
+          "pre": "The students correctly derive an equation for the horizontal distance $D$ from the edge of the tabletop that the block lands, in terms of $s$ (the distance between the launcher and the edge of the tabletop):\n\n$D = t\\sqrt{\\frac{k}{m}(2Ls - s^{2}) - 2\\mu gs}$,\n\nwhere $t$ is the time interval between the instant the block leaves the table and the instant immediately before it reaches the ground."
         },
         {
           "label": "e",
@@ -312,9 +351,10 @@
         },
         {
           "label": "f",
-          "prompt": "Two students each try to sketch a graph of the kinetic energy of the block as a function of its position from launch to the time the block reaches the edge of the table. Their graphs are shown below. Which graph best represents the kinetic energy of the block? Justify your selection.\n\n\\includegraphics[width=0.58\\linewidth]{media/ap1_u4_40_pq6c.png}",
+          "prompt": "Two students each try to sketch a graph of the kinetic energy of the block as a function of its position from launch to the time the block reaches the edge of the table. Their graphs are shown above. Which graph best represents the kinetic energy of the block? Justify your selection.",
           "answer": "Graph 1.",
-          "solution": "The slope of a kinetic-energy-versus-position graph is the net force on the block. Just after release the spring is compressed the most, so its force is largest and the graph is steepest; as the spring extends the force shrinks and the graph flattens, which is Graph 1. Graph 2 has a slope that grows with position, which would require a force that gets larger as the spring straightens, so it cannot be right."
+          "solution": "The slope of a kinetic-energy-versus-position graph is the net force on the block. Just after release the spring is compressed the most, so its force is largest and the graph is steepest; as the spring extends the force shrinks and the graph flattens, which is Graph 1. Graph 2 has a slope that grows with position, which would require a force that gets larger as the spring straightens, so it cannot be right.",
+          "pre": "\\includegraphics[width=0.58\\linewidth]{media/ap1_u4_40_pq6c.png}"
         }
       ],
       "fixed_figure_widths": [
@@ -337,7 +377,7 @@
         {
           "file": "ap1_u4_40_pq7b.png",
           "rel": "media/ap1_u4_40_pq7b.png",
-          "width": 0.48
+          "width": 0.47
         }
       ],
       "answer": "",
@@ -370,33 +410,35 @@
         },
         {
           "label": "e",
-          "prompt": "Students then discuss the mechanical energy of the marble-cannon system during the short time interval in which the marble is accelerated inside the cannon and make the following claims.\n\nStudent 1: “The cannon is pushing the marble forward, and the marble is pushing back with equal and opposite force. Since the work done by the cannon cancels out the work done by the marble, the mechanical energy of the system is constant.”\n\nStudent 2: “The mechanical energy of the system increases while the marble is being accelerated. The marble gains kinetic energy to the right, and the cannon gains an equal amount of kinetic energy to the left.”\n\nWhich phrase or phrases in Student 1's statement are correct, if either? If neither phrase is correct, write “none.”",
+          "prompt": "Which underlined phrase or phrases in student 1's statement are correct, if either? If neither phrase is correct, write “none.”",
           "answer": "“the marble is pushing back with equal and opposite force”",
-          "solution": "Newton's third law makes the force the marble exerts on the cannon equal in magnitude and opposite in direction to the force the cannon exerts on the marble, so that phrase is correct. The rest of Student 1's statement is not, as part (f) records."
+          "solution": "Newton's third law makes the force the marble exerts on the cannon equal in magnitude and opposite in direction to the force the cannon exerts on the marble, so that phrase is correct. The rest of Student 1's statement is not, as part (f) records.",
+          "pre": "Students then discuss the mechanical energy of the marble-cannon system during the short time interval in which the marble is accelerated inside the cannon and make the following claims:\n\nStudent 1: “The cannon is pushing the marble forward, and the marble is pushing back with equal and opposite force. Since the work done by the cannon cancels out the work done by the marble, the mechanical energy of the system is constant.”\n\nStudent 2: “The mechanical energy of the system increases while the marble is being accelerated. The marble gains kinetic energy to the right, and the cannon gains an equal amount of kinetic energy to the left.”"
         },
         {
           "label": "f",
-          "prompt": "Which phrase or phrases in Student 1's statement are incorrect, if either? If neither phrase is incorrect, write “none.”",
+          "prompt": "Which underlined phrase or phrases in student 1's statement are incorrect, if either? If neither phrase is incorrect, write “none.”",
           "answer": "“Since the work done by the cannon cancels out the work done by the marble, the mechanical energy of the system is constant.”",
           "solution": "The two forces are equal and opposite, but they act on different objects that move through different distances during the launch, so the works do not cancel. Both the marble and the cannon gain kinetic energy, so the mechanical energy of the system increases instead of staying constant."
         },
         {
           "label": "g",
-          "prompt": "Which phrase or phrases in Student 2's statement are correct, if either? If neither phrase is correct, write “none.”",
+          "prompt": "Which underlined phrase or phrases in student 2's statement are correct, if either? If neither phrase is correct, write “none.”",
           "answer": "“The mechanical energy of the system increases while the marble is being accelerated.”",
           "solution": "While the marble is accelerated inside the cannon, energy stored in the cannon's spring or compressed air becomes kinetic energy of the marble and the cannon, and no energy leaves the system, so its total mechanical energy grows."
         },
         {
           "label": "h",
-          "prompt": "Which phrase or phrases in Student 2's statement are incorrect, if either? If neither phrase is incorrect, write “none.”",
+          "prompt": "Which underlined phrase or phrases in student 2's statement are incorrect, if either? If neither phrase is incorrect, write “none.”",
           "answer": "“the cannon gains an equal amount of kinetic energy to the left”",
           "solution": "The two objects carry equal magnitudes of momentum, but kinetic energy for a given momentum is $p^{2}/(2m)$, so the cannon's much larger mass gives it much less kinetic energy than the marble. The cannon's kinetic energy is therefore not equal to the marble's."
         },
         {
           "label": "i",
-          "prompt": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u4_40_pq7b.png}\n\nThe graph above shows the horizontal component of the velocity of the marble (dashed line) and the cannon (solid line) relative to the ground. Before time $t_{1}$ the marble-cannon system is at rest. At time $t_{1}$ the marble begins accelerating within the cannon, and at time $t_{2}$ the marble leaves the cannon.\n\nProvide three pieces of evidence that together explain why the magnitude of the rate of change of the cannon's velocity is less than the magnitude of the rate of change of the marble's velocity during the time interval from $t_{1}$ to $t_{2}$.",
+          "prompt": "Provide three pieces of evidence that together explain why the magnitude of the rate of change of the cannon's velocity is less than the magnitude of the rate of change of the marble's velocity during the time interval from $t_{1}$ to $t_{2}$.",
           "answer": "The forces on the two objects are equal in magnitude, the cannon's larger mass gives it a smaller acceleration, and friction on the cannon reduces its acceleration further.",
-          "solution": "First, by Newton's third law the marble and the cannon exert equal and opposite forces on each other, so the magnitude of the force is the same on both objects. Second, for the same force the acceleration is inversely proportional to the mass, and $M_{C} > m_{m}$, so the cannon's acceleration is smaller — that is the gentler slope of the solid line. Third, kinetic friction on the cannon points opposite to its motion, so the net force on the cannon is smaller than the force the marble exerts on it and its acceleration is smaller still."
+          "solution": "First, by Newton's third law the marble and the cannon exert equal and opposite forces on each other, so the magnitude of the force is the same on both objects. Second, for the same force the acceleration is inversely proportional to the mass, and $M_{C} > m_{m}$, so the cannon's acceleration is smaller — that is the gentler slope of the solid line. Third, kinetic friction on the cannon points opposite to its motion, so the net force on the cannon is smaller than the force the marble exerts on it and its acceleration is smaller still.",
+          "pre": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u4_40_pq7b.png}\n\nThe graph above shows the horizontal component of the velocity of the marble (dashed line) and the cannon (solid line) relative to the ground. Before time $t_{1}$ the marble-cannon system is at rest. At time $t_{1}$ the marble begins accelerating within the cannon, and at time $t_{2}$ the marble leaves the cannon."
         }
       ],
       "fixed_figure_widths": [
@@ -451,33 +493,35 @@
         },
         {
           "label": "e",
-          "prompt": "Students then discuss the mechanical energy of the marble after it has been launched by the cannon but before it reaches the ground. Both students agree that air resistance is negligible and make the following claims.\n\nStudent 1: “The mechanical energy of the marble is constant. There are no external forces exerted on the marble, so its energy does not change.”\n\nStudent 2: “The mechanical energy decreases as the marble falls. This happens because the gravitational force is doing work on the marble.”\n\nWhich phrase or phrases in Student 1's statement are correct, if either? If neither phrase is correct, write “none.”",
+          "prompt": "Which underlined phrase or phrases in student 1's statement are correct, if either? If neither phrase is correct, write “none.”",
           "answer": "None.",
-          "solution": "Neither phrase is right. The gravitational force is an external force on the marble while it is in the air, so the claim that no external force acts is wrong, and because that force does work on the marble its mechanical energy does not stay constant."
+          "solution": "Neither phrase is right. The gravitational force is an external force on the marble while it is in the air, so the claim that no external force acts is wrong, and because that force does work on the marble its mechanical energy does not stay constant.",
+          "pre": "Students then discuss the mechanical energy of the marble after it has been launched by the cannon but before it reaches the ground. Both students agree that air resistance is negligible and make the following claims.\n\nStudent 1: “The mechanical energy of the marble is constant. There are no external forces exerted on the marble, so its energy does not change.”\n\nStudent 2: “The mechanical energy decreases as the marble falls. This happens because the gravitational force is doing work on the marble.”"
         },
         {
           "label": "f",
-          "prompt": "Which phrase or phrases in Student 1's statement are incorrect, if either? If neither phrase is incorrect, write “none.”",
+          "prompt": "Which underlined phrase or phrases in student 1's statement are incorrect, if either? If neither phrase is incorrect, write “none.”",
           "answer": "Both phrases are incorrect.",
           "solution": "The marble is subject to the gravitational force of Earth, which is external to the marble, and that force does positive work on it as it falls. Its kinetic energy therefore changes, so the mechanical energy of the marble (taken as the marble alone) is not constant."
         },
         {
           "label": "g",
-          "prompt": "Which phrase or phrases in Student 2's statement are correct, if either? If neither phrase is correct, write “none.”",
+          "prompt": "Which underlined phrase or phrases in student 2's statement are correct, if either? If neither phrase is correct, write “none.”",
           "answer": "“the gravitational force is doing work on the marble”",
           "solution": "The gravitational force points in the direction of the marble's displacement as it falls, so it does positive work, and the marble's kinetic energy grows while its potential energy falls."
         },
         {
           "label": "h",
-          "prompt": "Which phrase or phrases in Student 2's statement are incorrect, if either? If neither phrase is incorrect, write “none.”",
+          "prompt": "Which underlined phrase or phrases in student 2's statement are incorrect, if either? If neither phrase is incorrect, write “none.”",
           "answer": "“The mechanical energy decreases as the marble falls.”",
           "solution": "The work done by gravity only converts potential energy into kinetic energy; it removes no energy from the marble. Counting gravitational potential energy as part of the marble's mechanical energy, the sum of kinetic and potential energy stays the same, so the mechanical energy does not decrease."
         },
         {
           "label": "i",
-          "prompt": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u4_40_pq8b.png}\n\nThe graph above shows the horizontal component of the velocity of the marble (dashed line) and the cannon (solid line) relative to the ground. Before time $t_{1}$ the marble-cannon system is at rest. At time $t_{1}$ the marble begins accelerating within the cannon, and at time $t_{2}$ the marble leaves the cannon.\n\nDescribe the motion of the center of mass of the marble-cannon system during the time interval from $t_{1}$ to $t_{2}$. Explain your reasoning.",
+          "prompt": "Describe the motion of the center of mass of the marble-cannon system during the time interval from $t_{1}$ to $t_{2}$. Explain your reasoning.",
           "answer": "The center of mass accelerates to the right, from rest to a constant rightward velocity.",
-          "solution": "During the launch the only horizontal external force on the system is the friction exerted by the ground on the cannon. The cannon slides to the left, so that friction force points to the right, and the net external force on the system therefore points right. The center of mass accelerates in the direction of the net external force, to the right, even though the cannon itself moves left; once the marble has left the cannon no horizontal external force acts, and the center of mass continues at constant velocity."
+          "solution": "During the launch the only horizontal external force on the system is the friction exerted by the ground on the cannon. The cannon slides to the left, so that friction force points to the right, and the net external force on the system therefore points right. The center of mass accelerates in the direction of the net external force, to the right, even though the cannon itself moves left; once the marble has left the cannon no horizontal external force acts, and the center of mass continues at constant velocity.",
+          "pre": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u4_40_pq8b.png}\n\nThe graph above shows the horizontal component of the velocity of the marble (dashed line) and the cannon (solid line) relative to the ground. Before time $t_{1}$ the marble-cannon system is at rest. At time $t_{1}$ the marble begins accelerating within the cannon, and at time $t_{2}$ the marble leaves the cannon."
         }
       ],
       "fixed_figure_widths": [
@@ -499,7 +543,7 @@
         {
           "file": "ap1_u4_40_pq9b.png",
           "rel": "media/ap1_u4_40_pq9b.png",
-          "width": 0.48
+          "width": 0.47
         }
       ],
       "answer": "",
@@ -532,33 +576,35 @@
         },
         {
           "label": "e",
-          "prompt": "Students then discuss the mechanical energy of the marble after it has been launched by the cannon but before it reaches the ground. Both students agree that air resistance is negligible and make the following claims.\n\nStudent 1: “There are two external forces exerted on the marble while it is in the air, the gravitational force and the force exerted by the cannon. Therefore, the mechanical energy of the marble changes while it is in the air.”\n\nStudent 2: “The cannon does not exert a force on the marble after the launch. Therefore, the mechanical energy of the marble is constant.”\n\nWhich phrase or phrases in Student 1's statement are correct, if either? If neither phrase is correct, write “none.”",
+          "prompt": "Which underlined phrase or phrases in student 1's statement are correct, if either? If neither phrase is correct, write “none.”",
           "answer": "“the mechanical energy of the marble changes while it is in the air”",
-          "solution": "Taking the system to be the marble alone, the gravitational force is an external force on it and does positive work as it falls, so the marble's mechanical energy changes during the flight."
+          "solution": "Taking the system to be the marble alone, the gravitational force is an external force on it and does positive work as it falls, so the marble's mechanical energy changes during the flight.",
+          "pre": "Students then discuss the mechanical energy of the marble after it has been launched by the cannon but before it reaches the ground. Both students agree that air resistance is negligible and make the following claims.\n\nStudent 1: “There are two external forces exerted on the marble while it is in the air, the gravitational force and the force exerted by the cannon. Therefore, the mechanical energy of the marble changes while it is in the air.”\n\nStudent 2: “The cannon does not exert a force on the marble after the launch. Therefore, the mechanical energy of the marble is constant.”"
         },
         {
           "label": "f",
-          "prompt": "Which phrase or phrases in Student 1's statement are incorrect, if either? If neither phrase is incorrect, write “none.”",
+          "prompt": "Which underlined phrase or phrases in student 1's statement are incorrect, if either? If neither phrase is incorrect, write “none.”",
           "answer": "“the force exerted by the cannon”",
           "solution": "Once the marble has left the cannon the cannon no longer touches it and exerts no force on it. The only force on the marble in the air is the gravitational force of Earth."
         },
         {
           "label": "g",
-          "prompt": "Which phrase or phrases in Student 2's statement are correct, if either? If neither phrase is correct, write “none.”",
+          "prompt": "Which underlined phrase or phrases in student 2's statement are correct, if either? If neither phrase is correct, write “none.”",
           "answer": "“The cannon does not exert a force on the marble after the launch.”",
           "solution": "The marble and the cannon are no longer in contact after the launch, so the cannon exerts no force on the marble; the only force on the marble is gravity."
         },
         {
           "label": "h",
-          "prompt": "Which phrase or phrases in Student 2's statement are incorrect, if either? If neither phrase is incorrect, write “none.”",
+          "prompt": "Which underlined phrase or phrases in student 2's statement are incorrect, if either? If neither phrase is incorrect, write “none.”",
           "answer": "“the mechanical energy of the marble is constant”",
           "solution": "Even though the cannon exerts no force, the gravitational force is still an external force on the marble and does work on it as it falls, so the mechanical energy of the marble alone is not constant."
         },
         {
           "label": "i",
-          "prompt": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u4_40_pq9b.png}\n\nThe graph above shows the horizontal component of the velocity for the marble (dashed line) and the cannon (solid line) relative to the ground. Before time $t_{1}$ the marble-cannon system is at rest. At time $t_{1}$ the marble begins accelerating within the cannon, and at time $t_{2}$ the marble leaves the cannon.\n\nDescribe how to find the change in the distance between the center of mass of the cannon and the center of mass of the marble from time $t_{1}$ to time $t_{2}$. Assume that before time $t_{1}$ the center of mass of the marble is at the same position as the center of mass of the cannon.",
+          "prompt": "Describe how to find the change in the distance between the center of mass of the cannon and the center of mass of the marble from time $t_{1}$ to time $t_{2}$. Assume that before time $t_{1}$ the center of mass of the marble is at the same position as the center of mass of the cannon.",
           "answer": "Find the area under each curve between $t_{1}$ and $t_{2}$ and add the two areas, because the marble and the cannon move in opposite directions.",
-          "solution": "The area under a velocity-versus-time graph is the displacement of that object. The marble moves to the right and the cannon to the left, so the two displacements point in opposite directions and the separation between the centers of mass grows by the sum of their magnitudes. Take the area under the marble's curve, add the absolute value of the area under the cannon's curve, and the result is the change in the distance between the two centres."
+          "solution": "The area under a velocity-versus-time graph is the displacement of that object. The marble moves to the right and the cannon to the left, so the two displacements point in opposite directions and the separation between the centers of mass grows by the sum of their magnitudes. Take the area under the marble's curve, add the absolute value of the area under the cannon's curve, and the result is the change in the distance between the two centres.",
+          "pre": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u4_40_pq9b.png}\n\nThe graph above shows the horizontal component of the velocity for the marble (dashed line) and the cannon (solid line) relative to the ground. Before time $t_{1}$ the marble-cannon system is at rest. At time $t_{1}$ the marble begins accelerating within the cannon, and at time $t_{2}$ the marble leaves the cannon."
         }
       ],
       "fixed_figure_widths": [
@@ -589,7 +635,7 @@
         }
       ],
       "answer": "",
-      "solution": "Part (a). No net external horizontal force acts on the two-block-spring system before block B reaches the spring: the track is frictionless, the collision forces between the blocks are internal, and the spring is not yet being compressed. With zero net external force the momentum of the system does not change.\n\nPart (b). No friction acts and the spring has not yet been touched, so the only energy in the system is the kinetic energy of the blocks. The collision between the blocks is elastic, so no kinetic energy is lost in it, and the mechanical energy of the system stays constant.\n\nPart (c). Once block B presses on the spring, the wall exerts a force on the system through the spring, and that force is external to the block-block-spring system. The spring force points to the left while the blocks move right, so the system has a net external force and its momentum is not constant.\n\nPart (d). The wall is fixed, so the point of application of the external force from the wall does not move and no work is done on the system from outside. Inside the system the spring force only converts the blocks' kinetic energy into elastic potential energy, so the mechanical energy stays constant.\n\nPart (e). The compression of the spring scales with the kinetic energy that block B carries into it, and block B is faster in Case 2, so the spring is compressed further and $d_{2} > d_{1}$.\n\nPart (f). In the elastic collision between identical blocks, block A stops and block B takes all of block A's speed, so block B reaches the spring faster in Case 2 and carries more kinetic energy. At maximum compression all of that kinetic energy has become elastic potential energy, and a larger stored energy means a larger compression.\n\nPart (g). Part (f) argued that a larger speed for block A means a larger compression. Only Equation 2 makes $d$ directly proportional to $v$, so it is the one that reproduces that reasoning; Equation 1 would make $d$ grow only as the square root of $v$.\n\nPart (h). At the instant block B reaches the spring the slope of the curve is its speed, and the dashed line starts with the smaller slope, so it belongs to the slower block A. Both curves have zero slope where block B comes momentarily to rest, but the dashed curve turns over at a smaller maximum displacement, which is consistent with less energy having been stored in the spring — Case 1.",
+      "solution": "Part (a). No net external horizontal force acts on the two-block-spring system before block B reaches the spring: the track is frictionless, the collision forces between the blocks are internal, and the spring is not yet being compressed. With zero net external force the momentum of the system does not change.\n\nPart (b). No friction acts and the spring has not yet been touched, so the only energy in the system is the kinetic energy of the blocks. The collision between the blocks is elastic, so no kinetic energy is lost in it, and the mechanical energy of the system stays constant.\n\nPart (c). Once block B presses on the spring, the wall exerts a force on the system through the spring, and that force is external to the block-block-spring system. The spring force points to the left while the blocks move right, so the system has a net external force and its momentum is not constant.\n\nPart (d). The wall is fixed, so the point of application of the external force from the wall does not move and no work is done on the system from outside. Inside the system the spring force only converts the blocks' kinetic energy into elastic potential energy, so the mechanical energy stays constant.\n\nPart (e). The compression of the spring scales with the kinetic energy that block B carries into it, and block B is faster in Case 2, so the spring is compressed further and $d_{2} > d_{1}$.\n\nPart (f). In the elastic collision between identical blocks, block A stops and block B takes all of block A's speed, so block B reaches the spring faster in Case 2 and carries more kinetic energy. At maximum compression all of that kinetic energy has become elastic potential energy, and a larger stored energy means a larger compression.\n\nPart (g). Part (f) argued that a larger speed for block A means a larger compression. Only Equation 2 makes $d$ directly proportional to $v$, so it is the one that reproduces that reasoning; in Equation 1 the speed sits under the radical in the denominator, so it would make $d$ decrease as $v$ grows.\n\nPart (h). At the instant block B reaches the spring the slope of the curve is its speed, and the dashed line starts with the smaller slope, so it belongs to the slower block A. Both curves have zero slope where block B comes momentarily to rest, but the dashed curve turns over at a smaller maximum displacement, which is consistent with less energy having been stored in the spring — Case 1.",
       "choices": [],
       "frq_parts": [
         {
@@ -618,9 +664,10 @@
         },
         {
           "label": "e",
-          "prompt": "In Case 2 shown below, the setup is identical to Case 1 except that the speed of block A before colliding with block B is greater than in Case 1. Block A again comes to rest immediately after colliding with block B. The spring compresses a maximum distance $d_{2}$. How does the new maximum spring compression $d_{2}$ compare to $d_{1}$, the spring compression in Case 1?\n\n\\includegraphics[width=0.55\\linewidth]{media/ap1_u4_40_pq10b.png}",
+          "prompt": "How does the new maximum spring compression $d_{2}$ compare to $d_{1}$, the spring compression in Case 1? (Is $d_{2}$ greater than $d_{1}$, the same as $d_{1}$, or less than $d_{1}$?)",
           "answer": "$d_{2} > d_{1}$",
-          "solution": "The compression of the spring scales with the kinetic energy that block B carries into it, and block B is faster in Case 2, so the spring is compressed further and $d_{2} > d_{1}$."
+          "solution": "The compression of the spring scales with the kinetic energy that block B carries into it, and block B is faster in Case 2, so the spring is compressed further and $d_{2} > d_{1}$.",
+          "pre": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u4_40_pq10b.png}\n\nIn Case 2 shown above, the setup is identical to Case 1 except that the speed of block A before colliding with block B is greater than in Case 1. Block A again comes to rest immediately after colliding with block B. The spring compresses a maximum distance $d_{2}$."
         },
         {
           "label": "f",
@@ -630,15 +677,17 @@
         },
         {
           "label": "g",
-          "prompt": "Students attempt to determine a general equation for the maximum compression distance $d$ of a spring with spring constant $k$. Blocks A and B each have mass $m$ and block A has initial speed $v$. The students come up with the following two equations.\n\nEquation 1: $d = C_{1}\\sqrt{\\frac{mv}{k}}$\n\nEquation 2: $d = C_{2}\\sqrt{\\frac{m}{k}}\\,v$\n\nIn the two equations, $C_{1}$ and $C_{2}$ are positive constants with appropriate units. Without algebraic manipulation of equations or deriving the correct equation, explain which equation better supports your explanation for the compression distance in part (f).",
+          "prompt": "Without algebraic manipulation of equations or deriving the correct equation, explain which equation better supports your explanation for the compression distance in part (f).",
           "answer": "Equation 2, because $d$ is proportional to $v$ in it.",
-          "solution": "Part (f) argued that a larger speed for block A means a larger compression. Only Equation 2 makes $d$ directly proportional to $v$, so it is the one that reproduces that reasoning; Equation 1 would make $d$ grow only as the square root of $v$."
+          "solution": "Part (f) argued that a larger speed for block A means a larger compression. Only Equation 2 makes $d$ directly proportional to $v$, so it is the one that reproduces that reasoning; in Equation 1 the speed sits under the radical in the denominator, so it would make $d$ decrease as $v$ grows.",
+          "pre": "Students attempt to determine a general equation for the maximum compression distance $d$ of a spring with spring constant $k$. Blocks A and B each have mass $m$ and block A has initial speed $v$. The students come up with the following two equations.\n\nEquation 1: $d = C_{1}\\sqrt{\\frac{m}{vk}}$\n\nEquation 2: $d = C_{2}\\sqrt{\\frac{m}{k}}\\,v$\n\nIn the two equations, $C_{1}$ and $C_{2}$ are positive constants with appropriate units."
         },
         {
           "label": "h",
-          "prompt": "\\includegraphics[width=0.44\\linewidth]{media/ap1_u4_40_pq10c.png}\n\nThe graph above shows the displacement of the blocks while block B is in contact with the spring. The solid line corresponds to either Case 1 or Case 2, while the dashed line corresponds to the other case. Does the dashed-line curve correspond to Case 1 (slower block A) or Case 2 (faster block A)? Explain your reasoning.",
+          "prompt": "The graph above shows the displacement of the blocks while block B is in contact with the spring. The solid line corresponds to either Case 1 or Case 2, while the dashed line corresponds to the other case. Does the dashed-line curve correspond to Case 1 (slower block A) or Case 2 (faster block A)? Explain your reasoning.",
           "answer": "The dashed line corresponds to Case 1.",
-          "solution": "At the instant block B reaches the spring the slope of the curve is its speed, and the dashed line starts with the smaller slope, so it belongs to the slower block A. Both curves have zero slope where block B comes momentarily to rest, but the dashed curve turns over at a smaller maximum displacement, which is consistent with less energy having been stored in the spring — Case 1."
+          "solution": "At the instant block B reaches the spring the slope of the curve is its speed, and the dashed line starts with the smaller slope, so it belongs to the slower block A. Both curves have zero slope where block B comes momentarily to rest, but the dashed curve turns over at a smaller maximum displacement, which is consistent with less energy having been stored in the spring — Case 1.",
+          "pre": "\\includegraphics[width=0.44\\linewidth]{media/ap1_u4_40_pq10c.png}"
         }
       ],
       "fixed_figure_widths": [
@@ -675,15 +724,17 @@
       "frq_parts": [
         {
           "label": "a",
-          "prompt": "A student observes the experiment and makes the following claim: “Since some mechanical energy is dissipated when the blocks stick together, the momentum of the two-block system decreases.” Indicate whether the claim is correct or incorrect and explain why.",
+          "prompt": "Indicate whether the claim is correct or incorrect and explain why.",
           "answer": "Incorrect.",
-          "solution": "During the collision the forces the blocks exert on each other are internal to the two-block system, and the surface is frictionless, so no net external force acts and the momentum of the system cannot change. Energy can be dissipated inside the system without the momentum changing, so the claim is incorrect."
+          "solution": "During the collision the forces the blocks exert on each other are internal to the two-block system, and the surface is frictionless, so no net external force acts and the momentum of the system cannot change. Energy can be dissipated inside the system without the momentum changing, so the claim is incorrect.",
+          "pre": "A student observes the experiment and makes the following claim.\n\n“Since some mechanical energy is dissipated when the blocks stick together, the momentum of the two-block system decreases.”"
         },
         {
           "label": "b",
-          "prompt": "Another student makes the following claim about the collision between block A and block B: “When the blocks collide the total momentum of the two-block system doesn't change, so the kinetic energy of the system must also be constant.” Indicate whether the claim is correct or incorrect and explain why.",
+          "prompt": "Indicate whether the claim is correct or incorrect and explain why.",
           "answer": "Incorrect.",
-          "solution": "The blocks stick together, so the collision is perfectly inelastic. Momentum is conserved because no net external force acts, but a large part of the kinetic energy is converted into internal energy and sound, so the kinetic energy of the system decreases rather than staying constant."
+          "solution": "The blocks stick together, so the collision is perfectly inelastic. Momentum is conserved because no net external force acts, but a large part of the kinetic energy is converted into internal energy and sound, so the kinetic energy of the system decreases rather than staying constant.",
+          "pre": "Another student makes the following claim about the collision between block A and block B.\n\n“When the blocks collide the total momentum of the two-block system doesn't change, so the kinetic energy of the system must also be constant.”"
         },
         {
           "label": "c",
@@ -699,9 +750,10 @@
         },
         {
           "label": "e",
-          "prompt": "In Case 2 shown below, the setup is identical to Case 1 except that a stiffer spring is used. The spring in Case 2 has a spring constant $k_{2}$ that is greater than $k_{1}$. Block A slides with the same speed as in Case 1 and the spring compresses a maximum distance $d_{2}$. How does the new maximum spring compression distance $d_{2}$ in Case 2 compare to $d_{1}$ in Case 1?\n\n\\includegraphics[width=0.56\\linewidth]{media/ap1_u4_40_pq11b.png}",
+          "prompt": "How does the new maximum spring compression distance $d_{2}$ in Case 2 compare to $d_{1}$ in Case 1? (Is $d_{2}$ greater than $d_{1}$, the same as $d_{1}$, or less than $d_{1}$?)",
           "answer": "$d_{2} < d_{1}$",
-          "solution": "The stiffer spring stores the same energy with less compression, so the maximum compression in Case 2 is smaller."
+          "solution": "The stiffer spring stores the same energy with less compression, so the maximum compression in Case 2 is smaller.",
+          "pre": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u4_40_pq11b.png}\n\nIn Case 2 shown above, the setup is identical to Case 1 except that a stiffer spring is used. The spring in Case 2 has a spring constant $k_{2}$ that is greater than $k_{1}$. Block A slides with the same speed as in Case 1 and the spring compresses a maximum distance $d_{2}$."
         },
         {
           "label": "f",
@@ -711,15 +763,17 @@
         },
         {
           "label": "g",
-          "prompt": "Students attempt to determine a general equation for the maximum compression distance $d$ of a spring with spring constant $k$. Block A has mass $m_{A}$ and initial speed $v$, and block B has mass $m_{B}$. The students come up with the following two equations.\n\nEquation 1: $d = C_{1}\\frac{m_{A}v}{\\sqrt{k(m_{A}+m_{B})}}$\n\nEquation 2: $d = C_{2}\\sqrt{k}\\,(m_{A}+m_{B})v$\n\nIn the two equations, $C_{1}$ and $C_{2}$ are positive constants with appropriate units. Without algebraic manipulation of equations or deriving the correct equation, explain which equation better supports your explanation for the compression distance in part (f).",
+          "prompt": "Without algebraic manipulation of equations or deriving the correct equation, explain which equation better supports your explanation for the compression distance in part (f).",
           "answer": "Equation 1, because $k$ is in its denominator.",
-          "solution": "Part (f) argued that a stiffer spring gives a smaller compression. In Equation 1 the spring constant sits in the denominator, so increasing $k$ decreases $d$, which is the required behaviour; in Equation 2, with $k$ in the numerator, a stiffer spring would increase the compression."
+          "solution": "Part (f) argued that a stiffer spring gives a smaller compression. In Equation 1 the spring constant sits in the denominator, so increasing $k$ decreases $d$, which is the required behaviour; in Equation 2, with $k$ in the numerator, a stiffer spring would increase the compression.",
+          "pre": "Students attempt to determine a general equation for the maximum compression distance $d$ of a spring with spring constant $k$. Block A has mass $m_{A}$ and initial speed $v$, and block B has mass $m_{B}$. The students come up with the following two equations.\n\nEquation 1: $d = C_{1}\\frac{m_{A}v}{\\sqrt{k}(m_{A}+m_{B})}$\n\nEquation 2: $d = C_{2}(k\\sqrt{m_{A}+m_{B}})v$\n\nIn the two equations, $C_{1}$ and $C_{2}$ are positive constants with appropriate units."
         },
         {
           "label": "h",
-          "prompt": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u4_40_pq11c.png}\n\nThe graph above shows the displacement of the blocks while block B is in contact with the spring. The solid line corresponds to either Case 1 or Case 2, while the dashed line corresponds to the other case. Does the solid-line curve correspond to Case 1 (with a smaller spring constant) or Case 2 (with a larger spring constant)? Explain your reasoning.",
+          "prompt": "The graph above shows the displacement of the blocks while block B is in contact with the spring. The solid line corresponds to either Case 1 or Case 2, while the dashed line corresponds to the other case. Does the solid-line curve correspond to Case 1 (with a smaller spring constant) or Case 2 (with a larger spring constant)? Explain your reasoning.",
           "answer": "The solid line corresponds to Case 2.",
-          "solution": "The solid curve turns over at a smaller maximum displacement, which is the smaller compression expected from the stiffer spring. Its curve is also narrower, the block spending less time in contact with the spring, and a larger spring constant gives a shorter period of oscillation — both features point to Case 2."
+          "solution": "The solid curve turns over at a smaller maximum displacement, which is the smaller compression expected from the stiffer spring. Its curve is also narrower, the block spending less time in contact with the spring, and a larger spring constant gives a shorter period of oscillation — both features point to Case 2.",
+          "pre": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u4_40_pq11c.png}"
         }
       ],
       "fixed_figure_widths": [
@@ -780,9 +834,10 @@
         },
         {
           "label": "e",
-          "prompt": "In Case 2 shown below, the setup is identical to Case 1 except that a stiffer spring is used. The spring in Case 2 has a spring constant $k_{2}$ that is greater than $k_{1}$. The spring is compressed the same distance, $d_{1}$, before block A is released. As in Case 1, the blocks stick together when they collide. Is the speed of the blocks after the collision in Case 2 greater than, less than, or the same as the speed of the blocks after the collision in Case 1?\n\n\\includegraphics[width=0.55\\linewidth]{media/ap1_u4_40_pq12b.png}",
+          "prompt": "Is the speed of the blocks after the collision in Case 2 greater than, less than, or the same as the speed of the blocks after the collision in Case 1?",
           "answer": "Greater than in Case 1.",
-          "solution": "The stiffer spring stores more energy for the same compression, so block A leaves it faster and the stuck-together blocks move faster after the collision."
+          "solution": "The stiffer spring stores more energy for the same compression, so block A leaves it faster and the stuck-together blocks move faster after the collision.",
+          "pre": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u4_40_pq12b.png}\n\nIn Case 2 shown above, the setup is identical to Case 1 except that a stiffer spring is used. The spring in Case 2 has a spring constant $k_{2}$ that is greater than $k_{1}$. The spring is compressed the same distance, $d_{1}$, before block A is released. As in Case 1, the blocks stick together when they collide."
         },
         {
           "label": "f",
@@ -792,15 +847,17 @@
         },
         {
           "label": "g",
-          "prompt": "Students attempt to determine a general equation for the speed $v$ of the blocks after the collision. A spring with spring constant $k$ is initially compressed a distance $d$, block A has mass $m_{A}$, and block B has mass $m_{B}$. The students come up with the following two equations.\n\nEquation 1: $v = C_{1}\\frac{m_{A}+m_{B}}{\\sqrt{km_{A}}}\\,d$\n\nEquation 2: $v = C_{2}\\frac{\\sqrt{km_{A}}}{m_{A}+m_{B}}\\,d$\n\nIn the two equations, $C_{1}$ and $C_{2}$ are positive constants with appropriate units. Without algebraic manipulation of equations or deriving the correct equation, explain which equation better supports your explanation for the speed of the two blocks in part (f).",
+          "prompt": "Without algebraic manipulation of equations or deriving the correct equation, explain which equation better supports your explanation for the speed of the two blocks in part (f).",
           "answer": "Equation 2, because $k$ is in its numerator.",
-          "solution": "Part (f) argued that a larger spring constant gives a larger common speed. In Equation 2 the spring constant appears in the numerator, so increasing $k$ increases $v$, whereas Equation 1 has $k$ in the denominator and predicts the opposite."
+          "solution": "Part (f) argued that a larger spring constant gives a larger common speed. In Equation 2 the spring constant appears in the numerator, so increasing $k$ increases $v$, whereas Equation 1 has $k$ in the denominator and predicts the opposite.",
+          "pre": "Students attempt to determine a general equation for the speed $v$ of the blocks after the collision. A spring with spring constant $k$ is initially compressed a distance $d$, block A has mass $m_{A}$, and block B has mass $m_{B}$. The students come up with the following two equations.\n\nEquation 1: $v = C_{1}\\frac{m_{A}+m_{B}}{\\sqrt{km_{A}}}\\,d$\n\nEquation 2: $v = C_{2}\\frac{\\sqrt{km_{A}}}{m_{A}+m_{B}}\\,d$\n\nIn the two equations, $C_{1}$ and $C_{2}$ are positive constants with appropriate units."
         },
         {
           "label": "h",
-          "prompt": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u4_40_pq12c.png}\n\nThe graph above shows the displacement of block A while it is in contact with the spring for Case 1 and Case 2. The solid line corresponds to either Case 1 or Case 2, while the dashed line corresponds to the other case. Does the solid-line curve best correspond to Case 1 (with a smaller spring constant) or to Case 2 (with a larger spring constant)? Explain your reasoning.",
+          "prompt": "Does the solid-line curve best correspond to Case 1 (with a smaller spring constant) or to Case 2 (with a larger spring constant)? Explain your reasoning.",
           "answer": "The solid line corresponds to Case 2.",
-          "solution": "The solid curve has the steeper final slope, so block A leaves the spring at a greater speed, which is the larger spring constant of Case 2 giving the greater energy transfer. The solid curve also reaches its end in the same displacement in less time, the shorter contact time expected of the stiffer spring."
+          "solution": "The solid curve has the steeper final slope, so block A leaves the spring at a greater speed, which is the larger spring constant of Case 2 giving the greater energy transfer. The solid curve also reaches its end in the same displacement in less time, the shorter contact time expected of the stiffer spring.",
+          "pre": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u4_40_pq12c.png}\n\nThe graph above shows the displacement of block A while it is in contact with the spring for Case 1 and Case 2. The solid line corresponds to either Case 1 or Case 2, while the dashed line corresponds to the other case."
         }
       ],
       "fixed_figure_widths": [
@@ -831,25 +888,27 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "Calculate the speed of the 0.50 kg target ball immediately after the collision.",
           "answer": "0.42 m/s",
           "solution": "Momentum is conserved along the line of motion. Taking the original direction as positive, $v_{Ai} = 1.4\\ \\mathrm{m/s}$ and $v_{Af} = -0.70\\ \\mathrm{m/s}$:\n\n$p_{\\mathrm{before}} = p_{\\mathrm{after}}$\n\n$m_{A}v_{Ai} = m_{B}v_{Bf} + m_{A}v_{Af}$\n\n$v_{Bf} = \\frac{m_{A}(v_{Ai} - v_{Af})}{m_{B}} = \\frac{(0.10\\ \\mathrm{kg})(1.4\\ \\mathrm{m/s} + 0.70\\ \\mathrm{m/s})}{0.50\\ \\mathrm{kg}} = 0.42\\ \\mathrm{m/s}$"
         },
         {
-          "label": "b",
-          "prompt": "The tabletop is 1.20 m above a level, horizontal floor. The target ball is projected horizontally and initially strikes the floor at a horizontal displacement $d$ from the point of collision. Calculate the horizontal displacement $d$.",
+          "label": "b.",
+          "prompt": "Calculate the horizontal displacement $d$.",
           "answer": "$d = 0.21\\ \\mathrm{m}$",
-          "solution": "The ball leaves the table horizontally, so $v_{0y} = 0$ and the vertical motion gives the time of fall:\n\n$0 = 1.20\\ \\mathrm{m} + 0(t) - \\frac{1}{2}(9.8\\ \\mathrm{m/s}^{2})t^{2}$\n\n$t = 0.49\\ \\mathrm{s}$\n\nThe horizontal motion has zero acceleration, so\n\n$d = v_{Bf}t = (0.42\\ \\mathrm{m/s})(0.49\\ \\mathrm{s}) = 0.21\\ \\mathrm{m}$"
+          "solution": "The ball leaves the table horizontally, so $v_{0y} = 0$ and the vertical motion gives the time of fall:\n\n$0 = 1.20\\ \\mathrm{m} + 0(t) - \\frac{1}{2}(9.8\\ \\mathrm{m/s}^{2})t^{2}$\n\n$t = 0.49\\ \\mathrm{s}$\n\nThe horizontal motion has zero acceleration, so\n\n$d = v_{Bf}t = (0.42\\ \\mathrm{m/s})(0.49\\ \\mathrm{s}) = 0.21\\ \\mathrm{m}$",
+          "pre": "The tabletop is 1.20 m above a level, horizontal floor. The target ball is projected horizontally and initially strikes the floor at a horizontal displacement $d$ from the point of collision."
         },
         {
-          "label": "c",
-          "prompt": "In another experiment on the same table, the target ball B is replaced by target ball C of mass 0.10 kg. The incident ball A again slides at 1.4 m/s, as shown above left, but this time makes a glancing collision with the target ball C that is at rest at the edge of the table. The target ball C strikes the floor at point P, which is at a horizontal displacement of 0.15 m from the point of the collision, and at a horizontal angle of $30^{\\circ}$ from the $+x$-axis, as shown above right. Calculate the speed $v_{C}$ of the target ball C immediately after the collision.\n\n\\includegraphics[width=0.72\\linewidth]{media/ap1_u4_40_pq13b.png}",
+          "label": "c.",
+          "prompt": "Calculate the speed $v_{C}$ of the target ball C immediately after the collision.",
           "answer": "$v_{C} = 0.31\\ \\mathrm{m/s}$",
-          "solution": "Ball C also falls the 1.20 m from the tabletop, which takes the same 0.49 s found in part (b), and in that time it travels 0.15 m horizontally:\n\n$v_{C} = \\frac{d}{t} = \\frac{0.15\\ \\mathrm{m}}{0.49\\ \\mathrm{s}} = 0.31\\ \\mathrm{m/s}$"
+          "solution": "Ball C also falls the 1.20 m from the tabletop, which takes the same 0.49 s found in part (b), and in that time it travels 0.15 m horizontally:\n\n$v_{C} = \\frac{d}{t} = \\frac{0.15\\ \\mathrm{m}}{0.49\\ \\mathrm{s}} = 0.31\\ \\mathrm{m/s}$",
+          "pre": "\\includegraphics[width=0.72\\linewidth]{media/ap1_u4_40_pq13b.png}\n\nIn another experiment on the same table, the target ball B is replaced by target ball C of mass 0.10 kg. The incident ball A again slides at 1.4 m/s, as shown above left, but this time makes a glancing collision with the target ball C that is at rest at the edge of the table. The target ball C strikes the floor at point P, which is at a horizontal displacement of 0.15 m from the point of the collision, and at a horizontal angle of $30^{\\circ}$ from the $+x$-axis, as shown above right."
         },
         {
-          "label": "d",
+          "label": "d.",
           "prompt": "Calculate the $y$-component of incident ball A's momentum immediately after the collision.",
           "answer": "$p_{Ay} = 0.015\\ \\mathrm{kg\\cdot m/s}$, downward",
           "solution": "No external horizontal force acts during the collision, so the $y$-component of momentum is conserved. It is zero before the collision, so afterwards $p_{Ay} = -p_{Cy}$. Ball C's $y$-momentum is\n\n$p_{Cy} = m_{C}v_{C}\\sin 30^{\\circ} = (0.10\\ \\mathrm{kg})(0.31\\ \\mathrm{m/s})(0.50) = 0.015\\ \\mathrm{kg\\cdot m/s}$\n\nso ball A carries a $y$-component of momentum of 0.015 kg·m/s in the opposite direction, which is downward."
@@ -906,7 +965,7 @@
         },
         {
           "label": "b",
-          "prompt": "The block is replaced with a different block of mass $M_{2}$, where $M_{2}$ is greater than $M_{1}$. The experiment is repeated with the same dart moving horizontally at the same speed $v_{0}$, and the center of mass of this dart-block system reaches a maximum height $h_{2}$ above its initial position. How does $h_{2}$ compare to $h_{1}$? Indicate whether $h_{2} < h_{1}$, $h_{2} = h_{1}$, or $h_{2} > h_{1}$. Without including equations in your response, explain your reasoning.",
+          "prompt": "The block is replaced with a different block of mass $M_{2}$, where $M_{2}$ is greater than $M_{1}$. The experiment is repeated with the same dart moving horizontally at the same speed $v_{0}$, and the center of mass of this dart-block system reaches a maximum height $h_{2}$ above its initial position. How does $h_{2}$ compare to $h_{1}$?\n\n\\_\\_\\_\\_\\_ $h_{2} < h_{1}$    \\_\\_\\_\\_\\_ $h_{2} = h_{1}$    \\_\\_\\_\\_\\_ $h_{2} > h_{1}$\n\nWithout including equations in your response, explain your reasoning.",
           "answer": "$h_{2} < h_{1}$",
           "solution": "The dart brings the same momentum every time, so a heavier block-dart combination must swing off more slowly in order for the momentum to be the same. A smaller speed means less kinetic energy to convert into gravitational potential energy, so the center of mass rises less and $h_{2} < h_{1}$."
         },
@@ -918,7 +977,7 @@
         },
         {
           "label": "d",
-          "prompt": "Consider the scenario in part (b) above, where the block has mass $M_{2} > M_{1}$. Does your general equation for the maximum height from part (c) agree with your reasoning in part (b)? Indicate Yes or No. Explain how your general equation from part (c) either supports or does not support your reasoning in part (b).",
+          "prompt": "Consider the scenario in part (b) above, where the block has mass $M_{2} > M_{1}$. Does your general equation for the maximum height from part (c) agree with your reasoning in part (b)?\n\n\\_\\_\\_\\_\\_ Yes    \\_\\_\\_\\_\\_ No\n\nExplain how your general equation from part (c) either supports or does not support your reasoning in part (b).",
           "answer": "Yes.",
           "solution": "The block's mass appears in the equation only in the denominator of $m_{D}v_{0}/(m_{D}+M_{B})$, so a larger block mass makes that fraction smaller and the height smaller. That is exactly the prediction of part (b), so the equation supports it."
         }
@@ -959,9 +1018,10 @@
         },
         {
           "label": "c",
-          "prompt": "The force plate records the following data for the magnitude of the force as a function of time for the 1 ms the ball was in contact with the force sensor. Does the force plate data provide a reliable measurement of the impulse exerted on the ball by the force sensor? Justify your answer.\n\n\\includegraphics[width=0.33\\linewidth]{media/ap1_u4_40_pq15.png}",
+          "prompt": "Does the force plate data provide a reliable measurement of the impulse exerted on the ball by the force sensor? Justify your answer.",
           "answer": "No. The area under the recorded curve is only about 3.2 N·s, far less than the 5.1 N·s the ball's speeds show it received.",
-          "solution": "The impulse is the area under the force-versus-time graph, and the recorded curve is a trapezoid:\n\n$\\Delta p_{\\mathrm{recorded}} = \\frac{1}{2}(0.2\\ \\mathrm{ms})(4\\ \\mathrm{kN}) + (4\\ \\mathrm{kN})(0.6\\ \\mathrm{ms}) + \\frac{1}{2}(0.2\\ \\mathrm{ms})(4\\ \\mathrm{kN}) = 3.2\\ \\mathrm{N\\cdot s}$\n\nThat is much smaller than the 5.1 N·s needed to reverse the ball and send it back up to 1.1 m, so the plate's reading is not a reliable measure of the impulse: it evidently missed the true peak force or was not fast enough to record it."
+          "solution": "The impulse is the area under the force-versus-time graph, and the recorded curve is a trapezoid:\n\n$\\Delta p_{\\mathrm{recorded}} = \\frac{1}{2}(0.2\\ \\mathrm{ms})(4\\ \\mathrm{kN}) + (4\\ \\mathrm{kN})(0.6\\ \\mathrm{ms}) + \\frac{1}{2}(0.2\\ \\mathrm{ms})(4\\ \\mathrm{kN}) = 3.2\\ \\mathrm{N\\cdot s}$\n\nThat is much smaller than the 5.1 N·s needed to reverse the ball and send it back up to 1.1 m, so the plate's reading is not a reliable measure of the impulse: it evidently missed the true peak force or was not fast enough to record it.",
+          "pre": "The force plate records the following data for the magnitude of the force as a function of time for the 1 ms the ball was in contact with the force sensor.\n\n\\includegraphics[width=0.33\\linewidth]{media/ap1_u4_40_pq15.png}"
         }
       ],
       "fixed_figure_widths": [
@@ -986,7 +1046,7 @@
         }
       ],
       "answer": "",
-      "solution": "Part (a i). The impulse the student exerts on the disk is $F_{H}t_{f}$, and the disk starts from rest, so\n\n$F_{H}t_{f} = M_{D}v_{D}$\n\n$v_{D} = \\frac{F_{H}t_{f}}{M_{D}}$\n\nEquivalently, the disk accelerates at $F_{H}/M_{D}$ for the time $t_{f}$.\n\nPart (a ii). The student and the disk push on each other with equal and opposite forces, and no external horizontal force acts, so the total momentum of the student-disk system stays at its initial value of zero:\n\n$p_{i} = p_{f}$\n\n$0 = M_{S}v_{S} - M_{D}v_{D}$\n\n$M_{D}v_{D} = M_{S}v_{S}$\n\n$\\frac{v_{D}}{v_{S}} = \\frac{M_{S}}{M_{D}}$\n\nPart (b). While the student pushes, both objects accelerate uniformly from rest, so both graphs are straight lines starting at the origin. The disk is lighter, so its acceleration $F_{H}/M_{D}$ is larger and its line is the steeper one, above the student's. After $t_{f}$ no horizontal force acts on either object, so both speeds stay constant and the graphs are horizontal from $t_{f}$ to $2t_{f}$, with $v_{D}$ still greater than $v_{S}$.\n\nPart (c i). A very light block sticking to a very heavy disk barely alters the disk's motion, just as a fly landing on a moving train barely slows it. The stuck-together system therefore continues at essentially the disk's original velocity $v_{1}$.\n\nPart (c ii). The light disk carries almost no momentum compared with the massive block, so when it sticks to the block it barely moves the block. The center of mass of the system therefore stays essentially at rest.\n\nPart (c iii). Momentum is conserved in the completely inelastic collision:\n\n$M_{D}v_{1} = (M_{D}+M_{B})v_{cm}$\n\n$v_{cm} = \\frac{M_{D}v_{1}}{M_{D}+M_{B}}$\n\nPart (c iv). With $M_{D} \\gg M_{B}$ the sum $M_{D}+M_{B}$ approaches $M_{D}$, so $v_{cm} = M_{D}v_{1}/(M_{D}+M_{B})$ approaches $v_{1}$. That is the estimate of part (c)i, so the equation agrees with the qualitative reasoning.",
+      "solution": "Part (a i). The impulse the student exerts on the disk is $F_{H}t_{f}$, and the disk starts from rest, so\n\n$F_{H}t_{f} = M_{D}v_{D}$\n\n$v_{D} = \\frac{F_{H}t_{f}}{M_{D}}$\n\nEquivalently, the disk accelerates at $F_{H}/M_{D}$ for the time $t_{f}$.\n\nPart (a ii). The student and the disk push on each other with equal and opposite forces, and no external horizontal force acts, so the total momentum of the student-disk system stays at its initial value of zero:\n\n$p_{i} = p_{f}$\n\n$0 = M_{S}v_{S} - M_{D}v_{D}$\n\n$M_{D}v_{D} = M_{S}v_{S}$\n\n$\\frac{v_{D}}{v_{S}} = \\frac{M_{S}}{M_{D}}$\n\nPart (b). While the student pushes, both objects accelerate uniformly from rest, so both graphs are straight lines starting at the origin. The disk is lighter, so its acceleration $F_{H}/M_{D}$ is larger and its line is the steeper one, above the student's. After $t_{f}$ no horizontal force acts on either object, so both speeds stay constant and the graphs are horizontal from $t_{f}$ to $2t_{f}$, with $v_{D}$ still greater than $v_{S}$.\n\nPart (c i). A very light block sticking to a very heavy disk barely alters the disk's motion, just as a fly landing on a moving train barely slows it. The stuck-together system therefore continues at essentially the disk's original velocity $v_{1}$.\n\nPart (c ii). The light disk carries almost no momentum compared with the massive block, so when it sticks to the block it barely moves the block. The center of mass of the system therefore stays essentially at rest.\n\nPart (c iii). Momentum is conserved in the completely inelastic collision:\n\n$M_{D}v_{1} = (M_{D}+M_{B})v_{cm}$\n\n$v_{cm} = \\frac{M_{D}v_{1}}{M_{D}+M_{B}}$\n\nPart (c iv). With $M_{D} \\gg M_{B}$ the sum $M_{D}+M_{B}$ approaches $M_{D}$, so $v_{cm} = M_{D}v_{1}/(M_{D}+M_{B})$ approaches $v_{1}$. That is the estimate of part (c)(i), so the equation agrees with the qualitative reasoning.",
       "choices": [],
       "frq_parts": [
         {
@@ -1015,9 +1075,10 @@
         },
         {
           "label": "c",
-          "prompt": "The disk is now moving at a constant speed $v_{1}$ on the surface toward a block of mass $M_{B}$, which is at rest on the surface, as shown below. The disk and block collide head-on and stick together, and the center of mass of the disk-block system moves with speed $v_{cm}$.\n\n\\includegraphics[width=0.47\\linewidth]{media/ap1_u4_40_pq16b.png}",
+          "prompt": "The disk is now moving at a constant speed $v_{1}$ on the surface toward a block of mass $M_{B}$, which is at rest on the surface, as shown above. The disk and block collide head-on and stick together, and the center of mass of the disk-block system moves with speed $v_{cm}$.",
           "answer": "",
-          "solution": ""
+          "solution": "",
+          "pre": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u4_40_pq16b.png}"
         },
         {
           "label": "c i",
@@ -1039,9 +1100,9 @@
         },
         {
           "label": "c iv",
-          "prompt": "Consider the scenario from part (c)i, where the mass of the disk was much greater than the mass of the block. Does your equation for $v_{cm}$ from part (c)iii agree with your reasoning from part (c)i? Indicate Yes or No. Explain your reasoning by addressing why, according to your equation, $v_{cm}$ becomes (or approaches) a certain value when $M_{D}$ is much greater than $M_{B}$.",
+          "prompt": "Consider the scenario from part (c)(i), where the mass of the disk was much greater than the mass of the block. Does your equation for $v_{cm}$ from part (c)(iii) agree with your reasoning from part (c)(i)?\n\n\\_\\_\\_\\_\\_ Yes    \\_\\_\\_\\_\\_ No\n\nExplain your reasoning by addressing why, according to your equation, $v_{cm}$ becomes (or approaches) a certain value when $M_{D}$ is much greater than $M_{B}$.",
           "answer": "Yes; when $M_{B}$ is negligible beside $M_{D}$ the denominator becomes $M_{D}$, which cancels, leaving $v_{cm} = v_{1}$.",
-          "solution": "With $M_{D} \\gg M_{B}$ the sum $M_{D}+M_{B}$ approaches $M_{D}$, so $v_{cm} = M_{D}v_{1}/(M_{D}+M_{B})$ approaches $v_{1}$. That is the estimate of part (c)i, so the equation agrees with the qualitative reasoning."
+          "solution": "With $M_{D} \\gg M_{B}$ the sum $M_{D}+M_{B}$ approaches $M_{D}$, so $v_{cm} = M_{D}v_{1}/(M_{D}+M_{B})$ approaches $v_{1}$. That is the estimate of part (c)(i), so the equation agrees with the qualitative reasoning."
         }
       ],
       "fixed_figure_widths": [
@@ -1053,7 +1114,7 @@
       "number": 17,
       "page": 85,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=0.60\\linewidth]{media/ap1_u4_40_pq17.png}\n\nStudents use a force sensor to push a disk of mass $m$ across a horizontal table. The force sensor pushes the disk over a short time interval. The magnitude of the force and the duration of the time interval can be set by the students. After being pushed by the sensor, the disk first slides along a surface with negligible friction and then enters a rough section where friction is not negligible, as shown above.\n\n\\includegraphics[width=0.68\\linewidth]{media/ap1_u4_40_pq17b.png}\n\nThe students perform two trials in which the magnitude of the force exerted by the force sensor and the time interval are different. They create the graphs of force as a function of time shown above. The disk enters the rough section in each trial after $t = 0.5$ s.",
+      "stem": "\\includegraphics[width=0.60\\linewidth]{media/ap1_u4_40_pq17.png}\n\nStudents use a force sensor to push a disk of mass $m$ across a horizontal table. The force sensor pushes the disk over a short time interval. The magnitude of the force and the duration of the time interval can be set by the students. After being pushed by the sensor, the disk first slides along a surface with negligible friction and then enters a rough section where friction is not negligible, as shown above.\n\nThe students perform two trials in which the magnitude of the force exerted by the force sensor and the time interval are different. They create the graphs of force as a function of time shown below. The disk enters the rough section in each trial after $t = 0.5$ s.\n\n\\includegraphics[width=0.68\\linewidth]{media/ap1_u4_40_pq17b.png}",
       "images": [
         {
           "file": "ap1_u4_40_pq17.png",
@@ -1090,21 +1151,24 @@
         },
         {
           "label": "d",
-          "prompt": "Students derive the following equation, which may or may not be correct, to describe the distance $D$ traveled by the original disk on the rough section:\n\n$D = \\frac{(F_{\\mathrm{avg}})^{2}t^{2}}{2\\mu mg}$,\n\nwhere $F_{\\mathrm{avg}}$ is the average force exerted by the sensor, $t$ is the time that the disk is in contact with the sensor, $\\mu$ is the coefficient of kinetic friction, and $m$ is the mass of the disk. Without algebraic manipulation of equations or attempting to derive this equation, indicate whether the above equation is consistent with your answer in part (b). Explain your reasoning.",
+          "prompt": "Without algebraic manipulation of equations or attempting to derive this equation, indicate whether the above equation is consistent with your answer in part (b). Explain your reasoning.",
           "answer": "Yes; $D$ depends on the product $F_{\\mathrm{avg}}t$, the impulse, which is the same in both trials.",
-          "solution": "In the equation $D$ grows with the square of $F_{\\mathrm{avg}}t$. That product is the impulse delivered to the disk, and part (a) established that it is the same in both trials, so the equation predicts the same sliding distance for both — consistent with part (b)."
+          "solution": "In the equation $D$ grows with the square of $F_{\\mathrm{avg}}t$. That product is the impulse delivered to the disk, and part (a) established that it is the same in both trials, so the equation predicts the same sliding distance for both — consistent with part (b).",
+          "pre": "Students derive the following equation, which may or may not be correct, to describe the distance $D$ traveled by the original disk on the rough section: $D = \\frac{(F_{\\mathrm{avg}})^{2}t^{2}}{2\\mu mg}$, where $F_{\\mathrm{avg}}$ is the average force exerted by the sensor, $t$ is the time that the disk is in contact with the sensor, $\\mu$ is the coefficient of kinetic friction, and $m$ is the mass of the disk."
         },
         {
           "label": "e",
-          "prompt": "A student measures the distance $x_{0}$ that the disk travels while in contact with the force sensor in Trial 1. The disk then travels a distance $D$ along the rough section. The student claims that if a force with twice the magnitude of the original force was exerted on the disk for a distance $x_{0}$, the disk would travel a distance $2D$ in the rough section. Is the above claim correct or incorrect? Justify your answer without citing or manipulating equations.",
+          "prompt": "Is the above claim correct or incorrect? Justify your answer without citing or manipulating equations.",
           "answer": "Correct.",
-          "solution": "Twice the force acting over the same distance does twice the work on the disk, so the disk leaves the sensor with twice the kinetic energy. Stopping it requires work equal to that kinetic energy, and the work friction does is proportional to the sliding distance, so twice the energy means twice the distance."
+          "solution": "Twice the force acting over the same distance does twice the work on the disk, so the disk leaves the sensor with twice the kinetic energy. Stopping it requires work equal to that kinetic energy, and the work friction does is proportional to the sliding distance, so twice the energy means twice the distance.",
+          "pre": "A student measures the distance $x_{0}$ that the disk travels while in contact with the force sensor in Trial 1. The disk then travels a distance $D$ along the rough section. The student claims that if a force with twice the magnitude of the original force was exerted on the disk for a distance $x_{0}$, the disk would travel a distance $2D$ in the rough section."
         },
         {
           "label": "f",
-          "prompt": "The student finds the following equation on the Internet describing the relationship between the magnitude $F$ of the force exerted on the disk, the distance $x$ the disk is pushed, and the distance $D$ it slides in the rough section:\n\n$D = C\\frac{Fx}{\\mu mg}$,\n\nwhere $C$ is a constant with appropriate units. Indicate whether or not the equation above is consistent with your statement in part (e) relating $D$ and $x$. Explain your reasoning.",
+          "prompt": "Indicate whether or not the equation above is consistent with your statement in part (e) relating $D$ and $x$. Explain your reasoning.",
           "answer": "Consistent, because the equation makes $D$ proportional to $F$.",
-          "solution": "With the pushing distance held fixed the equation makes $D$ directly proportional to $F$, so doubling the force doubles the sliding distance. That is exactly the claim of part (e), so the equation is consistent with it."
+          "solution": "With the pushing distance held fixed the equation makes $D$ directly proportional to $F$, so doubling the force doubles the sliding distance. That is exactly the claim of part (e), so the equation is consistent with it.",
+          "pre": "The student finds the following equation on the Internet describing the relationship between the magnitude $F$ of the force exerted on the disk, the distance $x$ the disk is pushed, and the distance $D$ it slides in the rough section: $D = C\\frac{Fx}{\\mu mg}$, where $C$ is a constant with appropriate units."
         }
       ],
       "fixed_figure_widths": [
@@ -1116,7 +1180,7 @@
       "number": 18,
       "page": 90,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=0.60\\linewidth]{media/ap1_u4_40_pq18.png}\n\nStudents use a force sensor to push a disk of mass $m$ across a horizontal table. The force sensor pushes the disk with a force of constant magnitude over a short time interval. The magnitude of the force and the duration of the time interval can be set by the students. After being pushed by the sensor, the disk first slides along a surface with negligible friction and then enters a rough section where friction is not negligible, as shown above.\n\n\\includegraphics[width=0.68\\linewidth]{media/ap1_u4_40_pq18b.png}\n\nThe students perform two trials in which the magnitude of the force exerted by the force sensor and the time interval are different. They create the graphs of force as a function of time shown above. The disk enters the rough surface in each trial after $t = 0.5$ s.",
+      "stem": "\\includegraphics[width=0.60\\linewidth]{media/ap1_u4_40_pq18.png}\n\nStudents use a force sensor to push a disk of mass $m$ across a horizontal table. The force sensor pushes the disk with a force of constant magnitude over a short time interval. The magnitude of the force and the duration of the time interval can be set by the students. After being pushed by the sensor, the disk first slides along a surface with negligible friction and then enters a rough section where friction is not negligible, as shown above.\n\nThe students perform two trials in which the magnitude of the force exerted by the force sensor and the time interval are different. They create the graphs of force as a function of time shown below. The disk enters the rough surface in each trial after $t = 0.5$ s.\n\n\\includegraphics[width=0.68\\linewidth]{media/ap1_u4_40_pq18b.png}",
       "images": [
         {
           "file": "ap1_u4_40_pq18.png",
@@ -1153,21 +1217,24 @@
         },
         {
           "label": "d",
-          "prompt": "Students derive the following equation, which may or may not be correct, to describe the distance $D$ traveled by the original disk on the rough section:\n\n$D = \\frac{F^{2}t^{2}}{2\\mu mg}$,\n\nwhere $F$ is the force exerted by the sensor, $t$ is the time that the disk is in contact with the sensor, $\\mu$ is the coefficient of kinetic friction, and $m$ is the mass of the disk. Without algebraic manipulation of equations or attempting to derive this equation, indicate whether the above equation is consistent with your answer in part (b). Explain your reasoning.",
+          "prompt": "Without algebraic manipulation of equations or attempting to derive this equation, indicate whether the above equation is consistent with your answer in part (b). Explain your reasoning.",
           "answer": "Yes; $D$ increases with the square of $Ft$, and trial 1 has the larger $Ft$.",
-          "solution": "The equation makes $D$ grow with the square of the impulse $Ft$. Trial 1 has the larger impulse, so the equation predicts the greater sliding distance there, which is what part (b) concluded."
+          "solution": "The equation makes $D$ grow with the square of the impulse $Ft$. Trial 1 has the larger impulse, so the equation predicts the greater sliding distance there, which is what part (b) concluded.",
+          "pre": "Students derive the following equation, which may or may not be correct, to describe the distance $D$ traveled by the original disk on the rough section: $D = \\frac{F^{2}t^{2}}{2\\mu mg}$, where $F$ is the force exerted by the sensor, $t$ is the time that the disk is in contact with the sensor, $\\mu$ is the coefficient of kinetic friction, and $m$ is the mass of the disk."
         },
         {
           "label": "e",
-          "prompt": "A student measures the distance $x_{0}$ that the disk travels while in contact with the force sensor in Trial 1. The disk then travels a distance $D$ along the rough section. The student claims that if the same force is exerted on the disk for a distance $2x_{0}$, the disk would travel a distance $2D$ in the rough section. Is the above claim correct or incorrect? Justify your answer without citing or manipulating equations.",
+          "prompt": "Is the above claim correct or incorrect? Justify your answer without citing or manipulating equations.",
           "answer": "Correct.",
-          "solution": "The same force acting over twice the distance does twice the work on the disk, so it gains twice the kinetic energy. Friction removes that energy at a fixed amount per metre, so twice the energy carries the disk twice as far."
+          "solution": "The same force acting over twice the distance does twice the work on the disk, so it gains twice the kinetic energy. Friction removes that energy at a fixed amount per metre, so twice the energy carries the disk twice as far.",
+          "pre": "A student measures the distance $x_{0}$ that the disk travels while in contact with the force sensor in Trial 1. The disk then travels a distance $D$ along the rough section. The student claims that if the same force is exerted on the disk for a distance $2x_{0}$, the disk would travel a distance $2D$ in the rough section."
         },
         {
           "label": "f",
-          "prompt": "The student finds the following equation on the Internet describing the relationship between the distance $x$ the disk is pushed and the distance $D$ it slides in the rough section:\n\n$D = C\\frac{Fx^{2}}{\\mu mg}$,\n\nwhere $C$ is a constant with appropriate units. Indicate whether or not the equation above is consistent with your statement in part (e) relating $D$ and $x$. Explain your reasoning.",
+          "prompt": "Indicate whether or not the equation above is consistent with your statement in part (e) relating $D$ and $x$. Explain your reasoning.",
           "answer": "Not consistent, because the equation makes $D$ proportional to $x^{2}$.",
-          "solution": "In the equation $x$ is squared, so doubling the pushing distance would make $D$ four times as large. Part (e) claims that $D$ only doubles, since it is proportional to the work done, so the equation does not agree with that statement."
+          "solution": "In the equation $x$ is squared, so doubling the pushing distance would make $D$ four times as large. Part (e) claims that $D$ only doubles, since it is proportional to the work done, so the equation does not agree with that statement.",
+          "pre": "The student finds the following equation on the Internet describing the relationship between the distance $x$ the disk is pushed and the distance $D$ it slides in the rough section: $D = C\\frac{Fx^{2}}{\\mu mg}$, where $C$ is a constant with appropriate units."
         }
       ],
       "fixed_figure_widths": [
@@ -1210,25 +1277,26 @@
         },
         {
           "label": "c",
-          "prompt": "Two students are discussing the motion of the dart-block system at the instant it first reaches a height of $H/2$, and they make the following statements.\n\nStudent 1: “When the dart-block system is at a height of $H/2$, the kinetic energy of the system is half of its maximum value, and therefore the speed of the system is half of its maximum speed.”\n\nStudent 2: “When the dart-block system reaches a height of $H/2$, the centripetal force is equal to the tension in the string. Therefore, the acceleration of the system must point toward the fixed end of the string.”\n\nWhich phrase or phrases, if either, are correct about Student 1's statement? If neither phrase is correct, write “none.”",
+          "prompt": "Which underlined phrase or phrases, if either, are correct about student 1's statement? If neither phrase is correct, write “none.”",
           "answer": "“the kinetic energy of the system is half of its maximum value”",
-          "solution": "At a height of $H/2$ the potential energy has half of the value it has at the top of the swing, so by conservation of energy the kinetic energy is also half of its maximum value."
+          "solution": "At a height of $H/2$ the potential energy has half of the value it has at the top of the swing, so by conservation of energy the kinetic energy is also half of its maximum value.",
+          "pre": "Two students are discussing the motion of the dart-block system at the instant it first reaches a height of $H/2$, and they make the following statements:\n\nStudent 1: “When the dart-block system is at a height of $H/2$, the kinetic energy of the system is half of its maximum value, and therefore the speed of the system is half of its maximum speed.”\n\nStudent 2: “When the dart-block system reaches a height of $H/2$, the centripetal force is equal to the tension in the string. Therefore, the acceleration of the system must point toward the fixed end of the string.”"
         },
         {
           "label": "d",
-          "prompt": "Which phrase or phrases, if either, are incorrect about Student 1's statement? If neither phrase is incorrect, write “none.”",
+          "prompt": "Which underlined phrase or phrases, if either, are incorrect about student 1's statement? If neither phrase is incorrect, write “none.”",
           "answer": "“the speed of the system is half of its maximum speed”",
           "solution": "Kinetic energy depends on the square of the speed, so halving the kinetic energy divides the speed by $\\sqrt{2}$ rather than by 2. The speed at $H/2$ is about 71% of the maximum speed, not half of it."
         },
         {
           "label": "e",
-          "prompt": "Which phrase or phrases, if either, are correct about Student 2's statement? If neither phrase is correct, write “none.”",
+          "prompt": "Which underlined phrase or phrases, if either, are correct about student 2's statement? If neither phrase is correct, write “none.”",
           "answer": "None.",
           "solution": "Neither phrase is right. The centripetal force is the net force directed toward the centre, not the tension by itself, and the acceleration has a tangential component that changes the speed as well as a radial one, so it does not point at the fixed end."
         },
         {
           "label": "f",
-          "prompt": "Which phrase or phrases, if either, are incorrect about Student 2's statement? If neither phrase is incorrect, write “none.”",
+          "prompt": "Which underlined phrase or phrases, if either, are incorrect about student 2's statement? If neither phrase is incorrect, write “none.”",
           "answer": "Both phrases are incorrect.",
           "solution": "The tension is not equal to the centripetal force: it must supply the centripetal force and also support part of the weight, since the string is not horizontal, and its tangential component slows the system. The acceleration is the vector sum of the radial and tangential parts, so it points neither straight at the support nor along the arc."
         },
@@ -1246,9 +1314,10 @@
         },
         {
           "label": "i",
-          "prompt": "\\includegraphics[width=0.73\\linewidth]{media/ap1_u4_40_pq19b.png}\n\nAfter the collision, the dart-block system is then allowed to swing freely, and the students produce the graph shown above at left, labeled Group 1, of the vertical position of the center of mass of the dart-block system as a function of time. A second group of students makes a single change to the setup and then repeats the experiment. Their graph, labeled Group 2, of the vertical position of the center of mass of the dart-block system as a function of time is shown above at right.\n\nIndicate the single difference in either the dart mass or the string length between group 1's setup and group 2's setup that could lead to the difference between the two graphs. Justify your answer.",
+          "prompt": "Indicate the single difference in either the dart mass or the string length between group 1's setup and group 2's setup that could lead to the difference between the two graphs. Justify your answer.",
           "answer": "Group 2 used a dart of larger mass; the string length is the same.",
-          "solution": "The two graphs have the same period, and the period of a pendulum depends only on the string length, so the string was not changed. Group 2's amplitude is larger, so the system rose higher, which means it had a larger speed after the collision: a more massive dart carrying more momentum into the block gives exactly that."
+          "solution": "The two graphs have the same period, and the period of a pendulum depends only on the string length, so the string was not changed. Group 2's amplitude is larger, so the system rose higher, which means it had a larger speed after the collision: a more massive dart carrying more momentum into the block gives exactly that.",
+          "pre": "After the collision, the dart-block system is then allowed to swing freely, and the students produce the graph shown below at left, labeled Group 1, of the vertical position of the center of mass of the dart-block system as a function of time. A second group of students makes a single change to the setup and then repeats the experiment. Their graph, labeled Group 2, of the vertical position of the center of mass of the dart-block system as a function of time is shown below at right.\n\n\\includegraphics[width=0.73\\linewidth]{media/ap1_u4_40_pq19b.png}"
         }
       ],
       "fixed_figure_widths": [
@@ -1260,35 +1329,35 @@
       "number": 20,
       "page": 101,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=0.68\\linewidth]{media/ap1_u4_40_pq20.png}\n\nBlock 1 of mass $M_{1}$ slides to the right along a horizontal surface with speed $v_{0}$ toward Block 2 of mass $M_{2}$, which is initially at rest, as shown in Figure 1. When Block 1 collides with Block 2, the blocks stick together. Friction between the blocks and the surface is negligible.",
+      "stem": "\\includegraphics[width=0.69\\linewidth]{media/ap1_u4_40_pq20.png}\n\nBlock 1 of mass $M_{1}$ slides to the right along a horizontal surface with speed $v_{0}$ toward Block 2 of mass $M_{2}$, which is initially at rest, as shown in Figure 1. When Block 1 collides with Block 2, the blocks stick together. Friction between the blocks and the surface is negligible.",
       "images": [
         {
           "file": "ap1_u4_40_pq20.png",
           "rel": "media/ap1_u4_40_pq20.png",
-          "width": 0.68
+          "width": 0.69
         }
       ],
       "answer": "",
-      "solution": "Part (a). A very light Block 2 carries almost no momentum of its own, and adding its tiny mass to the system barely changes the total momentum or the total mass. The stuck-together blocks therefore continue at essentially the speed Block 1 already had. Newton's third law says the same thing: the equal and opposite forces give the tiny block a large acceleration and the heavy block an almost negligible one, so Block 1's speed hardly changes.\n\nPart (b). With no external horizontal force on the two blocks, the momentum of the system is conserved:\n\n$p_{i} = p_{f}$\n\n$M_{1}v_{1i} + M_{2}(0) = (M_{1}+M_{2})v_{f}$\n\n$M_{1}v_{0} = (M_{1}+M_{2})v_{f}$\n\n$v_{f} = \\frac{M_{1}v_{0}}{M_{1}+M_{2}}$\n\nPart (c). When $M_{2}$ is negligible compared with $M_{1}$, the sum $M_{1}+M_{2}$ is essentially $M_{1}$, which cancels the $M_{1}$ in the numerator and leaves $v_{f} \\approx v_{0}$. That is precisely the estimate made in part (a), so the equation and the reasoning agree.",
+      "solution": "Part A. A very light Block 2 carries almost no momentum of its own, and adding its tiny mass to the system barely changes the total momentum or the total mass. The stuck-together blocks therefore continue at essentially the speed Block 1 already had. Newton's third law says the same thing: the equal and opposite forces give the tiny block a large acceleration and the heavy block an almost negligible one, so Block 1's speed hardly changes.\n\nPart B. With no external horizontal force on the two blocks, the momentum of the system is conserved:\n\n$p_{i} = p_{f}$\n\n$M_{1}v_{1i} + M_{2}(0) = (M_{1}+M_{2})v_{f}$\n\n$M_{1}v_{0} = (M_{1}+M_{2})v_{f}$\n\n$v_{f} = \\frac{M_{1}v_{0}}{M_{1}+M_{2}}$\n\nPart C. When $M_{2}$ is negligible compared with $M_{1}$, the sum $M_{1}+M_{2}$ is essentially $M_{1}$, which cancels the $M_{1}$ in the numerator and leaves $v_{f} \\approx v_{0}$. That is precisely the estimate made in Part A, so the equation and the reasoning agree.",
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "Part A",
           "prompt": "If Block 2 is much less massive than Block 1 ($M_{2} \\ll M_{1}$), estimate the approximate speed of the two-block system after the collision in terms of $v_{0}$. Justify your estimate using qualitative reasoning beyond referencing equations.",
           "answer": "$v_{f} \\approx v_{0}$",
           "solution": "A very light Block 2 carries almost no momentum of its own, and adding its tiny mass to the system barely changes the total momentum or the total mass. The stuck-together blocks therefore continue at essentially the speed Block 1 already had. Newton's third law says the same thing: the equal and opposite forces give the tiny block a large acceleration and the heavy block an almost negligible one, so Block 1's speed hardly changes."
         },
         {
-          "label": "b",
+          "label": "Part B",
           "prompt": "Starting with conservation of momentum, derive an equation for $v_{f}$, the speed of the two-block system after the collision, in terms of $M_{1}$, $M_{2}$, and $v_{0}$. Begin your derivation by writing a fundamental physics principle or an equation from the reference book.",
           "answer": "$v_{f} = \\frac{M_{1}v_{0}}{M_{1}+M_{2}}$",
           "solution": "With no external horizontal force on the two blocks, the momentum of the system is conserved:\n\n$p_{i} = p_{f}$\n\n$M_{1}v_{1i} + M_{2}(0) = (M_{1}+M_{2})v_{f}$\n\n$M_{1}v_{0} = (M_{1}+M_{2})v_{f}$\n\n$v_{f} = \\frac{M_{1}v_{0}}{M_{1}+M_{2}}$"
         },
         {
-          "label": "c",
-          "prompt": "Justify how your derived equation in part (b) is or is not consistent with your reasoning in part (a).",
+          "label": "Part C",
+          "prompt": "Justify how your derived equation in part B is or is not consistent with your reasoning in part A.",
           "answer": "Consistent: with $M_{2} \\ll M_{1}$ the denominator is essentially $M_{1}$, so $v_{f}$ approaches $v_{0}$.",
-          "solution": "When $M_{2}$ is negligible compared with $M_{1}$, the sum $M_{1}+M_{2}$ is essentially $M_{1}$, which cancels the $M_{1}$ in the numerator and leaves $v_{f} \\approx v_{0}$. That is precisely the estimate made in part (a), so the equation and the reasoning agree."
+          "solution": "When $M_{2}$ is negligible compared with $M_{1}$, the sum $M_{1}+M_{2}$ is essentially $M_{1}$, which cancels the $M_{1}$ in the numerator and leaves $v_{f} \\approx v_{0}$. That is precisely the estimate made in Part A, so the equation and the reasoning agree."
         }
       ],
       "fixed_figure_widths": [
@@ -1349,7 +1418,7 @@
         },
         {
           "label": "e",
-          "prompt": "If the person does not let go of the rope, indicate how the magnitude of the person's momentum $p_{C}$ at point C compares with the magnitude of the person's momentum $p_{B}$ at point B by writing one of the following: $p_{C} > p_{B}$, $p_{C} < p_{B}$, $p_{C} = p_{B}$. Justify your answer using qualitative reasoning beyond referencing equations.",
+          "prompt": "If the person does not let go of the rope, indicate how the magnitude of the person's momentum $p_{C}$ at point C compares with the magnitude of the person's momentum $p_{B}$ at point B by writing one of the following\n\n• $p_{C} > p_{B}$\n\n• $p_{C} < p_{B}$\n\n• $p_{C} = p_{B}$\n\nJustify your answer using qualitative reasoning beyond referencing equations.",
           "answer": "$p_{C} < p_{B}$",
           "solution": "Travelling from B up to C the person rises, so gravitational potential energy grows and the kinetic energy must shrink by the same amount; the speed at C is therefore less than the speed at B, and with the same mass the momentum is smaller. Gravity pulls against the motion the whole way up the arc, so it provides an impulse opposing the momentum and reduces it."
         }
@@ -1393,9 +1462,10 @@
         },
         {
           "label": "c",
-          "prompt": "\\includegraphics[width=0.72\\linewidth]{media/ap1_u4_40_pq22b.png}\n\nA group of students took measurements for one collision. A graph of the students' data is shown above.\n\nGiven $m_{A} = 0.50\\ \\mathrm{kg}$, use the graph to calculate the mass of cart B. Explicitly indicate the principles used in your calculations.",
+          "prompt": "Given $m_{A} = 0.50\\ \\mathrm{kg}$, use the graph to calculate the mass of cart B. Explicitly indicate the principles used in your calculations.",
           "answer": "$m_{B} = \\frac{2}{3}\\ \\mathrm{kg} \\approx 0.67\\ \\mathrm{kg}$",
-          "solution": "The two straight regions of the graph correspond to before and after the collision, and the speed in each region is the slope of the best-fit line:\n\n$v_{i} = \\frac{(1.4 - 0)\\ \\mathrm{m}}{(0.9 - 0)\\ \\mathrm{s}} = \\frac{14}{9}\\ \\mathrm{m/s}$\n\n$v_{f} = \\frac{(2.1 - 1.5)\\ \\mathrm{m}}{(1.9 - 1.0)\\ \\mathrm{s}} = \\frac{0.6}{0.9}\\ \\mathrm{m/s} = \\frac{2}{3}\\ \\mathrm{m/s}$\n\nConservation of momentum for the inelastic collision gives $m_{A}v_{i} = (m_{A}+m_{B})v_{f}$:\n\n$(0.50\\ \\mathrm{kg})\\left(\\frac{14}{9}\\ \\mathrm{m/s}\\right) = (0.50\\ \\mathrm{kg} + m_{B})\\left(\\frac{2}{3}\\ \\mathrm{m/s}\\right)$\n\n$0.50\\ \\mathrm{kg} + m_{B} = (0.50\\ \\mathrm{kg})\\left(\\frac{7}{3}\\right)$\n\n$m_{B} = (0.50\\ \\mathrm{kg})\\left(\\frac{4}{3}\\right) = \\frac{2}{3}\\ \\mathrm{kg}$"
+          "solution": "The two straight regions of the graph correspond to before and after the collision, and the speed in each region is the slope of the best-fit line:\n\n$v_{i} = \\frac{(1.4 - 0)\\ \\mathrm{m}}{(0.9 - 0)\\ \\mathrm{s}} = \\frac{14}{9}\\ \\mathrm{m/s}$\n\n$v_{f} = \\frac{(2.1 - 1.5)\\ \\mathrm{m}}{(1.9 - 1.0)\\ \\mathrm{s}} = \\frac{0.6}{0.9}\\ \\mathrm{m/s} = \\frac{2}{3}\\ \\mathrm{m/s}$\n\nConservation of momentum for the inelastic collision gives $m_{A}v_{i} = (m_{A}+m_{B})v_{f}$:\n\n$(0.50\\ \\mathrm{kg})\\left(\\frac{14}{9}\\ \\mathrm{m/s}\\right) = (0.50\\ \\mathrm{kg} + m_{B})\\left(\\frac{2}{3}\\ \\mathrm{m/s}\\right)$\n\n$0.50\\ \\mathrm{kg} + m_{B} = (0.50\\ \\mathrm{kg})\\left(\\frac{7}{3}\\right)$\n\n$m_{B} = (0.50\\ \\mathrm{kg})\\left(\\frac{4}{3}\\right) = \\frac{2}{3}\\ \\mathrm{kg}$",
+          "pre": "A group of students took measurements for one collision. A graph of the students' data is shown below.\n\n\\includegraphics[width=0.72\\linewidth]{media/ap1_u4_40_pq22b.png}"
         },
         {
           "label": "d",
@@ -1431,6 +1501,12 @@
       "choices": [],
       "frq_parts": [
         {
+          "label": "a",
+          "prompt": "",
+          "answer": "",
+          "solution": ""
+        },
+        {
           "label": "a i",
           "prompt": "State a basic physics principle or law that the students could use to determine the relationship of the momentum of the cart X-bar system to the momentum of the cart Y-bar system immediately after recoil.",
           "answer": "Conservation of linear momentum.",
@@ -1438,15 +1514,49 @@
         },
         {
           "label": "a ii",
-          "prompt": "Using the principle or law stated in part (a)i, determine an equation for the relationship of the momentum of the cart X-bar system to the momentum of the cart Y-bar system immediately after recoil in terms of quantities that can be obtained from measurements.",
+          "prompt": "Using the principle or law stated in part (a)(i), determine an equation for the relationship of the momentum of the cart X-bar system to the momentum of the cart Y-bar system immediately after recoil in terms of quantities that can be obtained from measurements.",
           "answer": "$0 = m_{X}v_{Xf} + m_{Y}v_{Yf}$, so the two momenta have equal magnitudes and opposite directions.",
           "solution": "Let $m_{X}$ and $m_{Y}$ be the masses of the two cart-bar systems and $v_{Xf}$, $v_{Yf}$ their velocities immediately after the recoil, taken positive as drawn. Conservation of momentum gives\n\n$\\sum \\vec{p}_{0} = \\sum \\vec{p}_{f}$\n\n$0 = m_{X}v_{Xf} + m_{Y}v_{Yf}$\n\nThe two terms are equal in magnitude and opposite in sign, so the momenta of the cart X-bar system and the cart Y-bar system have the same magnitude immediately after the recoil. The masses come from a balance and the two velocities from motion sensors."
         },
         {
           "label": "b",
-          "prompt": "Design an experimental procedure that the students could use to determine the relationship of the momentum of the cart X-bar system to the momentum of the cart Y-bar system immediately after recoil.\n\nList the quantities and associated symbols that would be measured in your experiment and the equipment used to measure them. You do not need to fill in every row. If you need additional rows, you may add them.\n\nDescribe the overall procedure to be used, referring to the list. Provide enough detail so that another student could replicate the experiment, including any steps necessary to reduce experimental uncertainty. As needed, use the symbols defined above and/or include a simple diagram of the setup.",
+          "prompt": "Design an experimental procedure that the students could use to determine the relationship of the momentum of the cart X-bar system to the momentum of the cart Y-bar system immediately after recoil.\n\nIn the table below, list the quantities and associated symbols that would be measured in your experiment and the equipment used to measure them. Also list the equipment that would be used to measure each quantity. You do not need to fill in every row. If you need additional rows, you may add them to the space just below the table.\n\n[[TABLE]]\n\nDescribe the overall procedure to be used, referring to the table. Provide enough detail so that another student could replicate the experiment, including any steps necessary to reduce experimental uncertainty. As needed, use the symbols defined in the table and/or include a simple diagram of the setup.",
           "answer": "Weigh each cart-bar system on an electronic balance and measure each cart's velocity immediately after the recoil with a motion sensor, repeating for the bare carts, for a bar on cart X and for a bar on cart Y.",
-          "solution": "1. Use the electronic balance to measure $m_{X}$ and $m_{Y}$, the masses of the two cart-bar systems.\n\n2. Place one motion sensor in line with cart X's motion and another in line with cart Y's motion so that each records velocity as a function of time.\n\n3. Put cart X and cart Y together on the level track with the spring fully compressed and cart Y oriented so that its plunger pushes cart X, then press the switch.\n\n4. Read $v_{Xf}$ and $v_{Yf}$ from the motion-sensor data immediately after the carts separate and compute $p_{X} = m_{X}v_{Xf}$ and $p_{Y} = m_{Y}v_{Yf}$.\n\n5. Repeat this trial several times to reduce the random error in the velocity readings, then repeat the whole experiment with at least one bar on cart X and again with at least one bar on cart Y, measuring the new cart-bar masses each time."
+          "solution": "1. Use the electronic balance to measure $m_{X}$ and $m_{Y}$, the masses of the two cart-bar systems.\n\n2. Place one motion sensor in line with cart X's motion and another in line with cart Y's motion so that each records velocity as a function of time.\n\n3. Put cart X and cart Y together on the level track with the spring fully compressed and cart Y oriented so that its plunger pushes cart X, then press the switch.\n\n4. Read $v_{Xf}$ and $v_{Yf}$ from the motion-sensor data immediately after the carts separate and compute $p_{X} = m_{X}v_{Xf}$ and $p_{Y} = m_{Y}v_{Yf}$.\n\n5. Repeat this trial several times to reduce the random error in the velocity readings, then repeat the whole experiment with at least one bar on cart X and again with at least one bar on cart Y, measuring the new cart-bar masses each time.",
+          "table": {
+            "headers": [
+              "Quantity to be Measured",
+              "Symbol for Quantity",
+              "Equipment for Measurement"
+            ],
+            "rows": [
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ]
+            ]
+          }
         },
         {
           "label": "c",
@@ -1483,38 +1593,38 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "Calculate the speed of the 0.66 kg ball just before the collision.",
           "answer": "$v = 2.4\\ \\mathrm{m/s}$",
           "solution": "The ball falls through a vertical distance\n\n$h = L - L\\cos 60^{\\circ} = 0.60\\ \\mathrm{m} - (0.60\\ \\mathrm{m})(0.50) = 0.30\\ \\mathrm{m}$\n\nand its loss of gravitational potential energy becomes kinetic energy:\n\n$mgh = \\frac{1}{2}mv^{2}$\n\n$v = \\sqrt{2gh} = \\sqrt{2(9.8\\ \\mathrm{m/s}^{2})(0.30\\ \\mathrm{m})} = 2.4\\ \\mathrm{m/s}$"
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "Calculate the speed of the 0.22 kg ball immediately after the collision.",
           "answer": "$v = 2.8\\ \\mathrm{m/s}$, or 2.9 m/s using $g = 10\\ \\mathrm{m/s}^{2}$",
           "solution": "The 0.22 kg ball leaves the table horizontally, so its speed is the horizontal distance it travels divided by the time it takes to fall 1.20 m:\n\n$\\Delta y = \\frac{1}{2}gt^{2}$\n\n$t = \\sqrt{\\frac{2\\Delta y}{g}} = \\sqrt{\\frac{2(1.20\\ \\mathrm{m})}{9.8\\ \\mathrm{m/s}^{2}}} = 0.49\\ \\mathrm{s}$\n\n$v_{0.22} = \\frac{x}{t} = \\frac{1.4\\ \\mathrm{m}}{0.49\\ \\mathrm{s}} = 2.8\\ \\mathrm{m/s}$\n\nwhich is 2.9 m/s with $g = 10\\ \\mathrm{m/s}^{2}$."
         },
         {
-          "label": "c",
+          "label": "c.",
           "prompt": "Calculate the speed of the 0.66 kg ball immediately after the collision.",
           "answer": "$v = 1.5\\ \\mathrm{m/s}$, or 1.4 m/s using $g = 10\\ \\mathrm{m/s}^{2}$",
           "solution": "Momentum is conserved in the collision:\n\n$m_{0.66}v_{0.66i} = m_{0.66}v_{0.66f} + m_{0.22}v_{0.22f}$\n\n$v_{0.66f} = \\frac{m_{0.66}v_{0.66i} - m_{0.22}v_{0.22f}}{m_{0.66}} = \\frac{(0.66\\ \\mathrm{kg})(2.4\\ \\mathrm{m/s}) - (0.22\\ \\mathrm{kg})(2.8\\ \\mathrm{m/s})}{0.66\\ \\mathrm{kg}} = 1.5\\ \\mathrm{m/s}$"
         },
         {
-          "label": "d",
-          "prompt": "Indicate the direction of motion of the 0.66 kg ball immediately after the collision by writing one of the following: To the left, To the right.",
+          "label": "d.",
+          "prompt": "Indicate the direction of motion of the 0.66 kg ball immediately after the collision by writing one of the following.\n\n• To the left\n\n• To the right.",
           "answer": "To the right.",
           "solution": "The result of part (c) is positive when the pendulum ball's original direction is taken as positive, so after the collision the 0.66 kg ball is still moving to the right, just more slowly than before."
         },
         {
-          "label": "e",
+          "label": "e.",
           "prompt": "Calculate the height to which the 0.66 kg ball rises after the collision.",
           "answer": "$h' = 0.11\\ \\mathrm{m}$",
           "solution": "The ball's kinetic energy just after the collision becomes gravitational potential energy at the top of its rise:\n\n$\\frac{1}{2}mv_{0.66f}^{2} = mgh'$\n\n$h' = \\frac{v_{0.66f}^{2}}{2g} = \\frac{(1.5\\ \\mathrm{m/s})^{2}}{2(9.8\\ \\mathrm{m/s}^{2})} = 0.11\\ \\mathrm{m}$"
         },
         {
-          "label": "f",
-          "prompt": "Indicate whether, based on your data, the collision is elastic by writing one of the following: elastic, not elastic. Justify your answer.",
+          "label": "f.",
+          "prompt": "Indicate whether, based on your data, the collision elastic by writing one of the following.\n\n• elastic\n\n• not elastic\n\nJustify your answer.",
           "answer": "Not elastic.",
           "solution": "Compare the kinetic energy of the system before and after the collision:\n\n$K_{i} = \\frac{1}{2}(0.66\\ \\mathrm{kg})(2.4\\ \\mathrm{m/s})^{2} = 1.9\\ \\mathrm{J}$\n\n$K_{f} = \\frac{1}{2}(0.66\\ \\mathrm{kg})(1.5\\ \\mathrm{m/s})^{2} + \\frac{1}{2}(0.22\\ \\mathrm{kg})(2.8\\ \\mathrm{m/s})^{2} = 0.74\\ \\mathrm{J} + 0.86\\ \\mathrm{J} = 1.6\\ \\mathrm{J}$\n\nKinetic energy is lost in the collision, so the collision is not elastic."
         }
@@ -1546,20 +1656,26 @@
           "solution": "The acceleration phase lasts\n\n$v_{f} = v_{i} + at_{1}$\n\n$t_{1} = \\frac{v_{f} - v_{i}}{a} = \\frac{5.0\\ \\mathrm{m/s} - 2.0\\ \\mathrm{m/s}}{1.5\\ \\mathrm{m/s}^{2}} = 2.0\\ \\mathrm{s}$\n\nand covers\n\n$x_{1} = v_{i}t_{1} + \\frac{1}{2}at_{1}^{2} = (2.0\\ \\mathrm{m/s})(2.0\\ \\mathrm{s}) + \\frac{1}{2}(1.5\\ \\mathrm{m/s}^{2})(2.0\\ \\mathrm{s})^{2} = 7.0\\ \\mathrm{m}$\n\nThe remaining 8.0 m is covered at the constant 5.0 m/s:\n\n$t_{2} = \\frac{15.0\\ \\mathrm{m} - 7.0\\ \\mathrm{m}}{5.0\\ \\mathrm{m/s}} = 1.6\\ \\mathrm{s}$\n\n$t_{\\mathrm{tot}} = t_{1} + t_{2} = 2.0\\ \\mathrm{s} + 1.6\\ \\mathrm{s} = 3.6\\ \\mathrm{s}$"
         },
         {
+          "label": "b",
+          "prompt": "After the collision, car B moves to the right at a speed of 4.8 m/s.",
+          "answer": "",
+          "solution": ""
+        },
+        {
           "label": "b i",
-          "prompt": "After the collision, car B moves to the right at a speed of 4.8 m/s. Calculate the speed of car A after the collision.",
+          "prompt": "Calculate the speed of car A after the collision.",
           "answer": "$v_{Af} = 1.2\\ \\mathrm{m/s}$",
           "solution": "Momentum is conserved during the collision, with car A travelling at the 5.0 m/s it had reached just before impact:\n\n$m_{A}v_{Ai} = m_{A}v_{Af} + m_{B}v_{Bf}$\n\n$v_{Af} = \\frac{m_{A}v_{Ai} - m_{B}v_{Bf}}{m_{A}} = \\frac{(250\\ \\mathrm{kg})(5.0\\ \\mathrm{m/s}) - (200\\ \\mathrm{kg})(4.8\\ \\mathrm{m/s})}{250\\ \\mathrm{kg}} = 1.2\\ \\mathrm{m/s}$"
         },
         {
           "label": "b ii",
-          "prompt": "Indicate the direction of motion of car A after the collision.",
+          "prompt": "Indicate the direction of motion of car A after the collision.\n\n\\_\\_\\_\\_\\_ To the left    \\_\\_\\_\\_\\_ To the right    \\_\\_\\_\\_\\_ None; car A is at rest.",
           "answer": "To the right.",
           "solution": "The calculated velocity is positive with rightward taken as positive, so after the collision car A is still moving to the right, at 1.2 m/s."
         },
         {
           "label": "c",
-          "prompt": "Is this an elastic collision? Justify your answer.",
+          "prompt": "Is this an elastic collision?\n\n\\_\\_\\_\\_\\_ Yes    \\_\\_\\_\\_\\_ No\n\nJustify your answer.",
           "answer": "No, because $K_{f} < K_{i}$.",
           "solution": "Before the collision the kinetic energy is\n\n$K_{i} = \\frac{1}{2}m_{A}v_{Ai}^{2} = \\frac{1}{2}(250\\ \\mathrm{kg})(5.0\\ \\mathrm{m/s})^{2} = 3125\\ \\mathrm{J}$\n\nand after it\n\n$K_{f} = \\frac{1}{2}(250\\ \\mathrm{kg})(1.2\\ \\mathrm{m/s})^{2} + \\frac{1}{2}(200\\ \\mathrm{kg})(4.8\\ \\mathrm{m/s})^{2} = 180\\ \\mathrm{J} + 2304\\ \\mathrm{J} = 2484\\ \\mathrm{J}$\n\nSince $K_{f} < K_{i}$, kinetic energy is not conserved and the collision is not elastic."
         }
@@ -1603,25 +1719,26 @@
         },
         {
           "label": "c",
-          "prompt": "Two students are discussing the tension in the string at the moment immediately after the collision and state the following.\n\nStudent 1: “The tension in the string immediately after the collision is greater than the weight of the dart-block system because the acceleration is upward at that instant.”\n\nStudent 2: “The tension in the string is equal to the weight of the block-dart system because there is no vertical acceleration immediately after the collision.”\n\nWhich phrase or phrases, if any, are correct about Student 1's statement? If neither phrase is correct, write “none.”",
+          "prompt": "Which underlined phrase or phrases, if any, are correct about student 1's statement? If neither phrase is correct, write “none.”",
           "answer": "Both phrases are correct.",
-          "solution": "Immediately after the collision the system is moving along a circular path, so it has a centripetal acceleration directed toward the support, which at that instant is upward. The net upward force is $T - m_{\\mathrm{tot}}g = m_{\\mathrm{tot}}v^{2}/L$, and since that is positive the tension is greater than the weight."
+          "solution": "Immediately after the collision the system is moving along a circular path, so it has a centripetal acceleration directed toward the support, which at that instant is upward. The net upward force is $T - m_{\\mathrm{tot}}g = m_{\\mathrm{tot}}v^{2}/L$, and since that is positive the tension is greater than the weight.",
+          "pre": "Two students are discussing the tension in the string at the moment immediately after the collision and state the following:\n\nStudent 1: “The tension in the string immediately after the collision is greater than the weight of the dart-block system because the acceleration is upward at that instant.”\n\nStudent 2: “The tension in the string is equal to the weight of the block-dart system because there is no vertical acceleration immediately after the collision.”"
         },
         {
           "label": "d",
-          "prompt": "Which phrase or phrases, if any, are incorrect about Student 1's statement? If neither phrase is incorrect, write “none.”",
+          "prompt": "Which underlined phrase or phrases, if any, are incorrect about student 1's statement? If neither phrase is incorrect, write “none.”",
           "answer": "None.",
           "solution": "Every part of Student 1's statement is right: there is an upward centripetal acceleration at that instant, and the tension must therefore exceed the weight in order to provide it."
         },
         {
           "label": "e",
-          "prompt": "Which phrase or phrases, if any, are correct about Student 2's statement? If neither phrase is correct, write “none.”",
+          "prompt": "Which underlined phrase or phrases, if any, are correct about student 2's statement? If neither phrase is correct, write “none.”",
           "answer": "None.",
           "solution": "Neither phrase is right. Immediately after the collision the system is moving on a circular path, so it does have a vertical acceleration even though its vertical velocity is momentarily zero, and the tension is therefore not equal to the weight."
         },
         {
           "label": "f",
-          "prompt": "Which phrase or phrases, if any, are incorrect about Student 2's statement? If neither phrase is incorrect, write “none.”",
+          "prompt": "Which underlined phrase or phrases, if any, are incorrect about student 2's statement? If neither phrase is incorrect, write “none.”",
           "answer": "Both phrases are incorrect.",
           "solution": "The tension is larger than the weight, because the net upward force must supply the centripetal force $m_{\\mathrm{tot}}v^{2}/L$. And the system does have a vertical acceleration at that instant: the centripetal acceleration, directed toward the support."
         },
@@ -1639,9 +1756,10 @@
         },
         {
           "label": "i",
-          "prompt": "\\includegraphics[width=0.73\\linewidth]{media/ap1_u4_40_pq26b.png}\n\nAfter the collision, the dart-block system is then allowed to swing freely, and the students produce the graph shown above at left, labeled Group 1, of the vertical position of the center of mass of the dart-block system as a function of time. A second group of students makes a single change to the setup and then repeats the experiment. Their graph, labeled Group 2, of the vertical position of the center of mass of the dart-block system as a function of time is shown above at right.\n\nIndicate the single difference in either the dart speed or the string length between group 1's setup and group 2's setup that could lead to the difference between the two graphs. Justify your answer.",
+          "prompt": "Indicate the single difference in either the dart speed or the string length between group 1's setup and group 2's setup that could lead to the difference between the two graphs. Justify your answer.",
           "answer": "Group 2 launched the dart at a smaller speed; the string length is the same.",
-          "solution": "The two graphs have the same period, and the period of a pendulum depends only on the string length, so the string was not changed. Group 2's amplitude is smaller, so the system rose less; a dart launched more slowly carries less momentum, giving the system a smaller speed after the collision and a smaller rise."
+          "solution": "The two graphs have the same period, and the period of a pendulum depends only on the string length, so the string was not changed. Group 2's amplitude is smaller, so the system rose less; a dart launched more slowly carries less momentum, giving the system a smaller speed after the collision and a smaller rise.",
+          "pre": "After the collision, the dart-block system is then allowed to swing freely, and the students produce the graph shown below at left, labeled Group 1, of the vertical position of the center of mass of the dart-block system as a function of time. A second group of students makes a single change to the setup and then repeats the experiment. Their graph, labeled Group 2, of the vertical position of the center of mass of the dart-block system as a function of time is shown below at right.\n\n\\includegraphics[width=0.73\\linewidth]{media/ap1_u4_40_pq26b.png}"
         }
       ],
       "fixed_figure_widths": [
@@ -1676,22 +1794,23 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "Derive an equation for the height $h$ in terms of $m$, $R$, $v_{\\mathrm{top}}$, and $g$, as appropriate.",
           "answer": "$h = 2R + \\frac{v_{\\mathrm{top}}^{2}}{2g}$",
           "solution": "The blocks have equal mass and the collision is elastic, so block A stops and block B leaves with block A's original speed $v_{1}$. Energy is conserved from the bottom of the loop up to the top of the loop:\n\n$\\frac{1}{2}mv_{1}^{2} = 2mgR + \\frac{1}{2}mv_{\\mathrm{top}}^{2}$\n\n$\\frac{v_{1}^{2}}{2g} = 2R + \\frac{v_{\\mathrm{top}}^{2}}{2g}$\n\nBlock B finally comes to rest at height $h$, where all of its kinetic energy at the bottom of the track has become potential energy, $\\frac{1}{2}mv_{1}^{2} = mgh$, so\n\n$h = \\frac{v_{1}^{2}}{2g} = 2R + \\frac{v_{\\mathrm{top}}^{2}}{2g}$"
         },
         {
-          "label": "b",
-          "prompt": "Suppose that the speed $v_{1}$ of block A is doubled. Will the final height of block B be greater than, less than, or equal to $2h$? Briefly explain how you arrived at your answer.",
+          "label": "b.",
+          "prompt": "Suppose that the speed $v_{1}$ of block A is doubled. Will the final height of block B be greater than, less than, or equal to $2h$?\n\n\\_\\_\\_\\_\\_ Greater than $2h$    \\_\\_\\_\\_\\_ Less than $2h$    \\_\\_\\_\\_\\_ Equal to $2h$\n\nBriefly explain how you arrived at your answer.",
           "answer": "Greater than $2h$.",
           "solution": "The height block B reaches depends on the square of its speed at the bottom, $h = v_{1}^{2}/(2g)$. Doubling $v_{1}$ therefore quadruples the height, and four times $h$ is more than twice $h$, so the new height is greater than $2h$."
         },
         {
-          "label": "c",
-          "prompt": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u4_40_pq27b.png}\n\nBlocks A and B (both of mass $m$) are moved to a different frictionless track, as shown above. Let $v_{A}$ be the minimum initial speed for block A that allows block B to make it over the hump in the track. Block A is then replaced with a larger block, block C, which has mass $2m$, as shown below.\n\n\\includegraphics[width=0.75\\linewidth]{media/ap1_u4_40_pq27c.png}\n\nBlock C makes a completely inelastic collision with block B so that both blocks stick together and travel along the track. What is the minimum initial speed $v_{C}$ that block C must have so that the two-block system makes it over the hump? Express your answer in terms of $v_{A}$.",
+          "label": "c.",
+          "prompt": "Blocks A and B (both of mass $m$) are moved to a different frictionless track, as shown above. Let $v_{A}$ be the minimum initial speed for block A that allows block B to make it over the hump in the track. Block A is then replaced with a larger block, block C, which has mass $2m$, as shown below.\n\n\\includegraphics[width=0.75\\linewidth]{media/ap1_u4_40_pq27c.png}\n\nBlock C makes a completely inelastic collision with block B so that both blocks stick together and travel along the track. What is the minimum initial speed $v_{C}$ that block C must have so that the two-block system makes it over the hump? Express your answer in terms of $v_{A}$.",
           "answer": "$v_{C} = \\frac{3}{2}v_{A}$",
-          "solution": "With equal masses the elastic collision transfers all of block A's speed to block B, so block B leaves at $v_{A}$ and that is the speed needed to clear the hump. In the second situation the collision between block C and block B is completely inelastic:\n\n$2mv_{C} = (2m + m)v_{BC}$\n\n$v_{BC} = \\frac{2}{3}v_{C}$\n\nThe stuck-together pair must leave with the same speed $v_{A}$ that block B needed, so\n\n$\\frac{2}{3}v_{C} = v_{A}$\n\n$v_{C} = \\frac{3}{2}v_{A}$"
+          "solution": "With equal masses the elastic collision transfers all of block A's speed to block B, so block B leaves at $v_{A}$ and that is the speed needed to clear the hump. In the second situation the collision between block C and block B is completely inelastic:\n\n$2mv_{C} = (2m + m)v_{BC}$\n\n$v_{BC} = \\frac{2}{3}v_{C}$\n\nThe stuck-together pair must leave with the same speed $v_{A}$ that block B needed, so\n\n$\\frac{2}{3}v_{C} = v_{A}$\n\n$v_{C} = \\frac{3}{2}v_{A}$",
+          "pre": "\\includegraphics[width=0.85\\linewidth]{media/ap1_u4_40_pq27b.png}"
         }
       ],
       "fixed_figure_widths": [
@@ -1727,31 +1846,32 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "Calculate the magnitude and direction of the velocity of the 2.0 kg cart after the collision.",
           "answer": "0.5 m/s to the right",
           "solution": "The impulse on the cart is the area under the force-versus-time graph:\n\n$\\Delta p = 2\\left(\\frac{1}{2}\\right)(0.50 \\times 10^{-3}\\ \\mathrm{s})(10 \\times 10^{3}\\ \\mathrm{N}) = 5.0\\ \\mathrm{N\\cdot s}$\n\nThat impulse acts on the 2.0 kg cart against its motion, so its momentum drops from $(2.0\\ \\mathrm{kg})(3.0\\ \\mathrm{m/s}) = 6.0\\ \\mathrm{N\\cdot s}$ to $6.0\\ \\mathrm{N\\cdot s} - 5.0\\ \\mathrm{N\\cdot s} = 1.0\\ \\mathrm{N\\cdot s}$:\n\n$v = \\frac{1.0\\ \\mathrm{N\\cdot s}}{2.0\\ \\mathrm{kg}} = 0.5\\ \\mathrm{m/s}$\n\nThe positive sign means it is still moving to the right."
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "Calculate the mass $m$ of the second cart.",
           "answer": "$m = 3.1\\ \\mathrm{kg}$",
           "solution": "The momentum of the two-cart system is conserved through the collision. The 2.0 kg cart brought $6.0\\ \\mathrm{N\\cdot s}$ in and leaves with $1.0\\ \\mathrm{N\\cdot s}$, so the second cart carries the rest:\n\n$6.0\\ \\mathrm{N\\cdot s} = 1.0\\ \\mathrm{N\\cdot s} + m(1.6\\ \\mathrm{m/s})$\n\n$m = \\frac{5.0\\ \\mathrm{N\\cdot s}}{1.6\\ \\mathrm{m/s}} = 3.1\\ \\mathrm{kg}$"
         },
         {
-          "label": "c",
-          "prompt": "\\includegraphics[width=0.72\\linewidth]{media/ap1_u4_40_pq28c.png}\n\nAfter the collision, the second cart eventually experiences a ramp, which it traverses with no frictional losses. The graph below shows the speed $v$ of the second cart as a function of time $t$ for the next 5.0 s, where $t = 0$ is now the instant at which the carts separate.\n\nCalculate the acceleration of the cart at $t = 3.0\\ \\mathrm{s}$.",
+          "label": "c.",
+          "prompt": "Calculate the acceleration of the cart at $t = 3.0\\ \\mathrm{s}$.",
           "answer": "$a = -0.73\\ \\mathrm{m/s}^{2}$",
-          "solution": "At $t = 3.0\\ \\mathrm{s}$ the cart is on the sloping part of the speed graph, and the acceleration is the slope there:\n\n$a = \\frac{(0.5 - 1.6)\\ \\mathrm{m/s}}{(3.5 - 2.0)\\ \\mathrm{s}} = -0.73\\ \\mathrm{m/s}^{2}$\n\nThe negative sign means the speed is decreasing at 0.73 m/s²."
+          "solution": "At $t = 3.0\\ \\mathrm{s}$ the cart is on the sloping part of the speed graph, and the acceleration is the slope there:\n\n$a = \\frac{(0.5 - 1.6)\\ \\mathrm{m/s}}{(3.5 - 2.0)\\ \\mathrm{s}} = -0.73\\ \\mathrm{m/s}^{2}$\n\nThe negative sign means the speed is decreasing at 0.73 m/s².",
+          "pre": "After the collision, the second cart eventually experiences a ramp, which it traverses with no frictional losses. The graph below shows the speed $v$ of the second cart as a function of time $t$ for the next 5.0 s, where $t = 0$ is now the instant at which the carts separate.\n\n\\includegraphics[width=0.72\\linewidth]{media/ap1_u4_40_pq28c.png}"
         },
         {
-          "label": "d",
+          "label": "d.",
           "prompt": "Calculate the distance traveled by the second cart during the 5.0 s interval after the collision ($0\\ \\mathrm{s} < t < 5.0\\ \\mathrm{s}$).",
           "answer": "$d_{\\mathrm{tot}} = 5.5\\ \\mathrm{m}$",
           "solution": "The distance is the area under the speed graph, taken segment by segment:\n\n$d_{1} = (1.6\\ \\mathrm{m/s})(2.0\\ \\mathrm{s}) = 3.2\\ \\mathrm{m}$\n\n$d_{2} = \\frac{1.6\\ \\mathrm{m/s} + 0.5\\ \\mathrm{m/s}}{2}(1.5\\ \\mathrm{s}) = 1.6\\ \\mathrm{m}$\n\n$d_{3} = (0.5\\ \\mathrm{m/s})(1.5\\ \\mathrm{s}) = 0.75\\ \\mathrm{m}$\n\n$d_{\\mathrm{tot}} = 3.2\\ \\mathrm{m} + 1.6\\ \\mathrm{m} + 0.75\\ \\mathrm{m} = 5.5\\ \\mathrm{m}$"
         },
         {
-          "label": "e",
+          "label": "e.",
           "prompt": "State whether the ramp goes up or down and calculate the maximum elevation (above or below the initial height) reached by the second cart on the ramp during the 5.0 s interval after the collision.",
           "answer": "The ramp goes up; $h = 0.12\\ \\mathrm{m}$",
           "solution": "The acceleration is negative while the cart keeps moving forward, so the force on it opposes its motion. The only force acting is gravity, so the cart must be climbing a ramp. Comparing the cart at its fastest, 1.6 m/s, with the cart at its highest point, where its speed is 0.5 m/s:\n\n$mgh = \\frac{1}{2}m(v_{i}^{2} - v_{f}^{2})$\n\n$h = \\frac{(1.6\\ \\mathrm{m/s})^{2} - (0.5\\ \\mathrm{m/s})^{2}}{2(10\\ \\mathrm{m/s}^{2})} = 0.12\\ \\mathrm{m}$"
@@ -1780,20 +1900,26 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
-          "prompt": "Indicate whether the carts remain at rest, move to the left, or move to the right after the collision. Explain how you arrived at your answer.",
+          "label": "a.",
+          "prompt": "Indicate whether the carts remain at rest, move to the left, or move to the right after the collision.\n\n\\_\\_\\_\\_\\_ Remain at rest    \\_\\_\\_\\_\\_ Move to the left    \\_\\_\\_\\_\\_ Move to the right\n\nExplain how you arrived at your answer.",
           "answer": "They move to the left.",
           "solution": "Each cart converts its potential energy into kinetic energy as it rolls down:\n\n$Mg(2H) = \\frac{1}{2}Mv_{A}^{2}$ so $v_{A} = 2\\sqrt{gH}$\n\n$2Mg(H) = \\frac{1}{2}(2M)v_{B}^{2}$ so $v_{B} = \\sqrt{2gH}$\n\nJust before the collision cart A carries momentum $M(2\\sqrt{gH}) = 2M\\sqrt{gH}$ to the right, while cart B carries $2M(\\sqrt{2gH}) = 2.8M\\sqrt{gH}$ to the left. The leftward momentum is larger, so the stuck-together carts move to the left. The ramp angles do not matter because the heights alone fix the speeds."
         },
         {
-          "label": "b i",
-          "prompt": "Consider the time interval from when the two carts are released until just after they collide. For the system consisting of the two carts and Earth, indicate whether the total mechanical energy increases, decreases, or remains the same. Justify your answer.",
+          "label": "b.",
+          "prompt": "Consider the time interval from when the two carts are released until just after they collide.",
+          "answer": "",
+          "solution": ""
+        },
+        {
+          "label": "b. i",
+          "prompt": "For the system consisting of the two carts and Earth, indicate whether the total mechanical energy increases, decreases, or remains the same.\n\n\\_\\_\\_\\_\\_ Increases    \\_\\_\\_\\_\\_ Decreases    \\_\\_\\_\\_\\_ Remains the same\n\nJustify your answer.",
           "answer": "Decreases.",
           "solution": "While the carts roll down, potential energy becomes kinetic energy with nothing lost, so the mechanical energy of the carts-Earth system is unchanged up to the collision. In the collision the carts stick together and some kinetic energy becomes internal energy, so the total mechanical energy of the carts-Earth system after the collision is smaller."
         },
         {
-          "label": "b ii",
-          "prompt": "For the system consisting of only the two carts, indicate whether the total mechanical energy increases, decreases, or remains the same. Justify your answer.",
+          "label": "b. ii",
+          "prompt": "For the system consisting of only the two carts, indicate whether the total mechanical energy increases, decreases, or remains the same.\n\n\\_\\_\\_\\_\\_ Increases    \\_\\_\\_\\_\\_ Decreases    \\_\\_\\_\\_\\_ Remains the same\n\nJustify your answer.",
           "answer": "Increases.",
           "solution": "For the system of the two carts alone there is no potential energy. When the carts are released they are at rest, so the system's mechanical energy is zero; after the collision the stuck-together carts are moving, so its kinetic energy, and therefore its mechanical energy, is positive. It increases because the gravitational force of Earth does positive work on the carts."
         }

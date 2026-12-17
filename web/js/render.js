@@ -244,23 +244,88 @@ export function mergedStemHtml(q) {
     + `${stemTableFor(q.group_stem_table, "after")}`;
 }
 
+/** Part-label shape as the source prints it: (a), i., 1. or Part A. */
+export function frqPartKind(label) {
+  const lab = (label || "").trim();
+  if (/^Part\s+[A-Z]$/.test(lab)) return { kind: "part", display: lab };
+  let m = /^Part\s+([A-Z])\s+([ivx]+)$/.exec(lab);
+  if (m) return { kind: "sub", display: m[2] };
+  if (/^[a-z]\.$/.test(lab)) return { kind: "letterdot", display: lab };
+  m = /^([a-z])\.\s+([ivx]+)$/.exec(lab);
+  if (m) return { kind: "sub", display: m[2] };
+  m = /^([a-z])\s+([ivx]+)$/.exec(lab);
+  if (m) return { kind: "sub", display: m[2] };
+  if (/^[0-9]+$/.test(lab)) return { kind: "num", display: lab };
+  return { kind: "letter", display: `(${lab})` };
+}
+
+/** Label as it reads in the answer/solution block: (a), (c)(i), Part A. */
+export function frqLabelText(label) {
+  const { kind, display } = frqPartKind(label);
+  if (kind === "part") return display;
+  if (kind === "sub") {
+    const tokens = (label || "").trim().split(/\s+/);
+    if (tokens[0] === "Part") return `Part ${tokens[1]}(${display})`;
+    return `(${tokens[0].replace(/\.$/, "")})(${display})`;
+  }
+  if (kind === "num") return `(${display})`;
+  return display;
+}
+
+/** Prompt text with every [[TABLE]] replaced by the part-level table. */
+function frqTextWithTable(raw, spec) {
+  const text = (raw || "").trim();
+  if (!text) return "";
+  if (!text.includes("[[TABLE]]")) return renderLatex(text);
+  const chunks = text.split("[[TABLE]]");
+  let html = "";
+  chunks.forEach((chunk, i) => {
+    const piece = chunk.trim();
+    if (piece) html += `<div class="frq-chunk">${renderLatex(piece)}</div>`;
+    if (i < chunks.length - 1 && spec) html += renderStemTable(spec);
+  });
+  return html;
+}
+
 /** Free-response parts: their prompts, and optionally their answers/solutions. */
 export function frqPartsHtml(q, opts = {}) {
   const parts = (q && q.frq_parts) || [];
   if (!parts.length) return "";
-  const prompts = parts.map(part =>
-    `<div class="frq-part"><strong>(${escapeHtml(part.label || "")})</strong> ${renderLatex(part.prompt || "")}</div>`
-  ).join("");
+  const prompts = parts.map(part => {
+    const { kind, display } = frqPartKind(part.label || "");
+    const preRaw = (part.pre || "").trim();
+    const promptRaw = (part.prompt || "").trim();
+    const pre = frqTextWithTable(preRaw, part.table);
+    let prompt = frqTextWithTable(promptRaw, part.table);
+    if (part.table && !preRaw.includes("[[TABLE]]") && !promptRaw.includes("[[TABLE]]")) {
+      prompt += renderStemTable(part.table);
+    }
+    let inner;
+    if (kind === "part") {
+      inner = `<div class="frq-part-head"><strong>${escapeHtml(display)}</strong></div>`
+        + `<div class="frq-part-body">${prompt}</div>`;
+    } else if (kind === "sub") {
+      inner = `<span class="frq-label frq-sub-label">${escapeHtml(display)}.</span> ${prompt}`;
+    } else if (kind === "num") {
+      inner = `<span class="frq-label">${escapeHtml(display)}.</span> ${prompt}`;
+    } else if (kind === "letterdot") {
+      inner = `<span class="frq-label">${escapeHtml(display)}</span> ${prompt}`;
+    } else {
+      inner = `<span class="frq-label">${escapeHtml(display)}</span> ${prompt}`;
+    }
+    const preHtml = pre ? `<div class="frq-pre">${pre}</div>` : "";
+    return `${preHtml}<div class="frq-part frq-part-${kind}">${inner}</div>`;
+  }).join("");
   let answers = "";
   if (opts.answers) {
     const bits = parts.filter(part => (part.answer || "").trim())
-      .map(part => `(${escapeHtml(part.label || "")}) ${renderLatex(part.answer)}`).join(" ");
+      .map(part => `${escapeHtml(frqLabelText(part.label || ""))} ${renderLatex(part.answer)}`).join(" ");
     if (bits) answers = `<div class="answer-box"><strong>Answer:</strong> ${bits}</div>`;
   }
   let solutions = "";
   if (opts.solutions) {
     const bits = parts.filter(part => (part.solution || "").trim())
-      .map(part => `<div class="frq-part-sol"><strong>(${escapeHtml(part.label || "")})</strong> ${renderLatex(part.solution)}</div>`)
+      .map(part => `<div class="frq-part-sol"><span class="frq-label">${escapeHtml(frqLabelText(part.label || ""))}</span> ${renderLatex(part.solution)}</div>`)
       .join("");
     if (bits) solutions = `<div class="solution-box"><strong>Solution.</strong> ${bits}</div>`;
   }

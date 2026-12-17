@@ -27,53 +27,53 @@
         }
       ],
       "answer": "",
-      "solution": "Part (a). The cart is at rest where the velocity graph crosses the time axis, at $t = 4\\ \\mathrm{s}$ and $t = 18\\ \\mathrm{s}$.\n\nPart (b). Speed is the magnitude of the velocity, so it increases whenever the graph moves away from zero: from $t = 4\\ \\mathrm{s}$ to $t = 9\\ \\mathrm{s}$, where the velocity becomes more negative, and from $t = 18\\ \\mathrm{s}$ to $t = 20\\ \\mathrm{s}$, where it becomes more positive. Between $t = 9\\ \\mathrm{s}$ and $t = 18\\ \\mathrm{s}$ the speed decreases.\n\nPart (c). The change in position is the area under the velocity graph:\n\n$\\Delta x = \\frac{1}{2}(4\\ \\mathrm{s})(0.8\\ \\mathrm{m/s}) + \\frac{1}{2}(5\\ \\mathrm{s})(-1.0\\ \\mathrm{m/s}) = -0.9\\ \\mathrm{m}$\n\nAdding the initial position, $x = x_{0} + \\Delta x = 2.0\\ \\mathrm{m} - 0.9\\ \\mathrm{m} = 1.1\\ \\mathrm{m}$.\n\nPart (d). The acceleration is the slope of the velocity graph. While the velocity is constant the acceleration is zero, which is the case from $t = 12\\ \\mathrm{s}$ to $17\\ \\mathrm{s}$ and from $t = 20\\ \\mathrm{s}$ to $25\\ \\mathrm{s}$. The slope is $(0 - 0.8)/9 = -0.20\\ \\mathrm{m/s}^{2}$ from $0$ to $9\\ \\mathrm{s}$, $(-0.4 + 1.0)/3 = +0.20\\ \\mathrm{m/s}^{2}$ from $9\\ \\mathrm{s}$ to $12\\ \\mathrm{s}$, and $(0.8 + 0.4)/3 = +0.40\\ \\mathrm{m/s}^{2}$ from $17\\ \\mathrm{s}$ to $20\\ \\mathrm{s}$.\n\nPart (e i). The cart leaves the track horizontally, so the vertical motion is free fall from rest:\n\n$y = \\frac{1}{2}gt^{2}$\n\n$t = \\sqrt{\\frac{2y}{g}} = \\sqrt{\\frac{2(0.40\\ \\mathrm{m})}{10\\ \\mathrm{m/s}^{2}}} = 0.28\\ \\mathrm{s}$, or 0.29 s with $g = 9.8\\ \\mathrm{m/s}^{2}$.\n\nPart (e ii). The horizontal velocity stays at the constant value read from the graph, $v_{x} = 0.8\\ \\mathrm{m/s}$, so\n\n$x = v_{x}t = (0.8\\ \\mathrm{m/s})(0.28\\ \\mathrm{s}) = 0.22\\ \\mathrm{m}$, or 0.23 m with $g = 9.8\\ \\mathrm{m/s}^{2}$.\n\nPart (e iii). Conservation of energy from the track to the floor:\n\n$K_{\\mathrm{bottom}} = K_{\\mathrm{top}} + U_{\\mathrm{top}} = \\frac{1}{2}mv_{x}^{2} + mgy$\n\n$K_{\\mathrm{bottom}} = \\frac{1}{2}(0.50\\ \\mathrm{kg})(0.8\\ \\mathrm{m/s})^{2} + (0.50\\ \\mathrm{kg})(10\\ \\mathrm{m/s}^{2})(0.40\\ \\mathrm{m}) = 2.2\\ \\mathrm{J}$\n\nThe alternative is to find the vertical velocity at the floor, $v_{y} = gt = (10\\ \\mathrm{m/s}^{2})(0.28\\ \\mathrm{s}) = 2.8\\ \\mathrm{m/s}$, then $v = \\sqrt{v_{x}^{2} + v_{y}^{2}} = 2.9\\ \\mathrm{m/s}$ and $K = \\frac{1}{2}mv^{2} = 2.2\\ \\mathrm{J}$.",
+      "solution": "Part (a.). The cart is at rest where the velocity graph crosses the time axis, at $t = 4\\ \\mathrm{s}$ and $t = 18\\ \\mathrm{s}$.\n\nPart (b.). Speed is the magnitude of the velocity, so it increases whenever the graph moves away from zero: from $t = 4\\ \\mathrm{s}$ to $t = 9\\ \\mathrm{s}$, where the velocity becomes more negative, and from $t = 18\\ \\mathrm{s}$ to $t = 20\\ \\mathrm{s}$, where it becomes more positive. Between $t = 9\\ \\mathrm{s}$ and $t = 18\\ \\mathrm{s}$ the speed decreases.\n\nPart (c.). The change in position is the area under the velocity graph:\n\n$\\Delta x = \\frac{1}{2}(4\\ \\mathrm{s})(0.8\\ \\mathrm{m/s}) + \\frac{1}{2}(5\\ \\mathrm{s})(-1.0\\ \\mathrm{m/s}) = -0.9\\ \\mathrm{m}$\n\nAdding the initial position, $x = x_{0} + \\Delta x = 2.0\\ \\mathrm{m} - 0.9\\ \\mathrm{m} = 1.1\\ \\mathrm{m}$.\n\nPart (d.). The acceleration is the slope of the velocity graph. While the velocity is constant the acceleration is zero, which is the case from $t = 12\\ \\mathrm{s}$ to $17\\ \\mathrm{s}$ and from $t = 20\\ \\mathrm{s}$ to $25\\ \\mathrm{s}$. The slope is $(0 - 0.8)/9 = -0.20\\ \\mathrm{m/s}^{2}$ from $0$ to $9\\ \\mathrm{s}$, $(-0.4 + 1.0)/3 = +0.20\\ \\mathrm{m/s}^{2}$ from $9\\ \\mathrm{s}$ to $12\\ \\mathrm{s}$, and $(0.8 + 0.4)/3 = +0.40\\ \\mathrm{m/s}^{2}$ from $17\\ \\mathrm{s}$ to $20\\ \\mathrm{s}$.\n\nPart (e. i). The cart leaves the track horizontally, so the vertical motion is free fall from rest:\n\n$y = \\frac{1}{2}gt^{2}$\n\n$t = \\sqrt{\\frac{2y}{g}} = \\sqrt{\\frac{2(0.40\\ \\mathrm{m})}{10\\ \\mathrm{m/s}^{2}}} = 0.28\\ \\mathrm{s}$, or 0.29 s with $g = 9.8\\ \\mathrm{m/s}^{2}$.\n\nPart (e. ii). The horizontal velocity stays at the constant value read from the graph, $v_{x} = 0.8\\ \\mathrm{m/s}$, so\n\n$x = v_{x}t = (0.8\\ \\mathrm{m/s})(0.28\\ \\mathrm{s}) = 0.22\\ \\mathrm{m}$, or 0.23 m with $g = 9.8\\ \\mathrm{m/s}^{2}$.\n\nPart (e. iii). Conservation of energy from the track to the floor:\n\n$K_{\\mathrm{bottom}} = K_{\\mathrm{top}} + U_{\\mathrm{top}} = \\frac{1}{2}mv_{x}^{2} + mgy$\n\n$K_{\\mathrm{bottom}} = \\frac{1}{2}(0.50\\ \\mathrm{kg})(0.8\\ \\mathrm{m/s})^{2} + (0.50\\ \\mathrm{kg})(10\\ \\mathrm{m/s}^{2})(0.40\\ \\mathrm{m}) = 2.2\\ \\mathrm{J}$\n\nThe alternative is to find the vertical velocity at the floor, $v_{y} = gt = (10\\ \\mathrm{m/s}^{2})(0.28\\ \\mathrm{s}) = 2.8\\ \\mathrm{m/s}$, then $v = \\sqrt{v_{x}^{2} + v_{y}^{2}} = 2.9\\ \\mathrm{m/s}$ and $K = \\frac{1}{2}mv^{2} = 2.2\\ \\mathrm{J}$.",
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "Indicate every time $t$ for which the cart is at rest.",
           "answer": "$t = 4\\ \\mathrm{s}$ and $t = 18\\ \\mathrm{s}$",
           "solution": "The cart is at rest where the velocity graph crosses the time axis, at $t = 4\\ \\mathrm{s}$ and $t = 18\\ \\mathrm{s}$."
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "Indicate every time interval for which the speed (magnitude of velocity) of the cart is increasing.",
           "answer": "$4\\ \\mathrm{s} < t < 9\\ \\mathrm{s}$ and $18\\ \\mathrm{s} < t < 20\\ \\mathrm{s}$",
           "solution": "Speed is the magnitude of the velocity, so it increases whenever the graph moves away from zero: from $t = 4\\ \\mathrm{s}$ to $t = 9\\ \\mathrm{s}$, where the velocity becomes more negative, and from $t = 18\\ \\mathrm{s}$ to $t = 20\\ \\mathrm{s}$, where it becomes more positive. Between $t = 9\\ \\mathrm{s}$ and $t = 18\\ \\mathrm{s}$ the speed decreases."
         },
         {
-          "label": "c",
+          "label": "c.",
           "prompt": "Determine the horizontal position $x$ of the cart at $t = 9.0\\ \\mathrm{s}$ if the cart is located at $x = 2.0\\ \\mathrm{m}$ at $t = 0$.",
           "answer": "$x = 1.1\\ \\mathrm{m}$",
           "solution": "The change in position is the area under the velocity graph:\n\n$\\Delta x = \\frac{1}{2}(4\\ \\mathrm{s})(0.8\\ \\mathrm{m/s}) + \\frac{1}{2}(5\\ \\mathrm{s})(-1.0\\ \\mathrm{m/s}) = -0.9\\ \\mathrm{m}$\n\nAdding the initial position, $x = x_{0} + \\Delta x = 2.0\\ \\mathrm{m} - 0.9\\ \\mathrm{m} = 1.1\\ \\mathrm{m}$."
         },
         {
-          "label": "d",
+          "label": "d.",
           "prompt": "On the axes below, sketch the acceleration $a$ versus time $t$ graph for the motion of the cart from $t = 0$ to $t = 25\\ \\mathrm{s}$.\n\n\\includegraphics[width=0.95\\linewidth]{media/ap1_u1_10_pq1b.png}",
           "answer": "$a = -0.20\\ \\mathrm{m/s}^{2}$ from $0$ to $9\\ \\mathrm{s}$, $+0.20\\ \\mathrm{m/s}^{2}$ from $9\\ \\mathrm{s}$ to $12\\ \\mathrm{s}$, $0$ from $12\\ \\mathrm{s}$ to $17\\ \\mathrm{s}$, $+0.40\\ \\mathrm{m/s}^{2}$ from $17\\ \\mathrm{s}$ to $20\\ \\mathrm{s}$, and $0$ from $20\\ \\mathrm{s}$ to $25\\ \\mathrm{s}$",
           "solution": "The acceleration is the slope of the velocity graph. While the velocity is constant the acceleration is zero, which is the case from $t = 12\\ \\mathrm{s}$ to $17\\ \\mathrm{s}$ and from $t = 20\\ \\mathrm{s}$ to $25\\ \\mathrm{s}$. The slope is $(0 - 0.8)/9 = -0.20\\ \\mathrm{m/s}^{2}$ from $0$ to $9\\ \\mathrm{s}$, $(-0.4 + 1.0)/3 = +0.20\\ \\mathrm{m/s}^{2}$ from $9\\ \\mathrm{s}$ to $12\\ \\mathrm{s}$, and $(0.8 + 0.4)/3 = +0.40\\ \\mathrm{m/s}^{2}$ from $17\\ \\mathrm{s}$ to $20\\ \\mathrm{s}$."
         },
         {
-          "label": "e",
+          "label": "e.",
           "prompt": "From $t = 25\\ \\mathrm{s}$ until the cart reaches the end of the track, the cart continues with constant horizontal velocity. The cart leaves the end of the track and hits the floor, which is $0.40\\ \\mathrm{m}$ below the track. Neglecting air resistance, determine each of the following.",
           "answer": "",
           "solution": ""
         },
         {
-          "label": "e i",
+          "label": "e. i",
           "prompt": "The time from when the cart leaves the track until it first hits the floor",
           "answer": "$t = 0.28\\ \\mathrm{s}$, or 0.29 s using $g = 9.8\\ \\mathrm{m/s}^{2}$",
           "solution": "The cart leaves the track horizontally, so the vertical motion is free fall from rest:\n\n$y = \\frac{1}{2}gt^{2}$\n\n$t = \\sqrt{\\frac{2y}{g}} = \\sqrt{\\frac{2(0.40\\ \\mathrm{m})}{10\\ \\mathrm{m/s}^{2}}} = 0.28\\ \\mathrm{s}$, or 0.29 s with $g = 9.8\\ \\mathrm{m/s}^{2}$."
         },
         {
-          "label": "e ii",
+          "label": "e. ii",
           "prompt": "The horizontal distance from the end of the track to the point at which the cart first hits the floor",
           "answer": "$x = 0.22\\ \\mathrm{m}$, or 0.23 m using $g = 9.8\\ \\mathrm{m/s}^{2}$",
           "solution": "The horizontal velocity stays at the constant value read from the graph, $v_{x} = 0.8\\ \\mathrm{m/s}$, so\n\n$x = v_{x}t = (0.8\\ \\mathrm{m/s})(0.28\\ \\mathrm{s}) = 0.22\\ \\mathrm{m}$, or 0.23 m with $g = 9.8\\ \\mathrm{m/s}^{2}$."
         },
         {
-          "label": "e iii",
+          "label": "e. iii",
           "prompt": "The kinetic energy of the cart immediately before it hits the floor",
           "answer": "$K = 2.2\\ \\mathrm{J}$, or 2.1 J using $g = 9.8\\ \\mathrm{m/s}^{2}$",
           "solution": "Conservation of energy from the track to the floor:\n\n$K_{\\mathrm{bottom}} = K_{\\mathrm{top}} + U_{\\mathrm{top}} = \\frac{1}{2}mv_{x}^{2} + mgy$\n\n$K_{\\mathrm{bottom}} = \\frac{1}{2}(0.50\\ \\mathrm{kg})(0.8\\ \\mathrm{m/s})^{2} + (0.50\\ \\mathrm{kg})(10\\ \\mathrm{m/s}^{2})(0.40\\ \\mathrm{m}) = 2.2\\ \\mathrm{J}$\n\nThe alternative is to find the vertical velocity at the floor, $v_{y} = gt = (10\\ \\mathrm{m/s}^{2})(0.28\\ \\mathrm{s}) = 2.8\\ \\mathrm{m/s}$, then $v = \\sqrt{v_{x}^{2} + v_{y}^{2}} = 2.9\\ \\mathrm{m/s}$ and $K = \\frac{1}{2}mv^{2} = 2.2\\ \\mathrm{J}$."
@@ -88,7 +88,7 @@
       "number": 2,
       "page": 9,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=0.72\\linewidth]{media/ap1_u1_10_pq2.png}\n\nA student wishing to determine experimentally the acceleration $g$ due to gravity has an apparatus that holds a small steel sphere above a recording plate, as shown above. When the sphere is released, a timer automatically begins recording the time of fall. The timer automatically stops when the sphere strikes the recording plate. The student measures the time of fall for different values of the distance $D$ shown above and records the data in the table below. These data points are also plotted on the graph.\n\n\\includegraphics[width=1.00\\linewidth]{media/ap1_u1_10_pq2b.png}",
+      "stem": "\\includegraphics[width=0.72\\linewidth]{media/ap1_u1_10_pq2.png}\n\nA student wishing to determine experimentally the acceleration $g$ due to gravity has an apparatus that holds a small steel sphere above a recording plate, as shown above. When the sphere is released, a timer automatically begins recording the time of fall. The timer automatically stops when the sphere strikes the recording plate. The student measures the time of fall for different values of the distance $D$ shown above and records the data in the table below. These data points are also plotted on the graph.",
       "images": [
         {
           "file": "ap1_u1_10_pq2.png",
@@ -98,7 +98,7 @@
         {
           "file": "ap1_u1_10_pq2b.png",
           "rel": "media/ap1_u1_10_pq2b.png",
-          "width": 1.0
+          "width": 0.95
         },
         {
           "file": "ap1_u1_10_pq2c.png",
@@ -112,12 +112,35 @@
       "frq_parts": [
         {
           "label": "a",
+          "pre": "[[TABLE]]\n\n\\includegraphics[width=0.95\\linewidth]{media/ap1_u1_10_pq2b.png}",
           "prompt": "On the grid above, sketch the smooth curve that best represents the student's data.",
+          "table": {
+            "headers": [],
+            "rows": [
+              [
+                "Distance of Fall (m)",
+                "0.10",
+                "0.50",
+                "1.00",
+                "1.70",
+                "2.00"
+              ],
+              [
+                "Time of Fall (s)",
+                "0.14",
+                "0.32",
+                "0.46",
+                "0.59",
+                "0.63"
+              ]
+            ]
+          },
           "answer": "A smooth, nonlinear curve that is concave up and passes close to every data point",
           "solution": "The distance grows faster than the time, so the curve through the points is not a straight line: it is concave up and stays close to all five data points."
         },
         {
           "label": "b",
+          "pre": "The student can use these data for distance $D$ and time $t$ to produce a second graph from which the acceleration $g$ due to gravity can be determined.",
           "prompt": "If only the variables $D$ and $t$ are used, what quantities should the student graph in order to produce a linear relationship between the two quantities?",
           "answer": "$D$ versus $t^{2}$, or $\\sqrt{D}$ versus $t$",
           "solution": "The data obey $D = \\frac{1}{2}gt^{2}$. Graph $D$ against $t^{2}$ and the relationship is linear, with slope $\\frac{1}{2}g$; graphing $\\sqrt{D}$ against $t$ is equally linear."
@@ -196,41 +219,41 @@
         }
       ],
       "answer": "",
-      "solution": "Part (a). The truck moves at constant speed, so its velocity graph is horizontal at $v_{t}$. The car speeds up uniformly from rest, so its graph is a straight line from the origin. The two areas are equal at $t_{D}$, which forces the car's velocity there to be $2v_{t}$; the labels $v_{t}$, $2v_{t}$ and $t_{D}$ belong on the graph.\n\nPart (b i). The car and the truck both go from $x = 0$ to $x = D$ between $t = 0$ and $t = t_{D}$, so their average speeds are equal. On the graph that is the equal area under both curves: the car's average speed, $\\frac{1}{2}(0 + 2v_{t})$, equals the truck's constant speed.\n\nPart (b ii). At $t_{D}$ the car's velocity is $2v_{t}$, twice the truck's speed, and that is exactly why the car can make up the distance it lost while it was accelerating.\n\nPart (c). At $t_{D}$ the car's speed is $2v_{t}$, and it started from rest, so\n\n$(2v_{t})^{2} = 0 + 2aD$\n\n$a = \\frac{4v_{t}^{2}}{2D} = \\frac{2v_{t}^{2}}{D}$.\n\nPart (d). The speeds are equal where the two graphs cross. The car's velocity rises linearly from zero at $t = 0$ to $2v_{t}$ at $t_{D}$, so it reaches $v_{t}$ halfway through that interval, at $t = \\frac{1}{2}t_{D}$.",
+      "solution": "Part (a.). The truck moves at constant speed, so its velocity graph is horizontal at $v_{t}$. The car speeds up uniformly from rest, so its graph is a straight line from the origin. The two areas are equal at $t_{D}$, which forces the car's velocity there to be $2v_{t}$; the labels $v_{t}$, $2v_{t}$ and $t_{D}$ belong on the graph.\n\nPart (b. i). The car and the truck both go from $x = 0$ to $x = D$ between $t = 0$ and $t = t_{D}$, so their average speeds are equal. On the graph that is the equal area under both curves: the car's average speed, $\\frac{1}{2}(0 + 2v_{t})$, equals the truck's constant speed.\n\nPart (b. ii). At $t_{D}$ the car's velocity is $2v_{t}$, twice the truck's speed, and that is exactly why the car can make up the distance it lost while it was accelerating.\n\nPart (c.). At $t_{D}$ the car's speed is $2v_{t}$, and it started from rest, so\n\n$(2v_{t})^{2} = 0 + 2aD$\n\n$a = \\frac{4v_{t}^{2}}{2D} = \\frac{2v_{t}^{2}}{D}$.\n\nPart (d.). The speeds are equal where the two graphs cross. The car's velocity rises linearly from zero at $t = 0$ to $2v_{t}$ at $t_{D}$, so it reaches $v_{t}$ halfway through that interval, at $t = \\frac{1}{2}t_{D}$.",
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "On the axes below, sketch and label graphs of the velocity of the car and the velocity of the truck as a function of time. Indicate any important velocities or times.\n\n\\includegraphics[width=0.67\\linewidth]{media/ap1_u1_10_pq4b.png}",
           "answer": "A horizontal line at $v_{t}$ for the truck and a straight line of positive slope through the origin for the car, reaching $2v_{t}$ at $t_{D}$",
           "solution": "The truck moves at constant speed, so its velocity graph is horizontal at $v_{t}$. The car speeds up uniformly from rest, so its graph is a straight line from the origin. The two areas are equal at $t_{D}$, which forces the car's velocity there to be $2v_{t}$; the labels $v_{t}$, $2v_{t}$ and $t_{D}$ belong on the graph."
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "Two students are discussing how the speed of the car compares to the speed of the truck when both vehicles are in front of the house.\n\nStudent 1 says, “The distance traveled by the car and the truck is the same, and the time is the same, so they must have the same speed.”\n\nStudent 2 says, “I don't see how that can be. The car catches up to the truck, so the car has to be going faster.”",
           "answer": "",
           "solution": ""
         },
         {
-          "label": "b i",
+          "label": "b. i",
           "prompt": "Which aspects of Student 1's reasoning, if any, are correct? Support your answer in terms of relevant features of your graphs in part (a).",
           "answer": "Student 1 is right that the car and the truck travel the same distance in the same time.",
           "solution": "The car and the truck both go from $x = 0$ to $x = D$ between $t = 0$ and $t = t_{D}$, so their average speeds are equal. On the graph that is the equal area under both curves: the car's average speed, $\\frac{1}{2}(0 + 2v_{t})$, equals the truck's constant speed."
         },
         {
-          "label": "b ii",
+          "label": "b. ii",
           "prompt": "Which aspects of Student 2's reasoning, if any, are correct? Support your answer in terms of relevant features of your graphs in part (a).",
           "answer": "Student 2 is right that the car is moving faster when the vehicles are in front of the house.",
           "solution": "At $t_{D}$ the car's velocity is $2v_{t}$, twice the truck's speed, and that is exactly why the car can make up the distance it lost while it was accelerating."
         },
         {
-          "label": "c",
+          "label": "c.",
           "prompt": "Derive an expression for the acceleration of the car. Express your answer in terms of $D$ and $v_{t}$.",
           "answer": "$a = \\frac{2v_{t}^{2}}{D}$",
           "solution": "At $t_{D}$ the car's speed is $2v_{t}$, and it started from rest, so\n\n$(2v_{t})^{2} = 0 + 2aD$\n\n$a = \\frac{4v_{t}^{2}}{2D} = \\frac{2v_{t}^{2}}{D}$."
         },
         {
-          "label": "d",
+          "label": "d.",
           "prompt": "Determine the time at which the speed of the car is equal to the speed $v_{t}$ of the truck. Express your answer in terms of $t_{D}$. Justify your answer.",
           "answer": "$t = \\frac{1}{2}t_{D}$",
           "solution": "The speeds are equal where the two graphs cross. The car's velocity rises linearly from zero at $t = 0$ to $2v_{t}$ at $t_{D}$, so it reaches $v_{t}$ halfway through that interval, at $t = \\frac{1}{2}t_{D}$."
@@ -245,7 +268,7 @@
       "number": 5,
       "page": 23,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u1_10_pq5.png}\n\nStudents are studying the two-dimensional motion of objects as they move through the air. Specifically, they are examining the behavior of a sphere that is launched horizontally from a location above the floor with an initial velocity $v_{0}$ in the $+x$ direction, as shown in the figure. The students assume that the positive directions are along the sphere's initial velocity for horizontal motion and downward for vertical motion. The horizontal displacement of the object from its starting point is $x$, and the vertical displacement of the object from its starting point is $y$. One of the students derives an equation for $y$ in terms of $x$ and other quantities. After examining the equation, the student claims that $y$ is proportional to $x^{2}$.",
+      "stem": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u1_10_pq5.png}\n\nStudents are studying the two-dimensional motion of objects as they move through the air. Specifically, they are examining the behavior of a sphere that is launched horizontally from a location above the floor with an initial velocity $v_{0}$ in the $+x$ direction, as shown in the figure. The students assume that the positive directions are along the sphere's initial velocity for horizontal motion and downward for vertical motion.\n\nThe horizontal displacement of the object from its starting point is $x$, and the vertical displacement of the object from its starting point is $y$. One of the students derives an equation for $y$ in terms of $x$ and other quantities. After examining the equation, the student claims that $y$ is proportional to $x^{2}$.",
       "images": [
         {
           "file": "ap1_u1_10_pq5.png",
@@ -263,14 +286,9 @@
           "width": 0.48
         },
         {
-          "file": "ap1_u1_10_pq5d.png",
-          "rel": "media/ap1_u1_10_pq5d.png",
-          "width": 0.7
-        },
-        {
-          "file": "ap1_u1_10_pq5e.png",
-          "rel": "media/ap1_u1_10_pq5e.png",
-          "width": 0.53
+          "file": "ap1_u1_10_pq5g.png",
+          "rel": "media/ap1_u1_10_pq5g.png",
+          "width": 0.71
         },
         {
           "file": "ap1_u1_10_pq5f.png",
@@ -290,13 +308,73 @@
         },
         {
           "label": "b",
-          "prompt": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u1_10_pq5b.png}\n\n\\includegraphics[width=0.48\\linewidth]{media/ap1_u1_10_pq5c.png}\n\nThe students have access to the experimental apparatus shown in the figure. Besides the sphere, the apparatus consists of the following. A launcher that launches the sphere horizontally, always with the same unknown speed $v_{0}$. A stand that can be used to adjust the height of the launcher above the floor. The students also have several sheets of plain paper, several sheets of carbon paper, a meterstick, and a stopwatch. Whenever the sphere bounces off of the carbon paper, the carbon paper produces a visible mark on the sheet of plain paper that is under the carbon paper, as shown in the figure.\n\nDescribe an experimental procedure that the students could use to test the claim that $y$ is proportional to $x^{2}$. In the table below, indicate the quantities and associated symbols that would be measured in your experiment and the equipment that would be used to measure each quantity. You do not need to fill in every row.\n\n\\includegraphics[width=0.70\\linewidth]{media/ap1_u1_10_pq5d.png}\n\nDescribe the overall procedure to be used, referring to the table. Provide enough detail so that another student could replicate the experiment, including any steps necessary to reduce experimental uncertainty. As needed, use the symbols defined in the table and/or include a simple diagram of the setup.",
+          "pre": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u1_10_pq5b.png}\n\nThe students have access to the experimental apparatus shown in the figure. Besides the sphere, the apparatus consists of the following.\n\nA launcher that launches the sphere horizontally, always with the same unknown speed $v_{0}$\n\nA stand that can be used to adjust the height of the launcher above the floor\n\nThe students also have several sheets of plain paper, several sheets of carbon paper, a meterstick, and a stopwatch. Whenever the sphere bounces off of the carbon paper, the carbon paper produces a visible mark on the sheet of plain paper that is under the carbon paper, as shown in the figure.\n\n\\includegraphics[width=0.48\\linewidth]{media/ap1_u1_10_pq5c.png}",
+          "prompt": "Describe an experimental procedure that the students could use to test the claim that $y$ is proportional to $x^{2}$. In the table below, indicate the quantities and associated symbols that would be measured in your experiment and the equipment used to measure them. Also indicate the equipment that would be used to measure each quantity. You do not need to fill in every row. If you need additional rows, you may add them to the space just below the table.\n\n[[TABLE]]\n\nDescribe the overall procedure to be used, referring to the table. Provide enough detail so that another student could replicate the experiment, including any steps necessary to reduce experimental uncertainty. As needed, use the symbols defined in the table and/or include a simple diagram of the setup.",
+          "table": {
+            "headers": [
+              "Quantity to Be Measured",
+              "Symbol for Quantity",
+              "Equipment for Measurement"
+            ],
+            "rows": [
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ]
+            ]
+          },
           "answer": "Measure the launcher height $y$ and the horizontal distance $x$ for several heights, then graph $y$ against $x^{2}$; a straight line through the origin supports the claim.",
           "solution": "1. Move the launcher to the maximum height possible on the stand.\n\n2. With the sphere in the launcher, use the meterstick to measure the height $y$ from the floor to the bottom of the sphere. Also mark the spot on the floor directly below the centre of the sphere.\n\n3. Place the carbon paper over the plain paper where the sphere lands, load the launcher, and launch the sphere so that it marks the paper. Reposition the papers and repeat until the sphere actually hits them.\n\n4. Use the meterstick to measure the horizontal distance $x$ from the mark under the sphere to the mark on the paper. Repeat the launch at the same height and average the landing positions.\n\n5. Repeat for launch heights of 20%, 40%, 60% and 80% of the maximum height, so that the uncertainty in the mark is reduced by several heights and by repeated trials at each height. Graph $y$ against $x^{2}$; a straight line through the origin shows that $y$ is proportional to $x^{2}$."
         },
         {
           "label": "c",
-          "prompt": "The students' teacher has a video camera, which is not available for use in the experimental procedure described in part (b). The teacher uses the camera and video analysis software to generate the data shown in the table below. The table shows the sphere's horizontal and vertical displacements $x$ and $y$, as measured from the location of the sphere's launch point.\n\n\\includegraphics[width=0.53\\linewidth]{media/ap1_u1_10_pq5e.png}",
+          "pre": "The students' teacher has a video camera, which is not available for use in the experimental procedure described in part (b). The teacher uses the camera and video analysis software to generate the data shown in the table below. The table shows the sphere's horizontal and vertical displacements $x$ and $y$, as measured from the location of the sphere's launch point.\n\n[[TABLE]]",
+          "prompt": "The students want to use the teacher's data to determine whether the claim that $y$ is proportional to $x^{2}$ is true.",
+          "table": {
+            "headers": [
+              "Horizontal Displacement $x$ (m)",
+              "Vertical Displacement $y$ (m)"
+            ],
+            "rows": [
+              [
+                "0.50",
+                "0.065"
+              ],
+              [
+                "1.00",
+                "0.245"
+              ],
+              [
+                "1.50",
+                "0.560"
+              ],
+              [
+                "2.00",
+                "0.990"
+              ]
+            ]
+          },
           "answer": "",
           "solution": ""
         },
@@ -308,13 +386,13 @@
         },
         {
           "label": "c ii",
-          "prompt": "On the grid, create a graph of the quantities indicated in part (c)(i). Label the vertical and horizontal axes with numerical scales. Plot the corresponding data points on the grid.",
+          "prompt": "On the grid, create a graph of the quantities indicated in part (c)(i).\n\nLabel the vertical and horizontal axes with numerical scales\n\nPlot the corresponding data points on the grid.\n\nTable 2 is provided in your booklet for scratch work, but the table will not be scored.\n\n\\includegraphics[width=0.71\\linewidth]{media/ap1_u1_10_pq5g.png}",
           "answer": "A correctly scaled pair of axes with all four points plotted",
           "solution": "The data give $x^{2} = 0.25$, $1.00$, $2.25$ and $4.00\\ \\mathrm{m}^{2}$ for $y = 0.065$, $0.245$, $0.560$ and $0.990\\ \\mathrm{m}$. A scale that uses more than half the grid, with both axes labelled and with units, earns the first point; plotting the four points earns the second."
         },
         {
           "label": "c iii",
-          "prompt": "Indicate whether the data in the above graph supports or does not support the claim that $y$ is proportional to $x^{2}$ is true, by writing one of the following: Supports, Does not support. Justify your answer.",
+          "prompt": "Indicate whether the data in the above graph supports or does not support the claim that $y$ is proportional to $x^{2}$ is true, by writing one of the following.\n\nSupports\n\nDoes not support\n\nJustify your answer.",
           "answer": "Supports.",
           "solution": "The data points on the graph of $y$ versus $x^{2}$ lie along a straight line through the origin, which is what proportionality means."
         },
@@ -329,8 +407,7 @@
         "ap1_u1_10_pq5.png",
         "ap1_u1_10_pq5b.png",
         "ap1_u1_10_pq5c.png",
-        "ap1_u1_10_pq5d.png",
-        "ap1_u1_10_pq5e.png",
+        "ap1_u1_10_pq5g.png",
         "ap1_u1_10_pq5f.png"
       ]
     },

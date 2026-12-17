@@ -170,6 +170,9 @@ def _referenced_media(entry: dict) -> list:
     text = entry.get("stem") or ""
     text += " " + (entry.get("group_stem") or "")
     text += " " + " ".join((c.get("text") or "") for c in entry.get("choices") or [])
+    for part in entry.get("frq_parts") or []:
+        for field in ("pre", "prompt", "answer", "solution"):
+            text += " " + str(part.get(field) or "")
     return [m for m in re.findall(r"\\includegraphics\s*(?:\[[^\]]*\])?\s*\{([^{}]*)\}", text)
             if m and m != "media/placeholder.png"]
 

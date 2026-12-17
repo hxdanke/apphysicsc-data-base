@@ -140,7 +140,8 @@
         },
         {
           "label": "d",
-          "prompt": "Cylinders X and Y are then connected by a pipe that is small enough so that the amount of oil the pipe contains is negligible. The piston above cylinder X is removed. The system comes to rest with the height of oil in each cylinder at the positions shown, where the original height $h$ is indicated on each cylinder.\n\n\\includegraphics[width=0.68\\linewidth]{media/ap1_u8_80_pq3b.png}\n\nIn a clear, coherent paragraph-length response, use concepts of pressure and forces to explain why the system comes to rest with the oil at the heights shown. Include an explanation of why the displacements of the oil levels from the height $h$ are different for the two cylinders.",
+          "pre": "\\includegraphics[width=0.68\\linewidth]{media/ap1_u8_80_pq3b.png}\n\nCylinders X and Y are then connected by a pipe that is small enough so that the amount of oil the pipe contains is negligible. The piston above cylinder X is removed. The system comes to rest with the height of oil in each cylinder at the positions shown, where the original height $h$ is indicated on each cylinder.",
+          "prompt": "In a clear, coherent paragraph-length response, use concepts of pressure and forces to explain why the system comes to rest with the oil at the heights shown. Include an explanation of why the displacements of the oil levels from the height $h$ are different for the two cylinders.",
           "answer": "The oil in cylinder X rises and the oil in cylinder Y falls until the pressures at the two bottoms are equal again; the level in X moves less than the level in Y because cylinder X has the larger area.",
           "solution": "At equilibrium the pressures exerted at the bottoms of the two connected cylinders must be equal. Removing the piston's mass from cylinder X decreases the pressure and force at the bottom of cylinder X, so oil flows from cylinder Y into cylinder X to compensate. The oil rises in cylinder X and falls in cylinder Y until the pressures are again equal. The volume of oil that leaves Y equals the volume that enters X, so $A_{X}\\Delta h_{X} = A_{Y}\\Delta h_{Y}$. Because cylinder X has the larger cross-sectional area, its oil level moves a smaller distance than the oil level in cylinder Y."
         }
@@ -191,7 +192,8 @@
         },
         {
           "label": "d",
-          "prompt": "Cylinders X and Y are then connected by a pipe, as shown above, that is small enough that the amount of oil the pipe contains is negligible. Cylinder X is sealed by a piston of mass $M$ that can move with negligible friction. The system comes to rest with the height of oil in each cylinder at the positions shown, where $h_{X}$ and $h_{Y}$ are the original heights.\n\n\\includegraphics[width=0.53\\linewidth]{media/ap1_u8_80_pq4b.png}\n\nIn a clear, coherent paragraph-length response, use concepts of pressure and forces to explain why the system comes to rest with the oil at the heights shown. Include an explanation of why the displacements of the oil levels from their original heights are different for the two cylinders.",
+          "pre": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u8_80_pq4b.png}\n\nCylinders X and Y are then connected by a pipe, as shown above, that is small enough that the amount of oil the pipe contains is negligible. Cylinder X is sealed by a piston of mass $M$ that can move with negligible friction. The system comes to rest with the height of oil in each cylinder at the positions shown, where $h_{X}$ and $h_{Y}$ are the original heights.",
+          "prompt": "In a clear, coherent paragraph-length response, use concepts of pressure and forces to explain why the system comes to rest with the oil at the heights shown. Include an explanation of why the displacements of the oil levels from their original heights are different for the two cylinders.",
           "answer": "Adding the piston increases the pressure at the bottom of cylinder X, so oil flows from X into Y until the bottom pressures are equal; the oil level in Y moves farther than the level in X because cylinder Y has the smaller area.",
           "solution": "At equilibrium the pressures exerted at the bottoms of the two connected cylinders must be equal. Placing the piston on cylinder X adds a downward force that increases the pressure at the bottom of cylinder X, so oil is pushed from cylinder X into cylinder Y to compensate. The oil level in cylinder X falls and the level in cylinder Y rises until the pressures at the two bottoms are equal. Because the same volume change occurs in both cylinders and $A_{Y} < A_{X}$, the relation $A_{X}\\Delta h_{X} = A_{Y}\\Delta h_{Y}$ shows that the oil level in cylinder Y moves a larger distance than the oil level in cylinder X."
         }
@@ -205,7 +207,7 @@
       "number": 5,
       "page": 17,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=0.62\\linewidth]{media/ap1_u8_80_pq5a.png}\n\nThe following information applies to parts A and B.\n\nA group of students are given a cylindrical container half filled with a liquid of unknown density $\\rho$ as shown in Figure 1. The students have access to an additional container with more of the same liquid, meter sticks, and a pressure sensor. They do not have access to a scale.",
+      "stem": "The following information applies to parts A and B.\n\n\\includegraphics[width=0.62\\linewidth]{media/ap1_u8_80_pq5a.png}\n\nA group of students are given a cylindrical container half filled with a liquid of unknown density $\\rho$ as shown in Figure 1. The students have access to an additional container with more of the same liquid, meter sticks, and a pressure sensor. They do not have access to a scale.",
       "images": [
         {
           "file": "ap1_u8_80_pq5a.png",
@@ -224,71 +226,101 @@
         }
       ],
       "answer": "",
-      "solution": "Part (a i). The gauge pressure at a depth $h$ in the liquid is $P = \\rho gh$, so $\\rho = P/(gh)$. Measuring the pressure with the sensor and the corresponding height with a meterstick gives the quantities needed for a linear graph. A graph of $P$ versus $h$ is a straight line whose slope is $\\rho g$.\n\nPart (a ii). Take several pressure readings at the same depth and average them to reduce random error. In addition, add more liquid and repeat the height and pressure measurements for many different heights so that a best-fit line through all the points averages out the remaining variations.\n\nPart (b i). Since $P = \\rho gh$, plotting pressure against the height of the liquid gives a straight line through the origin. The slope of that line is $\\rho g$, which depends directly on the density of the liquid.\n\nPart (b ii). For a graph of pressure versus height the best-fit line has slope $\\rho g$. Measuring the slope and dividing by $g$ therefore gives the density of the liquid, $\\rho = \\frac{\\mathrm{slope}}{g}$. If height were graphed against pressure instead, the slope would be $\\frac{1}{\\rho g}$ and the density would be $\\rho = \\frac{1}{g\\,\\mathrm{slope}}$.\n\nPart (c i). Squaring $v = \\sqrt{2gh}$ gives $v^{2} = 2gh$, so $v^{2}$ is proportional to $h$. Since $v^{2}$ is already plotted on the vertical axis in $\\mathrm{m^{2}/s^{2}}$, the horizontal axis should carry the height $h$ in m, which gives a straight line with slope $2g$.\n\nPart (c ii). Square each measured speed: $v^{2} = 4.84$, $4.00$, $3.24$, $1.96$, and $1.21\\ \\mathrm{m^{2}/s^{2}}$ at $h = 0.25$, $0.20$, $0.15$, $0.10$, and 0.05 m. Choose a horizontal scale that uses most of the grid, for example 0 to 0.25 m with labelled tick marks, and plot the five points $(h, v^{2})$.\n\nPart (c iii). The points lie close to a straight line, so draw the line that best follows their trend. The example line passes near the origin and through the data from about $(0.05\\ \\mathrm{m}, 1.0\\ \\mathrm{m^{2}/s^{2}})$ to $(0.25\\ \\mathrm{m}, 4.9\\ \\mathrm{m^{2}/s^{2}})$.\n\nPart (d). From the example best-fit line, the slope is about\n\n$\\mathrm{slope} = \\frac{5.0 - 0.0}{0.25 - 0.0} \\approx 20\\ \\mathrm{m/s^{2}}$\n\nSince $v^{2} = 2gh$, the slope of the $v^{2}$ versus $h$ graph equals $2g$, so\n\n$g = \\frac{\\mathrm{slope}}{2} = \\frac{20\\ \\mathrm{m/s^{2}}}{2} = 10\\ \\mathrm{m/s^{2}}$",
+      "solution": "Part (Part A i). The gauge pressure at a depth $h$ in the liquid is $P = \\rho gh$, so $\\rho = P/(gh)$. Measuring the pressure with the sensor and the corresponding height with a meterstick gives the quantities needed for a linear graph. A graph of $P$ versus $h$ is a straight line whose slope is $\\rho g$.\n\nPart (Part A ii). Take several pressure readings at the same depth and average them to reduce random error. In addition, add more liquid and repeat the height and pressure measurements for many different heights so that a best-fit line through all the points averages out the remaining variations.\n\nPart (Part B i). Since $P = \\rho gh$, plotting pressure against the height of the liquid gives a straight line through the origin. The slope of that line is $\\rho g$, which depends directly on the density of the liquid.\n\nPart (Part B ii). For a graph of pressure versus height the best-fit line has slope $\\rho g$. Measuring the slope and dividing by $g$ therefore gives the density of the liquid, $\\rho = \\frac{\\mathrm{slope}}{g}$. If height were graphed against pressure instead, the slope would be $\\frac{1}{\\rho g}$ and the density would be $\\rho = \\frac{1}{g\\,\\mathrm{slope}}$.\n\nPart (Part C i). Squaring $v = \\sqrt{2gh}$ gives $v^{2} = 2gh$, so $v^{2}$ is proportional to $h$. Since $v^{2}$ is already plotted on the vertical axis in $\\mathrm{m^{2}/s^{2}}$, the horizontal axis should carry the height $h$ in m, which gives a straight line with slope $2g$.\n\nPart (Part C ii). Square each measured speed: $v^{2} = 4.84$, $4.00$, $3.24$, $1.96$, and $1.21\\ \\mathrm{m^{2}/s^{2}}$ at $h = 0.25$, $0.20$, $0.15$, $0.10$, and 0.05 m. Choose a horizontal scale that uses most of the grid, for example 0 to 0.25 m with labelled tick marks, and plot the five points $(h, v^{2})$.\n\nPart (Part C iii). The points lie close to a straight line, so draw the line that best follows their trend. The example line passes near the origin and through the data from about $(0.05\\ \\mathrm{m}, 1.0\\ \\mathrm{m^{2}/s^{2}})$ to $(0.25\\ \\mathrm{m}, 4.9\\ \\mathrm{m^{2}/s^{2}})$.\n\nPart (Part D). From the example best-fit line, the slope is about\n\n$\\mathrm{slope} = \\frac{5.0 - 0.0}{0.25 - 0.0} \\approx 20\\ \\mathrm{m/s^{2}}$\n\nSince $v^{2} = 2gh$, the slope of the $v^{2}$ versus $h$ graph equals $2g$, so\n\n$g = \\frac{\\mathrm{slope}}{2} = \\frac{20\\ \\mathrm{m/s^{2}}}{2} = 10\\ \\mathrm{m/s^{2}}$",
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "Part A",
           "prompt": "",
           "answer": "",
           "solution": ""
         },
         {
-          "label": "a i",
+          "label": "Part A i",
           "prompt": "Indicate quantities that could be measured by the students that would allow them to determine the density of the liquid using a linear graph.",
           "answer": "The pressure $P$ of the liquid and its height (depth) $h$.",
           "solution": "The gauge pressure at a depth $h$ in the liquid is $P = \\rho gh$, so $\\rho = P/(gh)$. Measuring the pressure with the sensor and the corresponding height with a meterstick gives the quantities needed for a linear graph. A graph of $P$ versus $h$ is a straight line whose slope is $\\rho g$."
         },
         {
-          "label": "a ii",
+          "label": "Part A ii",
           "prompt": "Briefly describe a method to reduce experimental uncertainty for the measured quantities.",
           "answer": "Repeat each measurement several times and take pressure readings at several different liquid heights, using a best-fit line.",
           "solution": "Take several pressure readings at the same depth and average them to reduce random error. In addition, add more liquid and repeat the height and pressure measurements for many different heights so that a best-fit line through all the points averages out the remaining variations."
         },
         {
-          "label": "b",
+          "label": "Part B",
           "prompt": "",
           "answer": "",
           "solution": ""
         },
         {
-          "label": "b i",
+          "label": "Part B i",
           "prompt": "Indicate what quantities students could graph on the horizontal and vertical axes to create a linear graph that can be used to determine the density of the liquid.",
           "answer": "Pressure $P$ on the vertical axis and height $h$ on the horizontal axis.",
           "solution": "Since $P = \\rho gh$, plotting pressure against the height of the liquid gives a straight line through the origin. The slope of that line is $\\rho g$, which depends directly on the density of the liquid."
         },
         {
-          "label": "b ii",
+          "label": "Part B ii",
           "prompt": "Briefly describe the relationship between the density of the liquid and a feature of the graph from Part B (i). Your answer may include an equation that relates the density of the liquid and the chosen feature of the graph.",
           "answer": "The slope of the line equals $\\rho g$, so $\\rho = \\frac{\\mathrm{slope}}{g}$.",
           "solution": "For a graph of pressure versus height the best-fit line has slope $\\rho g$. Measuring the slope and dividing by $g$ therefore gives the density of the liquid, $\\rho = \\frac{\\mathrm{slope}}{g}$. If height were graphed against pressure instead, the slope would be $\\frac{1}{\\rho g}$ and the density would be $\\rho = \\frac{1}{g\\,\\mathrm{slope}}$."
         },
         {
-          "label": "c",
-          "prompt": "\\includegraphics[width=0.61\\linewidth]{media/ap1_u8_80_pq5b.png}\n\nThe students perform another experiment with another cylinder which is filled with water, as shown in Figure 2. The students make a small hole in the side of the cylinder and measure the speed $v$ at which water exits the hole. The students plug the first hole, make another one at a different height, and repeat this procedure. The following table shows height $h$ of each hole relative to the top of the water and the corresponding water speed $v$.\n\nTable 1\n\nHeight $h$ (m): 0.25, 0.20, 0.15, 0.10, 0.05\n\nSpeed $v$ (m/s): 2.20, 2.00, 1.8, 1.4, 1.1\n\nThe students correctly determine that the relationship between $h$ and $v$ is given by $v = \\sqrt{2gh}$. The students want to determine an experimental value for the acceleration due to gravity. The students create a graph with $v^{2}$ plotted on the vertical axis.",
+          "label": "Part C",
+          "pre": "\\includegraphics[width=0.61\\linewidth]{media/ap1_u8_80_pq5b.png}\n\nThe students perform another experiment with another cylinder which is filled with water, as shown in Figure 2. The students make a small hole in the side of the cylinder and measure the speed $v$ at which water exits the hole. The students plug the first hole, make another one at a different height, and repeat this procedure. The following table shows height $h$ of each hole relative to the top of the water and the corresponding water speed $v$.\n\n[[TABLE]]\n\nTable 1",
+          "prompt": "The students correctly determine that the relationship between $h$ and $v$ is given by:\n\n$v = \\sqrt{2gh}$.\n\nThe students want to determine an experimental value for the acceleration due to gravity. The students create a graph with $v^{2}$ plotted on the vertical axis.",
+          "table": {
+            "headers": [
+              "Height $h$ (m)",
+              "Speed $v$ (m/s)"
+            ],
+            "rows": [
+              [
+                "0.25",
+                "2.20"
+              ],
+              [
+                "0.20",
+                "2.00"
+              ],
+              [
+                "0.15",
+                "1.8"
+              ],
+              [
+                "0.10",
+                "1.4"
+              ],
+              [
+                "0.05",
+                "1.1"
+              ]
+            ]
+          },
           "answer": "",
           "solution": ""
         },
         {
-          "label": "c i",
-          "prompt": "Label the horizontal axis of Figure 3 with a measured or calculated quantity. Include units, as appropriate. The graphed quantities should yield a linear graph that can be used to determine the acceleration due to gravity.\n\n\\includegraphics[width=0.55\\linewidth]{media/ap1_u8_80_pq5c.png}",
+          "label": "Part C i",
+          "prompt": "Label the horizontal axis of Figure 3 with a measured or calculated quantity. Include units, as appropriate. The graphed quantities should yield a linear graph that can be used to determine the acceleration due to gravity.",
           "answer": "Height $h$ in m on the horizontal axis.",
           "solution": "Squaring $v = \\sqrt{2gh}$ gives $v^{2} = 2gh$, so $v^{2}$ is proportional to $h$. Since $v^{2}$ is already plotted on the vertical axis in $\\mathrm{m^{2}/s^{2}}$, the horizontal axis should carry the height $h$ in m, which gives a straight line with slope $2g$."
         },
         {
-          "label": "c ii",
+          "label": "Part C ii",
           "prompt": "On the grid provided in Figure 3, create a graph of the quantities indicated in part C i. Clearly label the horizontal axis with a numerical scale. Plot the corresponding data points on the grid. Table 2 is provided in your booklet for scratch work and will not be scored.",
           "answer": "A horizontal scale from 0 to 0.25 m with the five points for $v^{2}$ plotted against $h$.",
           "solution": "Square each measured speed: $v^{2} = 4.84$, $4.00$, $3.24$, $1.96$, and $1.21\\ \\mathrm{m^{2}/s^{2}}$ at $h = 0.25$, $0.20$, $0.15$, $0.10$, and 0.05 m. Choose a horizontal scale that uses most of the grid, for example 0 to 0.25 m with labelled tick marks, and plot the five points $(h, v^{2})$."
         },
         {
-          "label": "c iii",
+          "label": "Part C iii",
+          "pre": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u8_80_pq5c.png}",
           "prompt": "Draw a best fit line to the data graphed in part C ii.",
           "answer": "A straight best-fit line through the plotted points that passes close to the origin.",
           "solution": "The points lie close to a straight line, so draw the line that best follows their trend. The example line passes near the origin and through the data from about $(0.05\\ \\mathrm{m}, 1.0\\ \\mathrm{m^{2}/s^{2}})$ to $(0.25\\ \\mathrm{m}, 4.9\\ \\mathrm{m^{2}/s^{2}})$."
         },
         {
-          "label": "d",
+          "label": "Part D",
           "prompt": "Calculate an experimental value for the acceleration due to gravity using the best-fit line that you drew in part C iii.",
           "answer": "$g \\approx 10\\ \\mathrm{m/s^{2}}$ (accepted range $9\\ \\mathrm{m/s^{2}}$ to $12\\ \\mathrm{m/s^{2}}$)",
           "solution": "From the example best-fit line, the slope is about\n\n$\\mathrm{slope} = \\frac{5.0 - 0.0}{0.25 - 0.0} \\approx 20\\ \\mathrm{m/s^{2}}$\n\nSince $v^{2} = 2gh$, the slope of the $v^{2}$ versus $h$ graph equals $2g$, so\n\n$g = \\frac{\\mathrm{slope}}{2} = \\frac{20\\ \\mathrm{m/s^{2}}}{2} = 10\\ \\mathrm{m/s^{2}}$"
@@ -397,19 +429,22 @@
         },
         {
           "label": "a iv",
-          "prompt": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u8_80_pq7b.png}\n\nThe graph above represents the students' data. Does the data indicate that the gas is ideal? Describe the application of physics principles in an analysis of the graph that can be used to arrive at your answer.",
+          "pre": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u8_80_pq7b.png}",
+          "prompt": "The graph above represents the students' data. Does the data indicate that the gas is ideal? Describe the application of physics principles in an analysis of the graph that can be used to arrive at your answer.",
           "answer": "No; the density-versus-pressure graph is not linear, whereas an ideal gas at constant temperature would give a straight line through the origin.",
           "solution": "For an ideal gas at constant temperature, the ideal gas law (Boyle's law) gives $P \\propto 1/V$. Since the mass of the gas is constant, $\\rho \\propto 1/V$, so pressure is directly proportional to density. An ideal gas would therefore produce a straight line through the origin on a density-versus-pressure graph. The given data curve downward and are not linear, so the gas is not ideal."
         },
         {
           "label": "b",
+          "pre": "Another group of students propose that the relationship between density and pressure could also be obtained by filling a balloon with the gas and submerging it to increasing depths in a deep pool of water.",
           "prompt": "Why could submerging the balloon to increasing depths be useful for determining the relationship between the density and pressure of the gas?",
           "answer": "Increasing depth increases the water pressure on the balloon, which compresses the gas and changes both its volume and density.",
           "solution": "In a fluid, pressure increases with depth according to $P = P_{\\mathrm{atm}} + \\rho_{w}gd$. Submerging the balloon deeper therefore lets the water apply a series of different, controllable pressures to the gas. Each pressure change compresses the balloon, reducing the volume of the gas and increasing its density, so the density can be measured over a range of pressures to test the density-pressure relationship."
         },
         {
           "label": "c",
-          "prompt": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u8_80_pq7c.png}\n\nThe balloon is kept underwater in the deep pool by a student pushing down on the balloon, as shown above. Let $V_{b}$ represent the volume of the inflated balloon, $m_{b}$ represent the mass of just the balloon (not including the mass of the gas), $\\rho_{g}$ represent the density of the gas in the balloon, and $\\rho_{w}$ represent the density of the water. Derive an expression for the force the student must exert to hold the balloon at rest under the water, in terms of the quantities given in this part and physical constants, as appropriate.",
+          "pre": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u8_80_pq7c.png}",
+          "prompt": "The balloon is kept underwater in the deep pool by a student pushing down on the balloon, as shown above. Let $V_{b}$ represent the volume of the inflated balloon, $m_{b}$ represent the mass of just the balloon (not including the mass of the gas), $\\rho_{g}$ represent the density of the gas in the balloon, and $\\rho_{w}$ represent the density of the water. Derive an expression for the force the student must exert to hold the balloon at rest under the water, in terms of the quantities given in this part and physical constants, as appropriate.",
           "answer": "$F_{\\mathrm{student}} = \\rho_{w}V_{b}g - \\rho_{g}V_{b}g - m_{b}g = (\\rho_{w} - \\rho_{g})V_{b}g - m_{b}g$ downward",
           "solution": "With the balloon at rest, the net force is zero. The upward buoyant force is $F_{B} = \\rho_{w}V_{b}g$. The downward forces are the weight of the balloon, $m_{b}g$, the weight of the gas, $\\rho_{g}V_{b}g$, and the downward force $F_{\\mathrm{student}}$ exerted by the student:\n\n$\\sum F = 0 = F_{B} - W_{\\mathrm{balloon}} - W_{\\mathrm{gas}} - F_{\\mathrm{student}}$\n\n$F_{\\mathrm{student}} = \\rho_{w}V_{b}g - (\\rho_{g}V_{b}g + m_{b}g)$"
         }
@@ -460,13 +495,15 @@
         },
         {
           "label": "c",
-          "prompt": "Oil is pumped through a different section of the pipe, which is shown below. The left horizontal section of pipe has cross-sectional area $A_{L}$, is at height $y_{L}$, and the oil has speed $v_{L}$. The right horizontal section of pipe has cross-sectional area $A_{R}$, is at height $y_{R}$, and the oil has speed $v_{R}$, where $v_{R} < v_{L}$. The pressure of the oil to the left of the shaded volume is $P_{L}$, and the pressure of the oil to the right of the shaded volume is $P_{R}$.\n\n\\includegraphics[width=0.70\\linewidth]{media/ap1_u8_80_pq8b.png}\n\nAt some later time, the shaded volume of oil has moved to the right as shown in the figure below. The oil has moved out of a section of length $x_{L}$ on the left, and moved into a section of length $x_{R}$ on the right.\n\n\\includegraphics[width=0.70\\linewidth]{media/ap1_u8_80_pq8c.png}\n\nUse the fact that the volumes of the sections labeled by $x_{L}$ and $x_{R}$ are the same to explain why the speed of the oil is less in the wider section of pipe.",
+          "pre": "Oil is pumped through a different section of the pipe, which is shown below. The left horizontal section of pipe has cross-sectional area $A_{L}$, is at height $y_{L}$, and the oil has speed $v_{L}$. The right horizontal section of pipe has cross-sectional area $A_{R}$, is at height $y_{R}$, and the oil has speed $v_{R}$, where $v_{R} < v_{L}$. The pressure of the oil to the left of the shaded volume is $P_{L}$, and the pressure of the oil to the right of the shaded volume is $P_{R}$.\n\n\\includegraphics[width=0.70\\linewidth]{media/ap1_u8_80_pq8b.png}\n\nAt some later time, the shaded volume of oil has moved to the right as shown in the figure below. The oil has moved out of a section of length $x_{L}$ on the left, and moved into a section of length $x_{R}$ on the right.\n\n\\includegraphics[width=0.70\\linewidth]{media/ap1_u8_80_pq8c.png}",
+          "prompt": "Use the fact that the volumes of the sections labeled by $x_{L}$ and $x_{R}$ are the same to explain why the speed of the oil is less in the wider section of pipe.",
           "answer": "The volume $A_{L}x_{L}$ equals $A_{R}x_{R}$; the oil travels each length in the same time, so the wider section with the larger area has the smaller speed.",
           "solution": "Each section of pipe has volume equal to cross-sectional area times length, so the two equal volumes satisfy $A_{L}x_{L} = A_{R}x_{R}$. The oil moves through both sections in the same time interval $t$, so the speeds are $v_{L} = x_{L}/t$ and $v_{R} = x_{R}/t$. Substituting $x_{L} = v_{L}t$ and $x_{R} = v_{R}t$ gives $A_{L}v_{L} = A_{R}v_{R}$. The wider section has the larger area, so its oil speed must be smaller."
         },
         {
           "label": "d",
-          "prompt": "Bernoulli's equation for this situation can be written as shown below, where each term can be represented and referred to by its term number: T1, T2, and T3.\n\n$\\underbrace{\\rho g(y_{R} - y_{L})}_{T_{1}} + \\underbrace{\\frac{1}{2}\\rho(v_{R}^{2} - v_{L}^{2})}_{T_{2}} = \\underbrace{(P_{L} - P_{R})}_{T_{3}}$\n\nIn a clear, coherent paragraph-length response, describe the changes in energy of the volume of oil resulting from the changes of the section of pipe the volume of oil occupies. Describe how the energy changes relate to the work done on the oil. Indicate how Bernoulli's equation accounts for the changes in the energy and the work done on the oil. Refer to each term (T1, T2, and T3) in your description.",
+          "pre": "Bernoulli's equation for this situation can be written as shown below, where each term can be represented and referred to by its term number: T1, T2, and T3.\n\n$\\underbrace{\\rho g(y_{R} - y_{L})}_{T_{1}} + \\underbrace{\\frac{1}{2}\\rho(v_{R}^{2} - v_{L}^{2})}_{T_{2}} = \\underbrace{(P_{L} - P_{R})}_{T_{3}}$",
+          "prompt": "In a clear, coherent paragraph-length response, describe the changes in energy of the volume of oil resulting from the changes of the section of pipe the volume of oil occupies. Describe how the energy changes relate to the work done on the oil. Indicate how Bernoulli's equation accounts for the changes in the energy and the work done on the oil. Refer to each term (T1, T2, and T3) in your description.",
           "answer": "Both gravitational potential energy and kinetic energy decrease, so negative work is done on the oil; term $T_{1}$ is the potential-energy change, $T_{2}$ is the kinetic-energy change, and $T_{3}$ is the work due to the pressure difference.",
           "solution": "The oil moves from the higher left section to the lower right section, so its height decreases and its gravitational potential energy decreases; this change is given by term $T_{1} = \\rho g(y_{R} - y_{L})$. Since $v_{R} < v_{L}$, the speed decreases and the kinetic energy also decreases, which is term $T_{2} = \\frac{1}{2}\\rho(v_{R}^{2} - v_{L}^{2})$. The sum of these two energy changes is negative, so negative work must be done on the volume of oil. Term $T_{3} = (P_{L} - P_{R})$ represents the work done on the oil due to the pressure difference between the two sections."
         }
@@ -517,13 +554,15 @@
         },
         {
           "label": "c",
-          "prompt": "Oil is pumped through a different section of the pipe, which is shown below. The left horizontal section of pipe has cross-sectional area $A_{1}$, is at height $y_{1}$, and the oil has speed $v_{1}$. The right horizontal section of pipe has cross-sectional area $A_{2}$, is at height $y_{2}$, and the oil has speed $v_{2}$, where $v_{2} > v_{1}$. The oil to the left of the shaded volume has a pressure $P_{1}$, and the oil to the right of the shaded volume has a pressure $P_{2}$.\n\n\\includegraphics[width=0.70\\linewidth]{media/ap1_u8_80_pq9b.png}\n\nAt some later time, the shaded volume of oil has moved to the right as shown in the figure below. The oil has moved out of a section of length $x_{1}$ on the left, and moved into a section of length $x_{2}$ on the right.\n\n\\includegraphics[width=0.70\\linewidth]{media/ap1_u8_80_pq9c.png}\n\nIndicate what property of the moving oil is conserved as it moves from a section of pipe with a larger cross-sectional area to a section of pipe with a smaller cross-sectional area, and how this conservation principle can be used to explain why the speed of the oil is greater in the narrower section of pipe.",
+          "pre": "Oil is pumped through a different section of the pipe, which is shown below. The left horizontal section of pipe has cross-sectional area $A_{1}$, is at height $y_{1}$, and the oil has speed $v_{1}$. The right horizontal section of pipe has cross-sectional area $A_{2}$, is at height $y_{2}$, and the oil has speed $v_{2}$, where $v_{2} > v_{1}$. The oil to the left of the shaded volume has a pressure $P_{1}$, and the oil to the right of the shaded volume has a pressure $P_{2}$.\n\n\\includegraphics[width=0.70\\linewidth]{media/ap1_u8_80_pq9b.png}\n\nAt some later time, the shaded volume of oil has moved to the right as shown in the figure below. The oil has moved out of a section of length $x_{1}$ on the left, and moved into a section of length $x_{2}$ on the right.\n\n\\includegraphics[width=0.70\\linewidth]{media/ap1_u8_80_pq9c.png}",
+          "prompt": "Indicate what property of the moving oil is conserved as it moves from a section of pipe with a larger cross-sectional area to a section of pipe with a smaller cross-sectional area, and how this conservation principle can be used to explain why the speed of the oil is greater in the narrower section of pipe.",
           "answer": "The mass (or mass flow rate) of the oil is conserved, or equivalently the volumes in the two sections are the same; $A_{1}v_{1} = A_{2}v_{2}$ shows that the narrower section has the greater speed.",
           "solution": "The oil is incompressible, so the same mass of oil occupies equal volumes in the two sections; equating the volumes gives $A_{1}x_{1} = A_{2}x_{2}$. In the same time interval $t$ the oil travels $x_{1} = v_{1}t$ and $x_{2} = v_{2}t$, so $A_{1}v_{1} = A_{2}v_{2}$. When the cross-sectional area decreases from $A_{1}$ to $A_{2}$, the speed must increase to keep the volume flow rate constant, so $v_{2} > v_{1}$ in the narrower section."
         },
         {
           "label": "d",
-          "prompt": "Bernoulli's equation for this situation can be written as shown below, where each term can be represented and referred to by its term number: T1, T2, and T3.\n\n$\\underbrace{(P_{1} - P_{2})}_{T_{1}} = \\underbrace{\\rho g(y_{2} - y_{1})}_{T_{2}} + \\underbrace{\\frac{1}{2}\\rho(v_{2}^{2} - v_{1}^{2})}_{T_{3}}$\n\nIn a clear, coherent paragraph-length response, describe the changes in energy of the volume of oil resulting from the changes of the section of pipe the volume of oil occupies. Describe how the energy changes relate to the work done on the oil. Indicate how Bernoulli's equation accounts for the changes in the energy and the work done on the oil, referring to each term (T1, T2, and T3) in your description.",
+          "pre": "Bernoulli's equation for this situation can be written as shown below, where each term can be represented and referred to by its term number: T1, T2, and T3.\n\n$\\underbrace{(P_{1} - P_{2})}_{T_{1}} = \\underbrace{\\rho g(y_{2} - y_{1})}_{T_{2}} + \\underbrace{\\frac{1}{2}\\rho(v_{2}^{2} - v_{1}^{2})}_{T_{3}}$",
+          "prompt": "In a clear, coherent paragraph-length response, describe the changes in energy of the volume of oil resulting from the changes of the section of pipe the volume of oil occupies. Describe how the energy changes relate to the work done on the oil. Indicate how Bernoulli's equation accounts for the changes in the energy and the work done on the oil, referring to each term (T1, T2, and T3) in your description.",
           "answer": "Gravitational potential energy and kinetic energy both increase, so positive work is done on the oil; term $T_{2}$ is the potential-energy change, $T_{3}$ is the kinetic-energy change, and $T_{1}$ is the work due to the pressure difference.",
           "solution": "The oil moves to a higher section of pipe, so its height increases and its gravitational potential energy increases; this change is given by term $T_{2} = \\rho g(y_{2} - y_{1})$. The oil also enters a narrower section and speeds up, so its kinetic energy increases, which is term $T_{3} = \\frac{1}{2}\\rho(v_{2}^{2} - v_{1}^{2})$. The total energy increases, so positive work must be done on the volume of oil. Term $T_{1} = (P_{1} - P_{2})$ represents the work done on the oil due to the pressure difference between the two sides."
         }
@@ -575,7 +614,8 @@
         },
         {
           "label": "d",
-          "prompt": "A spring is now used to attach the original raft to the bottom of the pool it is floating in, as shown in the figure above. The spring holds the raft such that a height $h_{s}$ of the raft is above the water where $h_{s} < h$.\n\n\\includegraphics[width=0.38\\linewidth]{media/ap1_u8_80_pq10b.png}\n\nList the forces exerted on the raft that keep it in equilibrium. Describe how the forces are related using Newton's second law in a way that addresses the magnitude and direction of the forces.",
+          "pre": "\\includegraphics[width=0.38\\linewidth]{media/ap1_u8_80_pq10b.png}\n\nA spring is now used to attach the original raft to the bottom of the pool it is floating in, as shown in the figure above. The spring holds the raft such that a height $h_{s}$ of the raft is above the water where $h_{s} < h$.",
+          "prompt": "List the forces exerted on the raft that keep it in equilibrium. Describe how the forces are related using Newton's second law in a way that addresses the magnitude and direction of the forces.",
           "answer": "Weight downward, spring force downward, and buoyant force upward; the buoyant force equals the sum of the weight and the spring force, $F_{B} = M_{R}g + F_{\\mathrm{spring}}$.",
           "solution": "The forces on the raft are its weight $M_{R}g$ downward, the spring force $F_{\\mathrm{spring}}$ downward (the spring holds the raft more submerged than it would float freely), and the buoyant force $F_{B}$ upward. Since the raft is in equilibrium, the net force is zero: $F_{B} - M_{R}g - F_{\\mathrm{spring}} = 0$, so the upward buoyant force equals the sum of the two downward forces."
         },
@@ -632,7 +672,8 @@
         },
         {
           "label": "d",
-          "prompt": "A string now attaches the original raft to the bottom of the pool of water and there is a block on top of the raft. There is a non-zero tension in the string. The raft is just submerged, as shown in the figure above.\n\n\\includegraphics[width=0.23\\linewidth]{media/ap1_u8_80_pq11b.png}\n\nList the forces exerted on the raft that keep it in equilibrium. Describe how the forces are related using Newton's second law in a way that addresses the magnitude and direction of the forces.",
+          "pre": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u8_80_pq11b.png}\n\nA string now attaches the original raft to the bottom of the pool of water and there is a block on top of the raft. There is a non-zero tension in the string. The raft is just submerged, as shown in the figure above.",
+          "prompt": "List the forces exerted on the raft that keep it in equilibrium. Describe how the forces are related using Newton's second law in a way that addresses the magnitude and direction of the forces.",
           "answer": "Weight of the raft, normal force of the block, and tension in the string all act downward, and the buoyant force acts upward; $F_{B} = M_{R}g + N + T$.",
           "solution": "The forces on the raft are its weight $M_{R}g$ downward, the normal force $N$ from the block downward, the tension $T$ in the string pulling downward, and the buoyant force $F_{B}$ upward. The raft is in equilibrium, so Newton's second law gives\n\n$F_{B} - M_{R}g - N - T = 0$,\n\nmeaning the upward buoyant force equals the sum of the three downward forces."
         },
@@ -763,7 +804,7 @@
         }
       ],
       "answer": "",
-      "solution": "Part (a). The volume flow rate is the volume collected divided by the time in seconds:\n\n$Q = \\frac{V}{t} = \\frac{7.2 \\times 10^{-4}\\ \\mathrm{m^{3}}}{(2.0\\ \\mathrm{min})(60\\ \\mathrm{s/min})} = 6.0 \\times 10^{-6}\\ \\mathrm{m^{3}/s}$\n\nPart (b). The volume flow rate equals the exit speed times the area of the hole, $Q = vA$, so\n\n$v = \\frac{Q}{A} = \\frac{6.0 \\times 10^{-6}\\ \\mathrm{m^{3}/s}}{2.5 \\times 10^{-6}\\ \\mathrm{m^{2}}} = 2.4\\ \\mathrm{m/s}$\n\nPart (c). Applying Bernoulli's equation between the top surface and the hole, both at atmospheric pressure and with negligible speed at the top surface, gives\n\n$\\rho gh = \\frac{1}{2}\\rho v_{e}^{2}$\n\n$h = \\frac{v_{e}^{2}}{2g} = \\frac{(2.4\\ \\mathrm{m/s})^{2}}{2(9.8\\ \\mathrm{m/s^{2}})} = 0.29\\ \\mathrm{m}$\n\nPart (d). Reducing the height to $\\frac{1}{2}h$ decreases the pressure at the hole and therefore decreases the exit speed of the liquid. The hole is at the same height above the tabletop, so the time of flight of the liquid is unchanged. With a smaller horizontal speed and the same flight time, the horizontal range $x = vt$ is shorter, so the stream lands on the tabletop to the left of the beaker instead of reaching the beaker.",
+      "solution": "Part (a). The volume flow rate is the volume collected divided by the time in seconds:\n\n$Q = \\frac{V}{t} = \\frac{7.2 \\times 10^{-4}\\ \\mathrm{m^{3}}}{(2.0\\ \\mathrm{min})(60\\ \\mathrm{s/min})} = 6.0 \\times 10^{-6}\\ \\mathrm{m^{3}/s}$\n\nPart (b). The volume flow rate equals the exit speed times the area of the hole, $Q = vA$, so\n\n$v = \\frac{Q}{A} = \\frac{6.0 \\times 10^{-6}\\ \\mathrm{m^{3}/s}}{2.5 \\times 10^{-6}\\ \\mathrm{m^{2}}} = 2.4\\ \\mathrm{m/s}$\n\nPart (c). Applying Bernoulli's equation between the top surface and the hole, both at atmospheric pressure and with negligible speed at the top surface, gives\n\n$\\rho gh = \\frac{1}{2}\\rho v_{e}^{2}$\n\n$h = \\frac{v_{e}^{2}}{2g} = \\frac{(2.4\\ \\mathrm{m/s})^{2}}{2(9.8\\ \\mathrm{m/s^{2}})} = 0.29\\ \\mathrm{m}$\n\nPart (d). Reducing the height to $\\frac{1}{2}h$ decreases the pressure at the hole and therefore decreases the exit speed of the liquid. The hole is at the same height above the tabletop, so the time of flight of the liquid is unchanged. With a smaller horizontal speed and the same flight time, the horizontal range $x = vt$ is shorter, so the stream lands on the tabletop to the left of the container instead of reaching the container.",
       "choices": [],
       "frq_parts": [
         {
@@ -786,9 +827,9 @@
         },
         {
           "label": "d",
-          "prompt": "Suppose that there is now less liquid in the container so that the height $h$ is reduced to $\\frac{1}{2}h$. In relation to the beaker, where will the liquid hit the tabletop?\n\n\\_\\_\\_\\_\\_ Left of the beaker    \\_\\_\\_\\_\\_ In the beaker    \\_\\_\\_\\_\\_ Right of the beaker\n\nJustify your answer.",
-          "answer": "Left of the beaker; the liquid lands on the tabletop short of the beaker.",
-          "solution": "Reducing the height to $\\frac{1}{2}h$ decreases the pressure at the hole and therefore decreases the exit speed of the liquid. The hole is at the same height above the tabletop, so the time of flight of the liquid is unchanged. With a smaller horizontal speed and the same flight time, the horizontal range $x = vt$ is shorter, so the stream lands on the tabletop to the left of the beaker instead of reaching the beaker."
+          "prompt": "Suppose that there is now less liquid in the container so that the height $h$ is reduced to $\\frac{1}{2}h$. In relation to the container, where will the liquid hit the tabletop?\n\n\\_\\_\\_\\_\\_ Left of the container    \\_\\_\\_\\_\\_ In the container    \\_\\_\\_\\_\\_ Right of the container\n\nJustify your answer.",
+          "answer": "Left of the container; the liquid lands on the tabletop short of the container.",
+          "solution": "Reducing the height to $\\frac{1}{2}h$ decreases the pressure at the hole and therefore decreases the exit speed of the liquid. The hole is at the same height above the tabletop, so the time of flight of the liquid is unchanged. With a smaller horizontal speed and the same flight time, the horizontal range $x = vt$ is shorter, so the stream lands on the tabletop to the left of the container instead of reaching the container."
         }
       ],
       "fixed_figure_widths": [
@@ -836,7 +877,8 @@
         },
         {
           "label": "d",
-          "prompt": "The original raft is attached to a scale and is partially submerged in the water, as shown in the figure above. The scale holds the raft such that a height $h_{s}$ of the raft is above the water, where $h_{s} > h$.\n\n\\includegraphics[width=0.33\\linewidth]{media/ap1_u8_80_pq15b.png}\n\nList the forces exerted on the raft that keep it in equilibrium. Describe how the forces are related using Newton's second law in a way that addresses the magnitude and direction of the forces.",
+          "pre": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u8_80_pq15b.png}\n\nThe original raft is attached to a scale and is partially submerged in the water, as shown in the figure above. The scale holds the raft such that a height $h_{s}$ of the raft is above the water, where $h_{s} > h$.",
+          "prompt": "List the forces exerted on the raft that keep it in equilibrium. Describe how the forces are related using Newton's second law in a way that addresses the magnitude and direction of the forces.",
           "answer": "Weight downward, scale force upward, and buoyant force upward; the upward buoyant force plus the scale force equals the downward weight, $F_{B} + F_{\\mathrm{scale}} = M_{R}g$.",
           "solution": "The forces on the raft are its weight $M_{R}g$ downward, the buoyant force $F_{B}$ upward, and the upward force $F_{\\mathrm{scale}}$ from the scale. Because $h_{s} > h$, the scale lifts the raft so that it is less submerged than when floating freely and the buoyant force is less than the weight. With the raft in equilibrium, Newton's second law gives $F_{B} + F_{\\mathrm{scale}} - M_{R}g = 0$, so the upward forces balance the downward weight."
         },
@@ -898,7 +940,8 @@
         },
         {
           "label": "b",
-          "prompt": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u8_80_pq16b.png}\n\nTank Y is a large tank with the top open to the air, as shown in Figure 2. The bottom of Tank Y is connected to a short horizontal pipe of radius $r$ with a closed valve. Tank Y is filled with water to height $h_{0}$ above the horizontal pipe. Tank Y is specially designed so that when the valve is opened, the surface of the water moves downward at constant speed $v_{s}$.\n\nAt time $t = 0$, the valve is opened.",
+          "pre": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u8_80_pq16b.png}\n\nTank Y is a large tank with the top open to the air, as shown in Figure 2. The bottom of Tank Y is connected to a short horizontal pipe of radius $r$ with a closed valve. Tank Y is filled with water to height $h_{0}$ above the horizontal pipe. Tank Y is specially designed so that when the valve is opened, the surface of the water moves downward at constant speed $v_{s}$.",
+          "prompt": "At time $t = 0$, the valve is opened.",
           "answer": "",
           "solution": ""
         },
@@ -922,7 +965,8 @@
         },
         {
           "label": "c",
-          "prompt": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u8_80_pq16c.png}\n\nTank Z is a large tank whose top is open to the air and is shaped as shown in Figure 3. The bottom of Tank Z is connected to a short horizontal pipe with a closed valve. Tank Z is filled with water to a height $h_{0}$ above the horizontal pipe.\n\nAt time $t = 0$, the valve of Tank Z is opened.\n\nDoes the speed $v_{s}$ at which the surface of the water moves downward increase, decrease, or remain the same over time as water exits the other end of the pipe? Justify your answer by using or referencing equations from both part (b)(i) and part (b)(ii).",
+          "pre": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u8_80_pq16c.png}\n\nTank Z is a large tank whose top is open to the air and is shaped as shown in Figure 3. The bottom of Tank Z is connected to a short horizontal pipe with a closed valve. Tank Z is filled with water to a height $h_{0}$ above the horizontal pipe.\n\nAt time $t = 0$, the valve of Tank Z is opened.",
+          "prompt": "Does the speed $v_{s}$ at which the surface of the water moves downward increase, decrease, or remain the same over time as water exits the other end of the pipe? Justify your answer by using or referencing equations from both part (b)(i) and part (b)(ii).",
           "answer": "The surface speed $v_{s}$ decreases over time.",
           "solution": "From part (b)(i), $v_{p} = \\sqrt{v_{s}^{2} + 2gh}$ (or $v_{p} \\approx \\sqrt{2gh}$ when $R \\gg r$), so as the water level falls and $h$ decreases, the exit speed $v_{p}$ decreases. From part (b)(ii), $v_{p} = \\frac{R^{2}}{r^{2}}v_{s}$, which gives $v_{s} = \\frac{r^{2}}{R^{2}}v_{p}$. In Tank Z the radius $R$ of the water surface increases as the level falls, so $\\frac{r^{2}}{R^{2}}$ decreases while $v_{p}$ also decreases. Both changes make $v_{s}$ smaller, so the surface moves downward more slowly as time goes on."
         }
@@ -985,13 +1029,15 @@
         },
         {
           "label": "e",
-          "prompt": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u8_80_pq17b.png}\n\nA large piece of ice is placed in the water in the tank. The ice floats as shown above. Over time, the ice melts and eventually completely mixes with the water in the tank.\n\nAs the ice melts, does the pressure at the bottom of the tank increase, decrease, or remain the same? Justify your answer.",
+          "pre": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u8_80_pq17b.png}\n\nA large piece of ice is placed in the water in the tank. The ice floats as shown above. Over time, the ice melts and eventually completely mixes with the water in the tank.",
+          "prompt": "As the ice melts, does the pressure at the bottom of the tank increase, decrease, or remain the same? Justify your answer.",
           "answer": "The pressure at the bottom of the tank remains the same.",
           "solution": "The total mass of water and ice in the tank does not change as the ice melts, so the total weight pushing down on the bottom remains the same. Also, the floating ice displaces a volume of water whose weight equals the ice's weight, and when it melts it produces exactly that volume of water, so the water level does not change. With the same total weight and the same bottom area, the pressure at the bottom stays the same."
         },
         {
           "label": "f",
-          "prompt": "Students draw the following graphs to represent the buoyant force $F_{B}$ exerted on the ice by the water, as a function of the volume of ice $V_{\\mathrm{sub}}$ that is submerged in the water.\n\n\\includegraphics[width=0.67\\linewidth]{media/ap1_u8_80_pq17c.png}\n\nWhich graph correctly shows the relationship between $F_{B}$ and $V_{\\mathrm{sub}}$? Justify your answer.",
+          "pre": "Students draw the following graphs to represent the buoyant force $F_{B}$ exerted on the ice by the water, as a function of the volume of ice $V_{\\mathrm{sub}}$ that is submerged in the water.\n\n\\includegraphics[width=0.67\\linewidth]{media/ap1_u8_80_pq17c.png}",
+          "prompt": "Which graph correctly shows the relationship between $F_{B}$ and $V_{\\mathrm{sub}}$? Justify your answer.",
           "answer": "Graph 4.",
           "solution": "The buoyant force is given by $F_{B} = \\rho_{W}gV_{\\mathrm{sub}}$. The water density and $g$ are constant, so $F_{B}$ is directly proportional to the submerged volume: the graph is a straight line with a constant positive slope that passes through the origin, with $F_{B} = 0$ when no ice is submerged. That matches Graph 4."
         }
@@ -1054,13 +1100,15 @@
         },
         {
           "label": "e",
-          "prompt": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u8_80_pq18b.png}\n\nA piece of wood is placed in the water in the tank. The wood floats, and several metal blocks are placed on top of the wood, but the wood is never completely submerged in the water, as shown above.\n\nDoes the pressure at the bottom of the tank increase, decrease, or remain the same as the metal blocks are added to the wood? Justify your answer.",
+          "pre": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u8_80_pq18b.png}\n\nA piece of wood is placed in the water in the tank. The wood floats, and several metal blocks are placed on top of the wood, but the wood is never completely submerged in the water, as shown above.",
+          "prompt": "Does the pressure at the bottom of the tank increase, decrease, or remain the same as the metal blocks are added to the wood? Justify your answer.",
           "answer": "The pressure at the bottom of the tank increases.",
           "solution": "As metal blocks are added, the total mass and weight of the water-wood-blocks system increase. The bottom of the tank must support this greater weight, so the downward force of the water on the bottom increases. Since the bottom area is unchanged, the pressure at the bottom increases. The extra weight also displaces more water, raising the water level, which further increases the pressure at the bottom."
         },
         {
           "label": "f",
-          "prompt": "Students draw the following graphs to represent the buoyant force $F_{B}$ exerted on the wood by the water as a function of the mass of the metal blocks $m_{M}$ placed on top of the wood.\n\n\\includegraphics[width=0.67\\linewidth]{media/ap1_u8_80_pq18c.png}\n\nWhich graph correctly shows the relationship between $F_{B}$ and $m_{M}$? Justify your answer.",
+          "pre": "Students draw the following graphs to represent the buoyant force $F_{B}$ exerted on the wood by the water as a function of the mass of the metal blocks $m_{M}$ placed on top of the wood.\n\n\\includegraphics[width=0.67\\linewidth]{media/ap1_u8_80_pq18c.png}",
+          "prompt": "Which graph correctly shows the relationship between $F_{B}$ and $m_{M}$? Justify your answer.",
           "answer": "Graph 3.",
           "solution": "Since the wood floats and is never completely submerged, the upward buoyant force balances the total downward weight of the wood and the metal blocks: $F_{B} = M_{\\mathrm{wood}}g + m_{M}g$. Thus $F_{B}$ increases linearly with $m_{M}$ with slope $g$, and when no blocks are added ($m_{M} = 0$) there is still a nonzero buoyant force equal to the weight of the wood. That is a straight line with a positive vertical intercept and positive slope, which is Graph 3."
         }
@@ -1123,13 +1171,15 @@
         },
         {
           "label": "e",
-          "prompt": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u8_80_pq19b.png}\n\nA large rock is at rest at the bottom of the tank. A maintenance worker attempts to remove the rock by slowly lifting the rock out of the water with a rope. When the rock has almost completely been removed from the water, the rope breaks and the rock falls back into the water.\n\nExplain why the rope does not break until a certain amount of the rock has been removed from the water.",
+          "pre": "\\includegraphics[width=0.18\\linewidth]{media/ap1_u8_80_pq19b.png}\n\nA large rock is at rest at the bottom of the tank. A maintenance worker attempts to remove the rock by slowly lifting the rock out of the water with a rope. When the rock has almost completely been removed from the water, the rope breaks and the rock falls back into the water.",
+          "prompt": "Explain why the rope does not break until a certain amount of the rock has been removed from the water.",
           "answer": "As more of the rock is lifted out of the water, the buoyant force on it decreases, so the tension in the rope must increase; the rope breaks only once the tension exceeds the rope's strength.",
           "solution": "While the rock is being lifted slowly, the forces on it are balanced: the upward tension and buoyant force together equal its weight, so $T = mg - F_{B}$. As more of the rock rises above the water, the submerged volume $V_{\\mathrm{sub}}$ decreases and the buoyant force $F_{B} = \\rho_{w}V_{\\mathrm{sub}}g$ decreases. The tension must therefore increase to support more of the rock's weight. The rope breaks only after enough of the rock has emerged that the tension exceeds the rope's maximum strength."
         },
         {
           "label": "f",
-          "prompt": "Students draw the following graphs to represent the net downward force $F_{W}$ exerted on the tank by the water as a function of the volume of the rock $V_{\\mathrm{sub}}$ that is submerged in the water.\n\n\\includegraphics[width=0.67\\linewidth]{media/ap1_u8_80_pq19c.png}\n\nWhich graph correctly shows the relationship between $F_{W}$ and $V_{\\mathrm{sub}}$? Justify your answer.",
+          "pre": "Students draw the following graphs to represent the net downward force $F_{W}$ exerted on the tank by the water as a function of the volume of the rock $V_{\\mathrm{sub}}$ that is submerged in the water.\n\n\\includegraphics[width=0.67\\linewidth]{media/ap1_u8_80_pq19c.png}",
+          "prompt": "Which graph correctly shows the relationship between $F_{W}$ and $V_{\\mathrm{sub}}$? Justify your answer.",
           "answer": "Graph 2.",
           "solution": "The downward force exerted on the tank by the water increases as the buoyant force on the rock increases, and the buoyant force is $F_{B} = \\rho_{W}gV_{\\mathrm{sub}}$. Thus $F_{W}$ increases linearly with the submerged volume $V_{\\mathrm{sub}}$. When no part of the rock is submerged ($V_{\\mathrm{sub}} = 0$), the water still has weight and exerts a nonzero downward force on the tank, so the graph must have a positive vertical intercept. That is the straight line with positive slope and positive intercept in Graph 2."
         }

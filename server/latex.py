@@ -790,13 +790,87 @@ def merge_group_member(q: dict) -> dict:
 
 
 
+#: Part-label shapes as the source prints them: "(a)" for a top-level part,
+#: "i." for a roman sub-item, "1." for a numbered item, and a bold "Part A"
+#: heading for the newer Part A/B style.  Sub-items carry the parent in the
+#: label string ("c i", "Part B i") so the payload stays flat.
+_RE_PART_HEAD = re.compile(r"^Part\s+[A-Z]$")
+_RE_PART_SUB = re.compile(r"^Part\s+([A-Z])\s+([ivx]+)$")
+_RE_LETTERDOT = re.compile(r"^([a-z])\.$")
+_RE_LETTERDOT_SUB = re.compile(r"^([a-z])\.\s+([ivx]+)$")
+_RE_SUB = re.compile(r"^([a-z])\s+([ivx]+)$")
+_RE_NUM = re.compile(r"^[0-9]+$")
+#: Marks where a part-level table (``part["table"]``) sits inside the prompt.
+FRQ_TABLE_TOKEN = "[[TABLE]]"
+
+
+def _frq_part_kind(label: str):
+    """Return (kind, display) for a part label in the source's own style."""
+    label = (label or "").strip()
+    if _RE_PART_HEAD.fullmatch(label):
+        return "part", label
+    match = _RE_PART_SUB.fullmatch(label)
+    if match:
+        return "sub", match.group(2)
+    if _RE_LETTERDOT.fullmatch(label):
+        return "letterdot", label
+    match = _RE_LETTERDOT_SUB.fullmatch(label)
+    if match:
+        return "sub", match.group(2)
+    match = _RE_SUB.fullmatch(label)
+    if match:
+        return "sub", match.group(2)
+    if _RE_NUM.fullmatch(label):
+        return "num", label
+    return "letter", "(" + label + ")"
+
+
+def _frq_label_text(label: str) -> str:
+    """Label as it reads in the answer/solution block: (a), (c)(i), Part A."""
+    kind, display = _frq_part_kind(label)
+    if kind == "part":
+        return display
+    if kind == "sub":
+        tokens = (label or "").strip().split()
+        if tokens[0] == "Part":
+            return "Part %s(%s)" % (tokens[1], display)
+        return "(%s)(%s)" % (tokens[0].rstrip("."), display)
+    if kind == "num":
+        return "(" + display + ")"
+    if kind == "letterdot":
+        return display
+    return display
+
+
+def _frq_text_with_table(raw: str, spec: dict) -> str:
+    """Hardened prompt text with every ``[[TABLE]]`` replaced by the table."""
+    raw = (raw or "").strip()
+    if not raw:
+        return ""
+    if FRQ_TABLE_TOKEN not in raw:
+        return tex_safe(raw)
+    chunks = raw.split(FRQ_TABLE_TOKEN)
+    pieces = []
+    for index, chunk in enumerate(chunks):
+        chunk = chunk.strip("\n")
+        if chunk.strip():
+            pieces.append(tex_safe(chunk))
+        if index < len(chunks) - 1 and spec:
+            pieces.append(stem_table_latex(spec))
+    return "\n\n".join(pieces)
+
+
 def frq_parts_latex(q: dict, show_answer: bool = False,
                     show_solution: bool = False) -> list:
     """Free-response parts: the (a)/(b)/(c) prompts and their answers.
 
-    A free-response question has no options; its structure is the list of parts,
-    each with its own prompt, answer and worked solution.  Returning a list of
-    lines lets ``question_body`` slot them in exactly where options would go.
+    Labels keep the source's own form: plain "(a)" for a top-level part,
+    an indented "i." for a roman sub-item, plain "1." for a numbered item and
+    a bold "Part A" heading on its own line.  Material printed before a part's
+    label goes in ``part["pre"]``; a table that belongs to the part goes in
+    ``part["table"]`` and is placed wherever the prompt has ``[[TABLE]]``.
+    Returning a list of lines lets ``question_body`` slot them in exactly
+    where options would go.
     """
     parts = q.get("frq_parts") or []
     if not parts:
@@ -804,9 +878,35 @@ def frq_parts_latex(q: dict, show_answer: bool = False,
     out = []
     for part in parts:
         label = str(part.get("label") or "").strip()
-        prompt = tex_safe((part.get("prompt") or "").strip())
-        if prompt:
-            out.append(f"\\textbf{{({label})}}\\ {prompt}")
+        spec = part.get("table") or {}
+        pre_raw = str(part.get("pre") or "").strip()
+        prompt_raw = str(part.get("prompt") or "").strip()
+        pre = _frq_text_with_table(pre_raw, spec)
+        if pre:
+            out.append(pre)
+            out.append("")
+        prompt = _frq_text_with_table(prompt_raw, spec)
+        if spec and FRQ_TABLE_TOKEN not in pre_raw + prompt_raw:
+            table = stem_table_latex(spec)
+            prompt = (prompt + "\n\n" + table).strip() if prompt else table
+        kind, display = _frq_part_kind(label)
+        if kind == "part":
+            # A "Part A" heading is printed even when the part has no sentence
+            # of its own and only introduces its sub-items.
+            out.append(f"\\textbf{{{display}}}")
+            out.append("")
+            if prompt:
+                out.append(prompt)
+                out.append("")
+        elif prompt or kind in ("letter", "letterdot", "num"):
+            if kind == "sub":
+                out.append(f"\\noindent\\hspace*{{1.5em}}{display}.\\ {prompt}")
+            elif kind == "num":
+                out.append(f"{display}.\\ {prompt}")
+            elif kind == "letterdot":
+                out.append(f"{display}\\ {prompt}".rstrip())
+            else:
+                out.append(f"{display}\\ {prompt}".rstrip())
             # Each part is its own paragraph, as in the book; a bare newline
             # would only separate them by a space and run the parts together.
             out.append("")
@@ -815,18 +915,19 @@ def frq_parts_latex(q: dict, show_answer: bool = False,
         for part in parts:
             answer = tex_safe((part.get("answer") or "").strip())
             if answer:
-                bits.append(f"({part.get('label', '')}) {answer}")
+                bits.append(f"{_frq_label_text(str(part.get('label') or ''))} {answer}")
         if bits:
             out.append("\\textbf{Answer:} " + " ".join(bits))
     if show_solution:
         solutions = [
-            (str(part.get("label") or ""), tex_safe((part.get("solution") or "").strip()))
+            (_frq_label_text(str(part.get("label") or "")),
+             tex_safe((part.get("solution") or "").strip()))
             for part in parts if (part.get("solution") or "").strip()
         ]
         if solutions:
             out.append("\\paragraph*{Solution.}")
             for label, solution in solutions:
-                out.append(f"\\textbf{{({label})}}\\ {solution}")
+                out.append(f"\\textbf{{{label}}}\\ {solution}")
     return out
 
 

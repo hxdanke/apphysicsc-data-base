@@ -31,25 +31,25 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "The figure below shows the disk and coin as viewed from above. Draw and label vectors on the figure below to show the instantaneous acceleration and linear velocity vectors for the coin when it is at the position shown.\n\n\\includegraphics[width=0.28\\linewidth]{media/ap1_u2_20_pq1b.png}",
           "answer": "Velocity tangent to the circle, pointing in the direction of motion, and acceleration pointing radially inward toward the center of the disk",
           "solution": "The coin moves counterclockwise, so its velocity vector is tangent to the circle at the coin's position, perpendicular to the radius drawn to the coin. Uniform circular motion has no tangential acceleration, so the only acceleration is centripetal: an arrow along the radius, pointing toward the center of the disk."
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "Determine the linear speed of the coin.",
           "answer": "$0.60\\ \\mathrm{m/s}$ (accepted range $0.58$–$0.60\\ \\mathrm{m/s}$)",
           "solution": "One revolution carries the coin once around the circumference $2\\pi R$, so the speed is the circumference divided by the period:\n\n$v = \\frac{2\\pi R}{T} = \\frac{2\\pi(0.14\\ \\mathrm{m})}{1.5\\ \\mathrm{s}} = 0.60\\ \\mathrm{m/s}$"
         },
         {
-          "label": "c",
+          "label": "c.",
           "prompt": "The rate of rotation of the disk is gradually increased. The coefficient of static friction between the coin and the disk is 0.50. Determine the linear speed of the coin when it just begins to slip.",
           "answer": "$0.83\\ \\mathrm{m/s}$ (accepted range $0.80$–$0.84\\ \\mathrm{m/s}$)",
           "solution": "The coin travels in a circle, so static friction must supply the centripetal force. At the instant the coin is about to slip the friction is at its maximum, $f = \\mu_{s}N = \\mu_{s}mg$:\n\n$\\mu_{s}mg = \\frac{mv^{2}}{r}$\n\n$v = \\sqrt{\\mu_{s}rg} = \\sqrt{(0.50)(0.14\\ \\mathrm{m})(9.8\\ \\mathrm{m/s}^{2})} = 0.83\\ \\mathrm{m/s}$"
         },
         {
-          "label": "d",
+          "label": "d.",
           "prompt": "If the experiment in part (c) were repeated with a second, identical coin glued to the top of the first coin, how would this affect the answer to part (c)? Explain your reasoning.",
           "answer": "There is no change to the answer in part (c).",
           "solution": "Doubling the mass doubles the maximum static friction ($\\mu_{s}2mg$) and at the same time doubles the centripetal force needed at a given speed ($2mv^{2}/r$). Since the mass appears on both sides of $\\mu_{s}mg = mv^{2}/r$, it cancels and the slipping speed $v = \\sqrt{\\mu_{s}rg}$ is unchanged."
@@ -87,25 +87,31 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "On the grid below, graph the velocity of the elevator as a function of time.\n\n\\includegraphics[width=0.72\\linewidth]{media/ap1_u2_20_pq2b.png}",
           "answer": "A positive constant $+1.5\\ \\mathrm{m/s}$ from 0 to 8 s, decreasing to zero between 8 s and 10 s, zero from 10 s to 18 s, decreasing to $-2.4\\ \\mathrm{m/s}$ between 18 s and 20 s, then constant at $-2.4\\ \\mathrm{m/s}$ from 20 s to 25 s",
           "solution": "The velocity is the slope of the position graph. From 0 to 8 s the elevator rises 12 m in 8 s, so $v = +1.5\\ \\mathrm{m/s}$; from 10 s to 18 s the position does not change, so $v = 0$; from 20 s to 25 s it descends 12 m in 5 s, so $v = -2.4\\ \\mathrm{m/s}$. The two short intervals 8–10 s and 18–20 s are the non-vertical transitions between these constant values, so the graph is a set of horizontal segments joined by short ramps."
         },
         {
-          "label": "b i",
+          "label": "b.",
+          "prompt": "",
+          "answer": "",
+          "solution": ""
+        },
+        {
+          "label": "b. i",
           "prompt": "Calculate the average acceleration for the time period $t = 8\\ \\mathrm{s}$ to $t = 10\\ \\mathrm{s}$.",
           "answer": "$a_{\\mathrm{avg}} = -0.75\\ \\mathrm{m/s}^{2}$",
           "solution": "The average acceleration is the change in velocity divided by the time interval. From part (a) the velocity falls from $+1.5\\ \\mathrm{m/s}$ to zero in those two seconds:\n\n$a_{\\mathrm{avg}} = \\frac{\\Delta v}{\\Delta t} = \\frac{0 - 1.5\\ \\mathrm{m/s}}{2\\ \\mathrm{s}} = -0.75\\ \\mathrm{m/s}^{2}$\n\nThe negative sign means the acceleration points downward, opposite the motion."
         },
         {
-          "label": "b ii",
+          "label": "b. ii",
           "prompt": "On the box below that represents the elevator, draw a vector to represent the direction of this average acceleration.\n\n\\includegraphics[width=0.05\\linewidth]{media/ap1_u2_20_pq2c.png}",
           "answer": "A downward arrow drawn on the box",
           "solution": "The average acceleration is negative, and the positive direction is upward, so the vector points straight down from the box."
         },
         {
-          "label": "c",
+          "label": "c.",
           "prompt": "Suppose that there is a passenger of mass 70 kg in the elevator. Calculate the apparent weight of the passenger at time $t = 4\\ \\mathrm{s}$.",
           "answer": "$W_{\\mathrm{app}} = 686\\ \\mathrm{N}$ (or 700 N using $g = 10\\ \\mathrm{m/s}^{2}$)",
           "solution": "At $t = 4\\ \\mathrm{s}$ the elevator moves at the constant speed of $1.5\\ \\mathrm{m/s}$, so its acceleration is zero. Newton's second law for the passenger then gives the normal force equal to the weight:\n\n$N - mg = 0$\n\n$W_{\\mathrm{app}} = N = mg = (70\\ \\mathrm{kg})(9.8\\ \\mathrm{m/s}^{2}) = 686\\ \\mathrm{N}$"
@@ -121,11 +127,16 @@
       "number": 3,
       "page": 10,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=1.00\\linewidth]{media/ap1_u2_20_pq3.png}\n\nAn experiment is performed using the apparatus above. A small disk of mass $m_{1}$ on a frictionless table is attached to one end of a string. The string passes through a hole in the table and an attached narrow, vertical plastic tube. An object of mass $m_{2}$ is hung at the other end of the string. A student holding the tube makes the disk rotate in a circle of constant radius $r$, while another student measures the period $P$.\n\nThe procedure is repeated, and the period $P$ is determined for four different values of $m_{2}$, where $m_{1} = 0.012\\ \\mathrm{kg}$ and $r = 0.80\\ \\mathrm{m}$. The data, which are presented in the table below, can be used to compute an experimental value for $g$.",
+      "stem": "\\includegraphics[width=1.00\\linewidth]{media/ap1_u2_20_pq3.png}\n\nAn experiment is performed using the apparatus above. A small disk of mass $m_{1}$ on a frictionless table is attached to one end of a string. The string passes through a hole in the table and an attached narrow, vertical plastic tube. An object of mass $m_{2}$ is hung at the other end of the string. A student holding the tube makes the disk rotate in a circle of constant radius $r$, while another student measures the period $P$.",
       "images": [
         {
           "file": "ap1_u2_20_pq3.png",
           "rel": "media/ap1_u2_20_pq3.png",
+          "width": 1.0
+        },
+        {
+          "file": "ap1_u2_20_pq3c.png",
+          "rel": "media/ap1_u2_20_pq3c.png",
           "width": 1.0
         }
       ],
@@ -142,12 +153,46 @@
         {
           "label": "b",
           "prompt": "What quantities should be graphed to yield a straight line with a slope that could be used to determine $g$?",
+          "pre": "The procedure is repeated, and the period $P$ is determined for four different values of $m_{2}$, where $m_{1} = 0.012\\ \\mathrm{kg}$ and $r = 0.80\\ \\mathrm{m}$. The data, which are presented below, can be used to compute an experimental value for $g$.\n\n[[TABLE]]",
+          "table": {
+            "headers": [],
+            "rows": [
+              [
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "$m_{2}$ (kg)",
+                "0.020",
+                "0.040",
+                "0.060",
+                "0.080"
+              ],
+              [
+                "$P$ (s)",
+                "1.40",
+                "1.05",
+                "0.80",
+                "0.75"
+              ],
+              [
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            ]
+          },
           "answer": "$\\frac{1}{P^{2}}$ and $m_{2}$ (equivalently $P^{2}$ and $\\frac{1}{m_{2}}$, or $P$ and $\\frac{1}{\\sqrt{m_{2}}}$)",
           "solution": "Squaring the derived equation isolates the measured period:\n\n$\\frac{1}{P^{2}} = \\frac{g}{4\\pi^{2}m_{1}r}m_{2}$\n\nThat is a straight line through the origin when $\\frac{1}{P^{2}}$ is plotted against $m_{2}$, with slope $\\frac{g}{4\\pi^{2}m_{1}r}$. Plotting $P^{2}$ against $\\frac{1}{m_{2}}$ or $P$ against $\\frac{1}{\\sqrt{m_{2}}}$ is equally linear."
         },
         {
           "label": "c",
-          "prompt": "On the grid below, plot the quantities determined in part (b), label the axes, and draw the best-fit line to the data. You may use the blank rows above to record any values you may need to calculate.",
+          "prompt": "On the grid below, plot the quantities determined in part (b), label the axes, and draw the best-fit line to the data. You may use the blank rows above to record any values you may need to calculate.\n\n\\includegraphics[width=1.00\\linewidth]{media/ap1_u2_20_pq3c.png}",
           "answer": "A graph of $\\frac{1}{P^{2}}$ (about 0.51 to 1.78 $\\mathrm{s}^{-2}$) against $m_{2}$ (0.020 to 0.080 kg) with both axes labelled and a straight best-fit line through the points",
           "solution": "First compute $\\frac{1}{P^{2}}$ for each period: 0.51, 0.91, 1.56 and 1.78 $\\mathrm{s}^{-2}$ for $m_{2} = 0.020$, 0.040, 0.060 and 0.080 kg. Put $\\frac{1}{P^{2}}$ on the vertical axis and $m_{2}$ on the horizontal axis, choose scales that use most of the grid, plot the four points and draw the straight line that best follows them; the line passes close to the origin."
         },
@@ -159,27 +204,9 @@
         }
       ],
       "fixed_figure_widths": [
-        "ap1_u2_20_pq3.png"
-      ],
-      "stem_table": {
-        "position": "after",
-        "headers": [
-          "$m_{2}$ (kg)",
-          "0.020",
-          "0.040",
-          "0.060",
-          "0.080"
-        ],
-        "rows": [
-          [
-            "$P$ (s)",
-            "1.40",
-            "1.05",
-            "0.80",
-            "0.75"
-          ]
-        ]
-      }
+        "ap1_u2_20_pq3.png",
+        "ap1_u2_20_pq3c.png"
+      ]
     },
     {
       "number": 4,
@@ -203,31 +230,31 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "On the dots below that represent the students, draw and label free-body diagrams showing the forces on Student A and on Student B.\n\n\\includegraphics[width=0.17\\linewidth]{media/ap1_u2_20_pq4b.png}",
           "answer": "Student A: weight down, normal force from the floor up, tension up. Student B: weight down and tension up.",
           "solution": "Student A is at rest on the floor and holds the rope, so three forces act on her: her weight, the normal force of the floor and the tension in the rope, all three along the vertical. Student B hangs from the other end of the rope, so only the tension (up) and her weight (down) act on her."
         },
         {
-          "label": "b",
-          "prompt": "Calculate the magnitude of the force exerted by the floor on Student A.\n\nStudent B now climbs up the rope at a constant acceleration of $0.25\\ \\mathrm{m/s}^{2}$ with respect to the floor.",
+          "label": "b.",
+          "prompt": "Calculate the magnitude of the force exerted by the floor on Student A. Student B now climbs up the rope at a constant acceleration of $0.25\\ \\mathrm{m/s}^{2}$ with respect to the floor.",
           "answer": "$N = 98\\ \\mathrm{N}$ (or 100 N using $g = 10\\ \\mathrm{m/s}^{2}$)",
           "solution": "Student B is at rest, so the tension equals her weight:\n\n$T = m_{B}g = (60\\ \\mathrm{kg})(9.8\\ \\mathrm{m/s}^{2}) = 588\\ \\mathrm{N}$\n\nStudent A is also at rest, so the forces on her sum to zero, and eliminating $T$ gives the normal force:\n\n$\\Sigma F_{A} = T + N - m_{A}g = 0$\n\n$N = m_{A}g - m_{B}g = (70 - 60)\\ \\mathrm{kg}(9.8\\ \\mathrm{m/s}^{2}) = 98\\ \\mathrm{N}$"
         },
         {
-          "label": "c",
+          "label": "c.",
           "prompt": "Calculate the tension in the rope while Student B is accelerating.",
           "answer": "$T = 603\\ \\mathrm{N}$ (or 615 N using $g = 10\\ \\mathrm{m/s}^{2}$)",
           "solution": "Newton's second law for Student B, who accelerates upward at $0.25\\ \\mathrm{m/s}^{2}$ with the tension up and her weight down:\n\n$\\Sigma F_{B} = T - m_{B}g = m_{B}a$\n\n$T = m_{B}g + m_{B}a = 588\\ \\mathrm{N} + (60\\ \\mathrm{kg})(0.25\\ \\mathrm{m/s}^{2}) = 603\\ \\mathrm{N}$"
         },
         {
-          "label": "d",
+          "label": "d.",
           "prompt": "As Student B is accelerating, is Student A pulled upward off the floor? Justify your answer.",
           "answer": "No; the tension is less than her weight.",
           "solution": "Student A leaves the floor only if the tension exceeds her weight, $m_{A}g = (70\\ \\mathrm{kg})(9.8\\ \\mathrm{m/s}^{2}) = 686\\ \\mathrm{N}$. The tension is 603 N, which is smaller, so the floor still pushes up on her with $686 - 603 = 83\\ \\mathrm{N}$ and she stays on the floor."
         },
         {
-          "label": "e",
+          "label": "e.",
           "prompt": "With what minimum acceleration must Student B climb up the rope to lift Student A upward off the floor?",
           "answer": "$a = 1.63\\ \\mathrm{m/s}^{2}$ (or $1.67\\ \\mathrm{m/s}^{2}$ using $g = 10\\ \\mathrm{m/s}^{2}$)",
           "solution": "The smallest tension that lifts Student A is her weight, $T = 686\\ \\mathrm{N}$. Applying Newton's second law to Student B with that tension:\n\n$T - m_{B}g = m_{B}a$\n\n$a = \\frac{T}{m_{B}} - g = \\frac{686\\ \\mathrm{N}}{60\\ \\mathrm{kg}} - 9.8\\ \\mathrm{m/s}^{2} = 1.63\\ \\mathrm{m/s}^{2}$"
@@ -279,7 +306,8 @@
         },
         {
           "label": "d",
-          "prompt": "The string is now cut at point $P$. Calculate the time taken by the 4.0 kg block to hit the floor.",
+          "prompt": "Calculate the time taken by the 4.0 kg block to hit the floor.",
+          "pre": "The string is now cut at point $P$.",
           "answer": "$t = 0.38\\ \\mathrm{s}$ (or 0.37 s using $g = 10\\ \\mathrm{m/s}^{2}$)",
           "solution": "Once the string is cut nothing holds the 4.0 kg block, so it falls freely from rest through 0.70 m:\n\n$y = \\frac{1}{2}gt^{2}$\n\n$t = \\sqrt{\\frac{2y}{g}} = \\sqrt{\\frac{2(0.70\\ \\mathrm{m})}{9.8\\ \\mathrm{m/s}^{2}}} = 0.38\\ \\mathrm{s}$\n\nUsing energy conservation to find the speed at the floor and then a kinematic equation gives the same time."
         },
@@ -323,31 +351,37 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "Draw a free-body diagram showing and labeling all the forces acting on the student, who is represented by the dot below.\n\n\\includegraphics[width=0.07\\linewidth]{media/ap1_u2_20_pq6.png}",
           "answer": "An upward normal force labeled as the force from the scale and a downward weight $mg$",
           "solution": "Only two forces act on the student: the normal force from the platform scale, directed upward, and the gravitational force, directed downward. The scale reading is the magnitude of that normal force."
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "Derive an expression for the reading on the scale in terms of the acceleration $a$ of the elevator, the mass $m$ of the student, and fundamental constants.\n\nAn inspector provides the student with the following graph showing the acceleration $a$ of the elevator as a function of time $t$.\n\n\\includegraphics[width=0.72\\linewidth]{media/ap1_u2_20_pq6b.png}",
           "answer": "$N = m(g + a)$",
           "solution": "Start from Newton's second law for the student, with up positive:\n\n$N - mg = ma$\n\nSolving for the normal force, which is the scale reading:\n\n$N = mg + ma = m(g + a)$"
         },
         {
-          "label": "c i",
+          "label": "c.",
+          "prompt": "",
+          "answer": "",
+          "solution": ""
+        },
+        {
+          "label": "c. i",
           "prompt": "During what time interval(s) is the force exerted by the platform scale on the student a maximum value?",
           "answer": "$12\\ \\mathrm{s}$ to $16\\ \\mathrm{s}$",
           "solution": "The scale reading is $N = m(g + a)$, so it is largest where the acceleration has its largest positive value. The graph shows $a = +1.2\\ \\mathrm{m/s}^{2}$ from 12 s to 16 s."
         },
         {
-          "label": "c ii",
+          "label": "c. ii",
           "prompt": "Calculate the magnitude of that maximum force for a 45 kg student.",
           "answer": "$N = 500\\ \\mathrm{N}$",
           "solution": "Using the expression from part (b) with the maximum acceleration:\n\n$N = m(g + a) = (45\\ \\mathrm{kg})(9.8\\ \\mathrm{m/s}^{2} + 1.2\\ \\mathrm{m/s}^{2}) = (45\\ \\mathrm{kg})(11.0\\ \\mathrm{m/s}^{2}) = 500\\ \\mathrm{N}$"
         },
         {
-          "label": "d",
+          "label": "d.",
           "prompt": "During what time interval(s) is the speed of the elevator constant?",
           "answer": "From 7 s to 10 s and from 17 s to 20 s",
           "solution": "The speed is constant when the acceleration is zero, which the graph shows between 7 s and 10 s and between 17 s and 20 s."
@@ -363,57 +397,94 @@
       "page": 32,
       "qtype": "frq",
       "stem": "A student wants to determine the coefficient of static friction between a long, flat wood board and a small wood block.",
-      "images": [
-        {
-          "file": "ap1_u2_20_pq7.png",
-          "rel": "media/ap1_u2_20_pq7.png",
-          "width": 0.44
-        }
-      ],
+      "images": [],
       "answer": "",
       "solution": "Part (a i). One end of the board rests on the table and is slowly raised. The diagram shows the board at an angle $\\theta$ to the horizontal with the block on it and a protractor at the lower end marking the angle; $\\theta$ is the only quantity that needs to be measured, and the protractor measures it.\n\nPart (a ii). Place the block at rest on the horizontal board and slowly lift one end. When the block just begins to slide, stop and use the protractor to measure the angle $\\theta$ between the board and the table. Repeat the trial several times with the block at different positions along the board, and use the average angle; averaging over several trials and several locations reduces the effect of variations in the board's surface.\n\nPart (b). At the angle where the block just begins to slide, the component of the weight parallel to the board is just balanced by the maximum static friction, and the normal force balances the perpendicular component:\n\n$mg\\sin\\theta = \\mu_{s}N$  with  $N = mg\\cos\\theta$\n\n$\\mu_{s} = \\frac{mg\\sin\\theta}{mg\\cos\\theta} = \\tan\\theta$\n\nPart (c). Group 5's result (0.74 kinetic, 0.23 static) is an outlier in both columns. With that result set aside, every group found the static coefficient larger than the kinetic coefficient, and the class average of 0.49 for each hides the systematic difference that the individual groups measured; the data therefore do not support the hypothesis that the two coefficients are equal.\n\nPart (d). The coefficient of static friction is a property of the two surfaces in contact, not of the object. In $\\mu_{s} = \\tan\\theta$ the mass never appears, and doubling the mass doubles both the friction force and the normal force, so the angle at which the block slips is unchanged.",
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "Describe an experiment for determining the coefficient of static friction between the wood board and the wood block. Assume equipment usually found in a school physics laboratory is available.",
           "answer": "",
           "solution": ""
         },
         {
-          "label": "a i",
+          "label": "a. i",
           "prompt": "Draw a diagram of the experimental setup of the board and block. In your diagram, indicate each quantity that would be measured and draw or state what equipment would be used to measure each quantity.",
           "answer": "The board tilted at an angle $\\theta$ with one end on the table, the block resting on the board, and a protractor at the bottom end to measure the angle",
           "solution": "One end of the board rests on the table and is slowly raised. The diagram shows the board at an angle $\\theta$ to the horizontal with the block on it and a protractor at the lower end marking the angle; $\\theta$ is the only quantity that needs to be measured, and the protractor measures it."
         },
         {
-          "label": "a ii",
+          "label": "a. ii",
           "prompt": "Describe the overall procedure to be used, including any steps necessary to reduce experimental uncertainty. Give enough detail so that another student could replicate the experiment.",
           "answer": "Slowly raise one end of the board until the block just begins to slide, and record the angle $\\theta$; repeat at several places on the board and average the angles.",
           "solution": "Place the block at rest on the horizontal board and slowly lift one end. When the block just begins to slide, stop and use the protractor to measure the angle $\\theta$ between the board and the table. Repeat the trial several times with the block at different positions along the board, and use the average angle; averaging over several trials and several locations reduces the effect of variations in the board's surface."
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "Derive an equation for the coefficient of static friction in terms of quantities measured in the procedure from part (a).",
           "answer": "$\\mu_{s} = \\tan\\theta$",
           "solution": "At the angle where the block just begins to slide, the component of the weight parallel to the board is just balanced by the maximum static friction, and the normal force balances the perpendicular component:\n\n$mg\\sin\\theta = \\mu_{s}N$  with  $N = mg\\cos\\theta$\n\n$\\mu_{s} = \\frac{mg\\sin\\theta}{mg\\cos\\theta} = \\tan\\theta$"
         },
         {
-          "label": "c",
-          "prompt": "A physics class consisting of six lab groups wants to test the hypothesis that the coefficient of static friction between the board and the block equals the coefficient of kinetic friction between the board and the block. Each group determines the coefficients of kinetic and static friction between the board and the block. The groups' results are shown below, with the class averages indicated in the bottom row.\n\n\\includegraphics[width=0.44\\linewidth]{media/ap1_u2_20_pq7.png}\n\nBased on these data, what conclusion should the students make about the hypothesis that the coefficients of static and kinetic friction are equal?\n\n\\_\\_\\_\\_\\_ The static and kinetic coefficients are equal.\n\n\\_\\_\\_\\_\\_ The static and kinetic coefficients are not equal.\n\nBriefly justify your reasoning.",
+          "label": "c.",
+          "prompt": "Based on these data, what conclusion should the students make about the hypothesis that the coefficients of static and kinetic friction are equal?\n\n\\_\\_\\_\\_\\_ The static and kinetic coefficients are equal.\n\n\\_\\_\\_\\_\\_ The static and kinetic coefficients are not equal.\n\nBriefly justify your reasoning.",
+          "pre": "A physics class consisting of six lab groups wants to test the hypothesis that the coefficient of static friction between the board and the block equals the coefficient of kinetic friction between the board and the block. Each group determines the coefficients of kinetic and static friction between the board and the block. The groups' results are shown below, with the class averages indicated in the bottom row.\n\n[[TABLE]]",
+          "table": {
+            "headers": [
+              "Lab Group Number",
+              "Coefficient of Kinetic Friction",
+              "Coefficient of Static Friction"
+            ],
+            "rows": [
+              [
+                "1",
+                "0.45",
+                "0.54"
+              ],
+              [
+                "2",
+                "0.46",
+                "0.52"
+              ],
+              [
+                "3",
+                "0.42",
+                "0.56"
+              ],
+              [
+                "4",
+                "0.43",
+                "0.55"
+              ],
+              [
+                "5",
+                "0.74",
+                "0.23"
+              ],
+              [
+                "6",
+                "0.44",
+                "0.54"
+              ],
+              [
+                "Average",
+                "0.49",
+                "0.49"
+              ]
+            ]
+          },
           "answer": "The static and kinetic coefficients are not equal.",
           "solution": "Group 5's result (0.74 kinetic, 0.23 static) is an outlier in both columns. With that result set aside, every group found the static coefficient larger than the kinetic coefficient, and the class average of 0.49 for each hides the systematic difference that the individual groups measured; the data therefore do not support the hypothesis that the two coefficients are equal."
         },
         {
-          "label": "d",
-          "prompt": "A metal disk is glued to the top of the wood block. The mass of the block-disk system is twice the mass of the original block. Does the coefficient of static friction between the bottom of the block and the board increase, decrease, or remain the same when the disk is added to the block?\n\n\\_\\_\\_\\_\\_ Increase   \\_\\_\\_\\_\\_ Decrease   \\_\\_\\_\\_\\_ Remain the same\n\nBriefly state your reasoning.",
+          "label": "d.",
+          "prompt": "A metal disk is glued to the top of the wood block. The mass of the block-disk system is twice the mass of the original block. Does the coefficient of static friction between the bottom of the block and the board increase, decrease, or remain the same when the disk is added to the block?\n\n\\_\\_\\_\\_\\_ Increase   \\_\\_\\_\\_\\_ Decrease   \\_\\_\\_\\_\\_ Remain the same\n\nBriefly state your reasoning",
           "answer": "Remain the same.",
           "solution": "The coefficient of static friction is a property of the two surfaces in contact, not of the object. In $\\mu_{s} = \\tan\\theta$ the mass never appears, and doubling the mass doubles both the friction force and the normal force, so the angle at which the block slips is unchanged."
         }
       ],
-      "fixed_figure_widths": [
-        "ap1_u2_20_pq7.png"
-      ]
+      "fixed_figure_widths": []
     },
     {
       "number": 8,
@@ -464,7 +535,8 @@
         },
         {
           "label": "b",
-          "prompt": "The figure above shows the toy at the instant the center of the string reaches the top of its trajectory. This is a side view: the sphere on the left is higher than the sphere on the right.\n\n\\includegraphics[width=0.14\\linewidth]{media/ap1_u2_20_pq8d.png}",
+          "prompt": "The figure above shows the toy at the instant the center of the string reaches the top of its trajectory. This is a side view: the sphere on the left is higher than the sphere on the right.",
+          "pre": "\\includegraphics[width=0.14\\linewidth]{media/ap1_u2_20_pq8d.png}",
           "answer": "",
           "solution": ""
         },
@@ -518,25 +590,25 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "On the figures below, draw and label all the forces exerted on the ball when it is at points P and Q, respectively.\n\n\\includegraphics[width=0.58\\linewidth]{media/ap1_u2_20_pq9b.png}",
           "answer": "At $P$: the tension pointing toward the center (horizontally) and the weight pointing down. At $Q$: the tension pointing up and the weight pointing down.",
           "solution": "Only the string and the Earth exert forces on the ball. At $P$ the string is horizontal, so the tension points horizontally toward the center of the circle while the weight is always straight down. At $Q$ the ball is at the bottom, so the tension points straight up toward the center and the weight points straight down; the net of the two, not the tension alone, is the centripetal force."
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "Derive an expression for $v_{\\mathrm{min}}$, the minimum speed the ball can have at point $Z$ without leaving the circular path.",
           "answer": "$v_{\\mathrm{min}} = \\sqrt{Rg}$",
           "solution": "At the top of the circle the string can only pull downward, so the smallest possible centripetal force is the weight alone (the tension just becomes zero):\n\n$F_{\\mathrm{net}} = Ma = Mg$\n\n$\\frac{Mv_{\\mathrm{min}}^{2}}{R} = Mg$  so  $v_{\\mathrm{min}} = \\sqrt{Rg}$\n\nEquivalently, the minimum speed is the one for which the centripetal acceleration $v^{2}/R$ equals $g$."
         },
         {
-          "label": "c",
+          "label": "c.",
           "prompt": "The maximum tension the string can have without breaking is $T_{\\mathrm{max}}$. Derive an expression for $v_{\\mathrm{max}}$, the maximum speed the ball can have at point $Q$ without breaking the string.",
           "answer": "$v_{\\mathrm{max}} = \\sqrt{\\frac{R}{M}(T_{\\mathrm{max}} - Mg)}$",
           "solution": "At the bottom of the circle the tension points up and the weight points down, and the net force is centripetal:\n\n$Ma = T_{\\mathrm{max}} - Mg$\n\n$\\frac{Mv_{\\mathrm{max}}^{2}}{R} = T_{\\mathrm{max}} - Mg$  so  $v_{\\mathrm{max}} = \\sqrt{\\frac{R}{M}(T_{\\mathrm{max}} - Mg)}$\n\nThe tension must exceed the weight, since the net force has to point toward the center."
         },
         {
-          "label": "d",
+          "label": "d.",
           "prompt": "Suppose that the string breaks at the instant the ball is at point $P$. Describe the motion of the ball immediately after the string breaks.",
           "answer": "The ball moves straight up, slowing down, then falls straight back down.",
           "solution": "At $P$ the string is horizontal and the ball is moving clockwise, so its velocity is tangent to the circle and points straight up. Once the string breaks the only force is gravity, so the ball continues straight up with the acceleration $g$ downward, its speed decreasing until it momentarily stops and then falls back along the same vertical line."
@@ -587,7 +659,8 @@
         },
         {
           "label": "c",
-          "prompt": "At $t = 4.0\\ \\mathrm{s}$, the elevator door opens and remains open for 5.0 s. The student immediately exerts a larger constant force on the box and the front of the box reaches the elevator door just as it starts to close. Calculate the magnitude of the new force that the student exerts.",
+          "prompt": "Calculate the magnitude of the new force that the student exerts.",
+          "pre": "At $t = 4.0\\ \\mathrm{s}$, the elevator door opens and remains open for 5.0 s. The student immediately exerts a larger constant force on the box and the front of the box reaches the elevator door just as it starts to close.",
           "answer": "$F_{\\mathrm{applied}}' = 71\\ \\mathrm{N}$",
           "solution": "In 4.0 s at 1.2 m/s the box covers 4.8 m, so it is $16\\ \\mathrm{m} - 4.8\\ \\mathrm{m} = 11.2\\ \\mathrm{m}$ from the door when it opens, and it must cover that distance in the 5.0 s the door stays open, starting at 1.2 m/s:\n\n$d = v_{0}t + \\frac{1}{2}at^{2}$  so  $a = \\frac{2(d - v_{0}t)}{t^{2}} = \\frac{2(11.2 - 6.0)\\ \\mathrm{m}}{(5.0\\ \\mathrm{s})^{2}} = 0.42\\ \\mathrm{m/s}^{2}$\n\n$F_{\\mathrm{applied}}' - f = ma$  so  $F_{\\mathrm{applied}}' = (30\\ \\mathrm{kg})(0.42\\ \\mathrm{m/s}^{2}) + 58.8\\ \\mathrm{N} = 71\\ \\mathrm{N}$"
         },
@@ -638,9 +711,16 @@
         },
         {
           "label": "b",
-          "prompt": "A group of students has a collection of parachutes of different radii. They are curious about how the terminal speed depends on the radius of the parachute and find the following equation on the Internet.\n\n$F_{\\mathrm{air}} = Crv^{2}$\n\nwhere $F_{\\mathrm{air}}$ is the force exerted by air, $r$ is the parachute's radius, $v$ is the parachute's speed, and $C$ is a constant that has appropriate units.\n\nDetermine the units for $C$.\n\nThe units for $C$ are \\_\\_\\_\\_\\_\\_\\_\\_ .",
+          "prompt": "Determine the units for $C$.\n\nThe units for $C$ are \\_\\_\\_\\_\\_\\_\\_\\_ .",
+          "pre": "A group of students has a collection of parachutes of different radii. They are curious about how the terminal speed depends on the radius of the parachute and find the following equation on the Internet.\n\n$F_{\\mathrm{air}} = Crv^{2}$,\n\nwhere $F_{\\mathrm{air}}$ is the force exerted by air, $r$ is the parachute's radius, $v$ is the parachute's speed, and $C$ is a constant that has appropriate units.",
           "answer": "$\\mathrm{kg/m^{2}}$",
           "solution": "Solve the equation for the constant, $C = \\frac{F_{\\mathrm{air}}}{rv^{2}}$, and put in the units of each quantity:\n\n$[C] = \\frac{\\mathrm{N}}{\\mathrm{m}\\cdot(\\mathrm{m/s})^{2}} = \\frac{\\mathrm{kg\\cdot m/s^{2}}}{\\mathrm{m^{3}/s^{2}}} = \\mathrm{kg/m^{2}}$"
+        },
+        {
+          "label": "c",
+          "prompt": "",
+          "answer": "",
+          "solution": ""
         },
         {
           "label": "c i",
@@ -662,13 +742,91 @@
         },
         {
           "label": "d",
-          "prompt": "Design an experimental procedure the students could use to collect the data needed to test whether or not the relationship between the parachute's radius and the terminal speed is described by the graph drawn in part (c)(iii). Assume equipment usually found in a school physics laboratory is available.\n\nIn the table below, list the quantities that would be measured in your experiment. Define a symbol to represent each quantity, and also list the equipment that would be used to measure each quantity. You do not need to fill in every row. If you need additional rows, you may add them to the space just below the table.\n\nDescribe the overall procedure to be used, referring to the table. Provide enough detail so that another student could replicate the experiment, including any steps necessary to reduce experimental uncertainty. As needed, use the symbols defined in the table. Include a simple diagram of the setup. As part of your description, be sure to explain how the students would know that they are measuring the constant terminal speed.",
+          "prompt": "Design an experimental procedure the students could use to collect the data needed to test whether or not the relationship between the parachute's radius and the terminal speed is described by the graph drawn in part (c)(iii). Assume equipment usually found in a school physics laboratory is available.\n\nIn the table below, list the quantities that would be measured in your experiment. Define a symbol to represent each quantity, and also list the equipment that would be used to measure each quantity. You do not need to fill in every row. If you need additional rows, you may add them to the space just below the table.\n\n[[TABLE]]\n\nDescribe the overall procedure to be used, referring to the table. Provide enough detail so another student could replicate the experiment, including any steps necessary to reduce experimental uncertainty. As needed, use the symbols defined in the table. Include a simple diagram of the setup. As part of your description, be sure to explain how the students would know that they are measuring the constant terminal speed.",
+          "table": {
+            "headers": [
+              "Quantity to Be Measured",
+              "Symbol for Quantity",
+              "Equipment for Measurement"
+            ],
+            "rows": [
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ]
+            ]
+          },
           "answer": "Measure the radius $r$ of each parachute with a meterstick and the time to fall a measured height with a stopwatch or motion detector, averaging several drops of each parachute",
           "solution": "Measure the diameter of each parachute with a meterstick and halve it to get the radius $r$. Drop the block from a fixed, measured height $h$ with the parachute fully open and measure the time $t$ to reach the floor with a stopwatch; using a motion detector gives the velocity-time graph directly. The terminal speed is the constant slope of the position-time graph over the later part of the fall, which is confirmed by checking that the block covers equal distances in equal time intervals near the floor — if the last intervals give the same speed, terminal speed has been reached. Repeat each drop several times for each parachute and average the terminal speeds to reduce the uncertainty from reaction time, which is the largest error here."
         },
         {
           "label": "e",
-          "prompt": "In another experiment, the students collect the following data showing the height of a block above the floor at different times, where the block is dropped from rest at time $t = 0$ with the attached parachute fully open. At $t = 0.00$, 0.10, 0.20, 0.30, 0.40, 0.50, 0.60, 0.70 and 0.80 s the height of the block above the floor is 1.35, 1.30, 1.18, 1.01, 0.82, 0.63, 0.43, 0.23 and 0.03 m.\n\nUse the data shown above to determine the terminal speed of the block.",
+          "prompt": "In another experiment, the students collect the following data showing the height of a block above the floor at different times, where the block is dropped from rest at time $t = 0$ with the attached parachute fully open.\n\n[[TABLE]]\n\nUse the data shown above to determine the terminal speed of the block.",
+          "table": {
+            "headers": [
+              "Time (s)",
+              "Height of Block Above Floor (m)"
+            ],
+            "rows": [
+              [
+                "0.00",
+                "1.35"
+              ],
+              [
+                "0.10",
+                "1.30"
+              ],
+              [
+                "0.20",
+                "1.18"
+              ],
+              [
+                "0.30",
+                "1.01"
+              ],
+              [
+                "0.40",
+                "0.82"
+              ],
+              [
+                "0.50",
+                "0.63"
+              ],
+              [
+                "0.60",
+                "0.43"
+              ],
+              [
+                "0.70",
+                "0.23"
+              ],
+              [
+                "0.80",
+                "0.03"
+              ]
+            ]
+          },
           "answer": "$v_{t} \\approx 2.0\\ \\mathrm{m/s}$ (accepted range 1.9–2.1 m/s)",
           "solution": "The block reaches terminal speed when its height decreases by the same amount in each equal time interval. From 0.40 s onward the height drops by 0.19, 0.20, 0.20 and 0.20 m in each 0.10 s, so the speed is no longer changing:\n\n$v_{t} = \\frac{\\Delta y}{\\Delta t} = \\frac{0.20\\ \\mathrm{m}}{0.10\\ \\mathrm{s}} = 2.0\\ \\mathrm{m/s}$"
         }
@@ -712,13 +870,14 @@
       "frq_parts": [
         {
           "label": "a",
-          "prompt": "For the instant shown above, with the block located at $x = 0$ and moving to the right, indicate the direction of the net force on the block, by writing one of the following.\n\nTo the left\n\nThe net force is zero\n\nTo the right\n\nBriefly justify your prediction.",
+          "prompt": "For the instant shown above, with the block located at $x = 0$ and moving to the right, indicate the direction of the net force on the block, by writing one of the following.\n\n• To the left\n\n• The net force is zero\n\n• To the right\n\nBriefly justify your prediction.",
           "answer": "To the left",
           "solution": "At $x = 0$ the spring exerts no force, and the normal force and the weight cancel each other, so the only horizontal force is kinetic friction. The block moves to the right, so friction points to the left, and the net force is the friction force: to the left."
         },
         {
           "label": "b",
-          "prompt": "The above graph indicates the force exerted on the block by the spring as a function of position $x$, with the positive direction toward the right. On the same graph, draw a graph of the net force on the block, as a function of position $x$, for situations where the block is moving toward the right.\n\n\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_20_pq12b.png}",
+          "prompt": "The above graph indicates the force exerted on the block by the spring as a function of position $x$, with the positive direction toward the right. On the same graph, draw a graph of the net force on the block, as a function of position $x$, for situations where the block is moving toward the right.",
+          "pre": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u2_20_pq12b.png}",
           "answer": "A straight line parallel to the spring-force line but shifted downward everywhere, negative at $x = 0$",
           "solution": "Moving to the right, the friction force always points to the left with a constant magnitude $f$, so the net force is\n\n$F_{\\mathrm{net}} = F_{\\mathrm{spring}} - f = -kx - f$\n\nThat is a straight line with the same slope as the spring-force graph but shifted down by the constant $f$, so it lies below the spring-force line everywhere and is negative at $x = 0$."
         },
@@ -730,7 +889,8 @@
         },
         {
           "label": "d",
-          "prompt": "In the figure above, the block of mass $M$ has come to rest at a location to the right of the spring's equilibrium position. The spring has a spring constant $k$, and the coefficients of kinetic and static friction between the block and the surface are $\\mu_{k}$ and $\\mu_{s}$, respectively.\n\n\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_20_pq12c.png}",
+          "prompt": "In the figure above, the block of mass $M$ has come to rest at a location to the right of the spring's equilibrium position. The spring has a spring constant $k$, and the coefficients of kinetic and static friction between the block and the surface are $\\mu_{k}$ and $\\mu_{s}$, respectively.",
+          "pre": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_20_pq12c.png}",
           "answer": "",
           "solution": ""
         },
@@ -832,49 +992,50 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "Consider the cart's motion between bump 41 and bump 44.",
           "answer": "",
           "solution": ""
         },
         {
-          "label": "a i",
-          "prompt": "In the figure below, sketch a graph of the cart's velocity $v$ as a function of time from the moment it reaches bump 41 until the moment it reaches bump 44.\n\n\\includegraphics[width=0.45\\linewidth]{media/ap1_u2_20_pq14b.png}",
+          "label": "a. i",
+          "prompt": "In the figure below, sketch a graph of the cart's velocity $v$ as a function of time from the moment it reaches bump 41 until the moment it reaches bump 44.",
           "answer": "A sawtooth: in each interval between bumps the velocity rises linearly from the same minimum value to the same maximum value, dropping abruptly at each bump",
           "solution": "Between bumps the cart accelerates uniformly, so each segment is a straight line of positive slope. At each bump the cart loses speed abruptly, so the graph resets to the same minimum value at every bump, and because the motion has reached a steady state the peak value is the same each cycle — a sawtooth, not a sinusoid."
         },
         {
-          "label": "a ii",
+          "label": "a. ii",
           "prompt": "Over the same time interval, draw a dashed horizontal line at $v = v_{\\mathrm{avg}}$. Label the line $v_{\\mathrm{avg}}$.",
           "answer": "A horizontal dashed line at the average height of the sawtooth, labelled $v_{\\mathrm{avg}}$",
           "solution": "Because the average speed no longer changes, the line is horizontal, drawn at the mean value of the sawtooth so that the area above the line equals the area below it in each cycle."
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "Suppose the distance between the bumps is increased but everything else stays the same. Is the maximum speed of the cart now greater than, less than, or the same as it was with the bumps closer together?\n\n\\_\\_\\_\\_\\_ Greater than   \\_\\_\\_\\_\\_ Less than   \\_\\_\\_\\_\\_ The same as\n\nBriefly explain your reasoning.",
+          "pre": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u2_20_pq14b.png}",
           "answer": "Greater than",
           "solution": "With the bumps farther apart the cart has a longer distance, and therefore a longer time, to accelerate between them. The height dropped between successive bumps is also larger, so more gravitational potential energy is converted into kinetic energy before the next bump slows the cart. Both ways of looking at it give a greater maximum speed."
         },
         {
-          "label": "c",
+          "label": "c.",
           "prompt": "With the bumps returned to the original spacing, the track is tilted to a greater ramp angle $\\theta$. Is the maximum speed of the cart greater than, less than, or the same as it was when the ramp angle was smaller?\n\n\\_\\_\\_\\_\\_ Greater than   \\_\\_\\_\\_\\_ Less than   \\_\\_\\_\\_\\_ The same as\n\nBriefly explain your reasoning.",
           "answer": "Greater than",
           "solution": "A steeper track has a larger component of gravity along the track, $g\\sin\\theta$, so the cart accelerates more between bumps and reaches a higher speed over the same spacing $d$; the vertical drop between successive bumps is larger as well, so more potential energy becomes kinetic energy."
         },
         {
-          "label": "d",
+          "label": "d.",
           "prompt": "Before deriving an equation for a quantity such as $v_{\\mathrm{avg}}$, it can be useful to come up with an equation that is intuitively expected to be true. That way, the derivation can be checked later to see if it makes sense physically. A student comes up with the following equation for the cart's maximum average speed:\n\n$v_{\\mathrm{avg}} = C\\frac{Mg\\sin\\theta}{d}$\n\nwhere $C$ is a positive constant.",
           "answer": "",
           "solution": ""
         },
         {
-          "label": "d i",
+          "label": "d. i",
           "prompt": "To test the equation, the student rolls a cart down the long track with speed bumps many times in front of a motion detector. The student varies the mass $M$ of the cart with each trial but keeps everything else the same. The graph shown below is the student's plot of the data for $v_{\\mathrm{avg}}$ as a function of $M$.\n\n\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_20_pq14c.png}\n\nAre these data consistent with the student's equation?\n\n\\_\\_\\_\\_\\_ Yes   \\_\\_\\_\\_\\_ No\n\nBriefly explain your reasoning.",
           "answer": "No",
           "solution": "The equation says $v_{\\mathrm{avg}}$ is proportional to $M$, so the graph would be a straight line through the origin and doubling $M$ would double $v_{\\mathrm{avg}}$. The data are not proportional: the graph levels off and has a non-zero intercept (about 1.1 m/s), and going from 1.0 kg to 2.0 kg raises $v_{\\mathrm{avg}}$ only from about 1.5 m/s to 2.1 m/s instead of doubling it."
         },
         {
-          "label": "d ii",
+          "label": "d. ii",
           "prompt": "Another student suggests that whether or not the data above are consistent with the equation, the equation could be incorrect for other reasons. Does the equation make physical sense?\n\n\\_\\_\\_\\_\\_ Yes   \\_\\_\\_\\_\\_ No\n\nBriefly explain your reasoning.",
           "answer": "No",
           "solution": "According to the equation $v_{\\mathrm{avg}}$ is inversely proportional to $d$, so a larger bump spacing would give a smaller average speed. That contradicts the reasoning of part (b), where a larger spacing gives the cart more distance to accelerate and therefore a larger maximum speed, so the equation cannot be physically correct."
@@ -908,37 +1069,37 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "Calculate the magnitude of the acceleration of the car during the first 50 m.",
           "answer": "$a = 2.9\\ \\mathrm{m/s}^{2}$",
           "solution": "The car starts from rest and reaches 17 m/s over 50 m with constant acceleration, so\n\n$v^{2} = v_{0}^{2} + 2ax$\n\n$a = \\frac{v^{2}}{2x} = \\frac{(17\\ \\mathrm{m/s})^{2}}{2(50\\ \\mathrm{m})} = 2.9\\ \\mathrm{m/s}^{2}$"
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "Calculate the time it takes the car to reach the beginning of the hill.",
           "answer": "$t = 5.9\\ \\mathrm{s}$",
           "solution": "With constant acceleration from rest the average speed is half the final speed, so\n\n$x = \\frac{1}{2}vt$  so  $t = \\frac{2x}{v} = \\frac{2(50\\ \\mathrm{m})}{17\\ \\mathrm{m/s}} = 5.9\\ \\mathrm{s}$\n\nThe equivalent $v = v_{0} + at$ with the acceleration from part (a) gives the same time."
         },
         {
-          "label": "c",
+          "label": "c.",
           "prompt": "Calculate the magnitude of the net force required to accelerate the car during the first 50 m.",
           "answer": "$F = 4.6\\times10^{3}\\ \\mathrm{N}$",
           "solution": "Newton's second law with the acceleration from part (a):\n\n$F = ma = (1600\\ \\mathrm{kg})(2.89\\ \\mathrm{m/s}^{2}) = 4.6\\times10^{3}\\ \\mathrm{N}$"
         },
         {
-          "label": "d",
+          "label": "d.",
           "prompt": "On the dot below that represents the car, draw and label the forces (not components) that act on the car at the top of the hill if it travels over the hill without losing contact.\n\n\\includegraphics[width=0.72\\linewidth]{media/ap1_u2_20_pq15b.png}",
           "answer": "A downward weight and an upward normal force, with the weight drawn longer than the normal force",
           "solution": "Only the weight and the normal force act on the car. At the top of the hill the centripetal acceleration points down toward the center of the arc, so the net force must point downward: the weight is larger than the normal force, and no other force or component may be drawn."
         },
         {
-          "label": "e",
+          "label": "e.",
           "prompt": "Calculate the minimum speed the car must have at the top of the hill to momentarily lose contact with the road. If you need to draw anything other than what you have shown in part (d) to assist in your solution, use the space below. Do NOT add anything to the figure in part (d).",
           "answer": "$v = 14\\ \\mathrm{m/s}$",
           "solution": "Losing contact means the normal force has just fallen to zero, so the weight alone supplies the entire centripetal force:\n\n$\\frac{mv^{2}}{r} = mg$\n\n$v = \\sqrt{gr} = \\sqrt{(9.8\\ \\mathrm{m/s}^{2})(20\\ \\mathrm{m})} = 14\\ \\mathrm{m/s}$"
         },
         {
-          "label": "f",
+          "label": "f.",
           "prompt": "Calculate the speed the car must have at the beginning of the hill in order to have the speed at the top of the hill you calculated in part (e).",
           "answer": "$v \\approx 19\\ \\mathrm{m/s}$",
           "solution": "The engine is off on the hill and energy losses are negligible, so the mechanical energy at the bottom of the hill equals that at the top:\n\n$\\frac{1}{2}mv^{2} = \\frac{1}{2}mv_{\\mathrm{top}}^{2} + mgh$\n\n$v = \\sqrt{v_{\\mathrm{top}}^{2} + 2gh} = \\sqrt{(14\\ \\mathrm{m/s})^{2} + 2(9.8\\ \\mathrm{m/s}^{2})(8.0\\ \\mathrm{m})} = 19\\ \\mathrm{m/s}$"
@@ -964,6 +1125,11 @@
           "file": "ap1_u2_20_pq16b.png",
           "rel": "media/ap1_u2_20_pq16b.png",
           "width": 0.21
+        },
+        {
+          "file": "ap1_u2_20_pq16c.png",
+          "rel": "media/ap1_u2_20_pq16c.png",
+          "width": 0.75
         }
       ],
       "answer": "",
@@ -984,7 +1150,41 @@
         },
         {
           "label": "b i",
-          "prompt": "In the table below, indicate the quantities and associated symbols that would be measured in the experiment and the equipment used to measure them. Also indicate the equipment that would be used to measure each quantity. You do not need to fill in every row. If you need additional rows, you may add them to the space just below the table.",
+          "prompt": "In the table below, indicate the quantities and associated symbols that would be measured in the experiment and the equipment used to measure them. Also indicate the equipment that would be used to measure each quantity. You do not need to fill in every row. If you need additional rows, you may add them to the space just below the table.\n\n[[TABLE]]",
+          "table": {
+            "headers": [
+              "Quantity to Be Measured",
+              "Symbol for Quantity",
+              "Equipment for Measurement"
+            ],
+            "rows": [
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ]
+            ]
+          },
           "answer": "Mass of the cart $m$ (balance), radius of the path $r$ (meterstick or ruler), period $T$ (stopwatch) and force $F$ (force probe)",
           "solution": "The quantities needed are the mass of the cart, measured on a balance; the radius of the circular path, measured with a meterstick or ruler; the period, measured with a stopwatch over several revolutions; and the force exerted by the probe, read from the force probe or from the scale on the spring."
         },
@@ -1002,14 +1202,49 @@
         },
         {
           "label": "c",
-          "prompt": "In a separate experiment, the students take force probe readings for different turntable speeds, and also measure the time it takes the turntable to make one revolution at each speed. The table shows the results of the students' measurements. The cart's center of mass moves in a circle of radius $R = 0.10\\ \\mathrm{m}$. The period is 0.75, 1.25, 2.0 and 2.5 s and the corresponding force is 3.5, 1.3, 0.49 and 0.32 N.\n\nIndicate two quantities that could be graphed to yield a straight line whose slope could be used to calculate a numerical value for the mass of the cart.\n\nVertical axis \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n\nHorizontal axis \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n\nUse the remaining columns in the table, as needed to record any quantities that you indicated that are not given. Label each column you use and include units.\n\nOn the grid, plot the data points you indicated. Clearly scale and label both axes, including units as appropriate.",
+          "prompt": "In a separate experiment, the students take force probe readings for different turntable speeds, and also measure the time it takes the turntable to make one revolution at each speed. The table shows the results of the students' measurements. The cart's center of mass moves in a circle of radius $R = 0.10\\ \\mathrm{m}$.\n\n[[TABLE]]\n\nIndicate two quantities that could be graphed to yield a straight line whose slope could be used to calculate a numerical value for the mass of the cart.\n\nVertical axis \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_          Horizontal axis \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n\nUse the remaining columns in the table, as needed to record any quantities that you indicated that are not given. Label each column you use and include units.\n\nOn the grid, plot the data points you indicated. Clearly scale and label both axes, including units as appropriate.\n\n\\includegraphics[width=0.75\\linewidth]{media/ap1_u2_20_pq16c.png}",
+          "table": {
+            "headers": [
+              "Period (s)",
+              "Force (N)",
+              "",
+              ""
+            ],
+            "rows": [
+              [
+                "0.75",
+                "3.5",
+                "",
+                ""
+              ],
+              [
+                "1.25",
+                "1.3",
+                "",
+                ""
+              ],
+              [
+                "2.0",
+                "0.49",
+                "",
+                ""
+              ],
+              [
+                "2.5",
+                "0.32",
+                "",
+                ""
+              ]
+            ]
+          },
           "answer": "Vertical axis: force $F$; horizontal axis: $\\left(\\frac{1}{\\mathrm{period}}\\right)^{2}$",
           "solution": "The force is the centripetal force, $F = \\frac{mv^{2}}{R}$, and $v = \\frac{2\\pi R}{T}$, so\n\n$F = \\frac{m}{R}\\left(\\frac{2\\pi R}{T}\\right)^{2} = 4\\pi^{2}Rm\\left(\\frac{1}{T}\\right)^{2}$\n\nA graph of force against $\\left(\\frac{1}{T}\\right)^{2}$ is therefore a straight line with slope $4\\pi^{2}Rm$, from which $m = \\frac{\\mathrm{slope}}{4\\pi^{2}R}$. The values $\\left(\\frac{1}{T}\\right)^{2}$ are about 1.78, 0.64, 0.25 and $0.16\\ \\mathrm{s}^{-2}$ for the four trials, and they plot as a straight line through the origin."
         }
       ],
       "fixed_figure_widths": [
         "ap1_u2_20_pq16.png",
-        "ap1_u2_20_pq16b.png"
+        "ap1_u2_20_pq16b.png",
+        "ap1_u2_20_pq16c.png"
       ]
     },
     {
@@ -1034,31 +1269,31 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "On the figure below, draw and label vectors to represent all the forces acting on the ball when it is at the position shown in the diagram. The lengths of the vectors should be consistent with the relative magnitudes of the forces.\n\n\\includegraphics[width=0.95\\linewidth]{media/ap1_u2_20_pq17b.png}",
           "answer": "A weight vector pointing straight down and a tension vector pointing up and inward along the string, drawn longer than the weight",
           "solution": "Only two forces act on the ball: the tension of the string, along the string toward the point of support, and the weight, straight down. The ball does not accelerate vertically, so the vertical component of the tension equals the weight and the tension itself must be the longer of the two vectors."
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "Determine the mass of the ball.",
           "answer": "$m = \\frac{T\\cos\\theta}{g}$",
           "solution": "The ball moves in a horizontal circle, so it has no vertical acceleration and the vertical forces must cancel:\n\n$\\Sigma F_{y} = T\\cos\\theta - mg = 0$\n\n$m = \\frac{T\\cos\\theta}{g}$"
         },
         {
-          "label": "c",
+          "label": "c.",
           "prompt": "Determine the speed of the ball.",
           "answer": "$v = \\sqrt{gl\\sin\\theta\\tan\\theta}$",
           "solution": "The horizontal component of the tension supplies the centripetal force, and the radius of the circle is $r = l\\sin\\theta$:\n\n$\\frac{mv^{2}}{r} = T\\sin\\theta$\n\nEliminating the tension with part (b), $T = \\frac{mg}{\\cos\\theta}$, gives\n\n$\\frac{mv^{2}}{l\\sin\\theta} = mg\\tan\\theta$  so  $v = \\sqrt{gl\\sin\\theta\\tan\\theta}$"
         },
         {
-          "label": "d",
+          "label": "d.",
           "prompt": "Determine the frequency of revolution of the ball.",
           "answer": "$f = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{l\\cos\\theta}}$",
           "solution": "The ball travels one circumference per revolution, so $f = \\frac{v}{2\\pi r}$ with $r = l\\sin\\theta$ and the speed from part (c):\n\n$f = \\frac{\\sqrt{gl\\sin\\theta\\tan\\theta}}{2\\pi l\\sin\\theta} = \\frac{1}{2\\pi}\\sqrt{\\frac{g\\tan\\theta}{l\\sin\\theta}} = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{l\\cos\\theta}}$"
         },
         {
-          "label": "e",
+          "label": "e.",
           "prompt": "Suppose that the string breaks as the ball swings in its circular path. Qualitatively describe the trajectory of the ball after the string breaks but before it hits the ground.",
           "answer": "The ball leaves along the tangent to its circle and follows a parabolic projectile path, moving horizontally at constant speed while accelerating downward at $g$.",
           "solution": "At the instant the string breaks the velocity of the ball is tangent to the horizontal circle, so the initial velocity is horizontal. The only force on the ball afterwards is gravity, acting vertically, which leaves the horizontal velocity unchanged and makes the vertical velocity grow at $g$; the path is therefore a parabola, curving downward more and more steeply."
@@ -1126,7 +1361,8 @@
         },
         {
           "label": "e",
-          "prompt": "At time $t = t_{1}$, the crane begins to accelerate forward, reaching a new constant velocity at time $t = t_{2}$. The box accelerates upward during the entire time interval $t_{1} < t < t_{2}$.\n\nThe dot below represents the box during the time interval $t_{1} < t < t_{2}$. On the dot, draw an arrow indicating the direction of the net force exerted on the block during this interval. The arrow should start on, and point away from, the dot.\n\n\\includegraphics[width=0.37\\linewidth]{media/ap1_u2_20_pq18d.png}",
+          "prompt": "The dot below represents the box during the time interval $t_{1} < t < t_{2}$. On the dot, draw an arrow indicating the direction of the net force exerted on the block during this interval. The arrow should start on, and point away from, the dot.\n\n\\includegraphics[width=0.37\\linewidth]{media/ap1_u2_20_pq18d.png}",
+          "pre": "At time $t = t_{1}$, the crane begins to accelerate forward, reaching a new constant velocity at time $t = t_{2}$. The box accelerates upward during the entire time interval $t_{1} < t < t_{2}$.",
           "answer": "An arrow pointing up and to the right, labeled as the net force",
           "solution": "During this interval the box accelerates upward, so the net force must have an upward component, and it also accelerates forward with the crane, so the net force must have a forward (horizontal) component as well. The net force therefore points up and to the right, along the diagonal."
         }
@@ -1167,7 +1403,7 @@
         },
         {
           "label": "b",
-          "prompt": "After several swings, the string breaks. The mass of the string and air resistance are negligible. On the following diagrams, sketch the path of the ball if the break occurs when the ball is at point $P$ or point $Q$. In each case, briefly describe the motion of the ball after the break.\n\n\\includegraphics[width=0.59\\linewidth]{media/ap1_u2_20_pq19b.png}",
+          "prompt": "After several swings, the string breaks. The mass of the string and air resistance are negligible. On the following diagrams, sketch the path of the ball if the break occurs when the ball is at point $P$ or point $Q$. In each case, briefly describe the motion of the ball after the break.",
           "answer": "At $P$ the ball flies off horizontally and follows a parabolic path; at $Q$ it falls straight down.",
           "solution": "At $P$ the ball is moving horizontally, so after the string breaks it is a projectile: the horizontal velocity stays constant while gravity gives it a downward acceleration, producing a parabola that starts out horizontal. At $Q$ the ball is momentarily at rest, so with no horizontal velocity it simply falls straight down with the acceleration $g$."
         }
@@ -1376,7 +1612,8 @@
         },
         {
           "label": "c",
-          "prompt": "Block 3 of mass $m_{3}$ is added to the system, as shown below. There is no friction between block 3 and the table.\n\n\\includegraphics[width=1.00\\linewidth]{media/ap1_u2_20_pq23c.png}\n\nIndicate whether the magnitude of the acceleration of block 2 is now larger, smaller, or the same as in the original two-block system. Explain how you arrived at your answer.",
+          "prompt": "Indicate whether the magnitude of the acceleration of block 2 is now larger, smaller, or the same as in the original two-block system. Explain how you arrived at your answer.",
+          "pre": "Block 3 of mass $m_{3}$ is added to the system, as shown below. There is no friction between block 3 and the table.\n\n\\includegraphics[width=1.00\\linewidth]{media/ap1_u2_20_pq23c.png}",
           "answer": "Smaller",
           "solution": "Block 3 rides on the table and must be accelerated along with the rest of the system, while the net driving force is still provided by the difference between the two hanging weights. Since $a = \\frac{(m_{2} - m_{1})g}{m_{1} + m_{2} + m_{3}}$ has a larger denominator for the same numerator, the acceleration is smaller. Equivalently, the string must now pull block 3 as well as block 1, so the tension on block 2 is larger and the net force on block 2 is smaller."
         }
@@ -1409,25 +1646,26 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
-          "prompt": "On the figure below, draw and label all the forces on block $m_{1}$.\n\n\\includegraphics[width=0.43\\linewidth]{media/ap1_u2_20_pq24b.png}\n\nExpress your answers to each of the following in terms of $m_{1}$, $m_{2}$, $g$, $\\theta$, and $f$.",
+          "label": "a.",
+          "prompt": "On the figure below, draw and label all the forces on block $m_{1}$.\n\n\\includegraphics[width=0.43\\linewidth]{media/ap1_u2_20_pq24b.png}",
           "answer": "The weight down, the normal force perpendicular to the plane, kinetic friction up the plane and the tension up the plane along the slope",
           "solution": "Four forces act on block 1: its weight, straight down; the normal force, perpendicular to the incline; kinetic friction, which opposes the motion and therefore points up the incline; and the tension of the string, which also points up the incline because block 1 is the lower of the two blocks."
         },
         {
-          "label": "b",
+          "label": "b.",
           "prompt": "Determine the coefficient of kinetic friction between the inclined plane and block 1.",
+          "pre": "Express your answers to each of the following in terms of $m_{1}$, $m_{2}$, $g$, $\\theta$, and $f$.",
           "answer": "$\\mu = \\frac{f}{m_{1}g\\cos\\theta}$",
           "solution": "Perpendicular to the plane block 1 has no acceleration, so the normal force balances the perpendicular component of its weight:\n\n$N = m_{1}g\\cos\\theta$\n\nSince the kinetic friction is $f = \\mu N$,\n\n$\\mu = \\frac{f}{N} = \\frac{f}{m_{1}g\\cos\\theta}$"
         },
         {
-          "label": "c",
+          "label": "c.",
           "prompt": "Determine the value of the suspended mass $M$ that allows blocks 1 and 2 to move with constant velocity down the plane.",
           "answer": "$M = (m_{1} + m_{2})\\sin\\theta - \\frac{3f}{g}$",
           "solution": "With constant velocity the acceleration of all three blocks is zero, so the forces along the direction of motion balance. Down the plane act the components $(m_{1} + m_{2})g\\sin\\theta$ of the two blocks' weights; up the plane act the frictions $f + 2f = 3f$ and the tension that the hanging mass provides, $Mg$:\n\n$(m_{1} + m_{2})g\\sin\\theta = 3f + Mg$\n\n$M = (m_{1} + m_{2})\\sin\\theta - \\frac{3f}{g}$"
         },
         {
-          "label": "d",
+          "label": "d.",
           "prompt": "The string between blocks 1 and 2 is now cut. Determine the acceleration of block 1 while it is on the inclined plane.",
           "answer": "$a = g\\sin\\theta - \\frac{f}{m_{1}}$",
           "solution": "With the upper string cut, block 1 is acted on only by gravity, the normal force and friction $f$, so Newton's second law along the incline is\n\n$m_{1}g\\sin\\theta - f = m_{1}a$\n\n$a = g\\sin\\theta - \\frac{f}{m_{1}}$"
@@ -1491,7 +1729,7 @@
       "stem_table": {
         "position": "after",
         "headers": [
-          "Force of person's push on the block (N)",
+          "Force of person's push (N)",
           "Constant speed of block (m/s) $\\pm0.05$"
         ],
         "rows": [
@@ -1542,7 +1780,41 @@
       "frq_parts": [
         {
           "label": "a",
-          "prompt": "The students have a collection of many rods of the same material. The rods are all the same length but come in a range of six different thicknesses. Design an experimental procedure to determine which student's model, if either, correctly represents how $F_{\\mathrm{max}}$ depends on rod thickness.\n\nIn the table below, list the quantities that would be measured in your experiment. Define a symbol to represent each quantity, and also list the equipment that would be used to measure each quantity. You do not need to fill in every row. If you need additional rows, you may add them to the space just below the table.\n\nDescribe the overall procedure to be used, referring to the table. Provide enough detail so that another student could replicate the experiment, including any steps necessary to reduce experimental uncertainty. As needed, use the symbols defined in the table. Include a simple diagram of the setup. As part of your description, be sure to explain how the students would know that they are measuring $F_{\\mathrm{max}}$.",
+          "prompt": "The students have a collection of many rods of the same material. The rods are all the same length but come in a range of six different thicknesses. Design an experimental procedure to determine which student's model, if either, correctly represents how $F_{\\mathrm{max}}$ depends on rod thickness.\n\nIn the table below, list the quantities that would be measured in your experiment. Define a symbol to represent each quantity, and also list the equipment that would be used to measure each quantity. You do not need to fill in every row. If you need additional rows, you may add them to the space just below the table.\n\n[[TABLE]]\n\nDescribe the overall procedure to be used, referring to the table. Provide enough detail so that another student could replicate the experiment, including any steps necessary to reduce experimental uncertainty. As needed, use the symbols defined in the table and/or include a simple diagram of the setup.",
+          "table": {
+            "headers": [
+              "Quantity to be Measured",
+              "Symbol for Quantity",
+              "Equipment for Measurement"
+            ],
+            "rows": [
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                ""
+              ]
+            ]
+          },
           "answer": "Diameter (or radius) of each rod measured with a ruler or calipers, and the breaking force measured with a force probe or spring scale",
           "solution": "Use calipers or a ruler to measure the diameter of each rod and halve it to obtain the radius $r$. Clamp each rod so it is held at both ends and hang increasing weights, or pull with a force probe that records the force, increasing the force until the rod breaks; $F_{\\mathrm{max}}$ is the largest force reached just before the rod breaks. Test several rods of each thickness and average, so that the variation between individual rods does not hide the trend, and plot $F_{\\mathrm{max}}$ against $r$ (or against $r^{2}$) to see which model fits."
         },
@@ -1554,13 +1826,34 @@
         },
         {
           "label": "c",
-          "prompt": "The table below shows results of measurements taken by another group of students for rods of different thicknesses. For rod radii of 0.5, 1.0, 1.5, 2.0 and 2.5 mm the maximum force is 40, 120, 320, 520 and 900 N, respectively.\n\nOn the grid below, plot the data points from the table. Clearly scale and label all axes, including units. Draw either a straight line or a curve that best represents the data.\n\n\\includegraphics[width=0.75\\linewidth]{media/ap1_u2_20_pq26c.png}",
+          "prompt": "On the grid below, plot the data points from the table. Clearly scale and label all axes, including units. Draw either a straight line or a curve that best represents the data.\n\n\\includegraphics[width=0.75\\linewidth]{media/ap1_u2_20_pq26c.png}",
+          "pre": "The table below shows results of measurements taken by another group of students for rods of different thicknesses.\n\n[[TABLE]]",
+          "table": {
+            "headers": [
+              "Rod radius (mm)",
+              "0.5",
+              "1.0",
+              "1.5",
+              "2.0",
+              "2.5"
+            ],
+            "rows": [
+              [
+                "$F_{\\mathrm{max}}$ (N)",
+                "40",
+                "120",
+                "320",
+                "520",
+                "900"
+              ]
+            ]
+          },
           "answer": "The five points plotted with $F_{\\mathrm{max}}$ on the vertical axis and $r$ on the horizontal axis, both axes labelled with units, and a curve that is concave up and passes through all five points",
           "solution": "Put the rod radius on the horizontal axis (0 to 2.5 mm) and the maximum force on the vertical axis (0 to 900 N), choose scales that use the whole grid, and scale the axes with units. The plotted points rise faster and faster as the radius increases — from 40 N to 120 N over the first 0.5 mm, but from 520 N to 900 N over the last 0.5 mm — so a smooth curve bending upward fits them better than a straight line."
         },
         {
           "label": "d",
-          "prompt": "Which student's model is more closely represented by the evidence shown in the graph you drew in part (c)?\n\n\\_\\_\\_\\_\\_ Student A's model, that $F_{\\mathrm{max}}$ is proportional to $r$\n\n\\_\\_\\_\\_\\_ Student B's model, that $F_{\\mathrm{max}}$ is proportional to $r^{2}$\n\nExplain your reasoning.",
+          "prompt": "Which student's model is more closely represented by the evidence shown in the graph you drew in part (c)?\n\n\\_\\_\\_\\_\\_ Student A's model: $F_{\\mathrm{max}}$ is directly proportional to the radius of the rod.\n\n\\_\\_\\_\\_\\_ Student B's model: $F_{\\mathrm{max}}$ is directly proportional to the cross-sectional area of the rod.\n\nExplain your reasoning.",
           "answer": "Student B's model",
           "solution": "Student A's model would give a straight line through the origin. The plotted data curve upward: doubling the radius from 0.5 mm to 1.0 mm more than doubles the force (40 N to 120 N), and the ratio $F_{\\mathrm{max}}/r^{2}$ stays roughly the same (about 160, 120, 142, 130 and 144 N/mm$^{2}$), whereas $F_{\\mathrm{max}}/r$ changes by a factor of more than four. The data therefore follow Student B's model much more closely."
         }
@@ -1597,6 +1890,12 @@
           "prompt": "On the figures below, draw an arrow showing the direction of the net force on each of the cars at the positions noted by the dots. If the net force is zero at any position, label the dot with 0.\n\n\\includegraphics[width=0.72\\linewidth]{media/ap1_u2_20_pq27b.png}",
           "answer": "On the curves the arrows point toward the center of the semicircle; on the straight sections they point along the track in the direction of the acceleration (backward while braking, zero where a car keeps a constant speed)",
           "solution": "On a curve at constant speed the net force is purely centripetal, so it points toward the center of that semicircular section. On the straight sections the net force is tangential: it points forward where the car speeds up and backward (opposite the velocity) where the car brakes. Where a car travels at constant speed on a straight section, as car Y does along the middle half, the net force is zero."
+        },
+        {
+          "label": "b",
+          "prompt": "",
+          "answer": "",
+          "solution": ""
         },
         {
           "label": "b i",
@@ -1683,25 +1982,29 @@
         },
         {
           "label": "b",
-          "prompt": "The car is then accelerated horizontally, goes up a $30^{\\circ}$ incline, goes down a $30^{\\circ}$ incline, and then goes around a vertical circular loop of radius 25 meters. For each of the four situations described in parts (b) to (e), do all three of the following. In each situation, assume that the ball has stopped swinging back and forth.\n\n• Determine the horizontal component $T_{h}$ of the tension in the string in newtons and record your answer in the space provided.\n\n• Determine the vertical component $T_{v}$ of the tension in the string in newtons and record your answer in the space provided.\n\n• Show on the adjacent diagram the approximate direction of the string with respect to the vertical. The dashed line shows the vertical in each situation.\n\nThe car is at point B moving horizontally to the right with an acceleration of $5.0\\ \\mathrm{m/s}^{2}$.\n\n$T_{h} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$\\quad $T_{v} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$\n\n\\includegraphics[width=0.45\\linewidth]{media/ap1_u2_20_pq28c.png}",
+          "prompt": "The car is at point B moving horizontally to the right with an acceleration of $5.0\\ \\mathrm{m/s}^{2}$.\n\n$T_{h} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$\\quad $T_{v} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$",
+          "pre": "The car is then accelerated horizontally, goes up a $30^{\\circ}$ incline, goes down a $30^{\\circ}$ incline, and then goes around a vertical circular loop of radius 25 meters. For each of the four situations described in parts (b) to (e), do all three of the following. In each situation, assume that the ball has stopped swinging back and forth.\n\n• Determine the horizontal component $T_{h}$ of the tension in the string in newtons and record your answer in the space provided.\n\n• Determine the vertical component $T_{v}$ of the tension in the string in newtons and record your answer in the space provided.\n\n• Show on the adjacent diagram the approximate direction of the string with respect to the vertical. The dashed line shows the vertical in each situation.\n\n\\includegraphics[width=0.45\\linewidth]{media/ap1_u2_20_pq28c.png}",
           "answer": "$T_{h} = 0.50\\ \\mathrm{N}$ (horizontal, in the direction of the acceleration); $T_{v} = 1.0\\ \\mathrm{N}$",
           "solution": "The ball accelerates to the right with the car, so the horizontal component of the tension must supply that force:\n\n$T_{h} = ma = (0.10\\ \\mathrm{kg})(5.0\\ \\mathrm{m/s}^{2}) = 0.50\\ \\mathrm{N}$\n\nThere is no vertical acceleration, so the vertical component still balances the weight, $T_{v} = mg = 1.0\\ \\mathrm{N}$. The string therefore tilts backward, away from the direction of the acceleration."
         },
         {
           "label": "c",
-          "prompt": "The car is at point C and is being pulled up the $30^{\\circ}$ incline with a constant speed of 30 m/s.\n\n$T_{h} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$\\quad $T_{v} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$\n\n\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_20_pq28d.png}",
+          "prompt": "The car is at point C and is being pulled up the $30^{\\circ}$ incline with a constant speed of 30 m/s.\n\n$T_{h} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$\\quad $T_{v} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$",
+          "pre": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_20_pq28d.png}",
           "answer": "$T_{h} = 0$; $T_{v} = 1.0\\ \\mathrm{N}$",
           "solution": "Constant speed on a straight incline means zero acceleration, so the net force on the ball is zero and the string hangs parallel to the vertical dashed line. The tension balances the weight alone:\n\n$T_{h} = 0$  and  $T_{v} = mg = (0.10\\ \\mathrm{kg})(10\\ \\mathrm{m/s}^{2}) = 1.0\\ \\mathrm{N}$"
         },
         {
           "label": "d",
-          "prompt": "The car is at point D moving down the $30^{\\circ}$ incline with an acceleration of $5.0\\ \\mathrm{m/s}^{2}$.\n\n$T_{h} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$\\quad $T_{v} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$\n\n\\includegraphics[width=0.50\\linewidth]{media/ap1_u2_20_pq28e.png}",
+          "prompt": "The car is at point D moving down the $30^{\\circ}$ incline with an acceleration of $5.0\\ \\mathrm{m/s}^{2}$.\n\n$T_{h} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$\\quad $T_{v} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$",
+          "pre": "\\includegraphics[width=0.50\\linewidth]{media/ap1_u2_20_pq28e.png}",
           "answer": "$T_{h} = 0.43\\ \\mathrm{N}$ (in the direction of the car's acceleration); $T_{v} = 0.75\\ \\mathrm{N}$",
           "solution": "The acceleration points down the incline, at $30^{\\circ}$ below the horizontal, so it has components $a\\cos 30^{\\circ}$ horizontal and $a\\sin 30^{\\circ}$ downward. Applying Newton's second law in each direction:\n\n$T_{h} = m(a\\cos 30^{\\circ}) = (0.10\\ \\mathrm{kg})(5.0\\ \\mathrm{m/s}^{2})(0.866) = 0.43\\ \\mathrm{N}$\n\n$mg - T_{v} = m(a\\sin 30^{\\circ})$  so  $T_{v} = 1.0\\ \\mathrm{N} - (0.10\\ \\mathrm{kg})(5.0\\ \\mathrm{m/s}^{2})(0.50) = 0.75\\ \\mathrm{N}$\n\nThe string tilts toward the front of the car, opposite the acceleration."
         },
         {
           "label": "e",
-          "prompt": "The car is at point E moving upside down with an instantaneous speed of 25 m/s and no tangential acceleration at the top of the vertical loop of radius 25 meters.\n\n$T_{h} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$\\quad $T_{v} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$\n\n\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_20_pq28f.png}",
+          "prompt": "The car is at point E moving upside down with an instantaneous speed of 25 m/s and no tangential acceleration at the top of the vertical loop of radius 25 meters.\n\n$T_{h} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$\\quad $T_{v} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$",
+          "pre": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_20_pq28f.png}",
           "answer": "$T_{h} = 0$; $T_{v} = 1.5\\ \\mathrm{N}$, directed downward on the ball",
           "solution": "At the top of the loop the centripetal acceleration points straight down with magnitude\n\n$a_{c} = \\frac{v^{2}}{r} = \\frac{(25\\ \\mathrm{m/s})^{2}}{25\\ \\mathrm{m}} = 25\\ \\mathrm{m/s}^{2}$\n\nso the net downward force needed is $ma_{c} = 2.5\\ \\mathrm{N}$. The weight already supplies 1.0 N downward, so the string must pull downward with the remaining $2.5\\ \\mathrm{N} - 1.0\\ \\mathrm{N} = 1.5\\ \\mathrm{N}$. The car is upside down, so this corresponds to the ball hanging from the string in the inverted direction, and there is no horizontal component."
         }
@@ -1765,8 +2068,26 @@
         },
         {
           "label": "b i",
-          "prompt": "Indicate your results by completing the following table.\n\nTime interval (s): 0–5\\quad 5–10\\quad 10–15\\quad 15–20\n\n$a$ ($\\mathrm{m/s}^{2}$): \\_\\_\\_\\_\\quad \\_\\_\\_\\_\\quad \\_\\_\\_\\_\\quad \\_\\_\\_\\_",
-          "answer": "$a = 0$, $+4.0$, $0$ and $-4.0\\ \\mathrm{m/s}^{2}$ for the intervals 0–5 s, 5–10 s, 10–15 s and 15–20 s",
+          "prompt": "Indicate your results by completing the following table.\n\n[[TABLE]]",
+          "table": {
+            "headers": [
+              "Time interval(s)",
+              "0-5",
+              "5-10",
+              "10-15",
+              "15-20"
+            ],
+            "rows": [
+              [
+                "$a$ (m/s$^{2}$)",
+                "\\_\\_\\_\\_",
+                "\\_\\_\\_\\_",
+                "\\_\\_\\_\\_",
+                "\\_\\_\\_\\_"
+              ]
+            ]
+          },
+          "answer": "$a = 0$, $+4.0$, $0$ and $-4.0\\ \\mathrm{m/s}^{2}$ for the intervals 0-5 s, 5-10 s, 10-15 s and 15-20 s",
           "solution": "The student's mass is $m = \\frac{500\\ \\mathrm{N}}{9.8\\ \\mathrm{m/s}^{2}} \\approx 50\\ \\mathrm{kg}$ (taking $g = 10\\ \\mathrm{m/s}^{2}$ gives exactly 50 kg). The scale reads the normal force, and $N - mg = ma$, so $a = \\frac{N - mg}{m}$. For scale readings of 500, 700, 500 and 300 N this gives\n\n$a = 0$, $+4.0$, $0$ and $-4.0\\ \\mathrm{m/s}^{2}$"
         },
         {
@@ -1783,7 +2104,25 @@
         },
         {
           "label": "c i",
-          "prompt": "Indicate your results by completing the following table.\n\nTime (s): 5\\quad 10\\quad 15\\quad 20\n\n$v$ (m/s): \\_\\_\\_\\_\\quad \\_\\_\\_\\_\\quad \\_\\_\\_\\_\\quad \\_\\_\\_\\_",
+          "prompt": "Indicate your results by completing the following table.\n\n[[TABLE]]",
+          "table": {
+            "headers": [
+              "Time interval(s)",
+              "5",
+              "10",
+              "15",
+              "20"
+            ],
+            "rows": [
+              [
+                "$v$ (m/s)",
+                "\\_\\_\\_\\_",
+                "\\_\\_\\_\\_",
+                "\\_\\_\\_\\_",
+                "\\_\\_\\_\\_"
+              ]
+            ]
+          },
           "answer": "$v = 0$, $20$, $20$ and $0\\ \\mathrm{m/s}$ at the ends of the intervals",
           "solution": "The elevator starts from rest and the velocity changes by $\\Delta v = a\\Delta t$ in each interval, with $\\Delta t = 5\\ \\mathrm{s}$:\n\n$v = 0$, then $0 + (4.0)(5) = 20\\ \\mathrm{m/s}$, then $20 + 0 = 20\\ \\mathrm{m/s}$, then $20 + (-4.0)(5) = 0$"
         },
@@ -1801,7 +2140,25 @@
         },
         {
           "label": "d i",
-          "prompt": "Indicate your results by completing the following table.\n\nTime (s): 5\\quad 10\\quad 15\\quad 20\n\n$x$ (m): \\_\\_\\_\\_\\quad \\_\\_\\_\\_\\quad \\_\\_\\_\\_\\quad \\_\\_\\_\\_",
+          "prompt": "Indicate your results by completing the following table.\n\n[[TABLE]]",
+          "table": {
+            "headers": [
+              "Time interval(s)",
+              "5",
+              "10",
+              "15",
+              "20"
+            ],
+            "rows": [
+              [
+                "$x$ (m)",
+                "\\_\\_\\_\\_",
+                "\\_\\_\\_\\_",
+                "\\_\\_\\_\\_",
+                "\\_\\_\\_\\_"
+              ]
+            ]
+          },
           "answer": "$x = 0$, $50$, $150$ and $200\\ \\mathrm{m}$ at the ends of the intervals",
           "solution": "The displacement is the area under the velocity graph. From 0 to 5 s the elevator has not moved, so $x = 0$. From 5 s to 10 s the average velocity is $\\frac{0 + 20}{2} = 10\\ \\mathrm{m/s}$, giving 50 m; from 10 s to 15 s the velocity is a constant $20\\ \\mathrm{m/s}$, giving another 100 m, so $x = 150\\ \\mathrm{m}$; and from 15 s to 20 s the average velocity is again $10\\ \\mathrm{m/s}$, adding 50 m for a total of 200 m."
         },
@@ -1908,7 +2265,7 @@
         }
       ],
       "answer": "",
-      "solution": "Part (1). The gravitational field at the surface of a planet is proportional to its mass and inversely proportional to the square of its radius:\n\n$g_{\\mathrm{Mars}} = \\frac{GM_{\\mathrm{Mars}}}{R_{\\mathrm{Mars}}^{2}} = \\frac{G(0.11M_{E})}{(0.53R_{E})^{2}} = \\frac{0.11}{0.53^{2}}g = 0.39g$\n\nSo $g_{\\mathrm{Mars}} \\approx 3.8\\ \\mathrm{m/s}^{2}$.\n\nPart (2). With the gravitational field from question 1,\n\n$W = mg_{\\mathrm{Mars}} = (11.5\\ \\mathrm{kg})(0.39)(9.8\\ \\mathrm{m/s}^{2}) = 44\\ \\mathrm{N}$\n\nPart (3). The normal force is the component of the rover's weight perpendicular to the ramp:\n\n$N = mg_{\\mathrm{Mars}}\\cos\\theta = (11.5\\ \\mathrm{kg})(3.8\\ \\mathrm{m/s}^{2})\\cos 20^{\\circ} = 41\\ \\mathrm{N}$\n\nThis is the minimum normal force, the value when the rover moves at constant speed or is at rest; accelerating would only change the force along the ramp.\n\nPart (4). By Newton's second law, $F_{\\mathrm{net}} = ma$. Constant velocity means the acceleration is zero, so the net force must be zero — the driving forces and the resistive forces on the rover balance even though the rover is moving.\n\nPart (5). Find how long the stored energy lasts at the driving power, then multiply by the land speed:\n\n$t = \\frac{E}{P} = \\frac{5.4\\times10^{5}\\ \\mathrm{J}}{10\\ \\mathrm{W}} = 5.4\\times10^{4}\\ \\mathrm{s}$\n\n$d = vt = (6.7\\times10^{-3}\\ \\mathrm{m/s})(5.4\\times10^{4}\\ \\mathrm{s}) = 3.6\\times10^{2}\\ \\mathrm{m}$\n\nPart (6). The power expended against drag is 0.010% of the 10 W driving power:\n\n$P_{\\mathrm{drag}} = (1.0\\times10^{-4})(10\\ \\mathrm{W}) = 1.0\\times10^{-3}\\ \\mathrm{W}$\n\nSince $P = Fv$ at constant speed,\n\n$F = \\frac{P_{\\mathrm{drag}}}{v} = \\frac{1.0\\times10^{-3}\\ \\mathrm{W}}{6.7\\times10^{-3}\\ \\mathrm{m/s}} = 0.15\\ \\mathrm{N}$",
+      "solution": "Part (1). The gravitational field at the surface of a planet is proportional to its mass and inversely proportional to the square of its radius:\n\n$g_{\\mathrm{Mars}} = \\frac{GM_{\\mathrm{Mars}}}{R_{\\mathrm{Mars}}^{2}} = \\frac{G(0.11M_{E})}{(0.53R_{E})^{2}} = \\frac{0.11}{0.53^{2}}g = 0.39g$\n\nSo $g_{\\mathrm{Mars}} \\approx 3.8\\ \\mathrm{m/s}^{2}$.\n\nPart (2). With the gravitational field from question 1,\n\n$W = mg_{\\mathrm{Mars}} = (11.5\\ \\mathrm{kg})(0.39)(9.8\\ \\mathrm{m/s}^{2}) = 44\\ \\mathrm{N}$\n\nPart (3). The normal force is the component of the rover's weight perpendicular to the ramp:\n\n$N = mg_{\\mathrm{Mars}}\\cos\\theta = (11.5\\ \\mathrm{kg})(3.8\\ \\mathrm{m/s}^{2})\\cos 20^{\\circ} = 41\\ \\mathrm{N}$\n\nThis is the minimum normal force, the value when the rover moves at constant speed or is at rest; accelerating would only change the force along the ramp.\n\nPart (4). By Newton's second law, $F_{\\mathrm{net}} = ma$. Constant velocity means the acceleration is zero, so the net force must be zero — the driving forces and the resistive forces on the rover balance even though the rover is moving.\n\nPart (5). Find how long the stored energy lasts at the driving power, then multiply by the land speed:\n\n$t = \\frac{E}{P} = \\frac{5.4\\times10^{5}\\ \\mathrm{J}}{10\\ \\mathrm{W}} = 5.4\\times10^{4}\\ \\mathrm{s}$\n\n$d = vt = (6.7\\times10^{-3}\\ \\mathrm{m/s})(5.4\\times10^{4}\\ \\mathrm{s}) = 3.6\\times10^{2}\\ \\mathrm{m}$\n\nPart (6). The power expended against drag is 0.010\\% of the 10 W driving power:\n\n$P_{\\mathrm{drag}} = (1.0\\times10^{-4})(10\\ \\mathrm{W}) = 1.0\\times10^{-3}\\ \\mathrm{W}$\n\nSince $P = Fv$ at constant speed,\n\n$F = \\frac{P_{\\mathrm{drag}}}{v} = \\frac{1.0\\times10^{-3}\\ \\mathrm{W}}{6.7\\times10^{-3}\\ \\mathrm{m/s}} = 0.15\\ \\mathrm{N}$",
       "choices": [],
       "frq_parts": [
         {
@@ -1943,9 +2300,9 @@
         },
         {
           "label": "6",
-          "prompt": "Suppose that 0.010% of the power for driving is expended against atmospheric drag as Sojourner travels on the Martian surface. Calculate the magnitude of the drag force.",
+          "prompt": "Suppose that 0.010\\% of the power for driving is expended against atmospheric drag as Sojourner travels on the Martian surface. Calculate the magnitude of the drag force.",
           "answer": "$F = 0.15\\ \\mathrm{N}$",
-          "solution": "The power expended against drag is 0.010% of the 10 W driving power:\n\n$P_{\\mathrm{drag}} = (1.0\\times10^{-4})(10\\ \\mathrm{W}) = 1.0\\times10^{-3}\\ \\mathrm{W}$\n\nSince $P = Fv$ at constant speed,\n\n$F = \\frac{P_{\\mathrm{drag}}}{v} = \\frac{1.0\\times10^{-3}\\ \\mathrm{W}}{6.7\\times10^{-3}\\ \\mathrm{m/s}} = 0.15\\ \\mathrm{N}$"
+          "solution": "The power expended against drag is 0.010\\% of the 10 W driving power:\n\n$P_{\\mathrm{drag}} = (1.0\\times10^{-4})(10\\ \\mathrm{W}) = 1.0\\times10^{-3}\\ \\mathrm{W}$\n\nSince $P = Fv$ at constant speed,\n\n$F = \\frac{P_{\\mathrm{drag}}}{v} = \\frac{1.0\\times10^{-3}\\ \\mathrm{W}}{6.7\\times10^{-3}\\ \\mathrm{m/s}} = 0.15\\ \\mathrm{N}$"
         }
       ],
       "fixed_figure_widths": [
@@ -2008,25 +2365,31 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a",
+          "label": "a.",
           "prompt": "In the figure below, draw and label the forces (not components) that act on the spacecraft. Each force must be represented by a distinct arrow starting on, and pointing away from, the spacecraft.\n\n\\includegraphics[width=0.35\\linewidth]{media/ap1_u2_20_pq32b.png}",
           "answer": "A single arrow starting at the spacecraft and pointing toward the center of Earth, labeled as the gravitational force",
           "solution": "Gravity is the only force acting on a spacecraft in orbit — there is no separate 'centripetal force' and no force along the direction of motion. The gravitational force points toward the center of Earth and provides the centripetal acceleration."
         },
         {
-          "label": "b i",
+          "label": "b.",
+          "prompt": "",
+          "answer": "",
+          "solution": ""
+        },
+        {
+          "label": "b. i",
           "prompt": "Derive an equation for the orbital period $T$ of the spacecraft in terms of $m$, $M_{E}$, $R$, and physical constants, as appropriate. If you need to draw anything other than what you have shown in part (a) to assist in your solution, use the space below. Do NOT add anything to the figure in part (a).",
           "answer": "$T = \\sqrt{\\frac{4\\pi^{2}R^{3}}{GM_{E}}}$",
           "solution": "The gravitational force supplies the centripetal force, and the mass of the spacecraft cancels:\n\n$\\frac{GmM_{E}}{R^{2}} = \\frac{mv^{2}}{R}$  so  $v = \\sqrt{\\frac{GM_{E}}{R}}$\n\nThe spacecraft travels one circumference per period, $v = \\frac{2\\pi R}{T}$, so\n\n$T = \\frac{2\\pi R}{v} = 2\\pi R\\sqrt{\\frac{R}{GM_{E}}} = \\sqrt{\\frac{4\\pi^{2}R^{3}}{GM_{E}}}$"
         },
         {
-          "label": "b ii",
+          "label": "b. ii",
           "prompt": "A second spacecraft of mass $2m$ is placed in a circular orbit with the same radius $R$. Is the orbital period of the second spacecraft greater than, less than, or equal to the orbital period of the first spacecraft?\n\n\\_\\_\\_\\_\\_ Greater than   \\_\\_\\_\\_\\_ Less than   \\_\\_\\_\\_\\_ Equal to\n\nBriefly explain your reasoning.",
           "answer": "Equal to",
           "solution": "The period depends only on the radius of the orbit and the mass of Earth, since the spacecraft's mass cancels in $\\frac{GmM_{E}}{R^{2}} = \\frac{mv^{2}}{R}$. Doubling the mass doubles both the gravitational force and the inertia, so the speed and the period are unchanged."
         },
         {
-          "label": "c",
+          "label": "c.",
           "prompt": "The first spacecraft is moved into a new circular orbit that has a radius greater than $R$, as shown in the figure below.\n\n\\includegraphics[width=0.37\\linewidth]{media/ap1_u2_20_pq32c.png}\n\nIs the speed of the spacecraft in the new orbit greater than, less than, or equal to the original speed?\n\n\\_\\_\\_\\_\\_ Greater than   \\_\\_\\_\\_\\_ Less than   \\_\\_\\_\\_\\_ Equal to\n\nBriefly explain your reasoning.",
           "answer": "Less than",
           "solution": "The orbital speed is $v = \\sqrt{\\frac{GM_{E}}{R}}$, so a larger orbital radius means a smaller speed. Physically, gravity weakens with distance and must provide the centripetal acceleration $v^{2}/R$ for a longer path, so the spacecraft moves more slowly."
@@ -2059,6 +2422,12 @@
       "solution": "Part (a i). Block A has a very large inertia, so the small weight of block B can barely accelerate it: the hanging weight is a tiny fraction of the total mass that has to be accelerated, and the acceleration is that fraction of $g$. The blocks creep along at essentially constant speed.\n\nPart (a ii). Block B is now very much heavier than block A, so the tension needed to accelerate the tiny block A is almost zero. Block B is therefore almost in free fall, and both blocks accelerate at nearly the acceleration due to gravity.\n\nPart (b). Block A stays on the table, so the normal force balances its weight, and the string pulls it horizontally toward the pulley. Block B hangs freely, so only its weight and the upward tension act on it; because B accelerates downward, its weight vector is the longer one.\n\nPart (c). Write Newton's second law for each block. The string is inextensible and the pulley is massless and frictionless, so the tension is the same throughout the string and both blocks have the same acceleration $a$:\n\n$m_{A}a = T$  and  $m_{B}g - T = m_{B}a$\n\nAdding the equations eliminates the tension:\n\n$m_{B}g = (m_{A} + m_{B})a$  so  $a = \\frac{m_{B}g}{m_{A} + m_{B}}$\n\nPart (d). When $m_{A}$ is negligible compared with $m_{B}$ the denominator $m_{A} + m_{B}$ reduces to $m_{B}$, so the equation becomes $a = \\frac{m_{B}}{m_{B}}g = g$. The equation therefore gives an acceleration approaching $g$, which is exactly the free-fall prediction of part (a)(ii).\n\nPart (e). The more massive pulley has rotational inertia, so some of the energy released by block B goes into spinning the pulley and the blocks accelerate less than before. Block B's smaller acceleration means a smaller net force on it, $m_{B}g - T$, so the tension must be closer to $m_{B}g$ — that is, larger than $T_{1}$.",
       "choices": [],
       "frq_parts": [
+        {
+          "label": "a",
+          "prompt": "",
+          "answer": "",
+          "solution": ""
+        },
         {
           "label": "a i",
           "prompt": "Suppose the mass of block A is much greater than the mass of block B. Estimate the magnitude of the acceleration of the blocks after release.\n\nBriefly explain your reasoning without deriving or using equations.",
@@ -2124,7 +2493,8 @@
       "frq_parts": [
         {
           "label": "a",
-          "prompt": "The platform rotates with a constant angular speed. Which of the above graphs correctly shows the magnitude of the net force exerted on the sphere as a function of time $t$?\n\nBriefly justify your answer.\n\n\\includegraphics[width=0.58\\linewidth]{media/ap1_u2_20_pq34b.png}",
+          "prompt": "The platform rotates with a constant angular speed. Which of the above graphs correctly shows the magnitude of the net force exerted on the sphere as a function of time $t$?\n\nBriefly justify your answer.",
+          "pre": "\\includegraphics[width=0.58\\linewidth]{media/ap1_u2_20_pq34b.png}",
           "answer": "Graph B, a horizontal line at a constant value",
           "solution": "The sphere moves in a horizontal circle at constant speed, so the net force is the centripetal force, with magnitude $F = \\frac{mv^{2}}{r} = m\\omega^{2}r$. Its direction changes continuously but its magnitude stays the same, so the magnitude-versus-time graph is a horizontal line at a nonzero value — graph B."
         },
