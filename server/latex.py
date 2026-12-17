@@ -807,6 +807,9 @@ def frq_parts_latex(q: dict, show_answer: bool = False,
         prompt = tex_safe((part.get("prompt") or "").strip())
         if prompt:
             out.append(f"\\textbf{{({label})}}\\ {prompt}")
+            # Each part is its own paragraph, as in the book; a bare newline
+            # would only separate them by a space and run the parts together.
+            out.append("")
     if show_answer:
         bits = []
         for part in parts:
