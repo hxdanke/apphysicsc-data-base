@@ -39,6 +39,19 @@ _HEAD = r"""\documentclass[11pt,a4paper]{article}
 \AtBeginDocument{\setlength{\mathsurround}{0pt}}
 \thinmuskip=4mu \medmuskip=5mu plus 2mu minus 2mu \thickmuskip=7mu plus 3mu
 \newcommand{\fig}[2][0.5]{\begin{center}\includegraphics[width=#1\linewidth]{#2}\end{center}}
+% A free-response level: the label takes a 1cm column and the prompt text is
+% indented by that column, so wrapped lines, further paragraphs and nested
+% levels all line up under the first line of the part's own text.
+\newenvironment{frqpart}{\begin{list}{}{%
+  \setlength{\leftmargin}{1cm}%
+  \setlength{\labelwidth}{1cm}%
+  \setlength{\labelsep}{0pt}%
+  \setlength{\listparindent}{0pt}%
+  \setlength{\parsep}{0pt}%
+  \setlength{\topsep}{0pt}%
+  \setlength{\partopsep}{0pt}%
+  \renewcommand{\makelabel}[1]{\makebox[1cm][l]{##1}}%
+}}{\end{list}}
 \begin{document}
 """
 
@@ -166,10 +179,10 @@ RE_IMG_TOKEN = re.compile(r"\\includegraphics\s*(?:\[[^\]]*\])?\s*\{[^{}]*\}")
 # choices that fit on one line are set inline, just like in the printed book
 INLINE_CHOICE_MAX = 34
 
-# question list: number flush against the left margin, stem indented by ~1cm
-# (measured: label at x=49.6pt, stem at x=77.9pt on an A4 page)
-ITEMS_BEGIN = (r"\begin{enumerate}[leftmargin=1cm,labelwidth=0.85cm,labelsep=0.35em,"
-               r"align=right,itemsep=8pt,parsep=0pt,topsep=2pt]")
+# question list: the number occupies a 1cm column flush with the left margin,
+# so the stem starts 1cm in and every wrapped line lines up under it.
+ITEMS_BEGIN = (r"\begin{enumerate}[leftmargin=1cm,labelwidth=1cm,labelsep=0pt,"
+               r"align=left,itemsep=8pt,parsep=0pt,topsep=2pt]")
 
 
 def _items_begin(resume: bool = False) -> str:
@@ -181,8 +194,8 @@ def _items_begin(resume: bool = False) -> str:
     """
     opts = "resume," if resume else ""
     return (r"\begin{enumerate}[" + opts +
-            r"leftmargin=1cm,labelwidth=0.85cm,labelsep=0.35em,"
-            r"align=right,itemsep=8pt,parsep=0pt,topsep=2pt]")
+            r"leftmargin=1cm,labelwidth=1cm,labelsep=0pt,"
+            r"align=left,itemsep=8pt,parsep=0pt,topsep=2pt]")
 
 
 # A figure printed *above* a question opens its stem.  The image has to be set
@@ -842,22 +855,91 @@ def _frq_label_text(label: str) -> str:
     return display
 
 
+def _frq_allow_breaks(text: str) -> str:
+    """Let option lists joined with ``\\quad`` wrap instead of running past the margin."""
+    pieces = re.split(r"(\$[^$]*\$)", text)
+    for i in range(0, len(pieces), 2):
+        pieces[i] = pieces[i].replace("\\quad", "\\quad\\penalty0\\hspace{0pt plus 1em}")
+    return "".join(pieces)
+
+
 def _frq_text_with_table(raw: str, spec: dict) -> str:
     """Hardened prompt text with every ``[[TABLE]]`` replaced by the table."""
     raw = (raw or "").strip()
     if not raw:
         return ""
     if FRQ_TABLE_TOKEN not in raw:
-        return tex_safe(raw)
+        return _frq_allow_breaks(tex_safe(raw))
     chunks = raw.split(FRQ_TABLE_TOKEN)
     pieces = []
     for index, chunk in enumerate(chunks):
         chunk = chunk.strip("\n")
         if chunk.strip():
-            pieces.append(tex_safe(chunk))
+            pieces.append(_frq_allow_breaks(tex_safe(chunk)))
         if index < len(chunks) - 1 and spec:
             pieces.append(stem_table_latex(spec))
     return "\n\n".join(pieces)
+
+
+def _frq_label_markup(label: str):
+    """(kind, label text as it sits in the part's 1cm label column)."""
+    kind, display = _frq_part_kind(label)
+    if kind == "part":
+        # A "Part A" heading is wider than 1cm and stands alone on its line.
+        return kind, f"\\rlap{{\\textbf{{{display}}}}}"
+    if kind in ("sub", "num"):
+        return kind, f"{display}."
+    return kind, display
+
+
+def _frq_part_tree(parts: list) -> list:
+    """Group each roman sub-item under the top-level part it belongs to."""
+    roots: list = []
+    for part in parts:
+        label = str(part.get("label") or "").strip()
+        kind, _ = _frq_part_kind(label)
+        if kind == "sub" and roots:
+            roots[-1][1].append((part, []))
+        else:
+            roots.append((part, []))
+    return roots
+
+
+def _frq_nodes_latex(nodes: list, out: list) -> list:
+    for part, children in nodes:
+        label = str(part.get("label") or "").strip()
+        spec = part.get("table") or {}
+        pre_raw = str(part.get("pre") or "").strip()
+        prompt_raw = str(part.get("prompt") or "").strip()
+        pre = _frq_text_with_table(pre_raw, spec)
+        if pre:
+            # Material printed ahead of the label sits at the enclosing level's
+            # text indent, not at this part's deeper label column.
+            out.append("")
+            out.append(pre)
+            out.append("")
+        prompt = _frq_text_with_table(prompt_raw, spec)
+        if spec and FRQ_TABLE_TOKEN not in pre_raw + prompt_raw:
+            table = stem_table_latex(spec)
+            prompt = (prompt + "\n\n" + table).strip() if prompt else table
+        kind, markup = _frq_label_markup(label)
+        out.append("\\begin{frqpart}")
+        if kind == "part":
+            # The heading stands on its own line; its text begins beneath it at
+            # the next 1cm column, like any other level's text.
+            out.append(f"\\item[{markup}]\\mbox{{}}")
+            if prompt:
+                out.append("")
+                out.append(prompt)
+        elif prompt:
+            out.append(f"\\item[{markup}] {prompt}")
+        else:
+            # A bare parent label keeps its line even without a sentence.
+            out.append(f"\\item[{markup}]\\mbox{{}}")
+        if children:
+            _frq_nodes_latex(children, out)
+        out.append("\\end{frqpart}")
+    return out
 
 
 def frq_parts_latex(q: dict, show_answer: bool = False,
@@ -865,51 +947,21 @@ def frq_parts_latex(q: dict, show_answer: bool = False,
     """Free-response parts: the (a)/(b)/(c) prompts and their answers.
 
     Labels keep the source's own form: plain "(a)" for a top-level part,
-    an indented "i." for a roman sub-item, plain "1." for a numbered item and
-    a bold "Part A" heading on its own line.  Material printed before a part's
-    label goes in ``part["pre"]``; a table that belongs to the part goes in
-    ``part["table"]`` and is placed wherever the prompt has ``[[TABLE]]``.
+    a nested "i." for a roman sub-item, plain "1." for a numbered item and
+    a bold "Part A" heading on its own line.  Every level's label takes a 1cm
+    column: wrapped lines and later paragraphs of its prompt line up under the
+    first line of that text, and a child item's label starts where its parent's
+    text starts.  Material printed before a part's label goes in
+    ``part["pre"]``; a table that belongs to the part goes in ``part["table"]``
+    and is placed wherever the prompt has ``[[TABLE]]``.
     Returning a list of lines lets ``question_body`` slot them in exactly
     where options would go.
     """
     parts = q.get("frq_parts") or []
     if not parts:
         return []
-    out = []
-    for part in parts:
-        label = str(part.get("label") or "").strip()
-        spec = part.get("table") or {}
-        pre_raw = str(part.get("pre") or "").strip()
-        prompt_raw = str(part.get("prompt") or "").strip()
-        pre = _frq_text_with_table(pre_raw, spec)
-        if pre:
-            out.append(pre)
-            out.append("")
-        prompt = _frq_text_with_table(prompt_raw, spec)
-        if spec and FRQ_TABLE_TOKEN not in pre_raw + prompt_raw:
-            table = stem_table_latex(spec)
-            prompt = (prompt + "\n\n" + table).strip() if prompt else table
-        kind, display = _frq_part_kind(label)
-        if kind == "part":
-            # A "Part A" heading is printed even when the part has no sentence
-            # of its own and only introduces its sub-items.
-            out.append(f"\\textbf{{{display}}}")
-            out.append("")
-            if prompt:
-                out.append(prompt)
-                out.append("")
-        elif prompt or kind in ("letter", "letterdot", "num"):
-            if kind == "sub":
-                out.append(f"\\noindent\\hspace*{{1.5em}}{display}.\\ {prompt}")
-            elif kind == "num":
-                out.append(f"{display}.\\ {prompt}")
-            elif kind == "letterdot":
-                out.append(f"{display}\\ {prompt}".rstrip())
-            else:
-                out.append(f"{display}\\ {prompt}".rstrip())
-            # Each part is its own paragraph, as in the book; a bare newline
-            # would only separate them by a space and run the parts together.
-            out.append("")
+    out: list = []
+    _frq_nodes_latex(_frq_part_tree(parts), out)
     if show_answer:
         bits = []
         for part in parts:

@@ -839,6 +839,12 @@
           "solution": "Step 1: energy conservation on the frictionless slide gives the launch speed at the table edge:\n\n$mgh_{1} = \\frac{1}{2}mv_{1}^{2}$ so $v_{1} = \\sqrt{2gh_{1}}$\n\nStep 2a: the block leaves horizontally, so the vertical motion is free fall and\n\n$h_{2} = \\frac{1}{2}gt^{2}$ so $t = \\sqrt{\\frac{2h_{2}}{g}}$\n\nStep 2b: the horizontal velocity is constant, so\n\n$d = v_{1}t = \\sqrt{2gh_{1}}\\sqrt{\\frac{2h_{2}}{g}} = 2\\sqrt{h_{1}h_{2}}$\n\nThe mass cancels throughout, so $d$ does not depend on $m$."
         },
         {
+          "label": "c.",
+          "prompt": "",
+          "answer": "",
+          "solution": ""
+        },
+        {
           "label": "c. i",
           "prompt": "Write the equation or step in your derivation in part (b) (not your final answer) that supports your reasoning in part (a)i.\n\nBriefly explain your choice.",
           "answer": "$mgh_{1} = \\frac{1}{2}mv_{1}^{2}$, i.e. $v_{1} = \\sqrt{2gh_{1}}$.",
