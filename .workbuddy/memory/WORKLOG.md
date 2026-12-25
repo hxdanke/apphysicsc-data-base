@@ -325,3 +325,22 @@
 - 应用户要求，将全部工作记录合并进单一文档 `.workbuddy/memory/WORKLOG.md`（按时间顺序：git 历史总览 → 本会话详细日志 → 2026-12-25 记录），不再分散。
 - 通过阅读 `git log` 把「不是由我进行的」全部 60 个提交（作者 hxdanke / WorkBuddy，2026-10-08 ~ 2026-12-24）按时间顺序补录；归属判定：本会话提交为 `01a32b5`、`61794eb`、`6f8f428`（均 2026-12-10），其余 60 个均非本会话所作。
 - 当前 AP1 题库 1266 题（Topic Questions 360 + Practice Questions 906；mcq 1116 / frq 150），即为这段历史累积的结果。
+
+### 将 memory 与 skills 纳入 git 并提交本地
+
+- 原 `.gitignore` 的 `.workbuddy/` 忽略了整个目录，导致 memory / skills 文档都未纳入版本管理。改为 `.workbuddy/*` + `!.workbuddy/memory/` + `!.workbuddy/skills/`，放行这两者、继续忽略 2.5G 的 `.workbuddy/tmp/` 与 `__pycache__`。
+- 纳入 git 的文档：`WORKLOG.md`；`ap-scoring-guide-import` 全部 12 个文件（SKILL.md、references/、scripts/）。
+- 本地提交 `47ea1b0 Track project memory and import skill; centre all PDF figures`（15 文件、1927 行；含 `server/latex.py` 图表居中修复），工作区干净，未 push。
+
+### 修复 PDF 导出中的异常转行与缺标点
+
+- 用户反馈：输出 PDF 时「有些文字预览正确为同一段，但 PDF 里却转行了，还有缺标点符号的情况」。
+- 两个根因（均在 `server/latex.py`）：
+  1. **缺标点 / 吞字**：`tex_safe()` 只处理数学定界符，正文里裸 `%` 未转义，LaTeX 把它当注释符吃掉行尾全部内容（含标点甚至整句）。全库 13 处裸 `%`，涉及 8 道题——例如 `90% of Earth's (where Earth's radius is approximately 6370 km).` 只印出 `90`；`20%, 40%, 60% and 80%...` 只剩 `20`，标点与后半句全部丢失；`(A) 16% (B) 40%...` 变成 `(A) 16 (B) 40...`。
+  2. **预览同一段、PDF 转行**：题库文本用 `\n\n` 既表示真分段，也表示 PDF 抽取时把行内公式单独成框产生的换行。HTML 预览把 `\n\n` 折叠为空格（看起来是一段），LaTeX 把 `\n\n` 当 `\par`（把行内公式拆成独立行）。典型：`...find the following equation on the Internet.\n\n$F_{air}=Crv^{2}$,\n\nwhere...` 被拆成三行。
+- 修复（仅 `server/latex.py` 的 `tex_safe` 链路，覆盖 stem / choices / answer / solution / frq_parts / 表格所有文本字段）：
+  1. 新增 `RE_RAW_PERCENT` 在 `tex_safe` 入口把裸 `%` 转义为 `\%`（正文与数学都覆盖，已转义的 `\%` 不动）。
+  2. 新增 `_fix_inline_breaks()`：仅当 `\n\n` 紧邻一个「带尾随 `,` / `;` / `:` 的行内 `$...$` 公式」时，把该 `\n\n` 折叠为单个空格；真正的段落分隔（公式后句号 + 新句、solution 推导步骤、列表项、显示公式）一律保留。全库共合并 128 处。
+  3. `_tighten_punct` 的 `RE_PUNCT_AFTER_MATH` 改为 `\s*` 并输出 `$\nobreak<标点>`，避免合并段落后公式后标点被挤到下一行行首。
+- 验证：全库生成 tex 裸 `%` 归零；AP1 全库 1266 题真编译 798 页、0 引擎错误；`90% of Earth's...`、`(99.4% of)`、`20%, 40%, 60% and 80%`、`(A) 16% (B) 40% (C) 60% (D) 84%`、`84%, of the` 等标点全部恢复；视觉确认 parachutes 题的 `Internet. $F_{air}=Crv^{2}$, where...` 连成一段、逗号紧跟公式；旧库 `verify_fullbank.py` 0 错误；`pytest` **320 passed**。前端预览读原始题库数据、不受 `\%` 与 `_fix_inline_breaks` 影响，预览与 PDF 现一致。
+- 改动未提交。

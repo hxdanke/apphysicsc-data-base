@@ -686,6 +686,33 @@ def _scan_math(text: str) -> list:
     return pieces
 
 
+# A bare % comments out the rest of the line in TeX, swallowing any punctuation
+# and text that follows it (e.g. "90% of Earth's radius." printed as just "90").
+# Escape it in both prose and maths before the delimiters are scanned.
+RE_RAW_PERCENT = re.compile(r"(?<!\\)%")
+
+# The source uses blank lines both for real paragraph breaks and for the line
+# breaks around a formula that PDF extraction turned into its own text box.
+# A ``$...$`` run carrying a trailing , / ; / : is inline -- part of the
+# surrounding sentence -- so the blank lines around it must collapse to a space
+# rather than start new paragraphs (which made the HTML preview show one
+# paragraph while the PDF broke the sentence across lines).
+RE_PARA_BREAK = re.compile(r"\n{2,}")
+RE_INLINE_MATH_END = re.compile(r"\$[^$]*\$[,;:]$")
+RE_INLINE_MATH_START = re.compile(r"\$[^$]*\$[,;:]")
+
+
+def _fix_inline_breaks(text: str) -> str:
+    """Collapse paragraph breaks that split an inline formula from its sentence."""
+    def repl(m):
+        pre = text[:m.start()].rstrip()
+        post = text[m.end():].lstrip()
+        if RE_INLINE_MATH_END.search(pre) or RE_INLINE_MATH_START.match(post):
+            return " "
+        return m.group(0)
+    return RE_PARA_BREAK.sub(repl, text)
+
+
 def tex_safe(text: str) -> str:
     """Make a math snippet survive a strict TeX engine.
 
@@ -696,6 +723,8 @@ def tex_safe(text: str) -> str:
     """
     if not text:
         return text
+    text = RE_RAW_PERCENT.sub(r"\\%", text)
+    text = _fix_inline_breaks(text)
     if text.count("$") % 2:
         return "$" + _safe_math_body(text.replace("$", " ")) + "$"
     out = []
@@ -710,10 +739,11 @@ def tex_safe(text: str) -> str:
     return _tighten_punct("".join(out))
 
 
-# ``$ ... $ ,`` -- a space between a closing maths delimiter and the punctuation
-# is a legal line-break point in TeX, so the comma can end up alone on the next
-# line.  Drop that space: punctuation must hug the word/formula before it.
-RE_PUNCT_AFTER_MATH = re.compile(r"(\$)\s+([,.;:!?\)\]])")
+# ``$ ... $ ,`` -- a space (or even the delimiter boundary) between a closing
+# maths delimiter and its punctuation is a legal line-break point in TeX, so the
+# comma can end up alone on the next line.  Drop any space and forbid the break:
+# punctuation must hug the formula before it.
+RE_PUNCT_AFTER_MATH = re.compile(r"(\$)\s*([,.;:!?\)\]])")
 
 
 def _tighten_punct(text: str) -> str:
@@ -721,7 +751,7 @@ def _tighten_punct(text: str) -> str:
     prev = None
     while prev != text:
         prev = text
-        text = RE_PUNCT_AFTER_MATH.sub(r"\1\2", text)
+        text = RE_PUNCT_AFTER_MATH.sub(r"\1\\nobreak\2", text)
     return text
 
 
