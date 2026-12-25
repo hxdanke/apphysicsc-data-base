@@ -39,6 +39,11 @@ _HEAD = r"""\documentclass[11pt,a4paper]{article}
 \AtBeginDocument{\setlength{\mathsurround}{0pt}}
 \thinmuskip=4mu \medmuskip=5mu plus 2mu minus 2mu \thickmuskip=7mu plus 3mu
 \newcommand{\fig}[2][0.5]{\begin{center}\includegraphics[width=#1\linewidth]{#2}\end{center}}
+% Centre a loose figure on the full page text measure, cancelling any list
+% indentation (enumerate / frqpart) so it lands under \begin{center} figures.
+\makeatletter
+\newcommand{\cfig}[1]{\hspace*{-\@totalleftmargin}\makebox[\textwidth]{#1}}
+\makeatother
 % A free-response level: the label takes a 1cm column and the prompt text is
 % indented by that column, so wrapped lines, further paragraphs and nested
 % levels all line up under the first line of the part's own text.
@@ -175,6 +180,31 @@ def _engine_is_xe() -> bool:
 
 
 RE_IMG_TOKEN = re.compile(r"\\includegraphics\s*(?:\[[^\]]*\])?\s*\{[^{}]*\}")
+
+
+def center_loose_figures(tex: str) -> str:
+    """Centre every figure that is not already in a ``center`` environment.
+
+    Leading stem figures are set in ``center`` by the builder; option figures,
+    mid-stem figures and free-response figures otherwise land flush left.  Wrap
+    those in ``\\cfig{<img>}`` (defined in the preamble), which cancels the
+    surrounding list indentation with ``\\hspace*{-\\@totalleftmargin}`` and
+    centres the image in a ``\\makebox[\\textwidth]`` on the full page measure --
+    matching ``\\begin{center}`` figures without ending the paragraph or adding
+    vertical skip.  Unlike ``\\hfill <img> \\hfill``, it does not rely on
+    stretchable glue at the end of a line (which TeX ``\\unskip`` removes,
+    leaving the image off-centre), and unlike ``center`` /
+    ``{\\centering ...\\par}`` it never breaks the enumerate / option grid.
+    """
+    out = []
+    for line in tex.split("\n"):
+        if ("\\includegraphics" in line
+                and "\\begin{center}" not in line
+                and not line.lstrip().startswith("\\newcommand")):
+            line = RE_IMG_TOKEN.sub(
+                lambda m: "\\cfig{" + m.group(0) + "}", line)
+        out.append(line)
+    return "\n".join(out)
 
 # choices that fit on one line are set inline, just like in the printed book
 INLINE_CHOICE_MAX = 34
@@ -387,7 +417,10 @@ def _choices_table_latex(choices: list, headers: list) -> str:
     if wide:
         return ("\\par\\nobreak\\vspace{%s}\\vspace{-10pt}\n\\begin{center}\n"
                 % TABLE_GAP + tab + "\n\\end{center}\\vspace{2pt}")
-    return ("\\par\\nobreak\\vspace{%s}\n" % TABLE_GAP + tab + "\n\\par\\vspace{2pt}")
+    # Centre short tables too, on the text measure, without the extra vertical
+    # skip a ``center`` environment would add above the nudge.
+    return ("\\par\\nobreak\\vspace{%s}\n{\\centering " % TABLE_GAP + tab
+            + "\\par}\\vspace{2pt}")
 
 
 # --------------------------------------------------------------------------------------
@@ -1139,14 +1172,14 @@ def build_document(questions: list, title: str = "AP Physics C: Mechanics Practi
         out.append("\\end{enumerate}\n")
 
     out.append(POSTAMBLE)
-    return "\n".join(out)
+    return center_loose_figures("\n".join(out))
 
 
 def question_tex(q: dict, show_answer: bool = True, show_solution: bool = True) -> str:
     """A standalone, compilable document for one question (used by the preview pane)."""
     head = _preamble(q.get("id", "Question"), "", xe=_engine_is_xe())
     body = question_body(q, show_answer, show_solution)
-    return head + body + POSTAMBLE
+    return center_loose_figures(head + body + POSTAMBLE)
 
 
 def used_media(questions: list) -> list:

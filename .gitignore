@@ -50,8 +50,11 @@ web/vendor/*.tar.gz
 .DS_Store
 Thumbs.db
 
-# WorkBuddy session data & project memory notes (local only)
-.workbuddy/
+# WorkBuddy session data: memory notes and the project skill ARE tracked,
+# only transient session scratch (tmp/) and other session files stay local.
+.workbuddy/*
+!.workbuddy/memory/
+!.workbuddy/skills/
 
 # build / verification intermediates (kept locally, not archived)
 outputs/

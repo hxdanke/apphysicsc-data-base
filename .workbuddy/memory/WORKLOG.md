@@ -1,0 +1,327 @@
+# 工作日志（完整合并版）
+
+> 本文件合并了本项目的全部工作记录，按时间顺序排列：
+> 第一部分为 git 历史总览（2026-10-08 ~ 2026-12-24，含全部 63 个提交，标注本会话/AI 所作），
+> 第二部分为本会话详细工作日志（2026-12-10），第三部分为 2026-12-25 的 PDF 图表居中修复与记录合并说明。
+> 当前 AP1 题库共 **1266 题**：`Topic Questions` 360（40 节 × 9）、`Practice Questions` 906；按题型 mcq 1116 / frq 150。
+
+## 第一部分：git 历史总览（按时间顺序，2026-10-08 ~ 2026-12-24）
+
+> 补录日期：2026-12-25。通过 `git log` 逐条核对 63 个提交。
+> 归属判定：本会话（AI）所做的提交为 `01a32b5`、`61794eb`、`6f8f428`（均 2026-12-10，详见第二部分）；
+> 以下 **60 个**提交作者为 `hxdanke`（另有 1 个 `WorkBuddy`），均为「不是由我进行」的更新。
+> 时间顺序为提交时间升序（最早 → 最近）。当前 AP1 题库共 **1266 题**：`Topic Questions` 360（40 节 × 9）、
+> `Practice Questions` 906；按题型 mcq 1116 / frq 150；按单元 U1 81 / U2 343 / U3 192 / U4 183 / U5 112 / U6 90 / U7 99 / U8 166。
+
+### 2026-10-08 — 项目初始化
+- `1bfdfb5` (16:28) **v0.1: AP Physics C Mechanics LaTeX question bank**（290 files, 66855 insertions）
+  建立整个项目骨架：FastAPI 后端（`server/`：bank/extract/ingest/latex/main/ai）、原生 ES module SPA（`web/`，本地 vendor KaTeX 无构建步骤）、
+  离线 PDF 抽取与 seed（`scripts/seed_from_pdf.py`）、JSON 题库 + SQLite 应用状态。初始 `data/bank.json` 369 题（apc-mech，U1–U7 全 mcq）。
+
+### 2026-10-09 — 排版与推送
+- `95d5c6d` (10:43) 修 LaTeX graphics path、合并相邻行内数学、跳过空白图（`server/extract.py`、`latex.py`、`web/js/render.js`）
+- `5a9ac3b` (11:19) 为代理网络增加 REST fallback pusher（`scripts/push_to_github_api.py`）
+- `9ac547b` (16:24) 浏览器端渲染公式、对齐印刷版式（`scripts/normalize_bank.py`、`texfix.py`、`server/extract.py`、`latex.py`、`render.js`；1923 insertions）
+
+### 2026-10-10 — 公式排版、编辑器、全库图形/表格重建
+- `5c2d148` (08:42) 公式改用 Times New Roman、把卷面剥离回纯题目（`seed_from_pdf.py`、`texfix.py`、`latex.py`、`app.css`、`compose.js`）
+- `d141a4a` (12:36) 页面错标上标时正确折叠脚本与正文（新增 6 个审计脚本 + `extract.py`）
+- `43f3dde` (13:29) 新增 LaTeX 编辑器：整题弹窗 + 点击公式编辑浮层（`server/latex.py`、`main.py`、`web/js/edit.js` 等；732 insertions）
+- `6f02fb9` (13:54) **[WorkBuddy]** 修 LaTeX 编辑器可见性与校验缺口（`server/main.py`、`web/js/edit.js`）
+- `33fd9af` (15:29) 全库图形摆放修复 + 重建表格式选项（477 files, 8618 insertions；`apply_tables.py`、`detect_tables.py`、`plan_figures.py`、`rebuild_figures.py`、`verify_fullbank.py`、`latex.py`）
+- `3c07e5a` (15:49) 修题目预览与隐式乘法间距（`fix_unit_spaces.py`、`extract.py`、`browse.js`）
+
+### 2026-10-12 — 选项表格样式
+- `6514ea4` (08:48) 标点不落行首、匹配原书表格风格（`check_tables.py`、`latex.py`）
+- `dc92adf` (12:06) 选项表头横线延伸到标签列（`check_tables.py`、`latex.py`）
+
+### 2026-10-14 — 账号与试卷
+- `83eec56` (15:44) 新增账号、保存试卷、试卷共享（21 files, 4319 insertions；`server/appapi.py`、`appdb.py`、`auth.py`、`papers.py`、`main.py`、`web/js/papers.js`、`session.js`、`users.js`）
+
+### 2026-10-15 — 多课程、回收站、手写题
+- `26c4027` (08:39) 新增三门课程（apc-em / ap1 / ap2）、回收站（30 天惰性过期）、手写题块（30 files, 3737 insertions；`init_courses.py`、`server/courses.py`、`blocks.py`、`recycle.py`、`ingest.py`；前端 `author.js`、`courses.js`、`recycle.js`）
+- `b9bce3e` (09:20) 修课程切换菜单不关闭（`web/js/courses.js`）
+- `44ea46e` (09:48) 整题 LaTeX 编辑器实时预览（`server/main.py`、`web/js/edit.js`）
+- `647a2e7` (09:51) 修题库 UI 的两处题目编辑
+
+### 2026-10-16 — 标签系统
+- `d7b72a8` (15:41) 为每道题加入标签能力（`scripts/tag_all.py`、`server/bank.py`、`main.py`、`web/js/tags.js`）
+- `07f1164` (15:41) 给所有 AP Physics C: Mechanics 题目打上 "Topic Questions" 标签（`data/bank.json`）
+
+### 2026-10-20 — 对照原 PDF 修复
+- `f90e227` (13:36) 对照源 PDF 核对并修复题库（`scripts/assign_topics.py`；998 insertions）
+
+### 2026-10-21 — 审核标记与题干表
+- `4933066` (08:30) 移除 source-file 标签、批量标记待审核（13 files；`drop_source_and_flag.py`、`server/bank.py`、`ingest.py`、`main.py`；即 `needs_review` 大量置位的来源）
+- `a149211` (09:27) 把题干数据表按表格打印（`server/latex.py`；248 insertions）
+
+### 2026-10-22 — 预览、文本/数学归一、顶栏
+- `af28fd9` (18:43) 预览中显示题干表、图片居中（`server/latex.py`、`web/css/app.css`、`browse.js`、`edit.js`、`render.js`）
+- `1427709` (19:57) 把正文标点移出数学模式（`scripts/fix_math_punctuation.py`）
+- `5e490f8` (20:17) 把题号标签移出数学模式（`scripts/fix_item_labels.py`）
+- `fb25e32` (20:42) 清除顶栏两个徽章（`app.css`、`index.html`、`app.js`）
+- `aa2c792` (21:02) 纯数量排正文而非数学模式（`scripts/fix_plain_quantities.py`；450 insertions；项目有测试强制此规则）
+
+### 2026-10-23
+- `dd879cb` (08:16) 独立单位也排正文（`scripts/fix_plain_quantities.py`）
+
+### 2026-11-06 — 物理量斜体与快照归档
+- `38eaca8` (15:46) 把被排正体的物理量改为斜体（`scripts/fix_roman_variables.py`）
+- `89ec2bb` (16:47) 归档 data/ 快照并恢复缺失模块 `server/fractions.py`（563 files, 114371 insertions）
+
+### 2026-12-09 — 班级服务、分享权限、入库入口收紧
+- `770a7dd` (10:09) 把题库服务从 localhost 扩展到班级可访问（6 files, 528 insertions）
+- `abba75b` (10:11) 按可导入能力而非名字选择解释器（`serve.py` 等 2 files）
+- `efd0036` (11:18) 通过输入用户名共享试卷、关闭员工目录（`server/appapi.py`、`appdb.py`、`papers.py`、`web/js/papers.js`）
+- `3b5283d` (11:21) 禁止教师把小组变成广播（`server/appapi.py`、`papers.py`、`web/js/papers.js`）
+- `473dad2` (11:27) 启动时自动打开页面而非打印地址
+- `4abd7ae` (11:29) "change" — 23 个一次性抽取/图形重建诊断脚本（1607 insertions）
+- `53c60a9` (15:24) 关闭绕过鉴权的第二条入库入口（`scripts/texfix.py`、`server/ai.py`、`extract.py`、`ingest.py`、`main.py`、`web/js/import.js`）
+
+### 2026-12-10 — 账号归属与交接（本会话另有 3 个提交见第二部分）
+- `def0610` (10:04) 为安装建立 owner、归档与交接方式（21 files, 2504 insertions；`server/accounts.py`、`auth.py`、`appdb.py`、`web/js/session.js`、`users.js`）
+- `01a32b5` (13:36) **【本会话/AI】** Track the TeX engine, and stop calling a missing tool a LaTeX error（3 files；装回 tectonic.exe、`tools/README.md`、`.gitignore`；`compile_pdf` 增加 `reason`）
+- `61794eb` (20:03) **【本会话/AI】** question bank update（453 files, 16771 insertions；1.1–3.5 TQ 导入、目录树校正、图片查看器、fit_figures、import_topic_questions 等）
+- `6f8f428` (21:10) **【本会话/AI】** Import AP Physics 1 unit 4 and unit 5 topic questions（176 files, 5037 insertions；TQ 4.1–4.4、5.1–5.3）
+
+### 2026-12-11 — AP1 Topic Questions 补齐 + MCQ Practice 开始
+- `d38a13f` (08:24) 导入 AP1 TQ 5.4–5.6（含图；79 files, 2117 insertions）
+- `c277198` (10:14) 导入 AP1 TQ 6.1–6.3（含图；76 files, 2169 insertions）
+- `aedf88b` (11:34) 导入 AP1 TQ 7.1–7.4（含图；44 files, 2564 insertions）
+- `12fffa9` (12:24) 导入 AP1 TQ 8.1–8.4（含图；92 files, 2768 insertions）——至此 Topic Questions 达 360 题（40 节 × 9）
+- `53acf6d` (13:12) 导入 AP1 Practice Questions 1.1–1.5（97 files, 2327 insertions；`scripts/import_topic_questions.py`；引入 `Practice Questions` 标签）
+- `2a64ff3` (14:32) 导入 AP1 Unit 2 MCQ Practice 2.1–2.4（353 files, 5634 insertions）
+- `2db0266` (15:22) 导入 AP1 Unit 2 MCQ Practice 2.5–2.9（477 files, 12430 insertions）
+- `0ac8d0d` (16:07) 导入 AP1 Unit 3 MCQ Practice 3.1–3.5（119 题；402 files, 9634 insertions）
+
+### 2026-12-14 — AP1 Unit 4–8 MCQ Practice
+- `3b03c4f` (08:54) 导入 AP1 Unit 4 MCQ Practice 4.1–4.4（118 题；311 files, 9624 insertions）
+- `6160936` (09:29) 导入 AP1 Unit 5 MCQ Practice 5.1–5.6（52 题；241 files, 4312 insertions）
+- `a182ecf` (12:49) 导入 AP1 Unit 6 MCQ Practice 6.1–6.4、6.6（55 题）；修纯数量中间点（`scripts/fix_plain_quantities.py`；184 files, 4508 insertions）
+- `a50b92a` (13:20) 导入 AP1 Unit 7 MCQ Practice 7.1–7.4（47 题）；让数学字体提供可缩放括号（`server/latex.py`；147 files, 3796 insertions）
+- `98cdc27` (14:13) 导入 AP1 Unit 8 MCQ Practice 8.1–8.4（111 题）；拆过长的压强解答（306 files, 8728 insertions）
+
+### 2026-12-16 — 绑定题组与 FRQ 分段渲染、审核修复
+- `be9f683` (15:41) 渲染绑定题组（共享题干）与 FRQ 各小问；修 Unit 5–6 审核问题（15 files, 671 insertions；`scripts/fit_figures.py`、`import_topic_questions.py`、`server/latex.py`、`web/js/browse.js`、`compose.js`、`render.js`）
+- `600de06` (16:02) 修 Unit 7–8 审核问题：缺失数据/选项表、共享图、绑定对 8.4 PQ36–37（4 files, 77 insertions）
+
+### 2026-12-17 — 单元级 practice topic 与 FRQ Practice 全量导入、重排版
+- `cfc01f2` (08:22) 给 AP1 目录树加单元级 practice topic `x.0`（1 file, 32 insertions）
+- `b5df1aa` (08:37) 导入 AP1 Unit 1 FRQ Practice（7 道 FRQ）；把每个 FRQ 小问设为独立段落（54 files, 905 insertions；`server/latex.py`）
+- `e4aa62f` (09:10) 导入 AP1 Unit 2–4 FRQ Practice（91 题；610 files, 12586 insertions）
+- `2cc04ef` (12:38) 导入 AP1 Unit 5–8 FRQ Practice（51 题；410 files, 7382 insertions）
+- `f9c5422` (12:47) 恢复 U2 Q19b 与 U4 Q20 的纯矢量图（6 files）
+- `f6f68cf` (14:29) 重排所有 FRQ Practice 单元：印刷顺序、原书标签样式、LaTeX 表格（36 files, 3062 insertions / 1300 deletions；`scripts/import_topic_questions.py`、`server/latex.py`、`web/js/render.js`）
+
+### 2026-12-24 — FRQ PDF 编号列对齐
+- `33a5d03` (13:41) 对齐 FRQ PDF 编号列与续行文本（3 files, 105 insertions；`server/latex.py`、`data/imports/ap1-u3p-3.0.json`）
+
+---
+
+### 阶段脉络（便于检索）
+1. **2026-10-08 ~ 10-23**：从零搭建到排版定型 — 引擎/抽取/LaTeX 导出、浏览器 KaTeX、LaTeX 编辑器、账号与试卷共享、四课程隔离与回收站、标签体系、纯量/标点/斜体的文本-数学归一、全库图形与表格重建。
+2. **2026-11-06**：物理量斜体、data/ 快照归档、恢复 `fractions.py`。
+3. **2026-12-09 ~ 12-10**：班级服务与分享权限收紧、按能力选解释器、归属与交接机制。
+4. **2026-12-11 ~ 12-17**：AP1 题库大扩充 — 先补齐 Topic Questions 至 360 题，再导入 MCQ Practice（906 题中大部分）与 FRQ Practice（150 题），并新增 `x.0` 单元级 practice topic、绑定题组与 FRQ 分段渲染、FRQ 排版重做。
+5. **2026-12-24**：FRQ PDF 编号列与续行对齐微调。
+
+## 第二部分：本会话详细工作日志（2026-12-10，AI 所作）
+
+### 接手项目：通读 AP Physics 题库（apphysicsc-data-base）
+
+- 任务性质：只做理解，不改代码。用户要求先摸清“之前做了什么 + 程序完整工作原理”。
+- 结论要点（供后续开发参考）：
+  - 技术栈：FastAPI 单体（server/）+ 原生 ES module SPA（web/，KaTeX 本地 vendor，无构建步骤）+ JSON 题库 + SQLite 应用状态。
+  - 双轨数据：内容在 `data/bank.json`（apc-mech）与 `data/banks/<course>/bank.json`（apc-em / ap1 / ap2）；状态在 `data/app.sqlite`（账号、草稿、发布、通知、活动日志、生成文件归属）。题库写入用 JSON + 原子 replace，进程内 `threading.Lock`，因此必须单 worker。
+  - 课程隔离：所有接口带 `course` 参数，`server/courses.py` 是唯一课程注册表；默认 apc-mech 沿用旧路径。
+  - 鉴权：`server/auth.py` + `server/appdb.py`，pbkdf2_sha256、会话 token 存 SHA-256 摘要、角色 owner/admin/teacher，API 由 `main.py` 的中间件统一拦截（PUBLIC_API_PATHS 除外）。
+  - 导出：`server/latex.py` 生成 standalone .tex，`tex_safe` 修抽取伪影；A4 + Times New Roman 11pt + 无页眉页脚无编号标题；`compile_pdf` 依次探测 tectonic/xelatex/lualatex/pdflatex。
+  - 题目编辑：stem 用 blocks（text/image）作为源，`server/blocks.py` 派生 LaTeX；图片上传按内容 hash 命名并加课程前缀，存 `data/media/`。
+  - 回收站：`server/recycle.py`，每课程 recycled.json，30 天惰性过期。
+  - 离线抽取：`server/extract.py`（PyMuPDF）+ `server/fractions.py`（几何重建分式/根式）+ `scripts/texfix.py` + `scripts/seed_from_pdf.py`；另有 ~48 个一次性审计/修复脚本在 scripts/ 下。
+- 现有数据实况：`data/bank.json` 369 题（U1–U7，全 mcq），全部带 "Topic Questions" 标签，answer/solution 全空，difficulty 全空，229 题带图，173 题有 additional_topics，3 个 stem_table、21 个 choice_layout=table；needs_review 标记 318 题（远多于 README 所说“少数”，疑似某次审计脚本批量置位）；media 285 个文件。
+- 环境状态：仓库是干净 clone（git 干净、无 .venv、无 data/app.sqlite、无 .env）；默认 Python 未安装 fastapi/uvicorn/pymupdf，需先 `pip install -r requirements.txt` 才能 `python serve.py`。
+- 其他课程目前只有 1 道样例题（`scripts/init_courses.py` 生成）。
+
+### 导入 AP Physics 1 Unit 1 Topic 1.1（SG_TQ1.1 评分指南）
+
+- 来源 PDF：`D:/OneDrive/WHBC/AP/APP1/Exercises/Topic Questions\SG_TQ1.1-...pdf`（8 页，9 道 MCQ，含答案与解释，3 张插图）。
+- 产出：
+  - `data/banks/ap1/bank.json` 新增 9 题，id `AP1-U1-1.1-Q1..Q9`，unit 1 / topic 1.1，全部 tag `Topic Questions`，answer+solution 齐全。
+  - `data/media/ap1_u1_11_q2.png|q8.png|q9.png`：用 300 DPI 页面渲染 + 结构 JSON 的矢量框裁出（Q2 双时刻滑块、Q8 Figure A/B 速度矢量、Q9 三辆小车 x 轴）。
+  - `scripts/import_topic_questions.py`：通用导入器，payload = course/topic/tag + questions[]，id 自动派生，dry-run 默认，`--apply` 写入，`--prune` 清理同 topic 多余题；导入时自动跑 `fix_plain_quantities`（项目有测试强制「纯数量必须排正文」）。
+  - `data/imports/ap1-u1-1.1.json`：已复核的题目源数据（后续改错别字改这里再 `--apply`）。
+- 修复继承代码 bug：`server/latex.py: demote_extra_scripts` 把「同一公式里第二个带下标的量」误判为重复下标，丢掉 `_`，`v_{0}` 输出成 `v{0}`（打印为 v0）。修复方式：遇到新的 base（字母/数字/左括号）重置 seen_sup/seen_sub。回归验证：EB3 369 题导出中 79 题内容变化，全部是补回 `_`/`^`，无一处丢失；双下标/双上标计数前后均为 0。
+- 环境：新建 `.venv`（Python 3.13），PyPI 直连超时 → 用阿里云镜像；pymupdf 装不上（SIGTERM），改用内置 `workbuddy-pdf` CLI 做文本/页面/结构抽取 + Pillow 裁图。
+- 测试：`python -m pytest` → 279 passed, 1 failed（`test_a_buildable_question_passes`，因本机无 TeX 引擎，属环境缺失）。
+- 待办/注意：Q5 原文 “A student claims that is possible that a < b” 保留原样（原文疑似漏 it）；如需更正在 payload 改后重导。
+
+### 图片查看器（缩放 + 裁切边界）与 Q9 裁切修正
+
+- Q9 底边多切进了下方题干（底边残留一行字的上缘）→ 重新从 300DPI 页面按内容 bbox + 24px pad 重切；Q2/Q8 一并统一留白。
+- 新功能：`.qfig` 点击 → 全屏查看器（`web/js/imageview.js`，样式在 `app.css` 末尾 `.iv-*`）。
+  - 缩放：滚轮（`zoomAt` 以指针为锚点，指数步进）、触屏双指捏合（Pointer Events + `touch-action:none`）、+/−/Fit、双击 Fit。
+  - 平移：空白处拖动；裁切框：拖 8 个把手改边、拖框内整体移动；`Esc` 关闭。
+  - Apply 写盘、Whole picture 还原；成功后刷新页面中同路径 `<img>`（`?v=` 去缓存）并派发 `bank:changed`。
+- 非破坏式裁切：原图存 `data/media/_source/<name>.png`，状态存同名 `.png.json` 的 `crop`，**每次裁切都相对原图**，所以边界可以往外扩、也可一键还原。**侧车命名必须是 `<文件名含扩展名>.json`**（曾用 `<stem>.json` 导致状态读不到、裁切被重置成全图）。
+- 服务端：`server/imaging.py`（Pillow，缺 Pillow 返回 501 不崩）；接口 `GET /api/images/meta`、`GET /api/images/source`、`POST /api/images/crop`、`POST /api/images/crop/reset`；写活动日志。`pillow>=10.0` 已加入 requirements。
+- 测试：`tests/test_images_api.py`（10 项）；`tests/conftest.py` 的 `SERVER_MODULES` 必须加 `server.imaging`（模块在导入时缓存 DATA_DIR）。
+- 浏览器实测：无头 Edge + CDP（Node 内置 WebSocket）驱动，验证点图打开、滚轮 77%→144%、Fit、拖 s 把手 972→881、Apply 落盘、重开保持、Reset 回全图、双指 69%→151%、Esc 关闭。脚本在 `.workbuddy/tmp/drive.mjs`（临时）。
+- pytest：289 passed / 1 failed（仍是缺 TeX 引擎那条）。
+
+### 导入 AP Physics 1 Unit 1 Topic 1.2（SG_TQ1.2）
+
+- 来源：`SG_TQ1.2-...pdf`（7 页，9 题 MCQ，全带答案与解释）。
+- 产出：`data/banks/ap1/bank.json` 新增 `AP1-U1-1.2-Q1..Q9`，tag `Topic Questions`，答案/解释齐全；AP1 现共 18 题。
+- 插图 2 张（都是页面局部，非独立图片对象）：`ap1_u1_12_q3.png`（加速度-时间图像）、`ap1_u1_12_q6.png`（两车相向示意图）。用结构 JSON 的 image/vector_group bbox 定位 → 300DPI 裁 generous 窗口存 `_source` → 按内容 bbox+24px 收紧，侧车 `<name>.png.json` 记 crop。
+- 表格式题干 2 题：Q5（Interval name / Average Speed / Final Position，5 行）、Q7（首列空表头 / Initial Velocity / Final Velocity，3 行），都用 `stem_table` position=before。
+- 校验：KaTeX 18 题 123 公式 0 错；生成 .tex 检查表格与 \frac、\vec、\left| 均正常；pytest 289 passed（仍只差 TeX 引擎那条）；无头 Edge 截图确认 Q3/Q5/Q6/Q7 渲染正确。
+- 原文瑕疵（保留原样）：Q9 解释 "The displacement in Case is a nonzero value"（漏 "1"）。
+
+### 「LaTeX 编译器莫名其妙报错」排查与修复
+
+- 根因：**TeX 引擎丢了**，不是 LaTeX 语法问题。`.gitignore` 里写着 `tools/`，所以引擎从未进版本库；工作区从 git 重新拷贝后 `tools/` 为空。证据：临时目录 `%TEMP%/qbank-*` 有 368 个（224 个含成功编出的 PDF，时间 09:51–10:03），但 `find_engine()` 现在返回 None。没有引擎时 `compile_pdf` 返回 ok=False + "No TeX engine found"，编辑器把它当"不通过编译"，清空预览并红字报错；单公式弹窗更糟——会把编辑**回退**掉。
+- 修复：
+  1. 装回引擎：conda-forge 的 tectonic 缺 DLL（0xC0000135），改用官方静态版 `tectonic-0.17.0-x86_64-pc-windows-msvc.zip`（经 ghfast.top 镜像，21MB/25s），放 `tools/tectonic.exe`（51.5MB）。bundle 缓存在 `%LOCALAPPDATA%\TectonicProject`，首次编译会补下载宏包（45s），之后 3.4s。
+  2. 版本管理：`.gitignore` 去掉 `tools/`（只 ignore `tools/*.zip|conda|tar.gz`），新增 `tools/README.md`（版本/来源/sha256/更新方式），已 commit `01a32b5`（含 51.5MB 二进制）。
+  3. `compile_pdf` 增加 `reason`：no-engine / missing-binary / timeout / compile / ok；`main.engine_unchecked()` 据此把"没跑过"和"跑了但失败"分开。preview/validate 在没引擎时返回 `{ok:true, unavailable:true}`（预览保留、编辑不驳回），export 返回 501 + `unavailable:true` 和明确文案。
+  4. `_log_has_errors` 去掉"全日志子串匹配"——TeX 的 Overfull 警告会**回显正文**，会把警告里引用的文字误判成错误（测试复现）。现在只认 `error:` 行和以 `!` 开头的错误行；真正失败由 `ok=False` 兜底。
+  5. 前端 edit.js 处理 `unavailable`：整题预览保留并显示中性提示，单公式弹窗不再回退编辑。
+- 顺带修正 Q5 的公式：`\left|\Delta\vec{v}_{BC}\right| = ...`（原来漏了左侧绝对值）。已重导 payload 并 `--apply`。
+- 验证：pytest **300 passed / 0 failed**（原来因缺引擎失败的那条也过了）；真实编译 1.2 全 9 题为 PDF 并逐页看过；无头 Edge 打开 Q5 的 Edit LaTeX，状态栏空、预览正常、公式带绝对值符号。
+- 注意：如果部署到 Linux/无 Windows 的环境，`tools/tectonic.exe` 用不上，需要装对应平台的 tectonic 或 xelatex；此时界面会明确显示"未检查"而不是报错。
+
+### AP Physics 1 目录树按 2024 CED 校正
+
+- 依据：`C:/Users/hxue7/Desktop/ap physics 1 course at a glance.pdf`（College Board 2024, V.1）。
+- 结果：8 个单元不变，43 个小节，但分布改为 5/9/5/4/6/6/4/4（原 3/10/5/4/6/5/5/5）。
+  - Unit1 补 1.4 Reference Frames、1.5 Vectors and Motion in Two Dimensions；1.1→Scalars and Vectors in One Dimension，1.2→Displacement, Velocity, and Acceleration，1.3→Representing Motion
+  - Unit2 删 Resistive Forces，Circular Motion 由 2.10 改为 2.9，2.7→Kinetic and Static Friction
+  - Unit5 5.5 全名；Unit6 补 6.6 Motion of Orbiting Satellites，6.3→Angular Momentum and Angular Impulse
+  - Unit7 删 Pendulums；Unit8 删 Fluid Dynamics，8.1/8.3/8.4 改名
+- 关键约束：**题目一个没动**。1.1 的 9 题、1.2 的 9 题仍在原 id 下，只刷新了题目里缓存的 unit_title/topic_title（18 条）。
+- 新增工具 `scripts/apply_taxonomy.py`（默认 dry-run）：比对后把差异分成 added/renamed/**renumbered**/removed；`renumbered` 是这次的关键——按标题识别"换了编号的同一主题"，避免把 2.9 旧主题（Resistive Forces）误报成"改名为 Circular Motion"。有题目挂在被删或被顶替的编号上时拒绝执行（--force 可越过）。
+- 新数据 `data/imports/ap1-taxonomy-2024.json` 作为事实来源；`scripts/init_courses.py` 里 AP1 的内置目录也同步更新（否则 --force 会把旧树写回去），样例题改为 1.5 抛体。
+- 测试：新增 `tests/test_taxonomy_sync.py`（4 项，锁 classify 语义）；全量 pytest 304 passed。
+- 界面核对：无头 Edge 打开侧栏，Unit1 展开为 5 个小节（9/9/0/0/0），Unit6 展开 6.1–6.6，Unit7 为 4 个小节。
+- 另外把 `data/*.bak`、`data/banks/*/*.bak` 加进 .gitignore（apply_taxonomy 会在旁边留 .bak）。
+
+### 导入 AP Physics 1 1.3 / 1.4 / 1.5（各 9 题，共 27 题）
+
+- 来源：`SG_TQ1.3`（8 页）、`SG_TQ1.4`（8 页）、`SG_TQ1.5`（11 页），全带答案与解释。
+- 结果：AP1 现 45 题，Unit 1 五个小节各 9 题（1.1–1.5）。
+- 插图 21 张：1.3 六张（双车对照、p-t 图、双行星 s-t 图、x-t² 图、x-t 曲线、v-t 分段）；1.4 四张（车厢内学生、双试验发射车、卡车与鸭、飞机排气）；1.5 十一张（河流渡船、抛体 p-t 图、四个选项图 A–D、双试验小球、桌面平抛、悬崖、弹珠发射、双轨迹）。
+- 裁图经验（这次踩了很多坑）：先用「题干首行」作下边界锚点（在 x 58–90pt 处找第一行墨迹，跳过页眉 y<72），但**页眉 "TQ x.x" 也在该 x 区间**，必须从 y>72 开始扫；图形内部有竖直虚线时内容会一直延伸到题干上方 2pt，不能再按"留白 8pt"切。选项面板（1.5 页 4）先**去绿底再按空白行分段**，阈值要用 <200（浅绿填充在 245 阈值下会被当墨迹，导致找不到间隔）；面板图必须**去掉 "(A)" 字母**，否则与 LaTeX enumerate 的编号重复出现两次。
+- 表格型选项：1.4 Q8 用 `choice_layout: table` + `table_headers ["Relative to Vehicle A","Relative to Vehicle C"]`。
+- 图片型选项：1.5 Q3 四个选项各是一张图，choice.text 直接写 `\includegraphics[width=0.40\linewidth]{...}`，走 `_choices_latex` 的 has_img 分支（字母在上、图在下），宽度 0.40 刚好四张不溢出。
+- 校验：KaTeX 45 题 348 公式 0 错；真编译 1.3–1.5 共 27 题为 14 页 PDF 并逐页看过；pytest 304 passed；无头 Edge 截图确认 1.5 Q3 五个图（题干+4 选项）正常、1.3 Q1 双图正常、1.4 Q8 表格正常。
+
+### 导入 AP Physics 1 2.1 / 2.2 / 2.3 / 2.4（各 9 题，共 36 题）
+
+- 来源：`SG_TQ2.1`（10 页）、`2.2`（10 页）、`2.3`（10 页）、`2.4`（9 页），全带答案与解释。
+- 结果：AP1 现 81 题，Unit 1 五节 + Unit 2 四节，各 9 题；全部 tag `Topic Questions`。
+- 插图 30 张：2.1 八张（木板+滑块、环与板、两枚钉子、保龄球瓶四虚线、两球相向、两球 2.0m、xy 三物体、轨道两滑块）+ 4 张选项图；2.2 八张（桶/箱、斜面+受力图、斜面小车+受力图、绳挂球、冰球四力、网格受力图、平台+学生受力图、网格三力）+ 8 张选项图；2.3 七张（扶梯、双箱双绳、两滑块+图、链环、箱四力、锤钉、两箱 A/B 点）；2.4 七张（宇航员、提箱人、两力箱、角 θ 箱、纸飞机、秤上箱、三力网格）。
+- 表格式题干：2.4 Q5（Horizontal/Vertical + A–D 四行），选项即 A/B/C/D。
+- 侧车 `<name>.png.json` 与 `_source/` 原图照旧；选项面板裁切时用「空白行中点」作边界，保证每张图四边都留白，并把绿色高亮（含边框）整片抹白。
+- 校验：KaTeX 81 题 454 公式 0 错；真编译 Unit 2 全 36 题为 19 页 PDF 逐页看过；pytest 304 passed。
+
+### 图片尺寸统一规则（用户新要求，适用所有课程与以后导入）
+
+- 规则：**有文字的图**——图内文字字号要与正文（11pt）看起来相当，据此按比例缩放；**无文字的图**——按主要线条粗细，标准 0.75pt，差别不大就不动，明显不是才缩放。
+- 新工具 `scripts/fit_figures.py`（默认 dry-run，`--apply` 写入）：
+  - 基准 = 原书尺寸：`width = px / 300 / 6.83in`（300dpi 栅格 + A4 减去 0.72in 边距的文字宽度）。
+  - 字高测量：连通域（按行 run + 并查集，纯 Python）里筛「小、直立、不填满外框」的团块，取**众数高度**与**p90 高度**；只有 p90 > 众数×1.25 才认为混排了大写/上伸部，否则用众数（避免把坐标轴箭头当字）。团块 < 3 个视为无文字。
+  - 判定：文字在 8.5–15.5pt 视为「已合适」不动；否则按 11/size 缩放（限幅 0.6–1.8）。无文字图按 stroke 判定，0.50–1.40pt 不动，否则 0.75/stroke（限幅 0.7–1.6）。
+  - **决定只依赖图片本身与基准，不依赖当前宽度**，所以重复运行幂等（已验证第二次 0 变化）。
+- 结果：AP1 72 处引用中改 24 处；APC Mechanics 283 处中改 237 处——机械学题库被抽取器写成 `w/612*1.05`，实际比原书小约 16%，这次统一放大到原尺寸。
+- 导入脚本已接线：`import_topic_questions.build_entry` 末尾调用 `fit_figures.fit_entry`，新导入的题直接按此规则定宽。
+
+### 顺手修的渲染缺陷
+
+- `_choices_latex` 图片选项的标签与图之间原来只有 `\par\vspace{2pt}`，TeX 会在此分页，出现「(D) 在上页页脚、图在下页页首」。改为 `\par\nobreak\vspace{2pt}`。
+- 试过 `\nopagebreak[4]` 与 `\filbreak` 把题干图与题目绑在同页，前者无效、后者把 19 页撑到 22 页，均已撤回；题干图仍可能单独留在页脚（既有行为，未改）。
+
+### 导入 AP Physics 1 2.5 / 2.6 / 2.7 / 2.8 / 2.9（各 9 题，共 45 题）
+
+- 来源：`SG_TQ2.5`（8 页）到 `SG_TQ2.9`（9 页），全带答案与解释；Unit 2 自此 2.1–2.9 九节各 9 题。
+- 结果：AP1 题库共 **126 题**（Unit 1 五节 + Unit 2 九节，每节 9 题），全部 `Topic Questions` tag。
+- 插图 35 张（2.5 十一、2.6 两、2.7 四、2.8 九、2.9 九），均按 300DPI 裁切 + `_source` 原图 + `<name>.png.json` 侧车；宽度由 `fit_figures` 统一规则定。
+- 关键修复：builder 里 2.9 Q1 引用了不存在的 `ap1_u2_29_q1.png`（只有 `q1a-d` 四个选项图）。按结构 JSON 的 image block（214.5,105.75,219×122.25pt）从 300DPI 页面重裁了题干雪橇弧形轨道图，补上 source/侧车/成品；重跑 builder 后五个 payload 各 9 题、图片引用零缺失。
+- 校验：5 payload 388 个公式 KaTeX 0 错；导入后全库 126 题 842 公式 0 错；真编译 45 题成 21 页 PDF、逐页联系表看过（公式为渲染后排版、图片齐全、2.9 Q1 雪橇图 + 四个 F_N-v_b 图完整）；pytest **304 passed**；无头浏览器打开 2.5 Q1 / 2.8 Q8 / 2.9 Q1 / 2.9 Q6，图片 4/1/5/1 张全部加载、无 broken、无 katex-error，2.9 Q1 截图确认 126 题、Unit 2 显示 81。
+- 环境提醒：`serve.py` 的端口环境变量是 `PORT`，不是 `QB_PORT`（用错会落到默认 8765）。旧的 8799 服务是早前用 `.workbuddy/tmp/testdata` 数据目录起的验证实例，读的是旧快照（81 题），不代表真实题库；真实数据在 `data/banks/ap1/bank.json`。
+- 验证用临时会话已删除；新起的 8765 服务与调试浏览器已关闭。
+
+### 导入 AP Physics 1 3.1 / 3.2 / 3.3 / 3.4 / 3.5（各 9 题，共 45 题）
+
+- 来源：`SG_TQ3.1`（8 页）到 `SG_TQ3.5`（8 页），全带答案与解释；Unit 3 现 3.1–3.5 各 9 题。AP1 题库共 **171 题**（Unit1 45 + Unit2 81 + Unit3 45），19 个小节各 9 题，全部 `Topic Questions` tag。
+- 插图 30 张：3.1 四张（v-t 图、位置-时间图、三小车、抛球）；3.2 十一张（摆锤、风扇斜面、力-位置图、30°/60° 推箱、四个 F-d 选项图、Box X/Y 力图、滑板、双球杆）；3.3 五张（双球、弹簧块、卫星小行星、彩蛋弹簧、弹簧压缩）；3.4 六张（弹簧轨道、雪橇上坡、小行星行星、弹簧块、岩石斜面、竖直弹簧块）；3.5 三张（传送带、三斜坡马达、两个功率图）。
+- 表格题 5 道：3.1 Q9（Time/Velocity 题干表）、3.3 Q3（Scenario 1/2）、3.3 Q6（ΔUg/ΔUs）、3.4 Q8（两种系统的能量）、3.5 Q7（划船数据表）。注意 **3.3 Q3/Q6、3.4 Q8 的表格在题干之后**，用 `stem_table.position="after"`；3.1 Q9、3.5 Q7 的表格在题干之前用 "before"（与 2.4 Q5 一致）。全用 `table_choices()`（A/B/C/D 文本即标签）。
+- 裁图踩坑：3.2 Q4 的 30°/60° 推箱图下边界 y=295pt 会带入正文，收到 258pt；顶部 F 箭头需 y0=82pt 才完整。3.2 Q5 选项 A 是答案带绿色高亮，裁切时 degreen 抹白。3.1 Q3 的 v-t 图顶部 `v (m/s)` 标签被切，重裁 y0=70pt。
+- 校验：5 payload 362 公式 KaTeX 0 错；入库后全库 171 题 1187 公式 0 错；真编译 45 题为 19 页 PDF、逐页联系表看过（含全部图表，零编译错误）；pytest **304 passed**；浏览器抽查 3.1 Q3、3.2 Q5、3.3 Q3、3.5 Q7，图片 1/4/0/0 全加载、无 broken、无 KaTeX 错误，界面显示 171 题、Unit 3 为 45。
+- 验证用临时会话、服务、浏览器均已清理；改动仍未提交。
+
+### 修复 2.5 起插图裁切不完整问题
+
+- 用户反馈部分题目的图裁切不完整。检查范围：2.5-2.9（36 张）+ 3.1-3.5（29 张），共 65 张入库图。
+- 方法：
+  1. 边缘触边检测（最外 4px 墨迹像素数）扫描全部 65 张。
+  2. 对 3.x 每张图生成「最终裁图 vs 原页面宽松重裁」并排对比，肉眼找出被切内容。
+  3. 对 2.x 用 `_source` 宽条带与成品并排对比。
+- 结论：2.x 全部完整（先前多次人工核验起作用）。3.x 因初版用了过紧的 box + 自动 trim（阈值200），共 **16 张**存在裁切问题：
+  - **3.2 Q5 四个选项图**：缺纵轴 F、横轴 d 标签；q5a 还有绿色高亮边框残留和 (A) 混入。重裁时 x0=100（避开选项字母）、y0 调高以含 F、x1 加宽含 d；q5a 用 `g>r+8 and g>b+8` 去全部绿（含深绿边框）。
+  - **坐标/示意图标签被切**：31_q5 (Position m 标签)、32_q1 (左侧虚线)、32_q2 (1m 括号)、32_q3 (顶部虚线)、32_q6 (Force N 标签)、32_q8 (7.0 kg)、33_q4 (m/2)、34_q3 (左悬崖)、34_q5 (边界收紧)。
+  - **图注被切/混入正文**：34_q4 (Figure 1/2 + 底部正文)、35_q6 (P1/P2 + 顶部残留)、35_q5 (Figure 1/2/3 + 左侧斜坡 + 底部正文)。
+- 重裁统一做法：从原 300DPI 页面用宽松 box 裁 → 阈值200 找墨迹 bbox → 四边留 14-16px margin 再裁；同步更新 `_source` 与侧车 `[0,0,w,h]`。
+- 最终校验：65 张图边缘触边数 **0**；16 张修复图总览确认全部标签/箭头/图注完整、无绿底、无正文混入；9 道题因图宽变化被 `--apply` 更新入库。KaTeX 1187 公式 0 错；pytest **304 passed**；45 题真编译 19 页 PDF 零错误、逐页联系表看过（F/d、P1/P2、Figure 1/2/3 全部渲染完整）；浏览器抽查 3.2Q5（4图）、3.5Q6、3.4Q4、3.1Q5 全加载无破损。
+- 验证用会话/服务/浏览器已清理。改动仍未提交。
+
+### 导入 AP Physics 1 4.1 / 4.2 / 4.3 / 4.4（各 9 题，共 36 题）
+
+- 来源：`SG_TQ4.1`（8 页）、`4.2`（8 页）、`4.3`（8 页）、`4.4`（9 页），全带答案与解释。AP1 题库共 **207 题**（23 个小节各 9 题：Unit1 45 + Unit2 81 + Unit3 45 + Unit4 36），全部 `Topic Questions` tag。
+- 插图 24 张：4.1 四张（三滑块、小车与滑块、质量/位置双图、小球）；4.2 八张（滑块与粗糙面、砖块 Case A/B、力-时间图、四个 Force-Time 选项图、两车力-时间图）；4.3 十张（两滑块、两车与木块、玩具俯视图 Figure 1/2、弹簧发射车、飞船、4.3Q9 两小车、四个 vf-m2 选项图）；4.4 三张（两小车 Before Collision、速度-时间图、两冰球）。
+- 表格题 5 道：4.1 Q3/Q8（Magnitude/Direction，均在题干后 → `position="after"`）、4.4 Q5（Speed of Coin 1 / Kinetic Energy，题干后）、4.4 Q6（Puck 冲击/反弹速度表，题干前 → `"before"`）。
+- 4.4 Q9 四个选项是方程组，用 `$\begin{cases}...\end{cases}$`（两行，`\\` 分隔），KaTeX 与 LaTeX 均正常渲染。
+- **裁切流程改进（吸取 3.x 教训）**：新脚本 `.workbuddy/tmp/crop4.py` 统一为「宽松 box → 阈值200 找墨迹 bbox → 四边留 16px margin」，裁完立即报四边触边像素数（T/B/L/R）。首轮 24 张里有 13 张触边，逐张对照原页面探针图调整后**全部 0 触边**；选项图 q7a/q9a 是答案带绿色高亮，用 `g>r+8 and g>b+8` 去绿（含深绿边框）；避开选项字母 (A)-(D) 用 x0≥95/100；图注（Figure 1/2/3、Case A/B、Before Collision）一并保留但不能带入题干正文。
+- 校验：4 payload 287 公式 KaTeX 0 错；入库后全库 207 题 1467 公式 0 错；真编译 36 题为 16 页 PDF、零错误，逐页联系表看过（四个 Force-Time 选项图轴标签齐全、cases 方程组渲染正常）；pytest **304 passed**；浏览器抽查 4.2Q7（5 图）、4.3Q5（1 图）、4.3Q9（5 图）、4.4Q5（表格 0 图）全加载、无 broken、无 KaTeX 错误。
+- 验证用会话/服务/浏览器已清理；改动仍未提交。
+
+### 新建项目级 skill：`ap-scoring-guide-import`
+
+- 位置：`.workbuddy/skills/ap-scoring-guide-import/`（项目级，因为强依赖本仓库的 `scripts/import_topic_questions.py`、`data/imports/`、`data/media/` 约定）。
+- `SKILL.md`（892 词）：frontmatter 含 `agent_created: true`；五步工作流（提取 → 转写 → 裁图 → 构建校验 → 应用验证）+ 护栏（必须先 dry-run、裁图必须看联系表、图注保留正文剔除、答案绿底要抹、纯量不进数学模式、未提交要说明）。
+- `references/` 三份：`payload-schema.md`（导入 JSON 字段/图片三件套/stem_table 前后位置/导入器自动做的事）、`latex-conventions.md`（提取文本的断行规律与还原对照表、单位写法、纯量规则、choices JSON 双反斜杠）、`figure-cropping.md`（pt→px 换算、找图区域、裁切五步、四条规则、五类踩坑、三级核验）。
+- `scripts/` 七个（均已实测）：`extract_pdf.py`（txt/structure/双 DPI 页面）、`crop_figure.py`（宽松 box + 墨迹 trim + 16px 边距 + 去绿 + 四边触边报告，支持 `--spec` 批量与 `--wide` 复核裁图）、`check_payload.py`（缺图/触边/未闭合数学/未知字段/缺答案解释）、`check_katex.mjs`（payload 或整库）、`contact_sheet.py`（带边界框的联系表）、`compile_preview.py`（真编译 + 渲染 + 联系表）、`_common.py`（仓库定位、PDF CLI、墨迹与边缘测量）。
+- 实测结果：crop_figure 对 4.1Q1 / 4.2Q7a / 4.3Q9a 重裁得到的尺寸与此前手工结果完全一致（1311×291 / 1036×606 / 564×427），题库 dry-run 显示 0 变更；check_payload 四份 payload 全 ok；check_katex payload 146 公式、整库 1467 公式均 0 错；compile_preview 4.1 编译 0 错误并出图。`quick_validate.py` 通过。
+- 踩坑：Pillow 保存要求扩展名，`media_paths()` 现在自动补 `.png`。
+
+### 导入 AP Physics 1 5.1 / 5.2 / 5.3（各 9 题，共 27 题）
+
+- 来源：`SG_TQ5.1`（7 页）、`5.2`（9 页）、`5.3`（12 页），全带答案与解释。AP1 题库 207 → **234 题**（26 个小节各 9 题），新题全部 `Topic Questions` tag。
+- 插图 31 张：5.1 三张（ω-t 图、摆杆两极限位置、ω-t 折线图）；5.2 八张（双滑轮、球滚斜坡、皮带双轮、旋转圆锥、圆盘点 P、两人圆盘、轴/绳/盘、圆盘点 X/Y）；5.3 二十张（受力杆、六边形平台、Q2 四个 τ-F₁ 选项图、Q3 四个力臂选项图、三力梁、四力杆、俯视杆、墙/缆/杆、六辐条轮、Q9 杆图与四个 τ-θ 选项图）。
+- 表格题 3 道：5.1 Q1（Time/Angular speed/Direction，题干前 `"before"`）、5.2 Q6（Angular/Tangential 对比，题干后 `"after"`）、5.3 Q1（Distance/Angle 组合，题干后）。均用 `table_choices()`。
+- 裁图：用 `crop_figure.py --spec` 批量；首轮 31 张中 17 张触边，按结构 JSON 的 overlay 集群 + 探针图重定框后 **全部 T0 B0 L0 R0**。要点：5.3 Q2/Q3/Q9 选项图的正确答案分别是 D/C/B，均 `degreen` 抹绿；砍选项字母用 x0≥100；Q2/Q9 的 Torque/τ_net 标签是图片块，y0 必须放到 70 左右才不会切掉。
+- 校验：本机无 node，`check_katex.mjs` 本轮未能运行；改用 `compile_preview.py` 真编译 27 题 15 页，LaTeX 错误 **0**，逐页看过（含三张表、全部选项图）；pytest 全通过（100%，exit 0）；浏览器抽查 AP1 显示 234 题、Unit 5 三节各 9 题，5.1 Q2 与 5.3 Q2 插图 200 加载、无 broken、无 KaTeX 错误。
+- 原文瑕疵保留：5.2 Q9 “moves a distance of $s$ of over a time interval $t$”、5.2 Q1 “without know the mass”。
+- 验证用服务（8010，临时 `QB_REQUIRE_LOGIN=0`）已停止。Unit 4 + Unit 5 全部改动已本地提交：`6f8f428 Import AP Physics 1 unit 4 and unit 5 topic questions`（176 files, 5037 insertions），未 push。
+
+## 第三部分：2026-12-25 记录
+
+### 修复 PDF 导出中图表全部横向居中（含 FRQ 小问图片）
+
+- 用户反馈输出 PDF 后图表摆放位置不对，应全部横向居中（问卷确认：图/表全都居中；题号与图文上下顺序保持现状）。随后又反馈 FRQ 小问图片仍居左，要求确保全部居中。
+- 诊断：`server/latex.py` 里题干导图、题干表格、宽选项表格已用 `\begin{center}` 居中；未居中的路径有——选项图（`_choices_latex` 的 has_img 分支）、题干中间插图（49 处）、free-response 小问插图（192 处）、窄选项表格（`_choices_table_latex` 短表分支）。
+- 关键教训（两次踩坑）：
+  1. `{\centering <img>\par}` 会强制结束段落、拆裂 enumerate / 选项网格，破坏分页。
+  2. `\hfill <img> \hfill` 虽不结束段落，但行尾 `\hfill` 会被 TeX 的 `\unskip` 吃掉，两侧胶水不对称，图片偏移；且在 `frqpart`（1cm 缩进、可嵌套）里中心偏移到 312/326/340（页面中心 298）。
+- 最终方案（仅 `server/latex.py`）：
+  1. preamble 定义 `\makeatletter\newcommand{\cfig}[1]{\hspace*{-\@totalleftmargin}\makebox[\textwidth]{#1}}\makeatother`——用负 `\@totalleftmargin` 抵消 enumerate/frqpart 缩进，在完整 `\textwidth` 内居中，与 `\begin{center}` 图对齐，且不结束段落、不加额外垂直间距。
+  2. `center_loose_figures(tex)`：逐行对未在 `center` 内、非 `\newcommand` 的 `\includegraphics` 包 `\cfig{...}`；接入 `build_document` 与 `question_tex` 两处返回（覆盖所有 PDF 导出入口：export_pdf / export_latex / 预览窗格 / 草稿编译）。
+  3. `_choices_table_latex` 短表分支由左对齐改为 `{\centering <tabular>\par}`（不引入 `center` 环境的额外 `\topsep`）。
+- 验证：150 道 FRQ 全部图片 x 中心精确=298（页面正文栏中心）、0 错误、0 Overfull；全库 1266 题 `verify_fullbank.py` 编译 ok、0 引擎错误、108 页，269 张图全量 x 中心统计仅 3 处「偏移」经渲染确认为矢量图内部绘制留白而非图片盒子偏移；`pytest` **320 passed**。
+- 备注：题库现已扩充到 1266 题（`4.*` 共 183 题，含 4.0 及 PQ 题），不再是早前的 207 题。改动未提交。
+
+### 工作记录合并与 git 历史补录
+
+- 应用户要求，将全部工作记录合并进单一文档 `.workbuddy/memory/WORKLOG.md`（按时间顺序：git 历史总览 → 本会话详细日志 → 2026-12-25 记录），不再分散。
+- 通过阅读 `git log` 把「不是由我进行的」全部 60 个提交（作者 hxdanke / WorkBuddy，2026-10-08 ~ 2026-12-24）按时间顺序补录；归属判定：本会话提交为 `01a32b5`、`61794eb`、`6f8f428`（均 2026-12-10），其余 60 个均非本会话所作。
+- 当前 AP1 题库 1266 题（Topic Questions 360 + Practice Questions 906；mcq 1116 / frq 150），即为这段历史累积的结果。
