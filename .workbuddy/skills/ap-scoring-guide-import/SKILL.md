@@ -128,8 +128,10 @@ no broken images, no KaTeX errors.
   superscript or any algebra makes it maths.
 * **FRQ: the printed order is the question.** Keep figure/text/table order as
   the paper prints it; material before a part label goes in `pre`.
-* **FRQ: numbering keeps the source's form and level.** `(a)` / `i.` / `1.` /
-  `Part A` as printed; never stack levels into `(c i)`.
+* **FRQ: lettered sub-parts are always `(a)` and levels stay distinct.**
+  Store the bare letter `a` (never `a.`) so it prints `(a)` even if the paper
+  shows `a.`; sub-items are `c i` → `i.`, `1` → `1.`, `Part A` → bold heading.
+  Never stack levels into `(c i)`; see `references/frq-import.md`.
 * **FRQ: tables are typed LaTeX, never screenshots.** Keep every printed row,
   including blank rows; see `references/frq-import.md`.
 * **FRQ: transcribe only question pages.** Scoring criteria, example responses

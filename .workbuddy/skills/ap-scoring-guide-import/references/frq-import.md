@@ -98,40 +98,47 @@ into `data/media/` and never keep a table as an image.
 The renderer prints `[[TABLE]]` through `stem_table_latex`, so the result is
 a centred boxed grid identical in structure to the printed one.
 
-## 4. Part numbering: keep the source's own scheme and level
+## 4. Part numbering: unified bracketed letters, source's own level
 
-The source uses several numbering schemes.  Reproduce the one the question
-actually prints — do not normalise them all to `(a)` and never stack two
-levels into one label.
+Secondary (lettered) part labels are **always** written in the bracketed-letter
+form `(a)`, `(b)`, `(c)` — even when the printed paper uses `a.`, `b.`, `c.`.
+Store the bare letter in the payload (`a`, `b`, `c`); the renderer prints
+`(a)`, `(b)`, `(c)`.  Never store `a.` / `b.` with a trailing dot.  Do not stack
+two levels into one label.
 
 | Source prints | Payload `label` | Rendered as |
 |---|---|---|
 | `(a)`, `(b)`, `(c)` | `a`, `b`, `c` | `(a)` inline at the start of the paragraph (not bold) |
-| `a.`, `b.`, `c.` | `a.`, `b.`, `c.` | `a.` inline at the start of the paragraph |
+| `a.`, `b.`, `c.` | `a`, `b`, `c` | `(a)` inline at the start of the paragraph (not bold) |
 | `i.`, `ii.`, `iii.` under a lettered part | `c i`, `c ii`, `c iii` | indented `i.` on its own line, below the parent |
-| `i.`, `ii.` under an `a.` part | `a. i`, `a. ii` | indented `i.` under the `a.` part |
+| `i.`, `ii.` under an `a.` / `(a)` part | `a i`, `a ii` | indented `i.` under the `(a)` part |
 | `1.`, `2.`, `3.` | `1`, `2`, `3` | `1.` at the start of the paragraph |
 | `Part A`, `Part B` (newer papers) | `Part A`, `Part B` | bold `Part A` heading on its own line |
 | `i.`, `ii.` under `Part B` | `Part B i`, `Part B ii` | indented `i.` under the `Part B` heading |
 
-**The two letter styles are mixed inside the same PDF** — check each question
-individually and use the one the paper prints for that question: some
-questions print `(a)`, others print `a.`.  A part whose label is printed on
-its own line with no sentence (a bare `(a)` or `a.` above its roman
-sub-items) is kept as a part with an empty `prompt`; the renderer still
-prints its label.
+**The two letter styles are mixed inside the same PDF** (`(a)` and `a.`), but
+the bank standardises both to `(a)`: payload `label` is the bare letter `a`,
+and sub-part labels carry a bare parent (`a i`, not `a. i`).  The renderer
+also normalises a legacy `a.` label to `(a)` as a safety net, so both the
+preview and the PDF always print `(a)`.  Solution prose that cites a part uses
+the same bracketed form (`Part (a).`, `Part (a)(i).`, never `Part (a.).` or
+`Part (a. i).`).  A part whose label is printed on its own line with no
+sentence (a bare `(a)` above its roman sub-items) is kept as a part with an
+empty `prompt`; the renderer still prints its label.
 
 Rules:
 
-* Top-level labels are plain text `(a)` — not bold, no colon.  Only
-  `Part A`-style headings are bold.
+* Top-level lettered labels are always plain text `(a)` — not bold, no colon,
+  no `a.` variant.  Only `Part A`-style headings are bold.
 * A third-level item is never written as `(c i)` or `(c)(i)` in the question;
   it is the roman numeral `i.` on its own indented line under the parent
   `(c)`.
-* Sub-part labels always carry their parent: `c i`, not just `i`.
-* Labels must match the source exactly in form and position.  If the source
-  says `Part A`/`Part B`, do not convert it to `(a)`/`(b)`; if it says
-  `1.`…`6.`, do not turn it into `(1)`.
+* Sub-part labels always carry their parent: `c i`, not just `i`, and the
+  parent is a bare letter (`a i`, not `a. i`).
+* Keep the source's level and non-letter schemes: if the source says
+  `Part A`/`Part B`, do not convert it to `(a)`/`(b)`; if it says
+  `1.`…`6.`, do not turn it into `(1)`.  Only the lettered part style is
+  unified to `(a)` (see the table above).
 * Prose references inside the prompt keep the source wording (`part (c)(i)`,
   `Part B`, `part (a) ii`).
 * The answer/solution blocks derive their labels automatically: `(a)`,

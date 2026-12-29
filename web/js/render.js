@@ -250,7 +250,7 @@ export function frqPartKind(label) {
   if (/^Part\s+[A-Z]$/.test(lab)) return { kind: "part", display: lab };
   let m = /^Part\s+([A-Z])\s+([ivx]+)$/.exec(lab);
   if (m) return { kind: "sub", display: m[2] };
-  if (/^[a-z]\.$/.test(lab)) return { kind: "letterdot", display: lab };
+  if (/^[a-z]\.$/.test(lab)) return { kind: "letter", display: `(${lab[0]})` };
   m = /^([a-z])\.\s+([ivx]+)$/.exec(lab);
   if (m) return { kind: "sub", display: m[2] };
   m = /^([a-z])\s+([ivx]+)$/.exec(lab);

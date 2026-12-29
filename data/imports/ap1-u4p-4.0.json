@@ -86,49 +86,49 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a.",
+          "label": "a",
           "prompt": "Design an experiment to test the student's hypothesis about collisions of the ball with a hard surface. The student has equipment that would usually be found in a school physics laboratory.",
           "answer": "",
           "solution": ""
         },
         {
-          "label": "a. i",
+          "label": "a i",
           "prompt": "What quantities would be measured?",
           "answer": "The drop height $h_{i}$ and the bounce height $h_{f}$ of the ball.",
           "solution": "Release the ball from a measured height and record the greatest height it reaches after bouncing off the hard floor. Those two heights fix the speeds just before and just after the collision, so they are enough to test the hypothesis."
         },
         {
-          "label": "a. ii",
+          "label": "a ii",
           "prompt": "What equipment would be used for the measurements, and how would that equipment be used?",
           "answer": "A meterstick taped upright against the wall, together with a video camera (or a photogate just above the floor) to record the heights or speeds.",
           "solution": "Stand the meterstick vertically beside the drop point and read the release height and the top of the bounce from it. A video camera replaying the bounce in slow motion makes the highest point easy to read; alternatively a photogate placed about one ball diameter above the floor records the speed of the ball as it passes down and again as it comes back up."
         },
         {
-          "label": "a. iii",
+          "label": "a iii",
           "prompt": "Describe the procedure to be used to test the student's hypothesis. Give enough detail so that another student could replicate the experiment.",
           "answer": "Drop the ball from at least five heights ranging from low to high, recording the bounce height (or the two speeds) each time.",
           "solution": "Hold the ball so its bottom is level with a mark on the meterstick and release it from rest, removing a support rather than pushing the ball so that the drop speed is zero. Record the highest point of the bounce from the video, then repeat each drop height several times and average the bounce heights. Cover at least five drop heights, from a few centimetres up to the highest the student can manage, so that the collisions span the range from low speed to high speed that the hypothesis refers to."
         },
         {
-          "label": "b.",
+          "label": "b",
           "prompt": "Describe how you would represent the data in a graph or table. Explain how that representation would be used to determine whether the data are consistent with the student's hypothesis.",
           "answer": "Graph the bounce height $h_{f}$ against the drop height $h_{i}$; the points lie on $h_{f} = h_{i}$ at low drop heights and below that line at high drop heights.",
           "solution": "Plot $h_{f}$ vertically against $h_{i}$ horizontally and draw the line $h_{f} = h_{i}$ as a reference. Both heights are proportional to the mechanical energy at the floor, $mgh$, so the ratio $h_{f}/h_{i}$ is the fraction of the energy the ball keeps in the bounce. If the hypothesis is right the low-height points sit close to that line, which is nearly elastic behaviour, and the points fall further below it as the drop height grows, which is the deviation at high speed."
         },
         {
-          "label": "c.",
+          "label": "c",
           "prompt": "A student carries out the experiment and analysis described in parts (a) and (b). The student immediately concludes that something went wrong in the experiment because the graph or table shows behavior that is elastic for low-speed collisions but appears to violate a basic physics principle for high-speed collisions.",
           "answer": "",
           "solution": ""
         },
         {
-          "label": "c. i",
+          "label": "c i",
           "prompt": "Give an example of a graph or table that indicates nearly elastic behavior for low-speed collisions but appears to violate a basic physics principle for high-speed collisions.",
           "answer": "A graph of (post-collision mechanical energy)/(pre-collision mechanical energy) against the pre-collision speed, staying near 1.0 at low speeds and rising above 1.0 at high speeds.",
           "solution": "Plot the ratio of the ball's mechanical energy just after the bounce to its mechanical energy just before, as a function of the collision speed. At low collision speeds the ratio comes out very close to 1.0, which is what nearly elastic behaviour looks like. At the highest speeds the points climb above 1.0, so the ball appears to leave the floor with more energy than it arrived with."
         },
         {
-          "label": "c. ii",
+          "label": "c ii",
           "prompt": "State one physics principle that appears to be violated in the graph or table given in part (c)i. Several physics principles might appear to be violated, but you only need to identify one.\n\nBriefly explain what aspect of the graph or table indicates that the physics principle is violated, and why.",
           "answer": "Conservation of energy: a ratio greater than 1.0 means the ball leaves with more mechanical energy than it had, which that principle forbids.",
           "solution": "The offending feature is the part of the graph above 1.0. Conservation of energy lets the bounced ball keep at most the mechanical energy it had immediately before the collision, so the ratio can never exceed 1.0. Data above 1.0 say that the post-collision energy is larger than the pre-collision energy, which would require energy to be created in the collision."
@@ -888,27 +888,27 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a.",
+          "label": "a",
           "prompt": "Calculate the speed of the 0.50 kg target ball immediately after the collision.",
           "answer": "0.42 m/s",
           "solution": "Momentum is conserved along the line of motion. Taking the original direction as positive, $v_{Ai} = 1.4\\ \\mathrm{m/s}$ and $v_{Af} = -0.70\\ \\mathrm{m/s}$:\n\n$p_{\\mathrm{before}} = p_{\\mathrm{after}}$\n\n$m_{A}v_{Ai} = m_{B}v_{Bf} + m_{A}v_{Af}$\n\n$v_{Bf} = \\frac{m_{A}(v_{Ai} - v_{Af})}{m_{B}} = \\frac{(0.10\\ \\mathrm{kg})(1.4\\ \\mathrm{m/s} + 0.70\\ \\mathrm{m/s})}{0.50\\ \\mathrm{kg}} = 0.42\\ \\mathrm{m/s}$"
         },
         {
-          "label": "b.",
+          "label": "b",
           "prompt": "Calculate the horizontal displacement $d$.",
           "answer": "$d = 0.21\\ \\mathrm{m}$",
           "solution": "The ball leaves the table horizontally, so $v_{0y} = 0$ and the vertical motion gives the time of fall:\n\n$0 = 1.20\\ \\mathrm{m} + 0(t) - \\frac{1}{2}(9.8\\ \\mathrm{m/s}^{2})t^{2}$\n\n$t = 0.49\\ \\mathrm{s}$\n\nThe horizontal motion has zero acceleration, so\n\n$d = v_{Bf}t = (0.42\\ \\mathrm{m/s})(0.49\\ \\mathrm{s}) = 0.21\\ \\mathrm{m}$",
           "pre": "The tabletop is 1.20 m above a level, horizontal floor. The target ball is projected horizontally and initially strikes the floor at a horizontal displacement $d$ from the point of collision."
         },
         {
-          "label": "c.",
+          "label": "c",
           "prompt": "Calculate the speed $v_{C}$ of the target ball C immediately after the collision.",
           "answer": "$v_{C} = 0.31\\ \\mathrm{m/s}$",
           "solution": "Ball C also falls the 1.20 m from the tabletop, which takes the same 0.49 s found in part (b), and in that time it travels 0.15 m horizontally:\n\n$v_{C} = \\frac{d}{t} = \\frac{0.15\\ \\mathrm{m}}{0.49\\ \\mathrm{s}} = 0.31\\ \\mathrm{m/s}$",
           "pre": "\\includegraphics[width=0.72\\linewidth]{media/ap1_u4_40_pq13b.png}\n\nIn another experiment on the same table, the target ball B is replaced by target ball C of mass 0.10 kg. The incident ball A again slides at 1.4 m/s, as shown above left, but this time makes a glancing collision with the target ball C that is at rest at the edge of the table. The target ball C strikes the floor at point P, which is at a horizontal displacement of 0.15 m from the point of the collision, and at a horizontal angle of $30^{\\circ}$ from the $+x$-axis, as shown above right."
         },
         {
-          "label": "d.",
+          "label": "d",
           "prompt": "Calculate the $y$-component of incident ball A's momentum immediately after the collision.",
           "answer": "$p_{Ay} = 0.015\\ \\mathrm{kg\\cdot m/s}$, downward",
           "solution": "No external horizontal force acts during the collision, so the $y$-component of momentum is conserved. It is zero before the collision, so afterwards $p_{Ay} = -p_{Cy}$. Ball C's $y$-momentum is\n\n$p_{Cy} = m_{C}v_{C}\\sin 30^{\\circ} = (0.10\\ \\mathrm{kg})(0.31\\ \\mathrm{m/s})(0.50) = 0.015\\ \\mathrm{kg\\cdot m/s}$\n\nso ball A carries a $y$-component of momentum of 0.015 kg·m/s in the opposite direction, which is downward."
@@ -1593,37 +1593,37 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a.",
+          "label": "a",
           "prompt": "Calculate the speed of the 0.66 kg ball just before the collision.",
           "answer": "$v = 2.4\\ \\mathrm{m/s}$",
           "solution": "The ball falls through a vertical distance\n\n$h = L - L\\cos 60^{\\circ} = 0.60\\ \\mathrm{m} - (0.60\\ \\mathrm{m})(0.50) = 0.30\\ \\mathrm{m}$\n\nand its loss of gravitational potential energy becomes kinetic energy:\n\n$mgh = \\frac{1}{2}mv^{2}$\n\n$v = \\sqrt{2gh} = \\sqrt{2(9.8\\ \\mathrm{m/s}^{2})(0.30\\ \\mathrm{m})} = 2.4\\ \\mathrm{m/s}$"
         },
         {
-          "label": "b.",
+          "label": "b",
           "prompt": "Calculate the speed of the 0.22 kg ball immediately after the collision.",
           "answer": "$v = 2.8\\ \\mathrm{m/s}$, or 2.9 m/s using $g = 10\\ \\mathrm{m/s}^{2}$",
           "solution": "The 0.22 kg ball leaves the table horizontally, so its speed is the horizontal distance it travels divided by the time it takes to fall 1.20 m:\n\n$\\Delta y = \\frac{1}{2}gt^{2}$\n\n$t = \\sqrt{\\frac{2\\Delta y}{g}} = \\sqrt{\\frac{2(1.20\\ \\mathrm{m})}{9.8\\ \\mathrm{m/s}^{2}}} = 0.49\\ \\mathrm{s}$\n\n$v_{0.22} = \\frac{x}{t} = \\frac{1.4\\ \\mathrm{m}}{0.49\\ \\mathrm{s}} = 2.8\\ \\mathrm{m/s}$\n\nwhich is 2.9 m/s with $g = 10\\ \\mathrm{m/s}^{2}$."
         },
         {
-          "label": "c.",
+          "label": "c",
           "prompt": "Calculate the speed of the 0.66 kg ball immediately after the collision.",
           "answer": "$v = 1.5\\ \\mathrm{m/s}$, or 1.4 m/s using $g = 10\\ \\mathrm{m/s}^{2}$",
           "solution": "Momentum is conserved in the collision:\n\n$m_{0.66}v_{0.66i} = m_{0.66}v_{0.66f} + m_{0.22}v_{0.22f}$\n\n$v_{0.66f} = \\frac{m_{0.66}v_{0.66i} - m_{0.22}v_{0.22f}}{m_{0.66}} = \\frac{(0.66\\ \\mathrm{kg})(2.4\\ \\mathrm{m/s}) - (0.22\\ \\mathrm{kg})(2.8\\ \\mathrm{m/s})}{0.66\\ \\mathrm{kg}} = 1.5\\ \\mathrm{m/s}$"
         },
         {
-          "label": "d.",
+          "label": "d",
           "prompt": "Indicate the direction of motion of the 0.66 kg ball immediately after the collision by writing one of the following.\n\n• To the left\n\n• To the right.",
           "answer": "To the right.",
           "solution": "The result of part (c) is positive when the pendulum ball's original direction is taken as positive, so after the collision the 0.66 kg ball is still moving to the right, just more slowly than before."
         },
         {
-          "label": "e.",
+          "label": "e",
           "prompt": "Calculate the height to which the 0.66 kg ball rises after the collision.",
           "answer": "$h' = 0.11\\ \\mathrm{m}$",
           "solution": "The ball's kinetic energy just after the collision becomes gravitational potential energy at the top of its rise:\n\n$\\frac{1}{2}mv_{0.66f}^{2} = mgh'$\n\n$h' = \\frac{v_{0.66f}^{2}}{2g} = \\frac{(1.5\\ \\mathrm{m/s})^{2}}{2(9.8\\ \\mathrm{m/s}^{2})} = 0.11\\ \\mathrm{m}$"
         },
         {
-          "label": "f.",
+          "label": "f",
           "prompt": "Indicate whether, based on your data, the collision elastic by writing one of the following.\n\n• elastic\n\n• not elastic\n\nJustify your answer.",
           "answer": "Not elastic.",
           "solution": "Compare the kinetic energy of the system before and after the collision:\n\n$K_{i} = \\frac{1}{2}(0.66\\ \\mathrm{kg})(2.4\\ \\mathrm{m/s})^{2} = 1.9\\ \\mathrm{J}$\n\n$K_{f} = \\frac{1}{2}(0.66\\ \\mathrm{kg})(1.5\\ \\mathrm{m/s})^{2} + \\frac{1}{2}(0.22\\ \\mathrm{kg})(2.8\\ \\mathrm{m/s})^{2} = 0.74\\ \\mathrm{J} + 0.86\\ \\mathrm{J} = 1.6\\ \\mathrm{J}$\n\nKinetic energy is lost in the collision, so the collision is not elastic."
@@ -1794,19 +1794,19 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a.",
+          "label": "a",
           "prompt": "Derive an equation for the height $h$ in terms of $m$, $R$, $v_{\\mathrm{top}}$, and $g$, as appropriate.",
           "answer": "$h = 2R + \\frac{v_{\\mathrm{top}}^{2}}{2g}$",
           "solution": "The blocks have equal mass and the collision is elastic, so block A stops and block B leaves with block A's original speed $v_{1}$. Energy is conserved from the bottom of the loop up to the top of the loop:\n\n$\\frac{1}{2}mv_{1}^{2} = 2mgR + \\frac{1}{2}mv_{\\mathrm{top}}^{2}$\n\n$\\frac{v_{1}^{2}}{2g} = 2R + \\frac{v_{\\mathrm{top}}^{2}}{2g}$\n\nBlock B finally comes to rest at height $h$, where all of its kinetic energy at the bottom of the track has become potential energy, $\\frac{1}{2}mv_{1}^{2} = mgh$, so\n\n$h = \\frac{v_{1}^{2}}{2g} = 2R + \\frac{v_{\\mathrm{top}}^{2}}{2g}$"
         },
         {
-          "label": "b.",
+          "label": "b",
           "prompt": "Suppose that the speed $v_{1}$ of block A is doubled. Will the final height of block B be greater than, less than, or equal to $2h$?\n\n\\_\\_\\_\\_\\_ Greater than $2h$    \\_\\_\\_\\_\\_ Less than $2h$    \\_\\_\\_\\_\\_ Equal to $2h$\n\nBriefly explain how you arrived at your answer.",
           "answer": "Greater than $2h$.",
           "solution": "The height block B reaches depends on the square of its speed at the bottom, $h = v_{1}^{2}/(2g)$. Doubling $v_{1}$ therefore quadruples the height, and four times $h$ is more than twice $h$, so the new height is greater than $2h$."
         },
         {
-          "label": "c.",
+          "label": "c",
           "prompt": "Blocks A and B (both of mass $m$) are moved to a different frictionless track, as shown above. Let $v_{A}$ be the minimum initial speed for block A that allows block B to make it over the hump in the track. Block A is then replaced with a larger block, block C, which has mass $2m$, as shown below.\n\n\\includegraphics[width=0.75\\linewidth]{media/ap1_u4_40_pq27c.png}\n\nBlock C makes a completely inelastic collision with block B so that both blocks stick together and travel along the track. What is the minimum initial speed $v_{C}$ that block C must have so that the two-block system makes it over the hump? Express your answer in terms of $v_{A}$.",
           "answer": "$v_{C} = \\frac{3}{2}v_{A}$",
           "solution": "With equal masses the elastic collision transfers all of block A's speed to block B, so block B leaves at $v_{A}$ and that is the speed needed to clear the hump. In the second situation the collision between block C and block B is completely inelastic:\n\n$2mv_{C} = (2m + m)v_{BC}$\n\n$v_{BC} = \\frac{2}{3}v_{C}$\n\nThe stuck-together pair must leave with the same speed $v_{A}$ that block B needed, so\n\n$\\frac{2}{3}v_{C} = v_{A}$\n\n$v_{C} = \\frac{3}{2}v_{A}$",
@@ -1846,32 +1846,32 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a.",
+          "label": "a",
           "prompt": "Calculate the magnitude and direction of the velocity of the 2.0 kg cart after the collision.",
           "answer": "0.5 m/s to the right",
           "solution": "The impulse on the cart is the area under the force-versus-time graph:\n\n$\\Delta p = 2\\left(\\frac{1}{2}\\right)(0.50 \\times 10^{-3}\\ \\mathrm{s})(10 \\times 10^{3}\\ \\mathrm{N}) = 5.0\\ \\mathrm{N\\cdot s}$\n\nThat impulse acts on the 2.0 kg cart against its motion, so its momentum drops from $(2.0\\ \\mathrm{kg})(3.0\\ \\mathrm{m/s}) = 6.0\\ \\mathrm{N\\cdot s}$ to $6.0\\ \\mathrm{N\\cdot s} - 5.0\\ \\mathrm{N\\cdot s} = 1.0\\ \\mathrm{N\\cdot s}$:\n\n$v = \\frac{1.0\\ \\mathrm{N\\cdot s}}{2.0\\ \\mathrm{kg}} = 0.5\\ \\mathrm{m/s}$\n\nThe positive sign means it is still moving to the right."
         },
         {
-          "label": "b.",
+          "label": "b",
           "prompt": "Calculate the mass $m$ of the second cart.",
           "answer": "$m = 3.1\\ \\mathrm{kg}$",
           "solution": "The momentum of the two-cart system is conserved through the collision. The 2.0 kg cart brought $6.0\\ \\mathrm{N\\cdot s}$ in and leaves with $1.0\\ \\mathrm{N\\cdot s}$, so the second cart carries the rest:\n\n$6.0\\ \\mathrm{N\\cdot s} = 1.0\\ \\mathrm{N\\cdot s} + m(1.6\\ \\mathrm{m/s})$\n\n$m = \\frac{5.0\\ \\mathrm{N\\cdot s}}{1.6\\ \\mathrm{m/s}} = 3.1\\ \\mathrm{kg}$"
         },
         {
-          "label": "c.",
+          "label": "c",
           "prompt": "Calculate the acceleration of the cart at $t = 3.0\\ \\mathrm{s}$.",
           "answer": "$a = -0.73\\ \\mathrm{m/s}^{2}$",
           "solution": "At $t = 3.0\\ \\mathrm{s}$ the cart is on the sloping part of the speed graph, and the acceleration is the slope there:\n\n$a = \\frac{(0.5 - 1.6)\\ \\mathrm{m/s}}{(3.5 - 2.0)\\ \\mathrm{s}} = -0.73\\ \\mathrm{m/s}^{2}$\n\nThe negative sign means the speed is decreasing at 0.73 m/s².",
           "pre": "After the collision, the second cart eventually experiences a ramp, which it traverses with no frictional losses. The graph below shows the speed $v$ of the second cart as a function of time $t$ for the next 5.0 s, where $t = 0$ is now the instant at which the carts separate.\n\n\\includegraphics[width=0.72\\linewidth]{media/ap1_u4_40_pq28c.png}"
         },
         {
-          "label": "d.",
+          "label": "d",
           "prompt": "Calculate the distance traveled by the second cart during the 5.0 s interval after the collision ($0\\ \\mathrm{s} < t < 5.0\\ \\mathrm{s}$).",
           "answer": "$d_{\\mathrm{tot}} = 5.5\\ \\mathrm{m}$",
           "solution": "The distance is the area under the speed graph, taken segment by segment:\n\n$d_{1} = (1.6\\ \\mathrm{m/s})(2.0\\ \\mathrm{s}) = 3.2\\ \\mathrm{m}$\n\n$d_{2} = \\frac{1.6\\ \\mathrm{m/s} + 0.5\\ \\mathrm{m/s}}{2}(1.5\\ \\mathrm{s}) = 1.6\\ \\mathrm{m}$\n\n$d_{3} = (0.5\\ \\mathrm{m/s})(1.5\\ \\mathrm{s}) = 0.75\\ \\mathrm{m}$\n\n$d_{\\mathrm{tot}} = 3.2\\ \\mathrm{m} + 1.6\\ \\mathrm{m} + 0.75\\ \\mathrm{m} = 5.5\\ \\mathrm{m}$"
         },
         {
-          "label": "e.",
+          "label": "e",
           "prompt": "State whether the ramp goes up or down and calculate the maximum elevation (above or below the initial height) reached by the second cart on the ramp during the 5.0 s interval after the collision.",
           "answer": "The ramp goes up; $h = 0.12\\ \\mathrm{m}$",
           "solution": "The acceleration is negative while the cart keeps moving forward, so the force on it opposes its motion. The only force acting is gravity, so the cart must be climbing a ramp. Comparing the cart at its fastest, 1.6 m/s, with the cart at its highest point, where its speed is 0.5 m/s:\n\n$mgh = \\frac{1}{2}m(v_{i}^{2} - v_{f}^{2})$\n\n$h = \\frac{(1.6\\ \\mathrm{m/s})^{2} - (0.5\\ \\mathrm{m/s})^{2}}{2(10\\ \\mathrm{m/s}^{2})} = 0.12\\ \\mathrm{m}$"
@@ -1900,25 +1900,25 @@
       "choices": [],
       "frq_parts": [
         {
-          "label": "a.",
+          "label": "a",
           "prompt": "Indicate whether the carts remain at rest, move to the left, or move to the right after the collision.\n\n\\_\\_\\_\\_\\_ Remain at rest    \\_\\_\\_\\_\\_ Move to the left    \\_\\_\\_\\_\\_ Move to the right\n\nExplain how you arrived at your answer.",
           "answer": "They move to the left.",
           "solution": "Each cart converts its potential energy into kinetic energy as it rolls down:\n\n$Mg(2H) = \\frac{1}{2}Mv_{A}^{2}$ so $v_{A} = 2\\sqrt{gH}$\n\n$2Mg(H) = \\frac{1}{2}(2M)v_{B}^{2}$ so $v_{B} = \\sqrt{2gH}$\n\nJust before the collision cart A carries momentum $M(2\\sqrt{gH}) = 2M\\sqrt{gH}$ to the right, while cart B carries $2M(\\sqrt{2gH}) = 2.8M\\sqrt{gH}$ to the left. The leftward momentum is larger, so the stuck-together carts move to the left. The ramp angles do not matter because the heights alone fix the speeds."
         },
         {
-          "label": "b.",
+          "label": "b",
           "prompt": "Consider the time interval from when the two carts are released until just after they collide.",
           "answer": "",
           "solution": ""
         },
         {
-          "label": "b. i",
+          "label": "b i",
           "prompt": "For the system consisting of the two carts and Earth, indicate whether the total mechanical energy increases, decreases, or remains the same.\n\n\\_\\_\\_\\_\\_ Increases    \\_\\_\\_\\_\\_ Decreases    \\_\\_\\_\\_\\_ Remains the same\n\nJustify your answer.",
           "answer": "Decreases.",
           "solution": "While the carts roll down, potential energy becomes kinetic energy with nothing lost, so the mechanical energy of the carts-Earth system is unchanged up to the collision. In the collision the carts stick together and some kinetic energy becomes internal energy, so the total mechanical energy of the carts-Earth system after the collision is smaller."
         },
         {
-          "label": "b. ii",
+          "label": "b ii",
           "prompt": "For the system consisting of only the two carts, indicate whether the total mechanical energy increases, decreases, or remains the same.\n\n\\_\\_\\_\\_\\_ Increases    \\_\\_\\_\\_\\_ Decreases    \\_\\_\\_\\_\\_ Remains the same\n\nJustify your answer.",
           "answer": "Increases.",
           "solution": "For the system of the two carts alone there is no potential energy. When the carts are released they are at rest, so the system's mechanical energy is zero; after the collision the stuck-together carts are moving, so its kinetic energy, and therefore its mechanical energy, is positive. It increases because the gravitational force of Earth does positive work on the carts."

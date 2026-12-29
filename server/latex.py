@@ -866,10 +866,11 @@ def merge_group_member(q: dict) -> dict:
 
 
 
-#: Part-label shapes as the source prints them: "(a)" for a top-level part,
+#: Part-label shapes: "(a)" for a top-level part (stored as a bare letter "a"),
 #: "i." for a roman sub-item, "1." for a numbered item, and a bold "Part A"
 #: heading for the newer Part A/B style.  Sub-items carry the parent in the
-#: label string ("c i", "Part B i") so the payload stays flat.
+#: label string ("c i", "Part B i") so the payload stays flat.  A legacy "a."
+#: letter-dot label is normalised to "(a)" as well, so both styles print alike.
 _RE_PART_HEAD = re.compile(r"^Part\s+[A-Z]$")
 _RE_PART_SUB = re.compile(r"^Part\s+([A-Z])\s+([ivx]+)$")
 _RE_LETTERDOT = re.compile(r"^([a-z])\.$")
@@ -888,8 +889,10 @@ def _frq_part_kind(label: str):
     match = _RE_PART_SUB.fullmatch(label)
     if match:
         return "sub", match.group(2)
-    if _RE_LETTERDOT.fullmatch(label):
-        return "letterdot", label
+    match = _RE_LETTERDOT.fullmatch(label)
+    if match:
+        # Legacy "a." form: normalise to the bracketed-letter "(a)" style.
+        return "letter", "(" + match.group(1) + ")"
     match = _RE_LETTERDOT_SUB.fullmatch(label)
     if match:
         return "sub", match.group(2)
@@ -914,7 +917,7 @@ def _frq_label_text(label: str) -> str:
     if kind == "num":
         return "(" + display + ")"
     if kind == "letterdot":
-        return display
+        return "(" + display.rstrip(".") + ")"
     return display
 
 

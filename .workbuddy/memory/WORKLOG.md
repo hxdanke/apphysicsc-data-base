@@ -344,3 +344,14 @@
   3. `_tighten_punct` 的 `RE_PUNCT_AFTER_MATH` 改为 `\s*` 并输出 `$\nobreak<标点>`，避免合并段落后公式后标点被挤到下一行行首。
 - 验证：全库生成 tex 裸 `%` 归零；AP1 全库 1266 题真编译 798 页、0 引擎错误；`90% of Earth's...`、`(99.4% of)`、`20%, 40%, 60% and 80%`、`(A) 16% (B) 40% (C) 60% (D) 84%`、`84%, of the` 等标点全部恢复；视觉确认 parachutes 题的 `Internet. $F_{air}=Crv^{2}$, where...` 连成一段、逗号紧跟公式；旧库 `verify_fullbank.py` 0 错误；`pytest` **320 passed**。前端预览读原始题库数据、不受 `\%` 与 `_fix_inline_breaks` 影响，预览与 PDF 现一致。
 - 改动未提交。
+
+### 统一 FRQ 二级编号为括号字母形式 `(a)`
+
+- 用户反馈：原题里部分题号的二级编号是 `a.`（字母+点）形式，有的是 `(a)`（括号字母）形式，要求全部统一为括号里字母的形式，并更新 skills 文档。
+- 诊断：`a.`/`b.`/`a. i` 来自 7 个 FRQ Practice 导入文件（`data/imports/ap1-uXp-X.0.json`），共 32 题 181 个 label（126 个 `a.` + 55 个 `a. i`），连同 solution 正文里 66 处 `Part (a.).` / `Part (a. i).` 脏引用；其余 553 个用裸字母 `a`（渲染为 `(a)`）。
+- 修复（数据层 + 渲染层 + 文档三层统一）：
+  1. `.workbuddy/tmp/normalize_part_labels.py` 规范化 `data/banks/ap1/bank.json` 与 7 个 imports：label `a.` → `a`、`a. i` → `a i`；正文 `Part (a.).` → `Part (a).`、`Part (a. i).` → `Part (a)(i).`、`Part a..` → `Part (a).`。共 362 个 label + 26 个字段正文（66 处引用）。按原生缩进重存（bank indent=1、imports indent=2）避免格式噪音。
+  2. `server/latex.py` 的 `_frq_part_kind` / `_frq_label_text` 与 `web/js/render.js` 的 `frqPartKind`：对残留 `a.` 也归一为 `letter` `(a)`，作双保险；前后端 `a`/`a.` 均输出 `(a)`、`(a)(i)`，一致。
+  3. skills 文档 `references/frq-import.md` §4、`references/payload-schema.md`、`SKILL.md`：明确字母二级编号一律存裸字母 `a`（渲染 `(a)`）、不用 `a.`；子项 `a i`；正文引用 `Part (a).` / `Part (a)(i).`；保留 `Part A` / `1.` 等其它方案。
+- 验证：全库 1266 题 `a.` label 0、脏 `Part` 引用 0；前后端 `_frq_part_kind`/`frqPartKind` 对 10 种 label 输出完全一致；`pytest` **320 passed**；全库真编译 0 错误；抽查 AP1-U1-1.0-PQ1、AP1-U3-3.0-PQ20 的 PDF，`(a)`–`(e)`、`i.`/`ii.`、`(a)(i)`、`Part (a).` 全部正确、无 `a.` 残留。
+- 一并提交会话开始前遗留的合法改动：`AP1-U2-2.0-PQ1` stem 纯量 `$C$`→`C`（含 stem_blocks 清空）与 `data/media/ap1_u1_10_pq5.png` 裁图及其侧车。

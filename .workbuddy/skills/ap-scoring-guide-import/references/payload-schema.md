@@ -101,9 +101,11 @@ An FRQ has `choices: []`, `answer: ""`, and a list of parts; see
 ]
 ```
 
-* `label` keeps the source's numbering scheme: `a` → `(a)`, `c i` → indented
-  `i.` under `(c)`, `1` → `1.`, `Part A` → bold `Part A`, `Part B i` → `i.`
-  under `Part B`.  Levels are never merged into `(c i)`.
+* `label`: lettered parts are **always** the bare letter `a`, `b`, `c` → `(a)`,
+  `(b)`, `(c)`, even if the printed paper uses `a.`, `b.`, `c.`; never store a
+  trailing dot (`a.`).  Sub-items carry a bare parent: `c i` → indented `i.`
+  under `(c)` (not `c. i`).  `1` → `1.`, `Part A` → bold `Part A`, `Part B i`
+  → `i.` under `Part B`.  Levels are never merged into `(c i)`.
 * `pre` is optional material printed before this part's label; `prompt` is
   what follows the label.
 * `table` is an optional stem-table-shaped spec rendered wherever the part's

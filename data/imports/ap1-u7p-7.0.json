@@ -273,29 +273,29 @@
         }
       ],
       "answer": "",
-      "solution": "Part a.. In both situations the only forces on the bob are the tension from the string and the gravitational force, and no other force is drawn. At point P the bob is momentarily at rest at its maximum displacement, so the tension points along the string toward the pivot and the weight points straight down. At the lowest position the bob is moving horizontally with maximum speed, so the net force must be upward toward the pivot; therefore the upward tension arrow is drawn longer than the downward weight arrow.\n\nPart b.. Conservation of energy from the raised point to the lowest position gives\n\n$\\frac{1}{2}mu^{2} = mg\\Delta h$\n\n$u = \\sqrt{2g\\Delta h} = \\sqrt{2(9.8\\ \\mathrm{m/s}^{2})(0.08\\ \\mathrm{m})} = \\sqrt{1.568}\\ \\mathrm{m/s} = 1.3\\ \\mathrm{m/s}$\n\nPart c.. At the lowest position, with upward taken as positive, Newton's second law for the centripetal direction gives\n\n$T - mg = \\frac{mu^{2}}{r}$\n\n$T = m\\left(g + \\frac{u^{2}}{r}\\right)$\n\n$T = (0.085\\ \\mathrm{kg})\\left[9.8\\ \\mathrm{m/s}^{2} + \\frac{(1.3\\ \\mathrm{m/s})^{2}}{1.5\\ \\mathrm{m}}\\right] = 0.93\\ \\mathrm{N}$\n\nPart d.. For a simple pendulum the period is $T = 2\\pi\\sqrt{\\frac{L}{g}}$, so the period is proportional to the square root of the length. Doubling the period therefore requires multiplying the string length by 4, for example lengthening the string from 1.5 m to 6.0 m.",
+      "solution": "Part (a). In both situations the only forces on the bob are the tension from the string and the gravitational force, and no other force is drawn. At point P the bob is momentarily at rest at its maximum displacement, so the tension points along the string toward the pivot and the weight points straight down. At the lowest position the bob is moving horizontally with maximum speed, so the net force must be upward toward the pivot; therefore the upward tension arrow is drawn longer than the downward weight arrow.\n\nPart (b). Conservation of energy from the raised point to the lowest position gives\n\n$\\frac{1}{2}mu^{2} = mg\\Delta h$\n\n$u = \\sqrt{2g\\Delta h} = \\sqrt{2(9.8\\ \\mathrm{m/s}^{2})(0.08\\ \\mathrm{m})} = \\sqrt{1.568}\\ \\mathrm{m/s} = 1.3\\ \\mathrm{m/s}$\n\nPart (c). At the lowest position, with upward taken as positive, Newton's second law for the centripetal direction gives\n\n$T - mg = \\frac{mu^{2}}{r}$\n\n$T = m\\left(g + \\frac{u^{2}}{r}\\right)$\n\n$T = (0.085\\ \\mathrm{kg})\\left[9.8\\ \\mathrm{m/s}^{2} + \\frac{(1.3\\ \\mathrm{m/s})^{2}}{1.5\\ \\mathrm{m}}\\right] = 0.93\\ \\mathrm{N}$\n\nPart (d). For a simple pendulum the period is $T = 2\\pi\\sqrt{\\frac{L}{g}}$, so the period is proportional to the square root of the length. Doubling the period therefore requires multiplying the string length by 4, for example lengthening the string from 1.5 m to 6.0 m.",
       "choices": [],
       "frq_parts": [
         {
-          "label": "a.",
+          "label": "a",
           "prompt": "On the figures below, draw free-body diagrams showing and labeling the forces acting on the bob in each of the situations described.\n\n\\includegraphics[width=0.73\\linewidth]{media/ap1_u7_70_pq4b.png}",
           "answer": "i. Two forces: tension along the string toward the pivot, and gravitational force (weight) straight down. ii. Two forces: tension straight up and weight straight down, with the tension arrow longer.",
           "solution": "In both situations the only forces on the bob are the tension from the string and the gravitational force, and no other force is drawn. At point P the bob is momentarily at rest at its maximum displacement, so the tension points along the string toward the pivot and the weight points straight down. At the lowest position the bob is moving horizontally with maximum speed, so the net force must be upward toward the pivot; therefore the upward tension arrow is drawn longer than the downward weight arrow."
         },
         {
-          "label": "b.",
+          "label": "b",
           "prompt": "Calculate the speed $u$ of the bob at its lowest position.",
           "answer": "$u = 1.3\\ \\mathrm{m/s}$",
           "solution": "Conservation of energy from the raised point to the lowest position gives\n\n$\\frac{1}{2}mu^{2} = mg\\Delta h$\n\n$u = \\sqrt{2g\\Delta h} = \\sqrt{2(9.8\\ \\mathrm{m/s}^{2})(0.08\\ \\mathrm{m})} = \\sqrt{1.568}\\ \\mathrm{m/s} = 1.3\\ \\mathrm{m/s}$"
         },
         {
-          "label": "c.",
+          "label": "c",
           "prompt": "Calculate the tension in the string when the bob is passing through its lowest position.",
           "answer": "$T = 0.93\\ \\mathrm{N}$ (or an equivalent answer depending on rounding or use of $g = 10\\ \\mathrm{m/s}^{2}$)",
           "solution": "At the lowest position, with upward taken as positive, Newton's second law for the centripetal direction gives\n\n$T - mg = \\frac{mu^{2}}{r}$\n\n$T = m\\left(g + \\frac{u^{2}}{r}\\right)$\n\n$T = (0.085\\ \\mathrm{kg})\\left[9.8\\ \\mathrm{m/s}^{2} + \\frac{(1.3\\ \\mathrm{m/s})^{2}}{1.5\\ \\mathrm{m}}\\right] = 0.93\\ \\mathrm{N}$"
         },
         {
-          "label": "d.",
+          "label": "d",
           "prompt": "Describe one modification that could be made to double the period of oscillation.",
           "answer": "Make the string four times longer (for example, increase the length from 1.5 m to 6.0 m).",
           "solution": "For a simple pendulum the period is $T = 2\\pi\\sqrt{\\frac{L}{g}}$, so the period is proportional to the square root of the length. Doubling the period therefore requires multiplying the string length by 4, for example lengthening the string from 1.5 m to 6.0 m."
