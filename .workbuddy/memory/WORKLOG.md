@@ -373,3 +373,13 @@
 - 确认 `.workbuddy/memory/WORKLOG.md` 与 `.workbuddy/skills/ap-scoring-guide-import/` 全部已在 git 索引中（`git ls-files` 可查）；`.gitignore` 为 `.workbuddy/*` + 放行 `memory/`、`skills/`。
 - 用户约定：**此后默认只要有改动（工作日志或项目任意文件），即提交本地 git**（只 commit，不 push，除非明确要求）。已写入 `.workbuddy/memory/MEMORY.md` 与用户级记忆。
 - 本次一并提交：段落间距改动（`server/latex.py`）、`WORKLOG.md`、`data/media/` 中 `ap1_u1_10_pq*` 的裁图及其侧车、新增 `MEMORY.md`。
+
+### 段落间距再加大：19.5pt → 25.5pt
+
+- 用户要求：相邻段落基线差从 19.5pt 继续调到 25.5pt，段内行距保持当前不变（即比当前多 6pt）。
+- 修改：`server/latex.py` 中 `PARAGRAPH_GAP` 由 `"6pt"` 改为 `"12pt"`（preamble `\parskip`、`\parsep` 与题目/小问列表的 `parsep` 均随该常量；选项网格 `ITEMS_CHOICE_GRID` 仍为 `0pt`，未动 `\baselineskip`）。
+- 验证（实测 PDF 基线坐标）：
+  - FRQ 小问间基线差 19.5pt → **25.5pt**；同一小问内换行仍为 13.5–13.6pt。
+  - 题目列表内多段题干（AP1-U1-1.2-PQ3 的 I./II./III. 三行）基线差 **25.5pt**，段内 13.5–13.6pt。
+  - 选项间 17.5pt 不变；答案/解析区块内部行距 13.5–13.6pt 不变。
+  - 全库 1266 题编译 **0 错误**（无答案解析版 644 页，77s）；`pytest` 全部通过（320 passed）。

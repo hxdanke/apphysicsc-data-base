@@ -215,7 +215,7 @@ INLINE_CHOICE_MAX = 34
 #: Vertical space between adjacent paragraphs (both at top level and inside the
 #: question / part lists).  Line spacing *within* a paragraph is the class
 #: default and is deliberately left untouched.
-PARAGRAPH_GAP = "6pt"
+PARAGRAPH_GAP = "12pt"
 
 # question list: the number occupies a 1cm column flush with the left margin,
 # so the stem starts 1cm in and every wrapped line lines up under it.
