@@ -27,7 +27,7 @@ ENGINES = ["tectonic", "xelatex", "lualatex", "pdflatex"]
 # --------------------------------------------------------------------------------------
 
 _HEAD = r"""\documentclass[11pt,a4paper]{article}
-\usepackage[left=0.72in,right=0.72in,top=0.70in,bottom=0.80in]{geometry}
+\usepackage[left=2.0cm,right=2.0cm,top=2.5cm,bottom=2.5cm]{geometry}
 \usepackage{amsmath}
 \usepackage{graphicx}
 \usepackage{array}
@@ -226,7 +226,7 @@ def center_loose_figures(tex: str) -> str:
 #: Vertical space between adjacent paragraphs (both at top level and inside the
 #: question / part lists).  Line spacing *within* a paragraph is the class
 #: default and is deliberately left untouched.
-PARAGRAPH_GAP = "12pt"
+PARAGRAPH_GAP = "6pt"
 
 # question list: the number occupies a 1cm column flush with the left margin,
 # so the stem starts 1cm in and every wrapped line lines up under it.
@@ -276,21 +276,22 @@ CHOICE_COL_CONTENT = "3cm"
 CHOICE_GRID_COLS = ("@{}p{" + CHOICE_COL_LABEL + r"}@{}p{" + CHOICE_COL_CONTENT +
                     r"}@{}p{" + CHOICE_COL_LABEL + r"}@{}p{" + CHOICE_COL_CONTENT +
                     r"}@{}p{" + CHOICE_COL_LABEL + r"}@{}p{" + CHOICE_COL_CONTENT +
-                    r"}@{}p{" + CHOICE_COL_LABEL + r"}@{}p{3.3cm}@{}")
-# estimated width a content column can hold (3 cm minus a small safety margin)
-CHOICE_GRID_WIDTH_PT = 3.0 * 28.45 - 2.0
+                    r"}@{}p{" + CHOICE_COL_LABEL + r"}@{}p{2.9cm}@{}")
+# estimated width a content column can hold (narrowest 2.9 cm column minus a
+# small safety margin; with 2 cm side margins the item text measure is 16 cm)
+CHOICE_GRID_WIDTH_PT = 2.9 * 28.45 - 2.0
 
 # Images as options: the source declares them relative to the option line
 # width, which inside the old one-per-line option list was \textwidth - 2cm.
-OPTION_LINE_WIDTH_PT = 436.53
+OPTION_LINE_WIDTH_PT = 426.79
 #: One row of four image options: label/content columns at 1/2/5/6/9/10/13/14 cm.
 IMAGE_GRID_4_COLS = ("@{}m{1cm}@{}m{3cm}@{}m{1cm}@{}m{3cm}@{}"
-                     "@{}m{1cm}@{}m{3cm}@{}m{1cm}@{}m{3.3cm}@{}")
-#: Two per row: A at 1cm/2cm and B at 9cm/10cm, so content columns are 7cm.
-IMAGE_GRID_2_COLS = "@{}m{1cm}@{}m{7cm}@{}m{1cm}@{}m{7cm}@{}"
+                     "@{}m{1cm}@{}m{3cm}@{}m{1cm}@{}m{2.9cm}@{}")
+#: Two per row: A at 1cm/2cm and B at 9cm/10cm; content columns 7 cm and 6.9 cm.
+IMAGE_GRID_2_COLS = "@{}m{1cm}@{}m{7cm}@{}m{1cm}@{}m{6.9cm}@{}"
 #: Image content width limits (cm) for the four-across and two-across tiers.
-IMAGE_TIER4_MAX_CM = 3.0
-IMAGE_TIER2_MAX_CM = 7.0
+IMAGE_TIER4_MAX_CM = 2.9
+IMAGE_TIER2_MAX_CM = 6.9
 
 
 # Physics convention, and the one the user asked for: a one-letter subscript is
@@ -467,11 +468,11 @@ def _tex_plain(s: str) -> str:
     return s
 
 
-# The text block is A4 (595.3pt) minus the two 0.72in margins, and a question
-# item sits inside an enumerate whose ``leftmargin`` of 1cm shrinks what a table
-# can use.  Both are needed to decide when a table has to fall back to fixed
+# The text block is 17.0 cm wide (2.0 cm side margins), and a question item
+# sits inside an enumerate whose ``leftmargin`` of 1cm shrinks what a table can
+# use.  Both are needed to decide when a table has to fall back to fixed
 # paragraph columns instead of hugging its content.
-TEXT_WIDTH = 595.3 - 2 * 0.72 * 72        # 491.6pt
+TEXT_WIDTH = 17.0 * 28.4528               # 483.7pt
 ITEM_INDENT = 1.0 * 28.45                 # the enumerate leftmargin, in pt
 
 

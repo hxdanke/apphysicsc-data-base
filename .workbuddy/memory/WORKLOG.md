@@ -430,3 +430,12 @@
   - 图片选项实测 PDF 坐标：4 个/行标签 x≈1/5/9/13cm（相对文字左边距），2 个/行标签 x≈1/9cm（即 1/2 与 9/10cm 列），5 个小图 3+2、5 个中图 3 行（E 单独第 3 行），图宽与旧版一致；0 overfull。
   - 全库 1266 题编译 0 错误、0 overfull（681 页）。随机/混合文档逐页栅格检测：无空白页，无任何页面底部留白 < 49pt（顶部约 53.5pt，即底/顶视觉页边距一致），原 3 题导出（首题带前置图）不再出现开头空页。
   - 测试：`tests/test_choice_layout.py` 新增 7 项图片分档/回退/不居中包裹测试；`tests/test_paper_layout.py` 新增底部安全余量与前置图不整块 samepage 测试；全量 `pytest` **350 passed**。
+
+### 页边距与段落间距调整（2026-12-30 下午）
+
+- 用户要求：PDF 段落间距调回 19.5 pt（即 `PARAGRAPH_GAP = "6pt"`）；页边距改为上下各 2.5 cm、左右各 2.0 cm。
+- 修改（`server/latex.py`）：
+  1. `PARAGRAPH_GAP` 由 `"12pt"` 改回 `"6pt"`（preamble `\parskip`/`\parsep`、题目与小问列表 `parsep` 同步；选项网格 `parsep` 仍 0）。
+  2. geometry 改为 `left=2.0cm,right=2.0cm,top=2.5cm,bottom=2.5cm`；实测 `\textwidth=483.7pt`（17.0 cm）、`\textheight=702.8pt`。
+  3. 文本宽度收窄后同步收紧选项网格：`CHOICE_GRID_COLS` 最后一列 3.3cm→2.9cm（总宽 15.9cm ≤ 题目内容宽 16.0cm），`CHOICE_GRID_WIDTH_PT` 按 2.9cm 计算；`IMAGE_GRID_4_COLS` 最后一列 3.3cm→2.9cm、`IMAGE_TIER4_MAX_CM=2.9`；`IMAGE_GRID_2_COLS` 第二内容列 7cm→6.9cm、`IMAGE_TIER2_MAX_CM=6.9`；`OPTION_LINE_WIDTH_PT=426.79`（新 `\qboptline=\textwidth-2cm`）；`TEXT_WIDTH=17.0*28.4528`。
+- 验证：实测段落基线差 19.5–19.6pt、段内行距不变；PDF 渲染 ink 左边距 57.5pt（目标 2.0cm=56.9pt）、顶边距 74.0pt（目标 2.5cm=70.9pt，含字身上留白）；图片选项分档样例编译 0 overfull；全库 1266 题编译 0 错误、0 overfull（657 页）；`pytest` 350 passed。

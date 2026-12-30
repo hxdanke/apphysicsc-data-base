@@ -14,18 +14,21 @@
 ## Layout / conventions
 
 - Bank: `data/banks/ap1/bank.json` (indent=1); imports `data/imports/*.json` (indent=2).
-- PDF: `server/latex.py` (Tectonic). `PARAGRAPH_GAP = "12pt"` = gap between paragraphs
-  (adjacent-paragraph baseline difference 25.5pt); line spacing inside a paragraph
-  stays at the class default (13.5–13.6pt).
+- PDF: `server/latex.py` (Tectonic). Page geometry: A4 with top/bottom margins 2.5 cm
+  and left/right margins 2.0 cm (text width 17.0 cm, text height ~702.8 pt).
+  `PARAGRAPH_GAP = "6pt"` = gap between paragraphs (adjacent-paragraph baseline
+  difference 19.5 pt); line spacing inside a paragraph stays at the class default
+  (13.5–13.6 pt).
 - Figures centred through the `\cfig` macro; FRQ secondary labels are bare letters that
   render as `(a)`.
 - MCQ options (`_choices_latex`, `ITEMS_CHOICE_GRID`, `_choices_table_latex`): option
   tables are flush left with the question text (never centred). Short one-line options
   use a fixed grid: labels at 1/5/9/13 cm from the page text margin, content 1 cm later
-  (columns 1 cm label + 3 cm content, 4 cm pitch); 5 options split 3 + 2 over two rows.
+  (columns 1 cm label + 3 cm content, 4 cm pitch; last content column 2.9 cm to fit
+  the 16 cm item measure); 5 options split 3 + 2 over two rows.
   Long options are one per line with the label at the stem text edge and content 1 cm
   after the option start. Pure figure options: 4 per row (1/2/5/6/9/10/13/14 cm) when
-  each figure fits the 3 cm content column; else 2 per row when each fits 7 cm —
+  each figure fits the 2.9 cm content column; else 2 per row when each fits 6.9 cm —
   labels/contents at 1/2 cm and 9/10 cm, rows A/B, C/D, then E alone; else one per
   line. Figures keep their physical size via `\qboptline` (`\textwidth - 2cm`), not
   the table cell's `\linewidth`. Figure grids are skipped by `center_loose_figures`.

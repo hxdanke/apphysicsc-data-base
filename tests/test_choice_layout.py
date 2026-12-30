@@ -45,7 +45,7 @@ class ShortChoiceGridTest(unittest.TestCase):
         # each next label 4 cm later -> 5, 9, 13 cm; contents at 6, 10, 14 cm.
         self.assertIn("@{}p{1cm}@{}p{3cm}@{}p{1cm}@{}p{3cm}", latex.CHOICE_GRID_COLS)
         self.assertIn("@{}p{1cm}@{}p{3cm}@{}p{1cm}@{}p{3cm}", latex.CHOICE_GRID_COLS)
-        self.assertTrue(latex.CHOICE_GRID_COLS.endswith("@{}p{1cm}@{}p{3.3cm}@{}"))
+        self.assertTrue(latex.CHOICE_GRID_COLS.endswith("@{}p{1cm}@{}p{2.9cm}@{}"))
 
 
 class LongChoiceTest(unittest.TestCase):
@@ -97,7 +97,7 @@ class ImageChoiceLayoutTest(unittest.TestCase):
             img("0.35", "a"), img("0.35", "b"), img("0.35", "c"), img("0.35", "d")))
         self.assertIn("\\begin{tabular}[t]{" + latex.IMAGE_GRID_2_COLS + "}", tex)
         self.assertEqual(latex.IMAGE_GRID_2_COLS,
-                         "@{}m{1cm}@{}m{7cm}@{}m{1cm}@{}m{7cm}@{}")
+                         "@{}m{1cm}@{}m{7cm}@{}m{1cm}@{}m{6.9cm}@{}")
         rows = [ln for ln in tex.splitlines() if ln.startswith(("(A)", "(C)"))]
         self.assertEqual(len(rows), 2)
         self.assertIn("(A) & \\includegraphics", rows[0])
