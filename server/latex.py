@@ -30,6 +30,7 @@ _HEAD = r"""\documentclass[11pt,a4paper]{article}
 \usepackage[left=0.72in,right=0.72in,top=0.70in,bottom=0.80in]{geometry}
 \usepackage{amsmath}
 \usepackage{graphicx}
+\usepackage{array}
 \usepackage[inline]{enumitem}
 @@FONTS@@\graphicspath{{@@DATA@@/}{@@MEDIA@@/}}
 \pagestyle{empty}
@@ -40,6 +41,11 @@ _HEAD = r"""\documentclass[11pt,a4paper]{article}
 % math pulled from the PDF carries literal spaces; keep them visible
 \AtBeginDocument{\setlength{\mathsurround}{0pt}}
 \thinmuskip=4mu \medmuskip=5mu plus 2mu minus 2mu \thickmuskip=7mu plus 3mu
+% Width of the line inside a multiple-choice option list: option figures are
+% declared relative to this (``0.35\linewidth``) and must keep that physical
+% size when they are placed inside a fixed-width grid cell.
+\newlength{\qboptline}
+\setlength{\qboptline}{\dimexpr\textwidth-2cm\relax}
 \newcommand{\fig}[2][0.5]{\begin{center}\includegraphics[width=#1\linewidth]{#2}\end{center}}
 % Centre a loose figure on the full page text measure, cancelling any list
 % indentation (enumerate / frqpart) so it lands under \begin{center} figures.
@@ -47,8 +53,11 @@ _HEAD = r"""\documentclass[11pt,a4paper]{article}
 \newcommand{\cfig}[1]{\hspace*{-\@totalleftmargin}\makebox[\textwidth]{#1}}
 % Start a fresh page for a free-response question.  Material already on the
 % page makes `\newpage` act; an empty page (after a natural break) would only
-% produce a blank sheet, so it is left alone there.
-\newcommand{\qbpagebreak}{\par\ifdim\pagetotal>\z@\newpage\fi}
+% produce a blank sheet, so it is left alone there.  `\pagegoal` stays at
+% `\maxdimen` until the page actually receives a box, which is a more reliable
+% "page is empty" test than `\pagetotal` (pending \parskip glue can leave a
+% small positive \pagetotal on an otherwise blank page).
+\newcommand{\qbpagebreak}{\par\ifdim\pagegoal<\maxdimen\newpage\fi}
 \makeatother
 % A free-response level: the label takes a 1cm column and the prompt text is
 % indented by that column, so wrapped lines, further paragraphs and nested
@@ -207,6 +216,7 @@ def center_loose_figures(tex: str) -> str:
     for line in tex.split("\n"):
         if ("\\includegraphics" in line
                 and "\\begin{center}" not in line
+                and "&" not in line
                 and not line.lstrip().startswith("\\newcommand")):
             line = RE_IMG_TOKEN.sub(
                 lambda m: "\\cfig{" + m.group(0) + "}", line)
@@ -270,6 +280,18 @@ CHOICE_GRID_COLS = ("@{}p{" + CHOICE_COL_LABEL + r"}@{}p{" + CHOICE_COL_CONTENT 
 # estimated width a content column can hold (3 cm minus a small safety margin)
 CHOICE_GRID_WIDTH_PT = 3.0 * 28.45 - 2.0
 
+# Images as options: the source declares them relative to the option line
+# width, which inside the old one-per-line option list was \textwidth - 2cm.
+OPTION_LINE_WIDTH_PT = 436.53
+#: One row of four image options: label/content columns at 1/2/5/6/9/10/13/14 cm.
+IMAGE_GRID_4_COLS = ("@{}m{1cm}@{}m{3cm}@{}m{1cm}@{}m{3cm}@{}"
+                     "@{}m{1cm}@{}m{3cm}@{}m{1cm}@{}m{3.3cm}@{}")
+#: Two per row: A at 1cm/2cm and B at 9cm/10cm, so content columns are 7cm.
+IMAGE_GRID_2_COLS = "@{}m{1cm}@{}m{7cm}@{}m{1cm}@{}m{7cm}@{}"
+#: Image content width limits (cm) for the four-across and two-across tiers.
+IMAGE_TIER4_MAX_CM = 3.0
+IMAGE_TIER2_MAX_CM = 7.0
+
 
 # Physics convention, and the one the user asked for: a one-letter subscript is
 # a quantity and stays italic (v_{x}), anything longer is a label and is
@@ -319,6 +341,70 @@ def _choices_grid_latex(choices: list, texts: list) -> str:
             "\n\\end{tabular}")
 
 
+def _rewrite_opt_img(img: str) -> str:
+    """Keep an option figure's physical size inside a fixed-width grid cell.
+
+    The source declares ``width=0.45\\linewidth``; inside a tabular cell
+    ``\\linewidth`` is the cell width, which would shrink the image.  Replace it
+    with the captured option-line width instead.
+    """
+    return re.sub(r"(width\s*=\s*[0-9.]+\s*)\\linewidth",
+                  lambda m: m.group(1) + "\\qboptline", img)
+
+
+RE_PURE_OPT_IMG = re.compile(
+    r"^\s*(\\includegraphics\s*\[([^\]]*)\]\s*\{[^{}]*\})\s*$")
+RE_OPT_IMG_FRAC = re.compile(r"width\s*=\s*([0-9.]+)\s*\\linewidth")
+
+
+def _choices_figures_latex(choices: list, texts: list) -> str | None:
+    """Lay out pure image options in 4-across, 2-across or one-per-line rows.
+
+    Four options share one row when every figure fits the 3 cm content column
+    (labels/contents at 1/2/5/6/9/10/13/14 cm).  Otherwise two per row when the
+    figures fit a 7 cm column (A at 1/2 cm, B at 9/10 cm; then C/D and a last E
+    alone).  Anything larger falls back to the caller's one-per-line list.
+    Returns ``None`` when the options are not all plain figure tokens, so mixed
+    text/figure options keep their previous layout.
+    """
+    items = []
+    widths = []
+    for i, (c, t) in enumerate(zip(choices, texts)):
+        m = RE_PURE_OPT_IMG.match(t)
+        if not m:
+            return None
+        frac = RE_OPT_IMG_FRAC.search(m.group(2) or "")
+        if not frac:
+            return None
+        widths.append(float(frac.group(1)) * OPTION_LINE_WIDTH_PT / 28.4528)
+        lab = _choice_label(str(c.get("label") or chr(ord("A") + i)))
+        items.append((lab, _rewrite_opt_img(m.group(1).strip())))
+    widest = max(widths)
+    if widest <= IMAGE_TIER4_MAX_CM:
+        cols = IMAGE_GRID_4_COLS
+        if len(items) == 5:
+            groups = [items[:3], items[3:]]
+        else:
+            groups = [items[j:j + 4] for j in range(0, len(items), 4)]
+        pad = 8
+    elif widest <= IMAGE_TIER2_MAX_CM:
+        cols = IMAGE_GRID_2_COLS
+        groups = [items[j:j + 2] for j in range(0, len(items), 2)]
+        pad = 4
+    else:
+        return None
+    rows = []
+    for group in groups:
+        cells = []
+        for lab, img in group:
+            cells.extend([lab, img])
+        cells.extend([""] * (pad - len(cells)))
+        rows.append(" & ".join(cells))
+    body = " \\\\[4pt]\n".join(rows)
+    return ("\\begin{tabular}[t]{" + cols + "}\n" + body +
+            "\n\\end{tabular}")
+
+
 def _choices_latex(choices: list) -> str:
     if not choices:
         return ""
@@ -326,9 +412,13 @@ def _choices_latex(choices: list) -> str:
     # an option whose figure is inlined runs off the line: always use a grid there
     has_img = any("\\includegraphics" in t for t in texts)
     if has_img:
-        # option text in one column with its figure right underneath, so a tall
-        # image cannot leave a gap after the last option.  Labels are written by
-        # hand so the figure column stays clear of the (A)/(B) markers.
+        figs = _choices_figures_latex(choices, texts)
+        if figs is not None:
+            return figs
+        # Mixed text/figure options or figures too wide for two columns: one
+        # option per line, figure centred under its label as before.
+        # Labels are written by hand so the figure column stays clear of the
+        # (A)/(B) markers.
         out = [ITEMS_CHOICE_GRID]
         for lab, t in zip([c.get("label") or "" for c in choices], texts):
             body = RE_TRAIL_IMG.sub("", t).strip()
@@ -339,7 +429,7 @@ def _choices_latex(choices: list) -> str:
                 # \nobreak matters: the label sits in its own paragraph, and without
                 # it TeX will happily end a page there, printing "(D)" at the foot of
                 # one page and its picture at the head of the next.
-                cells += "\\par\\nobreak\\vspace{2pt}" + img.group(0)
+                cells += "\\par\\nobreak\\vspace{2pt}" + _rewrite_opt_img(img.group(0))
             out.append("  " + marker + " " + cells)
         out.append("\\end{enumerate}")
         return "\n".join(out)
@@ -1288,14 +1378,20 @@ class _BlockEmitter:
         leading = bool(m or table_first)
         if leading:
             self.close_list()
-            if keep:
-                self.out.append("{\\samepage\n")
             # Both sit centred on the text measure, as the book sets them; the
             # number still opens the first line of the text below.
             if m:
                 self.out.append("\\begin{center}" + m.group(1).strip() + "\\end{center}\n")
             if table_first:
                 self.out.append(stem_table_latex(spec) + "\n")
+            if keep:
+                # Keep a leading figure/table with its question, but do not wrap
+                # the *whole* leading block in a ``\samepage`` group: that group
+                # would also contain the enumerate's end penalty, which would
+                # forbid a page break before the next block (chaining all blocks
+                # onto one overflowing page).  An explicit infinite penalty here
+                # only ties the figure to the item below it.
+                self.out.append("\\nopagebreak[4]\n")
             q2 = dict(q)
             q2["stem"] = stem[m.end():] if m else stem
             body = question_body(q2, self.show_answer, self.show_solution)
@@ -1307,16 +1403,11 @@ class _BlockEmitter:
                 body = self._unbreakable(body)
         if not self.list_open:
             self.open_list()
-        if keep and not leading:
+        if keep:
             self.out.append("  \\item {\\samepage\n" + body + "\n\\par}\n")
         else:
             self.out.append("  \\item " + body.replace("\n", "\n  "))
         self.next_number += 1
-        if keep and leading:
-            # The unbreakable group wraps the figure and the list that holds
-            # the item, so it has to end together with that list.
-            self.close_list()
-            self.out.append("}\n")
 
     def emit_group_header(self, lead: dict) -> None:
         """Heading and shared main stem of a bound group (printed once)."""
@@ -1451,6 +1542,10 @@ def _plan_run(run: list, heights: dict, capacity: float, first_capacity: float):
     page, the first later block in the run that *does* fit is pulled forward
     into that gap (and recorded as a move).  FRQs never occur in a run.
 
+    A page is only ever filled to ``capacity - PAGE_SAFETY``: the bottom margin
+    of a packed page has to stay at its normal size (the same visual margin as
+    the top), never be eaten into by a question pulled up to fill the gap.
+
     Returns ``(ordered_block_indices, moves)`` where each move is
     ``{"block": moved_index, "before": blocker_index}``.
     """
@@ -1464,7 +1559,7 @@ def _plan_run(run: list, heights: dict, capacity: float, first_capacity: float):
         b = remaining[0]
         hb = heights.get(b, float("inf"))
         if not page_started:
-            if hb <= cap:
+            if hb <= cap - PAGE_SAFETY:
                 ordered.append(b)
                 remaining.pop(0)
                 used = hb
@@ -1483,12 +1578,12 @@ def _plan_run(run: list, heights: dict, capacity: float, first_capacity: float):
             used = 0.0
             page_started = False
             continue
-        if used + hb <= cap:
+        if used + hb <= cap - PAGE_SAFETY:
             ordered.append(b)
             remaining.pop(0)
             used += hb
             continue
-        slack = cap - used
+        slack = cap - PAGE_SAFETY - used
         fit_at = None
         for j in range(1, len(remaining)):
             if heights.get(remaining[j], float("inf")) <= slack:

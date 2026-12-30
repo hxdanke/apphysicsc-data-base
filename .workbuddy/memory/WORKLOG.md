@@ -412,3 +412,21 @@
   4. 删除不再使用的 `INLINE_CHOICE_MAX` 常量。
 - 验证：合成 4 选项（2 N/4 N/6 N/8 N）与 5 选项（2–8 m/s）编译后渲染核对：4 选项一行位于题干起点与 1/5/9/13 cm；5 选项第一行 A/B/C、第二行 D/E 对齐前两列；长选项标签与题干起点同 x（80.2pt），内容 +1cm；选项表格左缘 x=80.2pt 与题干文字一致、无居中；选项行距/竖向间距与原版一致（5 选项双行后到下一题 32.6pt，普通 33.4pt）。
 - 测试：新增 `tests/test_choice_layout.py`（9 项）；更新 `tests/test_stem_tables.py` 的“无茎干表格”断言（短选项网格本身是 tabular，改为检查无带线 `|c|c|` 表格/`\hline`）。全量 `pytest` **341 passed**；全库 1266 题编译 0 错误（702 页，0 overfull）。
+
+### 图片选项分档排版 + 页边距保护 + 去掉文档开头空页
+
+- 用户要求：
+  1. 选项内容是图片时：四个选项一行放得下则沿用原方式（4 个/行，5 个 3+2）；放不下但每行两个放得下则第一行 A（1cm 标签, 2cm 内容）B（9cm, 10cm），第二行 C/D 同，第三行 E（如有）；仍放不下才每个选项一行。
+  2. 判断是否把后一题提前到前一页时，必须保证前一页底部页边距与顶部页边距相当，不能把页边距挤没。
+  3. 文档最前面不能有空白页。
+- 根因：`emit_item` 对前置图选项用 `{\samepage ... \begin{enumerate}...\end{enumerate}}` 包裹整块，`\samepage` 同时把列表的 end penalty 设为无穷，导致后续所有块之间都不能分页、全部挤到一页溢出（首块超高时整页后移，留下空白第 1 页；后续块溢出也把底部页边距挤掉）。
+- 修改（`server/latex.py`）：
+  1. 前置图块的 `keep` 不再包整段：前置图/表后插入 `\nopagebreak[4]` 只把图与本题绑定，`\item` 仍用 `{\samepage ... \par}` 防止题内断页，块间恢复可正常分页。
+  2. 导言区新增 `\newlength{\qboptline}\setlength{\qboptline}{\dimexpr\textwidth-2cm\relax}`（旧单列选项列表中的行宽）；选项图 `width=x\linewidth` 改写为 `width=x\qboptline`，放进固定宽表格单元后物理尺寸不变。载入 `array` 包以使用 `m{}` 列。`center_loose_figures` 跳过含 `&` 的表格行。
+  3. 新增 `IMAGE_GRID_4_COLS`（`m{1cm}`/`m{3cm}` 交替，位置 1/2/5/6/9/10/13/14cm）、`IMAGE_GRID_2_COLS`（`m{1cm}/m{7cm}` 交替，位置 1/2 与 9/10cm）、`IMAGE_TIER4_MAX_CM=3.0`、`IMAGE_TIER2_MAX_CM=7.0` 与 `_choices_figures_latex()`：纯图片选项按最宽图分档 4 个/行（5 个拆 3+2）→2 个/行（A/B、C/D、E）→返回 None 回退原单列；混合文字+图片或宽度超限走单列；标签在 `m` 列中与图垂直居中。
+  4. `_plan_run` 的容量判定统一减去 `PAGE_SAFETY`（首页容量同样处理），保证自动前移的题目不会挤占页底页边距。
+  5. `\qbpagebreak` 空页判断由 `\ifdim\pagetotal>\z@` 改为 `\ifdim\pagegoal<\maxdimen`（页面未放入 box 前 pagegoal 保持 maxdimen，避免残余 glue 导致空页）。
+- 验证：
+  - 图片选项实测 PDF 坐标：4 个/行标签 x≈1/5/9/13cm（相对文字左边距），2 个/行标签 x≈1/9cm（即 1/2 与 9/10cm 列），5 个小图 3+2、5 个中图 3 行（E 单独第 3 行），图宽与旧版一致；0 overfull。
+  - 全库 1266 题编译 0 错误、0 overfull（681 页）。随机/混合文档逐页栅格检测：无空白页，无任何页面底部留白 < 49pt（顶部约 53.5pt，即底/顶视觉页边距一致），原 3 题导出（首题带前置图）不再出现开头空页。
+  - 测试：`tests/test_choice_layout.py` 新增 7 项图片分档/回退/不居中包裹测试；`tests/test_paper_layout.py` 新增底部安全余量与前置图不整块 samepage 测试；全量 `pytest` **350 passed**。

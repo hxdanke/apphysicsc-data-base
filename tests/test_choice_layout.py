@@ -64,6 +64,83 @@ class LongChoiceTest(unittest.TestCase):
                       latex.ITEMS_CHOICE_GRID)
 
 
+def img(frac: str, name: str = "a") -> str:
+    return f"\\includegraphics[width={frac}\\linewidth]{{media/{name}.png}}"
+
+
+class ImageChoiceLayoutTest(unittest.TestCase):
+    def test_four_small_figures_share_one_row(self) -> None:
+        tex = latex._choices_latex(choices(
+            img("0.15", "a"), img("0.15", "b"), img("0.15", "c"), img("0.15", "d")))
+        self.assertIn("\\begin{tabular}[t]{" + latex.IMAGE_GRID_4_COLS + "}", tex)
+        rows = [ln for ln in tex.splitlines() if ln.startswith("(A)")]
+        self.assertEqual(len(rows), 1)
+        self.assertIn("(A) & \\includegraphics", rows[0])
+        self.assertIn("(D) & \\includegraphics", rows[0])
+        # figure size must be read from the option-line width, not the cell width
+        self.assertIn("width=0.15\\qboptline", tex)
+        self.assertNotIn("0.15\\linewidth", tex)
+
+    def test_five_small_figures_split_three_plus_two(self) -> None:
+        tex = latex._choices_latex(choices(
+            img("0.15", "a"), img("0.15", "b"), img("0.15", "c"),
+            img("0.15", "d"), img("0.15", "e")))
+        rows = [ln for ln in tex.splitlines() if ln.startswith("(A)") or ln.startswith("(D)")]
+        self.assertEqual(len(rows), 2)
+        self.assertIn("(C) & \\includegraphics", rows[0])
+        self.assertNotIn("(D)", rows[0])
+        self.assertIn("(D) & \\includegraphics", rows[1])
+        self.assertIn("(E) & \\includegraphics", rows[1])
+
+    def test_medium_figures_go_two_per_row_at_1_and_9_cm(self) -> None:
+        tex = latex._choices_latex(choices(
+            img("0.35", "a"), img("0.35", "b"), img("0.35", "c"), img("0.35", "d")))
+        self.assertIn("\\begin{tabular}[t]{" + latex.IMAGE_GRID_2_COLS + "}", tex)
+        self.assertEqual(latex.IMAGE_GRID_2_COLS,
+                         "@{}m{1cm}@{}m{7cm}@{}m{1cm}@{}m{7cm}@{}")
+        rows = [ln for ln in tex.splitlines() if ln.startswith(("(A)", "(C)"))]
+        self.assertEqual(len(rows), 2)
+        self.assertIn("(A) & \\includegraphics", rows[0])
+        self.assertIn("(B) & \\includegraphics", rows[0])
+        self.assertIn("(C) & \\includegraphics", rows[1])
+        self.assertIn("(D) & \\includegraphics", rows[1])
+
+    def test_five_medium_figures_put_e_alone_on_the_third_row(self) -> None:
+        tex = latex._choices_latex(choices(
+            img("0.35", "a"), img("0.35", "b"), img("0.35", "c"),
+            img("0.35", "d"), img("0.35", "e")))
+        rows = [ln for ln in tex.splitlines()
+                if ln.startswith(("(A)", "(C)", "(E)"))]
+        self.assertEqual(len(rows), 3)
+        self.assertIn("(E) & \\includegraphics", rows[2])
+
+    def test_wide_figures_fall_back_to_one_per_line(self) -> None:
+        tex = latex._choices_latex(choices(
+            img("0.55", "a"), img("0.55", "b"), img("0.55", "c"), img("0.55", "d")))
+        self.assertIn(latex.ITEMS_CHOICE_GRID, tex)
+        self.assertNotIn("\\begin{tabular}", tex)
+        self.assertIn("width=0.55\\qboptline", tex)
+
+    def test_mixed_text_and_figure_options_keep_one_per_line(self) -> None:
+        tex = latex._choices_latex(choices(
+            "A northward path " + img("0.10", "a"), "A parabolic path " + img("0.10", "b")))
+        self.assertIn(latex.ITEMS_CHOICE_GRID, tex)
+        self.assertNotIn("\\begin{tabular}", tex)
+
+    def test_figures_in_a_grid_are_not_wrapped_as_loose_centred_figures(self) -> None:
+        q = {
+            "id": "T-I", "qtype": "mcq", "stem": "Pick one.",
+            "choices": choices(img("0.15", "a"), img("0.15", "b"),
+                               img("0.15", "c"), img("0.15", "d")),
+            "answer": "A", "solution": "", "frq_parts": [],
+        }
+        tex = latex.build_document([q], show_answer=False, show_solution=False,
+                                   group_by_topic=False)
+        body = tex.split("\\begin{document}", 1)[1]
+        self.assertIn("\\begin{tabular}[t]{", body)
+        self.assertNotIn("\\cfig{\\includegraphics", body)
+
+
 class OptionTableTest(unittest.TestCase):
     def table(self) -> str:
         ch = [

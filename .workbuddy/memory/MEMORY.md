@@ -24,11 +24,19 @@
   use a fixed grid: labels at 1/5/9/13 cm from the page text margin, content 1 cm later
   (columns 1 cm label + 3 cm content, 4 cm pitch); 5 options split 3 + 2 over two rows.
   Long options are one per line with the label at the stem text edge and content 1 cm
-  after the option start. Option figures use the same label/content columns.
+  after the option start. Pure figure options: 4 per row (1/2/5/6/9/10/13/14 cm) when
+  each figure fits the 3 cm content column; else 2 per row when each fits 7 cm —
+  labels/contents at 1/2 cm and 9/10 cm, rows A/B, C/D, then E alone; else one per
+  line. Figures keep their physical size via `\qboptline` (`\textwidth - 2cm`), not
+  the table cell's `\linewidth`. Figure grids are skipped by `center_loose_figures`.
 - Paper rules (`server/latex.py`): FRQs get their own page(s) (`\qbpagebreak` before and
-  after); MCQ blocks are kept unbreakable (`\samepage` + `\nopagebreak` after blank
-  lines) and, on PDF export, `plan_paper()` measures block heights in a probe compile
-  and pulls a later fitting MCQ forward into a page gap (`_plan_run`). The plan
+  after, `\pagegoal` empty-page guard); MCQ blocks are kept unbreakable (`\samepage` +
+  `\nopagebreak` after blank lines) and, on PDF export, `plan_paper()` measures block
+  heights in a probe compile and pulls a later fitting MCQ forward into a page gap
+  (`_plan_run`). Packing keeps `PAGE_SAFETY` free at the foot of every page so the
+  bottom margin stays intact. A leading figure is tied to its item with
+  `\nopagebreak[4]`, never by wrapping the enumerate in `\samepage` (that chained all
+  following blocks onto one overflowing page and left page 1 blank). The plan
   (reordered ids + moves) travels back in the `X-Paper-Adjust` response header;
   `compose.js` syncs the basket order and flags moved cards (`moved up`). FRQs are
   never moved and moves never cross an FRQ.

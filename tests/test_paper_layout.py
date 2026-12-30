@@ -91,6 +91,33 @@ class PackingTest(unittest.TestCase):
         self.assertEqual(order, [0, 1])
         self.assertEqual(moves, [])
 
+    def test_pulling_a_question_up_leaves_the_bottom_margin_intact(self) -> None:
+        # Capacity 700 with the 4pt safety reserve: after 600pt used only 96pt
+        # remain, so a 97pt later question must not be squeezed into the gap.
+        order, moves = latex._plan_run(
+            [0, 1, 2],
+            {0: 600.0, 1: 150.0, 2: 97.0},
+            capacity=700.0, first_capacity=700.0)
+        self.assertEqual(order, [0, 1, 2])
+        self.assertEqual(moves, [])
+
+
+class LeadingFigureGroupingTest(unittest.TestCase):
+    def test_a_leading_figure_is_not_wrapped_together_with_the_list(self) -> None:
+        q = mcq(1, stem="\\includegraphics[width=0.3\\linewidth]{media/a.png}\n\nA stem.")
+        blocks = latex.make_blocks([q])
+        blocks[0]["samepage"] = True
+        tex = latex.build_document([q], show_answer=False, show_solution=False,
+                                   group_by_topic=False,
+                                   page_plan={"blocks": blocks})
+        body = tex.split("\\begin{document}", 1)[1]
+        # The figure stays tied to its item by an infinite penalty, not by an
+        # enclosing samepage group (which used to chain all following blocks
+        # onto one overflowing page and leave page 1 blank).
+        self.assertIn("\\nopagebreak[4]", body)
+        self.assertNotIn("{\\samepage\n\\begin{center}", body)
+        self.assertIn("{\\samepage", body)
+
 
 class PlanPaperTest(unittest.TestCase):
     def _plan(self, questions, heights, capacity=700.0):
