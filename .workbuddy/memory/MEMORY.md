@@ -19,6 +19,12 @@
   stays at the class default (13.5–13.6pt).
 - Figures centred through the `\cfig` macro; FRQ secondary labels are bare letters that
   render as `(a)`.
+- MCQ options (`_choices_latex`, `ITEMS_CHOICE_GRID`, `_choices_table_latex`): option
+  tables are flush left with the question text (never centred). Short one-line options
+  use a fixed grid: labels at 1/5/9/13 cm from the page text margin, content 1 cm later
+  (columns 1 cm label + 3 cm content, 4 cm pitch); 5 options split 3 + 2 over two rows.
+  Long options are one per line with the label at the stem text edge and content 1 cm
+  after the option start. Option figures use the same label/content columns.
 - Paper rules (`server/latex.py`): FRQs get their own page(s) (`\qbpagebreak` before and
   after); MCQ blocks are kept unbreakable (`\samepage` + `\nopagebreak` after blank
   lines) and, on PDF export, `plan_paper()` measures block heights in a probe compile

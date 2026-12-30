@@ -401,3 +401,14 @@
   - `web/css/app.css`：`.qcard.moved` 左边框 + `.tag-moved`。
 - 测试：新增 `tests/test_paper_layout.py`（FRQ 断页、`_plan_run` 贪心/首页容量、`plan_paper` 重排与 moves/FRQ 不跨段/超高块、文档顺序、前后端契约）；`pytest` 共 **332 passed**；全库 1266 题编译 0 错误（704 页，FRQ 断页 158 处：150 道 FRQ + 首题无前置断页等）。
 - 端到端验证：临时库 3 题（长/中/短段）调用 `/api/export/pdf`：响应头含 `order=["AP1-Q1","AP1-Q3","AP1-Q2"]`、`moves=[Q3 before Q2]`；PDF 第 1 页为 Q1+提前的 Q3，第 2 页 Q2（整题不拆分）。
+
+### MCQ 选项排版：表格左对齐 + 固定列网格 + 长选项对齐
+
+- 用户要求：选项表格不再居中，左对齐到题目文字位置；非表格选项（短选项）按固定列对齐，四选项为 1/2/5/6/9/10/13/14 cm（标签/内容），五选项前三个一行、后两个一行；长选项标签左对齐题干文字开头、内容在选项开头后 1 cm。
+- 修改（`server/latex.py`）：
+  1. `_choices_table_latex`：短表和宽表都去掉 `\centering` / `center`，改 `\noindent` 起表；表格 spec 两端加 `@{}` 去掉外侧 `\tabcolsep`，使表格左缘与题干文字齐平。
+  2. 新增 `CHOICE_COL_LABEL="1cm"`、`CHOICE_COL_CONTENT="3cm"`、`CHOICE_GRID_COLS`（`@{}p{1cm}@{}p{3cm}` ×3 + `@{}p{1cm}@{}p{3.3cm}@{}`，共 16.3cm，匹配题干内容宽 16.345cm）与 `CHOICE_GRID_WIDTH_PT`；短选项判定由字符数 `INLINE_CHOICE_MAX=34` 改为按估算宽度 ≤3 cm 列宽（`_choice_fits_grid`）。`_choices_grid_latex` 生成 `tabular[t]`：每行 4 列（标签 1cm + 内容 3cm，4cm 节距），5 个选项拆 3+2；行间 `\\[2pt]`。
+  3. 长选项列表：`leftmargin=1cm,labelwidth=1cm,labelsep=0pt,align=left,itemsep=2pt,topsep=2pt`（标签贴题干起点，内容 +1cm）；带图选项 `ITEMS_CHOICE_GRID` 同步改为同样两列。
+  4. 删除不再使用的 `INLINE_CHOICE_MAX` 常量。
+- 验证：合成 4 选项（2 N/4 N/6 N/8 N）与 5 选项（2–8 m/s）编译后渲染核对：4 选项一行位于题干起点与 1/5/9/13 cm；5 选项第一行 A/B/C、第二行 D/E 对齐前两列；长选项标签与题干起点同 x（80.2pt），内容 +1cm；选项表格左缘 x=80.2pt 与题干文字一致、无居中；选项行距/竖向间距与原版一致（5 选项双行后到下一题 32.6pt，普通 33.4pt）。
+- 测试：新增 `tests/test_choice_layout.py`（9 项）；更新 `tests/test_stem_tables.py` 的“无茎干表格”断言（短选项网格本身是 tabular，改为检查无带线 `|c|c|` 表格/`\hline`）。全量 `pytest` **341 passed**；全库 1266 题编译 0 错误（702 页，0 overfull）。

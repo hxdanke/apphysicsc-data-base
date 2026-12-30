@@ -76,9 +76,12 @@ class StemTablePlacementTest(unittest.TestCase):
         tex = latex.build_document([q])
         self.assertLess(tex.index("The data shown"), tex.index("\\begin{tabular}"))
 
-    def test_no_table_means_the_document_is_unchanged(self) -> None:
+    def test_no_table_means_no_stem_table_is_emitted(self) -> None:
+        # Short options are set in a grid table now; what this guards is that no
+        # *stem* table (ruled grid) is added when the question has none.
         plain = latex.build_document([question()])
-        self.assertNotIn("\\begin{tabular}", plain)
+        self.assertNotIn("\\begin{tabular}{|c|c|}", plain)
+        self.assertNotIn("\\hline", plain)
 
 
 class StemFigurePlacementTest(unittest.TestCase):

@@ -213,9 +213,6 @@ def center_loose_figures(tex: str) -> str:
         out.append(line)
     return "\n".join(out)
 
-# choices that fit on one line are set inline, just like in the printed book
-INLINE_CHOICE_MAX = 34
-
 #: Vertical space between adjacent paragraphs (both at top level and inside the
 #: question / part lists).  Line spacing *within* a paragraph is the class
 #: default and is deliberately left untouched.
@@ -253,11 +250,25 @@ def _items_begin(resume: bool = False, start: int | None = None) -> str:
 RE_LEADING_IMG = re.compile(
     r"^\s*(\\includegraphics\s*(?:\[[^\]]*\])?\s*\{[^{}]*\})\s*\n*\s*")
 
-# option text is one logical column; a figure that belongs to an option sits in
-# a second column (2in) so it does not push the paragraph spacing around
-ITEMS_CHOICE_GRID = (r"\begin{enumerate}[label=(\Alph*),labelwidth=1.35em,labelsep=0.45em,"
-                     r"leftmargin=1.85em,itemindent=0cm,listparindent=0pt,parsep=0pt,"
+# Options with figures: label at the stem's text edge, figure column 1cm after
+# the option start (same two columns as the text options below).
+ITEMS_CHOICE_GRID = (r"\begin{enumerate}[label=(\Alph*),leftmargin=1cm,labelwidth=1cm,"
+                     r"labelsep=0pt,align=left,itemindent=0cm,listparindent=0pt,parsep=0pt,"
                      r"itemsep=1pt,topsep=2pt]")
+
+# Short options (each fits on one line) are set in fixed columns, matching the
+# printed book: labels at 1 / 5 / 9 / 13 cm from the page text margin and their
+# contents 1 cm later.  Inside a question item (which already starts at 1 cm)
+# that means label columns 1 cm wide, content columns 3 cm wide, on a 4 cm pitch.
+# With five options the first row holds three and the second row the last two.
+CHOICE_COL_LABEL = "1cm"
+CHOICE_COL_CONTENT = "3cm"
+CHOICE_GRID_COLS = ("@{}p{" + CHOICE_COL_LABEL + r"}@{}p{" + CHOICE_COL_CONTENT +
+                    r"}@{}p{" + CHOICE_COL_LABEL + r"}@{}p{" + CHOICE_COL_CONTENT +
+                    r"}@{}p{" + CHOICE_COL_LABEL + r"}@{}p{" + CHOICE_COL_CONTENT +
+                    r"}@{}p{" + CHOICE_COL_LABEL + r"}@{}p{3.3cm}@{}")
+# estimated width a content column can hold (3 cm minus a small safety margin)
+CHOICE_GRID_WIDTH_PT = 3.0 * 28.45 - 2.0
 
 
 # Physics convention, and the one the user asked for: a one-letter subscript is
@@ -281,19 +292,39 @@ def upright_subscripts(body: str) -> str:
 RE_TRAIL_IMG = re.compile(r"(?:\s*\\includegraphics\s*(?:\[[^\]]*\])?\s*\{[^{}]*\})\s*$")
 
 
+def _choice_fits_grid(text: str) -> bool:
+    """Estimate whether an option's text fits inside one 3 cm content column."""
+    return 0.5 * 11.0 * len(_tex_plain(text)) <= CHOICE_GRID_WIDTH_PT
+
+
+def _choices_grid_latex(choices: list, texts: list) -> str:
+    """Short options in fixed columns (4 per row; 5 options become 3 + 2)."""
+    items = []
+    for i, (c, t) in enumerate(zip(choices, texts)):
+        lab = c.get("label") or chr(ord("A") + i)
+        items.append((_choice_label(str(lab)), t if t else "~"))
+    if len(items) == 5:
+        row_groups = [items[:3], items[3:]]
+    else:
+        row_groups = [items[i:i + 4] for i in range(0, len(items), 4)]
+    rows = []
+    for group in row_groups:
+        cells = []
+        for lab, t in group:
+            cells.extend([lab, t])
+        cells.extend([""] * (8 - len(cells)))
+        rows.append(" & ".join(cells))
+    body = " \\\\[2pt]\n".join(rows)
+    return ("\\begin{tabular}[t]{" + CHOICE_GRID_COLS + "}\n" + body +
+            "\n\\end{tabular}")
+
+
 def _choices_latex(choices: list) -> str:
     if not choices:
         return ""
     texts = [tex_safe((c.get("text") or "").strip()) for c in choices]
     # an option whose figure is inlined runs off the line: always use a grid there
     has_img = any("\\includegraphics" in t for t in texts)
-    inline = (not has_img and len(texts) >= 2
-              and all(len(t) <= INLINE_CHOICE_MAX for t in texts))
-    if inline:
-        out = ["\\begin{enumerate*}[label=(\\Alph*),itemjoin=\\quad,after=\\strut]"]
-        out += [f"  \\item {t}" if t else "  \\item ~" for t in texts]
-        out.append("\\end{enumerate*}")
-        return "\n".join(out)
     if has_img:
         # option text in one column with its figure right underneath, so a tall
         # image cannot leave a gap after the last option.  Labels are written by
@@ -312,7 +343,12 @@ def _choices_latex(choices: list) -> str:
             out.append("  " + marker + " " + cells)
         out.append("\\end{enumerate}")
         return "\n".join(out)
-    out = ["\\begin{enumerate}[label=(\\Alph*),itemsep=2pt,topsep=2pt,leftmargin=2.4em]"]
+    if len(texts) >= 2 and all(_choice_fits_grid(t) for t in texts):
+        return _choices_grid_latex(choices, texts)
+    # Long options: one per line, option label flush with the stem text and the
+    # option content 1 cm after the option start.
+    out = [r"\begin{enumerate}[label=(\Alph*),leftmargin=1cm,labelwidth=1cm,"
+           r"labelsep=0pt,align=left,itemsep=2pt,topsep=2pt]"]
     out += [f"  \\item {t}" if t else "  \\item ~" for t in texts]
     out.append("\\end{enumerate}")
     return "\n".join(out)
@@ -368,8 +404,8 @@ def _choices_table_latex(choices: list, headers: list) -> str:
     Short cells are set with ``l`` columns so the table hugs its content, exactly
     as the printed book does.  Only when the columns together would run past the
     right margin -- as in the long "Before P / After P" justification tables --
-    does every data column become a fixed-width paragraph column and the table
-    get centred.
+    does every data column become a fixed-width paragraph column.  Either way
+    the table starts at the question text's left edge (it is never centred).
     """
     headers = headers or []
     ncells = max((len(_cells_of(c)) for c in choices), default=2)
@@ -408,8 +444,9 @@ def _choices_table_latex(choices: list, headers: list) -> str:
         cols = ["l"] + ["p{%.2fcm}" % each] * (ncol - 1)
     else:
         cols = ["l"] * ncol
-    # vertical rule only between column 1 and column 2
-    spec = cols[0] + "|" + "".join(cols[1:])
+    # vertical rule only between column 1 and column 2; the outer padding is
+    # removed so the table's left edge lines up with the question text.
+    spec = "@{}" + cols[0] + "|" + "".join(cols[1:]) + "@{}"
 
     head_cells = [""] + [tex_safe(str(h)) for h in headers]
     head_cells = (head_cells + [""] * ncol)[:ncol]
@@ -430,16 +467,10 @@ def _choices_table_latex(choices: list, headers: list) -> str:
            "\n\\end{tabular}")
     # A table hangs below the stem like just another paragraph line: the printed
     # book leaves one normal paragraph gap there and starts the table at the text
-    # margin.  Only a genuinely over-wide table is centred, and since ``center``
-    # brings its own \topsep on top of our nudge, that extra space is cancelled
-    # back out so both kinds of table sit the same distance below the stem.
-    if wide:
-        return ("\\par\\nobreak\\vspace{%s}\\vspace{-10pt}\n\\begin{center}\n"
-                % TABLE_GAP + tab + "\n\\end{center}\\vspace{2pt}")
-    # Centre short tables too, on the text measure, without the extra vertical
-    # skip a ``center`` environment would add above the nudge.
-    return ("\\par\\nobreak\\vspace{%s}\n{\\centering " % TABLE_GAP + tab
-            + "\\par}\\vspace{2pt}")
+    # margin.  It stays flush left with the question text in both the natural-
+    # width and the fixed-column case -- option tables are never centred.
+    return ("\\par\\nobreak\\vspace{%s}\n\\noindent " % TABLE_GAP + tab +
+            "\n\\par\\vspace{2pt}")
 
 
 # --------------------------------------------------------------------------------------
