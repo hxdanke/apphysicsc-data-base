@@ -119,11 +119,19 @@ export const api = {
       const data = await res.json().catch(() => ({}));
       throw new Error(data.log || res.statusText);
     }
+    // The server plans the printed layout and reports which questions were
+    // pulled forward so Compose can show the same order as the PDF.
+    let adjust = null;
+    const header = res.headers.get("X-Paper-Adjust");
+    if (header) {
+      try { adjust = JSON.parse(decodeURIComponent(header)); } catch (err) { adjust = null; }
+    }
     const blob = await res.blob();
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url; a.download = filename; a.click();
     URL.revokeObjectURL(url);
+    return adjust;
   },
 
   // ---- accounts ----

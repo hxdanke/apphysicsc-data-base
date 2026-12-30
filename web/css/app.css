@@ -185,6 +185,8 @@ textarea.input { resize: vertical; }
 .tag-fig { background: #e7f5ee; color: var(--ok); }
 .tag-review { background: #fdf3e3; color: var(--warn); }
 .tag-ans { background: var(--accent-soft); color: var(--accent); }
+.tag-moved { background: #fdf3e3; color: var(--warn); }
+.qcard.moved { border-left: 3px solid var(--warn); }
 .qcard-body {
   font-size: 13px; color: #46505f; display: -webkit-box; -webkit-line-clamp: 3;
   -webkit-box-orient: vertical; overflow: hidden;

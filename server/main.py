@@ -2,9 +2,11 @@
 
 from __future__ import annotations
 
+import json
 import os
 import sys
 from typing import Any, Optional
+from urllib.parse import quote
 
 from fastapi import Depends, FastAPI, File, HTTPException, Query, Request, UploadFile
 from fastapi.responses import FileResponse, JSONResponse, PlainTextResponse
@@ -652,9 +654,29 @@ def export_pdf(body: ExportBody, request: Request,
     if not qs:
         raise HTTPException(400, "no questions selected")
     course_id = courses_mod.get(body.course).id
-    tex = latex_mod.build_document(
-        qs, _paper_title(body), body.subtitle, body.show_answer, body.show_solution,
+    title = _paper_title(body)
+    # Plan the layout first: FRQs get their own pages and multiple-choice
+    # questions are ordered so pages are not left with a gap that a later
+    # question could fill.  The plan is sent back with the PDF so the compose
+    # list can show the same order.
+    plan = None
+    plan_res = latex_mod.plan_paper(
+        qs, title, body.subtitle, body.show_answer, body.show_solution,
         body.group_by_topic, body.instructions)
+    if not plan_res.get("ok"):
+        if plan_res.get("reason") in UNCHECKED_REASONS:
+            _record_activity(request, user, "export.failed", body.filename,
+                             "PDF engine not available")
+            return JSONResponse(
+                {"ok": False, "unavailable": True, "error": NO_ENGINE_NOTE,
+                 "log": _tail(plan_res.get("log", ""))}, status_code=501)
+        # The probe could not be built (e.g. a LaTeX error in a question); fall
+        # back to the plain document so the real compile reports the error.
+    else:
+        plan = plan_res["plan"]
+    tex = latex_mod.build_document(
+        qs, title, body.subtitle, body.show_answer, body.show_solution,
+        body.group_by_topic, body.instructions, page_plan=plan)
     res = latex_mod.compile_pdf(tex, jobname=body.filename)
     if engine_unchecked(res):
         # Exporting is the one place the tool really is needed, so say what is
@@ -679,10 +701,16 @@ def export_pdf(body: ExportBody, request: Request,
         paths=[os.path.relpath(out, ROOT).replace("\\", "/")])
     _record_activity(request, user, "export", body.filename,
                      f"Built PDF with {len(qs)} question(s)",
-                     {"count": len(qs), "title": _paper_title(body),
+                     {"count": len(qs), "title": title,
                       "course": course_id})
+    headers = {}
+    if plan is not None:
+        payload = {"order": plan["order_ids"], "moves": plan["moves"]}
+        # ASCII-only header value; the browser decodes it with decodeURIComponent.
+        headers["X-Paper-Adjust"] = quote(
+            json.dumps(payload, separators=(",", ":"), ensure_ascii=True))
     return FileResponse(out, filename=body.filename + ".pdf",
-                        media_type="application/pdf")
+                        media_type="application/pdf", headers=headers)
 
 
 @app.get("/api/engine")

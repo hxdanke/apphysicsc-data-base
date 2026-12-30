@@ -383,3 +383,21 @@
   - 题目列表内多段题干（AP1-U1-1.2-PQ3 的 I./II./III. 三行）基线差 **25.5pt**，段内 13.5–13.6pt。
   - 选项间 17.5pt 不变；答案/解析区块内部行距 13.5–13.6pt 不变。
   - 全库 1266 题编译 **0 错误**（无答案解析版 644 页，77s）；`pytest` 全部通过（320 passed）。
+
+## 第五部分：2026-12-30 组卷 PDF 分页规则
+
+### FRQ 单独成页 + MCQ 自动填空页 + 组卷页面同步
+
+- 用户规则：生成 PDF 时，FRQ 每题单独开新页；MCQ 组卷时若当前页剩余空间能塞下后面的某题，自动将该题提前至此，并在组卷页面同步该调整、告知用户；FRQ 不适用该规则。
+- 实现（`server/latex.py`）：
+  1. 将原 `build_document` 拆成 `ordered_questions` → `make_blocks` → `_BlockEmitter`；`emit_item` 支持 `keep`（`\samepage` 包裹，段落间补 `\nopagebreak[4]`，解决多段题干仍能断页的问题）。`_items_begin` 支持显式 `start=N`，不再依赖 enumitem `resume` 的组内局部状态。
+  2. 新增 `\qbpagebreak` 宏（`\par\ifdim\pagetotal>\z@\newpage\fi`，避免自然分页后再断出现空白页）；每个 FRQ 前后断页，FRQ 独立成页（可跨页）。
+  3. 新增 `plan_paper()`：先用探针编译（`_measure_blocks`，`\setbox` 逐块测量高度并写 `qbheights.txt`，同时读出 `\textheight` 与说明文字高度），再按 MCQ 连续段运行贪心分页 `_plan_run`：当前题放不下时从后续题中找第一道能放进剩余空间的 MCQ 提前（记录 move）；FRQ 固定不动、跨段不前瞻。
+  4. 可单页容纳的 MCQ 块标记 `samepage=True`（`PAGE_SAFETY=4pt`），超高块保持可断页避免溢出；`build_document(..., page_plan=...)` 按计划顺序输出。
+- 服务端（`server/main.py`）：`/api/export/pdf` 先 `plan_paper`，以 `page_plan` 构建文档；成功响应头 `X-Paper-Adjust`（URL 编码 JSON：`order` 全部题 id + `moves` 每题 `id/ids/before/from/to`）；无引擎仍走原 501 `no-engine` 分支。
+- 前端：
+  - `web/js/api.js` 的 `exportPdf` 解码 `X-Paper-Adjust` 并返回；
+  - `web/js/compose.js` 新增 `applyAdjustment()`：按 `order` 重排选择列表、给被前移的卡片加 `moved` 样式与 `moved up` 标签，状态栏显示告知文案（如 “To fill page space, N question(s) moved up: … Compose list updated.”）；无 move 但主题排序改变时也提示已同步打印顺序；
+  - `web/css/app.css`：`.qcard.moved` 左边框 + `.tag-moved`。
+- 测试：新增 `tests/test_paper_layout.py`（FRQ 断页、`_plan_run` 贪心/首页容量、`plan_paper` 重排与 moves/FRQ 不跨段/超高块、文档顺序、前后端契约）；`pytest` 共 **335 passed**；全库 1266 题编译 0 错误（704 页，FRQ 断页 158 处：150 道 FRQ + 首题无前置断页等）。
+- 端到端验证：临时库 3 题（长/中/短段）调用 `/api/export/pdf`：响应头含 `order=["AP1-Q1","AP1-Q3","AP1-Q2"]`、`moves=[Q3 before Q2]`；PDF 第 1 页为 Q1+提前的 Q3，第 2 页 Q2（整题不拆分）。

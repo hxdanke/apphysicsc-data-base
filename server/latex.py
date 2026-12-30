@@ -45,6 +45,10 @@ _HEAD = r"""\documentclass[11pt,a4paper]{article}
 % indentation (enumerate / frqpart) so it lands under \begin{center} figures.
 \makeatletter
 \newcommand{\cfig}[1]{\hspace*{-\@totalleftmargin}\makebox[\textwidth]{#1}}
+% Start a fresh page for a free-response question.  Material already on the
+% page makes `\newpage` act; an empty page (after a natural break) would only
+% produce a blank sheet, so it is left alone there.
+\newcommand{\qbpagebreak}{\par\ifdim\pagetotal>\z@\newpage\fi}
 \makeatother
 % A free-response level: the label takes a 1cm column and the prompt text is
 % indented by that column, so wrapped lines, further paragraphs and nested
@@ -223,14 +227,21 @@ ITEMS_BEGIN = (r"\begin{enumerate}[leftmargin=1cm,labelwidth=1cm,labelsep=0pt,"
                r"align=left,itemsep=8pt,parsep=" + PARAGRAPH_GAP + r",topsep=2pt]")
 
 
-def _items_begin(resume: bool = False) -> str:
+def _items_begin(resume: bool = False, start: int | None = None) -> str:
     """Open the question list.
 
     ``resume`` continues the counter after a figure that had to be typeset
     *outside* the list, so the numbering still runs 1, 2, 3, ... straight
-    through (see ``build_document``).
+    through (see ``build_document``).  ``start`` pins the first number
+    explicitly, which is what the page planner uses when a list is reopened
+    after a figure, a group heading or a page break.
     """
-    opts = "resume," if resume else ""
+    if start is not None:
+        opts = f"start={int(start)},"
+    elif resume:
+        opts = "resume,"
+    else:
+        opts = ""
     return (r"\begin{enumerate}[" + opts +
             r"leftmargin=1cm,labelwidth=1cm,labelsep=0pt,"
             r"align=left,itemsep=8pt,parsep=" + PARAGRAPH_GAP + r",topsep=2pt]")
@@ -1102,38 +1113,140 @@ def question_body(q: dict, show_answer: bool = False, show_solution: bool = Fals
     return "\n".join(lines)
 
 
-def build_document(questions: list, title: str = "AP Physics C: Mechanics Practice Set",
-                   subtitle: str = "", show_answer: bool = False, show_solution: bool = False,
-                   group_by_topic: bool = True, instructions: str = "") -> str:
-    out = [_preamble(title, subtitle, xe=_engine_is_xe())]
-    if instructions:
-        out.append(instructions + "\n")
+# --------------------------------------------------------------------------------------
+# paper layout: blocks, page planning
+#
+# A paper is a sequence of blocks: a single question or a bound group of
+# sub-questions that share one main stem.  Free-response questions are set
+# alone on their own page(s); multiple-choice blocks flow on and are kept
+# together (a stem and its figure are never split across a page boundary).
+#
+# When a page has room left over that the next multiple-choice question cannot
+# use, a later multiple-choice question that *does* fit is pulled up into that
+# gap.  Height measurement and the greedy packing live here; they are used by
+# the PDF export so the compose list can be synced with what was printed.
+# --------------------------------------------------------------------------------------
 
-    # grouping only fixes the order; with no printed headings the numbering has
-    # to run straight through from 1, so there is a single list either way
-    if group_by_topic:
-        groups: dict = {}
-        order: list = []
-        for q in questions:
-            key = (q.get("unit", 0), q.get("topic", ""), q.get("topic_title", ""))
-            if key not in groups:
-                groups[key] = []
-                order.append(key)
-            groups[key].append(q)
-        ordered: list = []
-        for key in sorted(order):
-            ordered.extend(sorted(groups[key], key=lambda x: x.get("number", 0)))
-    else:
-        ordered = list(questions)
+#: Vertical slack kept free at the foot of every page when packing, in TeX pt.
+#: The measured box heights match the real list spacing to a couple of points;
+#: this keeps a planned page from tipping over into an unintended break.
+PAGE_SAFETY = 4.0
 
-    list_open = False
-    opened_before = False
 
-    # A question whose stem opens with a figure gets that figure set on its own
-    # line *above* the item; the list is closed for the figure and resumed
-    # afterwards, so the number stays on the first line of the stem.
-    def emit_item(q: dict) -> None:
-        nonlocal list_open, opened_before
+def is_frq_question(q: dict) -> bool:
+    """True for a free-response question (parts present, or flagged as frq)."""
+    return bool(q.get("frq_parts")) or q.get("qtype") == "frq"
+
+
+def ordered_questions(questions: list, group_by_topic: bool = True) -> list:
+    """Order questions the way the paper prints them.
+
+    Grouping only fixes the order; with no printed headings the numbering has to
+    run straight through from 1, so there is a single list either way.
+    """
+    if not group_by_topic:
+        return list(questions)
+    groups: dict = {}
+    order: list = []
+    for q in questions:
+        key = (q.get("unit", 0), q.get("topic", ""), q.get("topic_title", ""))
+        if key not in groups:
+            groups[key] = []
+            order.append(key)
+        groups[key].append(q)
+    ordered: list = []
+    for key in sorted(order):
+        ordered.extend(sorted(groups[key], key=lambda x: x.get("number", 0)))
+    return ordered
+
+
+def make_blocks(ordered: list) -> list:
+    """Group the ordered questions into top-level blocks.
+
+    A bound group is one block: its shared heading/stem is printed once and its
+    selected members follow, in source order.  A lone selected member is a
+    single block whose stems are merged (no heading).
+    """
+    blocks: list = []
+    seen: set = set()
+    for q in ordered:
+        group_id = (q.get("group_id") or "").strip()
+        if group_id:
+            if group_id in seen:
+                continue
+            seen.add(group_id)
+            members = [m for m in ordered
+                       if (m.get("group_id") or "").strip() == group_id]
+            members.sort(key=lambda x: x.get("number", 0))
+            if len(members) == 1:
+                blocks.append({"kind": "single", "merged": True, "lead": members[0],
+                               "members": [members[0]],
+                               "frq": is_frq_question(members[0]),
+                               "samepage": False})
+            else:
+                blocks.append({"kind": "group", "merged": False, "lead": q,
+                               "members": members,
+                               "frq": any(is_frq_question(m) for m in members),
+                               "samepage": False})
+        else:
+            blocks.append({"kind": "single", "merged": False, "lead": q,
+                           "members": [q], "frq": is_frq_question(q),
+                           "samepage": False})
+    return blocks
+
+
+class _BlockEmitter:
+    """Typesets blocks into ``out`` (document body lines).
+
+    ``start_number`` pins the first item number; every reopened list is given
+    an explicit ``start=`` so numbering survives page breaks, leading figures
+    and group headings without relying on enumitem's ``resume`` (whose state is
+    local to a group).
+    """
+
+    def __init__(self, out: list, show_answer: bool = False,
+                 show_solution: bool = False, start_number: int = 1):
+        self.out = out
+        self.show_answer = show_answer
+        self.show_solution = show_solution
+        self.list_open = False
+        self.next_number = start_number
+
+    # -- low level list handling -------------------------------------------------
+    def close_list(self) -> None:
+        if self.list_open:
+            self.out.append("\\end{enumerate}\n")
+            self.list_open = False
+
+    def open_list(self) -> None:
+        self.out.append(_items_begin(start=self.next_number) + "\n")
+        self.list_open = True
+
+    def page_break(self) -> None:
+        self.close_list()
+        self.out.append("\\qbpagebreak\n")
+
+    def close(self) -> None:
+        self.close_list()
+
+    # -- pieces ------------------------------------------------------------------
+    @staticmethod
+    def _unbreakable(body: str) -> str:
+        """Forbid page breaks between the paragraphs of an unbreakable item.
+
+        ``\\samepage`` only raises the interline penalties inside a paragraph;
+        the glue between two paragraphs is still a legal break point, so a
+        multi-paragraph stem could split there.  An explicit ``\\nopagebreak``
+        after every paragraph break closes that gap.
+        """
+        return body.rstrip().replace("\n\n", "\n\n\\nopagebreak[4]\n")
+
+    def emit_item(self, q: dict, keep: bool = False) -> None:
+        """Emit one numbered item.
+
+        ``keep`` keeps the item (and a leading figure/table when there is one)
+        on one page.
+        """
         stem = q.get("stem") or ""
         m = RE_LEADING_IMG.match(stem)
         # A stem table printed before the text opens the question the same way a
@@ -1141,79 +1254,329 @@ def build_document(questions: list, title: str = "AP Physics C: Mechanics Practi
         # still sits on the first line of the text.
         spec = q.get("stem_table") or {}
         table_first = bool(stem) and spec.get("position") == "before"
-        if m or table_first:
-            if list_open:
-                out.append("\\end{enumerate}\n")
-                list_open = False
+        leading = bool(m or table_first)
+        if leading:
+            self.close_list()
+            if keep:
+                self.out.append("{\\samepage\n")
             # Both sit centred on the text measure, as the book sets them; the
             # number still opens the first line of the text below.
             if m:
-                out.append("\\begin{center}" + m.group(1).strip() + "\\end{center}\n")
+                self.out.append("\\begin{center}" + m.group(1).strip() + "\\end{center}\n")
             if table_first:
-                out.append(stem_table_latex(spec) + "\n")
+                self.out.append(stem_table_latex(spec) + "\n")
             q2 = dict(q)
             q2["stem"] = stem[m.end():] if m else stem
-            body = question_body(q2, show_answer, show_solution)
+            body = question_body(q2, self.show_answer, self.show_solution)
+            if keep:
+                body = self._unbreakable(body)
         else:
-            body = question_body(q, show_answer, show_solution)
-        if not list_open:
-            out.append(_items_begin(resume=opened_before) + "\n")
-            list_open = True
-            opened_before = True
-        out.append("  \\item " + body.replace("\n", "\n  "))
+            body = question_body(q, self.show_answer, self.show_solution)
+            if keep:
+                body = self._unbreakable(body)
+        if not self.list_open:
+            self.open_list()
+        if keep and not leading:
+            self.out.append("  \\item {\\samepage\n" + body + "\n\\par}\n")
+        else:
+            self.out.append("  \\item " + body.replace("\n", "\n  "))
+        self.next_number += 1
+        if keep and leading:
+            # The unbreakable group wraps the figure and the list that holds
+            # the item, so it has to end together with that list.
+            self.close_list()
+            self.out.append("}\n")
 
-    # A bound question group shares one main stem (and its figures or table).
-    # The heading and the main stem are set once, above the sub-questions; each
-    # sub-question is then numbered on its own, so selecting both members never
-    # prints the shared material twice.
-    def emit_group_header(lead: dict) -> None:
-        nonlocal list_open
-        if list_open:
-            out.append("\\end{enumerate}\n")
-            list_open = False
-        out.append("\\textbf{" + tex_safe(group_title(lead)) + "}\\par\\vspace{4pt}\n")
+    def emit_group_header(self, lead: dict) -> None:
+        """Heading and shared main stem of a bound group (printed once)."""
+        self.close_list()
+        self.out.append("\\textbf{" + tex_safe(group_title(lead)) + "}\\par\\vspace{4pt}\n")
         stem = (lead.get("group_stem") or "").strip()
         spec = lead.get("group_stem_table") or {}
         if stem:
             m = RE_LEADING_IMG.match(stem)
             if m:
-                out.append("\\begin{center}" + m.group(1).strip() + "\\end{center}\n")
+                self.out.append("\\begin{center}" + m.group(1).strip() + "\\end{center}\n")
                 stem = stem[m.end():]
             if spec.get("position") == "before":
-                out.append(stem_table_latex(spec) + "\n")
-            out.append(tex_safe(stem) + "\n\n")
+                self.out.append(stem_table_latex(spec) + "\n")
+            self.out.append(tex_safe(stem) + "\n\n")
             if spec.get("position") == "after":
-                out.append(stem_table_latex(spec) + "\n")
+                self.out.append(stem_table_latex(spec) + "\n")
         elif spec:
-            out.append(stem_table_latex(spec) + "\n")
+            self.out.append(stem_table_latex(spec) + "\n")
 
-    rendered_groups: set = set()
-    for q in ordered:
-        group_id = (q.get("group_id") or "").strip()
-        if group_id:
-            if group_id in rendered_groups:
-                continue
-            rendered_groups.add(group_id)
-            # Collect every selected member so the group stays together and the
-            # sub-questions keep their source order even after a manual reorder.
-            members = [m for m in ordered
-                       if (m.get("group_id") or "").strip() == group_id]
-            members.sort(key=lambda x: x.get("number", 0))
-            if len(members) == 1:
-                # Sole member on the page: no heading, but the shared main stem
-                # still prints, joined to the sub-question without a break.
-                emit_item(merge_group_member(members[0]))
-            else:
-                emit_group_header(q)
-                for member in members:
-                    emit_item(member)
-            continue
-        emit_item(q)
-    if list_open:
-        out.append("\\end{enumerate}\n")
+    def emit_block(self, block: dict) -> None:
+        keep = bool(block.get("samepage"))
+        if block.get("kind") == "group":
+            self.emit_group_header(block["lead"])
+            for member in block["members"]:
+                self.emit_item(member, keep=keep)
+            return
+        q = merge_group_member(block["lead"]) if block.get("merged") else block["lead"]
+        self.emit_item(q, keep=keep)
+
+
+def _block_fragment(block: dict, show_answer: bool = False,
+                    show_solution: bool = False) -> str:
+    """Standalone LaTeX for one block, used to measure its height."""
+    lines: list = []
+    emitter = _BlockEmitter(lines, show_answer, show_solution)
+    emitter.emit_block(block)
+    emitter.close()
+    return center_loose_figures("\n".join(lines))
+
+
+def build_document(questions: list, title: str = "AP Physics C: Mechanics Practice Set",
+                   subtitle: str = "", show_answer: bool = False, show_solution: bool = False,
+                   group_by_topic: bool = True, instructions: str = "",
+                   page_plan: dict | None = None) -> str:
+    out = [_preamble(title, subtitle, xe=_engine_is_xe())]
+    if instructions:
+        out.append(instructions + "\n")
+
+    if page_plan is not None:
+        blocks = page_plan["blocks"]
+    else:
+        blocks = make_blocks(ordered_questions(questions, group_by_topic))
+
+    emitter = _BlockEmitter(out, show_answer, show_solution)
+    previous = None
+    for block in blocks:
+        # A free-response question starts a new page and, being alone on its
+        # page(s), is followed by one as well.
+        if previous is not None and (previous.get("frq") or block.get("frq")):
+            emitter.page_break()
+        emitter.emit_block(block)
+        previous = block
+    emitter.close()
 
     out.append(POSTAMBLE)
     return center_loose_figures("\n".join(out))
+
+
+def _measure_blocks(blocks: list, show_answer: bool, show_solution: bool,
+                    instructions: str) -> dict:
+    """Compile a probe document that reports each MCQ block's height in pt.
+
+    Returns ``{"ok": bool, "reason": str, "log": str, "textheight": float,
+    "instr": float, "heights": {block_index: float}}``.  A block that cannot be
+    measured simply stays out of ``heights`` and is treated as unsplittable
+    only when it is known to fit.
+    """
+    lines = [_preamble("measure", "", xe=_engine_is_xe())]
+    lines.append("\\newwrite\\qbout\n\\immediate\\openout\\qbout=qbheights.txt\n")
+    lines.append("\\immediate\\write\\qbout{DIMS \\the\\textheight}\n")
+    if instructions and instructions.strip():
+        lines.append("\\setbox0=\\vbox{\\hsize=\\textwidth " + instructions + "\n\\par}\n")
+        lines.append("\\immediate\\write\\qbout{INSTR \\the\\dimexpr\\ht0+\\dp0\\relax}\n")
+    for i, block in enumerate(blocks):
+        if block.get("frq"):
+            continue
+        frag = _block_fragment(block, show_answer, show_solution)
+        lines.append("\\setbox0=\\vbox{\\hsize=\\textwidth " + frag + "\n\\par}\n")
+        lines.append("\\immediate\\write\\qbout{H " + str(i) +
+                     " \\the\\dimexpr\\ht0+\\dp0\\relax}\n")
+    lines.append("\\immediate\\closeout\\qbout\n")
+    lines.append("x\n" + POSTAMBLE)
+    tmp = tempfile.mkdtemp(prefix="qbmeasure-")
+    res = compile_pdf("\n".join(lines), workdir=tmp, jobname="measure")
+    out = {"ok": True, "reason": "ok", "log": res.get("log", ""),
+           "textheight": None, "instr": 0.0, "heights": {}}
+    if not res.get("ok"):
+        out.update(ok=False, reason=res.get("reason", "compile"))
+        return out
+    path = os.path.join(tmp, "qbheights.txt")
+    if not os.path.exists(path):
+        out.update(ok=False, reason="no-measurements")
+        return out
+
+    def _pt(token: str) -> float:
+        return float(token[:-2] if token.endswith("pt") else token)
+
+    with open(path, encoding="utf-8", errors="replace") as fh:
+        for line in fh:
+            parts = line.split()
+            if not parts:
+                continue
+            try:
+                if parts[0] == "DIMS":
+                    out["textheight"] = _pt(parts[1])
+                elif parts[0] == "INSTR":
+                    out["instr"] = _pt(parts[1])
+                elif parts[0] == "H":
+                    out["heights"][int(parts[1])] = _pt(parts[2])
+            except (ValueError, IndexError):
+                continue
+    if not out["textheight"]:
+        out.update(ok=False, reason="no-measurements")
+    return out
+
+
+def _plan_run(run: list, heights: dict, capacity: float, first_capacity: float):
+    """Greedy page filling for one contiguous run of MCQ block indices.
+
+    Whenever the next block does not fit in the remaining space of the current
+    page, the first later block in the run that *does* fit is pulled forward
+    into that gap (and recorded as a move).  FRQs never occur in a run.
+
+    Returns ``(ordered_block_indices, moves)`` where each move is
+    ``{"block": moved_index, "before": blocker_index}``.
+    """
+    remaining = list(run)
+    ordered: list = []
+    moves: list = []
+    cap = first_capacity
+    used = 0.0
+    page_started = False
+    while remaining:
+        b = remaining[0]
+        hb = heights.get(b, float("inf"))
+        if not page_started:
+            if hb <= cap:
+                ordered.append(b)
+                remaining.pop(0)
+                used = hb
+                page_started = True
+                continue
+            if cap < capacity:
+                # The first page has instructions on it; start a clean page
+                # rather than squeezing a block that does not fit below them.
+                cap = capacity
+                continue
+            # A block taller than a whole page: print it on its own page and
+            # let TeX break it naturally.
+            ordered.append(b)
+            remaining.pop(0)
+            cap = capacity
+            used = 0.0
+            page_started = False
+            continue
+        if used + hb <= cap:
+            ordered.append(b)
+            remaining.pop(0)
+            used += hb
+            continue
+        slack = cap - used
+        fit_at = None
+        for j in range(1, len(remaining)):
+            if heights.get(remaining[j], float("inf")) <= slack:
+                fit_at = j
+                break
+        if fit_at is not None:
+            moved = remaining.pop(fit_at)
+            ordered.append(moved)
+            used += heights.get(moved, 0.0)
+            moves.append({"block": moved, "before": b})
+            continue
+        # No later block fits either: close this page.
+        cap = capacity
+        used = 0.0
+        page_started = False
+    return ordered, moves
+
+
+def plan_paper(questions: list, title: str = "", subtitle: str = "",
+               show_answer: bool = False, show_solution: bool = False,
+               group_by_topic: bool = True, instructions: str = "") -> dict:
+    """Measure the blocks and decide the printed order for PDF export.
+
+    Returns ``{"ok": True, "plan": {...}}`` or ``{"ok": False, "reason": ...,
+    "log": ...}`` with ``plan = {"blocks": [...], "order_ids": [...],
+    "moves": [...]}``.  ``blocks`` is the reordered list (each block carries
+    ``samepage`` when it fits on a page and can be kept unbreakable);
+    ``order_ids`` is every question id in printed order; ``moves`` lists the
+    multiple-choice blocks pulled forward, each with the block they jumped
+    ahead of.
+    """
+    ordered = ordered_questions(questions, group_by_topic)
+    blocks = make_blocks(ordered)
+    if not blocks:
+        return {"ok": True, "plan": {"blocks": [], "order_ids": [], "moves": []}}
+    meas = _measure_blocks(blocks, show_answer, show_solution, instructions)
+    if not meas["ok"]:
+        return {"ok": False, "reason": meas.get("reason", "compile"),
+                "log": meas.get("log", "")}
+    heights = meas["heights"]
+    capacity = float(meas["textheight"])
+    # First page also carries the optional instructions block.
+    first_capacity = capacity - float(meas.get("instr") or 0.0)
+    if first_capacity < capacity * 0.25:
+        first_capacity = capacity * 0.25
+
+    # Split the block sequence into FRQ blocks (fixed in place, each on its own
+    # page) and the MCQ runs between them.
+    final_indices: list = []
+    moves: list = []
+    i = 0
+    first_run = True
+    while i < len(blocks):
+        if blocks[i].get("frq"):
+            final_indices.append(i)
+            i += 1
+            first_run = True  # whatever follows starts on a fresh page
+            continue
+        run: list = []
+        while i < len(blocks) and not blocks[i].get("frq"):
+            run.append(i)
+            i += 1
+        starts_document = first_run and not final_indices
+        page1 = first_capacity if starts_document else capacity
+        run_order, run_moves = _plan_run(run, heights, capacity, page1)
+        final_indices.extend(run_order)
+        moves.extend(run_moves)
+        first_run = False
+
+    # A block that fits on a page can be kept whole; one taller than a page is
+    # left breakable so its content flows instead of overflowing.
+    for idx in final_indices:
+        block = blocks[idx]
+        h = heights.get(idx)
+        block["samepage"] = bool(not block.get("frq") and h is not None
+                                 and h <= capacity - PAGE_SAFETY)
+
+    final_blocks = [blocks[idx] for idx in final_indices]
+    block_rank = {idx: pos + 1 for pos, idx in enumerate(final_indices)}
+
+    def block_ids(block: dict) -> list:
+        if block.get("kind") == "group":
+            return [m.get("id", "") for m in block["members"]]
+        return [block["lead"].get("id", "")]
+
+    def primary_id(block: dict) -> str:
+        ids = block_ids(block)
+        return ids[0] if ids else ""
+
+    order_ids: list = []
+    for block in final_blocks:
+        order_ids.extend(block_ids(block))
+
+    move_payload = []
+    for mv in moves:
+        moved_block = blocks[mv["block"]]
+        move_payload.append({
+            "id": primary_id(moved_block),
+            "ids": block_ids(moved_block),
+            "before": primary_id(blocks[mv["before"]]),
+            "before_ids": block_ids(blocks[mv["before"]]),
+            "from": block_rank.get(mv["block"]),  # filled below with original rank
+            "to": block_rank.get(mv["block"]),
+        })
+    # Report positions relative to the pre-adjustment printed order.
+    original_rank = {}
+    rank = 0
+    for idx, block in enumerate(blocks):
+        rank += 1
+        original_rank[idx] = rank
+    for mv, payload in zip(moves, move_payload):
+        payload["from"] = original_rank.get(mv["block"], 0)
+        payload["to"] = block_rank.get(mv["block"], 0)
+
+    return {"ok": True, "plan": {
+        "blocks": final_blocks,
+        "order_ids": order_ids,
+        "moves": move_payload,
+    }}
 
 
 def question_tex(q: dict, show_answer: bool = True, show_solution: bool = True) -> str:

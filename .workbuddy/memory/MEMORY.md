@@ -19,4 +19,11 @@
   stays at the class default (13.5–13.6pt).
 - Figures centred through the `\cfig` macro; FRQ secondary labels are bare letters that
   render as `(a)`.
+- Paper rules (`server/latex.py`): FRQs get their own page(s) (`\qbpagebreak` before and
+  after); MCQ blocks are kept unbreakable (`\samepage` + `\nopagebreak` after blank
+  lines) and, on PDF export, `plan_paper()` measures block heights in a probe compile
+  and pulls a later fitting MCQ forward into a page gap (`_plan_run`). The plan
+  (reordered ids + moves) travels back in the `X-Paper-Adjust` response header;
+  `compose.js` syncs the basket order and flags moved cards (`moved up`). FRQs are
+  never moved and moves never cross an FRQ.
 - Verification before committing: `pytest` and, when LaTeX touched, a full-bank compile.

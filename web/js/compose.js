@@ -2,6 +2,7 @@ import { api } from "./api.js";
 import { renderLatex, plainPreview, groupHeaderHtml, frqPartsHtml, mergedStemHtml } from "./render.js";
 
 const selection = [];   // ordered list of question objects
+let movedIds = new Set();   // questions the last PDF layout pulled forward
 
 let els = {};
 
@@ -21,7 +22,7 @@ export function init(ctx) {
 
   document.getElementById("c-tex").onclick = () => download(false);
   document.getElementById("c-pdf").onclick = () => download(true);
-  document.getElementById("c-clear").onclick = () => { selection.length = 0; render(); };
+  document.getElementById("c-clear").onclick = () => { selection.length = 0; movedIds.clear(); render(); };
   document.getElementById("c-addtopic").onclick = addCurrentTopic;
 
   render();
@@ -30,6 +31,7 @@ export function init(ctx) {
 export function add(q) {
   if (selection.some(x => x.id === q.id)) return false;
   selection.push(q);
+  movedIds.clear();
   render();
   return true;
 }
@@ -78,6 +80,7 @@ export function applyOptions(opts = {}) {
 /** Empty the basket -- used when the teacher switches to another course. */
 export function reset() {
   selection.length = 0;
+  movedIds.clear();
   if (els.list) render();
 }
 
@@ -93,7 +96,44 @@ export function hasSelection() {
 export function setSelection(questions) {
   selection.length = 0;
   for (const q of questions || []) if (q) selection.push(q);
+  movedIds.clear();
   render();
+}
+
+/**
+ * Apply the layout plan returned with the PDF: reorder the basket to the
+ * printed order, flag the questions that moved up, and describe the change so
+ * the teacher knows why the list changed.
+ */
+function applyAdjustment(adjust) {
+  if (!adjust) return "PDF downloaded.";
+  const beforeIds = selection.map(q => q.id).join("|");
+  const moves = Array.isArray(adjust.moves) ? adjust.moves : [];
+  movedIds = new Set();
+  if (Array.isArray(adjust.order) && adjust.order.length) {
+    const byId = new Map(selection.map(q => [q.id, q]));
+    const ordered = [];
+    for (const id of adjust.order) {
+      if (byId.has(id)) { ordered.push(byId.get(id)); byId.delete(id); }
+    }
+    for (const q of byId.values()) ordered.push(q);
+    selection.length = 0;
+    for (const q of ordered) selection.push(q);
+  }
+  for (const m of moves) {
+    const ids = (m.ids && m.ids.length) ? m.ids : [m.id];
+    for (const id of ids) if (id) movedIds.add(id);
+  }
+  render();
+  if (moves.length) {
+    const shown = moves.slice(0, 3).map(m => `${m.id} moved before ${m.before}`);
+    const more = moves.length > 3 ? ` and ${moves.length - 3} more` : "";
+    return `PDF downloaded. To fill page space, ${moves.length} question(s) moved up: ${shown.join("; ")}${more}. Compose list updated.`;
+  }
+  if (selection.map(q => q.id).join("|") !== beforeIds) {
+    return "PDF downloaded. Compose list synced to the printed order.";
+  }
+  return "PDF downloaded.";
 }
 
 async function download(asPdf) {
@@ -102,8 +142,8 @@ async function download(asPdf) {
   setStatus(asPdf ? "Compiling — this can take a minute…" : "Building LaTeX…");
   try {
     if (asPdf) {
-      await api.exportPdf(opts, opts.filename + ".pdf");
-      setStatus("PDF downloaded.");
+      const adjust = await api.exportPdf(opts, opts.filename + ".pdf");
+      setStatus(applyAdjustment(adjust));
     } else {
       const res = await api.exportTex(opts);
       const blob = new Blob([res.tex], { type: "application/x-tex" });
@@ -127,19 +167,22 @@ function render() {
   els.count.textContent = selection.length;
   els.list.innerHTML = "";
   selection.forEach((q, i) => {
+    const moved = movedIds.has(q.id);
     const card = document.createElement("div");
-    card.className = "qcard" + (selection.__current === q.id ? " active" : "");
+    card.className = "qcard" + (selection.__current === q.id ? " active" : "")
+      + (moved ? " moved" : "");
     card.draggable = true;
     card.innerHTML =
       `<button class="qcard-remove" title="remove">×</button>
        <div class="qcard-top">
          <span class="qcard-id">${i + 1}. ${q.id}</span>
-         <span class="qcard-tags"><span class="tag">${q.topic || ""}</span></span>
+         <span class="qcard-tags">${moved ? '<span class="tag tag-moved">moved up</span>' : ""}<span class="tag">${q.topic || ""}</span></span>
        </div>
        <div class="qcard-body">${plainPreview(q, 120).replace(/</g, "&lt;")}</div>`;
     card.querySelector(".qcard-remove").onclick = (e) => {
       e.stopPropagation();
       selection.splice(i, 1);
+      movedIds.clear();
       render();
     };
     card.onclick = () => { selection.__current = q.id; render(); preview(q); };
@@ -149,8 +192,9 @@ function render() {
       e.preventDefault();
       const from = parseInt(e.dataTransfer.getData("text/plain"), 10);
       if (isNaN(from) || from === i) return;
-      const [moved] = selection.splice(from, 1);
-      selection.splice(i, 0, moved);
+      const [movedItem] = selection.splice(from, 1);
+      selection.splice(i, 0, movedItem);
+      movedIds.clear();
       render();
     };
     els.list.appendChild(card);
