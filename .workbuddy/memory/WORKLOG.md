@@ -355,3 +355,21 @@
   3. skills 文档 `references/frq-import.md` §4、`references/payload-schema.md`、`SKILL.md`：明确字母二级编号一律存裸字母 `a`（渲染 `(a)`）、不用 `a.`；子项 `a i`；正文引用 `Part (a).` / `Part (a)(i).`；保留 `Part A` / `1.` 等其它方案。
 - 验证：全库 1266 题 `a.` label 0、脏 `Part` 引用 0；前后端 `_frq_part_kind`/`frqPartKind` 对 10 种 label 输出完全一致；`pytest` **320 passed**；全库真编译 0 错误；抽查 AP1-U1-1.0-PQ1、AP1-U3-3.0-PQ20 的 PDF，`(a)`–`(e)`、`i.`/`ii.`、`(a)(i)`、`Part (a).` 全部正确、无 `a.` 残留。
 - 一并提交会话开始前遗留的合法改动：`AP1-U2-2.0-PQ1` stem 纯量 `$C$`→`C`（含 stem_blocks 清空）与 `data/media/ap1_u1_10_pq5.png` 裁图及其侧车。
+
+## 第四部分：2026-12-30 记录
+
+### 调整 PDF 段落间距（段距加大、段内行距不变）
+
+- 用户反馈：输出的 PDF 排版需要调整——相邻段落之间增加一点空间，但同一段内行与行之间保持当前间距。
+- 诊断：原先 `\setlength{\parskip}{0pt}`，问题列表与 `frqpart` 列表的 `parsep` 也都是 `0pt`，段与段之间仅有基线间距（约 13.6pt），与段内行距完全相同；段落边界只靠换行勉强区分。
+- 修改（仅 `server/latex.py`）：
+  1. 新增 `PARAGRAPH_GAP = "6pt"`，preamble 的 `\parskip` 与 `frqpart` 的 `\parsep` 都用 `@@PARAGRAPH_GAP@@` 占位符（`_preamble` 里替换）。
+  2. 问题列表 `ITEMS_BEGIN` 与 `_items_begin` 的 `parsep` 从 `0pt` 改为 `PARAGRAPH_GAP`；`ITEMS_CHOICE_GRID` 保持 `parsep=0pt`（选项与图之间不动）。
+  3. 未改 `\baselineskip` / 行距设置；选项列表的 `itemsep`、题目间的 `itemsep=8pt` 等均保持原样。
+- 验证：样例 PDF 实测相邻段基线差由 13.6pt → 19.5pt（+6pt），段内换行仍为 13.5–13.6pt；选项间距未变（17.5pt）；答案→解析间距由 29.4pt → 35.4pt（+6pt）。全库 1266 题编译 0 错误（798 → 867 页，增量来自段距），`pytest` **320 passed**。
+
+### 确认日志纳管 + 默认提交约定
+
+- 确认 `.workbuddy/memory/WORKLOG.md` 与 `.workbuddy/skills/ap-scoring-guide-import/` 全部已在 git 索引中（`git ls-files` 可查）；`.gitignore` 为 `.workbuddy/*` + 放行 `memory/`、`skills/`。
+- 用户约定：**此后默认只要有改动（工作日志或项目任意文件），即提交本地 git**（只 commit，不 push，除非明确要求）。已写入 `.workbuddy/memory/MEMORY.md` 与用户级记忆。
+- 本次一并提交：段落间距改动（`server/latex.py`）、`WORKLOG.md`、`data/media/` 中 `ap1_u1_10_pq*` 的裁图及其侧车、新增 `MEMORY.md`。

@@ -1,0 +1,21 @@
+# Project memory — AP Physics question bank
+
+## Git workflow (user-confirmed 2026-12-30)
+
+- `.workbuddy/memory/` and `.workbuddy/skills/` are tracked in git (`.gitignore` uses
+  `.workbuddy/*` plus `!.workbuddy/memory/` and `!.workbuddy/skills/`). Do not
+  ignore the whole `.workbuddy` directory again.
+- Standing instruction from the user: **by default, as soon as there is any change —
+  the work log included — commit it to the local git repository** (commit only, no
+  push unless asked). One commit per finished piece of work, factual message.
+- Work log lives in a single file: `.workbuddy/memory/WORKLOG.md` (append-only,
+  never split into several documents).
+
+## Layout / conventions
+
+- Bank: `data/banks/ap1/bank.json` (indent=1); imports `data/imports/*.json` (indent=2).
+- PDF: `server/latex.py` (Tectonic). `PARAGRAPH_GAP = "6pt"` = gap between paragraphs;
+  line spacing inside a paragraph stays at the class default.
+- Figures centred through the `\cfig` macro; FRQ secondary labels are bare letters that
+  render as `(a)`.
+- Verification before committing: `pytest` and, when LaTeX touched, a full-bank compile.

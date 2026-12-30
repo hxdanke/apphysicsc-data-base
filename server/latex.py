@@ -34,7 +34,9 @@ _HEAD = r"""\documentclass[11pt,a4paper]{article}
 @@FONTS@@\graphicspath{{@@DATA@@/}{@@MEDIA@@/}}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{0pt}
+% Space between adjacent paragraphs; line spacing inside a paragraph is left at
+% the class default, so only paragraph breaks get extra breathing room.
+\setlength{\parskip}{@@PARAGRAPH_GAP@@}
 % math pulled from the PDF carries literal spaces; keep them visible
 \AtBeginDocument{\setlength{\mathsurround}{0pt}}
 \thinmuskip=4mu \medmuskip=5mu plus 2mu minus 2mu \thickmuskip=7mu plus 3mu
@@ -52,7 +54,7 @@ _HEAD = r"""\documentclass[11pt,a4paper]{article}
   \setlength{\labelwidth}{1cm}%
   \setlength{\labelsep}{0pt}%
   \setlength{\listparindent}{0pt}%
-  \setlength{\parsep}{0pt}%
+  \setlength{\parsep}{@@PARAGRAPH_GAP@@}%
   \setlength{\topsep}{0pt}%
   \setlength{\partopsep}{0pt}%
   \renewcommand{\makelabel}[1]{\makebox[1cm][l]{##1}}%
@@ -92,7 +94,8 @@ def _preamble(title: str = "", subtitle: str = "", xe: bool = True) -> str:
     return (_HEAD
             .replace("@@FONTS@@", _FONTS_XE if xe else _FONTS_PDF)
             .replace("@@DATA@@", DATA_DIR.replace("\\", "/"))
-            .replace("@@MEDIA@@", MEDIA_DIR.replace("\\", "/")))
+            .replace("@@MEDIA@@", MEDIA_DIR.replace("\\", "/"))
+            .replace("@@PARAGRAPH_GAP@@", PARAGRAPH_GAP))
 
 # --------------------------------------------------------------------------------------
 # TeX command vocabulary
@@ -209,10 +212,15 @@ def center_loose_figures(tex: str) -> str:
 # choices that fit on one line are set inline, just like in the printed book
 INLINE_CHOICE_MAX = 34
 
+#: Vertical space between adjacent paragraphs (both at top level and inside the
+#: question / part lists).  Line spacing *within* a paragraph is the class
+#: default and is deliberately left untouched.
+PARAGRAPH_GAP = "6pt"
+
 # question list: the number occupies a 1cm column flush with the left margin,
 # so the stem starts 1cm in and every wrapped line lines up under it.
 ITEMS_BEGIN = (r"\begin{enumerate}[leftmargin=1cm,labelwidth=1cm,labelsep=0pt,"
-               r"align=left,itemsep=8pt,parsep=0pt,topsep=2pt]")
+               r"align=left,itemsep=8pt,parsep=" + PARAGRAPH_GAP + r",topsep=2pt]")
 
 
 def _items_begin(resume: bool = False) -> str:
@@ -225,7 +233,7 @@ def _items_begin(resume: bool = False) -> str:
     opts = "resume," if resume else ""
     return (r"\begin{enumerate}[" + opts +
             r"leftmargin=1cm,labelwidth=1cm,labelsep=0pt,"
-            r"align=left,itemsep=8pt,parsep=0pt,topsep=2pt]")
+            r"align=left,itemsep=8pt,parsep=" + PARAGRAPH_GAP + r",topsep=2pt]")
 
 
 # A figure printed *above* a question opens its stem.  The image has to be set
