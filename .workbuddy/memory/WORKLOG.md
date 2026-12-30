@@ -399,5 +399,5 @@
   - `web/js/api.js` 的 `exportPdf` 解码 `X-Paper-Adjust` 并返回；
   - `web/js/compose.js` 新增 `applyAdjustment()`：按 `order` 重排选择列表、给被前移的卡片加 `moved` 样式与 `moved up` 标签，状态栏显示告知文案（如 “To fill page space, N question(s) moved up: … Compose list updated.”）；无 move 但主题排序改变时也提示已同步打印顺序；
   - `web/css/app.css`：`.qcard.moved` 左边框 + `.tag-moved`。
-- 测试：新增 `tests/test_paper_layout.py`（FRQ 断页、`_plan_run` 贪心/首页容量、`plan_paper` 重排与 moves/FRQ 不跨段/超高块、文档顺序、前后端契约）；`pytest` 共 **335 passed**；全库 1266 题编译 0 错误（704 页，FRQ 断页 158 处：150 道 FRQ + 首题无前置断页等）。
+- 测试：新增 `tests/test_paper_layout.py`（FRQ 断页、`_plan_run` 贪心/首页容量、`plan_paper` 重排与 moves/FRQ 不跨段/超高块、文档顺序、前后端契约）；`pytest` 共 **332 passed**；全库 1266 题编译 0 错误（704 页，FRQ 断页 158 处：150 道 FRQ + 首题无前置断页等）。
 - 端到端验证：临时库 3 题（长/中/短段）调用 `/api/export/pdf`：响应头含 `order=["AP1-Q1","AP1-Q3","AP1-Q2"]`、`moves=[Q3 before Q2]`；PDF 第 1 页为 Q1+提前的 Q3，第 2 页 Q2（整题不拆分）。
