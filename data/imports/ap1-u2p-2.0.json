@@ -13,12 +13,12 @@
       "number": 1,
       "page": 1,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u2_20_pq1.png}\n\nA coin $C$ of mass 0.0050 kg is placed on a horizontal disk at a distance of 0.14 m from the center, as shown above. The disk rotates at a constant rate in a counterclockwise direction as seen from above. The coin does not slip, and the time it takes for the coin to make a complete revolution is 1.5 s.",
+      "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_20_pq1.png}\n\nA coin $C$ of mass 0.0050 kg is placed on a horizontal disk at a distance of 0.14 m from the center, as shown above. The disk rotates at a constant rate in a counterclockwise direction as seen from above. The coin does not slip, and the time it takes for the coin to make a complete revolution is 1.5 s.",
       "images": [
         {
           "file": "ap1_u2_20_pq1.png",
           "rel": "media/ap1_u2_20_pq1.png",
-          "width": 0.4
+          "width": 0.3
         },
         {
           "file": "ap1_u2_20_pq1b.png",
@@ -490,12 +490,12 @@
       "number": 8,
       "page": 38,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u2_20_pq8.png}\n\nA toy consists of two identical solid spheres connected by a string with negligible mass. The toy is thrown at an angle above the horizontal (not straight up) such that the string remains taut and both spheres are revolving counterclockwise in a vertical plane around the center of the string, as shown above.",
+      "stem": "\\includegraphics[width=0.20\\linewidth]{media/ap1_u2_20_pq8.png}\n\nA toy consists of two identical solid spheres connected by a string with negligible mass. The toy is thrown at an angle above the horizontal (not straight up) such that the string remains taut and both spheres are revolving counterclockwise in a vertical plane around the center of the string, as shown above.",
       "images": [
         {
           "file": "ap1_u2_20_pq8.png",
           "rel": "media/ap1_u2_20_pq8.png",
-          "width": 0.29
+          "width": 0.2
         },
         {
           "file": "ap1_u2_20_pq8b.png",
@@ -1945,7 +1945,7 @@
         {
           "file": "ap1_u2_20_pq28d.png",
           "rel": "media/ap1_u2_20_pq28d.png",
-          "width": 0.49
+          "width": 0.36
         },
         {
           "file": "ap1_u2_20_pq28e.png",
@@ -1955,7 +1955,7 @@
         {
           "file": "ap1_u2_20_pq28f.png",
           "rel": "media/ap1_u2_20_pq28f.png",
-          "width": 0.49
+          "width": 0.23
         }
       ],
       "answer": "",
@@ -1990,7 +1990,7 @@
         {
           "label": "c",
           "prompt": "The car is at point C and is being pulled up the $30^{\\circ}$ incline with a constant speed of 30 m/s.\n\n$T_{h} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$\\quad $T_{v} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$",
-          "pre": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_20_pq28d.png}",
+          "pre": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u2_20_pq28d.png}",
           "answer": "$T_{h} = 0$; $T_{v} = 1.0\\ \\mathrm{N}$",
           "solution": "Constant speed on a straight incline means zero acceleration, so the net force on the ball is zero and the string hangs parallel to the vertical dashed line. The tension balances the weight alone:\n\n$T_{h} = 0$  and  $T_{v} = mg = (0.10\\ \\mathrm{kg})(10\\ \\mathrm{m/s}^{2}) = 1.0\\ \\mathrm{N}$"
         },
@@ -2004,7 +2004,7 @@
         {
           "label": "e",
           "prompt": "The car is at point E moving upside down with an instantaneous speed of 25 m/s and no tangential acceleration at the top of the vertical loop of radius 25 meters.\n\n$T_{h} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$\\quad $T_{v} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$",
-          "pre": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_20_pq28f.png}",
+          "pre": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u2_20_pq28f.png}",
           "answer": "$T_{h} = 0$; $T_{v} = 1.5\\ \\mathrm{N}$, directed downward on the ball",
           "solution": "At the top of the loop the centripetal acceleration points straight down with magnitude\n\n$a_{c} = \\frac{v^{2}}{r} = \\frac{(25\\ \\mathrm{m/s})^{2}}{25\\ \\mathrm{m}} = 25\\ \\mathrm{m/s}^{2}$\n\nso the net downward force needed is $ma_{c} = 2.5\\ \\mathrm{N}$. The weight already supplies 1.0 N downward, so the string must pull downward with the remaining $2.5\\ \\mathrm{N} - 1.0\\ \\mathrm{N} = 1.5\\ \\mathrm{N}$. The car is upside down, so this corresponds to the ball hanging from the string in the inverted direction, and there is no horizontal component."
         }

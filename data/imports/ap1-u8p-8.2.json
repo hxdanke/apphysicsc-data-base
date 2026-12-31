@@ -12,12 +12,12 @@
     {
       "number": 1,
       "page": 1,
-      "stem": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u8_82_pq1.png}\n\nTwo fluids of densities $\\rho$ and $2\\rho$ are layered in a cylindrical container of diameter $d$, as shown above. The height of each fluid is $h$, and the pressure at the top of the column is $P_{0}$. What is the absolute pressure at the inside surface of the bottom of the container?",
+      "stem": "\\includegraphics[width=0.20\\linewidth]{media/ap1_u8_82_pq1.png}\n\nTwo fluids of densities $\\rho$ and $2\\rho$ are layered in a cylindrical container of diameter $d$, as shown above. The height of each fluid is $h$, and the pressure at the top of the column is $P_{0}$. What is the absolute pressure at the inside surface of the bottom of the container?",
       "images": [
         {
           "file": "ap1_u8_82_pq1.png",
           "rel": "media/ap1_u8_82_pq1.png",
-          "width": 0.31
+          "width": 0.2
         }
       ],
       "choices": [

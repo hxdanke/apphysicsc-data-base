@@ -641,12 +641,12 @@
     {
       "number": 21,
       "page": 17,
-      "stem": "\\includegraphics[width=0.20\\linewidth]{media/ap1_u2_29_pq21.png}\n\nA ball is attached to one end of a string such that the ball travels in a vertical circular path near Earth's surface. The force diagram of the ball at its lowest point in the circular path is shown above. What is the net centripetal force exerted on the ball?",
+      "stem": "\\includegraphics[width=0.15\\linewidth]{media/ap1_u2_29_pq21.png}\n\nA ball is attached to one end of a string such that the ball travels in a vertical circular path near Earth's surface. The force diagram of the ball at its lowest point in the circular path is shown above. What is the net centripetal force exerted on the ball?",
       "images": [
         {
           "file": "ap1_u2_29_pq21.png",
           "rel": "media/ap1_u2_29_pq21.png",
-          "width": 0.2
+          "width": 0.15
         }
       ],
       "choices": [

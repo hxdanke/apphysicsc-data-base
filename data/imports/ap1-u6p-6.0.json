@@ -201,12 +201,12 @@
       "number": 4,
       "page": 16,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u6_60_pq4.png}\n\nTwo ladybugs are standing on a rotating disk that is spinning counterclockwise, as shown in the figure above. Assume that friction in the bearings of the axle is negligible.",
+      "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u6_60_pq4.png}\n\nTwo ladybugs are standing on a rotating disk that is spinning counterclockwise, as shown in the figure above. Assume that friction in the bearings of the axle is negligible.",
       "images": [
         {
           "file": "ap1_u6_60_pq4.png",
           "rel": "media/ap1_u6_60_pq4.png",
-          "width": 0.46
+          "width": 0.3
         },
         {
           "file": "ap1_u6_60_pq4b.png",

@@ -103,17 +103,17 @@
       "number": 3,
       "page": 10,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=0.68\\linewidth]{media/ap1_u8_80_pq3.png}\n\nCylinders X and Y shown above are each partially filled to the same height $h$ with an incompressible oil of density $D$. Cylinder X has a cross-sectional area of $A_{X}$ and cylinder Y has a cross-sectional area of $A_{Y}$, where $A_{X} > A_{Y}$. Each cylinder is sealed by a piston that can move with negligible friction. The pistons have the same density and thickness. The piston in cylinder X has mass $M_{X}$ and the piston in cylinder Y has mass $M_{Y}$. The atmospheric pressure is $P_{\\mathrm{atm}}$.",
+      "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u8_80_pq3.png}\n\nCylinders X and Y shown above are each partially filled to the same height $h$ with an incompressible oil of density $D$. Cylinder X has a cross-sectional area of $A_{X}$ and cylinder Y has a cross-sectional area of $A_{Y}$, where $A_{X} > A_{Y}$. Each cylinder is sealed by a piston that can move with negligible friction. The pistons have the same density and thickness. The piston in cylinder X has mass $M_{X}$ and the piston in cylinder Y has mass $M_{Y}$. The atmospheric pressure is $P_{\\mathrm{atm}}$.",
       "images": [
         {
           "file": "ap1_u8_80_pq3.png",
           "rel": "media/ap1_u8_80_pq3.png",
-          "width": 0.68
+          "width": 0.49
         },
         {
           "file": "ap1_u8_80_pq3b.png",
           "rel": "media/ap1_u8_80_pq3b.png",
-          "width": 0.68
+          "width": 0.37
         }
       ],
       "answer": "",
@@ -140,7 +140,7 @@
         },
         {
           "label": "d",
-          "pre": "\\includegraphics[width=0.68\\linewidth]{media/ap1_u8_80_pq3b.png}\n\nCylinders X and Y are then connected by a pipe that is small enough so that the amount of oil the pipe contains is negligible. The piston above cylinder X is removed. The system comes to rest with the height of oil in each cylinder at the positions shown, where the original height $h$ is indicated on each cylinder.",
+          "pre": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u8_80_pq3b.png}\n\nCylinders X and Y are then connected by a pipe that is small enough so that the amount of oil the pipe contains is negligible. The piston above cylinder X is removed. The system comes to rest with the height of oil in each cylinder at the positions shown, where the original height $h$ is indicated on each cylinder.",
           "prompt": "In a clear, coherent paragraph-length response, use concepts of pressure and forces to explain why the system comes to rest with the oil at the heights shown. Include an explanation of why the displacements of the oil levels from the height $h$ are different for the two cylinders.",
           "answer": "The oil in cylinder X rises and the oil in cylinder Y falls until the pressures at the two bottoms are equal again; the level in X moves less than the level in Y because cylinder X has the larger area.",
           "solution": "At equilibrium the pressures exerted at the bottoms of the two connected cylinders must be equal. Removing the piston's mass from cylinder X decreases the pressure and force at the bottom of cylinder X, so oil flows from cylinder Y into cylinder X to compensate. The oil rises in cylinder X and falls in cylinder Y until the pressures are again equal. The volume of oil that leaves Y equals the volume that enters X, so $A_{X}\\Delta h_{X} = A_{Y}\\Delta h_{Y}$. Because cylinder X has the larger cross-sectional area, its oil level moves a smaller distance than the oil level in cylinder Y."
@@ -155,17 +155,17 @@
       "number": 4,
       "page": 14,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u8_80_pq4.png}\n\nCylinders X and Y shown above are each partially filled to different heights with an incompressible oil of density $D$. The height of oil $h_{X}$ in cylinder X is greater than the height of oil $h_{Y}$ in cylinder Y. Cylinder X has a cross-sectional area of $A_{X}$ and cylinder Y has a cross-sectional area of $A_{Y}$ where $A_{X} > A_{Y}$. The atmospheric pressure is $P_{\\mathrm{atm}}$.",
+      "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u8_80_pq4.png}\n\nCylinders X and Y shown above are each partially filled to different heights with an incompressible oil of density $D$. The height of oil $h_{X}$ in cylinder X is greater than the height of oil $h_{Y}$ in cylinder Y. Cylinder X has a cross-sectional area of $A_{X}$ and cylinder Y has a cross-sectional area of $A_{Y}$ where $A_{X} > A_{Y}$. The atmospheric pressure is $P_{\\mathrm{atm}}$.",
       "images": [
         {
           "file": "ap1_u8_80_pq4.png",
           "rel": "media/ap1_u8_80_pq4.png",
-          "width": 0.53
+          "width": 0.33
         },
         {
           "file": "ap1_u8_80_pq4b.png",
           "rel": "media/ap1_u8_80_pq4b.png",
-          "width": 0.53
+          "width": 0.37
         }
       ],
       "answer": "",
@@ -192,7 +192,7 @@
         },
         {
           "label": "d",
-          "pre": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u8_80_pq4b.png}\n\nCylinders X and Y are then connected by a pipe, as shown above, that is small enough that the amount of oil the pipe contains is negligible. Cylinder X is sealed by a piston of mass $M$ that can move with negligible friction. The system comes to rest with the height of oil in each cylinder at the positions shown, where $h_{X}$ and $h_{Y}$ are the original heights.",
+          "pre": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u8_80_pq4b.png}\n\nCylinders X and Y are then connected by a pipe, as shown above, that is small enough that the amount of oil the pipe contains is negligible. Cylinder X is sealed by a piston of mass $M$ that can move with negligible friction. The system comes to rest with the height of oil in each cylinder at the positions shown, where $h_{X}$ and $h_{Y}$ are the original heights.",
           "prompt": "In a clear, coherent paragraph-length response, use concepts of pressure and forces to explain why the system comes to rest with the oil at the heights shown. Include an explanation of why the displacements of the oil levels from their original heights are different for the two cylinders.",
           "answer": "Adding the piston increases the pressure at the bottom of cylinder X, so oil flows from X into Y until the bottom pressures are equal; the oil level in Y moves farther than the level in X because cylinder Y has the smaller area.",
           "solution": "At equilibrium the pressures exerted at the bottoms of the two connected cylinders must be equal. Placing the piston on cylinder X adds a downward force that increases the pressure at the bottom of cylinder X, so oil is pushed from cylinder X into cylinder Y to compensate. The oil level in cylinder X falls and the level in cylinder Y rises until the pressures at the two bottoms are equal. Because the same volume change occurs in both cylinders and $A_{Y} < A_{X}$, the relation $A_{X}\\Delta h_{X} = A_{Y}\\Delta h_{Y}$ shows that the oil level in cylinder Y moves a larger distance than the oil level in cylinder X."

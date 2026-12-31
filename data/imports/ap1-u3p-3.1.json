@@ -41,12 +41,12 @@
     {
       "number": 2,
       "page": 1,
-      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u3_31_pq2.png}\n\nThe graph above shows velocity $v$ as a function of time $t$ for a 0.50 kg object traveling along a straight line. The graph has three segments labeled 1, 2, and 3. A rope exerts a constant force of magnitude $F_{T}$ on the object along its direction of motion the whole time. During segment 2 only, a frictional force of magnitude $F_{f}$ is also exerted on the object.\n\nFor another identical object initially at rest, no frictional force is exerted during segment 2 (between $t=2$ s and $t=4$ s). A rope exerts the same constant force of magnitude $F_{T}$ as in the previous scenario. What is the change in the object's kinetic energy during segment 2?",
+      "stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u3_31_pq2.png}\n\nThe graph above shows velocity $v$ as a function of time $t$ for a 0.50 kg object traveling along a straight line. The graph has three segments labeled 1, 2, and 3. A rope exerts a constant force of magnitude $F_{T}$ on the object along its direction of motion the whole time. During segment 2 only, a frictional force of magnitude $F_{f}$ is also exerted on the object.\n\nFor another identical object initially at rest, no frictional force is exerted during segment 2 (between $t=2$ s and $t=4$ s). A rope exerts the same constant force of magnitude $F_{T}$ as in the previous scenario. What is the change in the object's kinetic energy during segment 2?",
       "images": [
         {
           "file": "ap1_u3_31_pq2.png",
           "rel": "media/ap1_u3_31_pq2.png",
-          "width": 0.45
+          "width": 0.32
         }
       ],
       "choices": [

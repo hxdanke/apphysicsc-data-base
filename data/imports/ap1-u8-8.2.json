@@ -197,12 +197,12 @@
     {
       "number": 7,
       "page": 4,
-      "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u8_82_q7.png}\n\nThree fluids are poured into a triangular container, as shown. The fluids separate into three layers, with thicknesses of the layers indicated in the figure. The absolute pressure at the boundary between Fluid A and Fluid B is $P_{AB}$ and the absolute pressure at the boundary between Fluid B and Fluid C is $P_{BC}$. Which of the following correctly compares $P_{AB}$ and $P_{BC}$?",
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u8_82_q7.png}\n\nThree fluids are poured into a triangular container, as shown. The fluids separate into three layers, with thicknesses of the layers indicated in the figure. The absolute pressure at the boundary between Fluid A and Fluid B is $P_{AB}$ and the absolute pressure at the boundary between Fluid B and Fluid C is $P_{BC}$. Which of the following correctly compares $P_{AB}$ and $P_{BC}$?",
       "images": [
         {
           "file": "ap1_u8_82_q7.png",
           "rel": "media/ap1_u8_82_q7.png",
-          "width": 0.49
+          "width": 0.35
         }
       ],
       "choices": [
@@ -254,12 +254,12 @@
     {
       "number": 9,
       "page": 5,
-      "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u8_82_q9.png}\n\nTwo small cylinders have the same height $h$ but different diameters. The diameters of cylinders 1 and 2 are $d$ and $2d$, respectively. The cylinders are resting on a flat surface at the bottom of a pool, as shown in the figure. A student claims the force exerted by the water on the top surface each cylinder is the same. Which of the following indicates whether the claim is correct and provides a valid justification?",
+      "stem": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u8_82_q9.png}\n\nTwo small cylinders have the same height $h$ but different diameters. The diameters of cylinders 1 and 2 are $d$ and $2d$, respectively. The cylinders are resting on a flat surface at the bottom of a pool, as shown in the figure. A student claims the force exerted by the water on the top surface each cylinder is the same. Which of the following indicates whether the claim is correct and provides a valid justification?",
       "images": [
         {
           "file": "ap1_u8_82_q9.png",
           "rel": "media/ap1_u8_82_q9.png",
-          "width": 0.53
+          "width": 0.34
         }
       ],
       "choices": [

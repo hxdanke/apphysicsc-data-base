@@ -126,12 +126,12 @@
     {
       "number": 5,
       "page": 5,
-      "stem": "\\includegraphics[width=0.63\\linewidth]{media/ap1_u7_74_q5.png}\n\nA block of mass $m = 2.0\\ \\mathrm{kg}$ is attached to a horizontal spring with spring constant $k = 25\\ \\mathrm{N/m}$. The block is displaced a distance 0.10 m from equilibrium and released from rest, as shown. The block oscillates in simple harmonic motion. The maximum speed that the block obtains is most nearly",
+      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u7_74_q5.png}\n\nA block of mass $m = 2.0\\ \\mathrm{kg}$ is attached to a horizontal spring with spring constant $k = 25\\ \\mathrm{N/m}$. The block is displaced a distance 0.10 m from equilibrium and released from rest, as shown. The block oscillates in simple harmonic motion. The maximum speed that the block obtains is most nearly",
       "images": [
         {
           "file": "ap1_u7_74_q5.png",
           "rel": "media/ap1_u7_74_q5.png",
-          "width": 0.63
+          "width": 0.4
         }
       ],
       "choices": [

@@ -270,12 +270,12 @@
     {
       "number": 9,
       "page": 5,
-      "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u8_84_pq9.png}\n\nThe figure shows a container filled with water to a depth $d$. The container has a hole a distance $y$ above its bottom, allowing water to exit with an initially horizontal velocity. Which of the following correctly predicts and explains how the speed of the water as it exits the hole would change if the distance $y$ above the bottom of the container increased?",
+      "stem": "\\includegraphics[width=0.14\\linewidth]{media/ap1_u8_84_pq9.png}\n\nThe figure shows a container filled with water to a depth $d$. The container has a hole a distance $y$ above its bottom, allowing water to exit with an initially horizontal velocity. Which of the following correctly predicts and explains how the speed of the water as it exits the hole would change if the distance $y$ above the bottom of the container increased?",
       "images": [
         {
           "file": "ap1_u8_84_pq9.png",
           "rel": "media/ap1_u8_84_pq9.png",
-          "width": 0.27
+          "width": 0.14
         }
       ],
       "choices": [

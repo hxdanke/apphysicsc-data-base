@@ -94,12 +94,12 @@
     {
       "number": 4,
       "page": 3,
-      "stem": "\\includegraphics[width=0.59\\linewidth]{media/ap1_u4_42_q4.png}\n\nA brick is dropped from the top of a building and falls toward the ground. In Case A, the brick lands on concrete and breaks into many pieces. In Case B, the brick lands on a thin foam pad and does not break. Why does the brick not break in Case B but breaks in Case A?",
+      "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u4_42_q4.png}\n\nA brick is dropped from the top of a building and falls toward the ground. In Case A, the brick lands on concrete and breaks into many pieces. In Case B, the brick lands on a thin foam pad and does not break. Why does the brick not break in Case B but breaks in Case A?",
       "images": [
         {
           "file": "ap1_u4_42_q4.png",
           "rel": "media/ap1_u4_42_q4.png",
-          "width": 0.59
+          "width": 0.39
         }
       ],
       "choices": [

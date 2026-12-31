@@ -422,12 +422,12 @@
     {
       "number": 14,
       "page": 30,
-      "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_22_pq14.png}\n\nA cart of mass $m$ is moving with speed $v$ on a smooth track when it encounters a vertical loop of radius $R$, as shown above. The cart moves along the inside of the entire loop without leaving the track. All frictional forces are negligible.\n\nWhich of the following free-body diagrams shows the force or forces exerted on the cart at point $Q$?",
+      "stem": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u2_22_pq14.png}\n\nA cart of mass $m$ is moving with speed $v$ on a smooth track when it encounters a vertical loop of radius $R$, as shown above. The cart moves along the inside of the entire loop without leaving the track. All frictional forces are negligible.\n\nWhich of the following free-body diagrams shows the force or forces exerted on the cart at point $Q$?",
       "images": [
         {
           "file": "ap1_u2_22_pq14.png",
           "rel": "media/ap1_u2_22_pq14.png",
-          "width": 0.3
+          "width": 0.22
         }
       ],
       "choices": [

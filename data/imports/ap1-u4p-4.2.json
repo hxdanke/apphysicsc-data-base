@@ -224,12 +224,12 @@
     {
       "number": 8,
       "page": 4,
-      "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u4_42_pq8.png}\n\nObjects X and Y are constrained to move along a straight line. The graphs above show the net force exerted along that line on each of the objects as functions of time. Which of the following correctly ranks the change in momentum $\\Delta p$ of the objects?",
+      "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u4_42_pq8.png}\n\nObjects X and Y are constrained to move along a straight line. The graphs above show the net force exerted along that line on each of the objects as functions of time. Which of the following correctly ranks the change in momentum $\\Delta p$ of the objects?",
       "images": [
         {
           "file": "ap1_u4_42_pq8.png",
           "rel": "media/ap1_u4_42_pq8.png",
-          "width": 0.56
+          "width": 0.35
         }
       ],
       "choices": [
@@ -344,7 +344,7 @@
     {
       "number": 11,
       "page": 8,
-      "stem": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u4_42_pq11.png}\n\n\\includegraphics[width=0.23\\linewidth]{media/ap1_u4_42_pq11b.png}\n\nA dart of mass $m_{d}$ is launched straight upward toward a block of mass $m_{b}$ that hangs at rest from a string, as shown in Figure 1. Immediately before the dart collides with the block, the dart has a speed $v_{0}$. The dart then collides with and sticks to the block, and the dart-block system travels upward to a height $H$ before the system comes to rest, as shown in Figure 2. What is the change in momentum of the dart-block system immediately before the collision to the instant when the system comes to rest?",
+      "stem": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u4_42_pq11.png}\n\n\\includegraphics[width=0.07\\linewidth]{media/ap1_u4_42_pq11b.png}\n\nA dart of mass $m_{d}$ is launched straight upward toward a block of mass $m_{b}$ that hangs at rest from a string, as shown in Figure 1. Immediately before the dart collides with the block, the dart has a speed $v_{0}$. The dart then collides with and sticks to the block, and the dart-block system travels upward to a height $H$ before the system comes to rest, as shown in Figure 2. What is the change in momentum of the dart-block system immediately before the collision to the instant when the system comes to rest?",
       "images": [
         {
           "file": "ap1_u4_42_pq11.png",
@@ -354,7 +354,7 @@
         {
           "file": "ap1_u4_42_pq11b.png",
           "rel": "media/ap1_u4_42_pq11b.png",
-          "width": 0.23
+          "width": 0.07
         }
       ],
       "choices": [
@@ -739,12 +739,12 @@
     {
       "number": 23,
       "page": 22,
-      "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u4_42_pq23.png}\n\nAn object is initially at rest. A varying force is applied to the object as shown in the graph. Which of the following correctly explains the momentum of the object at time $t = 7$ s?",
+      "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u4_42_pq23.png}\n\nAn object is initially at rest. A varying force is applied to the object as shown in the graph. Which of the following correctly explains the momentum of the object at time $t = 7$ s?",
       "images": [
         {
           "file": "ap1_u4_42_pq23.png",
           "rel": "media/ap1_u4_42_pq23.png",
-          "width": 0.55
+          "width": 0.39
         }
       ],
       "choices": [

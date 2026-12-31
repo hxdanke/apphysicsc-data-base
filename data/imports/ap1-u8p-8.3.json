@@ -597,12 +597,12 @@
     {
       "number": 20,
       "page": 13,
-      "stem": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u8_83_pq20.png}\n\nA cube of mass $m$ with sides of length $s$ is completely submerged in a tank of fluid of density $\\rho$ and held in place by a string attached to the bottom of the tank, as shown above. The height of the fluid is $h$, and the string has a nonzero tension $F_{T}$.\n\nWhich of the following indicates how the density of the cube compares with the density of the fluid and provides correct evidence for the comparison?",
+      "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u8_83_pq20.png}\n\nA cube of mass $m$ with sides of length $s$ is completely submerged in a tank of fluid of density $\\rho$ and held in place by a string attached to the bottom of the tank, as shown above. The height of the fluid is $h$, and the string has a nonzero tension $F_{T}$.\n\nWhich of the following indicates how the density of the cube compares with the density of the fluid and provides correct evidence for the comparison?",
       "images": [
         {
           "file": "ap1_u8_83_pq20.png",
           "rel": "media/ap1_u8_83_pq20.png",
-          "width": 0.54
+          "width": 0.39
         }
       ],
       "choices": [
@@ -629,12 +629,12 @@
     {
       "number": 21,
       "page": 14,
-      "stem": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u8_83_pq20.png}\n\nA cube of mass $m$ with sides of length $s$ is completely submerged in a tank of fluid of density $\\rho$ and held in place by a string attached to the bottom of the tank, as shown above. The height of the fluid is $h$, and the string has a nonzero tension $F_{T}$.\n\nWhich of the following is a correct expression for the density of the cube?",
+      "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u8_83_pq20.png}\n\nA cube of mass $m$ with sides of length $s$ is completely submerged in a tank of fluid of density $\\rho$ and held in place by a string attached to the bottom of the tank, as shown above. The height of the fluid is $h$, and the string has a nonzero tension $F_{T}$.\n\nWhich of the following is a correct expression for the density of the cube?",
       "images": [
         {
           "file": "ap1_u8_83_pq20.png",
           "rel": "media/ap1_u8_83_pq20.png",
-          "width": 0.54
+          "width": 0.39
         }
       ],
       "choices": [

@@ -12,12 +12,12 @@
     {
       "number": 1,
       "page": 1,
-      "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u5_53_pq1.png}\n\nA uniform ladder of mass $M$ and length $L$ rests against a smooth wall at an angle $\\theta_{0}$, as shown in the figure. What is the torque due to the weight of the ladder about its base?",
+      "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u5_53_pq1.png}\n\nA uniform ladder of mass $M$ and length $L$ rests against a smooth wall at an angle $\\theta_{0}$, as shown in the figure. What is the torque due to the weight of the ladder about its base?",
       "images": [
         {
           "file": "ap1_u5_53_pq1.png",
           "rel": "media/ap1_u5_53_pq1.png",
-          "width": 0.33
+          "width": 0.25
         }
       ],
       "choices": [

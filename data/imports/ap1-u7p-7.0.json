@@ -643,12 +643,12 @@
       "number": 9,
       "page": 45,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u7_70_pq9.png}\n\nA group of students must determine the spring constant $k$ of a spring that hangs vertically from a ring stand. The students attach a block to the bottom of the vertical spring, as shown in Figure 1. The students then pull the block-spring system 0.5 m below the system's equilibrium position and release the system so that it oscillates. The students record the mass $M$ of the block and the period of oscillation $T$ for several trials, as shown in the table.",
+      "stem": "\\includegraphics[width=0.13\\linewidth]{media/ap1_u7_70_pq9.png}\n\nA group of students must determine the spring constant $k$ of a spring that hangs vertically from a ring stand. The students attach a block to the bottom of the vertical spring, as shown in Figure 1. The students then pull the block-spring system 0.5 m below the system's equilibrium position and release the system so that it oscillates. The students record the mass $M$ of the block and the period of oscillation $T$ for several trials, as shown in the table.",
       "images": [
         {
           "file": "ap1_u7_70_pq9.png",
           "rel": "media/ap1_u7_70_pq9.png",
-          "width": 0.4
+          "width": 0.13
         },
         {
           "file": "ap1_u7_70_pq9b.png",

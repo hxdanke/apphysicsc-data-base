@@ -12,12 +12,12 @@
     {
       "number": 1,
       "page": 1,
-      "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u5_55_q1.png}\n\nA rectangular block of mass $m$, width $w$, and height $h$ is attached to a tabletop by a hinge at the block's lower right corner, as shown. To hold the block in place, a force of magnitude $F$ is exerted perpendicular to the block at a distance $y$ above the bottom of the left edge of the block. The block is in rotational equilibrium. Which of the following expressions is equal to the distance $y$?",
+      "stem": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u5_55_q1.png}\n\nA rectangular block of mass $m$, width $w$, and height $h$ is attached to a tabletop by a hinge at the block's lower right corner, as shown. To hold the block in place, a force of magnitude $F$ is exerted perpendicular to the block at a distance $y$ above the bottom of the left edge of the block. The block is in rotational equilibrium. Which of the following expressions is equal to the distance $y$?",
       "images": [
         {
           "file": "ap1_u5_55_q1.png",
           "rel": "media/ap1_u5_55_q1.png",
-          "width": 0.45
+          "width": 0.29
         }
       ],
       "choices": [

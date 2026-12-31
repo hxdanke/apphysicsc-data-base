@@ -5605,7 +5605,7 @@
    "topic_title": "Translational Kinetic Energy",
    "number": 3,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u3_31_q3.png}\n\nThe graph shows speed $v$ as a function of time $t$ for a 0.20 kg object traveling along a straight, horizontal track. The change in the kinetic energy of the object over the time interval shown in the graph is most nearly",
+   "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u3_31_q3.png}\n\nThe graph shows speed $v$ as a function of time $t$ for a 0.20 kg object traveling along a straight, horizontal track. The change in the kinetic energy of the object over the time interval shown in the graph is most nearly",
    "choices": [
     {
      "label": "A",
@@ -5630,7 +5630,7 @@
     {
      "file": "ap1_u3_31_q3.png",
      "rel": "media/ap1_u3_31_q3.png",
-     "width": 0.47
+     "width": 0.36
     }
    ],
    "difficulty": "",
@@ -6853,7 +6853,7 @@
    "topic_title": "Conservation of Energy",
    "number": 3,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.96\\linewidth]{media/ap1_u3_34_q3.png}\n\nA sled is traveling with speed $v_{i}$ along flat ground when it reaches a hill. The sled moves up the hill to a flat section of height $h$ where it has speed $v_{f}$, as shown. Friction between the sled and the ground is negligible. What is the sled's final speed $v_{f}$?",
+   "stem": "\\includegraphics[width=0.66\\linewidth]{media/ap1_u3_34_q3.png}\n\nA sled is traveling with speed $v_{i}$ along flat ground when it reaches a hill. The sled moves up the hill to a flat section of height $h$ where it has speed $v_{f}$, as shown. Friction between the sled and the ground is negligible. What is the sled's final speed $v_{f}$?",
    "choices": [
     {
      "label": "A",
@@ -6878,7 +6878,7 @@
     {
      "file": "ap1_u3_34_q3.png",
      "rel": "media/ap1_u3_34_q3.png",
-     "width": 0.96
+     "width": 0.66
     }
    ],
    "difficulty": "",
@@ -8148,7 +8148,7 @@
    "topic_title": "Change in Momentum and Impulse",
    "number": 4,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.59\\linewidth]{media/ap1_u4_42_q4.png}\n\nA brick is dropped from the top of a building and falls toward the ground. In Case A, the brick lands on concrete and breaks into many pieces. In Case B, the brick lands on a thin foam pad and does not break. Why does the brick not break in Case B but breaks in Case A?",
+   "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u4_42_q4.png}\n\nA brick is dropped from the top of a building and falls toward the ground. In Case A, the brick lands on concrete and breaks into many pieces. In Case B, the brick lands on a thin foam pad and does not break. Why does the brick not break in Case B but breaks in Case A?",
    "choices": [
     {
      "label": "A",
@@ -8173,7 +8173,7 @@
     {
      "file": "ap1_u4_42_q4.png",
      "rel": "media/ap1_u4_42_q4.png",
-     "width": 0.59
+     "width": 0.39
     }
    ],
    "difficulty": "",
@@ -8750,15 +8750,15 @@
     },
     {
      "label": "B",
-     "text": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u4_43_q9b.png}"
+     "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u4_43_q9b.png}"
     },
     {
      "label": "C",
-     "text": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u4_43_q9c.png}"
+     "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u4_43_q9c.png}"
     },
     {
      "label": "D",
-     "text": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u4_43_q9d.png}"
+     "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u4_43_q9d.png}"
     }
    ],
    "answer": "A",
@@ -10857,7 +10857,7 @@
    "topic_title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
    "number": 1,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u5_55_q1.png}\n\nA rectangular block of mass $m$, width $w$, and height $h$ is attached to a tabletop by a hinge at the block's lower right corner, as shown. To hold the block in place, a force of magnitude $F$ is exerted perpendicular to the block at a distance $y$ above the bottom of the left edge of the block. The block is in rotational equilibrium. Which of the following expressions is equal to the distance $y$?",
+   "stem": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u5_55_q1.png}\n\nA rectangular block of mass $m$, width $w$, and height $h$ is attached to a tabletop by a hinge at the block's lower right corner, as shown. To hold the block in place, a force of magnitude $F$ is exerted perpendicular to the block at a distance $y$ above the bottom of the left edge of the block. The block is in rotational equilibrium. Which of the following expressions is equal to the distance $y$?",
    "choices": [
     {
      "label": "A",
@@ -10882,7 +10882,7 @@
     {
      "file": "ap1_u5_55_q1.png",
      "rel": "media/ap1_u5_55_q1.png",
-     "width": 0.45
+     "width": 0.29
     }
    ],
    "difficulty": "",
@@ -14181,7 +14181,7 @@
    "topic_title": "Energy of Simple Harmonic Oscillators",
    "number": 5,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.63\\linewidth]{media/ap1_u7_74_q5.png}\n\nA block of mass $m = 2.0\\ \\mathrm{kg}$ is attached to a horizontal spring with spring constant $k = 25\\ \\mathrm{N/m}$. The block is displaced a distance 0.10 m from equilibrium and released from rest, as shown. The block oscillates in simple harmonic motion. The maximum speed that the block obtains is most nearly",
+   "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u7_74_q5.png}\n\nA block of mass $m = 2.0\\ \\mathrm{kg}$ is attached to a horizontal spring with spring constant $k = 25\\ \\mathrm{N/m}$. The block is displaced a distance 0.10 m from equilibrium and released from rest, as shown. The block oscillates in simple harmonic motion. The maximum speed that the block obtains is most nearly",
    "choices": [
     {
      "label": "A",
@@ -14206,7 +14206,7 @@
     {
      "file": "ap1_u7_74_q5.png",
      "rel": "media/ap1_u7_74_q5.png",
-     "width": 0.63
+     "width": 0.4
     }
    ],
    "difficulty": "",
@@ -15034,7 +15034,7 @@
    "topic_title": "Pressure",
    "number": 7,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u8_82_q7.png}\n\nThree fluids are poured into a triangular container, as shown. The fluids separate into three layers, with thicknesses of the layers indicated in the figure. The absolute pressure at the boundary between Fluid A and Fluid B is $P_{AB}$ and the absolute pressure at the boundary between Fluid B and Fluid C is $P_{BC}$. Which of the following correctly compares $P_{AB}$ and $P_{BC}$?",
+   "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u8_82_q7.png}\n\nThree fluids are poured into a triangular container, as shown. The fluids separate into three layers, with thicknesses of the layers indicated in the figure. The absolute pressure at the boundary between Fluid A and Fluid B is $P_{AB}$ and the absolute pressure at the boundary between Fluid B and Fluid C is $P_{BC}$. Which of the following correctly compares $P_{AB}$ and $P_{BC}$?",
    "choices": [
     {
      "label": "A",
@@ -15059,7 +15059,7 @@
     {
      "file": "ap1_u8_82_q7.png",
      "rel": "media/ap1_u8_82_q7.png",
-     "width": 0.49
+     "width": 0.35
     }
    ],
    "difficulty": "",
@@ -15118,7 +15118,7 @@
    "topic_title": "Pressure",
    "number": 9,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u8_82_q9.png}\n\nTwo small cylinders have the same height $h$ but different diameters. The diameters of cylinders 1 and 2 are $d$ and $2d$, respectively. The cylinders are resting on a flat surface at the bottom of a pool, as shown in the figure. A student claims the force exerted by the water on the top surface each cylinder is the same. Which of the following indicates whether the claim is correct and provides a valid justification?",
+   "stem": "\\includegraphics[width=0.34\\linewidth]{media/ap1_u8_82_q9.png}\n\nTwo small cylinders have the same height $h$ but different diameters. The diameters of cylinders 1 and 2 are $d$ and $2d$, respectively. The cylinders are resting on a flat surface at the bottom of a pool, as shown in the figure. A student claims the force exerted by the water on the top surface each cylinder is the same. Which of the following indicates whether the claim is correct and provides a valid justification?",
    "choices": [
     {
      "label": "A",
@@ -15143,7 +15143,7 @@
     {
      "file": "ap1_u8_82_q9.png",
      "rel": "media/ap1_u8_82_q9.png",
-     "width": 0.53
+     "width": 0.34
     }
    ],
    "difficulty": "",
@@ -15844,7 +15844,7 @@
    "topic_title": "Fluids and Conservation Laws",
    "number": 7,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u8_84_q7.png}\n\nAn incompressible fluid flows in a clear pipe with circular cross-sections whose diameters vary. A small bead with the same density as the fluid is inside the pipe, moving along with the fluid at the same speed as the fluid. The discontinuous graph shown indicates the speed of the bead as a function of time for the following time intervals: $0 - 1\\ \\mathrm{s}$, $2 - 3\\ \\mathrm{s}$, and $4 - 5\\ \\mathrm{s}$. Which of the following claims is supported by the graph?",
+   "stem": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u8_84_q7.png}\n\nAn incompressible fluid flows in a clear pipe with circular cross-sections whose diameters vary. A small bead with the same density as the fluid is inside the pipe, moving along with the fluid at the same speed as the fluid. The discontinuous graph shown indicates the speed of the bead as a function of time for the following time intervals: $0 - 1\\ \\mathrm{s}$, $2 - 3\\ \\mathrm{s}$, and $4 - 5\\ \\mathrm{s}$. Which of the following claims is supported by the graph?",
    "choices": [
     {
      "label": "A",
@@ -15869,7 +15869,7 @@
     {
      "file": "ap1_u8_84_q7.png",
      "rel": "media/ap1_u8_84_q7.png",
-     "width": 0.41
+     "width": 0.31
     }
    ],
    "difficulty": "",
@@ -17440,7 +17440,7 @@
     },
     {
      "label": "D",
-     "text": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u2_22_pq1d.png}"
+     "text": "\\includegraphics[width=0.13\\linewidth]{media/ap1_u2_22_pq1d.png}"
     }
    ],
    "answer": "C",
@@ -17565,19 +17565,19 @@
    "choices": [
     {
      "label": "A",
-     "text": "\\includegraphics[width=0.16\\linewidth]{media/ap1_u2_22_pq4a.png}"
+     "text": "\\includegraphics[width=0.10\\linewidth]{media/ap1_u2_22_pq4a.png}"
     },
     {
      "label": "B",
-     "text": "\\includegraphics[width=0.16\\linewidth]{media/ap1_u2_22_pq4b.png}"
+     "text": "\\includegraphics[width=0.10\\linewidth]{media/ap1_u2_22_pq4b.png}"
     },
     {
      "label": "C",
-     "text": "\\includegraphics[width=0.21\\linewidth]{media/ap1_u2_22_pq4c.png}"
+     "text": "\\includegraphics[width=0.13\\linewidth]{media/ap1_u2_22_pq4c.png}"
     },
     {
      "label": "D",
-     "text": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_22_pq4d.png}"
+     "text": "\\includegraphics[width=0.15\\linewidth]{media/ap1_u2_22_pq4d.png}"
     }
    ],
    "answer": "C",
@@ -17690,7 +17690,7 @@
    "topic_title": "Forces and Free-Body Diagrams",
    "number": 7,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.09\\linewidth]{media/ap1_u2_22_pq7.png}\n\nA potato falling vertically downward is struck by a dart that is traveling vertically upward, as shown above. The dart and potato then collide, stick together, and continue moving after the collision.\n\nThe weight of the dart is $W$. Which of the following claims best describes the magnitude of the net force on the dart immediately before, during, and immediately after the collision with the potato?",
+   "stem": "\\includegraphics[width=0.07\\linewidth]{media/ap1_u2_22_pq7.png}\n\nA potato falling vertically downward is struck by a dart that is traveling vertically upward, as shown above. The dart and potato then collide, stick together, and continue moving after the collision.\n\nThe weight of the dart is $W$. Which of the following claims best describes the magnitude of the net force on the dart immediately before, during, and immediately after the collision with the potato?",
    "choices": [
     {
      "label": "A",
@@ -17715,7 +17715,7 @@
     {
      "file": "ap1_u2_22_pq7.png",
      "rel": "media/ap1_u2_22_pq7.png",
-     "width": 0.09
+     "width": 0.07
     }
    ],
    "difficulty": "",
@@ -18005,7 +18005,7 @@
    "topic_title": "Forces and Free-Body Diagrams",
    "number": 14,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_22_pq14.png}\n\nA cart of mass $m$ is moving with speed $v$ on a smooth track when it encounters a vertical loop of radius $R$, as shown above. The cart moves along the inside of the entire loop without leaving the track. All frictional forces are negligible.\n\nWhich of the following free-body diagrams shows the force or forces exerted on the cart at point $Q$?",
+   "stem": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u2_22_pq14.png}\n\nA cart of mass $m$ is moving with speed $v$ on a smooth track when it encounters a vertical loop of radius $R$, as shown above. The cart moves along the inside of the entire loop without leaving the track. All frictional forces are negligible.\n\nWhich of the following free-body diagrams shows the force or forces exerted on the cart at point $Q$?",
    "choices": [
     {
      "label": "A",
@@ -18017,11 +18017,11 @@
     },
     {
      "label": "C",
-     "text": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_22_pq14c.png}"
+     "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u2_22_pq14c.png}"
     },
     {
      "label": "D",
-     "text": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_22_pq14d.png}"
+     "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u2_22_pq14d.png}"
     }
    ],
    "answer": "D",
@@ -18030,7 +18030,7 @@
     {
      "file": "ap1_u2_22_pq14.png",
      "rel": "media/ap1_u2_22_pq14.png",
-     "width": 0.3
+     "width": 0.22
     }
    ],
    "difficulty": "",
@@ -18546,7 +18546,7 @@
    "topic_title": "Newton's Third Law",
    "number": 7,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u2_23_pq7.png}\n\nThe diagram above represents the forces exerted on a box that a child is holding. $F_{N}$ represents the force applied by the child's hand, and $F_{g}$ represents the weight of the box. The child begins to raise the box with increasing speed. Which of the following claims is correct about force $F_{h}$ that is exerted by the box on the child's hand as the box is being raised?",
+   "stem": "\\includegraphics[width=0.09\\linewidth]{media/ap1_u2_23_pq7.png}\n\nThe diagram above represents the forces exerted on a box that a child is holding. $F_{N}$ represents the force applied by the child's hand, and $F_{g}$ represents the weight of the box. The child begins to raise the box with increasing speed. Which of the following claims is correct about force $F_{h}$ that is exerted by the box on the child's hand as the box is being raised?",
    "choices": [
     {
      "label": "A",
@@ -18571,7 +18571,7 @@
     {
      "file": "ap1_u2_23_pq7.png",
      "rel": "media/ap1_u2_23_pq7.png",
-     "width": 0.24
+     "width": 0.09
     }
    ],
    "difficulty": "",
@@ -23263,7 +23263,7 @@
    "choices": [
     {
      "label": "A",
-     "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u2_29_pq7a.png}"
+     "text": "\\includegraphics[width=0.21\\linewidth]{media/ap1_u2_29_pq7a.png}"
     },
     {
      "label": "B",
@@ -23890,7 +23890,7 @@
    "topic_title": "Circular Motion",
    "number": 21,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.20\\linewidth]{media/ap1_u2_29_pq21.png}\n\nA ball is attached to one end of a string such that the ball travels in a vertical circular path near Earth's surface. The force diagram of the ball at its lowest point in the circular path is shown above. What is the net centripetal force exerted on the ball?",
+   "stem": "\\includegraphics[width=0.15\\linewidth]{media/ap1_u2_29_pq21.png}\n\nA ball is attached to one end of a string such that the ball travels in a vertical circular path near Earth's surface. The force diagram of the ball at its lowest point in the circular path is shown above. What is the net centripetal force exerted on the ball?",
    "choices": [
     {
      "label": "A",
@@ -23915,7 +23915,7 @@
     {
      "file": "ap1_u2_29_pq21.png",
      "rel": "media/ap1_u2_29_pq21.png",
-     "width": 0.2
+     "width": 0.15
     }
    ],
    "difficulty": "",
@@ -27681,7 +27681,7 @@
    "topic_title": "Translational Kinetic Energy",
    "number": 2,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u3_31_pq2.png}\n\nThe graph above shows velocity $v$ as a function of time $t$ for a 0.50 kg object traveling along a straight line. The graph has three segments labeled 1, 2, and 3. A rope exerts a constant force of magnitude $F_{T}$ on the object along its direction of motion the whole time. During segment 2 only, a frictional force of magnitude $F_{f}$ is also exerted on the object.\n\nFor another identical object initially at rest, no frictional force is exerted during segment 2 (between $t=2$ s and $t=4$ s). A rope exerts the same constant force of magnitude $F_{T}$ as in the previous scenario. What is the change in the object's kinetic energy during segment 2?",
+   "stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u3_31_pq2.png}\n\nThe graph above shows velocity $v$ as a function of time $t$ for a 0.50 kg object traveling along a straight line. The graph has three segments labeled 1, 2, and 3. A rope exerts a constant force of magnitude $F_{T}$ on the object along its direction of motion the whole time. During segment 2 only, a frictional force of magnitude $F_{f}$ is also exerted on the object.\n\nFor another identical object initially at rest, no frictional force is exerted during segment 2 (between $t=2$ s and $t=4$ s). A rope exerts the same constant force of magnitude $F_{T}$ as in the previous scenario. What is the change in the object's kinetic energy during segment 2?",
    "choices": [
     {
      "label": "A",
@@ -27706,7 +27706,7 @@
     {
      "file": "ap1_u3_31_pq2.png",
      "rel": "media/ap1_u3_31_pq2.png",
-     "width": 0.45
+     "width": 0.32
     }
    ],
    "difficulty": "",
@@ -28021,7 +28021,7 @@
    "topic_title": "Work",
    "number": 6,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u3_32_pq6.png}\n\nA cart is traveling in the positive direction with speed $v_{0}$ on a horizontal, frictionless track when it reaches position $x=0$. The graph above shows the net horizontal force exerted on the cart as a function of position between $x=0$ and $x=1\\ \\mathrm{m}$. The cart's speed at $x=1\\ \\mathrm{m}$ is $v_{f}$.\n\nHow does $v_{f}$ compare to $v_{0}$?",
+   "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u3_32_pq6.png}\n\nA cart is traveling in the positive direction with speed $v_{0}$ on a horizontal, frictionless track when it reaches position $x=0$. The graph above shows the net horizontal force exerted on the cart as a function of position between $x=0$ and $x=1\\ \\mathrm{m}$. The cart's speed at $x=1\\ \\mathrm{m}$ is $v_{f}$.\n\nHow does $v_{f}$ compare to $v_{0}$?",
    "choices": [
     {
      "label": "A",
@@ -28046,7 +28046,7 @@
     {
      "file": "ap1_u3_32_pq6.png",
      "rel": "media/ap1_u3_32_pq6.png",
-     "width": 0.36
+     "width": 0.27
     }
    ],
    "difficulty": "",
@@ -28375,15 +28375,15 @@
    "choices": [
     {
      "label": "A",
-     "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u3_32_pq13a.png}"
+     "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u3_32_pq13a.png}"
     },
     {
      "label": "B",
-     "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u3_32_pq13b.png}"
+     "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u3_32_pq13b.png}"
     },
     {
      "label": "C",
-     "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u3_32_pq13c.png}"
+     "text": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u3_32_pq13c.png}"
     },
     {
      "label": "D",
@@ -28391,7 +28391,7 @@
     },
     {
      "label": "E",
-     "text": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u3_32_pq13e.png}"
+     "text": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u3_32_pq13e.png}"
     }
    ],
    "answer": "B",
@@ -28786,7 +28786,7 @@
    "topic_title": "Work",
    "number": 22,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u3_32_pq22.png}\n\nA 2 kg box is pushed from rest across a horizontal surface where friction between the box and the surface is negligible. Students record the applied force at several equally spaced positions while pushing the box and create the graph shown. The change in momentum of the box is most nearly",
+   "stem": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u3_32_pq22.png}\n\nA 2 kg box is pushed from rest across a horizontal surface where friction between the box and the surface is negligible. Students record the applied force at several equally spaced positions while pushing the box and create the graph shown. The change in momentum of the box is most nearly",
    "choices": [
     {
      "label": "A",
@@ -28811,7 +28811,7 @@
     {
      "file": "ap1_u3_32_pq22.png",
      "rel": "media/ap1_u3_32_pq22.png",
-     "width": 0.43
+     "width": 0.29
     }
    ],
    "difficulty": "",
@@ -29583,7 +29583,7 @@
    "topic_title": "Potential Energy",
    "number": 5,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u3_33_pq5.png}\n\nA 4 kg block is pushed up an incline that makes a $30^{\\circ}$ angle with the horizontal, as shown in the figure. Once the block is pushed a distance $d=5.0$ m up the incline, the block remains at rest. What is the approximate change in the gravitational potential energy of the block-Earth system when the block is held at rest compared to its original location at the bottom of the incline?",
+   "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u3_33_pq5.png}\n\nA 4 kg block is pushed up an incline that makes a $30^{\\circ}$ angle with the horizontal, as shown in the figure. Once the block is pushed a distance $d=5.0$ m up the incline, the block remains at rest. What is the approximate change in the gravitational potential energy of the block-Earth system when the block is held at rest compared to its original location at the bottom of the incline?",
    "choices": [
     {
      "label": "A",
@@ -29608,7 +29608,7 @@
     {
      "file": "ap1_u3_33_pq5.png",
      "rel": "media/ap1_u3_33_pq5.png",
-     "width": 0.36
+     "width": 0.27
     }
    ],
    "difficulty": "",
@@ -29942,7 +29942,7 @@
    "topic_title": "Potential Energy",
    "number": 13,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u3_33_pq13.png}\n\nAn object with mass m is suspended at rest from a spring with a spring constant of 200 N/m. The length of the spring is 5.0 cm longer than its unstretched length $L$, as shown above. A person then exerts a force on the object and stretches the spring an additional 5.0 cm. What is the total energy stored in the spring at the new stretched length?",
+   "stem": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u3_33_pq13.png}\n\nAn object with mass m is suspended at rest from a spring with a spring constant of 200 N/m. The length of the spring is 5.0 cm longer than its unstretched length $L$, as shown above. A person then exerts a force on the object and stretches the spring an additional 5.0 cm. What is the total energy stored in the spring at the new stretched length?",
    "choices": [
     {
      "label": "A",
@@ -29967,7 +29967,7 @@
     {
      "file": "ap1_u3_33_pq13.png",
      "rel": "media/ap1_u3_33_pq13.png",
-     "width": 0.54
+     "width": 0.26
     }
    ],
    "difficulty": "",
@@ -30455,7 +30455,7 @@
    "topic_title": "Conservation of Energy",
    "number": 9,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.66\\linewidth]{media/ap1_u3_34_pq9.png}\n\nAn amusement park ride has two identical carriages that revolve around the center of the ride's axle, as shown in the figure. Both carts travel at a constant tangential speed at all points along the circular path. At what position is the total mechanical energy of the cart-cart-Earth system at its maximum value?",
+   "stem": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u3_34_pq9.png}\n\nAn amusement park ride has two identical carriages that revolve around the center of the ride's axle, as shown in the figure. Both carts travel at a constant tangential speed at all points along the circular path. At what position is the total mechanical energy of the cart-cart-Earth system at its maximum value?",
    "choices": [
     {
      "label": "A",
@@ -30480,7 +30480,7 @@
     {
      "file": "ap1_u3_34_pq9.png",
      "rel": "media/ap1_u3_34_pq9.png",
-     "width": 0.66
+     "width": 0.26
     }
    ],
    "difficulty": "",
@@ -32199,7 +32199,7 @@
    "topic_title": "Conservation of Energy",
    "number": 46,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u3_34_pq46.png}\n\nA 0.5 kg pendulum bob is raised to 1.0 m above the floor, as shown in the figure above. The bob is then released from rest. When the bob is 0.8 m above the floor, its speed is most nearly",
+   "stem": "\\includegraphics[width=0.14\\linewidth]{media/ap1_u3_34_pq46.png}\n\nA 0.5 kg pendulum bob is raised to 1.0 m above the floor, as shown in the figure above. The bob is then released from rest. When the bob is 0.8 m above the floor, its speed is most nearly",
    "choices": [
     {
      "label": "A",
@@ -32224,7 +32224,7 @@
     {
      "file": "ap1_u3_34_pq46.png",
      "rel": "media/ap1_u3_34_pq46.png",
-     "width": 0.23
+     "width": 0.14
     }
    ],
    "difficulty": "",
@@ -32334,7 +32334,7 @@
    "topic_title": "Conservation of Energy",
    "number": 49,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.70\\linewidth]{media/ap1_u3_34_pq49.png}\n\nA planet orbits a star along an elliptical path, as shown in the figure above. How do the planet's kinetic energy and the total mechanical energy of the star-planet system change as the planet moves from point X to point Y?",
+   "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u3_34_pq49.png}\n\nA planet orbits a star along an elliptical path, as shown in the figure above. How do the planet's kinetic energy and the total mechanical energy of the star-planet system change as the planet moves from point X to point Y?",
    "choices": [
     {
      "label": "A",
@@ -32363,7 +32363,7 @@
     {
      "file": "ap1_u3_34_pq49.png",
      "rel": "media/ap1_u3_34_pq49.png",
-     "width": 0.7
+     "width": 0.51
     }
    ],
    "difficulty": "",
@@ -33816,7 +33816,7 @@
    "topic_title": "Change in Momentum and Impulse",
    "number": 8,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.56\\linewidth]{media/ap1_u4_42_pq8.png}\n\nObjects X and Y are constrained to move along a straight line. The graphs above show the net force exerted along that line on each of the objects as functions of time. Which of the following correctly ranks the change in momentum $\\Delta p$ of the objects?",
+   "stem": "\\includegraphics[width=0.35\\linewidth]{media/ap1_u4_42_pq8.png}\n\nObjects X and Y are constrained to move along a straight line. The graphs above show the net force exerted along that line on each of the objects as functions of time. Which of the following correctly ranks the change in momentum $\\Delta p$ of the objects?",
    "choices": [
     {
      "label": "A",
@@ -33841,7 +33841,7 @@
     {
      "file": "ap1_u4_42_pq8.png",
      "rel": "media/ap1_u4_42_pq8.png",
-     "width": 0.56
+     "width": 0.35
     }
    ],
    "difficulty": "",
@@ -33976,7 +33976,7 @@
    "topic_title": "Change in Momentum and Impulse",
    "number": 11,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u4_42_pq11.png}\n\n\\includegraphics[width=0.23\\linewidth]{media/ap1_u4_42_pq11b.png}\n\nA dart of mass $m_{d}$ is launched straight upward toward a block of mass $m_{b}$ that hangs at rest from a string, as shown in Figure 1. Immediately before the dart collides with the block, the dart has a speed $v_{0}$. The dart then collides with and sticks to the block, and the dart-block system travels upward to a height $H$ before the system comes to rest, as shown in Figure 2. What is the change in momentum of the dart-block system immediately before the collision to the instant when the system comes to rest?",
+   "stem": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u4_42_pq11.png}\n\n\\includegraphics[width=0.07\\linewidth]{media/ap1_u4_42_pq11b.png}\n\nA dart of mass $m_{d}$ is launched straight upward toward a block of mass $m_{b}$ that hangs at rest from a string, as shown in Figure 1. Immediately before the dart collides with the block, the dart has a speed $v_{0}$. The dart then collides with and sticks to the block, and the dart-block system travels upward to a height $H$ before the system comes to rest, as shown in Figure 2. What is the change in momentum of the dart-block system immediately before the collision to the instant when the system comes to rest?",
    "choices": [
     {
      "label": "A",
@@ -34006,7 +34006,7 @@
     {
      "file": "ap1_u4_42_pq11b.png",
      "rel": "media/ap1_u4_42_pq11b.png",
-     "width": 0.23
+     "width": 0.07
     }
    ],
    "difficulty": "",
@@ -34529,7 +34529,7 @@
    "topic_title": "Change in Momentum and Impulse",
    "number": 23,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.55\\linewidth]{media/ap1_u4_42_pq23.png}\n\nAn object is initially at rest. A varying force is applied to the object as shown in the graph. Which of the following correctly explains the momentum of the object at time $t = 7$ s?",
+   "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u4_42_pq23.png}\n\nAn object is initially at rest. A varying force is applied to the object as shown in the graph. Which of the following correctly explains the momentum of the object at time $t = 7$ s?",
    "choices": [
     {
      "label": "A",
@@ -34554,7 +34554,7 @@
     {
      "file": "ap1_u4_42_pq23.png",
      "rel": "media/ap1_u4_42_pq23.png",
-     "width": 0.55
+     "width": 0.39
     }
    ],
    "difficulty": "",
@@ -38043,19 +38043,19 @@
    "choices": [
     {
      "label": "A",
-     "text": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u4_44_pq14a.png}"
+     "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u4_44_pq14a.png}"
     },
     {
      "label": "B",
-     "text": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u4_44_pq14b.png}"
+     "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u4_44_pq14b.png}"
     },
     {
      "label": "C",
-     "text": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u4_44_pq14c.png}"
+     "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u4_44_pq14c.png}"
     },
     {
      "label": "D",
-     "text": "\\includegraphics[width=0.42\\linewidth]{media/ap1_u4_44_pq14d.png}"
+     "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u4_44_pq14d.png}"
     }
    ],
    "answer": "C",
@@ -38812,7 +38812,7 @@
    "topic_title": "Rotational Kinematics",
    "number": 3,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u5_51_pq3.png}\n\nA graph of the angular velocity $\\omega$ as a function of time $t$ is shown for an object that rotates about an axis. Three time intervals, 1-3, are shown. Which of the following correctly compares the angular displacement $\\Delta\\theta$ of the object during each time interval?",
+   "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u5_51_pq3.png}\n\nA graph of the angular velocity $\\omega$ as a function of time $t$ is shown for an object that rotates about an axis. Three time intervals, 1-3, are shown. Which of the following correctly compares the angular displacement $\\Delta\\theta$ of the object during each time interval?",
    "choices": [
     {
      "label": "A",
@@ -38837,7 +38837,7 @@
     {
      "file": "ap1_u5_51_pq3.png",
      "rel": "media/ap1_u5_51_pq3.png",
-     "width": 0.49
+     "width": 0.33
     }
    ],
    "difficulty": "",
@@ -39171,7 +39171,7 @@
    "topic_title": "Torque",
    "number": 1,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u5_53_pq1.png}\n\nA uniform ladder of mass $M$ and length $L$ rests against a smooth wall at an angle $\\theta_{0}$, as shown in the figure. What is the torque due to the weight of the ladder about its base?",
+   "stem": "\\includegraphics[width=0.25\\linewidth]{media/ap1_u5_53_pq1.png}\n\nA uniform ladder of mass $M$ and length $L$ rests against a smooth wall at an angle $\\theta_{0}$, as shown in the figure. What is the torque due to the weight of the ladder about its base?",
    "choices": [
     {
      "label": "A",
@@ -39196,7 +39196,7 @@
     {
      "file": "ap1_u5_53_pq1.png",
      "rel": "media/ap1_u5_53_pq1.png",
-     "width": 0.33
+     "width": 0.25
     }
    ],
    "difficulty": "",
@@ -39277,7 +39277,7 @@
     },
     {
      "label": "D",
-     "text": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u5_53_pq3d.png}"
+     "text": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u5_53_pq3d.png}"
     }
    ],
    "answer": "A",
@@ -41006,19 +41006,19 @@
    "choices": [
     {
      "label": "A",
-     "text": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u5_56_pq10a.png}"
+     "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u5_56_pq10a.png}"
     },
     {
      "label": "B",
-     "text": "\\includegraphics[width=0.48\\linewidth]{media/ap1_u5_56_pq10b.png}"
+     "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u5_56_pq10b.png}"
     },
     {
      "label": "C",
-     "text": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u5_56_pq10c.png}"
+     "text": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u5_56_pq10c.png}"
     },
     {
      "label": "D",
-     "text": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u5_56_pq10d.png}"
+     "text": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u5_56_pq10d.png}"
     }
    ],
    "answer": "C",
@@ -45857,7 +45857,7 @@
    "topic_title": "Pressure",
    "number": 1,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u8_82_pq1.png}\n\nTwo fluids of densities $\\rho$ and $2\\rho$ are layered in a cylindrical container of diameter $d$, as shown above. The height of each fluid is $h$, and the pressure at the top of the column is $P_{0}$. What is the absolute pressure at the inside surface of the bottom of the container?",
+   "stem": "\\includegraphics[width=0.20\\linewidth]{media/ap1_u8_82_pq1.png}\n\nTwo fluids of densities $\\rho$ and $2\\rho$ are layered in a cylindrical container of diameter $d$, as shown above. The height of each fluid is $h$, and the pressure at the top of the column is $P_{0}$. What is the absolute pressure at the inside surface of the bottom of the container?",
    "choices": [
     {
      "label": "A",
@@ -45886,7 +45886,7 @@
     {
      "file": "ap1_u8_82_pq1.png",
      "rel": "media/ap1_u8_82_pq1.png",
-     "width": 0.31
+     "width": 0.2
     }
    ],
    "difficulty": "",
@@ -47054,7 +47054,7 @@
    "topic_title": "Fluids and Newton's Laws",
    "number": 20,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u8_83_pq20.png}\n\nA cube of mass $m$ with sides of length $s$ is completely submerged in a tank of fluid of density $\\rho$ and held in place by a string attached to the bottom of the tank, as shown above. The height of the fluid is $h$, and the string has a nonzero tension $F_{T}$.\n\nWhich of the following indicates how the density of the cube compares with the density of the fluid and provides correct evidence for the comparison?",
+   "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u8_83_pq20.png}\n\nA cube of mass $m$ with sides of length $s$ is completely submerged in a tank of fluid of density $\\rho$ and held in place by a string attached to the bottom of the tank, as shown above. The height of the fluid is $h$, and the string has a nonzero tension $F_{T}$.\n\nWhich of the following indicates how the density of the cube compares with the density of the fluid and provides correct evidence for the comparison?",
    "choices": [
     {
      "label": "A",
@@ -47079,7 +47079,7 @@
     {
      "file": "ap1_u8_83_pq20.png",
      "rel": "media/ap1_u8_83_pq20.png",
-     "width": 0.54
+     "width": 0.39
     }
    ],
    "difficulty": "",
@@ -47099,7 +47099,7 @@
    "topic_title": "Fluids and Newton's Laws",
    "number": 21,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u8_83_pq20.png}\n\nA cube of mass $m$ with sides of length $s$ is completely submerged in a tank of fluid of density $\\rho$ and held in place by a string attached to the bottom of the tank, as shown above. The height of the fluid is $h$, and the string has a nonzero tension $F_{T}$.\n\nWhich of the following is a correct expression for the density of the cube?",
+   "stem": "\\includegraphics[width=0.39\\linewidth]{media/ap1_u8_83_pq20.png}\n\nA cube of mass $m$ with sides of length $s$ is completely submerged in a tank of fluid of density $\\rho$ and held in place by a string attached to the bottom of the tank, as shown above. The height of the fluid is $h$, and the string has a nonzero tension $F_{T}$.\n\nWhich of the following is a correct expression for the density of the cube?",
    "choices": [
     {
      "label": "A",
@@ -47124,7 +47124,7 @@
     {
      "file": "ap1_u8_83_pq20.png",
      "rel": "media/ap1_u8_83_pq20.png",
-     "width": 0.54
+     "width": 0.39
     }
    ],
    "difficulty": "",
@@ -47228,7 +47228,7 @@
    "topic_title": "Fluids and Newton's Laws",
    "number": 24,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u8_83_pq24.png}\n\nA submarine of mass $3.6\\times 10^{6}$ kg is submerged in water and at equilibrium. Inside of the submarine are ballast tanks filled with water. Some of the water in the ballast tanks is then ejected, decreasing the density of the submarine. The free-body diagram in the figure shows the magnitude and direction of the forces acting on the submarine after the water is ejected. The acceleration of the submarine is most nearly",
+   "stem": "\\includegraphics[width=0.28\\linewidth]{media/ap1_u8_83_pq24.png}\n\nA submarine of mass $3.6\\times 10^{6}$ kg is submerged in water and at equilibrium. Inside of the submarine are ballast tanks filled with water. Some of the water in the ballast tanks is then ejected, decreasing the density of the submarine. The free-body diagram in the figure shows the magnitude and direction of the forces acting on the submarine after the water is ejected. The acceleration of the submarine is most nearly",
    "choices": [
     {
      "label": "A",
@@ -47253,7 +47253,7 @@
     {
      "file": "ap1_u8_83_pq24.png",
      "rel": "media/ap1_u8_83_pq24.png",
-     "width": 0.37
+     "width": 0.28
     }
    ],
    "difficulty": "",
@@ -47570,7 +47570,7 @@
    "topic_title": "Fluids and Newton's Laws",
    "number": 32,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.70\\linewidth]{media/ap1_u8_83_pq32.png}\n\nA hollow sphere with mass 100.0 kg and volume $0.50\\ \\mathrm{m^{3}}$ is submerged in water with density $1000\\ \\mathrm{kg/m^{3}}$ and is being held at rest by a rope of negligible mass, as shown in the figure. The buoyant force on the sphere is the product of its volume, the water density, and the acceleration due to gravity. Which of the following shows a correct free-body diagram for the sphere?",
+   "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u8_83_pq32.png}\n\nA hollow sphere with mass 100.0 kg and volume $0.50\\ \\mathrm{m^{3}}$ is submerged in water with density $1000\\ \\mathrm{kg/m^{3}}$ and is being held at rest by a rope of negligible mass, as shown in the figure. The buoyant force on the sphere is the product of its volume, the water density, and the acceleration due to gravity. Which of the following shows a correct free-body diagram for the sphere?",
    "choices": [
     {
      "label": "A",
@@ -47595,7 +47595,7 @@
     {
      "file": "ap1_u8_83_pq32.png",
      "rel": "media/ap1_u8_83_pq32.png",
-     "width": 0.7
+     "width": 0.3
     }
    ],
    "difficulty": "",
@@ -47615,7 +47615,7 @@
    "topic_title": "Fluids and Newton's Laws",
    "number": 33,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.70\\linewidth]{media/ap1_u8_83_pq33.png}\n\nAn object is held in equilibrium, submerged in a fluid by a piston. Which of the following is a possible free-body diagram for the object?",
+   "stem": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u8_83_pq33.png}\n\nAn object is held in equilibrium, submerged in a fluid by a piston. Which of the following is a possible free-body diagram for the object?",
    "choices": [
     {
      "label": "A",
@@ -47640,7 +47640,7 @@
     {
      "file": "ap1_u8_83_pq33.png",
      "rel": "media/ap1_u8_83_pq33.png",
-     "width": 0.7
+     "width": 0.29
     }
    ],
    "difficulty": "",
@@ -49038,7 +49038,7 @@
    "topic_title": "Fluids and Conservation Laws",
    "number": 9,
    "qtype": "mcq",
-   "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u8_84_pq9.png}\n\nThe figure shows a container filled with water to a depth $d$. The container has a hole a distance $y$ above its bottom, allowing water to exit with an initially horizontal velocity. Which of the following correctly predicts and explains how the speed of the water as it exits the hole would change if the distance $y$ above the bottom of the container increased?",
+   "stem": "\\includegraphics[width=0.14\\linewidth]{media/ap1_u8_84_pq9.png}\n\nThe figure shows a container filled with water to a depth $d$. The container has a hole a distance $y$ above its bottom, allowing water to exit with an initially horizontal velocity. Which of the following correctly predicts and explains how the speed of the water as it exits the hole would change if the distance $y$ above the bottom of the container increased?",
    "choices": [
     {
      "label": "A",
@@ -49063,7 +49063,7 @@
     {
      "file": "ap1_u8_84_pq9.png",
      "rel": "media/ap1_u8_84_pq9.png",
-     "width": 0.27
+     "width": 0.14
     }
    ],
    "difficulty": "",
@@ -50901,7 +50901,7 @@
    "topic_title": "Unit Practice",
    "number": 2,
    "qtype": "frq",
-   "stem": "\\includegraphics[width=0.72\\linewidth]{media/ap1_u1_10_pq2.png}\n\nA student wishing to determine experimentally the acceleration $g$ due to gravity has an apparatus that holds a small steel sphere above a recording plate, as shown above. When the sphere is released, a timer automatically begins recording the time of fall. The timer automatically stops when the sphere strikes the recording plate. The student measures the time of fall for different values of the distance $D$ shown above and records the data in the table below. These data points are also plotted on the graph.",
+   "stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u1_10_pq2.png}\n\nA student wishing to determine experimentally the acceleration $g$ due to gravity has an apparatus that holds a small steel sphere above a recording plate, as shown above. When the sphere is released, a timer automatically begins recording the time of fall. The timer automatically stops when the sphere strikes the recording plate. The student measures the time of fall for different values of the distance $D$ shown above and records the data in the table below. These data points are also plotted on the graph.",
    "choices": [],
    "answer": "",
    "solution": "Part (a). The distance grows faster than the time, so the curve through the points is not a straight line: it is concave up and stays close to all five data points.\n\nPart (b). The data obey $D = \\frac{1}{2}gt^{2}$. Graph $D$ against $t^{2}$ and the relationship is linear, with slope $\\frac{1}{2}g$; graphing $\\sqrt{D}$ against $t$ is equally linear.\n\nPart (c). Put $D$ on the vertical axis and $t^{2}$ on the horizontal axis, choose scales that use most of the grid, plot the five points, and draw the straight line that best follows them. For example, $t^{2}$ runs from 0.02 to 0.40 s² and $D$ from 0.1 m to 2.0 m.\n\nPart (d). From the example graph, slope $= \\frac{(2.0 - 0.1)\\ \\mathrm{m}}{(0.41 - 0.02)\\ \\mathrm{s}^{2}} = 4.9\\ \\mathrm{m/s}^{2}$. Since $D = \\frac{1}{2}gt^{2}$, the slope is $\\frac{1}{2}g$, so\n\n$g = 2(4.9\\ \\mathrm{m/s}^{2}) = 9.8\\ \\mathrm{m/s}^{2}$.\n\nPart (e). Repeated trials average out the random error in starting and stopping the timer. Answers that only reduce air resistance, such as doing the experiment in a vacuum, earn less credit because the timing error is the larger effect.",
@@ -50909,7 +50909,7 @@
     {
      "file": "ap1_u1_10_pq2.png",
      "rel": "media/ap1_u1_10_pq2.png",
-     "width": 0.72
+     "width": 0.32
     },
     {
      "file": "ap1_u1_10_pq2b.png",
@@ -51359,7 +51359,7 @@
    "topic_title": "Unit Practice",
    "number": 1,
    "qtype": "frq",
-   "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u2_20_pq1.png}\n\nA coin C of mass 0.0050 kg is placed on a horizontal disk at a distance of 0.14 m from the center, as shown above. The disk rotates at a constant rate in a counterclockwise direction as seen from above. The coin does not slip, and the time it takes for the coin to make a complete revolution is 1.5 s.",
+   "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u2_20_pq1.png}\n\nA coin C of mass 0.0050 kg is placed on a horizontal disk at a distance of 0.14 m from the center, as shown above. The disk rotates at a constant rate in a counterclockwise direction as seen from above. The coin does not slip, and the time it takes for the coin to make a complete revolution is 1.5 s.",
    "choices": [],
    "answer": "",
    "solution": "Part (a). The coin moves counterclockwise, so its velocity vector is tangent to the circle at the coin's position, perpendicular to the radius drawn to the coin. Uniform circular motion has no tangential acceleration, so the only acceleration is centripetal: an arrow along the radius, pointing toward the center of the disk.\n\nPart (b). One revolution carries the coin once around the circumference $2\\pi R$, so the speed is the circumference divided by the period:\n\n$v = \\frac{2\\pi R}{T} = \\frac{2\\pi(0.14\\ \\mathrm{m})}{1.5\\ \\mathrm{s}} = 0.60\\ \\mathrm{m/s}$\n\nPart (c). The coin travels in a circle, so static friction must supply the centripetal force. At the instant the coin is about to slip the friction is at its maximum, $f = \\mu_{s}N = \\mu_{s}mg$:\n\n$\\mu_{s}mg = \\frac{mv^{2}}{r}$\n\n$v = \\sqrt{\\mu_{s}rg} = \\sqrt{(0.50)(0.14\\ \\mathrm{m})(9.8\\ \\mathrm{m/s}^{2})} = 0.83\\ \\mathrm{m/s}$\n\nPart (d). Doubling the mass doubles the maximum static friction ($\\mu_{s}2mg$) and at the same time doubles the centripetal force needed at a given speed ($2mv^{2}/r$). Since the mass appears on both sides of $\\mu_{s}mg = mv^{2}/r$, it cancels and the slipping speed $v = \\sqrt{\\mu_{s}rg}$ is unchanged.",
@@ -51367,7 +51367,7 @@
     {
      "file": "ap1_u2_20_pq1.png",
      "rel": "media/ap1_u2_20_pq1.png",
-     "width": 0.4
+     "width": 0.3
     },
     {
      "file": "ap1_u2_20_pq1b.png",
@@ -51893,7 +51893,7 @@
    "topic_title": "Unit Practice",
    "number": 8,
    "qtype": "frq",
-   "stem": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u2_20_pq8.png}\n\nA toy consists of two identical solid spheres connected by a string with negligible mass. The toy is thrown at an angle above the horizontal (not straight up) such that the string remains taut and both spheres are revolving counterclockwise in a vertical plane around the center of the string, as shown above.",
+   "stem": "\\includegraphics[width=0.20\\linewidth]{media/ap1_u2_20_pq8.png}\n\nA toy consists of two identical solid spheres connected by a string with negligible mass. The toy is thrown at an angle above the horizontal (not straight up) such that the string remains taut and both spheres are revolving counterclockwise in a vertical plane around the center of the string, as shown above.",
    "choices": [],
    "answer": "",
    "solution": "Part (a). The center of the string moves like a projectile: no horizontal force acts on the system, so its horizontal velocity stays constant and graphs as a horizontal line. The vertical velocity decreases at the constant rate $g$, so it graphs as a straight line with negative slope; it passes through zero at the top of the trajectory, halfway through the flight, near $t_{f}/2$. The rotation of the spheres about the center does not move the center itself.\n\nPart (b i). Two forces act on the left sphere: the gravitational force, which is always straight down, and the tension of the string, which pulls along the string toward the center of the string, i.e. down and to the right along the dashed line. No other force is present once the toy has left the hand.\n\nPart (b ii). For the toy as a whole the string tension is an internal force, so it does not appear. The only external force is gravity on the two spheres, which acts straight down through the center of mass.\n\nPart (b iii). At the top of the trajectory the vertical component of the velocity is zero, so the speed is the horizontal component, which is constant throughout the flight:\n\n$v = v_{x} = v_{0}\\cos\\theta = (15\\ \\mathrm{m/s})\\cos 60^{\\circ} = 7.5\\ \\mathrm{m/s}$",
@@ -51901,7 +51901,7 @@
     {
      "file": "ap1_u2_20_pq8.png",
      "rel": "media/ap1_u2_20_pq8.png",
-     "width": 0.29
+     "width": 0.2
     },
     {
      "file": "ap1_u2_20_pq8b.png",
@@ -53499,7 +53499,7 @@
     {
      "file": "ap1_u2_20_pq28d.png",
      "rel": "media/ap1_u2_20_pq28d.png",
-     "width": 0.49
+     "width": 0.36
     },
     {
      "file": "ap1_u2_20_pq28e.png",
@@ -53509,7 +53509,7 @@
     {
      "file": "ap1_u2_20_pq28f.png",
      "rel": "media/ap1_u2_20_pq28f.png",
-     "width": 0.49
+     "width": 0.23
     }
    ],
    "difficulty": "",
@@ -53549,7 +53549,7 @@
     {
      "label": "c",
      "prompt": "The car is at point C and is being pulled up the $30^{\\circ}$ incline with a constant speed of 30 m/s.\n\n$T_{h} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$\\quad $T_{v} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$",
-     "pre": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_20_pq28d.png}",
+     "pre": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u2_20_pq28d.png}",
      "answer": "$T_{h} = 0$; $T_{v} = 1.0\\ \\mathrm{N}$",
      "solution": "Constant speed on a straight incline means zero acceleration, so the net force on the ball is zero and the string hangs parallel to the vertical dashed line. The tension balances the weight alone:\n\n$T_{h} = 0$  and  $T_{v} = mg = (0.10\\ \\mathrm{kg})(10\\ \\mathrm{m/s}^{2}) = 1.0\\ \\mathrm{N}$"
     },
@@ -53563,7 +53563,7 @@
     {
      "label": "e",
      "prompt": "The car is at point E moving upside down with an instantaneous speed of 25 m/s and no tangential acceleration at the top of the vertical loop of radius 25 meters.\n\n$T_{h} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$\\quad $T_{v} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$",
-     "pre": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_20_pq28f.png}",
+     "pre": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u2_20_pq28f.png}",
      "answer": "$T_{h} = 0$; $T_{v} = 1.5\\ \\mathrm{N}$, directed downward on the ball",
      "solution": "At the top of the loop the centripetal acceleration points straight down with magnitude\n\n$a_{c} = \\frac{v^{2}}{r} = \\frac{(25\\ \\mathrm{m/s})^{2}}{25\\ \\mathrm{m}} = 25\\ \\mathrm{m/s}^{2}$\n\nso the net downward force needed is $ma_{c} = 2.5\\ \\mathrm{N}$. The weight already supplies 1.0 N downward, so the string must pull downward with the remaining $2.5\\ \\mathrm{N} - 1.0\\ \\mathrm{N} = 1.5\\ \\mathrm{N}$. The car is upside down, so this corresponds to the ball hanging from the string in the inverted direction, and there is no horizontal component."
     }
@@ -59100,7 +59100,7 @@
    "topic_title": "Unit Practice",
    "number": 4,
    "qtype": "frq",
-   "stem": "\\includegraphics[width=0.46\\linewidth]{media/ap1_u6_60_pq4.png}\n\nTwo ladybugs are standing on a rotating disk that is spinning counterclockwise, as shown in the figure above. Assume that friction in the bearings of the axle is negligible.",
+   "stem": "\\includegraphics[width=0.30\\linewidth]{media/ap1_u6_60_pq4.png}\n\nTwo ladybugs are standing on a rotating disk that is spinning counterclockwise, as shown in the figure above. Assume that friction in the bearings of the axle is negligible.",
    "choices": [],
    "answer": "",
    "solution": "Part (a)(i). The two ladybugs stand on the same rigid disk, so they turn through the same angle in the same time and all points on the disk share the same angular speed $\\omega = \\frac{\\Delta\\theta}{\\Delta t}$. Ladybug A is farther from the axle than ladybug B, but that does not change the angular speed, only the linear speed.\n\nPart (a)(ii). Both ladybugs have the same angular speed $\\omega$, but the linear speed of a point is $v = \\omega r$, where $r$ is its distance from the center. In the figure ladybug A is farther from the axle than ladybug B, so $r_{A} > r_{B}$ and the linear speed of ladybug A is greater.\n\nPart (b). With negligible friction in the bearings there is no external torque on the ladybugs-disk system, so its total angular momentum is conserved. By walking in the direction of rotation, ladybug A gains angular momentum about the axle; to keep the total constant the disk must lose the same amount, so the magnitude of the disk's angular momentum decreases. (Equivalently, while the ladybug accelerates it pushes the disk backward and exerts a torque opposite to the disk's rotation.)\n\nPart (c)(i). With negligible friction in the axle there is no net external torque, so the angular momentum of the ladybug-disk system is conserved:\n\n$I_{2}\\omega_{2} = I_{1}\\omega_{1}$\n\nOne rotation takes 2.5 s before and 2.0 s after, so $\\omega_{1} = 1/2.5$ and $\\omega_{2} = 1/2.0$ rotations per second (that is, $2\\pi/2.5$ and $2\\pi/2.0$ rad/s). Solving for $I_{2}$:\n\n$I_{2} = \\frac{\\omega_{1}}{\\omega_{2}}I_{1} = \\frac{1/2.5}{1/2.0}I_{1} = \\frac{2.0}{2.5}I_{1} = \\frac{4}{5}I_{1}$\n\nThe system's rotational inertia drops because the ladybug is closer to the axis, and the disk spins faster to compensate.\n\nPart (c)(ii). The disk's motion changes while the ladybug walks inward: the system's rotational inertia falls and the disk ends up completing a rotation in 2.0 s instead of 2.5 s, so the disk's angular momentum changes. A change in the disk's angular momentum requires a net torque on the disk, which the ladybug exerts. Equivalently, while the ladybug accelerates to stay with the rotating disk, the disk pushes it sideways and, by Newton's third law, the ladybug pushes back on the disk with a non-radial force that torques the disk.",
@@ -59108,7 +59108,7 @@
     {
      "file": "ap1_u6_60_pq4.png",
      "rel": "media/ap1_u6_60_pq4.png",
-     "width": 0.46
+     "width": 0.3
     },
     {
      "file": "ap1_u6_60_pq4b.png",
@@ -60297,7 +60297,7 @@
    "topic_title": "Unit Practice",
    "number": 9,
    "qtype": "frq",
-   "stem": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u7_70_pq9.png}\n\nA group of students must determine the spring constant $k$ of a spring that hangs vertically from a ring stand. The students attach a block to the bottom of the vertical spring, as shown in Figure 1. The students then pull the block-spring system 0.5 m below the system's equilibrium position and release the system so that it oscillates. The students record the mass $M$ of the block and the period of oscillation $T$ for several trials, as shown in the table.",
+   "stem": "\\includegraphics[width=0.13\\linewidth]{media/ap1_u7_70_pq9.png}\n\nA group of students must determine the spring constant $k$ of a spring that hangs vertically from a ring stand. The students attach a block to the bottom of the vertical spring, as shown in Figure 1. The students then pull the block-spring system 0.5 m below the system's equilibrium position and release the system so that it oscillates. The students record the mass $M$ of the block and the period of oscillation $T$ for several trials, as shown in the table.",
    "choices": [],
    "answer": "",
    "solution": "Part (a i). For a block of mass $M$ on a spring of constant $k$,\n\n$T = 2\\pi\\sqrt{\\frac{M}{k}}$\n\nso $T^{2} = \\frac{4\\pi^{2}}{k}M$. Graphing $T^{2}$ (in $\\mathrm{s}^{2}$) on the vertical axis against $M$ (in kg) on the horizontal axis gives a straight line through the origin with slope $\\frac{4\\pi^{2}}{k}$, from which $k$ can be found. Graphing $T$ against $\\sqrt{M}$, or $T^{2}$ against $4\\pi^{2}M$, is equally linear.\n\nPart (a ii). Compute $T^{2}$ for each trial: $0.77^{2} = 0.59\\ \\mathrm{s}^{2}$, $1.07^{2} = 1.15\\ \\mathrm{s}^{2}$, $1.29^{2} = 1.66\\ \\mathrm{s}^{2}$ and $1.50^{2} = 2.25\\ \\mathrm{s}^{2}$. Put $T^{2}$ in $\\mathrm{s}^{2}$ on the vertical axis and $M$ in kg on the horizontal axis, choose linear scales that use at least half the grid (for example $M$ from 0 to 1.4 kg and $T^{2}$ from 0 to 2.5 $\\mathrm{s}^{2}$), label both axes with units, plot the four points and draw the straight best-fit line through the origin.\n\nPart (a iii). The slope of the $T^{2}$ versus $M$ line equals $\\frac{4\\pi^{2}}{k}$. From the best-fit line, for example using $(0\\ \\mathrm{kg}, 0)$ and $(1.2\\ \\mathrm{kg}, 2.3\\ \\mathrm{s}^{2})$, the slope is about 1.9 $\\mathrm{s}^{2}/\\mathrm{kg}$:\n\n$k = \\frac{4\\pi^{2}}{\\text{slope}} \\approx \\frac{4\\pi^{2}}{1.9\\ \\mathrm{s}^{2}/\\mathrm{kg}} \\approx 20\\ \\mathrm{N/m}$\n\nPart (b). The period of a block-spring oscillator is $T = 2\\pi\\sqrt{\\frac{M}{k}}$, which depends only on the oscillating mass and the spring constant. Changing the oscillation from vertical to horizontal does not change either quantity, and the period does not depend on the amplitude, so pulling the block 0.8 m from equilibrium instead of 0.5 m does not change the period.\n\nPart (c). 1. Use a meterstick to measure a horizontal displacement of 0.8 m of the center of mass of the block from the block-spring system's equilibrium position.\n\n2. Release the system from rest at the 0.8 m position, with the spring horizontal.\n\n3. Use a stopwatch to measure the time it takes the block-spring system to complete 10 oscillations.\n\n4. Repeat the experiment three times and average the times to reduce experimental uncertainty.\n\n5. Divide the average time for 10 oscillations by 10 to obtain the period, and compare it with the period of oscillation for trial 1 in part (a).",
@@ -60305,7 +60305,7 @@
     {
      "file": "ap1_u7_70_pq9.png",
      "rel": "media/ap1_u7_70_pq9.png",
-     "width": 0.4
+     "width": 0.13
     },
     {
      "file": "ap1_u7_70_pq9b.png",
@@ -61182,7 +61182,7 @@
    "topic_title": "Unit Practice",
    "number": 3,
    "qtype": "frq",
-   "stem": "\\includegraphics[width=0.68\\linewidth]{media/ap1_u8_80_pq3.png}\n\nCylinders X and Y shown above are each partially filled to the same height $h$ with an incompressible oil of density $D$. Cylinder X has a cross-sectional area of $A_{X}$ and cylinder Y has a cross-sectional area of $A_{Y}$, where $A_{X} > A_{Y}$. Each cylinder is sealed by a piston that can move with negligible friction. The pistons have the same density and thickness. The piston in cylinder X has mass $M_{X}$ and the piston in cylinder Y has mass $M_{Y}$. The atmospheric pressure is $P_{\\mathrm{atm}}$.",
+   "stem": "\\includegraphics[width=0.49\\linewidth]{media/ap1_u8_80_pq3.png}\n\nCylinders X and Y shown above are each partially filled to the same height $h$ with an incompressible oil of density $D$. Cylinder X has a cross-sectional area of $A_{X}$ and cylinder Y has a cross-sectional area of $A_{Y}$, where $A_{X} > A_{Y}$. Each cylinder is sealed by a piston that can move with negligible friction. The pistons have the same density and thickness. The piston in cylinder X has mass $M_{X}$ and the piston in cylinder Y has mass $M_{Y}$. The atmospheric pressure is $P_{\\mathrm{atm}}$.",
    "choices": [],
    "answer": "",
    "solution": "Part (a). The pressure at the bottom of each cylinder is the atmospheric pressure plus the pressure due to the piston and the pressure due to the oil. The oil has the same density $D$ and the same height $h$ in both cylinders, so $Dgh$ is the same. The pistons have the same density and thickness, so their weights per area are also the same. Therefore the absolute pressures at the two bottoms are equal.\n\nPart (b). The downward force exerted by the oil is the oil pressure times the bottom area. The oil produces the same pressure $Dgh$ at the bottom of both cylinders because the oil has the same density and height. Since $A_{X} > A_{Y}$, the force $F = (Dgh)A_{X}$ on cylinder X is greater than the force on cylinder Y. Equivalently, cylinder X contains a larger volume and therefore a larger mass of oil.\n\nPart (c). The absolute pressure at the bottom of cylinder X is the sum of three contributions: the atmospheric pressure, the pressure from the piston's weight, and the oil pressure:\n\n$P_{\\mathrm{bottom}} = P_{\\mathrm{atm}} + \\frac{M_{X}g}{A_{X}} + Dgh$\n\nMultiplying by the bottom area gives the total downward force:\n\n$F_{\\mathrm{down}} = P_{\\mathrm{bottom}}A_{X} = DghA_{X} + M_{X}g + P_{\\mathrm{atm}}A_{X}$\n\nPart (d). At equilibrium the pressures exerted at the bottoms of the two connected cylinders must be equal. Removing the piston's mass from cylinder X decreases the pressure and force at the bottom of cylinder X, so oil flows from cylinder Y into cylinder X to compensate. The oil rises in cylinder X and falls in cylinder Y until the pressures are again equal. The volume of oil that leaves Y equals the volume that enters X, so $A_{X}\\Delta h_{X} = A_{Y}\\Delta h_{Y}$. Because cylinder X has the larger cross-sectional area, its oil level moves a smaller distance than the oil level in cylinder Y.",
@@ -61190,12 +61190,12 @@
     {
      "file": "ap1_u8_80_pq3.png",
      "rel": "media/ap1_u8_80_pq3.png",
-     "width": 0.68
+     "width": 0.49
     },
     {
      "file": "ap1_u8_80_pq3b.png",
      "rel": "media/ap1_u8_80_pq3b.png",
-     "width": 0.68
+     "width": 0.37
     }
    ],
    "difficulty": "",
@@ -61227,7 +61227,7 @@
     },
     {
      "label": "d",
-     "pre": "\\includegraphics[width=0.68\\linewidth]{media/ap1_u8_80_pq3b.png}\n\nCylinders X and Y are then connected by a pipe that is small enough so that the amount of oil the pipe contains is negligible. The piston above cylinder X is removed. The system comes to rest with the height of oil in each cylinder at the positions shown, where the original height $h$ is indicated on each cylinder.",
+     "pre": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u8_80_pq3b.png}\n\nCylinders X and Y are then connected by a pipe that is small enough so that the amount of oil the pipe contains is negligible. The piston above cylinder X is removed. The system comes to rest with the height of oil in each cylinder at the positions shown, where the original height $h$ is indicated on each cylinder.",
      "prompt": "In a clear, coherent paragraph-length response, use concepts of pressure and forces to explain why the system comes to rest with the oil at the heights shown. Include an explanation of why the displacements of the oil levels from the height $h$ are different for the two cylinders.",
      "answer": "The oil in cylinder X rises and the oil in cylinder Y falls until the pressures at the two bottoms are equal again; the level in X moves less than the level in Y because cylinder X has the larger area.",
      "solution": "At equilibrium the pressures exerted at the bottoms of the two connected cylinders must be equal. Removing the piston's mass from cylinder X decreases the pressure and force at the bottom of cylinder X, so oil flows from cylinder Y into cylinder X to compensate. The oil rises in cylinder X and falls in cylinder Y until the pressures are again equal. The volume of oil that leaves Y equals the volume that enters X, so $A_{X}\\Delta h_{X} = A_{Y}\\Delta h_{Y}$. Because cylinder X has the larger cross-sectional area, its oil level moves a smaller distance than the oil level in cylinder Y."
@@ -61242,7 +61242,7 @@
    "topic_title": "Unit Practice",
    "number": 4,
    "qtype": "frq",
-   "stem": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u8_80_pq4.png}\n\nCylinders X and Y shown above are each partially filled to different heights with an incompressible oil of density $D$. The height of oil $h_{X}$ in cylinder X is greater than the height of oil $h_{Y}$ in cylinder Y. Cylinder X has a cross-sectional area of $A_{X}$ and cylinder Y has a cross-sectional area of $A_{Y}$ where $A_{X} > A_{Y}$. The atmospheric pressure is $P_{\\mathrm{atm}}$.",
+   "stem": "\\includegraphics[width=0.33\\linewidth]{media/ap1_u8_80_pq4.png}\n\nCylinders X and Y shown above are each partially filled to different heights with an incompressible oil of density $D$. The height of oil $h_{X}$ in cylinder X is greater than the height of oil $h_{Y}$ in cylinder Y. Cylinder X has a cross-sectional area of $A_{X}$ and cylinder Y has a cross-sectional area of $A_{Y}$ where $A_{X} > A_{Y}$. The atmospheric pressure is $P_{\\mathrm{atm}}$.",
    "choices": [],
    "answer": "",
    "solution": "Part (a). The pressure at the bottom of each cylinder is atmospheric pressure plus the pressure due to the oil, $\\rho g h$. Both cylinders are open to the same atmosphere, and the oil density $D$ is the same, but the oil in cylinder X is deeper ($h_{X} > h_{Y}$). Therefore the oil contributes more pressure in cylinder X, so the absolute pressure at the bottom of cylinder X is greater.\n\nPart (b). The oil pressure at the bottom of cylinder X is greater because the oil is deeper, and the bottom area is also greater because $A_{X} > A_{Y}$. Since the downward force is pressure times area, $F_{X} = (Dgh_{X})A_{X}$ is greater than $F_{Y} = (Dgh_{Y})A_{Y}$. Cylinder X also contains a larger volume and mass of oil, confirming the larger force.\n\nPart (c). The absolute pressure at the bottom of cylinder X is the atmospheric pressure plus the oil pressure:\n\n$P_{\\mathrm{bottom}} = P_{\\mathrm{atm}} + Dgh_{X}$\n\nMultiplying by the bottom area gives the total downward force exerted on the bottom:\n\n$F_{\\mathrm{down}} = P_{\\mathrm{bottom}}A_{X} = Dgh_{X}A_{X} + P_{\\mathrm{atm}}A_{X}$\n\nPart (d). At equilibrium the pressures exerted at the bottoms of the two connected cylinders must be equal. Placing the piston on cylinder X adds a downward force that increases the pressure at the bottom of cylinder X, so oil is pushed from cylinder X into cylinder Y to compensate. The oil level in cylinder X falls and the level in cylinder Y rises until the pressures at the two bottoms are equal. Because the same volume change occurs in both cylinders and $A_{Y} < A_{X}$, the relation $A_{X}\\Delta h_{X} = A_{Y}\\Delta h_{Y}$ shows that the oil level in cylinder Y moves a larger distance than the oil level in cylinder X.",
@@ -61250,12 +61250,12 @@
     {
      "file": "ap1_u8_80_pq4.png",
      "rel": "media/ap1_u8_80_pq4.png",
-     "width": 0.53
+     "width": 0.33
     },
     {
      "file": "ap1_u8_80_pq4b.png",
      "rel": "media/ap1_u8_80_pq4b.png",
-     "width": 0.53
+     "width": 0.37
     }
    ],
    "difficulty": "",
@@ -61287,7 +61287,7 @@
     },
     {
      "label": "d",
-     "pre": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u8_80_pq4b.png}\n\nCylinders X and Y are then connected by a pipe, as shown above, that is small enough that the amount of oil the pipe contains is negligible. Cylinder X is sealed by a piston of mass $M$ that can move with negligible friction. The system comes to rest with the height of oil in each cylinder at the positions shown, where $h_{X}$ and $h_{Y}$ are the original heights.",
+     "pre": "\\includegraphics[width=0.37\\linewidth]{media/ap1_u8_80_pq4b.png}\n\nCylinders X and Y are then connected by a pipe, as shown above, that is small enough that the amount of oil the pipe contains is negligible. Cylinder X is sealed by a piston of mass $M$ that can move with negligible friction. The system comes to rest with the height of oil in each cylinder at the positions shown, where $h_{X}$ and $h_{Y}$ are the original heights.",
      "prompt": "In a clear, coherent paragraph-length response, use concepts of pressure and forces to explain why the system comes to rest with the oil at the heights shown. Include an explanation of why the displacements of the oil levels from their original heights are different for the two cylinders.",
      "answer": "Adding the piston increases the pressure at the bottom of cylinder X, so oil flows from X into Y until the bottom pressures are equal; the oil level in Y moves farther than the level in X because cylinder Y has the smaller area.",
      "solution": "At equilibrium the pressures exerted at the bottoms of the two connected cylinders must be equal. Placing the piston on cylinder X adds a downward force that increases the pressure at the bottom of cylinder X, so oil is pushed from cylinder X into cylinder Y to compensate. The oil level in cylinder X falls and the level in cylinder Y rises until the pressures at the two bottoms are equal. Because the same volume change occurs in both cylinders and $A_{Y} < A_{X}$, the relation $A_{X}\\Delta h_{X} = A_{Y}\\Delta h_{Y}$ shows that the oil level in cylinder Y moves a larger distance than the oil level in cylinder X."

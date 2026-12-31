@@ -158,12 +158,12 @@
     {
       "number": 6,
       "page": 6,
-      "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u3_32_pq6.png}\n\nA cart is traveling in the positive direction with speed $v_{0}$ on a horizontal, frictionless track when it reaches position $x=0$. The graph above shows the net horizontal force exerted on the cart as a function of position between $x=0$ and $x=1\\ \\mathrm{m}$. The cart's speed at $x=1\\ \\mathrm{m}$ is $v_{f}$.\n\nHow does $v_{f}$ compare to $v_{0}$?",
+      "stem": "\\includegraphics[width=0.27\\linewidth]{media/ap1_u3_32_pq6.png}\n\nA cart is traveling in the positive direction with speed $v_{0}$ on a horizontal, frictionless track when it reaches position $x=0$. The graph above shows the net horizontal force exerted on the cart as a function of position between $x=0$ and $x=1\\ \\mathrm{m}$. The cart's speed at $x=1\\ \\mathrm{m}$ is $v_{f}$.\n\nHow does $v_{f}$ compare to $v_{0}$?",
       "images": [
         {
           "file": "ap1_u3_32_pq6.png",
           "rel": "media/ap1_u3_32_pq6.png",
-          "width": 0.36
+          "width": 0.27
         }
       ],
       "choices": [
@@ -713,12 +713,12 @@
     {
       "number": 22,
       "page": 21,
-      "stem": "\\includegraphics[width=0.43\\linewidth]{media/ap1_u3_32_pq22.png}\n\nA 2 kg box is pushed from rest across a horizontal surface where friction between the box and the surface is negligible. Students record the applied force at several equally spaced positions while pushing the box and create the graph shown. The change in momentum of the box is most nearly",
+      "stem": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u3_32_pq22.png}\n\nA 2 kg box is pushed from rest across a horizontal surface where friction between the box and the surface is negligible. Students record the applied force at several equally spaced positions while pushing the box and create the graph shown. The change in momentum of the box is most nearly",
       "images": [
         {
           "file": "ap1_u3_32_pq22.png",
           "rel": "media/ap1_u3_32_pq22.png",
-          "width": 0.43
+          "width": 0.29
         }
       ],
       "choices": [

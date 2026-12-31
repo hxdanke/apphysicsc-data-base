@@ -62,12 +62,12 @@
     {
       "number": 3,
       "page": 2,
-      "stem": "\\includegraphics[width=0.47\\linewidth]{media/ap1_u3_31_q3.png}\n\nThe graph shows speed $v$ as a function of time $t$ for a 0.20 kg object traveling along a straight, horizontal track. The change in the kinetic energy of the object over the time interval shown in the graph is most nearly",
+      "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u3_31_q3.png}\n\nThe graph shows speed $v$ as a function of time $t$ for a 0.20 kg object traveling along a straight, horizontal track. The change in the kinetic energy of the object over the time interval shown in the graph is most nearly",
       "images": [
         {
           "file": "ap1_u3_31_q3.png",
           "rel": "media/ap1_u3_31_q3.png",
-          "width": 0.47
+          "width": 0.36
         }
       ],
       "choices": [

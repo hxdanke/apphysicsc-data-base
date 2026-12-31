@@ -1540,12 +1540,12 @@
     {
       "number": 46,
       "page": 43,
-      "stem": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u3_34_pq46.png}\n\nA 0.5 kg pendulum bob is raised to 1.0 m above the floor, as shown in the figure above. The bob is then released from rest. When the bob is 0.8 m above the floor, its speed is most nearly",
+      "stem": "\\includegraphics[width=0.14\\linewidth]{media/ap1_u3_34_pq46.png}\n\nA 0.5 kg pendulum bob is raised to 1.0 m above the floor, as shown in the figure above. The bob is then released from rest. When the bob is 0.8 m above the floor, its speed is most nearly",
       "images": [
         {
           "file": "ap1_u3_34_pq46.png",
           "rel": "media/ap1_u3_34_pq46.png",
-          "width": 0.23
+          "width": 0.14
         }
       ],
       "choices": [
@@ -1636,12 +1636,12 @@
     {
       "number": 49,
       "page": 46,
-      "stem": "\\includegraphics[width=0.7\\linewidth]{media/ap1_u3_34_pq49.png}\n\nA planet orbits a star along an elliptical path, as shown in the figure above. How do the planet's kinetic energy and the total mechanical energy of the star-planet system change as the planet moves from point X to point Y?",
+      "stem": "\\includegraphics[width=0.51\\linewidth]{media/ap1_u3_34_pq49.png}\n\nA planet orbits a star along an elliptical path, as shown in the figure above. How do the planet's kinetic energy and the total mechanical energy of the star-planet system change as the planet moves from point X to point Y?",
       "images": [
         {
           "file": "ap1_u3_34_pq49.png",
           "rel": "media/ap1_u3_34_pq49.png",
-          "width": 0.7
+          "width": 0.51
         }
       ],
       "choice_layout": "table",

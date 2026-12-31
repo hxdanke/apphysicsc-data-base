@@ -488,3 +488,10 @@
   - 打开图片后用 `defaultView()` 代替 `fit()`：预览缩放固定 100%，整图居中；`Fit` 按钮仍可按裁剪框自适应（按印刷宽度比例折算）。
   - 预览尺寸 = `state.scale * (state.width / state.baseWidth)`（`viewScale()`）：记录打开时的 `baseWidth` 与已保存的 `committedWidth`；拖动宽度滑块/输入百分比时 `previewWidth()` 围绕舞台中心按比例实时缩放预览，松开/回车 `commitWidth()` 保存成功后保持该比例，失败回滚到已保存宽度并恢复预览大小；裁剪框、拖动平移和裁剪手柄均使用折算后的有效比例。
 - 测试：`tests/test_frontend_contract.py` 的 `FigureWidthFrontendTest` 新增 2 条（10% 步长/默认 100%/`defaultView`；`viewScale` 与 `previewWidth` 同步）。全量 `pytest` **368 passed**。
+
+### 全库排查同类“图内文字大于正文”问题并按印刷宽度缩小
+
+- 用户要求（2026-12-31）：继续查找之前类似的图片尺寸问题并修正（沿用 PQ8 的判据：图内非角标文字与正文 11pt 字号相近；图内无文字不动）。
+- 排查方法：对 AP1 题库全部 1473 个 `\includegraphics` 引用（1454 个唯一图片）做像素连通域分析，取文字笔画高度的高分位值作为图内主文字的大写高度，按印刷宽度（题干/FRQ = 482pt 正文行宽，纯选项图 = 426.79pt `\qboptline`）折算成 PDF 中的实际 pt，与正文 11pt 的大写高度 ~7.7pt 比较。设定“超过 10pt（比正文大 30% 以上）”为明显偏大；无文字图片不参与。
+- 修正：命中 48 题 / 67 处引用 / 66 个唯一图片文件，按 `新宽度 = 旧宽度 × 7.7 / 实测大写高度` 计算并四舍五入到 0.01（下限 0.05）。同步改写 `data/banks/ap1/bank.json`（110 处字符串/`images[].width`）与 23 个 `data/imports/*.json`（72 处）；不重采样像素、不改分辨率。修改后复测：全库图内文字折算高度均 < 10pt（>=10pt 为 0），无 `overfull`。
+- 校验：49 道涉及题合并编译 PDF 成功（0 overfull，日志中的 Fontconfig 提示为环境噪声）；全量 `pytest` **368 passed**。

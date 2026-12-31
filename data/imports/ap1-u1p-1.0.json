@@ -88,12 +88,12 @@
       "number": 2,
       "page": 9,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=0.72\\linewidth]{media/ap1_u1_10_pq2.png}\n\nA student wishing to determine experimentally the acceleration $g$ due to gravity has an apparatus that holds a small steel sphere above a recording plate, as shown above. When the sphere is released, a timer automatically begins recording the time of fall. The timer automatically stops when the sphere strikes the recording plate. The student measures the time of fall for different values of the distance $D$ shown above and records the data in the table below. These data points are also plotted on the graph.",
+      "stem": "\\includegraphics[width=0.32\\linewidth]{media/ap1_u1_10_pq2.png}\n\nA student wishing to determine experimentally the acceleration $g$ due to gravity has an apparatus that holds a small steel sphere above a recording plate, as shown above. When the sphere is released, a timer automatically begins recording the time of fall. The timer automatically stops when the sphere strikes the recording plate. The student measures the time of fall for different values of the distance $D$ shown above and records the data in the table below. These data points are also plotted on the graph.",
       "images": [
         {
           "file": "ap1_u1_10_pq2.png",
           "rel": "media/ap1_u1_10_pq2.png",
-          "width": 0.72
+          "width": 0.32
         },
         {
           "file": "ap1_u1_10_pq2b.png",

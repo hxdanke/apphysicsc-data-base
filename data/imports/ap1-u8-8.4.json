@@ -227,12 +227,12 @@
     {
       "number": 7,
       "page": 6,
-      "stem": "\\includegraphics[width=0.41\\linewidth]{media/ap1_u8_84_q7.png}\n\nAn incompressible fluid flows in a clear pipe with circular cross-sections whose diameters vary. A small bead with the same density as the fluid is inside the pipe, moving along with the fluid at the same speed as the fluid. The discontinuous graph shown indicates the speed of the bead as a function of time for the following time intervals: $0 - 1\\ \\mathrm{s}$, $2 - 3\\ \\mathrm{s}$, and $4 - 5\\ \\mathrm{s}$. Which of the following claims is supported by the graph?",
+      "stem": "\\includegraphics[width=0.31\\linewidth]{media/ap1_u8_84_q7.png}\n\nAn incompressible fluid flows in a clear pipe with circular cross-sections whose diameters vary. A small bead with the same density as the fluid is inside the pipe, moving along with the fluid at the same speed as the fluid. The discontinuous graph shown indicates the speed of the bead as a function of time for the following time intervals: $0 - 1\\ \\mathrm{s}$, $2 - 3\\ \\mathrm{s}$, and $4 - 5\\ \\mathrm{s}$. Which of the following claims is supported by the graph?",
       "images": [
         {
           "file": "ap1_u8_84_q7.png",
           "rel": "media/ap1_u8_84_q7.png",
-          "width": 0.41
+          "width": 0.31
         }
       ],
       "choices": [
