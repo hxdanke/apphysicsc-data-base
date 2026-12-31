@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from server.latex import _scan_math  # noqa: E402
+from server.latex import _scan_math, tex_safe, TAB_SPACE  # noqa: E402
 from fix_math_punctuation import fix_text  # noqa: E402
 from fix_item_labels import fix_text as fix_labels  # noqa: E402
 from fix_plain_quantities import fix_text as plain_qty  # noqa: E402
@@ -199,3 +199,17 @@ class PlainQuantityTest(unittest.TestCase):
                         if kind == "math" and (pure.match(body) or bare.match(body)):
                             strays.append(body)
         self.assertEqual(strays, [], "a plain quantity is still set as maths")
+
+
+class TabSeparatorTest(unittest.TestCase):
+    def test_a_tab_becomes_a_horizontal_gap_in_prose(self) -> None:
+        self.assertEqual(tex_safe("Increases\tDecreases"),
+                         "Increases\\hspace{" + TAB_SPACE + "}Decreases")
+
+    def test_the_cube_question_separates_checkboxes_with_tabs(self) -> None:
+        bank = json.loads((ROOT / "data" / "banks" / "ap1" / "bank.json")
+                          .read_text(encoding="utf-8"))
+        q = next(q for q in bank["questions"] if q["id"] == "AP1-U8-8.0-PQ2")
+        prompt = next(p["prompt"] for p in q["frq_parts"] if p["label"] == "d")
+        self.assertIn("Increases\t", prompt)
+        self.assertIn("Decreases\t", prompt)

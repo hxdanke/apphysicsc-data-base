@@ -228,6 +228,10 @@ def center_loose_figures(tex: str) -> str:
 #: default and is deliberately left untouched.
 PARAGRAPH_GAP = "6pt"
 
+#: A literal tab character in a prompt (e.g. between checkbox choices) becomes
+#: this horizontal gap in TeX, since TeX would otherwise collapse it to a space.
+TAB_SPACE = "2em"
+
 # question list: the number occupies a 1cm column flush with the left margin,
 # so the stem starts 1cm in and every wrapped line lines up under it.
 ITEMS_BEGIN = (r"\begin{enumerate}[leftmargin=1cm,labelwidth=1cm,labelsep=0pt,"
@@ -876,7 +880,13 @@ def tex_safe(text: str) -> str:
             # a stray brace in prose is a maths leftover; it would otherwise close
             # the enclosing environment.  Braces belonging to a command argument
             # (\includegraphics{...}) are left alone.
-            out.append(_drop_stray_braces(body))
+            prose = _drop_stray_braces(body)
+            if "\t" in prose:
+                # TeX treats a tab as ordinary whitespace and collapses it; turn
+                # it into a real horizontal gap so tab-separated items (checkbox
+                # choices, etc.) keep their separation in the PDF.
+                prose = prose.replace("\t", "\\hspace{" + TAB_SPACE + "}")
+            out.append(prose)
     return _tighten_punct("".join(out))
 
 

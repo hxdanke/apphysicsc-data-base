@@ -238,6 +238,7 @@ textarea.input { resize: vertical; }
 .qgroup-title { font-size: 15px; margin-bottom: 8px; }
 .qgroup-stem { font-size: 16px; line-height: 1.75; font-family: var(--book); }
 .frq-part { margin-top: 10px; font-size: 15px; line-height: 1.7; font-family: var(--book); }
+.qtab { display: inline-block; width: 2em; }
 .frq-part-sol + .frq-part-sol { margin-top: 10px; }
 
 .qmeta { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 16px; }

@@ -439,3 +439,13 @@
   2. geometry 改为 `left=2.0cm,right=2.0cm,top=2.5cm,bottom=2.5cm`；实测 `\textwidth=483.7pt`（17.0 cm）、`\textheight=702.8pt`。
   3. 文本宽度收窄后同步收紧选项网格：`CHOICE_GRID_COLS` 最后一列 3.3cm→2.9cm（总宽 15.9cm ≤ 题目内容宽 16.0cm），`CHOICE_GRID_WIDTH_PT` 按 2.9cm 计算；`IMAGE_GRID_4_COLS` 最后一列 3.3cm→2.9cm、`IMAGE_TIER4_MAX_CM=2.9`；`IMAGE_GRID_2_COLS` 第二内容列 7cm→6.9cm、`IMAGE_TIER2_MAX_CM=6.9`；`OPTION_LINE_WIDTH_PT=426.79`（新 `\qboptline=\textwidth-2cm`）；`TEXT_WIDTH=17.0*28.4528`。
 - 验证：实测段落基线差 19.5–19.6pt、段内行距不变；PDF 渲染 ink 左边距 57.5pt（目标 2.0cm=56.9pt）、顶边距 74.0pt（目标 2.5cm=70.9pt，含字身上留白）；图片选项分档样例编译 0 overfull；全库 1266 题编译 0 错误、0 overfull（657 页）；`pytest` 350 passed。
+
+### 题目内 tab 字符渲染：AP1-U8-8.0-PQ2 (d) 勾选项分隔
+
+- 用户反馈：导出 PDF 后 AP1-U8-8.0-PQ2 的 (d) 小问勾选选项（Increases / Decreases / Remains the same）挤在一起；要求分隔改用 tab character 而非空格。
+- 原因：数据中用连续空格分隔，LaTeX 与 HTML 都会把多个空格折叠为一个，导致选项几乎连在一起；且 TeX 本身也把 tab 当普通空格。
+- 修改：
+  1. 数据：`data/banks/ap1/bank.json` 与 `data/imports/ap1-u8p-8.0.json` 中该题 (d) prompt 的两个分隔改为真正的 tab 字符（JSON `\t`），其余题目未动。
+  2. `server/latex.py`：新增 `TAB_SPACE = "2em"`；`tex_safe` 的 prose 分支把 `\t` 替换为 `\hspace{2em}`，PDF 中形成明显间距（数学区不受影响）。
+  3. `web/js/render.js`：`renderTextRuns` 将 tab 输出为 `<span class="qtab"></span>`；`web/css/app.css` 新增 `.qtab { display: inline-block; width: 2em; }`，预览与 PDF 间距一致。
+- 验证：目标题编译渲染后 (d) 三个勾选项间隔清晰（2em ≈ 0.78 cm）；新增 `tests/test_math_punctuation.py` 的 `TabSeparatorTest`（tex_safe 转换 + 该题 prompt 含 tab）与前端契约测试；全量 `pytest` 352 passed；全库 1266 题编译 0 错误、0 overfull（657 页）。

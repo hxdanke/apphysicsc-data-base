@@ -249,6 +249,12 @@ class NoUploadChannelTest(unittest.TestCase):
         self.assertIn('data-view="author"', html)
         self.assertIn("@app.post(\"/api/questions\")", MAIN_PY)
 
+    def test_tabs_in_prompts_render_as_a_spacer_in_the_preview(self) -> None:
+        render_js = (ROOT / "web" / "js" / "render.js").read_text(encoding="utf-8")
+        css = (ROOT / "web" / "css" / "app.css").read_text(encoding="utf-8")
+        self.assertIn('class="qtab"', render_js)
+        self.assertIn(".qtab { display: inline-block; width: 2em; }", css)
+
 
 if __name__ == "__main__":
     unittest.main()

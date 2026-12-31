@@ -151,14 +151,17 @@ export function replaceMathRun(src, idx, newBody) {
  * address a formula by its position.
  */
 function renderTextRuns(chunk, fieldKey) {
+  // A literal tab is a real horizontal gap in the printed prompt (e.g. between
+  // checkbox choices); HTML would collapse it to a space like TeX does.
+  const escText = (s) => escapeHtml(s).replace(/\t/g, '<span class="qtab"></span>');
   const runs = extractMathRuns(chunk);
-  if (!runs.length) return escapeHtml(chunk);
+  if (!runs.length) return escText(chunk);
 
   let out = "";
   let last = 0;
   let idx = 0;
   for (const r of runs) {
-    if (r.start > last) out += escapeHtml(chunk.slice(last, r.start));
+    if (r.start > last) out += escText(chunk.slice(last, r.start));
     const html = renderMath(r.body, r.display);
     out += `<span class="math" data-field="${escapeAttr(fieldKey)}" ` +
            `data-idx="${idx}" data-tex="${escapeAttr(r.body)}" ` +
@@ -167,7 +170,7 @@ function renderTextRuns(chunk, fieldKey) {
     idx += 1;
     last = r.end;
   }
-  if (last < chunk.length) out += escapeHtml(chunk.slice(last));
+  if (last < chunk.length) out += escText(chunk.slice(last));
   return out;
 }
 

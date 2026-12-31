@@ -89,7 +89,7 @@
         },
         {
           "label": "d",
-          "prompt": "Indicate whether the magnitude of the buoyant force on the cube increases, decreases, or remains the same while the cube is rising, but before it reaches the surface.\n\n\\_\\_\\_\\_\\_ Increases    \\_\\_\\_\\_\\_ Decreases    \\_\\_\\_\\_\\_ Remains the same\n\nJustify your answer.",
+          "prompt": "Indicate whether the magnitude of the buoyant force on the cube increases, decreases, or remains the same while the cube is rising, but before it reaches the surface.\n\n\\_\\_\\_\\_\\_ Increases\t\\_\\_\\_\\_\\_ Decreases\t\\_\\_\\_\\_\\_ Remains the same\n\nJustify your answer.",
           "answer": "Remains the same.",
           "solution": "While the cube is fully submerged, the volume of water it displaces is always its own constant volume. Since $F_{B} = \\rho_{w}Vg$ and $\\rho_{w}$, $V$, and $g$ do not change, the buoyant force remains the same as the cube rises."
         }

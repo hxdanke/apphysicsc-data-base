@@ -20,7 +20,9 @@
   difference 19.5 pt); line spacing inside a paragraph stays at the class default
   (13.5–13.6 pt).
 - Figures centred through the `\cfig` macro; FRQ secondary labels are bare letters that
-  render as `(a)`.
+  render as `(a)`. A literal tab character in prompt text becomes `\hspace{2em}` in
+  the PDF (`TAB_SPACE`) and `<span class="qtab">` (2em) in the HTML preview; used to
+  separate checkbox choices in FRQ prompts.
 - MCQ options (`_choices_latex`, `ITEMS_CHOICE_GRID`, `_choices_table_latex`): option
   tables are flush left with the question text (never centred). Short one-line options
   use a fixed grid: labels at 1/5/9/13 cm from the page text margin, content 1 cm later
