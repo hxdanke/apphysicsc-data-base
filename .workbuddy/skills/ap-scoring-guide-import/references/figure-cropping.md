@@ -109,3 +109,7 @@ Three passes, in increasing cost:
 Then compile: `compile_preview.py` builds the real PDF and renders it, which
 is where a figure that is far too wide, or a table that overflows, finally
 shows up.
+
+Cropping does not change a figure's printed size.  For labels that print much
+larger than the 11 pt body text, use the width-fraction audit and correction
+in `figure-sizing.md`.

@@ -81,6 +81,13 @@ figure captions, green answer highlights).
 The edge report must read `T0 B0 L0 R0` for every figure. Anything else means
 the crop cut something off; widen the box and re-run.
 
+Sizing is separate from cropping: a clean crop can still print its labels far
+larger than the 11 pt body text. Before finishing any import — and when asked
+to audit an existing bank — run the text-height check and width correction in
+`references/figure-sizing.md`. Non-subscript text inside a figure should print
+at roughly body size; figures with no text keep their current size. Pure option
+figures use `\qboptline` (15 cm), not the 17 cm text measure.
+
 ### 4. Build and check the payload
 
 `references/payload-schema.md` describes the file. Then:
@@ -126,6 +133,10 @@ no broken images, no KaTeX errors.
   not.
 * **Remove the green highlight** from any option figure that is the correct
   answer.
+* **Figure labels print at body size.** Check in-figure text height against
+  the 11 pt body text and correct the width fraction when it is clearly
+  oversized (`cap_pt ≥ 10`, see `references/figure-sizing.md`); never resample
+  pixels. Applies to every course, including figures added after this rule.
 * **Plain quantities stay out of maths mode.** `3.0 m/s` is prose; a subscript,
   superscript or any algebra makes it maths.
 * **FRQ: the printed order is the question.** Keep figure/text/table order as
@@ -177,3 +188,6 @@ no broken images, no KaTeX errors.
   vector-only figures, verification checklist.
 * `figure-cropping.md` — coordinates, finding the region, the crop procedure,
   the rules, and the failures that cost rework.
+* `figure-sizing.md` — measuring in-figure text height, the 7.7 pt cap-height
+  target, option-figure base width, deciding oversized figures, rewriting bank
+  and import widths, and verification.

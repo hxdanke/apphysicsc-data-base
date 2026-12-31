@@ -495,3 +495,9 @@
 - 排查方法：对 AP1 题库全部 1473 个 `\includegraphics` 引用（1454 个唯一图片）做像素连通域分析，取文字笔画高度的高分位值作为图内主文字的大写高度，按印刷宽度（题干/FRQ = 482pt 正文行宽，纯选项图 = 426.79pt `\qboptline`）折算成 PDF 中的实际 pt，与正文 11pt 的大写高度 ~7.7pt 比较。设定“超过 10pt（比正文大 30% 以上）”为明显偏大；无文字图片不参与。
 - 修正：命中 48 题 / 67 处引用 / 66 个唯一图片文件，按 `新宽度 = 旧宽度 × 7.7 / 实测大写高度` 计算并四舍五入到 0.01（下限 0.05）。同步改写 `data/banks/ap1/bank.json`（110 处字符串/`images[].width`）与 23 个 `data/imports/*.json`（72 处）；不重采样像素、不改分辨率。修改后复测：全库图内文字折算高度均 < 10pt（>=10pt 为 0），无 `overfull`。
 - 校验：49 道涉及题合并编译 PDF 成功（0 overfull，日志中的 Fontconfig 提示为环境噪声）；全量 `pytest` **368 passed**。
+
+### 写入 skills：图片尺寸识别与修正方法流程
+
+- 新增 `.workbuddy/skills/ap-scoring-guide-import/references/figure-sizing.md`：记录“图内文字与正文 11pt 相近”的判据、印刷几何（题干/FRQ 17cm≈482pt，纯选项图 `\qboptline` 15cm=426.79pt，正文 cap≈7.7pt）、全库排查流程（枚举 `\includegraphics` 引用并记录 field path；Pillow 连通域 + 字形筛选 + 90 分位字高；`cap_pt` 换算；≥10pt 判定；`new = old × 7.7 / cap_pt` 并同步 bank、`images[].width` 与 imports；不重采样像素）、复测/编译/测试验证，以及常见坑（选项基准宽度、用当前宽度而非源 DPI、组件筛选、裁剪与缩放区别）。
+- `SKILL.md`：第 3 步“Crop figures”补充尺寸检查指引；Guardrails 新增“Figure labels print at body size”；Bundled resources 增加 `figure-sizing.md`。
+- `references/figure-cropping.md`：补充“裁剪不改变印刷尺寸，字号偏大见 figure-sizing.md”的交叉引用。

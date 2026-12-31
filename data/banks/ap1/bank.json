@@ -30459,15 +30459,15 @@
    "choices": [
     {
      "label": "A",
-     "text": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u3_34_pq9a.png}"
+     "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u3_34_pq9a.png}"
     },
     {
      "label": "B",
-     "text": "\\includegraphics[width=0.54\\linewidth]{media/ap1_u3_34_pq9b.png}"
+     "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u3_34_pq9b.png}"
     },
     {
      "label": "C",
-     "text": "\\includegraphics[width=0.61\\linewidth]{media/ap1_u3_34_pq9c.png}"
+     "text": "\\includegraphics[width=0.26\\linewidth]{media/ap1_u3_34_pq9c.png}"
     },
     {
      "label": "D",
@@ -47619,19 +47619,19 @@
    "choices": [
     {
      "label": "A",
-     "text": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u8_83_pq33a.png}"
+     "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u8_83_pq33a.png}"
     },
     {
      "label": "B",
-     "text": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u8_83_pq33b.png}"
+     "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u8_83_pq33b.png}"
     },
     {
      "label": "C",
-     "text": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u8_83_pq33c.png}"
+     "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u8_83_pq33c.png}"
     },
     {
      "label": "D",
-     "text": "\\includegraphics[width=0.24\\linewidth]{media/ap1_u8_83_pq33d.png}"
+     "text": "\\includegraphics[width=0.29\\linewidth]{media/ap1_u8_83_pq33d.png}"
     }
    ],
    "answer": "C",
@@ -53489,17 +53489,17 @@
     {
      "file": "ap1_u2_20_pq28b.png",
      "rel": "media/ap1_u2_20_pq28b.png",
-     "width": 0.08
+     "width": 0.25
     },
     {
      "file": "ap1_u2_20_pq28c.png",
      "rel": "media/ap1_u2_20_pq28c.png",
-     "width": 0.45
+     "width": 0.5
     },
     {
      "file": "ap1_u2_20_pq28d.png",
      "rel": "media/ap1_u2_20_pq28d.png",
-     "width": 0.36
+     "width": 0.5
     },
     {
      "file": "ap1_u2_20_pq28e.png",
@@ -53509,7 +53509,7 @@
     {
      "file": "ap1_u2_20_pq28f.png",
      "rel": "media/ap1_u2_20_pq28f.png",
-     "width": 0.23
+     "width": 0.5
     }
    ],
    "difficulty": "",
@@ -53529,7 +53529,7 @@
     },
     {
      "label": "a i",
-     "prompt": "On the diagram to the right, draw and label all the forces acting on the 0.10-kilogram ball.\n\n\\includegraphics[width=0.08\\linewidth]{media/ap1_u2_20_pq28b.png}",
+     "prompt": "On the diagram to the right, draw and label all the forces acting on the 0.10-kilogram ball.\n\n\\includegraphics[width=0.25\\linewidth]{media/ap1_u2_20_pq28b.png}",
      "answer": "A downward weight and an upward tension of the same length",
      "solution": "The car is at rest and the ball hangs at rest, so the only forces are the tension of the string, upward, and the gravitational force, downward. They are equal in magnitude, so the two arrows are the same length."
     },
@@ -53542,14 +53542,14 @@
     {
      "label": "b",
      "prompt": "The car is at point B moving horizontally to the right with an acceleration of $5.0\\ \\mathrm{m/s}^{2}$.\n\n$T_{h} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$\\quad $T_{v} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$",
-     "pre": "The car is then accelerated horizontally, goes up a $30^{\\circ}$ incline, goes down a $30^{\\circ}$ incline, and then goes around a vertical circular loop of radius 25 meters. For each of the four situations described in parts (b) to (e), do all three of the following. In each situation, assume that the ball has stopped swinging back and forth.\n\n• Determine the horizontal component $T_{h}$ of the tension in the string in newtons and record your answer in the space provided.\n\n• Determine the vertical component $T_{v}$ of the tension in the string in newtons and record your answer in the space provided.\n\n• Show on the adjacent diagram the approximate direction of the string with respect to the vertical. The dashed line shows the vertical in each situation.\n\n\\includegraphics[width=0.45\\linewidth]{media/ap1_u2_20_pq28c.png}",
+     "pre": "The car is then accelerated horizontally, goes up a $30^{\\circ}$ incline, goes down a $30^{\\circ}$ incline, and then goes around a vertical circular loop of radius 25 meters. For each of the four situations described in parts (b) to (e), do all three of the following. In each situation, assume that the ball has stopped swinging back and forth.\n\n• Determine the horizontal component $T_{h}$ of the tension in the string in newtons and record your answer in the space provided.\n\n• Determine the vertical component $T_{v}$ of the tension in the string in newtons and record your answer in the space provided.\n\n• Show on the adjacent diagram the approximate direction of the string with respect to the vertical. The dashed line shows the vertical in each situation.\n\n\\includegraphics[width=0.5\\linewidth]{media/ap1_u2_20_pq28c.png}",
      "answer": "$T_{h} = 0.50\\ \\mathrm{N}$ (horizontal, in the direction of the acceleration); $T_{v} = 1.0\\ \\mathrm{N}$",
      "solution": "The ball accelerates to the right with the car, so the horizontal component of the tension must supply that force:\n\n$T_{h} = ma = (0.10\\ \\mathrm{kg})(5.0\\ \\mathrm{m/s}^{2}) = 0.50\\ \\mathrm{N}$\n\nThere is no vertical acceleration, so the vertical component still balances the weight, $T_{v} = mg = 1.0\\ \\mathrm{N}$. The string therefore tilts backward, away from the direction of the acceleration."
     },
     {
      "label": "c",
      "prompt": "The car is at point C and is being pulled up the $30^{\\circ}$ incline with a constant speed of 30 m/s.\n\n$T_{h} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$\\quad $T_{v} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$",
-     "pre": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u2_20_pq28d.png}",
+     "pre": "\\includegraphics[width=0.5\\linewidth]{media/ap1_u2_20_pq28d.png}",
      "answer": "$T_{h} = 0$; $T_{v} = 1.0\\ \\mathrm{N}$",
      "solution": "Constant speed on a straight incline means zero acceleration, so the net force on the ball is zero and the string hangs parallel to the vertical dashed line. The tension balances the weight alone:\n\n$T_{h} = 0$  and  $T_{v} = mg = (0.10\\ \\mathrm{kg})(10\\ \\mathrm{m/s}^{2}) = 1.0\\ \\mathrm{N}$"
     },
@@ -53563,7 +53563,7 @@
     {
      "label": "e",
      "prompt": "The car is at point E moving upside down with an instantaneous speed of 25 m/s and no tangential acceleration at the top of the vertical loop of radius 25 meters.\n\n$T_{h} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$\\quad $T_{v} = $\\_\\_\\_\\_\\_\\_\\_$\\ \\mathrm{N}$",
-     "pre": "\\includegraphics[width=0.23\\linewidth]{media/ap1_u2_20_pq28f.png}",
+     "pre": "\\includegraphics[width=0.5\\linewidth]{media/ap1_u2_20_pq28f.png}",
      "answer": "$T_{h} = 0$; $T_{v} = 1.5\\ \\mathrm{N}$, directed downward on the ball",
      "solution": "At the top of the loop the centripetal acceleration points straight down with magnitude\n\n$a_{c} = \\frac{v^{2}}{r} = \\frac{(25\\ \\mathrm{m/s})^{2}}{25\\ \\mathrm{m}} = 25\\ \\mathrm{m/s}^{2}$\n\nso the net downward force needed is $ma_{c} = 2.5\\ \\mathrm{N}$. The weight already supplies 1.0 N downward, so the string must pull downward with the remaining $2.5\\ \\mathrm{N} - 1.0\\ \\mathrm{N} = 1.5\\ \\mathrm{N}$. The car is upside down, so this corresponds to the ball hanging from the string in the inverted direction, and there is no horizontal component."
     }
