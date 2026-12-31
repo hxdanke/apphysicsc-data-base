@@ -11,12 +11,18 @@ source*.  Adjusting a boundary therefore works in both directions, and ``reset``
 restores the whole picture.
 
 Only the crop rectangle is state; the source is immutable once written.
+
+The printed width of a figure is a different kind of adjustment: it belongs to
+the question (the ``width=0.36\\linewidth`` in its LaTeX), not to the picture.
+Changing it therefore rewrites the references in the bank and leaves the image
+file -- and so its pixel resolution -- completely untouched.
 """
 
 from __future__ import annotations
 
 import json
 import os
+import re
 import shutil
 
 from . import courses as courses_mod
@@ -30,6 +36,16 @@ CROPPABLE = (".png", ".jpg", ".jpeg")
 
 #: A crop smaller than this is a slip of the mouse, not an intention.
 MIN_SIDE = 24
+
+#: Printed width is the share of the text line a figure fills, i.e. the number
+#: in ``\includegraphics[width=0.36\linewidth]``.  It may be scaled between
+#: 1% and 100%; the picture's pixels are never resampled.
+MIN_WIDTH = 0.01
+MAX_WIDTH = 1.0
+
+_INCLUDEGRAPHICS = re.compile(r"\\includegraphics\s*(\[[^\]]*\])?\s*\{([^{}]*)\}")
+_WIDTH_OPTION = re.compile(
+    r"width\s*=\s*([0-9]*\.?[0-9]+)\s*\\(?:linewidth|textwidth|columnwidth)")
 
 #: ``Pillow`` is the only optional dependency in the server.  Without it the app
 #: still browses, composes and exports; only this one feature reports why it is
@@ -130,8 +146,9 @@ def source_path(rel: str) -> str:
     return ensure_source(rel)
 
 
-def meta(rel: str) -> dict:
-    """What the viewer needs: the whole picture, its size, and where the crop is."""
+def meta(rel: str, course_id: str | None = None) -> dict:
+    """What the viewer needs: the whole picture, its size, where the crop is,
+    and the printed width the figure currently has in this course."""
     _require_pillow()
     source = ensure_source(rel)
     with Image.open(source) as img:
@@ -139,12 +156,15 @@ def meta(rel: str) -> dict:
     state = _read_state(rel)
     crop = state.get("crop") or [0, 0, width, height]
     crop = _clamp(crop, width, height)
+    info = width_info(rel, course_id)
     return {
         "path": rel,
         "source_url": "/api/images/source?path=" + rel,
         "source_width": width,
         "source_height": height,
         "crop": crop,
+        "width": info["width"],
+        "width_references": info["references"],
     }
 
 
@@ -186,3 +206,157 @@ def reset(rel: str) -> dict:
     with Image.open(source) as img:
         width, height = img.size
     return apply_crop(rel, [0, 0, width, height])
+
+
+# ---------------------------------------------------------------------------
+# printed width (scaling the figure without touching its pixels)
+# ---------------------------------------------------------------------------
+
+def _format_width(value: float) -> str:
+    text = ("%.3f" % value).rstrip("0").rstrip(".")
+    return text or "0"
+
+
+def _clean_width(value) -> float:
+    try:
+        number = float(value)
+    except (TypeError, ValueError):
+        raise ImagingError("width must be a number between 1% and 100%")
+    if number != number or number in (float("inf"), float("-inf")):
+        raise ImagingError("width must be a number between 1% and 100%")
+    return min(MAX_WIDTH, max(MIN_WIDTH, number))
+
+
+def rewrite_width(text: str, filename: str, width: float) -> tuple[str, int]:
+    """Set the printed width of every reference to *filename* in *text*."""
+    count = 0
+    number = _format_width(width)
+
+    def sub(match):
+        nonlocal count
+        opts = match.group(1) or ""
+        rel = match.group(2)
+        if os.path.basename(rel.replace("\\", "/")) != filename:
+            return match.group(0)
+        found = _WIDTH_OPTION.search(opts)
+        if found:
+            opts = opts[:found.start(1)] + number + opts[found.end(1):]
+        else:
+            inner = opts[1:-1].strip() if opts.startswith("[") else ""
+            extra = "width=" + number + "\\linewidth"
+            opts = "[" + extra + ("," + inner if inner else "") + "]"
+        count += 1
+        return "\\includegraphics" + opts + "{" + rel + "}"
+
+    return _INCLUDEGRAPHICS.sub(sub, text), count
+
+
+def _set_in_question(question: dict, filename: str, width: float) -> int:
+    """Rewrite every printed-width reference in one question, metadata too."""
+    count = 0
+
+    def visit(node) -> None:
+        nonlocal count
+        if isinstance(node, dict):
+            values = list(node.items())
+        elif isinstance(node, list):
+            values = list(enumerate(node))
+        else:
+            return
+        for key, value in values:
+            if isinstance(value, str):
+                text, n = rewrite_width(value, filename, width)
+                if n:
+                    node[key] = text
+                    count += n
+            elif isinstance(value, (dict, list)):
+                visit(value)
+
+    visit(question)
+    for record in question.get("images") or []:
+        if not isinstance(record, dict):
+            continue
+        name = os.path.basename(
+            str(record.get("file") or record.get("rel") or "").replace("\\", "/"))
+        if name == filename:
+            record["width"] = round(width, 3)
+    for block in question.get("stem_blocks") or []:
+        if not isinstance(block, dict) or block.get("type") != "image":
+            continue
+        name = os.path.basename(str(block.get("path") or "").replace("\\", "/"))
+        if name == filename:
+            block["width"] = round(width, 3)
+    return count
+
+
+def _question_widths(question: dict, filename: str) -> list[float]:
+    """Every printed width this question gives *filename*."""
+    found: list[float] = []
+
+    def visit(node) -> None:
+        if isinstance(node, dict):
+            for value in node.values():
+                visit(value)
+        elif isinstance(node, list):
+            for value in node:
+                visit(value)
+        elif isinstance(node, str):
+            for match in _INCLUDEGRAPHICS.finditer(node):
+                rel = match.group(2)
+                if os.path.basename(rel.replace("\\", "/")) != filename:
+                    continue
+                width = _WIDTH_OPTION.search(match.group(1) or "")
+                if width:
+                    try:
+                        found.append(float(width.group(1)))
+                    except ValueError:
+                        pass
+
+    visit(question)
+    return found
+
+
+def width_info(rel: str, course_id: str | None = None) -> dict:
+    """The printed width a figure has in one course bank, for the viewer."""
+    from . import bank as bank_mod
+
+    filename = os.path.basename(rel)
+    bank = bank_mod.load_bank(course_id)
+    widths: list[float] = []
+    for question in bank.get("questions") or []:
+        widths.extend(_question_widths(question, filename))
+    return {
+        "path": rel,
+        "width": widths[0] if widths else None,
+        "references": len(widths),
+    }
+
+
+def set_width(rel: str, width, course_id: str | None = None) -> dict:
+    """Scale a figure by rewriting its printed width in one course bank.
+
+    Only the LaTeX width (and the figure's width metadata) changes; the image
+    file is not read or rewritten, so its resolution stays exactly as it was.
+    """
+    from . import bank as bank_mod
+
+    value = _clean_width(width)
+    filename = os.path.basename(rel)
+    bank = bank_mod.load_bank(course_id)
+    references = 0
+    questions: list = []
+    for question in bank.get("questions") or []:
+        count = _set_in_question(question, filename, value)
+        if count:
+            references += count
+            questions.append(question.get("id"))
+    if not references:
+        raise ImagingError(
+            "this figure is not placed in any question of this course", 404)
+    bank_mod.save_bank(bank, course_id)
+    return {
+        "path": rel,
+        "width": value,
+        "references": references,
+        "questions": questions,
+    }

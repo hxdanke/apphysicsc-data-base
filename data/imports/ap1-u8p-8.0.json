@@ -459,12 +459,12 @@
       "number": 8,
       "page": 31,
       "qtype": "frq",
-      "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u8_80_pq8.png}\n\nOil is flowing through a long pipe and completely fills the pipe. The oil moves up with constant speed in the uniform, vertical section of pipe shown above. The upward and downward forces on the ends of the shaded volume of oil from the oil on either side are $F_{\\mathrm{up}}$ and $F_{\\mathrm{down}}$, respectively, and the gravitational force on this volume is $mg$. The forces are not drawn to scale.",
+      "stem": "\\includegraphics[width=0.16\\linewidth]{media/ap1_u8_80_pq8.png}\n\nOil is flowing through a long pipe and completely fills the pipe. The oil moves up with constant speed in the uniform, vertical section of pipe shown above. The upward and downward forces on the ends of the shaded volume of oil from the oil on either side are $F_{\\mathrm{up}}$ and $F_{\\mathrm{down}}$, respectively, and the gravitational force on this volume is $mg$. The forces are not drawn to scale.",
       "images": [
         {
           "file": "ap1_u8_80_pq8.png",
           "rel": "media/ap1_u8_80_pq8.png",
-          "width": 0.36
+          "width": 0.16
         },
         {
           "file": "ap1_u8_80_pq8b.png",

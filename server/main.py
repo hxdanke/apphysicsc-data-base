@@ -757,10 +757,11 @@ def serve_file(path: str, request: Request,
 # moved outward again and a bad cut is never permanent.
 
 @app.get("/api/images/meta")
-def image_meta(path: str, user: dict = Depends(auth_mod.current_user)):
-    """Source size and current crop, for the viewer to draw the frame."""
+def image_meta(path: str, course: str = "",
+               user: dict = Depends(auth_mod.current_user)):
+    """Source size, current crop and printed width, for the viewer."""
     try:
-        return imaging_mod.meta(imaging_mod.normalise(path))
+        return imaging_mod.meta(imaging_mod.normalise(path), course)
     except imaging_mod.ImagingError as exc:
         raise HTTPException(exc.status, str(exc))
 
@@ -807,6 +808,27 @@ def image_crop_reset(body: CropBody, request: Request,
         raise HTTPException(exc.status, str(exc))
     _record_activity(request, user, "image.crop.reset", rel,
                      f"Restored {os.path.basename(rel)}")
+    return {"ok": True, **result}
+
+
+class WidthBody(BaseModel):
+    path: str
+    # printed share of the text line, e.g. 0.36 for 36%
+    width: float
+
+
+@app.post("/api/images/width")
+def image_width(body: WidthBody, request: Request, course: str = "",
+                user: dict = Depends(auth_mod.current_user)):
+    """Scale a figure's printed width; its pixels are not touched."""
+    try:
+        rel = imaging_mod.normalise(body.path)
+        result = imaging_mod.set_width(rel, body.width, course)
+    except imaging_mod.ImagingError as exc:
+        raise HTTPException(exc.status, str(exc))
+    _record_activity(request, user, "image.width", rel,
+                     f"Set {os.path.basename(rel)} width to "
+                     f"{round(result['width'] * 100)}% of the line")
     return {"ok": True, **result}
 
 

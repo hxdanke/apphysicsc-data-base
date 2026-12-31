@@ -61576,7 +61576,7 @@
    "topic_title": "Unit Practice",
    "number": 8,
    "qtype": "frq",
-   "stem": "\\includegraphics[width=0.36\\linewidth]{media/ap1_u8_80_pq8.png}\n\nOil is flowing through a long pipe and completely fills the pipe. The oil moves up with constant speed in the uniform, vertical section of pipe shown above. The upward and downward forces on the ends of the shaded volume of oil from the oil on either side are $F_{\\mathrm{up}}$ and $F_{\\mathrm{down}}$, respectively, and the gravitational force on this volume is $mg$. The forces are not drawn to scale.",
+   "stem": "\\includegraphics[width=0.16\\linewidth]{media/ap1_u8_80_pq8.png}\n\nOil is flowing through a long pipe and completely fills the pipe. The oil moves up with constant speed in the uniform, vertical section of pipe shown above. The upward and downward forces on the ends of the shaded volume of oil from the oil on either side are $F_{\\mathrm{up}}$ and $F_{\\mathrm{down}}$, respectively, and the gravitational force on this volume is $mg$. The forces are not drawn to scale.",
    "choices": [],
    "answer": "",
    "solution": "Part (a). The shaded volume of oil moves upward at constant speed, so its acceleration is zero and the net force on it must be zero. The upward force $F_{\\mathrm{up}}$ balances the two downward forces, the downward force from the oil above $F_{\\mathrm{down}}$ and the gravitational force $mg$, so $F_{\\mathrm{up}} = F_{\\mathrm{down}} + mg$.\n\nPart (b). The equation shows that $F_{\\mathrm{up}}$ is greater than $F_{\\mathrm{down}}$, since it must also support the weight $mg$. Pressure is force divided by area, and the top and bottom faces of the shaded cylinder have the same area, so the greater upward force means the pressure below the shaded volume is greater than the pressure above it.\n\nPart (c). Each section of pipe has volume equal to cross-sectional area times length, so the two equal volumes satisfy $A_{L}x_{L} = A_{R}x_{R}$. The oil moves through both sections in the same time interval $t$, so the speeds are $v_{L} = x_{L}/t$ and $v_{R} = x_{R}/t$. Substituting $x_{L} = v_{L}t$ and $x_{R} = v_{R}t$ gives $A_{L}v_{L} = A_{R}v_{R}$. The wider section has the larger area, so its oil speed must be smaller.\n\nPart (d). The oil moves from the higher left section to the lower right section, so its height decreases and its gravitational potential energy decreases; this change is given by term $T_{1} = \\rho g(y_{R} - y_{L})$. Since $v_{R} < v_{L}$, the speed decreases and the kinetic energy also decreases, which is term $T_{2} = \\frac{1}{2}\\rho(v_{R}^{2} - v_{L}^{2})$. The sum of these two energy changes is negative, so negative work must be done on the volume of oil. Term $T_{3} = (P_{L} - P_{R})$ represents the work done on the oil due to the pressure difference between the two sections.",
@@ -61584,7 +61584,7 @@
     {
      "file": "ap1_u8_80_pq8.png",
      "rel": "media/ap1_u8_80_pq8.png",
-     "width": 0.36
+     "width": 0.16
     },
     {
      "file": "ap1_u8_80_pq8b.png",

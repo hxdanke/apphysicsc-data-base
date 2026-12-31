@@ -9,6 +9,12 @@
  * The frame is measured against the *source* picture kept by the server, never
  * against the file the last crop produced, so a boundary can be moved back out
  * again -- and "Whole picture" is always available.
+ *
+ * The width slider and percent box are the other half of the job: they change
+ * how wide the figure *prints* in its question (the \includegraphics width,
+ * as a share of the text line).  That is a real size change, unlike the wheel
+ * zoom, and it rewrites only the question's LaTeX -- the picture's pixels are
+ * never resampled, so its resolution stays the same.
  */
 
 import { api } from "./api.js";
@@ -24,6 +30,8 @@ const state = {
   path: "",
   srcW: 1, srcH: 1,
   crop: [0, 0, 1, 1],                // in source pixels
+  width: 0.5,                        // printed share of the text line
+  widthKnown: false,
   scale: 1, ox: 0, oy: 0,            // screen placement of the source
   pointers: new Map(),
   drag: null,
@@ -62,6 +70,15 @@ function build() {
         <button class="btn btn-ghost btn-sm" data-act="in" title="Zoom in">+</button>
         <button class="btn btn-ghost btn-sm" data-act="fit">Fit</button>
         <span class="iv-sep"></span>
+        <span class="iv-width-box" title="Printed width on the page, as a share of the text line. Drag the slider or type a percent to scale the figure; its pixels are left untouched.">
+          <span class="iv-width-label">Width</span>
+          <input class="iv-range" type="range" min="1" max="100" step="1"
+                 aria-label="Printed width, percent of the text line" />
+          <input class="iv-width-input" type="number" min="1" max="100" step="1"
+                 aria-label="Printed width, percent of the text line" />
+          <span class="iv-width-pct">% of line</span>
+        </span>
+        <span class="iv-sep"></span>
         <button class="btn btn-ghost btn-sm" data-act="reset">Whole picture</button>
         <button class="btn btn-primary btn-sm" data-act="apply">Apply crop</button>
         <button class="btn btn-ghost btn-sm" data-act="close" title="Close (Esc)">Close</button>
@@ -79,7 +96,7 @@ function build() {
       <div class="iv-loading">Loading the figure…</div>
     </div>
     <div class="iv-foot">
-      <span>wheel or two fingers to zoom · drag to pan · drag the frame to set the crop</span>
+      <span>wheel or two fingers to zoom the view · drag to pan · drag the frame to set the crop · drag Width (or type a %) to change the printed size — pixels stay the same</span>
     </div>`;
   document.body.appendChild(root);
 
@@ -92,6 +109,8 @@ function build() {
     rect: root.querySelector(".iv-rect"),
     loading: root.querySelector(".iv-loading"),
     zoom: root.querySelector(".iv-zoom"),
+    range: root.querySelector(".iv-range"),
+    widthInput: root.querySelector(".iv-width-input"),
     shades: {
       t: root.querySelector('[data-s="t"]'),
       b: root.querySelector('[data-s="b"]'),
@@ -101,6 +120,20 @@ function build() {
   };
 
   root.addEventListener("click", onToolbarClick);
+  els.range.addEventListener("input", () => {
+    els.widthInput.value = els.range.value;
+  });
+  els.range.addEventListener("change", () => commitWidth(els.range.value));
+  els.widthInput.addEventListener("input", () => {
+    const pct = Number(els.widthInput.value);
+    if (Number.isFinite(pct) && pct >= 1 && pct <= 100) {
+      els.range.value = String(Math.round(pct));
+    }
+  });
+  els.widthInput.addEventListener("change", () => commitWidth(els.widthInput.value));
+  els.widthInput.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") { e.preventDefault(); commitWidth(els.widthInput.value); }
+  });
   els.stage.addEventListener("wheel", onWheel, { passive: false });
   els.stage.addEventListener("pointerdown", onPointerDown);
   els.stage.addEventListener("pointermove", onPointerMove);
@@ -320,6 +353,52 @@ function updatePinch() {
 }
 
 // ---------------------------------------------------------------------------
+// printed width (scales the figure in its question, not the view)
+// ---------------------------------------------------------------------------
+
+function widthPercent() {
+  return Math.min(100, Math.max(1, Math.round(state.width * 100)));
+}
+
+/** Put the current (or given) percent into both controls. */
+function syncWidth(pct = widthPercent()) {
+  if (!els) return;
+  const value = Math.min(100, Math.max(1, Math.round(Number(pct) || 0)));
+  els.range.value = String(value);
+  els.widthInput.value = String(value);
+  els.range.disabled = !state.widthKnown;
+  els.widthInput.disabled = !state.widthKnown;
+}
+
+async function commitWidth(raw) {
+  const pct = Math.round(Number(raw));
+  if (!Number.isFinite(pct) || pct < 1 || pct > 100 || !state.widthKnown) {
+    syncWidth();
+    return;
+  }
+  const width = pct / 100;
+  const before = state.width;
+  syncWidth(pct);
+  if (Math.abs(before - width) < 0.0005) return;
+  if (state.busy) { syncWidth(); return; }
+  state.busy = true;
+  try {
+    const res = await api.setImageWidth(state.path, width);
+    state.width = res.width;
+    syncWidth();
+    refreshFigures(state.path, res.width);
+    window.dispatchEvent(new CustomEvent("bank:changed"));
+    toast(`Figure width set to ${Math.round(res.width * 100)}% of the line (pixels unchanged)`);
+  } catch (err) {
+    state.width = before;
+    syncWidth();
+    toast(String(err.message || err));
+  } finally {
+    state.busy = false;
+  }
+}
+
+// ---------------------------------------------------------------------------
 // open / apply / close
 // ---------------------------------------------------------------------------
 
@@ -347,6 +426,9 @@ export async function open(path) {
     state.srcW = meta.source_width;
     state.srcH = meta.source_height;
     state.crop = meta.crop.slice();
+    state.widthKnown = typeof meta.width === "number";
+    state.width = state.widthKnown ? meta.width : 0.5;
+    syncWidth();
     // The browser caches images for ever; a crop changed in another window has
     // to be re-fetched, so the source URL carries a one-time stamp.
     await loadImage(`${meta.source_url}&v=${Date.now()}`);
@@ -403,10 +485,17 @@ async function applyCrop() {
   }
 }
 
-/** Re-fetch the cropped file wherever it is on screen. */
-function refreshFigures(path) {
+/** Re-fetch the cropped file (or apply a new printed width) wherever it is on screen. */
+function refreshFigures(path, width) {
   document.querySelectorAll("img").forEach(img => {
     if (mediaPathOf(img.getAttribute("src")) !== path) return;
+    if (width != null) {
+      // Printed width lives in the question's LaTeX and the preview's inline
+      // width; the picture file itself is unchanged, so no refetch is needed.
+      const pct = Math.min(100, Math.max(1, Math.round(width * 100)));
+      img.style.width = `${pct}%`;
+      return;
+    }
     const url = new URL(img.getAttribute("src"), location.href);
     url.searchParams.set("v", String(Date.now()));
     img.src = url.pathname + url.search;

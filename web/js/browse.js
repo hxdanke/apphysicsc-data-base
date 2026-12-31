@@ -113,6 +113,16 @@ export async function reload() {
   els.title.textContent = label;
   els.count.textContent = `${res.total} question${res.total === 1 ? "" : "s"}`;
   renderList();
+  // The selected question may have changed underneath us (a figure width set
+  // from the viewer, tags edited elsewhere): re-render it from the fresh copy
+  // so the next edit cannot save the stale LaTeX back over the change.
+  if (state.current) {
+    const fresh = state.items.find(q => q.id === state.current.id);
+    if (fresh) {
+      state.current = fresh;
+      renderDetail(fresh);
+    }
+  }
 }
 
 function renderList() {

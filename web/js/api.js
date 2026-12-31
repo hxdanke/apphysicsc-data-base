@@ -193,14 +193,19 @@ export const api = {
   },
 
   // ---- figures ----
-  /** Source size and the current crop, for the zoom / crop viewer. */
-  imageMeta: (path) => request("/api/images/meta?path=" + encodeURIComponent(path)),
+  /** Source size, current crop and printed width, for the zoom / crop viewer. */
+  imageMeta: (path) => request("/api/images/meta?" + cq({ path })),
   cropImage: (path, crop) => request("/api/images/crop", {
     method: "POST", headers: JSON_HEADERS, body: JSON.stringify({ path, crop }),
   }),
   /** Put the whole picture back (the crop is measured on the source). */
   resetImageCrop: (path) => request("/api/images/crop/reset", {
     method: "POST", headers: JSON_HEADERS, body: JSON.stringify({ path }),
+  }),
+  /** Change how wide the figure prints (share of the text line, 0.01-1.0).
+   *  The picture's pixels are not changed. */
+  setImageWidth: (path, width) => request("/api/images/width?" + cq(), {
+    method: "POST", headers: JSON_HEADERS, body: JSON.stringify({ path, width }),
   }),
 
   // ---- saved papers ----

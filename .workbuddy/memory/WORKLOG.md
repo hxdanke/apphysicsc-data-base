@@ -467,3 +467,15 @@
   - `references/payload-schema.md`：`pre`/`prompt` 字段说明补充同一规则（所有课程适用）。
   - `scripts/check_payload.py`：新增 `space_separated_options()`，检查 `stem`、`group_stem` 与 `frq_parts` 的 `pre`/`prompt` 中「2 个以上下划线填空组 + 连续空格」的行并报错要求改用 tab。
 - 验证：用人为改回空格的临时 payload 测试，checker 能报出 `Q7: options separated by spaces in 'frq_parts.prompt' (use a tab character)`；全部 90 个 imports 跑一遍无该规则违例（仅剩 2 处既有无关问题：taxonomy 文件缺 `topic`、`ap1-u1p-1.0.json` 一张图触边）；`pytest` **354 passed**。
+
+### AP1-U8-8.0-PQ8 竖管插图缩小 + 图片查看器增加“按印刷宽度缩放”
+
+- 用户要求（2026-12-31）：
+  1. AP1-U8-8.0-PQ8 图太大：PDF 中图里非角标文字要与题目正文字号差不多；图里无文字则保持原尺寸；只改这一题，不排查其他题。
+  2. 题库图片查看/裁切工具里增加手动等比例缩放（实际改变图的大小，非查看缩放），可拖动缩放并提供百分比输入框；缩放不改变图片分辨率（像素不动）。
+- 1) PQ8 图宽：`ap1_u8_80_pq8.png`（487×1519，原 0.36\linewidth，排在题干前，按 \textwidth 显示约 173pt 宽、541pt 高）。测得图内 F 帽高 47px、mg 的 m 35px；正文 11pt 渲染帽高约 7.74pt、x-height 约 5.1pt。取印刷宽度 **0.16\linewidth**（约 77pt 宽、240pt 高）：F 帽高 ≈7.4pt（比正文帽高小 4%），m ≈5.5pt（比正文 x-height 大 9%），视觉上与非角标文字一致；b/c 两张图（0.7\linewidth）复测已约 10.8–11pt，未动。同步修改 `data/banks/ap1/bank.json` 与 `data/imports/ap1-u8p-8.0.json` 的 stem 宽度与 `images[].width`。
+- 2) 图片宽度缩放（\includegraphics 的 width fraction；改的是题库 LaTeX，不重采样图片）：
+  - `server/imaging.py`：模块说明补充印刷宽度；新增 `MIN_WIDTH=0.01`/`MAX_WIDTH=1.0`、`rewrite_width()`（按文件名匹配 `\includegraphics[width=..]`，缺 width 时插入）、`_set_in_question()`（递归重写题干/选项/小问 pre/prompt/group_stem 等所有含图字符串，并同步 `images[].width` 与 `stem_blocks[].width`）、`width_info()`、`set_width()`（按当前课程 bank 生效，保存后返回 references/questions；未放置则 404）。`meta(rel, course_id)` 增加 `width`、`width_references`。
+  - `server/main.py`：`GET /api/images/meta` 增加 `course` 查询参数；新增 `POST /api/images/width`（`WidthBody{path,width}`、`course` 查询参数），记录活动 `image.width`。
+  - 前端：`web/js/api.js` 的 `imageMeta` 带 course，新增 `setImageWidth()`；`web/js/imageview.js` 工具栏新增 `Width [range 1–100] [number] % of line` 控件：拖动滑块实时更新数字，松开（change）或输入框 Enter/change 时保存；保存成功更新预览图 `img.style.width`、提示 `Figure width set to N% of the line (pixels unchanged)` 并触发 `bank:changed`；失败回滚。`web/css/app.css` 新增 `.iv-width-box/.iv-range/.iv-width-input` 样式；`web/js/browse.js` 的 `reload()` 在选中题仍存在时用新数据重绘详情，避免缩放后打开旧 LaTeX 覆盖回去。
+- 测试：`tests/test_images_api.py` 新增 `ImageWidthApiTest`（meta 宽度/引用数、改写全部引用且不动其他图、像素文件与尺寸不变、跨课程隔离、范围钳制、未放置 404、stem_blocks 同步、活动日志）；`tests/test_frontend_contract.py` 新增 `FigureWidthFrontendTest`（range + number 输入、API 端点、CSS）。全量 `pytest` **366 passed**；实测真实题库 meta 返回 `width=0.16, references=1`；PQ8 单独编译 0 错误，图占位 77.1×240.5pt。

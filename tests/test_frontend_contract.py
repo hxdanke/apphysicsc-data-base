@@ -256,5 +256,29 @@ class NoUploadChannelTest(unittest.TestCase):
         self.assertIn(".qtab { display: inline-block; width: 2em; }", css)
 
 
+class FigureWidthFrontendTest(unittest.TestCase):
+    """Scaling a figure from the viewer changes its printed width, not pixels."""
+
+    def test_the_viewer_has_a_drag_slider_and_a_percent_input(self) -> None:
+        iv = (ROOT / "web" / "js" / "imageview.js").read_text(encoding="utf-8")
+        self.assertIn('class="iv-range" type="range"', iv)
+        self.assertIn('class="iv-width-input" type="number"', iv)
+        self.assertIn("api.setImageWidth", iv)
+        self.assertIn("img.style.width = `${pct}%`", iv)
+
+    def test_the_api_posts_to_the_width_endpoint(self) -> None:
+        api_js = (ROOT / "web" / "js" / "api.js").read_text(encoding="utf-8")
+        self.assertIn("/api/images/width", api_js)
+        self.assertIn("setImageWidth", api_js)
+
+    def test_the_server_exposes_the_width_route(self) -> None:
+        self.assertIn('@app.post("/api/images/width")', MAIN_PY)
+        self.assertIn("imaging_mod.set_width", MAIN_PY)
+
+    def test_the_width_controls_are_styled(self) -> None:
+        self.assertIn(".iv-width-box", CSS)
+        self.assertIn(".iv-range", CSS)
+
+
 if __name__ == "__main__":
     unittest.main()
