@@ -479,7 +479,7 @@
         },
         {
           "label": "d",
-          "prompt": "A metal disk is glued to the top of the wood block. The mass of the block-disk system is twice the mass of the original block. Does the coefficient of static friction between the bottom of the block and the board increase, decrease, or remain the same when the disk is added to the block?\n\n\\_\\_\\_\\_\\_ Increase   \\_\\_\\_\\_\\_ Decrease   \\_\\_\\_\\_\\_ Remain the same\n\nBriefly state your reasoning",
+          "prompt": "A metal disk is glued to the top of the wood block. The mass of the block-disk system is twice the mass of the original block. Does the coefficient of static friction between the bottom of the block and the board increase, decrease, or remain the same when the disk is added to the block?\n\n\\_\\_\\_\\_\\_ Increase\t\\_\\_\\_\\_\\_ Decrease\t\\_\\_\\_\\_\\_ Remain the same\n\nBriefly state your reasoning",
           "answer": "Remain the same.",
           "solution": "The coefficient of static friction is a property of the two surfaces in contact, not of the object. In $\\mu_{s} = \\tan\\theta$ the mass never appears, and doubling the mass doubles both the friction force and the normal force, so the angle at which the block slips is unchanged."
         }
@@ -730,7 +730,7 @@
         },
         {
           "label": "c ii",
-          "prompt": "Indicate below what quantities could be measured and then graphed to determine whether the equation derived in part (c)(i) correctly relates the parachute's radius and the terminal speed of the block-parachute system.\n\nVertical axis: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_          Horizontal axis: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_",
+          "prompt": "Indicate below what quantities could be measured and then graphed to determine whether the equation derived in part (c)(i) correctly relates the parachute's radius and the terminal speed of the block-parachute system.\n\nVertical axis: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\tHorizontal axis: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_",
           "answer": "Vertical axis: $v_{t}^{2}$; horizontal axis: $\\frac{1}{r}$",
           "solution": "Squaring the derived equation gives $v_{t}^{2} = \\frac{m_{B}g}{C}\\cdot\\frac{1}{r}$, so plotting $v_{t}^{2}$ against $\\frac{1}{r}$ should give a straight line through the origin with slope $\\frac{m_{B}g}{C}$. Graphing $v_{t}$ against $\\frac{1}{\\sqrt{r}}$ is equally linear."
         },
@@ -1011,14 +1011,14 @@
         },
         {
           "label": "b",
-          "prompt": "Suppose the distance between the bumps is increased but everything else stays the same. Is the maximum speed of the cart now greater than, less than, or the same as it was with the bumps closer together?\n\n\\_\\_\\_\\_\\_ Greater than   \\_\\_\\_\\_\\_ Less than   \\_\\_\\_\\_\\_ The same as\n\nBriefly explain your reasoning.",
+          "prompt": "Suppose the distance between the bumps is increased but everything else stays the same. Is the maximum speed of the cart now greater than, less than, or the same as it was with the bumps closer together?\n\n\\_\\_\\_\\_\\_ Greater than\t\\_\\_\\_\\_\\_ Less than\t\\_\\_\\_\\_\\_ The same as\n\nBriefly explain your reasoning.",
           "pre": "\\includegraphics[width=0.45\\linewidth]{media/ap1_u2_20_pq14b.png}",
           "answer": "Greater than",
           "solution": "With the bumps farther apart the cart has a longer distance, and therefore a longer time, to accelerate between them. The height dropped between successive bumps is also larger, so more gravitational potential energy is converted into kinetic energy before the next bump slows the cart. Both ways of looking at it give a greater maximum speed."
         },
         {
           "label": "c",
-          "prompt": "With the bumps returned to the original spacing, the track is tilted to a greater ramp angle $\\theta$. Is the maximum speed of the cart greater than, less than, or the same as it was when the ramp angle was smaller?\n\n\\_\\_\\_\\_\\_ Greater than   \\_\\_\\_\\_\\_ Less than   \\_\\_\\_\\_\\_ The same as\n\nBriefly explain your reasoning.",
+          "prompt": "With the bumps returned to the original spacing, the track is tilted to a greater ramp angle $\\theta$. Is the maximum speed of the cart greater than, less than, or the same as it was when the ramp angle was smaller?\n\n\\_\\_\\_\\_\\_ Greater than\t\\_\\_\\_\\_\\_ Less than\t\\_\\_\\_\\_\\_ The same as\n\nBriefly explain your reasoning.",
           "answer": "Greater than",
           "solution": "A steeper track has a larger component of gravity along the track, $g\\sin\\theta$, so the cart accelerates more between bumps and reaches a higher speed over the same spacing $d$; the vertical drop between successive bumps is larger as well, so more potential energy becomes kinetic energy."
         },
@@ -1030,13 +1030,13 @@
         },
         {
           "label": "d i",
-          "prompt": "To test the equation, the student rolls a cart down the long track with speed bumps many times in front of a motion detector. The student varies the mass $M$ of the cart with each trial but keeps everything else the same. The graph shown below is the student's plot of the data for $v_{\\mathrm{avg}}$ as a function of $M$.\n\n\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_20_pq14c.png}\n\nAre these data consistent with the student's equation?\n\n\\_\\_\\_\\_\\_ Yes   \\_\\_\\_\\_\\_ No\n\nBriefly explain your reasoning.",
+          "prompt": "To test the equation, the student rolls a cart down the long track with speed bumps many times in front of a motion detector. The student varies the mass $M$ of the cart with each trial but keeps everything else the same. The graph shown below is the student's plot of the data for $v_{\\mathrm{avg}}$ as a function of $M$.\n\n\\includegraphics[width=0.49\\linewidth]{media/ap1_u2_20_pq14c.png}\n\nAre these data consistent with the student's equation?\n\n\\_\\_\\_\\_\\_ Yes\t\\_\\_\\_\\_\\_ No\n\nBriefly explain your reasoning.",
           "answer": "No",
           "solution": "The equation says $v_{\\mathrm{avg}}$ is proportional to $M$, so the graph would be a straight line through the origin and doubling $M$ would double $v_{\\mathrm{avg}}$. The data are not proportional: the graph levels off and has a non-zero intercept (about 1.1 m/s), and going from 1.0 kg to 2.0 kg raises $v_{\\mathrm{avg}}$ only from about 1.5 m/s to 2.1 m/s instead of doubling it."
         },
         {
           "label": "d ii",
-          "prompt": "Another student suggests that whether or not the data above are consistent with the equation, the equation could be incorrect for other reasons. Does the equation make physical sense?\n\n\\_\\_\\_\\_\\_ Yes   \\_\\_\\_\\_\\_ No\n\nBriefly explain your reasoning.",
+          "prompt": "Another student suggests that whether or not the data above are consistent with the equation, the equation could be incorrect for other reasons. Does the equation make physical sense?\n\n\\_\\_\\_\\_\\_ Yes\t\\_\\_\\_\\_\\_ No\n\nBriefly explain your reasoning.",
           "answer": "No",
           "solution": "According to the equation $v_{\\mathrm{avg}}$ is inversely proportional to $d$, so a larger bump spacing would give a smaller average speed. That contradicts the reasoning of part (b), where a larger spacing gives the cart more distance to accelerate and therefore a larger maximum speed, so the equation cannot be physically correct."
         }
@@ -1202,7 +1202,7 @@
         },
         {
           "label": "c",
-          "prompt": "In a separate experiment, the students take force probe readings for different turntable speeds, and also measure the time it takes the turntable to make one revolution at each speed. The table shows the results of the students' measurements. The cart's center of mass moves in a circle of radius $R = 0.10\\ \\mathrm{m}$.\n\n[[TABLE]]\n\nIndicate two quantities that could be graphed to yield a straight line whose slope could be used to calculate a numerical value for the mass of the cart.\n\nVertical axis \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_          Horizontal axis \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n\nUse the remaining columns in the table, as needed to record any quantities that you indicated that are not given. Label each column you use and include units.\n\nOn the grid, plot the data points you indicated. Clearly scale and label both axes, including units as appropriate.\n\n\\includegraphics[width=0.75\\linewidth]{media/ap1_u2_20_pq16c.png}",
+          "prompt": "In a separate experiment, the students take force probe readings for different turntable speeds, and also measure the time it takes the turntable to make one revolution at each speed. The table shows the results of the students' measurements. The cart's center of mass moves in a circle of radius $R = 0.10\\ \\mathrm{m}$.\n\n[[TABLE]]\n\nIndicate two quantities that could be graphed to yield a straight line whose slope could be used to calculate a numerical value for the mass of the cart.\n\nVertical axis \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\tHorizontal axis \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n\nUse the remaining columns in the table, as needed to record any quantities that you indicated that are not given. Label each column you use and include units.\n\nOn the grid, plot the data points you indicated. Clearly scale and label both axes, including units as appropriate.\n\n\\includegraphics[width=0.75\\linewidth]{media/ap1_u2_20_pq16c.png}",
           "table": {
             "headers": [
               "Period (s)",
@@ -2384,13 +2384,13 @@
         },
         {
           "label": "b ii",
-          "prompt": "A second spacecraft of mass $2m$ is placed in a circular orbit with the same radius $R$. Is the orbital period of the second spacecraft greater than, less than, or equal to the orbital period of the first spacecraft?\n\n\\_\\_\\_\\_\\_ Greater than   \\_\\_\\_\\_\\_ Less than   \\_\\_\\_\\_\\_ Equal to\n\nBriefly explain your reasoning.",
+          "prompt": "A second spacecraft of mass $2m$ is placed in a circular orbit with the same radius $R$. Is the orbital period of the second spacecraft greater than, less than, or equal to the orbital period of the first spacecraft?\n\n\\_\\_\\_\\_\\_ Greater than\t\\_\\_\\_\\_\\_ Less than\t\\_\\_\\_\\_\\_ Equal to\n\nBriefly explain your reasoning.",
           "answer": "Equal to",
           "solution": "The period depends only on the radius of the orbit and the mass of Earth, since the spacecraft's mass cancels in $\\frac{GmM_{E}}{R^{2}} = \\frac{mv^{2}}{R}$. Doubling the mass doubles both the gravitational force and the inertia, so the speed and the period are unchanged."
         },
         {
           "label": "c",
-          "prompt": "The first spacecraft is moved into a new circular orbit that has a radius greater than $R$, as shown in the figure below.\n\n\\includegraphics[width=0.37\\linewidth]{media/ap1_u2_20_pq32c.png}\n\nIs the speed of the spacecraft in the new orbit greater than, less than, or equal to the original speed?\n\n\\_\\_\\_\\_\\_ Greater than   \\_\\_\\_\\_\\_ Less than   \\_\\_\\_\\_\\_ Equal to\n\nBriefly explain your reasoning.",
+          "prompt": "The first spacecraft is moved into a new circular orbit that has a radius greater than $R$, as shown in the figure below.\n\n\\includegraphics[width=0.37\\linewidth]{media/ap1_u2_20_pq32c.png}\n\nIs the speed of the spacecraft in the new orbit greater than, less than, or equal to the original speed?\n\n\\_\\_\\_\\_\\_ Greater than\t\\_\\_\\_\\_\\_ Less than\t\\_\\_\\_\\_\\_ Equal to\n\nBriefly explain your reasoning.",
           "answer": "Less than",
           "solution": "The orbital speed is $v = \\sqrt{\\frac{GM_{E}}{R}}$, so a larger orbital radius means a smaller speed. Physically, gravity weakens with distance and must provide the centripetal acceleration $v^{2}/R$ for a longer path, so the spacecraft moves more slowly."
         }
@@ -2454,13 +2454,13 @@
         },
         {
           "label": "d",
-          "prompt": "Consider the scenario from part (a)(ii), where the mass of block A is much less than the mass of block B. Does your equation for the acceleration of the blocks from part (c) agree with your reasoning in part (a)(ii)?\n\n\\_\\_\\_\\_\\_ Yes         \\_\\_\\_\\_\\_ No\n\nBriefly explain your reasoning by addressing why, according to your equation, the acceleration becomes (or approaches) a certain value when $m_{A}$ is much less than $m_{B}$.",
+          "prompt": "Consider the scenario from part (a)(ii), where the mass of block A is much less than the mass of block B. Does your equation for the acceleration of the blocks from part (c) agree with your reasoning in part (a)(ii)?\n\n\\_\\_\\_\\_\\_ Yes\t\\_\\_\\_\\_\\_ No\n\nBriefly explain your reasoning by addressing why, according to your equation, the acceleration becomes (or approaches) a certain value when $m_{A}$ is much less than $m_{B}$.",
           "answer": "Yes",
           "solution": "When $m_{A}$ is negligible compared with $m_{B}$ the denominator $m_{A} + m_{B}$ reduces to $m_{B}$, so the equation becomes $a = \\frac{m_{B}}{m_{B}}g = g$. The equation therefore gives an acceleration approaching $g$, which is exactly the free-fall prediction of part (a)(ii)."
         },
         {
           "label": "e",
-          "prompt": "While the blocks are accelerating, the tension in the vertical portion of the string is $T_{1}$. Next, the pulley of negligible mass is replaced with a second pulley whose mass is not negligible. When the blocks are accelerating in this scenario, the tension in the vertical portion of the string is $T_{2}$. How do the two tensions compare to each other?\n\n\\_\\_\\_\\_\\_ $T_{2} > T_{1}$   \\_\\_\\_\\_\\_ $T_{2} = T_{1}$   \\_\\_\\_\\_\\_ $T_{2} < T_{1}$\n\nBriefly explain your reasoning.",
+          "prompt": "While the blocks are accelerating, the tension in the vertical portion of the string is $T_{1}$. Next, the pulley of negligible mass is replaced with a second pulley whose mass is not negligible. When the blocks are accelerating in this scenario, the tension in the vertical portion of the string is $T_{2}$. How do the two tensions compare to each other?\n\n\\_\\_\\_\\_\\_ $T_{2} > T_{1}$\t\\_\\_\\_\\_\\_ $T_{2} = T_{1}$\t\\_\\_\\_\\_\\_ $T_{2} < T_{1}$\n\nBriefly explain your reasoning.",
           "answer": "$T_{2} > T_{1}$",
           "solution": "The more massive pulley has rotational inertia, so some of the energy released by block B goes into spinning the pulley and the blocks accelerate less than before. Block B's smaller acceleration means a smaller net force on it, $m_{B}g - T$, so the tension must be closer to $m_{B}g$ — that is, larger than $T_{1}$."
         }

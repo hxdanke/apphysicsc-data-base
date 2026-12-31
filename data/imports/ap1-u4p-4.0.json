@@ -282,7 +282,7 @@
         },
         {
           "label": "e",
-          "prompt": "Consider the system consisting of the spring, the blocks, and the table. How does the total mechanical energy $E_{2}$ of the system just before the blocks leave the table compare to the total mechanical energy $E_{1}$ of the system just before block A is released?\n\n\\_\\_\\_\\_\\_ $E_{1} < E_{2}$    \\_\\_\\_\\_\\_ $E_{2} = E_{1}$    \\_\\_\\_\\_\\_ $E_{2} > E_{1}$\n\nJustify your answer.",
+          "prompt": "Consider the system consisting of the spring, the blocks, and the table. How does the total mechanical energy $E_{2}$ of the system just before the blocks leave the table compare to the total mechanical energy $E_{1}$ of the system just before block A is released?\n\n\\_\\_\\_\\_\\_ $E_{1} < E_{2}$\t\\_\\_\\_\\_\\_ $E_{2} = E_{1}$\t\\_\\_\\_\\_\\_ $E_{2} > E_{1}$\n\nJustify your answer.",
           "answer": "$E_{2} < E_{1}$",
           "solution": "Before block A is released the system holds only the elastic potential energy of the compressed spring, $\\frac{1}{2}(650\\ \\mathrm{N/m})(0.24\\ \\mathrm{m})^{2} = 19\\ \\mathrm{J}$. Just before the blocks leave the table that energy has become the kinetic energy of the two blocks moving together, but block A first had to catch up with block B and stick to it, and that inelastic collision turned some of the kinetic energy into internal energy and sound. What is left is $\\frac{1}{2}(8.0\\ \\mathrm{kg})(1.5\\ \\mathrm{m/s})^{2} = 9.0\\ \\mathrm{J}$, so $E_{2} < E_{1}$."
         }
@@ -965,7 +965,7 @@
         },
         {
           "label": "b",
-          "prompt": "The block is replaced with a different block of mass $M_{2}$, where $M_{2}$ is greater than $M_{1}$. The experiment is repeated with the same dart moving horizontally at the same speed $v_{0}$, and the center of mass of this dart-block system reaches a maximum height $h_{2}$ above its initial position. How does $h_{2}$ compare to $h_{1}$?\n\n\\_\\_\\_\\_\\_ $h_{2} < h_{1}$    \\_\\_\\_\\_\\_ $h_{2} = h_{1}$    \\_\\_\\_\\_\\_ $h_{2} > h_{1}$\n\nWithout including equations in your response, explain your reasoning.",
+          "prompt": "The block is replaced with a different block of mass $M_{2}$, where $M_{2}$ is greater than $M_{1}$. The experiment is repeated with the same dart moving horizontally at the same speed $v_{0}$, and the center of mass of this dart-block system reaches a maximum height $h_{2}$ above its initial position. How does $h_{2}$ compare to $h_{1}$?\n\n\\_\\_\\_\\_\\_ $h_{2} < h_{1}$\t\\_\\_\\_\\_\\_ $h_{2} = h_{1}$\t\\_\\_\\_\\_\\_ $h_{2} > h_{1}$\n\nWithout including equations in your response, explain your reasoning.",
           "answer": "$h_{2} < h_{1}$",
           "solution": "The dart brings the same momentum every time, so a heavier block-dart combination must swing off more slowly in order for the momentum to be the same. A smaller speed means less kinetic energy to convert into gravitational potential energy, so the center of mass rises less and $h_{2} < h_{1}$."
         },
@@ -977,7 +977,7 @@
         },
         {
           "label": "d",
-          "prompt": "Consider the scenario in part (b) above, where the block has mass $M_{2} > M_{1}$. Does your general equation for the maximum height from part (c) agree with your reasoning in part (b)?\n\n\\_\\_\\_\\_\\_ Yes    \\_\\_\\_\\_\\_ No\n\nExplain how your general equation from part (c) either supports or does not support your reasoning in part (b).",
+          "prompt": "Consider the scenario in part (b) above, where the block has mass $M_{2} > M_{1}$. Does your general equation for the maximum height from part (c) agree with your reasoning in part (b)?\n\n\\_\\_\\_\\_\\_ Yes\t\\_\\_\\_\\_\\_ No\n\nExplain how your general equation from part (c) either supports or does not support your reasoning in part (b).",
           "answer": "Yes.",
           "solution": "The block's mass appears in the equation only in the denominator of $m_{D}v_{0}/(m_{D}+M_{B})$, so a larger block mass makes that fraction smaller and the height smaller. That is exactly the prediction of part (b), so the equation supports it."
         }
@@ -1100,7 +1100,7 @@
         },
         {
           "label": "c iv",
-          "prompt": "Consider the scenario from part (c)(i), where the mass of the disk was much greater than the mass of the block. Does your equation for $v_{cm}$ from part (c)(iii) agree with your reasoning from part (c)(i)?\n\n\\_\\_\\_\\_\\_ Yes    \\_\\_\\_\\_\\_ No\n\nExplain your reasoning by addressing why, according to your equation, $v_{cm}$ becomes (or approaches) a certain value when $M_{D}$ is much greater than $M_{B}$.",
+          "prompt": "Consider the scenario from part (c)(i), where the mass of the disk was much greater than the mass of the block. Does your equation for $v_{cm}$ from part (c)(iii) agree with your reasoning from part (c)(i)?\n\n\\_\\_\\_\\_\\_ Yes\t\\_\\_\\_\\_\\_ No\n\nExplain your reasoning by addressing why, according to your equation, $v_{cm}$ becomes (or approaches) a certain value when $M_{D}$ is much greater than $M_{B}$.",
           "answer": "Yes; when $M_{B}$ is negligible beside $M_{D}$ the denominator becomes $M_{D}$, which cancels, leaving $v_{cm} = v_{1}$.",
           "solution": "With $M_{D} \\gg M_{B}$ the sum $M_{D}+M_{B}$ approaches $M_{D}$, so $v_{cm} = M_{D}v_{1}/(M_{D}+M_{B})$ approaches $v_{1}$. That is the estimate of part (c)(i), so the equation agrees with the qualitative reasoning."
         }
@@ -1669,13 +1669,13 @@
         },
         {
           "label": "b ii",
-          "prompt": "Indicate the direction of motion of car A after the collision.\n\n\\_\\_\\_\\_\\_ To the left    \\_\\_\\_\\_\\_ To the right    \\_\\_\\_\\_\\_ None; car A is at rest.",
+          "prompt": "Indicate the direction of motion of car A after the collision.\n\n\\_\\_\\_\\_\\_ To the left\t\\_\\_\\_\\_\\_ To the right\t\\_\\_\\_\\_\\_ None; car A is at rest.",
           "answer": "To the right.",
           "solution": "The calculated velocity is positive with rightward taken as positive, so after the collision car A is still moving to the right, at 1.2 m/s."
         },
         {
           "label": "c",
-          "prompt": "Is this an elastic collision?\n\n\\_\\_\\_\\_\\_ Yes    \\_\\_\\_\\_\\_ No\n\nJustify your answer.",
+          "prompt": "Is this an elastic collision?\n\n\\_\\_\\_\\_\\_ Yes\t\\_\\_\\_\\_\\_ No\n\nJustify your answer.",
           "answer": "No, because $K_{f} < K_{i}$.",
           "solution": "Before the collision the kinetic energy is\n\n$K_{i} = \\frac{1}{2}m_{A}v_{Ai}^{2} = \\frac{1}{2}(250\\ \\mathrm{kg})(5.0\\ \\mathrm{m/s})^{2} = 3125\\ \\mathrm{J}$\n\nand after it\n\n$K_{f} = \\frac{1}{2}(250\\ \\mathrm{kg})(1.2\\ \\mathrm{m/s})^{2} + \\frac{1}{2}(200\\ \\mathrm{kg})(4.8\\ \\mathrm{m/s})^{2} = 180\\ \\mathrm{J} + 2304\\ \\mathrm{J} = 2484\\ \\mathrm{J}$\n\nSince $K_{f} < K_{i}$, kinetic energy is not conserved and the collision is not elastic."
         }
@@ -1801,7 +1801,7 @@
         },
         {
           "label": "b",
-          "prompt": "Suppose that the speed $v_{1}$ of block A is doubled. Will the final height of block B be greater than, less than, or equal to $2h$?\n\n\\_\\_\\_\\_\\_ Greater than $2h$    \\_\\_\\_\\_\\_ Less than $2h$    \\_\\_\\_\\_\\_ Equal to $2h$\n\nBriefly explain how you arrived at your answer.",
+          "prompt": "Suppose that the speed $v_{1}$ of block A is doubled. Will the final height of block B be greater than, less than, or equal to $2h$?\n\n\\_\\_\\_\\_\\_ Greater than $2h$\t\\_\\_\\_\\_\\_ Less than $2h$\t\\_\\_\\_\\_\\_ Equal to $2h$\n\nBriefly explain how you arrived at your answer.",
           "answer": "Greater than $2h$.",
           "solution": "The height block B reaches depends on the square of its speed at the bottom, $h = v_{1}^{2}/(2g)$. Doubling $v_{1}$ therefore quadruples the height, and four times $h$ is more than twice $h$, so the new height is greater than $2h$."
         },
@@ -1901,7 +1901,7 @@
       "frq_parts": [
         {
           "label": "a",
-          "prompt": "Indicate whether the carts remain at rest, move to the left, or move to the right after the collision.\n\n\\_\\_\\_\\_\\_ Remain at rest    \\_\\_\\_\\_\\_ Move to the left    \\_\\_\\_\\_\\_ Move to the right\n\nExplain how you arrived at your answer.",
+          "prompt": "Indicate whether the carts remain at rest, move to the left, or move to the right after the collision.\n\n\\_\\_\\_\\_\\_ Remain at rest\t\\_\\_\\_\\_\\_ Move to the left\t\\_\\_\\_\\_\\_ Move to the right\n\nExplain how you arrived at your answer.",
           "answer": "They move to the left.",
           "solution": "Each cart converts its potential energy into kinetic energy as it rolls down:\n\n$Mg(2H) = \\frac{1}{2}Mv_{A}^{2}$ so $v_{A} = 2\\sqrt{gH}$\n\n$2Mg(H) = \\frac{1}{2}(2M)v_{B}^{2}$ so $v_{B} = \\sqrt{2gH}$\n\nJust before the collision cart A carries momentum $M(2\\sqrt{gH}) = 2M\\sqrt{gH}$ to the right, while cart B carries $2M(\\sqrt{2gH}) = 2.8M\\sqrt{gH}$ to the left. The leftward momentum is larger, so the stuck-together carts move to the left. The ramp angles do not matter because the heights alone fix the speeds."
         },
@@ -1913,13 +1913,13 @@
         },
         {
           "label": "b i",
-          "prompt": "For the system consisting of the two carts and Earth, indicate whether the total mechanical energy increases, decreases, or remains the same.\n\n\\_\\_\\_\\_\\_ Increases    \\_\\_\\_\\_\\_ Decreases    \\_\\_\\_\\_\\_ Remains the same\n\nJustify your answer.",
+          "prompt": "For the system consisting of the two carts and Earth, indicate whether the total mechanical energy increases, decreases, or remains the same.\n\n\\_\\_\\_\\_\\_ Increases\t\\_\\_\\_\\_\\_ Decreases\t\\_\\_\\_\\_\\_ Remains the same\n\nJustify your answer.",
           "answer": "Decreases.",
           "solution": "While the carts roll down, potential energy becomes kinetic energy with nothing lost, so the mechanical energy of the carts-Earth system is unchanged up to the collision. In the collision the carts stick together and some kinetic energy becomes internal energy, so the total mechanical energy of the carts-Earth system after the collision is smaller."
         },
         {
           "label": "b ii",
-          "prompt": "For the system consisting of only the two carts, indicate whether the total mechanical energy increases, decreases, or remains the same.\n\n\\_\\_\\_\\_\\_ Increases    \\_\\_\\_\\_\\_ Decreases    \\_\\_\\_\\_\\_ Remains the same\n\nJustify your answer.",
+          "prompt": "For the system consisting of only the two carts, indicate whether the total mechanical energy increases, decreases, or remains the same.\n\n\\_\\_\\_\\_\\_ Increases\t\\_\\_\\_\\_\\_ Decreases\t\\_\\_\\_\\_\\_ Remains the same\n\nJustify your answer.",
           "answer": "Increases.",
           "solution": "For the system of the two carts alone there is no potential energy. When the carts are released they are at rest, so the system's mechanical energy is zero; after the collision the stuck-together carts are moving, so its kinetic energy, and therefore its mechanical energy, is positive. It increases because the gravitational force of Earth does positive work on the carts."
         }

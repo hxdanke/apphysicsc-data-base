@@ -213,3 +213,18 @@ class TabSeparatorTest(unittest.TestCase):
         prompt = next(p["prompt"] for p in q["frq_parts"] if p["label"] == "d")
         self.assertIn("Increases\t", prompt)
         self.assertIn("Decreases\t", prompt)
+
+    def test_every_checkbox_prompt_separates_its_options_with_tabs(self) -> None:
+        # Options printed on one line used to be separated by runs of spaces,
+        # which TeX and HTML collapse to a single space; they must be tabs.
+        blanks = re.compile(r"(?:\\_){3,}")
+        runs = re.compile(r" {2,}")
+        offenders = []
+        for path in BANKS:
+            for q in json.loads(path.read_text(encoding="utf-8"))["questions"]:
+                for part in q.get("frq_parts") or []:
+                    for line in (part.get("prompt") or "").split("\n"):
+                        if len(blanks.findall(line)) >= 2 and runs.search(line):
+                            offenders.append((q["id"], part.get("label"), line))
+        self.assertEqual(offenders, [],
+                         "checkbox options still separated by spaces")

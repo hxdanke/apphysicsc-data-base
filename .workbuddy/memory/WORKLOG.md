@@ -449,3 +449,11 @@
   2. `server/latex.py`：新增 `TAB_SPACE = "2em"`；`tex_safe` 的 prose 分支把 `\t` 替换为 `\hspace{2em}`，PDF 中形成明显间距（数学区不受影响）。
   3. `web/js/render.js`：`renderTextRuns` 将 tab 输出为 `<span class="qtab"></span>`；`web/css/app.css` 新增 `.qtab { display: inline-block; width: 2em; }`，预览与 PDF 间距一致。
 - 验证：目标题编译渲染后 (d) 三个勾选项间隔清晰（2em ≈ 0.78 cm）；新增 `tests/test_math_punctuation.py` 的 `TabSeparatorTest`（tex_safe 转换 + 该题 prompt 含 tab）与前端契约测试；全量 `pytest` 352 passed；全库 1266 题编译 0 错误、0 overfull（657 页）。
+
+### 其余 FRQ 勾选项同样改为 tab 分隔
+
+- 用户要求：查找其他 FRQ 题目中类似情况（一行内多个勾选选项用连续空格分隔），同样改用 tab character。
+- 排查：遍历 `data/banks/*/bank.json` 的 `frq_parts[].prompt`，ap1 共 52 行含「2 个以上下划线填空组 + 连续 2 个以上空格」（ap2、apc-em 无）；其中 50 行为勾选选项行，2 行为 `Vertical axis: ___ Horizontal axis: ___` 双标签行，均为空格折叠导致挤在一起的情况。另有 4 处 `$T_h=...\quad$` 已用 `\quad`、`AP1-U8-8.0-PQ2 (d)` 上次已改，均未动。
+- 修改：`data/banks/ap1/bank.json`（31 题 52 行）与对应 `data/imports/ap1-u{2..8}p-*.json` 7 个文件（31 题 52 行，与题库一致）中，将每个选项间的连续空格改为 `\t`；JSON 以 `ensure_ascii=False`、原缩进（bank 1 / imports 2）重写，diff 仅涉及这些 prompt 行。
+- 渲染沿用现有机制：`tex_safe` 将 prose 中的 tab 转为 `\hspace{2em}`（含数学公式后的 tab 正常），前端 `renderTextRuns` 转为 `<span class="qtab">`（2em）。
+- 验证：受影响 32 题（含此前 1 题）合并编译 0 错误、0 overfull（45 页）；抽查 AP1-U6-6.0-PQ7 的 Net torque/Angular momentum/Rotational kinetic energy 选项行与 AP1-U2-2.0-PQ11 (c)(ii) 的 Vertical/Horizontal axis 行，间距清晰；全库 1266 题编译 0 错误、0 overfull（657 页，`\hspace{2em}` 91 处）；`tests/test_math_punctuation.py` 新增 `test_every_checkbox_prompt_separates_its_options_with_tabs` 防回归，全量 `pytest` **354 passed**。

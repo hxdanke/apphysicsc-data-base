@@ -163,13 +163,13 @@
       "frq_parts": [
         {
           "label": "a",
-          "prompt": "Suppose the rod is much more massive than the disk. To give the rod as much angular speed as possible, should the student make the disk hit the rod to the left of point C, at point C, or to the right of point C?\n\n\\_\\_\\_\\_\\_ To the left of C    \\_\\_\\_\\_\\_ At C    \\_\\_\\_\\_\\_ To the right of C\n\nBriefly explain your reasoning without manipulating equations.",
+          "prompt": "Suppose the rod is much more massive than the disk. To give the rod as much angular speed as possible, should the student make the disk hit the rod to the left of point C, at point C, or to the right of point C?\n\n\\_\\_\\_\\_\\_ To the left of C\t\\_\\_\\_\\_\\_ At C\t\\_\\_\\_\\_\\_ To the right of C\n\nBriefly explain your reasoning without manipulating equations.",
           "answer": "To the right of C.",
           "solution": "The disk's angular momentum about the pivot is $m_{\\mathrm{disk}}v_{0}x$, which grows with the distance $x$ from the pivot, and the torque (or impulse) it delivers to the rod is likewise larger when it strikes farther from the pivot. Because the rod is much more massive than the disk, the disk essentially stops and gives up its angular momentum to the rod. A larger $x$ therefore leaves the rod with more angular momentum and, since its rotational inertia is fixed, more angular speed, so the disk should hit to the right of C, the point farthest from the pivot."
         },
         {
           "label": "b",
-          "prompt": "On the Internet, a student finds the following equation for the postcollision angular speed $\\omega$ of the rod in this situation:\n\n$\\omega = \\frac{m_{\\mathrm{disk}}xv_{0}}{I}$\n\nRegardless of whether this equation for angular speed is correct, does it agree with your qualitative reasoning in part (a)? In other words, does this equation for $\\omega$ have the expected dependence as reasoned in part (a)?\n\n\\_\\_\\_\\_\\_ Yes    \\_\\_\\_\\_\\_ No\n\nBriefly explain your reasoning without deriving an equation for $\\omega$.",
+          "prompt": "On the Internet, a student finds the following equation for the postcollision angular speed $\\omega$ of the rod in this situation:\n\n$\\omega = \\frac{m_{\\mathrm{disk}}xv_{0}}{I}$\n\nRegardless of whether this equation for angular speed is correct, does it agree with your qualitative reasoning in part (a)? In other words, does this equation for $\\omega$ have the expected dependence as reasoned in part (a)?\n\n\\_\\_\\_\\_\\_ Yes\t\\_\\_\\_\\_\\_ No\n\nBriefly explain your reasoning without deriving an equation for $\\omega$.",
           "answer": "Yes.",
           "solution": "In the equation $\\omega$ is directly proportional to $x$, so a bigger $x$ produces a bigger postcollision angular speed. That is the same dependence reasoned in part (a), where hitting the rod farther from the pivot (to the right of C) transfers more angular momentum and gives the rod more angular speed."
         },
@@ -188,7 +188,7 @@
         },
         {
           "label": "e",
-          "prompt": "Consider the collision for which your equation in part (d) was derived, except now suppose the disk bounces backward off the rod instead of sticking to the rod. Is the postcollision angular speed of the rod when the disk bounces off it greater than, less than, or equal to the postcollision angular speed of the rod when the disk sticks to it?\n\n\\_\\_\\_\\_\\_ Greater than    \\_\\_\\_\\_\\_ Less than    \\_\\_\\_\\_\\_ Equal to\n\nBriefly explain your reasoning.",
+          "prompt": "Consider the collision for which your equation in part (d) was derived, except now suppose the disk bounces backward off the rod instead of sticking to the rod. Is the postcollision angular speed of the rod when the disk bounces off it greater than, less than, or equal to the postcollision angular speed of the rod when the disk sticks to it?\n\n\\_\\_\\_\\_\\_ Greater than\t\\_\\_\\_\\_\\_ Less than\t\\_\\_\\_\\_\\_ Equal to\n\nBriefly explain your reasoning.",
           "answer": "Greater than.",
           "solution": "If the disk bounces backward it ends up with angular momentum in the clockwise direction about the pivot, opposite to its original angular momentum. Its change in angular momentum is therefore larger in magnitude than when it sticks, which is the same rebound argument as for a ball bouncing off a wall. By conservation of angular momentum the rod must gain the extra angular momentum, and since the rod's rotational inertia is unchanged, a larger angular momentum means a larger angular speed. (Equivalently, the disk pushes the rod with a larger impulse when it bounces.)"
         }
@@ -226,19 +226,19 @@
         },
         {
           "label": "a i",
-          "prompt": "Is the angular speed of ladybug A greater than, less than, or the same as the angular speed of ladybug B?\n\n\\_\\_\\_\\_\\_ Greater    \\_\\_\\_\\_\\_ Less    \\_\\_\\_\\_\\_ The same\n\nBriefly justify your answer.",
+          "prompt": "Is the angular speed of ladybug A greater than, less than, or the same as the angular speed of ladybug B?\n\n\\_\\_\\_\\_\\_ Greater\t\\_\\_\\_\\_\\_ Less\t\\_\\_\\_\\_\\_ The same\n\nBriefly justify your answer.",
           "answer": "The same.",
           "solution": "The two ladybugs stand on the same rigid disk, so they turn through the same angle in the same time and all points on the disk share the same angular speed $\\omega = \\frac{\\Delta\\theta}{\\Delta t}$. Ladybug A is farther from the axle than ladybug B, but that does not change the angular speed, only the linear speed."
         },
         {
           "label": "a ii",
-          "prompt": "Is the linear speed of ladybug A greater than, less than, or the same as the linear speed of ladybug B?\n\n\\_\\_\\_\\_\\_ Greater    \\_\\_\\_\\_\\_ Less    \\_\\_\\_\\_\\_ The same\n\nBriefly justify your answer.",
+          "prompt": "Is the linear speed of ladybug A greater than, less than, or the same as the linear speed of ladybug B?\n\n\\_\\_\\_\\_\\_ Greater\t\\_\\_\\_\\_\\_ Less\t\\_\\_\\_\\_\\_ The same\n\nBriefly justify your answer.",
           "answer": "Greater.",
           "solution": "Both ladybugs have the same angular speed $\\omega$, but the linear speed of a point is $v = \\omega r$, where $r$ is its distance from the center. In the figure ladybug A is farther from the axle than ladybug B, so $r_{A} > r_{B}$ and the linear speed of ladybug A is greater."
         },
         {
           "label": "b",
-          "prompt": "Ladybug A begins walking in a circular path in the direction of the disk's rotation. Does the magnitude of the angular momentum of the disk alone (not the ladybugs-disk system) increase, decrease, or stay the same?\n\n\\_\\_\\_\\_\\_ Increase    \\_\\_\\_\\_\\_ Decrease    \\_\\_\\_\\_\\_ Stay the same\n\nBriefly justify your answer.",
+          "prompt": "Ladybug A begins walking in a circular path in the direction of the disk's rotation. Does the magnitude of the angular momentum of the disk alone (not the ladybugs-disk system) increase, decrease, or stay the same?\n\n\\_\\_\\_\\_\\_ Increase\t\\_\\_\\_\\_\\_ Decrease\t\\_\\_\\_\\_\\_ Stay the same\n\nBriefly justify your answer.",
           "answer": "Decrease.",
           "solution": "With negligible friction in the bearings there is no external torque on the ladybugs-disk system, so its total angular momentum is conserved. By walking in the direction of rotation, ladybug A gains angular momentum about the axle; to keep the total constant the disk must lose the same amount, so the magnitude of the disk's angular momentum decreases. (Equivalently, while the ladybug accelerates it pushes the disk backward and exerts a torque opposite to the disk's rotation.)"
         },
@@ -256,7 +256,7 @@
         },
         {
           "label": "c ii",
-          "prompt": "While the ladybug is walking toward the center of the disk, does it exert a torque on the disk?\n\n\\_\\_\\_\\_\\_ Yes    \\_\\_\\_\\_\\_ No\n\nBriefly explain your reasoning.",
+          "prompt": "While the ladybug is walking toward the center of the disk, does it exert a torque on the disk?\n\n\\_\\_\\_\\_\\_ Yes\t\\_\\_\\_\\_\\_ No\n\nBriefly explain your reasoning.",
           "answer": "Yes.",
           "solution": "The disk's motion changes while the ladybug walks inward: the system's rotational inertia falls and the disk ends up completing a rotation in 2.0 s instead of 2.5 s, so the disk's angular momentum changes. A change in the disk's angular momentum requires a net torque on the disk, which the ladybug exerts. Equivalently, while the ladybug accelerates to stay with the rotating disk, the disk pushes it sideways and, by Newton's third law, the ladybug pushes back on the disk with a non-radial force that torques the disk."
         }
@@ -301,7 +301,7 @@
         {
           "label": "b",
           "pre": "\\includegraphics[width=0.53\\linewidth]{media/ap1_u6_60_pq5c.png}",
-          "prompt": "The plunger is returned to its original position, and both blocks are removed. A uniform solid sphere is placed at point A, as shown. The sphere is pushed by the plunger from point A to point B with a constant horizontal force that is directed toward the sphere's center of mass. The sphere loses contact with the plunger at point B and continues moving across the horizontal surface toward point E. In which interval(s), if any, does the sphere's angular momentum about its center of mass change? Check all that apply.\n\n\\_\\_\\_\\_\\_ A to B    \\_\\_\\_\\_\\_ B to C    \\_\\_\\_\\_\\_ C to D    \\_\\_\\_\\_\\_ D to E\n\n\\_\\_\\_\\_\\_ None\n\nBriefly explain your reasoning.",
+          "prompt": "The plunger is returned to its original position, and both blocks are removed. A uniform solid sphere is placed at point A, as shown. The sphere is pushed by the plunger from point A to point B with a constant horizontal force that is directed toward the sphere's center of mass. The sphere loses contact with the plunger at point B and continues moving across the horizontal surface toward point E. In which interval(s), if any, does the sphere's angular momentum about its center of mass change? Check all that apply.\n\n\\_\\_\\_\\_\\_ A to B\t\\_\\_\\_\\_\\_ B to C\t\\_\\_\\_\\_\\_ C to D\t\\_\\_\\_\\_\\_ D to E\n\n\\_\\_\\_\\_\\_ None\n\nBriefly explain your reasoning.",
           "answer": "C to D only.",
           "solution": "The angular momentum of the sphere about its center of mass changes only when a net external torque acts about that center. From A to B the pushing force points toward the center of mass, so its lever arm is zero and it exerts no torque about the center. From B to C and from D to E the surface is frictionless, so no force acts on the sphere except gravity and the normal force, which are collinear and through the center and produce no torque. Only between C and D does friction act at the bottom of the sphere, perpendicular to the radius from the center, producing a torque that changes the sphere's angular momentum about its center of mass (making it start to spin)."
         }
@@ -430,14 +430,14 @@
         {
           "label": "c",
           "pre": "\\includegraphics[width=0.22\\linewidth]{media/ap1_u6_60_pq7b.png}",
-          "prompt": "A block of mass $M$ is attached to Pulley A, as shown in Figure 2. The block is released from rest.\n\nDescribe how the net torque exerted on the pulley and the magnitude of the angular momentum of the pulley are changing, if at all, a short time after the block is released.\n\nNet torque: \\_\\_\\_\\_\\_ Increasing    \\_\\_\\_\\_\\_ Decreasing    \\_\\_\\_\\_\\_ Not changing\n\nAngular momentum: \\_\\_\\_\\_\\_ Increasing    \\_\\_\\_\\_\\_ Decreasing    \\_\\_\\_\\_\\_ Not changing\n\nBriefly describe how you arrived at your answers.",
+          "prompt": "A block of mass $M$ is attached to Pulley A, as shown in Figure 2. The block is released from rest.\n\nDescribe how the net torque exerted on the pulley and the magnitude of the angular momentum of the pulley are changing, if at all, a short time after the block is released.\n\nNet torque: \\_\\_\\_\\_\\_ Increasing\t\\_\\_\\_\\_\\_ Decreasing\t\\_\\_\\_\\_\\_ Not changing\n\nAngular momentum: \\_\\_\\_\\_\\_ Increasing\t\\_\\_\\_\\_\\_ Decreasing\t\\_\\_\\_\\_\\_ Not changing\n\nBriefly describe how you arrived at your answers.",
           "answer": "Net torque: Not changing. Angular momentum: Increasing.",
           "solution": "The torque on Pulley A comes from the tension $T$ in the rope acting at radius $R_{p}$, so $\\tau = TR_{p}$. The block falls with a constant acceleration, so the tension is constant (and smaller than $Mg$, since the block is accelerating) and the net torque on the pulley is not changing. This constant torque points in the same direction as the pulley's rotation, so the pulley's angular speed keeps increasing; with a fixed rotational inertia, the magnitude of its angular momentum $L = I_{A}\\omega$ is increasing."
         },
         {
           "label": "d",
           "pre": "\\includegraphics[width=0.40\\linewidth]{media/ap1_u6_60_pq7c.png}",
-          "prompt": "A long cord of negligible mass is wrapped around a third pulley, Pulley C, and attached to a spring scale, as shown in Figure 3. The spring scale is pulled downward so that it exerts a constant force of magnitude $F_{S}$ on the cord. As the spring scale moves down a significant distance, the vertical portion of the cord moves closer and closer to the center of the pulley.\n\nPredict how the net torque exerted on the pulley and the rotational kinetic energy of the pulley will be changing, if at all, as the spring scale moves downward and the vertical portion moves closer to the center of the pulley.\n\nNet torque: \\_\\_\\_\\_\\_ Increasing    \\_\\_\\_\\_\\_ Decreasing    \\_\\_\\_\\_\\_ Not changing\n\nRotational kinetic energy: \\_\\_\\_\\_\\_ Increasing    \\_\\_\\_\\_\\_ Decreasing    \\_\\_\\_\\_\\_ Not changing\n\nBriefly provide reasoning for your predictions.",
+          "prompt": "A long cord of negligible mass is wrapped around a third pulley, Pulley C, and attached to a spring scale, as shown in Figure 3. The spring scale is pulled downward so that it exerts a constant force of magnitude $F_{S}$ on the cord. As the spring scale moves down a significant distance, the vertical portion of the cord moves closer and closer to the center of the pulley.\n\nPredict how the net torque exerted on the pulley and the rotational kinetic energy of the pulley will be changing, if at all, as the spring scale moves downward and the vertical portion moves closer to the center of the pulley.\n\nNet torque: \\_\\_\\_\\_\\_ Increasing\t\\_\\_\\_\\_\\_ Decreasing\t\\_\\_\\_\\_\\_ Not changing\n\nRotational kinetic energy: \\_\\_\\_\\_\\_ Increasing\t\\_\\_\\_\\_\\_ Decreasing\t\\_\\_\\_\\_\\_ Not changing\n\nBriefly provide reasoning for your predictions.",
           "answer": "Net torque: Decreasing. Rotational kinetic energy: Increasing.",
           "solution": "The torque from the cord is $\\tau = F_{S}r$, where $r$ is the perpendicular distance from the pulley's center to the line of the cord. As the cord unwinds and the vertical part moves closer to the center, $r$ decreases, so with the same constant force $F_{S}$ the net torque on the pulley is decreasing. That torque still acts in the same direction as the pulley's rotation, so the angular speed keeps increasing and the rotational kinetic energy $\\frac{1}{2}I\\omega^{2}$ is increasing."
         }
@@ -643,7 +643,7 @@
         },
         {
           "label": "c i",
-          "prompt": "Which object, if either, reaches the bottom of the ramp with the greatest speed?\n\n\\_\\_\\_\\_\\_ Wheel    \\_\\_\\_\\_\\_ Block    \\_\\_\\_\\_\\_ Neither; both reach the bottom with the same speed.\n\nBriefly explain your answer, reasoning in terms of forces.",
+          "prompt": "Which object, if either, reaches the bottom of the ramp with the greatest speed?\n\n\\_\\_\\_\\_\\_ Wheel\t\\_\\_\\_\\_\\_ Block\t\\_\\_\\_\\_\\_ Neither; both reach the bottom with the same speed.\n\nBriefly explain your answer, reasoning in terms of forces.",
           "answer": "Block.",
           "solution": "Along the ramp gravity pulls each object down the incline with the same component $Mg\\sin\\theta$, since both have mass $M$. The wheel also experiences static friction pointing up the incline to make it roll without slipping, so the net force along the ramp on the wheel is smaller, $Mg\\sin\\theta - F_{f}$. The ice block slides with negligible friction, so its net force is the full $Mg\\sin\\theta$, it has the greater acceleration, and it reaches the bottom with the greater speed."
         },

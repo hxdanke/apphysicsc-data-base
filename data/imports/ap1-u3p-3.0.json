@@ -268,13 +268,13 @@
         {
           "label": "c",
           "pre": "The system is now pulled to the left, as shown below, with both blocks again experiencing equal constant acceleration.\n\n\\includegraphics[width=0.51\\linewidth]{media/ap1_u3_30_pq5b.png}",
-          "prompt": "Is the magnitude of the acceleration greater than, less than, or the same as before?\n\n\\_\\_\\_\\_\\_ Greater    \\_\\_\\_\\_\\_ Less    \\_\\_\\_\\_\\_ The same\n\nJustify your answer.",
+          "prompt": "Is the magnitude of the acceleration greater than, less than, or the same as before?\n\n\\_\\_\\_\\_\\_ Greater\t\\_\\_\\_\\_\\_ Less\t\\_\\_\\_\\_\\_ The same\n\nJustify your answer.",
           "answer": "The same as before, $a = 0.40\\ \\mathrm{m/s}^{2}$.",
           "solution": "In both cases a 4.0 N horizontal force pulls a combined mass of 10 kg on a frictionless surface, so\n\n$a = \\frac{F}{m_{A} + m_{B}} = \\frac{4.0\\ \\mathrm{N}}{10\\ \\mathrm{kg}} = 0.40\\ \\mathrm{m/s}^{2}$\n\nNeither the net force on the two-block system nor its mass has changed, so the acceleration is unchanged."
         },
         {
           "label": "d",
-          "prompt": "Is the amount the spring has stretched greater than, less than, or the same as before?\n\n\\_\\_\\_\\_\\_ Greater    \\_\\_\\_\\_\\_ Less    \\_\\_\\_\\_\\_ The same\n\nJustify your answer.",
+          "prompt": "Is the amount the spring has stretched greater than, less than, or the same as before?\n\n\\_\\_\\_\\_\\_ Greater\t\\_\\_\\_\\_\\_ Less\t\\_\\_\\_\\_\\_ The same\n\nJustify your answer.",
           "answer": "Greater: the extension becomes 0.040 m.",
           "solution": "When the system is pulled to the left, the spring force must accelerate the 8.0 kg block, not the 2.0 kg block:\n\n$F_{\\mathrm{spring}} = m_{B}a = (8.0\\ \\mathrm{kg})(0.40\\ \\mathrm{m/s}^{2}) = 3.2\\ \\mathrm{N}$\n\n$x = \\frac{3.2\\ \\mathrm{N}}{80\\ \\mathrm{N/m}} = 0.040\\ \\mathrm{m}$\n\nThe same acceleration now has to be given to a larger mass, so the spring force — and hence the extension — is four times larger."
         },
@@ -858,7 +858,7 @@
         },
         {
           "label": "d",
-          "prompt": "If the experiment is repeated on the Moon without changing $h_{1}$ or $h_{2}$, will the new landing distance $d$ be greater than, less than, or the same as the landing distance when the experiment is performed on Earth?\n\n\\_\\_\\_\\_\\_ Greater than    \\_\\_\\_\\_\\_ Less than    \\_\\_\\_\\_\\_ The same as\n\nBriefly explain your choice.",
+          "prompt": "If the experiment is repeated on the Moon without changing $h_{1}$ or $h_{2}$, will the new landing distance $d$ be greater than, less than, or the same as the landing distance when the experiment is performed on Earth?\n\n\\_\\_\\_\\_\\_ Greater than\t\\_\\_\\_\\_\\_ Less than\t\\_\\_\\_\\_\\_ The same as\n\nBriefly explain your choice.",
           "answer": "The same as.",
           "solution": "The derived expression $d = 2\\sqrt{h_{1}h_{2}}$ contains no $g$, so the landing distance does not depend on the strength of gravity. On the Moon the block leaves the slide more slowly, but it also falls for a much longer time, and the two effects cancel exactly."
         }
@@ -1072,7 +1072,7 @@
       "frq_parts": [
         {
           "label": "a",
-          "prompt": "Both blocks are released from rest at the top of their respective slides. Do block 1 and block 2 land the same distance from their respective tables?\n\n\\_\\_\\_\\_\\_ Yes    \\_\\_\\_\\_\\_ No\n\nJustify your answer.",
+          "prompt": "Both blocks are released from rest at the top of their respective slides. Do block 1 and block 2 land the same distance from their respective tables?\n\n\\_\\_\\_\\_\\_ Yes\t\\_\\_\\_\\_\\_ No\n\nJustify your answer.",
           "answer": "No.",
           "solution": "Both blocks leave horizontally from the same height $h$ above the floor, so they are in the air for the same time. The potential energy each block gives up on its slide is $mg\\Delta h$, and that drop is smaller for block 2 because the right end of team 2's slide rises above its tabletop, eating into the drop $d$. Block 1 therefore arrives at the table with the greater kinetic energy and the greater launch speed, and with equal flight times the greater speed gives the greater distance."
         },
@@ -1085,13 +1085,13 @@
         },
         {
           "label": "b i",
-          "prompt": "Which block, if either, lands farther from its respective table?\n\n\\_\\_\\_\\_\\_ Block 1    \\_\\_\\_\\_\\_ Block 2    \\_\\_\\_\\_\\_ The two blocks land the same distance from their respective tables.\n\nBriefly explain your reasoning without manipulating equations.",
+          "prompt": "Which block, if either, lands farther from its respective table?\n\n\\_\\_\\_\\_\\_ Block 1\t\\_\\_\\_\\_\\_ Block 2\t\\_\\_\\_\\_\\_ The two blocks land the same distance from their respective tables.\n\nBriefly explain your reasoning without manipulating equations.",
           "answer": "The two blocks land the same distance from their respective tables.",
           "solution": "The two slides have the same height and are frictionless, so both blocks lose the same potential energy and leave the table with the same speed. They also leave horizontally from the same height above the floor, so their flight times are identical. Equal speeds and equal times give equal landing distances."
         },
         {
           "label": "b ii",
-          "prompt": "Which block, if either, hits the floor first?\n\n\\_\\_\\_\\_\\_ Block 1    \\_\\_\\_\\_\\_ Block 2    \\_\\_\\_\\_\\_ The two blocks hit the floor at the same time.\n\nBriefly explain your reasoning without manipulating equations.",
+          "prompt": "Which block, if either, hits the floor first?\n\n\\_\\_\\_\\_\\_ Block 1\t\\_\\_\\_\\_\\_ Block 2\t\\_\\_\\_\\_\\_ The two blocks hit the floor at the same time.\n\nBriefly explain your reasoning without manipulating equations.",
           "answer": "Block 1.",
           "solution": "Block 1's slide is much steeper at the start, so it gains speed quickly and spends the rest of the slide moving at nearly its maximum speed, while block 2's gradual slope builds speed only slowly. Block 1 therefore has the greater average speed on the slide and reaches the table — and the floor — first. Both blocks leave the table with the same speed and fall from the same height, so the difference comes entirely from the time spent on the slides."
         }
@@ -1495,7 +1495,7 @@
         },
         {
           "label": "c",
-          "prompt": "On which segment of the graph is the net force acting on the object zero?\n\n\\_\\_\\_\\_\\_ A    \\_\\_\\_\\_\\_ B    \\_\\_\\_\\_\\_ C\n\nJustify your answer.",
+          "prompt": "On which segment of the graph is the net force acting on the object zero?\n\n\\_\\_\\_\\_\\_ A\t\\_\\_\\_\\_\\_ B\t\\_\\_\\_\\_\\_ C\n\nJustify your answer.",
           "answer": "Segment B.",
           "solution": "The net force is $F_{\\mathrm{net}} = ma = m\\frac{\\Delta v}{\\Delta t}$. On segment B the velocity is constant, so $\\Delta v = 0$, the acceleration is zero and the net force is zero. On A and C the velocity is changing, so a net force acts."
         },
@@ -1513,7 +1513,7 @@
         },
         {
           "label": "f",
-          "prompt": "For the interval $t = 15\\ \\mathrm{s}$ to $t = 25\\ \\mathrm{s}$, is the work done on the object by the net force positive, negative, or zero?\n\n\\_\\_\\_\\_\\_ Positive    \\_\\_\\_\\_\\_ Negative    \\_\\_\\_\\_\\_ Zero\n\nJustify your answer.",
+          "prompt": "For the interval $t = 15\\ \\mathrm{s}$ to $t = 25\\ \\mathrm{s}$, is the work done on the object by the net force positive, negative, or zero?\n\n\\_\\_\\_\\_\\_ Positive\t\\_\\_\\_\\_\\_ Negative\t\\_\\_\\_\\_\\_ Zero\n\nJustify your answer.",
           "answer": "Negative.",
           "solution": "During that interval the velocity decreases from 10 m/s to 5 m/s, so the kinetic energy decreases. Since $W = \\Delta K$, the work done by the net force is negative. Equivalently the acceleration is negative, so the net force points opposite to the displacement, and $W = Fd\\cos 180^{\\circ} < 0$."
         }

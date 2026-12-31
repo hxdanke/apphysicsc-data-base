@@ -355,7 +355,7 @@
       "frq_parts": [
         {
           "label": "a",
-          "prompt": "The speed of the object at locations B, C, and D is $v_{B}$, $v_{C}$, and $v_{D}$, respectively. Rank the speeds $v_{B}$, $v_{C}$, and $v_{D}$ from greatest to least in the spaces indicated below. Use 1 for the greatest speed, 2 for the next greatest speed, and so on. If any of the speeds are the same, use the same number for their ranking.\n\n\\_\\_\\_\\_\\_ $v_{B}$    \\_\\_\\_\\_\\_ $v_{C}$    \\_\\_\\_\\_\\_ $v_{D}$\n\nBriefly justify your reasoning.",
+          "prompt": "The speed of the object at locations B, C, and D is $v_{B}$, $v_{C}$, and $v_{D}$, respectively. Rank the speeds $v_{B}$, $v_{C}$, and $v_{D}$ from greatest to least in the spaces indicated below. Use 1 for the greatest speed, 2 for the next greatest speed, and so on. If any of the speeds are the same, use the same number for their ranking.\n\n\\_\\_\\_\\_\\_ $v_{B}$\t\\_\\_\\_\\_\\_ $v_{C}$\t\\_\\_\\_\\_\\_ $v_{D}$\n\nBriefly justify your reasoning.",
           "answer": "$v_{B}$: 2, $v_{C}$: 1, $v_{D}$: 2 (so $v_{C} > v_{B} = v_{D}$).",
           "solution": "The water is incompressible, so the continuity equation $Av = \\text{constant}$ applies. Points B and D are in sections with equal radii $r_{2} = r_{4}$, so their cross-sectional areas and speeds are equal. Point C is in the narrowest section with radius $r_{3}$, so its area is smallest and its speed is greatest, giving $v_{C} > v_{B} = v_{D}$."
         },
@@ -736,7 +736,7 @@
         },
         {
           "label": "e",
-          "prompt": "The string is cut, and the ball rises to the surface and floats. Indicate whether the water level is higher, lower, or the same after equilibrium is reached.\n\n\\_\\_\\_\\_\\_ Higher    \\_\\_\\_\\_\\_ Lower    \\_\\_\\_\\_\\_ The same\n\nJustify your answer.",
+          "prompt": "The string is cut, and the ball rises to the surface and floats. Indicate whether the water level is higher, lower, or the same after equilibrium is reached.\n\n\\_\\_\\_\\_\\_ Higher\t\\_\\_\\_\\_\\_ Lower\t\\_\\_\\_\\_\\_ The same\n\nJustify your answer.",
           "answer": "Lower.",
           "solution": "While the ball is held entirely underwater it displaces its full volume of water. After the string is cut it floats, so only part of its volume is submerged and it displaces less water. Displacing less water lowers the water level in the beaker."
         }
@@ -782,7 +782,7 @@
         },
         {
           "label": "d",
-          "prompt": "The bottom of the boat is at a depth $d$ below the surface of the water. Suppose the anchor is lifted back into the boat so that the bottom of the boat is at a new depth $d'$ below the surface of the water. How does $d'$ compare to $d$?\n\n\\_\\_\\_\\_\\_ $d' < d$    \\_\\_\\_\\_\\_ $d' = d$    \\_\\_\\_\\_\\_ $d' > d$\n\nJustify your answer.",
+          "prompt": "The bottom of the boat is at a depth $d$ below the surface of the water. Suppose the anchor is lifted back into the boat so that the bottom of the boat is at a new depth $d'$ below the surface of the water. How does $d'$ compare to $d$?\n\n\\_\\_\\_\\_\\_ $d' < d$\t\\_\\_\\_\\_\\_ $d' = d$\t\\_\\_\\_\\_\\_ $d' > d$\n\nJustify your answer.",
           "answer": "$d' > d$.",
           "solution": "Before the anchor is lifted, the boat alone supports its own weight and displaces water accordingly. After the anchor is placed in the boat, the boat must support the weight of both the boat and the 50 kg anchor, so the buoyant force on the boat must increase. A greater buoyant force requires the boat to displace a greater volume of water, so the boat sinks deeper and the new depth satisfies $d' > d$."
         }
@@ -827,7 +827,7 @@
         },
         {
           "label": "d",
-          "prompt": "Suppose that there is now less liquid in the container so that the height $h$ is reduced to $\\frac{1}{2}h$. In relation to the container, where will the liquid hit the tabletop?\n\n\\_\\_\\_\\_\\_ Left of the container    \\_\\_\\_\\_\\_ In the container    \\_\\_\\_\\_\\_ Right of the container\n\nJustify your answer.",
+          "prompt": "Suppose that there is now less liquid in the container so that the height $h$ is reduced to $\\frac{1}{2}h$. In relation to the container, where will the liquid hit the tabletop?\n\n\\_\\_\\_\\_\\_ Left of the container\t\\_\\_\\_\\_\\_ In the container\t\\_\\_\\_\\_\\_ Right of the container\n\nJustify your answer.",
           "answer": "Left of the container; the liquid lands on the tabletop short of the container.",
           "solution": "Reducing the height to $\\frac{1}{2}h$ decreases the pressure at the hole and therefore decreases the exit speed of the liquid. The hole is at the same height above the tabletop, so the time of flight of the liquid is unchanged. With a smaller horizontal speed and the same flight time, the horizontal range $x = vt$ is shorter, so the stream lands on the tabletop to the left of the container instead of reaching the container."
         }
