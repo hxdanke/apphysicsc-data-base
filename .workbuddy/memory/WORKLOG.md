@@ -457,3 +457,13 @@
 - 修改：`data/banks/ap1/bank.json`（31 题 52 行）与对应 `data/imports/ap1-u{2..8}p-*.json` 7 个文件（31 题 52 行，与题库一致）中，将每个选项间的连续空格改为 `\t`；JSON 以 `ensure_ascii=False`、原缩进（bank 1 / imports 2）重写，diff 仅涉及这些 prompt 行。
 - 渲染沿用现有机制：`tex_safe` 将 prose 中的 tab 转为 `\hspace{2em}`（含数学公式后的 tab 正常），前端 `renderTextRuns` 转为 `<span class="qtab">`（2em）。
 - 验证：受影响 32 题（含此前 1 题）合并编译 0 错误、0 overfull（45 页）；抽查 AP1-U6-6.0-PQ7 的 Net torque/Angular momentum/Rotational kinetic energy 选项行与 AP1-U2-2.0-PQ11 (c)(ii) 的 Vertical/Horizontal axis 行，间距清晰；全库 1266 题编译 0 错误、0 overfull（657 页，`\hspace{2em}` 91 处）；`tests/test_math_punctuation.py` 新增 `test_every_checkbox_prompt_separates_its_options_with_tabs` 防回归，全量 `pytest` **354 passed**。
+
+### 规则固化到 skill：FRQ 单行选项必须用 tab 分隔
+
+- 用户要求：该规则写入 skills 文档，后续任何课程新录入的类似 FRQ 题目都须遵守。
+- 更新 `.workbuddy/skills/ap-scoring-guide-import/`：
+  - `SKILL.md`：Guardrails 新增「FRQ: options/checkboxes on one line are tab-separated」，Step 2 的 FRQ 说明也指向该规则。
+  - `references/frq-import.md` §6：原「四个空格」改为 **literal tab character**（JSON 中 `\t`），说明 PDF 渲染为 `\hspace{2em}`、预览为 `qtab` 2em 间隔；`Vertical axis` / `Horizontal axis` 双标签行同样适用；附示例与 checker 行为。
+  - `references/payload-schema.md`：`pre`/`prompt` 字段说明补充同一规则（所有课程适用）。
+  - `scripts/check_payload.py`：新增 `space_separated_options()`，检查 `stem`、`group_stem` 与 `frq_parts` 的 `pre`/`prompt` 中「2 个以上下划线填空组 + 连续空格」的行并报错要求改用 tab。
+- 验证：用人为改回空格的临时 payload 测试，checker 能报出 `Q7: options separated by spaces in 'frq_parts.prompt' (use a tab character)`；全部 90 个 imports 跑一遍无该规则违例（仅剩 2 处既有无关问题：taxonomy 文件缺 `topic`、`ap1-u1p-1.0.json` 一张图触边）；`pytest` **354 passed**。

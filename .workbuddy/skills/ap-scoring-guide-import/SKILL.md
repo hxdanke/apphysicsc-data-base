@@ -61,7 +61,9 @@ that no question content may come from a scoring or example-response page.
 FRQ payloads carry `frq_parts`; each part has `label`, `pre` (material printed
 before the label), `prompt`, optional `table` plus a `[[TABLE]]` marker, and
 its own `answer` / `solution`.  The renderer and importer in this repository
-already support those fields.
+already support those fields.  Options or checkbox blanks printed on one line
+must be separated by tab characters, not spaces (see the guardrail below and
+`references/frq-import.md` §6).
 
 ### 3. Crop figures
 
@@ -134,6 +136,12 @@ no broken images, no KaTeX errors.
   Never stack levels into `(c i)`; see `references/frq-import.md`.
 * **FRQ: tables are typed LaTeX, never screenshots.** Keep every printed row,
   including blank rows; see `references/frq-import.md`.
+* **FRQ: options/checkboxes on one line are tab-separated.** Separate
+  `\_\_\_\_\_` choices (and two labelled blanks on one line, e.g.
+  `Vertical axis` / `Horizontal axis`) with a literal tab character (`\t`),
+  never runs of spaces — TeX and HTML collapse spaces and the choices run
+  together.  This applies to every course and to both `prompt` and `pre`;
+  `check_payload.py` rejects space runs.
 * **FRQ: transcribe only question pages.** Scoring criteria, example responses
   and student responses are not source material.
 * **Report what was not committed.** These imports leave the working tree

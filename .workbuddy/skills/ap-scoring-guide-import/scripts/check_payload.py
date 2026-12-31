@@ -8,7 +8,9 @@ Catches everything that would otherwise only surface at export time:
   an edge (i.e. it was cut off);
 * an unclosed maths run -- KaTeX silently swallows the rest of the paragraph;
 * an unknown field, which the importer rejects outright;
-* a question with no answer or no solution.
+* a question with no answer or no solution;
+* checkbox options separated by runs of spaces instead of a tab character
+  (TeX and HTML collapse the spaces and the choices run together).
 
 Usage::
 
@@ -38,6 +40,20 @@ ALLOWED_FIELDS = {
 }
 
 INCLUDEGRAPHICS = re.compile(r"\\includegraphics\s*(?:\[[^\]]*\])?\s*\{([^{}]*)\}")
+
+#: A blank written as escaped underscores (`\_\_\_\_\_`) and runs of spaces.
+#: Options on one line must be separated by tab characters, never by spaces.
+BLANK_GROUP = re.compile(r"(?:\\_){3,}")
+SPACE_RUN = re.compile(r" {2,}")
+
+
+def space_separated_options(text: str) -> list[str]:
+    """Lines holding two or more blanks separated by runs of spaces."""
+    found = []
+    for line in (text or "").split("\n"):
+        if len(BLANK_GROUP.findall(line)) >= 2 and SPACE_RUN.search(line):
+            found.append(line)
+    return found
 
 
 def odd_dollar_count(text: str) -> bool:
@@ -112,11 +128,21 @@ def check_payload(repo: Path, path: Path) -> list[str]:
             value = question.get(field) or ""
             if odd_dollar_count(value):
                 problems.append("%s: unclosed maths run in '%s'" % (label, field))
+        for field in ("stem", "group_stem"):
+            for line in space_separated_options(question.get(field) or ""):
+                problems.append("%s: options separated by spaces in '%s' "
+                                "(use a tab character): %r"
+                                % (label, field, line[:60]))
         for part in parts:
             for field in ("pre", "prompt", "answer", "solution"):
                 value = part.get(field) or ""
                 if odd_dollar_count(value):
                     problems.append("%s: unclosed maths run in 'frq_parts.%s'" % (label, field))
+            for field in ("pre", "prompt"):
+                for line in space_separated_options(part.get(field) or ""):
+                    problems.append("%s: options separated by spaces in "
+                                    "'frq_parts.%s' (use a tab character): %r"
+                                    % (label, field, line[:60]))
         for choice in question.get("choices") or []:
             for key, value in choice.items():
                 if key.startswith("text") and odd_dollar_count(value or ""):

@@ -173,8 +173,17 @@ Same rules as the rest of this skill, plus:
   long/short free-response question. Show your work for each part of the
   question." sentence and any "(N points, suggested time M minutes)" fragment.
   Keep the real problem statement verbatim.
-* Option / checkbox lines: escaped underscores (`\_\_\_\_\_`) separated by
-  four spaces; never bare `_` and never `( )`.
+* Option / checkbox lines (every course, and in both `prompt` and `pre`):
+  escaped underscores (`\_\_\_\_\_`) with each option separated by a
+  **literal tab character** (`\t` in JSON), never runs of spaces — TeX and
+  HTML collapse several spaces into one, so the choices end up crowded
+  together.  The renderer prints each tab as a 2em gap in the PDF
+  (`\hspace{2em}`) and a 2em spacer in the preview (`<span class="qtab">`).
+  Two labelled blanks on one line (`Vertical axis: ___   Horizontal axis:
+  ___`) follow the same rule.  Never bare `_` and never `( )`.
+  Example payload text: `"\_\_\_\_\_ Yes\t\_\_\_\_\_ No"`.
+  `check_payload.py` reports any line that still uses space runs between
+  blanks.
 * Item labels in prose stay prose ("Point P", "Block A", "Figure 2"), symbols
   used as variables stay maths (`mass $M$`).
 * Plain number + unit stays out of maths mode; algebra and sub/superscripts

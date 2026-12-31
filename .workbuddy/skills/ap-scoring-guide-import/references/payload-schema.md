@@ -108,6 +108,11 @@ An FRQ has `choices: []`, `answer: ""`, and a list of parts; see
   → `i.` under `Part B`.  Levels are never merged into `(c i)`.
 * `pre` is optional material printed before this part's label; `prompt` is
   what follows the label.
+* Options or checkbox blanks printed on one line (`\_\_\_\_\_ Yes` /
+  `\_\_\_\_\_ No`, or `Vertical axis` / `Horizontal axis`) must be separated
+  by a literal tab character (`\t`), never runs of spaces; the renderer turns
+  each tab into a 2em gap.  This applies to every course and to both `pre`
+  and `prompt`; `check_payload.py` rejects space runs.
 * `table` is an optional stem-table-shaped spec rendered wherever the part's
   `pre`/`prompt` contains `[[TABLE]]` (or appended to the prompt when the
   marker is absent).  Always use this instead of a table screenshot; keep
