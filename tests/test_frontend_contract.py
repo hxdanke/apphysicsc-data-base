@@ -279,6 +279,20 @@ class FigureWidthFrontendTest(unittest.TestCase):
         self.assertIn(".iv-width-box", CSS)
         self.assertIn(".iv-range", CSS)
 
+    def test_preview_zooms_in_tens_and_starts_at_one_hundred_percent(self) -> None:
+        iv = (ROOT / "web" / "js" / "imageview.js").read_text(encoding="utf-8")
+        self.assertIn("ZOOM_STEP = 0.1", iv)
+        self.assertIn("zoomStep(1)", iv)
+        self.assertIn("zoomStep(-1)", iv)
+        self.assertIn("defaultView();", iv)
+        self.assertIn("state.scale = 1;", iv)
+
+    def test_the_width_change_resizes_the_preview_in_sync(self) -> None:
+        iv = (ROOT / "web" / "js" / "imageview.js").read_text(encoding="utf-8")
+        self.assertIn("function viewScale()", iv)
+        self.assertIn("previewWidth(", iv)
+        self.assertIn("state.width / state.baseWidth", iv)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -22,6 +22,7 @@ import { toast } from "./session.js";
 
 const MIN_SCALE = 0.05;
 const MAX_SCALE = 12;
+const ZOOM_STEP = 0.1;               // the + / - and keyboard zoom by 10 points
 const MIN_CROP = 24;                 // matches server/imaging.py MIN_SIDE
 const HANDLES = ["nw", "n", "ne", "e", "se", "s", "sw", "w"];
 
@@ -30,9 +31,11 @@ const state = {
   path: "",
   srcW: 1, srcH: 1,
   crop: [0, 0, 1, 1],                // in source pixels
-  width: 0.5,                        // printed share of the text line
+  width: 0.5,                        // printed share of the text line (may be a live preview)
+  baseWidth: 0.5,                    // printed width when the viewer opened
+  committedWidth: 0.5,               // last width saved on the server
   widthKnown: false,
-  scale: 1, ox: 0, oy: 0,            // screen placement of the source
+  scale: 1, ox: 0, oy: 0,            // view zoom and placement of the source
   pointers: new Map(),
   drag: null,
   pinch: null,
@@ -122,12 +125,14 @@ function build() {
   root.addEventListener("click", onToolbarClick);
   els.range.addEventListener("input", () => {
     els.widthInput.value = els.range.value;
+    if (!state.busy) previewWidth(Number(els.range.value) / 100);
   });
   els.range.addEventListener("change", () => commitWidth(els.range.value));
   els.widthInput.addEventListener("input", () => {
     const pct = Number(els.widthInput.value);
     if (Number.isFinite(pct) && pct >= 1 && pct <= 100) {
       els.range.value = String(Math.round(pct));
+      if (!state.busy) previewWidth(pct / 100);
     }
   });
   els.widthInput.addEventListener("change", () => commitWidth(els.widthInput.value));
@@ -149,8 +154,8 @@ function build() {
 function onKey(e) {
   if (!els || els.root.hidden) return;
   if (e.key === "Escape") { close(); e.preventDefault(); return; }
-  if (e.key === "+" || e.key === "=") { zoomCentre(1.25); e.preventDefault(); }
-  if (e.key === "-" || e.key === "_") { zoomCentre(1 / 1.25); e.preventDefault(); }
+  if (e.key === "+" || e.key === "=") { zoomStep(1); e.preventDefault(); }
+  if (e.key === "-" || e.key === "_") { zoomStep(-1); e.preventDefault(); }
 }
 
 function onToolbarClick(e) {
@@ -159,8 +164,8 @@ function onToolbarClick(e) {
   const act = button.dataset.act;
   if (act === "close") close();
   else if (act === "fit") fit();
-  else if (act === "in") zoomCentre(1.25);
-  else if (act === "out") zoomCentre(1 / 1.25);
+  else if (act === "in") zoomStep(1);
+  else if (act === "out") zoomStep(-1);
   else if (act === "reset") resetToWholePicture();
   else if (act === "apply") applyCrop();
 }
@@ -169,9 +174,20 @@ function onToolbarClick(e) {
 // drawing
 // ---------------------------------------------------------------------------
 
+/** The change in printed width is also a change in the preview's size. */
+function widthRatio() {
+  if (!state.widthKnown || !(state.baseWidth > 0)) return 1;
+  return state.width / state.baseWidth;
+}
+
+function viewScale() {
+  return state.scale * widthRatio();
+}
+
 function render() {
   if (!els) return;
-  const { scale, ox, oy } = state;
+  const { ox, oy } = state;
+  const scale = viewScale();
   els.img.style.transform = `translate(${ox}px, ${oy}px) scale(${scale})`;
 
   const [l, t, r, b] = state.crop;
@@ -201,9 +217,21 @@ function render() {
   place(els.shades.l, 0, y0, x0, y1 - y0);
   place(els.shades.r, x1, y0, W - x1, y1 - y0);
 
-  els.zoom.textContent = `${Math.round(scale * 100)}%`;
+  els.zoom.textContent = `${Math.round(state.scale * 100)}%`;
   els.size.textContent =
     `${Math.round(r - l)} × ${Math.round(b - t)} of ${state.srcW} × ${state.srcH}`;
+}
+
+/** Open at 100% view zoom, centred on the stage. */
+function defaultView() {
+  const W = els.stage.clientWidth;
+  const H = els.stage.clientHeight;
+  if (!W || !H) return;
+  state.scale = 1;
+  const s = viewScale();
+  state.ox = (W - state.srcW * s) / 2;
+  state.oy = (H - state.srcH * s) / 2;
+  render();
 }
 
 /** Scale the whole source picture so its crop frame sits comfortably inside. */
@@ -215,14 +243,28 @@ function fit() {
   const [l, t, r, b] = state.crop;
   const w = Math.max(1, r - l);
   const h = Math.max(1, b - t);
-  state.scale = clamp(Math.min((W - pad) / w, (H - pad) / h), MIN_SCALE, MAX_SCALE);
-  state.ox = (W - (l + r) * state.scale) / 2;
-  state.oy = (H - (t + b) * state.scale) / 2;
+  const ratio = widthRatio();
+  const fitScale = Math.min((W - pad) / w, (H - pad) / h);
+  state.scale = clamp(fitScale / ratio, MIN_SCALE, MAX_SCALE);
+  const s = viewScale();
+  state.ox = (W - (l + r) * s) / 2;
+  state.oy = (H - (t + b) * s) / 2;
   render();
 }
 
 function zoomCentre(factor) {
   zoomAt(els.stage.clientWidth / 2, els.stage.clientHeight / 2, factor);
+}
+
+/** Zoom in or out by ten percentage points. */
+function zoomStep(direction) {
+  const cur = state.scale;
+  const target = direction > 0
+    ? Math.floor(cur * 10 + 1e-6) / 10 + ZOOM_STEP
+    : Math.ceil(cur * 10 - 1e-6) / 10 - ZOOM_STEP;
+  const next = clamp(Math.round(target * 100) / 100, MIN_SCALE, MAX_SCALE);
+  if (Math.abs(next - cur) < 1e-9) return;
+  zoomCentre(next / cur);
 }
 
 /** Zoom about a point of the stage, so the pixel under the cursor stays put. */
@@ -290,8 +332,8 @@ function onPointerMove(e) {
   const drag = state.drag;
   if (!drag || drag.pointerId !== e.pointerId) return;
 
-  const dx = (point.x - drag.start.x) / state.scale;
-  const dy = (point.y - drag.start.y) / state.scale;
+  const dx = (point.x - drag.start.x) / viewScale();
+  const dy = (point.y - drag.start.y) / viewScale();
 
   if (drag.type === "pan") {
     state.ox = drag.ox + (point.x - drag.start.x);
@@ -370,27 +412,45 @@ function syncWidth(pct = widthPercent()) {
   els.widthInput.disabled = !state.widthKnown;
 }
 
+/** Live preview: resize the figure's drawing around the stage centre. */
+function previewWidth(width) {
+  if (!(width > 0) || !state.widthKnown) return;
+  const old = state.width;
+  if (Math.abs(old - width) < 1e-6) return;
+  if (old > 0) {
+    const k = width / old;
+    const cx = els.stage.clientWidth / 2;
+    const cy = els.stage.clientHeight / 2;
+    state.ox = cx - (cx - state.ox) * k;
+    state.oy = cy - (cy - state.oy) * k;
+  }
+  state.width = width;
+  render();
+}
+
 async function commitWidth(raw) {
   const pct = Math.round(Number(raw));
-  if (!Number.isFinite(pct) || pct < 1 || pct > 100 || !state.widthKnown) {
+  if (!Number.isFinite(pct) || pct < 1 || pct > 100 || !state.widthKnown || state.busy) {
     syncWidth();
     return;
   }
   const width = pct / 100;
-  const before = state.width;
   syncWidth(pct);
-  if (Math.abs(before - width) < 0.0005) return;
-  if (state.busy) { syncWidth(); return; }
+  previewWidth(width);
+  if (Math.abs(state.committedWidth - width) < 0.0005) return;
+  const before = state.committedWidth;
   state.busy = true;
   try {
     const res = await api.setImageWidth(state.path, width);
-    state.width = res.width;
+    state.committedWidth = res.width;
+    previewWidth(res.width);
     syncWidth();
     refreshFigures(state.path, res.width);
     window.dispatchEvent(new CustomEvent("bank:changed"));
     toast(`Figure width set to ${Math.round(res.width * 100)}% of the line (pixels unchanged)`);
   } catch (err) {
-    state.width = before;
+    state.committedWidth = before;
+    previewWidth(before);
     syncWidth();
     toast(String(err.message || err));
   } finally {
@@ -428,12 +488,14 @@ export async function open(path) {
     state.crop = meta.crop.slice();
     state.widthKnown = typeof meta.width === "number";
     state.width = state.widthKnown ? meta.width : 0.5;
+    state.baseWidth = state.width;
+    state.committedWidth = state.width;
     syncWidth();
     // The browser caches images for ever; a crop changed in another window has
     // to be re-fetched, so the source URL carries a one-time stamp.
     await loadImage(`${meta.source_url}&v=${Date.now()}`);
     els.loading.hidden = true;
-    fit();
+    defaultView();
   } catch (err) {
     close();
     toast(String(err.message || err));

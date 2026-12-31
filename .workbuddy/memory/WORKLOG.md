@@ -479,3 +479,12 @@
   - `server/main.py`：`GET /api/images/meta` 增加 `course` 查询参数；新增 `POST /api/images/width`（`WidthBody{path,width}`、`course` 查询参数），记录活动 `image.width`。
   - 前端：`web/js/api.js` 的 `imageMeta` 带 course，新增 `setImageWidth()`；`web/js/imageview.js` 工具栏新增 `Width [range 1–100] [number] % of line` 控件：拖动滑块实时更新数字，松开（change）或输入框 Enter/change 时保存；保存成功更新预览图 `img.style.width`、提示 `Figure width set to N% of the line (pixels unchanged)` 并触发 `bank:changed`；失败回滚。`web/css/app.css` 新增 `.iv-width-box/.iv-range/.iv-width-input` 样式；`web/js/browse.js` 的 `reload()` 在选中题仍存在时用新数据重绘详情，避免缩放后打开旧 LaTeX 覆盖回去。
 - 测试：`tests/test_images_api.py` 新增 `ImageWidthApiTest`（meta 宽度/引用数、改写全部引用且不动其他图、像素文件与尺寸不变、跨课程隔离、范围钳制、未放置 404、stem_blocks 同步、活动日志）；`tests/test_frontend_contract.py` 新增 `FigureWidthFrontendTest`（range + number 输入、API 端点、CSS）。全量 `pytest` **366 passed**；实测真实题库 meta 返回 `width=0.16, references=1`；PQ8 单独编译 0 错误，图占位 77.1×240.5pt。
+
+### 图片查看器：预览缩放步长 10% / 默认 100% / 实寸变化同步预览
+
+- 用户要求（2026-12-31）：预览比例每次调整 10%；打开默认预览 100%；调整图片实际尺寸时预览同步改变大小。
+- 实现（`web/js/imageview.js`）：
+  - `ZOOM_STEP = 0.1`：`+`/`-` 按钮、键盘 `+`/`-`（及 `=`/`_`）改为 `zoomStep(±1)`，以 10 个百分点为一级（如 100%→110%→120%）；滚轮和双指仍为连续缩放。
+  - 打开图片后用 `defaultView()` 代替 `fit()`：预览缩放固定 100%，整图居中；`Fit` 按钮仍可按裁剪框自适应（按印刷宽度比例折算）。
+  - 预览尺寸 = `state.scale * (state.width / state.baseWidth)`（`viewScale()`）：记录打开时的 `baseWidth` 与已保存的 `committedWidth`；拖动宽度滑块/输入百分比时 `previewWidth()` 围绕舞台中心按比例实时缩放预览，松开/回车 `commitWidth()` 保存成功后保持该比例，失败回滚到已保存宽度并恢复预览大小；裁剪框、拖动平移和裁剪手柄均使用折算后的有效比例。
+- 测试：`tests/test_frontend_contract.py` 的 `FigureWidthFrontendTest` 新增 2 条（10% 步长/默认 100%/`defaultView`；`viewScale` 与 `previewWidth` 同步）。全量 `pytest` **368 passed**。
